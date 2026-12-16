@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Actual retained atoms outside at most two lines per O-deletion
@@ -17,6 +19,8 @@ or refinement input. Empty prefixes, empty lines and repeated encounters
 with a line are retained; union only decreases the exception bound. This
 is the survival step, not the later actual thin-layer consumer or (8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

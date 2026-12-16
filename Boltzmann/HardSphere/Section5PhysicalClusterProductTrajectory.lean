@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
 
 /-!
 # The actual cluster-product trajectory for the paper source
@@ -14,6 +16,8 @@ It supplies neither a total dynamics certificate nor a mixed reduction.
 In particular it is not replaced by the full truncated dynamics on the
 union of the clusters.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

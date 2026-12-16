@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
-import Boltzmann.Molecule.Cutting.Section15OptionOneFullWeakGain
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
-import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
-import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
-import Boltzmann.Molecule.Section15NativeConnectivity
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
+public import Boltzmann.Molecule.Cutting.Section15OptionOneFullWeakGain
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
+public import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
+public import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
+public import Boltzmann.Molecule.Section15NativeConnectivity
 
 /-!
 # Complete native Option 1 inventory in actual cut order
@@ -15,6 +17,8 @@ Option 1 theorems then give one native component for emitted outputs,
 whereas the separately retained residuals have no native component.
 Fullness and NoTwo remain explicit source inputs, not external axioms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,8 @@ theorem section15OptionOne_native_bond_preconnected (data : MoleculeData)
       (fun _ _ adjacent => by
         simpa only [OvAdjacent, BondAdjacent, M.toy_ovParent_iff_parent wf.linePathWellFormed allC]
           using adjacent) a.1 b.1 (ov a.1 a.2 b.1 b.2)
-  exact Relation.EqvGen.reflTransGen_le_eqvGen _ lifted
+  apply Relation.EqvGen.reflTransGen_le_eqvGen _
+  exact lifted
 
 def section15OptionOneNativeTree (data : MoleculeData) (wf : data.WellFormed)
     (allC : data.IsCMolecule) {A : Finset data.incidence.Atom}

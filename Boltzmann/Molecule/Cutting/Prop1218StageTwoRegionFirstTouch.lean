@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCharge
 
 /-!
 # A whole segment first touched by a region prefix is touched in the region
@@ -13,6 +15,8 @@ of that pair also lies on the segment.
 The statement requires neither an exhausted region nor a canonical current
 state. It does not choose another run, first-contact assignment or partner.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

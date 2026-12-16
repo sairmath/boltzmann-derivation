@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop97ActualNativePrimitivePortWitness
-import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualNativePrimitivePortWitness
+public import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 
 /-!
 # One native E classification on the same actual completed prefix
@@ -18,6 +20,8 @@ native witnesses use the original corrected-rho threshold. On a SOME cell
 all kE owner pairs are already native, so the all-layer completed source
 feeds the existing Choice13 executor without an original deletion debt.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

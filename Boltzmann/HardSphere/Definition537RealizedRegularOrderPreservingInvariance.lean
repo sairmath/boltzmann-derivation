@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537RealizedRegularSubsetPointwiseCovariance
-import Boltzmann.HardSphere.Definition537OrderPreservingSourceInvariance
+module
+
+public import Boltzmann.HardSphere.Definition537RealizedRegularSubsetPointwiseCovariance
+public import Boltzmann.HardSphere.Definition537OrderPreservingSourceInvariance
 
 /-!
 # The realized regular covariance as a Definition-5.7(2c) invariance
@@ -33,6 +35,8 @@ reduction is still carried.  Discharging it remains a separate body of work.
 This is a change of shape, not a removal of a hypothesis.  Nothing becomes
 unconditional.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

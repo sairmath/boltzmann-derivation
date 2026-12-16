@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.HistoryFreeContinuationOccurrences
-import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
+module
+
+public import Boltzmann.Molecule.HistoryFreeContinuationOccurrences
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
 
 /-!
 # Exact continuation occurrences in a larger closed ambient window
@@ -21,6 +23,8 @@ reduction-existence, or new finiteness premise is introduced. This is an
 event-carrier bridge, not a full associated reduction or an identification
 of the original trajectory's future with its free continuation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

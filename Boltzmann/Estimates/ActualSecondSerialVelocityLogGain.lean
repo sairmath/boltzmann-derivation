@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualSecondSerialVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualSecondSerialVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original C-atom second-serial velocity logarithmic gain
@@ -34,6 +36,8 @@ transfer, unrestricted Delta, full Proposition 9.2 or Section 6 claim is
 made. In particular an epsilon-dependent tau needs a separate uniform
 bound before the threshold can be made epsilon-independent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

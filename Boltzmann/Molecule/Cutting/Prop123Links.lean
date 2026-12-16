@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop123Forest
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Forest
 
 /-!
 # The good molecule provided by an initial link in the forest phase
@@ -31,6 +33,8 @@ Definition 9.4 applies through the inherited link; if `σ2` is broken by the
 same cut, the two ports of `p` along `σ1` and `σ2` are two free ends of the
 piece and clause (3a)(iv) or (3e)(ii) applies.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

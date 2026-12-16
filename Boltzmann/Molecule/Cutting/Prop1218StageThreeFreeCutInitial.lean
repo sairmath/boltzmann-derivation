@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # Initial native DOWN data for the actual free-cut SELECT parts
@@ -15,6 +17,8 @@ Both actual cuts retain all original atoms. The initial carrier is the
 selected part A, not univ. Later deletions, shape and execution transport,
 and Four counting are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Reconstruction
-import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Reconstruction
+public import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # The all-O-deletion normal-form boundary in physical equation (5.25)
@@ -21,6 +23,8 @@ from global confluence of complete O-deletion chains, and
 `ExactPenrosePhysicalEquation525ProvedBaseNormalForm.lean` feeds it into the
 theorem below.  The premise is kept in this file only as a named interface.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

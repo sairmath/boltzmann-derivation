@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestCurrentTransport
-import Boltzmann.Estimates.Prop1217ActualFreePairShapes
-import Boltzmann.Molecule.Section14RunPrefix
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestCurrentTransport
+public import Boltzmann.Estimates.Prop1217ActualFreePairShapes
+public import Boltzmann.Molecule.Section14RunPrefix
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
 
 /-!
 # The actual shortened Choice1 tally after its final Three
@@ -27,6 +29,8 @@ its further factorization through that output's nested head is separate.
 It does not supply the analytic elimination law for a last Two or a last
 33A, or assert a whole-tail normalized estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

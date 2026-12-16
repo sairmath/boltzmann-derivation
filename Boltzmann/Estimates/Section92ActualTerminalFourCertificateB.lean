@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualGoodFourTransferB
-import Boltzmann.Estimates.Section92ActualTerminalEventTransferB
+module
+
+public import Boltzmann.Estimates.Section92ActualGoodFourTransferB
+public import Boltzmann.Estimates.Section92ActualTerminalEventTransferB
 
 /-!
 # The terminal certificate of a leaf whose first run component is a `{4}`
@@ -38,6 +40,8 @@ reads the first run component through the certificate
 
 Nonclaims: no estimate, no initial-link gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

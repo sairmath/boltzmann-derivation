@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralPieceEquivalence
-import Boltzmann.Molecule.Definition73SegmentTimeCellGerms
-import Boltzmann.Molecule.Definition73AssembledOverlapIncidence
-import Boltzmann.Molecule.Definition73AssembledGeneralLocalAdmissibility
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralPieceEquivalence
+public import Boltzmann.Molecule.Definition73SegmentTimeCellGerms
+public import Boltzmann.Molecule.Definition73AssembledOverlapIncidence
+public import Boltzmann.Molecule.Definition73AssembledGeneralLocalAdmissibility
 
 /-!
 # The complete actual associated reduction of regular C/O data
@@ -34,6 +36,8 @@ It is not yet its identification with prescribed governing dynamics,
 the physical-indicator measure identity, removal of singular time ties,
 the printed minus input-weight bridge or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

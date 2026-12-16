@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
-import Boltzmann.HardSphere.RootedPenroseCreationTrace
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
+public import Boltzmann.HardSphere.RootedPenroseCreationTrace
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Component classification of realized Penrose creation traces
@@ -22,6 +24,8 @@ full `M_F` with the retained molecule `M`: components containing no external
 root must still be extracted at the molecule-carrier level before one may
 assert Definition 5.7's every-component-contains-a-root condition.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

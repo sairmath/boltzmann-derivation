@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
-import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
+public import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
 
 /-!
 # Actual full selection after deleting one original O atom
@@ -15,6 +17,8 @@ free edges plus BOTH possible empty replacements as the whole target edge
 carrier. Restricting this last sum to bottom ends still needs its old-summand
 bottom-incidence law; no product source or normal-{3} singleton is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

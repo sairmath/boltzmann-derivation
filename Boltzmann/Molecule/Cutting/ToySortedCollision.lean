@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToySortedVelocityCriterion
-import Boltzmann.Molecule.Cutting.ToySortedEventSwap
-import Boltzmann.Molecule.Cutting.ToySortedContact
-import Boltzmann.Molecule.Cutting.ToySortedDiscontinuities
-import Boltzmann.Molecule.Cutting.ToySortedFreeFlight
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedVelocityCriterion
+public import Boltzmann.Molecule.Cutting.ToySortedEventSwap
+public import Boltzmann.Molecule.Cutting.ToySortedContact
+public import Boltzmann.Molecule.Cutting.ToySortedDiscontinuities
+public import Boltzmann.Molecule.Cutting.ToySortedFreeFlight
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Original collisions and local admissibility of the sorted trajectory
@@ -19,6 +21,8 @@ time set has a unique unordered original pair. This simplicity premise is
 explicit and must still be proved for a particular perturbed polygon family.
 No collision, trajectory-existence or reduction conclusion is an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,7 +55,7 @@ theorem toySortedRodTrajectory_exactlyDiscontinuousPairAt {d N : ℕ}
     rw [toySortedRodTrajectory_velocity_discontinuous_iff direction hdirection epsilon X V hV,
       hswap]
     simp only [Equiv.trans_apply, Equiv.swap_apply_ne_self_iff,
-      Equiv.apply_eq_iff_eq_symm_apply, incoming]
+      ← Equiv.eq_symm_apply, incoming]
     exact ⟨fun h => h.2, fun h => ⟨hne, h⟩⟩
   exact ⟨incoming.symm.injective.ne hne, (hiff _).mpr (Or.inl rfl),
     (hiff _).mpr (Or.inr rfl), hiff⟩

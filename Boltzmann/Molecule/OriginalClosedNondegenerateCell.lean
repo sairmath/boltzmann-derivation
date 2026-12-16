@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalTwoContactGapBoundary
-import Boltzmann.Molecule.OriginalNondegenerateFrontier
+module
+
+public import Boltzmann.Molecule.OriginalTwoContactGapBoundary
+public import Boltzmann.Molecule.OriginalNondegenerateFrontier
 
 /-!
 # The printed closed-gap convention under the actual original joint source
@@ -17,6 +19,8 @@ are topological; the indicator identity uses the proved actual source law.
 No finite total mass, test integrability, supplied boundary nullity, profile
 convergence or every-prescribed-fixed-fiber assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,7 +45,7 @@ def cell {M : RawIncidence} {d : ℕ} (F G : M.Atom) (epsilon : ℝ) :
 theorem isClosed_cell {M : RawIncidence} {d : ℕ}
     (F G : M.Atom) (epsilon : ℝ) : IsClosed (cell (d := d) F G epsilon) := by
   unfold cell
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isClosed_le continuous_const (by fun_prop)).inter ?_
   refine isClosed_iInter fun atom =>
     isClosed_iInter fun edge =>

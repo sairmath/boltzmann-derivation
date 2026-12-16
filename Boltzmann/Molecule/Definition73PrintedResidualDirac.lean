@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Exact finite Dirac targets for the printed residual coordinates
@@ -24,6 +26,8 @@ bridges only: no inverse pullback measure, Jacobian, volume substitution,
 contact-state existence, distribution product or global Delta identity is
 defined or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -140,7 +144,7 @@ theorem map_definition73PrintedRadiusResidualMeasurableEquiv_pi_dirac
   have htranslation : Measurable
       (fun residuals : M.Atom → Definition73LocalPhaseTimeOutput d ↦
         fun atom ↦ definition73PrintedRadiusResidualMeasurableEquiv epsilon (residuals atom)) :=
-    measurable_pi_lambda _ fun atom ↦
+    Measurable.of_eval fun atom ↦
       (definition73PrintedRadiusResidualMeasurableEquiv epsilon).measurable.comp
         (measurable_pi_apply atom)
   rw [definition73PrintedResidualDirac_pi epsilon, Measure.map_dirac' htranslation]

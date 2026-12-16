@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514RootPhaseProjection
-import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
+module
+
+public import Boltzmann.HardSphere.Definition514RootPhaseProjection
+public import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
 
 /-!
 # Paper-shaped root and nonroot coordinates for Definition 5.14
@@ -14,6 +16,8 @@ configuration and one root phase per discarded component.  It remains an
 arbitrary-integrand coordinate theorem: no Penrose locality, product
 integrand, (5.58), (5.59), (5.61), or Proposition 5.16 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,6 +88,17 @@ theorem measurePreserving_definition514PaperRootNonrootComponentMeasurableEquiv
       (∀ root : Definition514SingleRoot M Hprev,
         MoleculeNonrootConfiguration d (normalizedSingle M Hprev root).data)) :=
     Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (MoleculeRootConfiguration d
+      (residual M Hprev).data)) := @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (Definition514SingleRoot M Hprev → PhasePoint d)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure (MoleculeNonrootConfiguration d
+      (residual M Hprev).data)) := @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (∀ root : Definition514SingleRoot M Hprev,
+        MoleculeNonrootConfiguration d (normalizedSingle M Hprev root).data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
   exact (measurePreserving_definition514RootPhaseConfigurationMeasurableEquiv
     M Hprev d).prod
       (measurePreserving_definition514NormalizedComponentNonrootConfigurationMeasurableEquiv

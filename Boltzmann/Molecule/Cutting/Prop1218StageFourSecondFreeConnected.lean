@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeBonds
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeBonds
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
 
 /-!
 # Connectivity of the actual second standalone free output
@@ -9,6 +11,8 @@ the actual output. Each current-state ov-adjacency supplies a retained
 piece bond; the proved actual BondBetween correspondence then supplies
 native visibility and ov-adjacency. No native connectivity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

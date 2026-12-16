@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5InitialGainAttachmentBody
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainAttachmentBody
 
 /-!
 # The canonical owned-edge readers after first-layer attachment
@@ -9,6 +11,8 @@ though its molecule now has a different internal initial-link carrier.
 This is the actual canonical joined-pair reader used by the first PAPER
 factor; no invariance of an arbitrary cluster presentation is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -112,7 +116,6 @@ theorem canonicalOwnedEdge_heq (cluster : Definition57ExactCluster M.molecule)
       (definition57ExactClusterSourceDeletedEdgeTargetEquiv M deleted cluster segment).1 := by
     rw [definition57ExactClusterSourceDeletedEdgeTargetEquiv_map,
       definition57ExactClusterSourceDeletedEdgeTargetEquiv_map, attachedDeleted_edgeMap]
-    rfl
   have inverseSame := targetEdgeInverse_heq M forest included noLinks deleted cluster
     (definition57ExactClusterSourceDeletedEdgeTargetEquiv (attached M forest included noLinks)
       (attachedDeleted M forest included noLinks deleted) cluster segment)

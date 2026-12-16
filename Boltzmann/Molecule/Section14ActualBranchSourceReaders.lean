@@ -1,9 +1,13 @@
-import Boltzmann.Molecule.Section14ActualBranchSource
-import Boltzmann.Molecule.Section14OriginalBranchSurfaceFlux
-import Boltzmann.Molecule.Section14OriginalBranchSurfaceInput
-import Boltzmann.Molecule.Section14DescendantSurfaceComplete
+module
+
+public import Boltzmann.Molecule.Section14ActualBranchSource
+public import Boltzmann.Molecule.Section14OriginalBranchSurfaceFlux
+public import Boltzmann.Molecule.Section14OriginalBranchSurfaceInput
+public import Boltzmann.Molecule.Section14DescendantSurfaceComplete
 
 /-! # Proposition 14.4: common actual branch readers for the source factorization -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

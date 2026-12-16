@@ -1,5 +1,7 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Normed.Operator.Extend
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Normed.Operator.Extend
 
 /-!
 # A contraction derived from a uniform linear energy inequality
@@ -19,6 +21,8 @@ its real vector-space structure. Both Euclidean dimensions may be zero.
 The actual P9.9 exploration must separately prove the uniform inequality;
 this lemma does not replace its original-carrier nonduplication argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

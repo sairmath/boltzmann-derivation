@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition529AllowedPrimeComponentOwnership
+module
+
+public import Boltzmann.HardSphere.Definition529AllowedPrimeComponentOwnership
 
 /-!
 # The original allowed-prime multiplier as a product over actual owners
@@ -14,6 +16,8 @@ irrelevant. No subset is replaced by a cardinality-only carrier, no owner
 fiber is identified with `AL'` of a new local forest, and no truncated-order
 factor or complete Penrose equation is asserted to split here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

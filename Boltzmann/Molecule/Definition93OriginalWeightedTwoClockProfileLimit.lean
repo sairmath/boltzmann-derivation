@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93SeparatedVelocityWeight
-import Boltzmann.Molecule.Definition93OriginalTwoClockProfileLimit
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Definition93SeparatedVelocityWeight
+public import Boltzmann.Molecule.Definition93OriginalTwoClockProfileLimit
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Literal velocity weights in the original two-clock profile limit
@@ -19,6 +21,8 @@ phases, native profiles and the common positive scale remain unchanged.
 This is a local weighted residual-profile limit, not the missing original
 opposed C/C source identity or an exchange of the remaining integrations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

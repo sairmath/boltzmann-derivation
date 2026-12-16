@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
 
 /-!
 # Original source layers of the actual candidate event indices
@@ -8,6 +10,8 @@ an actual core event index therefore gives its source layer as `group / 2 + 1`.
 The separate original isolated atom is in layer one. Both empty upper atom
 carriers are eliminated by their actual empty types, not by counting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

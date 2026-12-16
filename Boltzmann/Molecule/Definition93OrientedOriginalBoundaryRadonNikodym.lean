@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # Native Radon--Nikodym representative of the original weighted boundary marginal
@@ -19,6 +21,8 @@ unchanged. This identifies an AE representative of the actual original
 weighted marginal, not every original mixed-fixed fiber or physical Delta.
 The original epsilon normalization is not applied in this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -131,7 +135,7 @@ theorem measurable_and_rnDeriv_weighted_joint_fixed_eq_actual_nested_density
   let bottom := fun (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge Free) => originalFixed firstFixed
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact measurable_pi_apply firstFixed
   let conditionalFree := freeKernel.comap bottom hBottom

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
 
 /-!
 # Equation-(5.79) `H0` factor-through obstruction boundary
@@ -34,6 +36,8 @@ aggregate identity, or prove an individual cumulant, the full signed equation
 (5.79), estimate (5.71), Proposition 5.18, the zero-time bound, or Theorem 1.
 It introduces no cumulant representation and imports no Main module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -95,9 +99,9 @@ theorem equation579AmbientSeriesSum_eq_tensorFactor_mul_residual
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     ring
-  · simp only [hH0, if_false, mul_zero]
+  · simp only [hH0, ite_false, mul_zero]
 
 /-- Supplied witnesses with equal `H0` restrictions and equal nonzero
 residuals but unequal tensor factors rule out factor-through for this fixed

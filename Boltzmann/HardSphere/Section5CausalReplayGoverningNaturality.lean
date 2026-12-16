@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CausalReplayGoverning
-import Boltzmann.HardSphere.Section5ConstructedReplayViewNaturality
-import Boltzmann.HardSphere.AdmissibleHistoryReindex
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayGoverning
+public import Boltzmann.HardSphere.Section5ConstructedReplayViewNaturality
+public import Boltzmann.HardSphere.AdmissibleHistoryReindex
 
 /-!
 # Total finite-replay governing covariance on actual admissible histories
@@ -19,6 +21,8 @@ are covered by the two-sided existential transport. No independently selected
 flows are identified. This remains finite-replay covariance, not closure of
 the Footnote-6 geometric relative-prefix interpretation of Definition 3.17.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

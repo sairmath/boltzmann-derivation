@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeOriginalPowers
-import Boltzmann.Molecule.Cutting.Prop133ConnectionOriginalPowers
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeOriginalPowers
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionOriginalPowers
 
 /-!
 # Original Proposition 13.3 Part 1 on the actual native molecule
@@ -9,6 +11,8 @@ atoms. The connection-containing half uses the original 2CONNUP; the
 connection-free half uses the actual free-upper UP and component DOWN.
 Both construct (12.26) with the same D and the same printed powers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

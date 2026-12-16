@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # Exact implemented-line transport under compatible piece isomorphisms
@@ -18,6 +20,8 @@ Inputs are actual piece MoleculeDataIso maps and the displayed forward
 interface compatibility. No extra label kernel, forest, or full candidate
 isomorphism is assumed. No arbitrary source-class descent is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

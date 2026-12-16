@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CoherenceDerivation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CoherenceDerivation
 
 /-!
 # Audit: the chart-free ambient coherence forces label preservation
@@ -18,6 +20,8 @@ This file records the forcing as a theorem; the correction — restating
 ambient coherence with an explicit ambient particle permutation
 conjugating the shared configuration — is staged work.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

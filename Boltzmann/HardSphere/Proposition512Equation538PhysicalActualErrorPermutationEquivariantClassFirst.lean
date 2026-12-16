@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation533DensityTransportNaturality
-import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533DensityTransportNaturality
+public import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst
 
 /-!
 # Permutation-equivariant physical actual-error class-first construction
@@ -17,6 +19,8 @@ Definition-4.8 provenance theorem also constructs positive/signed
 compatibility from the stored flow-integral realizations.  Identity-canonical
 full-tail `L1` and retained-operator normalization conjugacy remain explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

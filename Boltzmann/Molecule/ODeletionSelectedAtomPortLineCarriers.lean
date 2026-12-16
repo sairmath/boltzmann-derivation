@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
+module
+
+public import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
 
 /-!
 # Actual selected atom, port and line carriers under one O-deletion
@@ -23,6 +25,8 @@ their domains. All forward and inverse readers remain literal surgery maps.
 No full restricted molecule-data isomorphism, local inside-site deletion,
 initial-link square or prescribed-flow identity is supplied or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

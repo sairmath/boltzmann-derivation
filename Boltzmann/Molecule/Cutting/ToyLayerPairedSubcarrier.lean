@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
 
 /-!
 # Actual paired entries for an auxiliary upper-bearing line subset
@@ -12,6 +14,8 @@ This auxiliary construction does not change `toyConnectionCount`, the
 selected layers, or the original `rho''` of Definition 11.23. It is not an
 unconditional proof of the exact final bound in Proposition 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

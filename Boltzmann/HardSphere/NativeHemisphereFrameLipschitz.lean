@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativeHemisphereFrameSmooth
+module
+
+public import Boltzmann.HardSphere.NativeHemisphereFrameSmooth
 
 /-!
 # A two-point estimate for the actual hemisphere frame
@@ -18,6 +20,8 @@ proof uses normalization and the actual reflection formula, not a
 derivative bound integrated along a path. No path-avoidance assumption,
 global injectivity, source identity or change of variables is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

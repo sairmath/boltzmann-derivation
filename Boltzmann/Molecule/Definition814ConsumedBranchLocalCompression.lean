@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814MaskedOverlapLocalDisintegration
+module
+
+public import Boltzmann.Molecule.Definition814MaskedOverlapLocalDisintegration
 
 /-!
 # Literal complementary branch coordinates after selected-clock deferral
@@ -14,6 +16,8 @@ product, mapped to reference clock zero. Its Dirac comparison uses only the
 already proved normalization of those vector-copy factors. Empty masks and
 empty complements use the same definitions in every natural dimension.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

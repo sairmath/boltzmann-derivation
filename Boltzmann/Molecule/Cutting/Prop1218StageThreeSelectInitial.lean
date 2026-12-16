@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectMerge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectMerge
 
 /-!
 # The initial SELECT family of restricted ov-components
@@ -9,6 +11,8 @@ by following the defining equivalence closure. The resulting finite
 family is disjoint, covers the carrier exactly, and has exactly the
 carrier's restricted ov-component count, including for the empty carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

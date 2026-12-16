@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerConnections
-import Boltzmann.Molecule.Cutting.ToyComponents
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerConnections
+public import Boltzmann.Molecule.Cutting.ToyComponents
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Section 11.6: attaching middle trees to the top forest
@@ -10,6 +12,8 @@ induced bond multigraph. Internal edges use their original forest accounting;
 each joining bond uses a distinct middle-component root. The construction
 therefore preserves all atom and bond identities, including multiplicities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,13 +127,13 @@ theorem toy_forest_union_of_unique_middle_attachment
     edgeVertex_ne_componentRoot := by
       intro edge component heq
       by_cases ht : hasTop component
-      · simp only [componentRoot, dif_pos ht] at heq
+      · simp only [componentRoot, dite_eq_left ht] at heq
         dsimp only [edgeVertex] at heq
         split_ifs at heq
         · exact certA.edgeVertex_ne_componentRoot _ _ (inA_inj heq)
         · exact inA_ne_inB _ _ heq.symm
         · exact inA_ne_inB _ _ heq.symm
-      · simp only [componentRoot, dif_neg ht] at heq
+      · simp only [componentRoot, dite_eq_right ht] at heq
         dsimp only [edgeVertex] at heq
         split_ifs at heq with ha hb
         · exact inA_ne_inB _ _ heq

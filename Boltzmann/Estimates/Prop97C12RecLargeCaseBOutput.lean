@@ -1,15 +1,17 @@
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBPlanOutput
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceTwo
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceOneThree
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBJUp
-import Boltzmann.Estimates.Prop97C12RecLargeBandComplement
-import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerHistoryGoodReadback
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerOptionalComplementBadBound
-import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
-import Boltzmann.Estimates.Prop97C12GlobalComplementaryOfCaseB
-import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBPlanOutput
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceTwo
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBJOneChoiceOneThree
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBJUp
+public import Boltzmann.Estimates.Prop97C12RecLargeBandComplement
+public import Boltzmann.Estimates.Prop97C12RecLargeSameSelectedOwnerWord
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerHistoryGoodReadback
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerOptionalComplementBadBound
+public import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
+public import Boltzmann.Estimates.Prop97C12GlobalComplementaryOfCaseB
+public import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedChoice13
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 /-!
 # Case B of Proposition 12.11 (cc, Reduction 1)
@@ -40,6 +42,8 @@ every threshold.
 
 Nonclaims: no other branch of Reduction 1 is touched here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,8 +103,8 @@ private theorem caseB_rank_credit
     apply Finset.sum_le_sum
     intro cluster _
     by_cases live : 0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed one cluster
-    · simpa only [if_pos live, mul_one] using caps cluster
-    · rw [if_neg live, mul_zero]
+    · simpa only [ite_eq_left live, mul_one] using caps cluster
+    · rw [ite_eq_right live, mul_zero]
       have nonnegative := M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed one cluster
       omega
   exact_mod_cast bound
@@ -133,9 +137,9 @@ private theorem caseB_upper_rank
       intro layer
       simp only [caseB_layer_equiv, Equiv.coe_fn_mk, AtomLayer.val_cast]
       by_cases above : one.val < layer.val
-      · simp only [if_pos above]
+      · simp only [ite_eq_left above]
         exact (q1213_actual_prefix_layer_recollisions_eq M N trace layer (forests layer)).symm
-      · simp only [if_neg above]
+      · simp only [ite_eq_right above]
     _ = _ := by simp only [Finset.sum_filter]
 
 /-- The original upper ranks are at most `L C6⁻¹ R_{ℓ1}`. -/

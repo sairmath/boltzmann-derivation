@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5SourcePieceOperatorMarginal
-import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
-import Boltzmann.Molecule.Equation593InitialInputShear
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceOperatorMarginal
+public import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
+public import Boltzmann.Molecule.Equation593InitialInputShear
 
 /-!
 # The original Q input in the actual source-piece operator marginal
@@ -15,6 +17,8 @@ carrier, epsilon prefactor and root configuration. This works for every
 structural sequence, including the permitted exceptional terminal piece;
 no regular-terminal condition or target realization record is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

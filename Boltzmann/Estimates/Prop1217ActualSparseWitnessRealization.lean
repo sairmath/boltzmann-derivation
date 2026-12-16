@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessMaximum
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessMaximum
 
 /-!
 # Realize a selected finite family of actual good steps in bounded slots
@@ -9,6 +11,8 @@ corresponding slot, and leave the remaining slots empty. The resulting
 code is admissible on the SAME physical state and counts at least the
 selected steps. No sparse-code existence premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,7 +43,7 @@ theorem q1217_actual_sparse_witness_realization {M : RawIncidence} {d : ℕ}
       some ((atIndex ⟨slot.val, inside⟩).val, witness (atIndex ⟨slot.val, inside⟩)) else none
   have occupied (slot : Fin k) (inside : slot.val < selected.card) :
       code slot = some ((atIndex ⟨slot.val, inside⟩).val, witness (atIndex ⟨slot.val, inside⟩)) := by
-    simp only [code, dif_pos inside]
+    simp only [code, dite_eq_left inside]
   have admissible : q1217SparseWitnessAdmissible D T code state := by
     constructor
     · intro i j step first second firstSlot secondSlot
@@ -50,9 +54,9 @@ theorem q1217_actual_sparse_witness_realization {M : RawIncidence} {d : ℕ}
           have same : atIndex ⟨i.val, firstInside⟩ = atIndex ⟨j.val, secondInside⟩ :=
             Subtype.ext (firstStep.trans secondStep.symm)
           exact Fin.ext (congrArg (fun index : Fin selected.card => index.val) (enumeration.symm.injective same))
-        · simp only [code, dif_neg secondInside] at secondSlot
+        · simp only [code, dite_eq_right secondInside] at secondSlot
           cases secondSlot
-      · simp only [code, dif_neg firstInside] at firstSlot
+      · simp only [code, dite_eq_right firstInside] at firstSlot
         cases firstSlot
     · intro slot step actual selectedSlot
       by_cases inside : slot.val < selected.card
@@ -62,7 +66,7 @@ theorem q1217_actual_sparse_witness_realization {M : RawIncidence} {d : ℕ}
         dsimp only [Prod.fst, Prod.snd] at stepEqual witnessEqual
         rw [← stepEqual, ← witnessEqual]
         exact witnessValid (atIndex ⟨slot.val, inside⟩)
-      · simp only [code, dif_neg inside] at selectedSlot
+      · simp only [code, dite_eq_right inside] at selectedSlot
         cases selectedSlot
   let slots := Finset.univ.filter (fun slot : Fin k => code slot ≠ none)
   let embedding : selected → slots := fun step =>

@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Section14TErrorZeroClassRate
-import Boltzmann.Estimates.Section14AllEdgeVelocityLocalization
-import Boltzmann.Estimates.Section14RegularizedDensityIdentity
-import Boltzmann.Kinetic.BolNormTsum
-import Boltzmann.Molecule.Section14RootBoundaryInput
-import Boltzmann.Molecule.Section14PhysicalPrefactor
-import Boltzmann.Molecule.Section14SubleadingInputExpansion
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+module
+
+public import Boltzmann.Estimates.Section14TErrorZeroClassRate
+public import Boltzmann.Estimates.Section14AllEdgeVelocityLocalization
+public import Boltzmann.Estimates.Section14RegularizedDensityIdentity
+public import Boltzmann.Kinetic.BolNormTsum
+public import Boltzmann.Molecule.Section14RootBoundaryInput
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
+public import Boltzmann.Molecule.Section14SubleadingInputExpansion
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
 
 /-!
 # The outer reduction of the single-root class mass to localized pieces (node B5)
@@ -41,6 +43,8 @@ pieces:
 Nothing about the localized pieces' densities is estimated here: their
 all-phase weighted bound is the per-piece (14.28) estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

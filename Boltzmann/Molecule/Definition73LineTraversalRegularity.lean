@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Left continuity and actual free-flight pieces of a traversed line
@@ -24,6 +26,8 @@ position-continuity results and is not silently discarded there. We do not
 claim any velocity jump, collision realization, whole-trajectory
 admissibility, maximal piece, topological reduction or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,14 +55,14 @@ private theorem velocity_left_splice (phase : PhasePoint d) (cutoff : ℝ)
       (fun _ : ℝ ↦ phase.2) (Iic query) query).congr
     · intro realTime htime
       change realTime ≤ query at htime
-      simp only [if_pos (htime.trans hquery), Kinetic.freeTransport]
-    · simp only [if_pos hquery, Kinetic.freeTransport]
+      simp only [ite_eq_left (htime.trans hquery), Kinetic.freeTransport]
+    · simp only [ite_eq_left hquery, Kinetic.freeTransport]
   · apply (hafter query).congr_of_eventuallyEq
     · filter_upwards [Filter.Eventually.filter_mono nhdsWithin_le_nhds
         (Ioi_mem_nhds (lt_of_not_ge hquery))] with realTime htime
       change cutoff < realTime at htime
-      simp only [if_neg (not_le_of_gt htime)]
-    · simp only [if_neg hquery]
+      simp only [ite_eq_right (not_le_of_gt htime)]
+    · simp only [ite_eq_right hquery]
 
 private theorem velocity_left_real {incoming top : M.Edge} {start : M.Atom}
     (walk : M.LineTraversal incoming start top)
@@ -96,10 +100,10 @@ private theorem freeTransport_on_interval {incoming top : M.Edge} {start : M.Ato
       rcases hside with hbefore | hafter
       · refine ⟨phases incoming, ?_⟩
         intro query hquery
-        simp only [definition73PhasePath, if_pos (hquery.2.le.trans hbefore)]
+        simp only [definition73PhasePath, ite_eq_left (hquery.2.le.trans hbefore)]
       · refine ⟨phases top, ?_⟩
         intro query hquery
-        simp only [definition73PhasePath, if_neg (not_le_of_gt (hafter.trans_lt hquery.1))]
+        simp only [definition73PhasePath, ite_eq_right (not_le_of_gt (hafter.trans_lt hquery.1))]
   | @step incoming bond top child parent serial parentVia rest ih =>
       have hnot := havoid child (by simp)
       have hside : upper ≤ times child ∨ times child ≤ lower := by
@@ -109,14 +113,14 @@ private theorem freeTransport_on_interval {incoming top : M.Edge} {start : M.Ato
       rcases hside with hbefore | hafter
       · refine ⟨phases incoming, ?_⟩
         intro query hquery
-        simp only [definition73PhasePath, if_pos (hquery.2.le.trans hbefore)]
+        simp only [definition73PhasePath, ite_eq_left (hquery.2.le.trans hbefore)]
       · have hrest : ∀ atom ∈ rest.atoms, times atom ∉ Ioo lower upper := by
           intro atom hatom
           exact havoid atom (by simp only [atoms, List.mem_cons]; exact Or.inr hatom)
         obtain ⟨phase, hphase⟩ := ih lower upper hrest
         refine ⟨phase, ?_⟩
         intro query hquery
-        simp only [definition73PhasePath, if_neg (not_le_of_gt (hafter.trans_lt hquery.1))]
+        simp only [definition73PhasePath, ite_eq_right (not_le_of_gt (hafter.trans_lt hquery.1))]
         exact hphase hquery
 
 /-- Literal nonnegative-time restriction has incoming left-continuous

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedOBoxTrace
-import Boltzmann.Estimates.ActualSelectedCBoxTrace
+module
+
+public import Boltzmann.Estimates.ActualSelectedOBoxTrace
+public import Boltzmann.Estimates.ActualSelectedCBoxTrace
 
 /-!
 # Actual selected O/C steps retain a finite family of surviving clocks
@@ -17,6 +19,8 @@ or matching premise is added. Empty and repeated families and real exponents
 are allowed. These are two constructor bounds, not a word product,
 classification, goodCount or sharp estimate. UNCOMPILED scratch draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

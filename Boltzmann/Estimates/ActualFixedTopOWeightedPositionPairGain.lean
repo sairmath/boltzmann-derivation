@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFixedTopOPositionEventGain
-import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOPositionEventGain
+public import Boltzmann.Estimates.ActualOneFixedTopLayerBound
 
 /-!
 # Literal original O-legal position-pair weights on the actual fixed-top source
@@ -26,6 +28,8 @@ mass/ambient trace is added. This is a legal O weighted-pair regular-source
 result, not the excluded serial case, an own-norm/profile law, physical
 operation identity or the full Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

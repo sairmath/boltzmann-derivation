@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.SpatialWeightedGain
-import Boltzmann.Estimates.IntervalWeightedMass
-import Boltzmann.Estimates.IntervalDuhamelAE
+module
+
+public import Boltzmann.Estimates.SpatialWeightedGain
+public import Boltzmann.Estimates.IntervalWeightedMass
+public import Boltzmann.Estimates.IntervalDuhamelAE
 
 /-!
 # Actual spatially weighted Volterra estimate
@@ -16,6 +18,8 @@ Source context: locked arXiv:2408.07818v3, complete pages 5--7 and 188--189,
 including the actual collision normalization and Duhamel formula (A.6).
 This is an implementation localization dependency, not the full (A.5).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 
@@ -40,7 +44,7 @@ def intervalCollisionGain (T : ℝ) (f : TimeDependentDensity d)
 private theorem intervalCollisionGain_of_mem (s : ℝ)
     (hs : s ∈ paperSolutionTimeInterval T) (z : Boltzmann.PhasePoint d) :
     intervalCollisionGain T f s z = collisionGain (f s) z.1 z.2 := by
-  simp only [intervalCollisionGain, if_pos hs]
+  simp only [intervalCollisionGain, ite_eq_left hs]
 
 /-- The actual gain extension is jointly measurable. -/
 theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisionGain
@@ -63,11 +67,11 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisi
       exact intervalCollisionGain_of_mem p.1.1 p.2 p.1.2
     rw [identification]
     exact h
-  · have hz : domainᶜ.restrict (fun p ↦ intervalCollisionGain T f p.1 p.2) =
+  · have hz : domainᶜ.domRestrict (fun p ↦ intervalCollisionGain T f p.1 p.2) =
         fun _ ↦ 0 := by
       funext p
       change (if p.1.1 ∈ paperSolutionTimeInterval T then _ else _) = 0
-      exact if_neg p.2
+      exact ite_eq_right p.2
     rw [hz]
     exact measurable_const
 

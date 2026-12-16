@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeTwo
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLiveSees
-import Boltzmann.Molecule.Cutting.Prop122Four
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeTwo
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLiveSees
+public import Boltzmann.Molecule.Cutting.Prop122Four
 
 /-!
 # Original pair shapes from actual later standalone pieces
@@ -11,6 +13,8 @@ For ThirtyThreeA, the native intermediate singleton erase is precisely
 one more original decoded deletion; the already proved Two transport
 applies to that same state, without a new MONO or execution premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

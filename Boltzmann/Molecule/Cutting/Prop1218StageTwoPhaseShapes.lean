@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstShapes
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstShapes
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # Shapes during the fixed-focus lower phase
@@ -11,6 +13,8 @@ These local conditions give the singleton shapes. Parent closure and the
 lowest-focus rule give the facing-side condition for either direction of
 a pair. No old ambient DOWN invariant or detached molecule is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

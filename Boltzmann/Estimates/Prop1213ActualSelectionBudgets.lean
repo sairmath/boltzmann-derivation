@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualPrefixCrossing
-import Boltzmann.Estimates.Prop1213ActualPrefixRank
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPrefixCrossing
+public import Boltzmann.Estimates.Prop1213ActualPrefixRank
 
 /-!
 # Original Definition 7.1 budgets on the actual O-deletion target
@@ -9,6 +11,8 @@ and rho equalities. Combined with the literal root count, both original
 Reduction 1 layer-selection inequalities transport to the SAME target.
 This supplies no selector, target Clause (1b), or final thin-component bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

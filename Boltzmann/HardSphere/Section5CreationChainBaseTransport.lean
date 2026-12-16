@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
-import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+module
+
+public import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
+public import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 
 /-!
 # Retain the actual creation chain under its proved original-base isomorphism
@@ -8,6 +10,8 @@ Only the concrete target naming of the first deletion is changed. The same
 surgery site, all physical labels and the complete edge ancestry are kept.
 The zero-step chain uses the renamed base itself, with its exact isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

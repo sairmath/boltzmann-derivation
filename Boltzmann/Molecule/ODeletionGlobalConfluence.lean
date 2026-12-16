@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionOverlappingPeakConfluence
+module
+
+public import Boltzmann.Molecule.ODeletionOverlappingPeakConfluence
 
 /-!
 # Global confluence of complete O-deletion
@@ -13,6 +15,8 @@ This theorem compares complete deletion chains that are already supplied. It
 does not construct such a chain for an arbitrary source, and therefore does
 not assert normalization existence.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

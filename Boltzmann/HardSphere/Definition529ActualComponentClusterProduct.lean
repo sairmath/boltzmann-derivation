@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentClusterEvent
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterEvent
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # Actual component-cluster partition and cluster-factor product
@@ -20,6 +22,8 @@ This addresses only the cluster factor of (5.10). Joined pair interactions,
 the certified order factor, independent local prescribed flows and the
 operator factorization (5.14)/(5.59) are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

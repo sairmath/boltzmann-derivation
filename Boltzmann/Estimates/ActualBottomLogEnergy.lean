@@ -1,6 +1,8 @@
-import Boltzmann.Basic.PhaseSpace
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # A fixed logarithmic cutoff for the original bottom energy
@@ -18,6 +20,8 @@ This is a scalar producer for a genuinely bottom-localized original input.
 It does not construct localization, estimate a tail, or infer the full
 regular-F clauses from the weaker hypotheses of a cutting consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

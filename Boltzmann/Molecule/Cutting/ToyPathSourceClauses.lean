@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
-import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
-import Boltzmann.Molecule.Cutting.ToyLayerFSource
-import Boltzmann.Molecule.LayerOccurrenceInterfaces
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
+public import Boltzmann.Molecule.Cutting.ToyLayerFSource
+public import Boltzmann.Molecule.LayerOccurrenceInterfaces
 
 /-!
 # Direct original source clauses of the native two-piece path candidate
@@ -20,6 +22,8 @@ root labels are already given by `candidate_rootLabelSet` and
 `candidate_top_crossing_iff_label`. No alternative carrier or general
 Proposition 10.4 claim is introduced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

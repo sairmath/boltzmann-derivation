@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.CollisionSpatialIncrement
-import Boltzmann.Estimates.ParameterizedEssSup
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+module
+
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
+public import Boltzmann.Estimates.ParameterizedEssSup
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
 
 /-!
 # Time measurability of the actual weighted spatial translation difference
@@ -19,6 +21,8 @@ The exact closed-time subtype is retained, including empty/singleton
 carriers. Measurability of toReal does not by itself assert finiteness
 or justify a lossless conversion; that remains a separate bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

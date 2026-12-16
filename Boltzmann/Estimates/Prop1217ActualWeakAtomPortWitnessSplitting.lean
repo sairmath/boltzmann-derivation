@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
-import Boltzmann.Estimates.Prop1217FiniteMeasurableWitness
-import Boltzmann.Molecule.Cutting.Degree
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+public import Boltzmann.Estimates.Prop1217FiniteMeasurableWitness
+public import Boltzmann.Molecule.Cutting.Degree
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Fixed incident velocity witnesses for the actual weak-atom cells
@@ -14,6 +16,8 @@ or none when every pair is invalid. The joint classifier fixes all these
 pairs before any point of its cell is read. It changes no physical datum,
 history, tally or molecule. Empty and inconsistent cells remain cells.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,7 @@ private theorem part_choice_eq {M : RawIncidence} {d : ℕ}
     q1217FiniteWitnessChoice (weakAtomPortWitnessValid D atom) state =
       q1217ActualWeakAtomPortWitnessChoice D code atom := by
   change Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M) (witnessProfile D state) = code at part
-  have profile := (Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).apply_eq_iff_eq_symm_apply.mp part
+  have profile := (Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).eq_symm_apply.symm.mp part
   have coordinate := congrFun profile atom
   change (Fintype.equivFin (Option (q1217ActualWeakAtomPortWitness M atom))).symm
       (q1217FiniteWitnessCode (weakAtomPortWitnessValid D atom) state) = _
@@ -132,9 +136,9 @@ private theorem splitting_measurable {M : RawIncidence} {d : ℕ} (D : M.Splitti
         q1217FiniteWitnessCode (weakAtomPortWitnessValid D atom) state =
           ((Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).symm code) atom} := by
     ext state
-    simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_preimage, Set.mem_singleton_iff, Set.mem_iInter, Set.mem_ofPred_eq]
     change Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M) (witnessProfile D state) = code ↔ _
-    rw [(Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).apply_eq_iff_eq_symm_apply]
+    rw [(Fintype.equivFin (q1217ActualWeakAtomPortWitnessProfile M)).eq_symm_apply.symm]
     exact funext_iff
   rw [description]
   apply MeasurableSet.iInter
@@ -176,7 +180,7 @@ private theorem splitting_numCases_le (M : RawIncidence)
   rw [Fintype.card_pi]
   calc
     _ ≤ ∏ _atom : M.Atom, (7 : ℕ) := by
-      apply Finset.prod_le_prod'
+      apply Finset.prod_le_prod
       intro atom _member
       rw [Fintype.card_fin, Fintype.card_option]
       exact Nat.add_le_add_right (q1217_actual_weak_atom_port_witness_card M path acyclic top bottom atom) 1

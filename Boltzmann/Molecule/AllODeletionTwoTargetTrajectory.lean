@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionLocalCutTargetHistory
-import Boltzmann.Molecule.Definition73AssembledFreeTail
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
+module
+
+public import Boltzmann.Molecule.AllODeletionLocalCutTargetHistory
+public import Boltzmann.Molecule.Definition73AssembledFreeTail
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
 
 /-!
 # Global physical conjugacy of both actual C-target assemblies
@@ -12,6 +14,8 @@ composition through all original layer lines, including empty lines.
 No target reduction, endpoint continuity, phase alignment or new dynamics
 hypothesis is supplied. No original roots or initial links are changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -159,7 +163,7 @@ theorem AllODeletion.layerCut_twoTargets_trajectoryConjugate
   · exact closed query bounded particle
   · have nativeTail := congrFun (congrFun nativeFree query) particle
     have localTail := congrFun (congrFun localFree query) (particles particle)
-    simp only [historyFreeContinuation, dif_neg bounded, restrictTrajectory] at nativeTail localTail
+    simp only [historyFreeContinuation, dite_eq_right bounded, restrictTrajectory] at nativeTail localTail
     exact nativeTail.trans
       ((congrArg (Kinetic.freeTransport ((query : ℝ) - (tau.1 : ℝ)))
         (closed tau.1 le_rfl particle)).trans localTail.symm)

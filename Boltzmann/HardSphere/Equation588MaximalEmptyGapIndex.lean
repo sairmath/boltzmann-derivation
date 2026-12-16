@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588GlobalEmptyRunPartition
+module
+
+public import Boltzmann.HardSphere.Equation588GlobalEmptyRunPartition
 
 /-!
 # Exact maximal-gap index API for equation (5.88)
@@ -15,6 +17,8 @@ one gap.  The pure all-empty branch remains the separate singleton-end branch
 from `Equation588EmptyRunCompressionBoundary`; nothing here is an edge form,
 a bond, or a `RawIncidence`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

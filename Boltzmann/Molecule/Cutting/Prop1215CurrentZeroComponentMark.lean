@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
 
 /-!
 # A current zero-attachment component supplies its own DOWN mark
@@ -14,6 +16,8 @@ fixed-end facts force a degree-three atom instead.
 This supplies the mark consumed by component-local DOWN. It does not execute
 the remaining component cleanup or assert the final lower-component alternative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

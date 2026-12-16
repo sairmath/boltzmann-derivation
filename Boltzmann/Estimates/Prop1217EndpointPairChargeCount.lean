@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualReachedPairGeometry
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Estimates.Prop1217ActualReachedPairGeometry
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # At most two injective endpoint charges use one unordered pair
@@ -9,6 +11,8 @@ Its injectively assigned first endpoint belongs to that pair. A fiber
 therefore injects into the pair's two-element support, independently of
 orientation or multiplicity elsewhere in the original family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

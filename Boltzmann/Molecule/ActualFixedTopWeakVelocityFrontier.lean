@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOneFixedTopSource
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSource
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
 
 /-!
 # The original weak-velocity frontier is null at every retained fixed top
@@ -20,6 +22,8 @@ endpoint assumes finite source mass, a boundary law, ambient-AE transfer,
 profile convergence, or a physical fixed-fiber prescription. Only a C atom
 is treated, and the native zero-dimensional perpendicular case is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -185,7 +189,7 @@ theorem retainedFixedTopKernel_frontier_event_eq_zero
   have hT : Measurable T := measurable_const.indicator measurableBad
   have measurableBoundary : MeasurableSet (velocityBoundary (d := d) r) := by
     unfold velocityBoundary
-    simp only [Set.setOf_or]
+    simp only [Set.ofPred_or]
     repeat' apply MeasurableSet.union
     all_goals exact measurableSet_eq_fun (by fun_prop) measurable_const
   have hJ : Measurable J := measurable_const.indicator measurableBoundary

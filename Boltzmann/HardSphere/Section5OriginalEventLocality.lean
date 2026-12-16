@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
 
 /-!
 # Locality of the actual original BODY and interaction events
@@ -7,6 +9,8 @@ Changing particles outside the relevant components leaves their actual
 subset trajectories, full maximal pieces and composed-path truncation test
 unchanged. This is pointwise, including the neutral off-support extension.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

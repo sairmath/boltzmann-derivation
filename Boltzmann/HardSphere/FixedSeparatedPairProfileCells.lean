@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedSeparatedPairProfiles
-import Mathlib.Order.Interval.Set.OrdConnected
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparatedPairProfiles
+public import Mathlib.Order.Interval.Set.OrdConnected
 
 /-!
 # Exact fixed-profile time cells of an actual E trajectory
@@ -25,6 +27,8 @@ finite history, BFK bound, new realization or per-profile collision bound
 is assumed. In particular, this does not prove a subcollection billiard
 collision theorem or infer it from the ordinary BFK input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

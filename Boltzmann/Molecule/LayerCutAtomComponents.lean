@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Actual atom-bond components of the temporal cut
@@ -15,6 +17,8 @@ These are the atom-induced components in Definition 3.19, not the reflexive
 line-based components that also represent isolated empty particle lines.
 No target connectivity, representative, root, or forest premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

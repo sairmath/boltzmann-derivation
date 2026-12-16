@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllLineAtomPrefixClockAndDomain
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixClockAndDomain
 
 /-!
 # The actual strict-past atom tuple before a first repeated event time
@@ -17,6 +19,8 @@ is supplied. These finite structural results do not prove that ties have
 zero singular-measure mass, regularity of any contact, descendant closure,
 a prefix reduction or prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

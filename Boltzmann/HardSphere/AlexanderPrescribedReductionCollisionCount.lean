@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
-import Mathlib.Data.Set.Card
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+public import Mathlib.Data.Set.Card
 
 /-!
 # Collision counts for a genuinely realized prescribed reduction
@@ -23,6 +25,8 @@ layer, and trajectory hypotheses of `PrescribedTopologicalReduction` remain
 in the certificate. This is not a construction of such a reduction for an
 arbitrary prescribed governing history and does not use a reduction oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

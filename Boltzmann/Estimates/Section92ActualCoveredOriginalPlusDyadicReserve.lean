@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92OriginalPlusDeltaPayment
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Section92OriginalPlusDeltaPayment
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Dyadic original-end Gaussian reserve on the actual capped PLUS source
@@ -20,6 +22,8 @@ cap, the payment of each shell remainder and the (9.75) fold are separate
 obligations. No Covered before-structure, word rate or full integral rate
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,7 +55,7 @@ private def velocityCapAllEdge {source : InitialGainMolecule} {d : ℕ} (Cv epsi
 private theorem measurableSet_velocityCapAllEdge {source : InitialGainMolecule} {d : ℕ}
     (Cv epsilon : ℝ) :
     MeasurableSet (velocityCapAllEdge (source := source) (d := d) Cv epsilon) := by
-  simp only [velocityCapAllEdge, Set.setOf_forall]
+  simp only [velocityCapAllEdge, Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le
@@ -202,7 +206,7 @@ theorem exists_actual_original_plus_dyadic_end_reserve
           state ∈ velocityCapEvent input.full Cv p.epsilon :=
         Set.mem_of_indicator_ne_zero nonzero
       simp only [velocityCapEvent, velocityCapAllEdge, Set.mem_preimage,
-        MeasurableEquiv.apply_symm_apply, Set.mem_setOf_eq] at mem
+        MeasurableEquiv.apply_symm_apply, Set.mem_ofPred_eq] at mem
       exact mem edge
     exact bound shapes input.lowest input.labels input.fA initialLinks
       (velocityCapEvent input.full Cv p.epsilon)

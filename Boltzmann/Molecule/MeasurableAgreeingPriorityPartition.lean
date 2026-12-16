@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MeasurablePartialEquivRestriction
-import Mathlib.Order.Disjointed
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import Boltzmann.Molecule.MeasurablePartialEquivRestriction
+public import Mathlib.Order.Disjointed
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
 
 /-!
 # Measurable agreeing priority branches from an AE-measurable map
@@ -22,6 +24,8 @@ A measurable diagonal is explicit. Targets need not be disjoint. Neither
 raw-map measurability nor AE-measurability follows from branch coverage;
 AE-measurability remains a genuine hypothesis of this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ theorem exists_measurable_agreeing_priorityBranchPartition_of_aemeasurable
   let bad : Set α := {initial | ¬ law initial}
   have badNull : μ bad = 0 := by
     apply measure_eq_zero_iff_ae_notMem.mpr
-    simpa only [bad, Set.mem_setOf_eq, not_not] using lawAE
+    simpa only [bad, Set.mem_ofPred_eq, not_not] using lawAE
   let good : Set α := (toMeasurable μ bad)ᶜ
   have goodMeasurable : MeasurableSet good := (measurableSet_toMeasurable μ bad).compl
   have goodFull : μ goodᶜ = 0 := by

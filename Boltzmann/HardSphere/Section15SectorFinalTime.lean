@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15ExtendedSectorSemigroup
-import Boltzmann.HardSphere.Section15SectorTelescoping
+module
+
+public import Boltzmann.HardSphere.Section15ExtendedSectorSemigroup
+public import Boltzmann.HardSphere.Section15SectorTelescoping
 
 /-!
 # Actual final-time E density versus the ordered causal product
@@ -13,6 +15,8 @@ product, and its original coefficient-2 bad-mass bound applies directly.
 No factorial is placed inside a sector, and no grand-canonical or (3.20)
 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

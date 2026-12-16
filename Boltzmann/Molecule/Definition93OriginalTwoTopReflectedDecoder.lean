@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # The literal first-top C decoder at reflected local parameters
@@ -20,6 +22,8 @@ it is precisely the usual incoming negative flux with reflected first
 velocity. No source, surface-integral change, normalization, global time
 reversal, molecule fixed-flag change or analytic bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

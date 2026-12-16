@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OpenSharpDomainAmbientNorm
-import Boltzmann.Molecule.Definition73NonfullFixedJointVolume
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73OpenSharpDomainAmbientNorm
+public import Boltzmann.Molecule.Definition73NonfullFixedJointVolume
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original sharp-domain compact test and its own ambient norm
@@ -22,6 +24,8 @@ finite-volume premise or physical Delta interpretation is involved.
 This is the continuous compact test subclass with its exact sharp-D
 indicator, not an assertion about arbitrary measurable representatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -112,11 +116,10 @@ theorem memLp_pointwise_bound_and_raw_norm_eq
   refine ⟨bounded.1, (fun state => bounded.2 (chart state)), ?_⟩
   calc
     lpNorm rawQ ∞ rawAmbient = (eLpNorm rawQ ∞ rawAmbient).toReal :=
-      (toReal_eLpNorm (f := rawQ) (p := ∞) (μ := rawAmbient)
-        rawMem.aestronglyMeasurable).symm
+      (toReal_eLpNorm (f := rawQ) (p := ∞) (μ := rawAmbient)).symm
     _ = (eLpNorm sharpQ ∞ ambient).toReal := congrArg ENNReal.toReal normEq
     _ = lpNorm sharpQ ∞ ambient :=
-      toReal_eLpNorm (f := sharpQ) (p := ∞) (μ := ambient) bounded.1.aestronglyMeasurable
+      toReal_eLpNorm (f := sharpQ) (p := ∞) (μ := ambient)
 
 end
 

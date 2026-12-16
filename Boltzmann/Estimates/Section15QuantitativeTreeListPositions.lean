@@ -1,6 +1,8 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.List.FinRange
-import Mathlib.Data.Fintype.Fin
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Data.Fintype.Fin
 
 /-!
 # Section 15 trees: positions in a list of at most singletons
@@ -20,6 +22,8 @@ counts a filtered list by the indices that pass the filter.
 
 Nonclaims: purely list combinatorics; no molecule is involved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

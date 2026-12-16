@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
 
 /-!
 # Genuine original parent chains along the ordered segment atoms
@@ -12,6 +14,8 @@ Counts justify only the index bounds. They never supply adjacency. Original
 acyclicity rules out reverse chains, including paths which might leave and
 reenter this segment. The result does not assume any cut-output acyclicity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

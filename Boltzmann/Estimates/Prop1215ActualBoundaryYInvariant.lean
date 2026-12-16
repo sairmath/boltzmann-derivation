@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualMiddleSweepInvariant
-import Boltzmann.Estimates.Prop1215ActualYMiddleEntry
-import Boltzmann.Estimates.Prop1215ActualIsolatedSegmentGuard
+module
+
+public import Boltzmann.Estimates.Prop1215ActualMiddleSweepInvariant
+public import Boltzmann.Estimates.Prop1215ActualYMiddleEntry
+public import Boltzmann.Estimates.Prop1215ActualIsolatedSegmentGuard
 
 /-!
 # The actual selected Y survives both boundary sweeps and the isolated cut
@@ -11,6 +13,8 @@ all its ports. On the same two recorded traces Y remains whole, every Y
 atom has degree four, and the original two-zone MONO invariant holds.
 No Opt1Geometry or all-port segment-zone premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

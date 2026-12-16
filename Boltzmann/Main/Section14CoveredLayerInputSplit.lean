@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+module
+
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
 
 /-!
 # The previous-layer input of the Section 14.3 class rates: solution plus remainder
@@ -26,6 +28,8 @@ covered factors are measurable before `ell`).
 
 No class rate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

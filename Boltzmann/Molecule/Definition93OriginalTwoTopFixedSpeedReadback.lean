@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Original two-top fixed endpoint speeds
@@ -22,6 +24,8 @@ this necessary support implication. The original labels and fixed flags
 are not changed. This is not an analytic gain, a global physical source
 identification or a closure of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

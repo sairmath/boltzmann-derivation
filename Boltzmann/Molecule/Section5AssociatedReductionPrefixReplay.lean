@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # Every actual finite prefix of a C-reduction supplies its own full replay
@@ -20,6 +22,8 @@ Terminal events remain excluded from the strict incoming history, including
 at query zero. The converse geometric classification and Footnote-6 layer
 completion remain separate; no arbitrary-trajectory reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

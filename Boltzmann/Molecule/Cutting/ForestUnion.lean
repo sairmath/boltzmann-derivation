@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.PLExceptions
+module
+
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.PLExceptions
 
 /-!
 # Attaching a forest to a forest
@@ -95,6 +97,8 @@ sets.
   above as motivation only.  Instantiating `ForestUnionUniqueAttachment` for
   it is the caller's job.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -390,7 +394,7 @@ theorem forestUnion_sideAtom_of_mem (M : RawIncidence)
     M.forestUnionSideAtom hbond A e = hbond.parentAtom e := by
   classical
   unfold forestUnionSideAtom
-  exact if_pos h
+  exact ite_eq_left h
 
 /-- The named side is the child endpoint otherwise. -/
 theorem forestUnion_sideAtom_of_not_mem (M : RawIncidence)
@@ -399,7 +403,7 @@ theorem forestUnion_sideAtom_of_not_mem (M : RawIncidence)
     M.forestUnionSideAtom hbond A e = hbond.childAtom e := by
   classical
   unfold forestUnionSideAtom
-  exact if_neg h
+  exact ite_eq_right h
 
 /-- The left side of a joining bond really lies in the left part. -/
 theorem forestUnion_sideAtom_mem_left (M : RawIncidence)

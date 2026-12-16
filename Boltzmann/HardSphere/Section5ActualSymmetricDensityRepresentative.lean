@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
-import Boltzmann.HardSphere.Section5ActualInitialTailL1
+module
+
+public import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
+public import Boltzmann.HardSphere.Section5ActualInitialTailL1
 
 /-!
 # Actual density symmetry without pointwise covariance of selected flows
@@ -9,6 +11,8 @@ AE symmetry. Its one-based pullback has the same property. A density can
 then be set to zero on its invariant null set of nonsymmetric orbits, giving
 a pointwise symmetric representative equal to the original density AE.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -78,10 +82,10 @@ theorem symmetricDensityRepresentative_symmetric {d N : ℕ}
   by_cases good : ∀ other : Equiv.Perm (Definition46ParticleLabel N),
       density (fun label => initial (other label)) = density initial
   · have moved := (orbitSymmetric_relabel_iff density initial permutation).mpr good
-    simp only [symmetricDensityRepresentative, if_pos good, if_pos moved]
+    simp only [symmetricDensityRepresentative, ite_eq_left good, ite_eq_left moved]
     exact good permutation
   · have moved := fun same => good ((orbitSymmetric_relabel_iff density initial permutation).mp same)
-    simp only [symmetricDensityRepresentative, if_neg good, if_neg moved]
+    simp only [symmetricDensityRepresentative, ite_eq_right good, ite_eq_right moved]
 
 /-- AE symmetric original densities and their symmetric representatives
 are equal on original full volume. Finite permutations give one common set. -/
@@ -91,7 +95,7 @@ theorem symmetricDensityRepresentative_ae_eq {d N : ℕ}
       (fun initial => density (fun label => initial (permutation label))) =ᵐ[volume] density) :
     symmetricDensityRepresentative density =ᵐ[volume] density := by
   filter_upwards [ae_all_iff.mpr symmetric] with initial good
-  simp only [symmetricDensityRepresentative, if_pos good]
+  simp only [symmetricDensityRepresentative, ite_eq_left good]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

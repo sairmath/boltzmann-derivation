@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Representation-independent page-62 Step-4 binomial majorant
@@ -32,6 +34,8 @@ allocation, Formulae package, high-dimensional estimate, uniform-time
 statement, or Theorem 1 conclusion.  It supplies no reverse representation
 map and imports no legacy page-62 rate module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

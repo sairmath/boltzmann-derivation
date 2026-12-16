@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification
-import Boltzmann.Molecule.Definition73Equation78PlusIntegral
-import Boltzmann.Molecule.Definition73Equation78PlusInitialWeight
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionIntegral
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification
+public import Boltzmann.Molecule.Definition73Equation78PlusIntegral
+public import Boltzmann.Molecule.Definition73Equation78PlusInitialWeight
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionIntegral
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # The actual positive truncation whole with its corrected physical weight
@@ -18,6 +20,8 @@ target weighted-source identification for the all-predecessor truncation
 consumer; it does not identify a chosen predecessor with an integral law
 or assert the Proposition 6.3 rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # A scalar central bound for the native sphere-height density
@@ -19,6 +21,8 @@ a = epsilon/|zeta|. The threshold matches the K = 2 specialization
 of the Case 2 scalar absorption. No source, fixed-end, conditional
 measure, Delta, or integrability assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

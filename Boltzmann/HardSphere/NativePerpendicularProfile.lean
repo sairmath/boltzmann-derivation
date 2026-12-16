@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.MeasurableNormalReflection
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.HardSphere.MeasurableNormalReflection
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # The native varying-perpendicular profile
@@ -18,6 +20,8 @@ proves joint measurability without a measurable-family premise. Infinite
 profile values are permitted; neither finite total mass nor a collision
 source identity is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem measurable_nativePerpendicularProfile
     exact integrated
   · have hd0 : d = 0 := Nat.eq_zero_of_not_pos hd
     subst d
-    letI : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
+    let : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
       have zeroVector : (omega : Velocity 0) = 0 := Subsingleton.elim _ _
       exact zero_ne_one (by
         simpa only [zeroVector, norm_zero] using CollisionNormal.norm_coe omega)⟩

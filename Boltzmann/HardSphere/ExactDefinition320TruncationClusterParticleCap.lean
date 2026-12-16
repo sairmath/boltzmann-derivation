@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
 
 /-!
 # Equation (3.7): the whole-layer particle cap bounds every cluster
@@ -19,6 +21,8 @@ the whole-layer recollision number when the layer is connected and has only
 C-atoms, needs the identification of the cluster bond multigraph with a bond
 component of the layer and is not proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

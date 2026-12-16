@@ -1,7 +1,9 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
-import Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+public import Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 
 /-!
 # Termwise-certified canonical-`H0` zero-time rate terminal
@@ -52,6 +54,8 @@ module does not establish the local-mass estimate or combinatorial summation
 of equation (5.81), complete equation (5.82), Proposition 5.18, or Theorem 1.
 It gives only the stated conditional generated zero-time endpoint.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

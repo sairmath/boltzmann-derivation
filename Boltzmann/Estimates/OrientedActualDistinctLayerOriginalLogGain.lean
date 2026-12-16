@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OrientedActualDistinctLayerOriginalGain
-import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
-import Boltzmann.Molecule.Definition93OrientedActualNestedEndpointSpeed
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualDistinctLayerOriginalGain
+public import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
+public import Boltzmann.Molecule.Definition93OrientedActualNestedEndpointSpeed
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform original-test logarithmic gain for different original layers
@@ -31,6 +33,8 @@ profile-support or (9.22) premise is introduced. This explicit oriented
 regular-source result does not claim every-original-fiber equality,
 physical weak-contact correspondence or all Proposition 9.3 cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

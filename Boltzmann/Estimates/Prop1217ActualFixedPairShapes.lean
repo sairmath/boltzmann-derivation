@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFixedBondShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFixedBondShapes
 
 /-!
 # Produce actual fixed-branch ThirtyThreeA pieces
@@ -8,6 +10,8 @@ Two test uses exactly the original deletion with the first pair atom
 inserted into it, so the native state is the same state with that atom
 erased. No fresh execution or assumed native paired shape is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

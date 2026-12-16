@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Proposition72TruncationLineIncidenceRecovery
-import Boltzmann.Molecule.LayerTraversalGapBoundary
-import Boltzmann.Molecule.LayerCutTraversalBoundary
-import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationLineIncidenceRecovery
+public import Boltzmann.Molecule.LayerTraversalGapBoundary
+public import Boltzmann.Molecule.LayerCutTraversalBoundary
+public import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
 
 /-!
 # Actual layer-end ports across a genuinely empty physical-layer gap
@@ -11,6 +13,8 @@ and actual cut boundary naming recover a shared original bond from two
 actual cut-end ports. This helper needs no regular-F qualification and no
 candidate gluing, original edge-equality or desired isomorphism premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

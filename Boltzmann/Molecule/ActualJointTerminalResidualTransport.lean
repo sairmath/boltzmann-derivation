@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalResidualTransport
-import Boltzmann.Molecule.JointEventResidualTransport
+module
+
+public import Boltzmann.Molecule.ActualTerminalResidualTransport
+public import Boltzmann.Molecule.JointEventResidualTransport
 
 /-!
 # Actual complete-tree joint residual event transport
@@ -21,6 +23,8 @@ sigma-finiteness premise is supplied. Real epsilon, arbitrary dimension
 and empty carriers/strata are preserved. This is radial event transport,
 not off-contact printed-flux identification or a profile-limit theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

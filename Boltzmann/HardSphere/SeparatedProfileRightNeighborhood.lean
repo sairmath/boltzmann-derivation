@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
-import Mathlib.Topology.Order.LeftRightNhds
+module
+
+public import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
+public import Mathlib.Topology.Order.LeftRightNhds
 
 /-!
 # Genuine right neighborhoods of actual separated-pair profiles
@@ -21,6 +23,8 @@ left endpoint and a complete half-open interval representation are not
 redefined here. No collision at a cut is excluded, and no finite collision
 history, measurability, billiard realization or BFK bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

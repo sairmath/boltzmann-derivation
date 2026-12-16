@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseOriginalFamilyCost
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseOriginalFamilyCost
 
 /-!
 # Logarithmic full-rho cost of the actual sparse OWN family
@@ -9,6 +11,8 @@ bounds into one logarithmic power linear in the SAME full rho. The atom
 and rho source-size bounds remain explicit inputs here, not a hypothesis
 of the final case count. No all-tally enumeration or changed rho is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

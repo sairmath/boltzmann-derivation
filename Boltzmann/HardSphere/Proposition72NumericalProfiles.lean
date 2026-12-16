@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+module
+
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
 
 /-!
 # Finite union of the exact original numerical profiles
@@ -9,6 +11,8 @@ support. All profile coordinates are retained. Their full carrier is
 finite by an explicit bounded-coordinate injection, with a bound that
 also includes zero counts and arbitrarily many empty layers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

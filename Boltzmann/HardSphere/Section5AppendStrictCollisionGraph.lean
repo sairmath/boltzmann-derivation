@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendOccurrences
-import Boltzmann.HardSphere.Section4ActualHistoryGate
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendOccurrences
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
 
 /-!
 # The strict collision graph of two independent actual trajectories
@@ -9,6 +11,8 @@ isomorphism retaining both complete particle blocks and each original
 strict event. No spatial separation or absence of cross contacts is used:
 only the actual velocity-event disjointness needed by admissibility.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

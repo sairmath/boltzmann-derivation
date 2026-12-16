@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.DecoratedForestExtraBondCounting
-import Boltzmann.Combinatorics.RankedForestColoredDecoding
+module
+
+public import Boltzmann.Combinatorics.DecoratedForestExtraBondCounting
+public import Boltzmann.Combinatorics.RankedForestColoredDecoding
 
 /-!
 # Exact transport of indexed extra-bond endpoints under complete code equality
@@ -11,6 +13,8 @@ extra-edge index carrier and both genuine-node/local-slot endpoints at
 every index. These are equality transports on the already counted code,
 not reconstruction assumptions supplied for a molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

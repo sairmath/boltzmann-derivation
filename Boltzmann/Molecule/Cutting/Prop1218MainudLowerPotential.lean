@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMarks
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMarks
 
 /-!
 # Exact ordinary-component and mark balances for a connected lower cut
@@ -9,6 +11,8 @@ boundary degree law then cancels this same boundary cardinality from the
 degree-three and component balances. This supplies the local potential
 identity used in the original final lower phase of MAINUD.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

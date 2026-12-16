@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
-import Boltzmann.Molecule.MixedFixedRootCompositionSteps
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
+public import Boltzmann.Molecule.MixedFixedRootCompositionSteps
 
 /-!
 # The one-step law of a two-sided `{33B}` cut with a leaf kernel
@@ -40,6 +42,8 @@ inherited bottoms and uses the exact Dirac/zero form of all raw laws.
 The incidence facts, the leaf kernels and their laws are produced
 separately; nothing here assumes them. No estimate and no signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -179,7 +183,7 @@ def TwoSidedCutE.merge
 theorem TwoSidedCutE.measurable_merge
     (cut : TwoSidedCutE data wf selection full topEdge bottomEdge topFixed bottomFixed) :
     Measurable (cut.merge (d := d)) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold TwoSidedCutE.merge
   rcases cut.bottomSplit edge with first | second
@@ -234,7 +238,7 @@ theorem TwoSidedCutE.free_bottoms
   · subst h
     rw [joinAt_self]
     rfl
-  · simp only [joinAt, dif_neg h]
+  · simp only [joinAt, dite_eq_right h]
     change (generalCutOutputState data wf selection true
       (generalCutOriginalState hp ha selection state)).1 (⟨edge, h⟩ :
         {edge : (OutT).BottomEnd // edge ≠ cut.freeBottom}).1.1 = _
@@ -260,7 +264,7 @@ theorem TwoSidedCutE.leaf_bottoms
   · subst h
     rw [joinAt_self]
     rfl
-  · simp only [joinAt, dif_neg h]
+  · simp only [joinAt, dite_eq_right h]
     change (generalCutOutputState data wf selection false
       (generalCutOriginalState hp ha selection state)).1 (⟨edge, h⟩ :
         {edge : (OutF).BottomEnd // edge ≠ bottomEdge}).1.1 = _
@@ -291,14 +295,14 @@ theorem TwoSidedCutE.recover_bottoms
         (cut.bottomSplit.symm (Sum.inl first)).1 = _
     rw [cut.recoverFree free fixed first]
     have read := congrFun freeReads first.1
-    simp only [definition73BottomEndPhaseRestriction, joinAt, dif_neg first.2] at read
+    simp only [definition73BottomEndPhaseRestriction, joinAt, dite_eq_right first.2] at read
     simp only [TwoSidedCutE.merge, Equiv.apply_symm_apply, Sum.elim_inl]
     exact read
   · change (recoverOriginalCutPair data wf selection d (free, fixed)).1
         (cut.bottomSplit.symm (Sum.inr second)).1 = _
     rw [cut.recoverLeaf free fixed second]
     have read := congrFun fixedReads second.1
-    simp only [definition73BottomEndPhaseRestriction, joinAt, dif_neg second.2] at read
+    simp only [definition73BottomEndPhaseRestriction, joinAt, dite_eq_right second.2] at read
     simp only [TwoSidedCutE.merge, Equiv.apply_symm_apply, Sum.elim_inr]
     exact read
 

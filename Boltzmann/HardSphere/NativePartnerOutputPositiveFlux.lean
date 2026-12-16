@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # Native positive flux with the actual partner output retained
@@ -25,6 +27,8 @@ The perpendicular measure is native subspace volume, not ambient volume
 restricted to a hyperplane. An actual unit normal is the only dimension
 requirement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

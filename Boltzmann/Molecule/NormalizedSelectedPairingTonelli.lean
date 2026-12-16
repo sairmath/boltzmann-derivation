@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineNormalization
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineNormalization
 
 /-!
 # Independent parameter integration through the SAME normalized O pairing
@@ -19,6 +21,8 @@ linearity at arbitrary real epsilon and arbitrary dimension. No positivity,
 source identity, AE, finite-integral or unit-mass premise is introduced.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -33,7 +37,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

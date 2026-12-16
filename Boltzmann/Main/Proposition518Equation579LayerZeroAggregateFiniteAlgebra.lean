@@ -1,6 +1,8 @@
-import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Exact layer-zero aggregate algebra around equation (5.79)
@@ -58,6 +60,8 @@ the full printed equation (5.79), equations (5.81) or (5.82), Proposition
 makes no claim that the concrete certified range is the paper's type of all
 forests.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 
@@ -330,7 +334,7 @@ theorem
     (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
       (equation579UnorderedPenroseSpecification H1) F
   rw [Finset.sum_eq_single candidate]
-  · simp only [candidate, if_true]
+  · simp only [candidate, ite_true]
     conv_lhs => rw [← mul_assoc]
     rw [oneParticleTensorComplement_mul_ambientSeriesCoefficient_eq_full
       hinitial

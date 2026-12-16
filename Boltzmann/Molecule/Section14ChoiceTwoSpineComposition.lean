@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14FixedTopSidedSpine
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
-import Boltzmann.Molecule.Section14RootSegmentInput
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSidedSpine
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+public import Boltzmann.Molecule.Section14RootSegmentInput
 
 /-!
 # The Section 14 fixed-top composition along a sided spine (node B4)
@@ -33,6 +35,8 @@ Proved here:
 Not claimed: the construction of a sided spine from a Choice 2 tally, the
 O-site step law (a hypothesis here), any estimate, any signed/`L¹` statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

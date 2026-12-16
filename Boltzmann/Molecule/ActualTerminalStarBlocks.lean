@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalRootGrouping
+module
+
+public import Boltzmann.Molecule.ActualTerminalRootGrouping
 
 /-!
 # Literal terminal STAR blocks of the original split-class source
@@ -14,6 +16,8 @@ They retain empty blocks, ALL actual terminals and the original edge labels.
 No terminal native-kernel equality, same-class copied-boundary geometry,
 singular measure law or profile-limit assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

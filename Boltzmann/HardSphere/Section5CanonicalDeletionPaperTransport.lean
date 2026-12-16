@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualCreationTracePaperWeight
-import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualCreationTracePaperWeight
+public import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
 
 /-!
 # Exact paper factors under a change of complete O deletion
@@ -8,6 +10,8 @@ The published all-O normal form and canonical oriented docking compare the
 two reconstructions. The original actual timed-event transport is reused;
 neither the physical input nor any selected contact time is changed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

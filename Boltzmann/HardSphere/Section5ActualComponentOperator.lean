@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualComponentProductNullImage
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentProductNullImage
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
 
 /-!
 # Actual component factorization on the original output fibers
@@ -13,6 +15,8 @@ density; neither an integrability nor a summability premise is supplied.
 Identifying this component support with the ambient molecule event is a
 separate remaining part of Lemma 5.6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

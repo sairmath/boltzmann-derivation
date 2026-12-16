@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
+public import Mathlib.MeasureTheory.Group.Prod
 
 /-!
 # Native shared and terminal velocities of two partner outputs
@@ -22,6 +24,8 @@ All natural dimensions and arbitrary infinite nonnegative tests are
 retained. No contact, clock, support, source law, finite integral or
 physical prescribed-boundary assertion is supplied or inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

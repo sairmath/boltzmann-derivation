@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
-import Boltzmann.HardSphere.Definition514NormalizedAssemblyOrbitAverage
-import Boltzmann.HardSphere.Definition514OrderPreservingIndependentRHSRealization
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
+public import Boltzmann.HardSphere.Definition514NormalizedAssemblyOrbitAverage
+public import Boltzmann.HardSphere.Definition514OrderPreservingIndependentRHSRealization
 
 /-!
 # The original marked anchor orbit and its actual ordered assembly
@@ -16,6 +18,8 @@ The input and original-root readers below consume that constructed map. They
 do not identify individual signed orbit terms, assert an operator or integral
 identity, or assume compatibility of independently chosen root normalizers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

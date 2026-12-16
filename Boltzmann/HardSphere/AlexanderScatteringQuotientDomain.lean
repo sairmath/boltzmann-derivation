@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderScatteringFreeEndcaps
-import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluationTopology
-import Boltzmann.HardSphere.AlexanderFreeQuotientTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringFreeEndcaps
+public import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluationTopology
+public import Boltzmann.HardSphere.AlexanderFreeQuotientTopology
 
 /-!
 # Open two-ended scattering neighborhoods in the genuine quotient
@@ -17,6 +19,8 @@ completion and conull coverage are separate results. No invariant carrier,
 nonsimultaneity, raw-phase openness or closed-null complement is asserted
 by the topological definitions here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

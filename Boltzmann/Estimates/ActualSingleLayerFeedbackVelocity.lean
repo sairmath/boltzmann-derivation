@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualSingleLayerFeedbackForest
-import Boltzmann.Estimates.ActualSplitDeletionEnergy
-import Boltzmann.Estimates.ActualForestIncidentSubquadratic
-import Boltzmann.Estimates.ActualDeletionBoundarySubquadratic
+module
+
+public import Boltzmann.Estimates.ActualSingleLayerFeedbackForest
+public import Boltzmann.Estimates.ActualSplitDeletionEnergy
+public import Boltzmann.Estimates.ActualForestIncidentSubquadratic
+public import Boltzmann.Estimates.ActualDeletionBoundarySubquadratic
 
 /-!
 # Actual single-layer feedback deletion and the velocity product
@@ -30,6 +32,8 @@ the single-layer velocity step only, not the clock or multilayer assembly
 or complete Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -184,7 +188,7 @@ theorem exists_feedback_partition_velocity_bound
     have removedBound : (∏ atom ∈ removed, factor atom) ≤ (1 + 2 * V) ^ removed.card := by
       calc
         _ ≤ ∏ _atom ∈ removed, (1 + 2 * V) := by
-          apply Finset.prod_le_prod (fun atom _ => factorNonnegative atom)
+          apply Finset.prod_le_prod₀ (fun atom _ => factorNonnegative atom)
           intro atom _member
           have pair : ‖velocity ((presentations atom).bottomEdgeAtSlot 0) -
               velocity ((presentations atom).bottomEdgeAtSlot 1)‖ ≤ 2 * V := by

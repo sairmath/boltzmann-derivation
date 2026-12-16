@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCSharpUnitProfileOutput
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCSharpUnitProfileOutput
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 
 /-!
 # Original sharp-time profile output with its own ambient input norm
@@ -25,6 +27,8 @@ conditional trace, or an unrestricted Delta identity. All original fixed
 labels, signed clocks and actual upsilon remain.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -39,11 +43,12 @@ private theorem scale_normalized_density
     {A B : Type*} [MeasurableSpace A] [MeasurableSpace B]
     (source : Measure A) (base : Measure B) (reader : A → B) (c b : ℝ≥0∞)
     (q : A → ℝ≥0∞) (rho : B → ℝ≥0∞) (hq : Measurable q) (hrho : Measurable rho)
+    (hreader : Measurable reader)
     (law : c • (source.withDensity q).map reader = base.withDensity rho) :
     c • (source.withDensity (fun x => b * q x)).map reader =
       base.withDensity (fun x => b * rho x) := by
   change c • (source.withDensity (b • q)).map reader = base.withDensity (b • rho)
-  rw [withDensity_smul b hq, Measure.map_smul,
+  rw [withDensity_smul b hq, Measure.map_smul _ hreader.aemeasurable,
     smul_comm c b, law, withDensity_smul b hrho]
 
 /-- The original sharp-time test has explicit signed output bounded by its
@@ -212,10 +217,12 @@ theorem exists_positive_scale_sharp_norm_profile_output
     rw [testScaling state, ← mul_neg, ENNReal.ofReal_mul nonnegativeB]
   have plusLaw := scale_normalized_density source nativeVolume reader (ENNReal.ofReal factor)
     (ENNReal.ofReal B) (fun state => ENNReal.ofReal (unitSharp state)) rhoP
-    unitMeasurable.ennreal_ofReal measurableP lawP
+    unitMeasurable.ennreal_ofReal measurableP
+    ((measurable_definition73RestrictFixedPhase d data.incidence).comp measurable_fst) lawP
   have minusLaw := scale_normalized_density source nativeVolume reader (ENNReal.ofReal factor)
     (ENNReal.ofReal B) (fun state => ENNReal.ofReal (-unitSharp state)) rhoM
-    unitMeasurable.neg.ennreal_ofReal measurableM lawM
+    unitMeasurable.neg.ennreal_ofReal measurableM
+    ((measurable_definition73RestrictFixedPhase d data.incidence).comp measurable_fst) lawM
   rw [← positiveWeight] at plusLaw
   rw [← negativeWeight] at minusLaw
   have measurablePlus : Measurable rhoPlus := measurable_const.mul measurableP
@@ -229,7 +236,7 @@ theorem exists_positive_scale_sharp_norm_profile_output
   have essential : eLpNorm representative ∞ nativeVolume ≤
       ENNReal.ofReal gain * eLpNorm sharpQ ∞ rawAmbient := by
     have realBound : eLpNorm representative ∞ nativeVolume ≤ ENNReal.ofReal (gain * B) := by
-      rw [eLpNorm_exponent_top]
+      rw [eLpNorm_exponent_top representativeMeasurable.aestronglyMeasurable]
       apply eLpNormEssSup_le_of_ae_bound
       exact Filter.Eventually.of_forall fun fixed => by
         simpa only [Real.norm_eq_abs] using pointwise fixed

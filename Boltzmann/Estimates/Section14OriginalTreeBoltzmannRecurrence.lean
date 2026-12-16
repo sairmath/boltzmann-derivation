@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14OriginalTreeIntegralRecurrence
-import Boltzmann.Molecule.Section14ZeroCollisionIntegral
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeIntegralRecurrence
+public import Boltzmann.Molecule.Section14ZeroCollisionIntegral
 
 /-! # Equation (14.20): the actual original tree in physical root coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,10 +103,10 @@ theorem section14ZeroTreeInputIntegral_boltzmann_recurrence
   by_cases member : parameters.1 ∈ Set.Ioo 0 time
   · have full : 0 < parameters.1 ∧ parameters.1 < (tau.val : ℝ) ∧ parameters.1 < time :=
       ⟨member.1, lt_of_lt_of_le member.2 upper, member.2⟩
-    rw [if_pos full, if_pos member]
+    rw [ite_eq_left full, ite_eq_left member]
   · have missing : ¬ (0 < parameters.1 ∧ parameters.1 < (tau.val : ℝ) ∧ parameters.1 < time) :=
       fun full => member ⟨full.1, full.2.2⟩
-    rw [if_neg missing, if_neg member]
+    rw [ite_eq_right missing, ite_eq_right member]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

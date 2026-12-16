@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedPhysicalRelabelCertificate
-import Boltzmann.HardSphere.ExtendedPhysicalRelabelDomain
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.HardSphere.ExtendedPhysicalRelabelCertificate
+public import Boltzmann.HardSphere.ExtendedPhysicalRelabelDomain
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Actual E-flow covariance under physical particle relabeling
@@ -16,6 +18,8 @@ all finite particle permutations, all times, and all fallback choices.
 Fallbacks are used only outside their exceptional set; no covariance is
 asserted for arbitrary bad-state values or history-dependent T gates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

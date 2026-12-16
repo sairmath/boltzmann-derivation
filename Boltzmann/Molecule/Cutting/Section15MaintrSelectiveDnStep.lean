@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveStep
-import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveStep
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
 
 /-!
 # Selective DN pair repair on the original combined cell
@@ -10,6 +12,8 @@ to the original incidence before the original A-repair theorem is used.
 The physical profile, support, parent-time ordering, actual molecules
 and all readers remain original. No reversed goodness is invoked.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

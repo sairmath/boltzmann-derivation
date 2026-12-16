@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LastAtomSchedule
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Section14LastAtomSchedule
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # Proposition 14.2: the actual backward prefix before the twist is unchanged
@@ -10,6 +12,8 @@ recursion gives equality of the existing backward history kernels. Every
 bottom phase, earlier output pair and signed time is retained. Equality
 of a desired history kernel is proved, rather than supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ theorem section14_backward_step_before_twist
         (fun atom => (presentations atom).section14Twist current) index epsilon := by
   unfold actualReverseLiveKernel
   simp only [RawIncidence.Definition73AtomLinearization.section14Twist,
-    RawIncidence.section14TwistAt, if_neg different]
+    RawIncidence.section14TwistAt, ite_eq_right different]
   rfl
 
 /-- The entire actual earlier-history kernel agrees before the changed

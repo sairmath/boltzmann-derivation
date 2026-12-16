@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
 
 /-!
 # The actual backward-anchor tests and values respect collision gluing
@@ -22,6 +24,8 @@ domain, nor does it assert a quotient homeomorphism or a physical trajectory
 reconstruction.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -36,7 +40,7 @@ private theorem backwardAnchorEdgeDomain_congr
     (W Z : Boltzmann.Configuration d N) (first : W i = Z i) (second : W j = Z j) :
     W ∈ matchingBackwardAnchorEdgeDomain ε δ i j ↔
       Z ∈ matchingBackwardAnchorEdgeDomain ε δ i j := by
-  simp only [matchingBackwardAnchorEdgeDomain, Set.mem_setOf_eq,
+  simp only [matchingBackwardAnchorEdgeDomain, Set.mem_ofPred_eq,
     contactNormalVelocityScalar, oneCollisionTime,
     oneCollisionRelativePosition, oneCollisionRelativeVelocity,
     reverseConfigurationVelocities, first, second]
@@ -53,7 +57,7 @@ private theorem backwardAnchorEdge_apply_congr
     simp only [contactNormalVelocityScalar, first, second]
   rw [scalar]
   by_cases incoming : contactNormalVelocityScalar Z i j < 0
-  · simp only [if_pos incoming]
+  · simp only [ite_eq_left incoming]
     rcases selected with atFirst | atSecond
     · subst k
       change freeTransport (-δ) (W i) = freeTransport (-δ) (Z i)
@@ -61,7 +65,7 @@ private theorem backwardAnchorEdge_apply_congr
     · subst k
       change freeTransport (-δ) (W j) = freeTransport (-δ) (Z j)
       rw [second]
-  · simp only [if_neg incoming]
+  · simp only [ite_eq_right incoming]
     exact oneCollisionInverse_apply_eq_of_pair_eq ε δ i j k W Z first second selected
 
 private theorem backwardAnchorEdge_update
@@ -115,7 +119,7 @@ private theorem backwardAnchorEdge_update
         exact hδ
     · change (if contactNormalVelocityScalar W i j < 0 then configurationFreeTransport (-δ) W
         else oneCollisionInverse ε δ i j W) = _
-      rw [if_neg (not_lt_of_ge positive.le), if_pos incoming.1]
+      rw [ite_eq_right (not_lt_of_ge positive.le), ite_eq_left incoming.1]
       exact oneCollisionInverse_collisionUpdate_of_strictIncomingContact hε Z i j hij ω
         contact coefficient
   · have coefficient : 0 < collisionCoefficient (Z i).2 (Z j).2 ω := by
@@ -134,7 +138,7 @@ private theorem backwardAnchorEdge_update
       exact hδ
     · change (if contactNormalVelocityScalar W i j < 0 then configurationFreeTransport (-δ) W
         else oneCollisionInverse ε δ i j W) = _
-      rw [if_pos negative, if_neg (not_lt_of_ge outgoing.1.le)]
+      rw [ite_eq_left negative, ite_eq_right (not_lt_of_ge outgoing.1.le)]
       exact (oneCollisionInverse_eq_of_strictOutgoingContact hε Z i j hij ω contact coefficient).symm
 
 /-- A genuine reflection on a selected matching edge preserves the exact

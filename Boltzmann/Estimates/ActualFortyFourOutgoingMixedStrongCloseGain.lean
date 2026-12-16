@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.OutgoingMixedStrongCloseJointBound
-import Boltzmann.Molecule.ActualFortyFourFixedCarriers
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
-import Boltzmann.Molecule.FixedEndMarkNormalization
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
-import Boltzmann.Estimates.StrongCloseNormalizedVolume
+module
+
+public import Boltzmann.Estimates.OutgoingMixedStrongCloseJointBound
+public import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
+public import Boltzmann.Molecule.FixedEndMarkNormalization
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+public import Boltzmann.Estimates.StrongCloseNormalizedVolume
 
 /-!
 # The actual outgoing-mixed whole-{44} strong-close joint bound and gain
@@ -35,6 +37,8 @@ all-edge velocity and strict-time support remain explicit. This proves
 the outgoing-mixed regular-joint orientation, not all orientations or a
 physical Delta identification or the complete Proposition9.3/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -204,8 +208,8 @@ theorem integrable_and_abs_original_jointIntegral_le_marked_pair_volume
     change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else data.incidence.edgeForm edge) =
       .bond ↔ data.incidence.edgeForm edge = .bond
     by_cases member : edge ∈ marks
-    · simp only [if_pos member, free edge member, reduceCtorEq]
-    · simp only [if_neg member]
+    · simp only [ite_eq_left member, free edge member, reduceCtorEq]
+    · simp only [ite_eq_right member]
   have markedBond : marked.incidence.edgeForm bond = .bond :=
     (bondIff bond).mpr bondForm
   have markedUnique : ∀ edge : marked.incidence.Edge,
@@ -217,8 +221,8 @@ theorem integrable_and_abs_original_jointIntegral_le_marked_pair_volume
     change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else data.incidence.edgeForm edge) ≠
       .emptyEnd
     by_cases member : edge ∈ marks
-    · simp only [if_pos member, ne_eq, reduceCtorEq, not_false_eq_true]
-    · simpa only [if_neg member] using noEmpty edge
+    · simp only [ite_eq_left member, ne_eq, reduceCtorEq, not_false_eq_true]
+    · simpa only [ite_eq_right member] using noEmpty edge
   have markedSupport : ∀ state, Q state ≠ 0 →
       (∀ edge : marked.incidence.Edge, ‖(state.1 edge).2‖ ≤ Rv) ∧
       state.2 ∈ definition73RealAssociatedTimeDomain marked.layers tau := by

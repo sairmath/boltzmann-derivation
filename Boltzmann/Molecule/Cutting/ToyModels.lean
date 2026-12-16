@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.Cutting.ToyComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # Section 11: toy models II and III and their legal cutting steps
@@ -17,6 +19,8 @@ The transition definitions do not postulate elementarity, gains, or potential
 identities.  Those are separate properties of executions.  No theorem in this
 module asserts the numerical conclusions of Propositions 11.19 or 11.22.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -314,20 +318,20 @@ theorem ToyTwoConnStep.lowerMeasure_lt {U D : Finset M.Atom}
         · exact ⟨n, hn, by simp⟩
         · intro x hx
           exact Finset.mem_inter.mpr ⟨Finset.mem_of_mem_erase (Finset.mem_inter.mp hx).1, (Finset.mem_inter.mp hx).2⟩
-      simp only [toyTwoConnLowerMeasure, if_pos hf]
+      simp only [toyTwoConnLowerMeasure, ite_eq_left hf]
       split <;> omega
   | @lowerChooseThree n _ hf _ hn =>
       have hnR := Finset.mem_filter.mp hn.1 |>.1
       have hfocus : (st.up.remaining ∩ D) ∩ M.ancestorsOf n ≠ ∅ := by
         exact Finset.nonempty_iff_ne_empty.mp
           ⟨n, Finset.mem_inter.mpr ⟨hnR, M.self_mem_ancestorsOf n⟩⟩
-      simp only [toyTwoConnLowerMeasure, if_pos hf, if_neg hfocus]
+      simp only [toyTwoConnLowerMeasure, ite_eq_left hf, ite_eq_right hfocus]
       omega
   | @lowerChooseAny n _ hf _ _ hn =>
       have hfocus : (st.up.remaining ∩ D) ∩ M.ancestorsOf n ≠ ∅ := by
         exact Finset.nonempty_iff_ne_empty.mp
           ⟨n, Finset.mem_inter.mpr ⟨hn.1, M.self_mem_ancestorsOf n⟩⟩
-      simp only [toyTwoConnLowerMeasure, if_pos hf, if_neg hfocus]
+      simp only [toyTwoConnLowerMeasure, ite_eq_left hf, ite_eq_right hfocus]
       omega
   | @lowerSingle m _ hm _ =>
       have hmR := hinv.2 hm.1

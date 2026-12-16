@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.ExactStructuralConsequences
-import Boltzmann.Molecule.Section10.IntervalComponentUnions
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
+module
+
+public import Boltzmann.Molecule.Section10.ExactStructuralConsequences
+public import Boltzmann.Molecule.Section10.IntervalComponentUnions
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
 
 /-!
 # Section 11 consumers of the Section 10 interval structure
@@ -13,6 +15,8 @@ are proved here from exact membership, rather than supplied as assumptions.
 Regular and error classes are covered, including their top layers, since
 only their common clause (1b) is used. No recollision cap is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

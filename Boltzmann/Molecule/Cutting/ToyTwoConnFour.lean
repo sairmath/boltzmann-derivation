@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnFinal
-import Boltzmann.Molecule.Cutting.ToyMainTermination
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFinal
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
 
 /-!
 # Model III: the unique degree-four output
@@ -8,6 +10,8 @@ The first nonempty lower cut removes a degree-four atom. Once a lower atom
 has been removed, every later lower cut has degree three and the final UP
 phase cannot produce a degree-four output on the connected original carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -145,7 +149,7 @@ theorem ToyTwoConnRun.four_count_zero_of_removed_lower
         obtain ⟨d, hd⟩ := hremoved
         exact ⟨d, Finset.mem_sdiff.mpr ⟨(Finset.mem_sdiff.mp hd).1,
           fun h => (Finset.mem_sdiff.mp hd).2 (step.remaining_subset h)⟩⟩
-      simpa only [List.map_cons, toyUpCount_cons, hnot, if_false, zero_add, add_zero] using
+      simpa only [List.map_cons, toyUpCount_cons, hnot, ite_false, zero_add, add_zero] using
         ih (step.stateInvariant hpath hacyclic htop hbottom hmodel hinv) hnext
 
 /-- A run starting before the first cut and ending after it has exactly
@@ -171,7 +175,7 @@ theorem ToyTwoConnRun.four_count_eq_one_of_remaining_univ
           rw [hA] at hn
           exact Finset.singleton_ne_empty n hn.symm
         have hS' : st'.up.remaining = Finset.univ := by rw [step.remaining_eq, hA, Finset.sdiff_empty, hS]
-        simpa only [List.map_cons, toyUpCount_cons, hnot, if_false, add_zero] using ih hnext hS' hfin
+        simpa only [List.map_cons, toyUpCount_cons, hnot, ite_false, add_zero] using ih hnext hS' hfin
       · have hne := Finset.nonempty_iff_ne_empty.mpr hA
         have hfour := step.four_of_remaining_univ hpath hacyclic htop hbottom hmodel hinv hS hne
         have hstage : st.stage = .lower := by
@@ -187,7 +191,7 @@ theorem ToyTwoConnRun.four_count_eq_one_of_remaining_univ
           rw [step.remaining_eq] at hdnext
           exact (Finset.mem_sdiff.mp hdnext).2 (Finset.mem_inter.mp hd).1
         have hzero := run.four_count_zero_of_removed_lower hpath hacyclic htop hbottom hmodel hconn hnext hremoved
-        simp only [List.map_cons, toyUpCount_cons, hfour, if_true, hzero, zero_add]
+        simp only [List.map_cons, toyUpCount_cons, hfour, ite_true, hzero, zero_add]
 
 /-- Proposition 11.22: every complete actual run contains exactly one `{4}`.
 The positive cross count is the explicit finite version of the source's

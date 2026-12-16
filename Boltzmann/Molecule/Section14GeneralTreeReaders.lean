@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14GeneralTreePinnedIdentity
-import Boltzmann.Molecule.Section14AngularFluxBound
-import Boltzmann.Molecule.Section14SignedAngularClocks
-import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreePinnedIdentity
+public import Boltzmann.Molecule.Section14AngularFluxBound
+public import Boltzmann.Molecule.Section14SignedAngularClocks
+public import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
 
 /-!
 # Section 14: clock, energy and flux readers of the pinned-line realization
@@ -22,6 +24,8 @@ For the realization `generalTreeRealize` of the previous module:
 
 The terminal chart then reads these at the original atoms and top edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativeHemisphereFrameDerivative
+module
+
+public import Boltzmann.HardSphere.NativeHemisphereFrameDerivative
 
 /-!
 # Derivative control for the actual signed two-contact position residual
@@ -18,6 +20,8 @@ the two reciprocal relative speeds and the actual signed clock quotient.
 No smoothness, derivative, Jacobian, source or fixed-boundary-law premise
 is supplied. Injectivity and the physical boundary measure still remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

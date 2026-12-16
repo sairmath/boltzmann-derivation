@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentPhysicalRecovery
-import Boltzmann.HardSphere.Definition514AssembledResidualSelection
-import Boltzmann.HardSphere.Definition514FiniteAssemblyStructuralClosure
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentPhysicalRecovery
+public import Boltzmann.HardSphere.Definition514AssembledResidualSelection
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyStructuralClosure
 
 /-!
 # Actual retained marked recovery in the independent finite assembly
@@ -17,6 +19,8 @@ isomorphism is supplied as an additional hypothesis. This fills the
 retained-isomorphism field of the actual permutation-robust decoder, not
 the remaining physical Penrose factorization or equation-(5.61) sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

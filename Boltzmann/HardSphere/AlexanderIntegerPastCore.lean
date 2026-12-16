@@ -1,6 +1,8 @@
-import Mathlib.Data.NNReal.Basic
-import Mathlib.Data.Set.Function
-import Mathlib.Algebra.Order.Sub.Unbundled.Basic
+module
+
+public import Mathlib.Data.NNReal.Basic
+public import Mathlib.Data.Set.Function
+public import Mathlib.Algebra.Order.Sub.Unbundled.Basic
 
 /-!
 # The all-integer-past core of an injective forward semigroup
@@ -15,6 +17,8 @@ existence, or pointwise time-reversal formula is assumed. Applications to
 original hard-sphere dynamics must separately prove that this core is
 conull and identify its positive-time maps with actual source paths.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

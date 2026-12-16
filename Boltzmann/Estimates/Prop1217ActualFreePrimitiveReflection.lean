@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # Primitive pairs reflect to the original parent-convex free-cut source
@@ -10,6 +12,8 @@ parent-convex selected band and maps to the very same free output. Thus
 its native primitive pair is a primitive pair of the immediate original
 source. This is not yet transport through an O-deletion prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem q1217_actual_free_primitive_to_source
   let encode : data.incidence.Atom → F.incidence.Atom := fun a =>
     if h : a ∈ A then atoms.symm ⟨a, by simpa using h⟩ else n
   have decodeEncode (a : data.incidence.Atom) (inside : a ∈ A) : decode (encode a) = a := by
-    simp only [encode, dif_pos inside, decode, Equiv.apply_symm_apply]
+    simp only [encode, dite_eq_left inside, decode, Equiv.apply_symm_apply]
   have encodeDecode (a : F.incidence.Atom) : encode (decode a) = a := by
     apply atoms.injective
     apply Subtype.ext

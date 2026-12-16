@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualHistoryWordFilter
+module
+
+public import Boltzmann.Molecule.ActualHistoryWordFilter
 
 /-!
 # Restrict the existing collision word by a measurable history filter
@@ -9,6 +11,8 @@ the target is the original target intersected with its inverse gate reader.
 The original restricted-volume theorem supplies the new restricted law;
 no independent measure or dynamics hypothesis is introduced.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

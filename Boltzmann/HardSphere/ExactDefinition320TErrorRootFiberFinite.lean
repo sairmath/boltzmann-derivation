@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
-import Boltzmann.Molecule.ExactDefinition320TError
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
+public import Boltzmann.Molecule.ExactDefinition320TError
 
 /-!
 # Finite fixed-root fibers of the corrected error family `T^err`
@@ -23,6 +25,8 @@ the regular family.
 No cardinality estimate, no equation (3.19), no integral realization, and no
 Proposition 3.25 statement follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -226,7 +230,7 @@ theorem labeledMoleculeEquivalent_of_exactTErrorRepresentativeCode_eq
   apply labeledMoleculeEquivalent_of_eq_data_of_rootLabels
   intro line hroot
   have hline := congrFun hlabels' line
-  simp only [dif_pos hroot, Option.some.injEq, Subtype.mk.injEq] at hline
+  simp only [dite_eq_left hroot, Option.some.injEq, Subtype.mk.injEq] at hline
   exact hline.symm
 
 theorem exactTError_rootLabelSet_out_eq {parameters : Definition320TParameters}

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15AccumulatedSectorError
-import Boltzmann.HardSphere.Section15ExtendedSectorAlgebra
+module
+
+public import Boltzmann.HardSphere.Section15AccumulatedSectorError
+public import Boltzmann.HardSphere.Section15ExtendedSectorAlgebra
 
 /-!
 # Actual AE telescoping of the original finite sector error
@@ -16,6 +18,8 @@ bad-mass inequality now controls that actual density difference. No
 pointwise density-bundle equality, E semigroup premise, total-time flow
 identification, grand-canonical tail or molecular (3.20) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

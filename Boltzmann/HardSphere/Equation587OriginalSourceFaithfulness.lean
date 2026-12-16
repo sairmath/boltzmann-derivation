@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalCoherentRigidity
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalCoherentRigidity
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 
 /-!
 # Faithfulness of the original dependent class/subset/forest choices
@@ -10,6 +12,8 @@ choice. Coherent piece maps therefore imply literal source equality. This
 uses rooted rigidity and uniqueness of the original realizing leaf forest;
 no quotient by the forward glued map is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,7 +41,7 @@ private theorem tree_eq_of_readers (layer : ℕ) (positive : 1 ≤ layer)
     let top : PositiveCumulantLayerIndex (layer + 1) :=
       ⟨layer + 1, Finset.mem_Icc.mpr ⟨by omega, le_rfl⟩⟩
     have selectedEq : (selector.choose firstChoice.1).1 = (selector.choose secondChoice.1).1 := by
-      simpa only [pieceAt, top, dif_neg (Nat.not_succ_le_self layer)] using pieceEq top
+      simpa only [pieceAt, top, dite_eq_right (Nat.not_succ_le_self layer)] using pieceEq top
     have classEq : firstChoice.1 = secondChoice.1 :=
       (selector.class_choose firstChoice.1).symm.trans
         ((congrArg (definition511FAtRootClass (layerCaps parameters (layer + 1))
@@ -46,7 +50,7 @@ private theorem tree_eq_of_readers (layer : ℕ) (positive : 1 ≤ layer)
     have lowerEq : (choiceLiteralEquiv selector firstChoice).2.1 =
         (choiceLiteralEquiv selector secondChoice).2.1 := by
       have read := rootEq ⟨layer, Finset.mem_Icc.mpr ⟨Nat.zero_le _, by omega⟩⟩
-      simp only [rootsAt, dif_pos (le_refl layer)] at read
+      simp only [rootsAt, dite_eq_left (le_refl layer)] at read
       exact (rootsAt_terminal selectors firstTail).symm.trans
         (read.trans (rootsAt_terminal selectors secondTail))
     have upperEq : firstChoice = secondChoice := by
@@ -70,11 +74,11 @@ private theorem tree_eq_of_readers (layer : ℕ) (positive : 1 ≤ layer)
         · intro index
           have bound := (Finset.mem_Icc.mp index.2).2
           have read := rootEq ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, by omega⟩⟩
-          simpa only [rootsAt, dif_pos bound] using read
+          simpa only [rootsAt, dite_eq_left bound] using read
         · intro piece
           have bounds := Finset.mem_Icc.mp piece.2
           have read := pieceEq ⟨piece.1, Finset.mem_Icc.mpr ⟨bounds.1, by omega⟩⟩
-          simpa only [pieceAt, dif_pos bounds.2] using read
+          simpa only [pieceAt, dite_eq_left bounds.2] using read
     cases tails
     rfl
 

@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14RootGaussianIntegrable
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+module
+
+public import Boltzmann.Estimates.Section14RootGaussianIntegrable
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 
 /-! # Proposition 14.4: the existing Gaussian time estimate in original root coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,8 +47,8 @@ theorem section14_root_timeGaussian_integrable_and_bound {d : ℕ} {b c time : �
   have source : integrand = fun parameters => clock parameters.1 * angular parameters.2 := by
     funext parameters
     by_cases member : parameters.1 ∈ Set.Ioo 0 time
-    · simp only [integrand, clock, angular, if_pos member, Set.indicator_of_mem member]
-    · simp only [integrand, clock, if_neg member, Set.indicator_of_notMem member, zero_mul]
+    · simp only [integrand, clock, angular, ite_eq_left member, Set.indicator_of_mem member]
+    · simp only [integrand, clock, ite_eq_right member, Set.indicator_of_notMem member, zero_mul]
   have integrable : Integrable integrand mu := by
     rw [source]
     exact clockIntegrable.mul_prod angularIntegrable

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutSelection
-import Boltzmann.Molecule.Cutting.SegmentSaturation
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutSelection
+public import Boltzmann.Molecule.Cutting.SegmentSaturation
 
 /-!
 # The selected carrier in the actual general-cut incidence
@@ -14,6 +16,8 @@ All segments and port forms here belong to the constructed general-cut
 incidence. These statements do not compare them with a legacy cut state
 of the original incidence or prescribe any later cutting sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

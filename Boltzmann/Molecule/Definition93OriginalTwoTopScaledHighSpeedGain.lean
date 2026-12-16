@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
 
 /-!
 # Original two-fixed-top scaled high-speed gain
@@ -29,6 +31,8 @@ sphere factor already inside the native event theorem is not duplicated.
 This is an actual regular-source estimate, not an unrestricted Delta or
 every mixed-fixed-fiber identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -198,7 +202,7 @@ theorem lintegral_retainedFixedTopKernel_scaled_high_speed_le
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

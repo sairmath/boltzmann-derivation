@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Exact regular placement multiplicity from the existing root rigidity
@@ -9,6 +11,8 @@ of two root-fixed relabelings forces equality of the original permutations.
 The existing orbit equivalence then gives the original factorial and the
 full permutation numerator, without assuming a constant Penrose term.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

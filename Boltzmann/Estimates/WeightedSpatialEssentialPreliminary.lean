@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.WeightedBolPreliminary
-import Boltzmann.Estimates.SpatialEssentialTimeLSC
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.WeightedBolPreliminary
+public import Boltzmann.Estimates.SpatialEssentialTimeLSC
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Finite localized spatial-essential sums with every velocity retained
@@ -19,6 +21,8 @@ The finite preliminary constant may depend on the localization scale;
 no uniform-scale evolution, finite unweighted norm, ordinary-supremum
 identification, or uncountable intersection of spatial AE sets is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

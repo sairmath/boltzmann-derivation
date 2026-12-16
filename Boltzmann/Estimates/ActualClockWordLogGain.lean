@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualClockWordProduct
-import Boltzmann.Estimates.ActualClockCoefficientProduct
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Estimates.ActualClockWordProduct
+public import Boltzmann.Estimates.ActualClockCoefficientProduct
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The actual clock-word product as a literal logarithmic gain
@@ -17,6 +19,8 @@ the real epsilon exponent is exactly the sum of the consumed exponents.
 No physical goodCount, source law, finite remainder or uniform terminal
 bound is supplied or claimed. UNCOMPILED scratch draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

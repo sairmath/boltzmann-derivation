@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCounts
 
 /-!
 # Ambient lower ov-components that contain the actual seeds
@@ -19,6 +21,8 @@ different quantifier in Definition 8.4(3), or transport a detached raw
 incidence. In particular the old uncut ambient relation is not substituted
 for the current-state adjacency.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

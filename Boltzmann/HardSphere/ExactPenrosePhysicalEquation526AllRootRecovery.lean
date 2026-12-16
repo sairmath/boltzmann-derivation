@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
-import Boltzmann.HardSphere.RootedPenroseAllLinesRootTransport
-import Boltzmann.HardSphere.SingleLayerRerootingRecovery
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+public import Boltzmann.HardSphere.RootedPenroseAllLinesRootTransport
+public import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 
 /-!
 # Conditional all-root recovery for physical equation (5.26)
@@ -21,6 +23,8 @@ physical-label-preserving isomorphism.
 No raw physical source is asserted to satisfy the normalization, and no
 inhabitance or full pair-faithfulness claim is made.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

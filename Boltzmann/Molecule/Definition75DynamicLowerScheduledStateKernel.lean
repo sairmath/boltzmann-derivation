@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition75DynamicLowerStateKernel
-import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
-import Boltzmann.Molecule.Definition75ScheduledDynamicLowerTime
+module
+
+public import Boltzmann.Molecule.Definition75DynamicLowerStateKernel
+public import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
+public import Boltzmann.Molecule.Definition75ScheduledDynamicLowerTime
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

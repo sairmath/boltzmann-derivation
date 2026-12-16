@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
-import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
-import Boltzmann.HardSphere.AlexanderMatchingEndcaps
-import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
+public import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
+public import Boltzmann.HardSphere.AlexanderMatchingEndcaps
+public import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
 
 /-!
 # Actual open local existence neighborhoods in the full ordinary quotient
@@ -17,6 +19,8 @@ This is uniform local existence near each initial class. It is not yet
 openness of the entire existence domain for an arbitrary fixed horizon;
 that requires finite continuation through successive actual local blocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

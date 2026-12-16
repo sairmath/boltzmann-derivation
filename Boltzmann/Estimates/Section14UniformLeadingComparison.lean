@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14UniformSameRepresentativeApproximation
-import Boltzmann.Estimates.Section14FiniteInputReplacement
-import Boltzmann.Estimates.Section14LeadingErrorBudget
+module
+
+public import Boltzmann.Estimates.Section14UniformSameRepresentativeApproximation
+public import Boltzmann.Estimates.Section14FiniteInputReplacement
+public import Boltzmann.Estimates.Section14LeadingErrorBudget
 
 /-! # Equation (14.27): the actual finite leading comparison from the preceding-layer error -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

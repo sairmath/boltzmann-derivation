@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
-import Mathlib.Topology.MetricSpace.Lipschitz
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
+public import Mathlib.Topology.MetricSpace.Lipschitz
 
 /-!
 # A finite nonnegative Gaussian density from a weighted real representative
@@ -16,6 +18,8 @@ bounds and actual finite collision integrals everywhere. It is not
 identified with the original exceptional values and is not assumed
 to satisfy a classical equation or an ordinary Bol-norm estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

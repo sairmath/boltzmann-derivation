@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
-import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
-import Boltzmann.Molecule.Section14ChoiceTwoGainPackageInstanceCounts
-import Boltzmann.Molecule.Section14RegularizedPairCount
-import Boltzmann.Molecule.Section14CyclicClusterBudget
-import Boltzmann.Molecule.Section14FixedTopRegularizedPeel
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+public import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
+public import Boltzmann.Molecule.Section14ChoiceTwoGainPackageInstanceCounts
+public import Boltzmann.Molecule.Section14RegularizedPairCount
+public import Boltzmann.Molecule.Section14CyclicClusterBudget
+public import Boltzmann.Molecule.Section14FixedTopRegularizedPeel
 
 /-!
 # The Choice 2 gain package of an exact `T` representative (node B5p)
@@ -48,6 +50,8 @@ which gives `choiceTwo_gainPackage_exists`.
   certificate of every `{2}`, `{3}`, `{33A}` step;
 * `choiceTwo_gainPackage_exists`: the package (frozen head of node B5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

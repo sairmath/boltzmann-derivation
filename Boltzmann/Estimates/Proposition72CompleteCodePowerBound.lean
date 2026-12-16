@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Complete fixed-profile finite-code bound with one exponential atom factor
@@ -10,6 +12,8 @@ profile sums, not a molecule-counting or encoding hypothesis. The forest
 constant is independent of the number of layers. The original-real-scale
 application must derive these numerical inputs from its original source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -28,7 +32,7 @@ private theorem product_power_budget {Index : Type*} [Fintype Index]
     (∏ k, factor k) ≤ q ^ (exponent * rho) := by
   calc
     _ ≤ ∏ k, q ^ (exponent * weight k) :=
-      Finset.prod_le_prod (fun k _ => nonnegative k) (fun k _ => individual k)
+      Finset.prod_le_prod₀ (fun k _ => nonnegative k) (fun k _ => individual k)
     _ = q ^ (exponent * ∑ k, weight k) := by
       rw [Finset.prod_pow_eq_pow_sum, Finset.mul_sum]
     _ ≤ _ := pow_le_pow_right₀ large (Nat.mul_le_mul_left _ budget)

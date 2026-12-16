@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopBottomPeelFiber
+module
+
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelFiber
 
 /-!
 # The bottom-sided fixed-leaf step law of a fixed-top source
@@ -26,6 +28,8 @@ native top law. Proof:
 
 Not claimed: a leaf with fixed ends on both sides, any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,11 +76,11 @@ local notation "fixedPath" =>
 
 variable {d : ℕ}
 
-private instance phaseVolume_sigmaFinite' : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite' : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance piVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance piVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -189,7 +193,7 @@ theorem measurable_copiedLeafIntegral (epsilon : ℝ)
   have hBottomInput : Measurable (fun free : Definition73AllEdgeRealAssociatedVariables d (OutT) =>
       fun edge : FixedBottomEdge (OutF) =>
         copiedBoundaryAt data wf S d fixed free ⟨edge.1.val, edge.property⟩) :=
-    measurable_pi_lambda _ fun edge =>
+    Measurable.of_eval fun edge =>
       (measurable_pi_apply _).comp (measurable_copiedBoundaryAt data wf S fixed)
   exact measurable_parameter_lintegral'' _ _ hBottomInput
     (hQ.comp (measurable_recoverOriginalCutPair data wf S d))

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2Connected
-import Boltzmann.Molecule.Cutting.Section15Select2ProperDegrees
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2Connected
+public import Boltzmann.Molecule.Cutting.Section15Select2ProperDegrees
 
 /-!
 # Section 15: every actual SELECT2 component retains an original seed
@@ -12,6 +14,8 @@ This is the source of the full-component budget: a component consisting
 entirely of degree-four atoms cannot be represented only by degree-three
 seeds. No assumed component count or chosen final witness is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
-import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+public import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
 
 /-!
 # Forward null images of the actual AE cluster product on its full support
@@ -18,6 +20,8 @@ with no legacy total dynamics realization. Existing pointwise finite-path
 and collision null-image results supply the proof; no later analytic
 estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

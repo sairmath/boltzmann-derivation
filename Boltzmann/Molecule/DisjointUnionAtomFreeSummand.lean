@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.DisjointUnion
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.EmptyLineMolecule
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.DisjointUnion
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.EmptyLineMolecule
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Adjoining the atom-free summand
@@ -35,6 +37,8 @@ The edge carrier is genuinely different -- the summand contributes one edge --
 so segment statements are phrased for edges named by the molecule rather than
 as an equivalence of carriers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -259,7 +263,6 @@ theorem lineCrossesAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
   rw [LayerData.lineCrossesAt_iff_endpointIndex,
     LayerData.lineCrossesAt_iff_endpointIndex,
     disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
-  exact Iff.rfl
 
 /-! ## Local incidences at a collision come from the molecule -/
 
@@ -619,7 +622,6 @@ theorem lineOccursAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
   rw [LayerData.lineOccursAt_iff_endpointIndex,
     LayerData.lineOccursAt_iff_endpointIndex,
     disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
-  exact Iff.rfl
 
 /-- The summand's line occurs in no layer of the coproduct. -/
 theorem not_lineOccursAt_inrLine (hlt : M.layers.bounds.ellLo <
@@ -989,14 +991,14 @@ theorem definition320ClauseDAt_withAtomFreeLine (h : M.WellFormed)
   classical
   by_cases hbottom : layer = M.layers.bounds.bottom
   · have hbottom' : layer = M.withAtomFreeLine.layers.bounds.bottom := hbottom
-    have hsource : M.Definition320ClauseDBottom h := Eq.mp (if_pos hbottom) hclause
-    exact Eq.mpr (if_pos hbottom')
+    have hsource : M.Definition320ClauseDBottom h := Eq.mp (ite_eq_left hbottom) hclause
+    exact Eq.mpr (ite_eq_left hbottom')
       (definition320ClauseDBottom_withAtomFreeLine M h hunion hlt hsource)
   · have hbottom' : ¬ layer = M.withAtomFreeLine.layers.bounds.bottom := hbottom
     have hsource : ∃ previous, M.Definition320ClauseDAbove layer previous :=
-      Eq.mp (if_neg hbottom) hclause
+      Eq.mp (ite_eq_right hbottom) hclause
     obtain ⟨previous, habove⟩ := hsource
-    exact Eq.mpr (if_neg hbottom') ⟨previous,
+    exact Eq.mpr (ite_eq_right hbottom') ⟨previous,
       definition320ClauseDAbove_withAtomFreeLine M hlt layer previous habove⟩
 
 /-! ## Interface for the cluster data
@@ -1143,7 +1145,7 @@ private noncomputable def bottomLayerLineEquiv_withAtomFreeLine
       bottomLayerLineMap_withAtomFreeLine_surjective M hlt⟩
 
 @[simp]
-private theorem bottomLayerLineEquiv_withAtomFreeLine_apply
+theorem bottomLayerLineEquiv_withAtomFreeLine_apply
     (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
     (line : M.BottomLayerLine) :
     (bottomLayerLineEquiv_withAtomFreeLine M hlt line).1 =
@@ -1206,7 +1208,7 @@ private noncomputable def bottomInitialLinkEdgeEquiv_withAtomFreeLine
     (isBottomInitialLinkEdge_withAtomFreeLine_iff M h hunion hlt link).symm
 
 @[simp]
-private theorem bottomInitialLinkEdgeEquiv_withAtomFreeLine_apply
+theorem bottomInitialLinkEdgeEquiv_withAtomFreeLine_apply
     (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
     (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
     (edge : M.BottomInitialLinkEdge h) :
@@ -1379,7 +1381,6 @@ theorem withAtomFreeFreshLine_isRootLine_inl_iff (M : LabeledMolecule)
       M.data.layers.IsRootLine line
   unfold LayerData.IsRootLine
   rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-  rfl
 
 /-- The newly adjoined atom-free line is not a root line. -/
 theorem withAtomFreeFreshLine_not_isRootLine_inr (M : LabeledMolecule)

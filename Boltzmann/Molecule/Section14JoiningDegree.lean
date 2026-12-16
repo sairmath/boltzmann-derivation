@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14JoiningBranches
-import Boltzmann.Molecule.Section14EarlierClusterSegments
-import Boltzmann.Molecule.Section14RootUncutSegments
+module
+
+public import Boltzmann.Molecule.Section14JoiningBranches
+public import Boltzmann.Molecule.Section14EarlierClusterSegments
+public import Boltzmann.Molecule.Section14RootUncutSegments
 
 /-!
 # The unique joining O-atom has degree three at its actual cut state
@@ -10,6 +12,8 @@ branch either carries an initial root fixed end or has an actual removed
 atom. It contributes one fixed port, and regularity excludes two fixed
 ports on this same serial branch. Thus the joining O-atom has degree three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -204,7 +208,7 @@ theorem joining_o_degree_three (atom : M.data.incidence.OAtom) :
   have regular := Section14RootSegment.incidence_isRegular (Root) (Boundary).wellFormed.linePathWellFormed uniqueFixed
   have notC : M.data.incidence.atomKind atom.val ≠ .C := by rw [atom.property]; decide
   have owner : atomOwner M member atom.val = oOwner M member atom := by
-    simp only [atomOwner, dif_neg notC]
+    simp only [atomOwner, dite_eq_right notC]
   have alive : atom.val ∈ S := by
     apply Finset.mem_filter.mpr
     exact ⟨Finset.mem_univ _, by rw [owner]⟩

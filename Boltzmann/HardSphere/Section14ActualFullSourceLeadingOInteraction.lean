@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualLeadingCollisionCaps
-import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
-import Boltzmann.HardSphere.Section5ActualPairGateMeasurability
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.HardSphere.Section14ActualLeadingCollisionCaps
+public import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
+public import Boltzmann.HardSphere.Section5ActualPairGateMeasurability
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # Actual old O interactions on the original full-source leading branch
@@ -23,6 +25,8 @@ its entire untouched complement. Natural old-O contact excludes no-overlap;
 the all-query guard excludes truncated-overlap. No absence of cross contacts,
 flow matching, supplied graph embedding or target gate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -630,7 +634,7 @@ private theorem originalAmbientInitial_quasiMeasurePreserving {d : ℕ}
     (bounds : ∀ line, M.molecule.labels line ∈ Finset.Icc 1 N) (tau : PositiveLayerWidth)
     (schedule : M.molecule.data.incidence.Definition73AtomLinearization)
     (presentations : M.molecule.data.incidence.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
-    Measure.QuasiMeasurePreserving (originalAmbientInitial M bounds (d := d) tau)
+    MeasureTheory.QuasiMeasurePreserving (originalAmbientInitial M bounds (d := d) tau)
       (((schedule.definition73ScheduledRegularJointMeasure presentations epsilon).restrict
         {state | state.2 ∈ definition73RealAssociatedTimeDomain M.molecule.data.layers tau}).prod volume) volume := by
   let domain : Set (Definition73AllEdgeRealAssociatedVariables d M.molecule.data.incidence) :=
@@ -651,7 +655,7 @@ private theorem originalAmbientInitial_quasiMeasurePreserving {d : ℕ}
   have same : Fintype.ofFinite M.molecule.data.incidence.BottomEnd =
       Subtype.fintype M.molecule.data.incidence.IsBottomEnd := Subsingleton.elim _ _
   rw [same] at law
-  have bottomQMP : Measure.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
+  have bottomQMP : MeasureTheory.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
     refine ⟨measurable_definition73BottomEndPhaseRestriction.comp measurable_fst, ?_⟩
     rw [law]
     exact Measure.absolutelyContinuous_restrict

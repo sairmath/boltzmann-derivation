@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathCore
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Molecule.DeletedClusters
-import Mathlib.Combinatorics.SimpleGraph.Hasse
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCore
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Molecule.DeletedClusters
+public import Mathlib.Combinatorics.SimpleGraph.Hasse
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # The original alternating core is a path
@@ -13,6 +15,8 @@ Both the simple graph and the literal bond multigraph are forests. Every
 original line and edge belongs to this connected core, including the two
 boundary lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -105,7 +109,7 @@ private theorem pathGraph_acyclic (n : ℕ) : (SimpleGraph.pathGraph n).IsAcycli
 /-- The original atom bond graph is a connected, acyclic path. -/
 theorem bond_tree (m : ℕ) : ((raw m).bondSimpleGraph Finset.univ).IsTree :=
   (bondPathIso m).isTree_iff.mpr
-    ⟨SimpleGraph.pathGraph_connected (2 * m), pathGraph_acyclic _⟩
+    ⟨SimpleGraph.connected_pathGraph_add_one (2 * m), pathGraph_acyclic _⟩
 
 /-- The literal bond multigraph is a forest, retaining the original edge
 identity at each consecutive pair of atoms. -/

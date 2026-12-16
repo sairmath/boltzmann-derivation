@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualIncidentEndGaussian
-import Boltzmann.Estimates.ActualCrossLayerGaussianAbsorption
+module
+
+public import Boltzmann.Estimates.ActualIncidentEndGaussian
+public import Boltzmann.Estimates.ActualCrossLayerGaussianAbsorption
 
 /-!
 # The original two-case multilayer boundary Gaussian
@@ -20,6 +22,8 @@ final bottom energy but do not contribute to either incident prefactor.
 Only local energy conservation is used: no momentum or speed cutoff.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

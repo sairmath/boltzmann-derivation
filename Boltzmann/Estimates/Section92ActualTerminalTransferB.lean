@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualEventSectorB
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+module
+
+public import Boltzmann.Estimates.Section92ActualEventSectorB
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
 
 /-!
 # The terminal transfer of the extended fold
@@ -58,6 +60,8 @@ isolated nodes.
 
 Nonclaims: no terminal event mass is produced here, and no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

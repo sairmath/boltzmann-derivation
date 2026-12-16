@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217NonePLAscent
-import Boltzmann.Estimates.Prop1217NoneSelectedLines
-import Boltzmann.Estimates.Prop1213ActualThinRangeCount
-import Boltzmann.Estimates.Prop1213ActualEta
+module
+
+public import Boltzmann.Estimates.Prop1217NonePLAscent
+public import Boltzmann.Estimates.Prop1217NoneSelectedLines
+public import Boltzmann.Estimates.Prop1213ActualThinRangeCount
+public import Boltzmann.Estimates.Prop1213ActualEta
 
 /-!
 # Original none-middle numerical cost under the actual smallness stop
@@ -11,6 +13,8 @@ The selector's smallness stopping test supplies the original eta term;
 the same actual O-prefix, recollision budget and thin-range count pay all
 remaining terms. The bottom-layer stopping alternative stays separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

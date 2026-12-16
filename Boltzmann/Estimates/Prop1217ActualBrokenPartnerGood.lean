@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualLinkedSegmentsGoodStep
+module
+
+public import Boltzmann.Estimates.Prop1217ActualLinkedSegmentsGoodStep
 
 /-!
 # An already-cut linked partner supplies actual earlier history
@@ -9,6 +11,8 @@ cut strictly precedes the current step. That cut supplies a genuine live
 port on the SAME tally. No shape assumption is made about this earlier
 Option 1 piece; only the retained current first-cut shape is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

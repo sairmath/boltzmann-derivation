@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftLinePath
-import Boltzmann.Molecule.Section14GraftParentAcyclic
+module
+
+public import Boltzmann.Molecule.Section14GraftLinePath
+public import Boltzmann.Molecule.Section14GraftParentAcyclic
 
 /-! # Proposition 14.4: the complete first-layer original labeled graft molecule -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,12 +66,12 @@ private def labels : LineLabeling (incidence branches kind) ℕ where
         by_cases firstRoot : first = rootLine branches kind
         · by_cases secondRoot : second = rootLine branches kind
           · exact firstRoot.trans secondRoot.symm
-          · simp only [firstRoot, secondRoot, if_true, if_false] at equal
+          · simp only [firstRoot, secondRoot, ite_true, ite_false] at equal
             omega
         · by_cases secondRoot : second = rootLine branches kind
-          · simp only [firstRoot, secondRoot, if_true, if_false] at equal
+          · simp only [firstRoot, secondRoot, ite_true, ite_false] at equal
             omega
-          · simp only [firstRoot, secondRoot, if_false] at equal
+          · simp only [firstRoot, secondRoot, ite_false] at equal
             apply Identity.equivFin.injective
             apply Fin.ext
             exact Nat.add_right_cancel equal }
@@ -95,7 +99,7 @@ theorem uniqueRoot : MoleculeData.HasUniqueRootLabeledOne (molecule branches kin
   · intro line root
     have equal := (isRoot_iff branches kind line).mp root
     change (if line = rootLine branches kind then 1 else line.val.val + 2) = 1
-    exact if_pos equal
+    exact ite_eq_left equal
 
 /-- The original intrinsic root-line choice recovers the constructed line. -/
 theorem intrinsicRootLine : (molecule branches kind).section14RootLine (uniqueRoot branches kind) = rootLine branches kind :=

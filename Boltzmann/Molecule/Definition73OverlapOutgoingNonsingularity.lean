@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition73LocalPhaseTimeBridge
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedPostL1Adapter
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalOrbitAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedPostL1Adapter
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalOrbitAssembly
 
 /-!
 # Paper-root zero-extended actual-error consumer
@@ -17,6 +19,8 @@ equation-(5.39) identity and regular/upper orbit summability remain explicit
 here.  No realized support, full flow, equation (5.6), positivity, or orbit
 coverage is constructed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

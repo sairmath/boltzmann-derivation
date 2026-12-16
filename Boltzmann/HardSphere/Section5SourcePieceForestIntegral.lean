@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePiecePositiveIntegral
-import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
+module
+
+public import Boltzmann.HardSphere.Section5SourcePiecePositiveIntegral
+public import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
 
 /-!
 # Literal original-forest input in the actual positive piece-product integral
@@ -11,6 +13,8 @@ the first piece; its existing literal link equivalence identifies the input
 before applying the proved operator/measure consumer. No outer weighted
 class multiplicity or physical recurrence is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

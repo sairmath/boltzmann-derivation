@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
-import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
+public import Boltzmann.Estimates.ActualFixedTopOCompositeSharpAmbientNormGain
 
 /-!
 # Actual whole-{3} O components: legal composite-event gain
@@ -38,6 +40,8 @@ fullness or fixed-port premise is assumed. Other source components,
 including isolated empty edges, are untouched. This is not a C/O closure,
 arbitrary Borel trace, physical Delta or fixed-fiber profile theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -179,6 +183,9 @@ theorem exists_actual_joint_kernel_and_composite_sharp_gain
         exact Filter.Eventually.of_forall fun fixed => by
           simpa only [Real.norm_eq_abs, ActualOCompositeWeakEvent.legalPair, Kernel.comap_apply]
             using (facts.2.2.1 (chart fixed)).2
+        exact Measurable.aestronglyMeasurable (by
+          simpa only [ActualOCompositeWeakEvent.legalPair, Function.comp_def, Kernel.comap_apply]
+            using facts.2.1.comp chart.measurable)
   · let chart := ActualSingleFixedNativeChart.fixedBottomChart
       atom presentations fixed_shape d
     refine ⟨(retainedFixedBottomKernel (d := d) schedule presentations epsilon).comap
@@ -209,6 +216,9 @@ theorem exists_actual_joint_kernel_and_composite_sharp_gain
           simpa only [Real.norm_eq_abs, ActualOCompositeWeakEvent.event,
             ActualOCompositeWeakEvent.legalPair, externalOrder, Kernel.comap_apply] using
               (facts.2.2.1 (chart fixed)).2
+        exact Measurable.aestronglyMeasurable (by
+          simpa only [ActualOCompositeWeakEvent.event, ActualOCompositeWeakEvent.legalPair,
+            externalOrder, Function.comp_def, Kernel.comap_apply] using facts.2.1.comp chart.measurable)
 
 end
 

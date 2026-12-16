@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
-import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
+public import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
 
 /-!
 # Actual leaf boundary data of the original recursive mixed weight
@@ -9,6 +11,8 @@ the actual recursive forest map, and expose the same original nested weight
 with that leaf convention as an argument. The readback theorem identifies
 this function with the existing original weight for every supplied family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentDownBoundary
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentDownBoundary
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # No repeated segment intersections after root regularization
@@ -10,6 +12,8 @@ same-side ports are unique, and opposite-side ports are the unchanged
 O-serial pair. Thus original Proposition 10.4(2) passes to the literal
 Point 4 output, including mixed C/O molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

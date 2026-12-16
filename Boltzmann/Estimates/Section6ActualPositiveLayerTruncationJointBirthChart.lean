@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
-import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
+public import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # The actual appended truncation source's birth configuration chart
@@ -12,6 +14,8 @@ output chart's last assembly map. Only the input chart shears the new terminal
 coordinates backwards by their original birth time i * tau. No physical
 support, fiber identity, density, or target integral is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -228,18 +232,18 @@ private def pieceIndexEquiv :
       change (if bounded : piece.1 ≤ i.1 then
         Sum.inl (priorIndex nextBound (actualJointBirthLowerPieceIndex nextBound piece) bounded)
         else Sum.inr PUnit.unit) = Sum.inl piece
-      rw [dif_pos (Finset.mem_Icc.mp piece.2).2]
+      rw [dite_eq_left (Finset.mem_Icc.mp piece.2).2]
       exact congrArg Sum.inl (prior_include nextBound piece)
     | inr unitValue =>
       cases unitValue
       dsimp only
-      rw [dif_neg (by change ¬ i.1 + 1 ≤ i.1; omega)]
+      rw [dite_eq_right (by change ¬ i.1 + 1 ≤ i.1; omega)]
   right_inv piece := by
     dsimp only
     by_cases bounded : piece.1 ≤ i.1
-    · rw [dif_pos bounded]
+    · rw [dite_eq_left bounded]
       exact Subtype.ext rfl
-    · rw [dif_neg bounded]
+    · rw [dite_eq_right bounded]
       apply Subtype.ext
       have upper := (Finset.mem_Icc.mp piece.2).2
       change piece.1 ≤ i.1 + 1 at upper

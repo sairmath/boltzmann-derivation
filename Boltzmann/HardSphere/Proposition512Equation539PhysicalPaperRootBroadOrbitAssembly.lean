@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootBroadReindexingProvenance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorFiniteSummabilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalOrbitAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootBroadReindexingProvenance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorFiniteSummabilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalOrbitAssembly
 
 /-!
 # Broad physical orbit assembly from paper-root class-first provenance
@@ -27,6 +29,8 @@ taken unchanged from the support-aware regular bridge.  The supplied generic
 physical actual-error Tonelli assembly and all remaining support-aware
 regular source data are unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

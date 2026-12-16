@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Sums
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526BijectionBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Sums
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526BijectionBoundary
 
 /-!
 # Strict physical summation transport for equation (5.26)
@@ -17,6 +19,8 @@ give the signed-series reindexing.
 Nothing here constructs the split-span boundary or performs the later
 Definition-3.3 non-root-label averaging.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

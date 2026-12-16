@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.Molecule.DeletedClusterGraphComponents
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
 
 /-!
 # Exact cluster paths avoiding one original O-atom
@@ -11,6 +13,8 @@ multigraph with that literal O-atom edge erased. The forest condition
 therefore forbids switching its two serial branches. Every edge identity,
 including a parallel O-atom or a loop, remains present in the argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

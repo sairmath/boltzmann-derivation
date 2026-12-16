@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537RegularNormalizedRetainedProjection
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial
+module
+
+public import Boltzmann.HardSphere.Definition537RegularNormalizedRetainedProjection
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial
 
 /-!
 # Realized regular subset covariance from a pointwise family
@@ -40,6 +42,8 @@ functoriality of the chosen equation-(5.26) split under relabeling.
 This is a change of shape and it increases the assumption count from one to
 two.  Nothing becomes unconditional.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

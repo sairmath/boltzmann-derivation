@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentTopInput
-import Boltzmann.Molecule.Section14RootSegmentPhases
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentTopInput
+public import Boltzmann.Molecule.Section14RootSegmentPhases
 
 /-!
 # The native regularized source on the original complementary top volume
@@ -12,6 +14,8 @@ top tuple. This is an unconditional native-source identity at every root.
 The remaining comparison is between the actual backward recursions; no
 such equality is assumed or concluded in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.Dynamics.Ergodic.MeasurePreserving
+module
+
+public import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 
 /-!
 # Integral and L1 formulas for one genuine partial-equivalence source fiber
@@ -23,6 +25,8 @@ fiber, not with a sum over many branches. No countable-series conclusion,
 selected-map measurability, dynamics existence or full transport law is
 assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

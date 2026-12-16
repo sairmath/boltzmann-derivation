@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePieceOperatorComposition
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceOperatorComposition
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Original nonroot integration of the actual source-piece operator product
@@ -11,6 +13,8 @@ by its actual nonroot volume equivalence. The original epsilon prefactor
 is retained. Real integrability is equivalent on these sections; no
 integrability is inferred from a totalized integral equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

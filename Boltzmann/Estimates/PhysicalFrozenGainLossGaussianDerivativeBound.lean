@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossSpatialDerivative
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossSpatialDerivative
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 
 /-!
 # One-schedule Gaussian bound for the genuine physical frozen derivative
@@ -19,6 +21,8 @@ its tail length before the gain integral. The fixed b/2 moment coefficient
 is not another iteration reserve. Both real and packaged positive steps
 have the SAME genuine derivative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

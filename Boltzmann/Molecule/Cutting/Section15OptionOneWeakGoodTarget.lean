@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCountsMacro
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyPieces
-import Boltzmann.Molecule.Cutting.Section15WeakGoodThree
-import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCountsMacro
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyPieces
+public import Boltzmann.Molecule.Cutting.Section15WeakGoodThree
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
 
 /-!
 # Option 1: charged ordinary atoms satisfy the source weak-three criterion
@@ -14,6 +16,8 @@ distinct-end witnesses and vacuous inequalities, not excluded by a new
 nonempty-support premise. This is an original-piece criterion, not yet a
 native complete-output reader theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -119,11 +123,11 @@ theorem section15OptionOneWeakGood_target
            (orientation.childAtom bond.val = a ∧ orientation.parentAtom bond.val = b.val)) := by
         by_cases order : rank (orientation.parentAtom bond.val) ≤ rank (orientation.childAtom bond.val)
         · have target : orientation.childAtom bond.val = a := by
-            simpa only [if_pos order] using targetEqual
+            simpa only [ite_eq_left order] using targetEqual
           exact ⟨⟨orientation.parentAtom bond.val, endpoints.1⟩,
             target ▸ distinct, target ▸ order, Or.inr ⟨target, rfl⟩⟩
         · have target : orientation.parentAtom bond.val = a := by
-            simpa only [if_neg order] using targetEqual
+            simpa only [ite_eq_right order] using targetEqual
           exact ⟨⟨orientation.childAtom bond.val, endpoints.2⟩,
             target ▸ Ne.symm distinct, target ▸ (Nat.le_of_lt (Nat.lt_of_not_ge order)),
             Or.inl ⟨target, rfl⟩⟩

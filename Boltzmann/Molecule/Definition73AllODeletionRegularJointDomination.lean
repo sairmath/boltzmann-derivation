@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Actual all-O deletion: regular joint-measure domination
@@ -24,6 +26,8 @@ These are regular-only measures integrating all bottom phases, not the
 unrestricted Delta operator, fixed-end disintegration, a cutting
 factorization or full Proposition 8.18. No physical acceptance is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

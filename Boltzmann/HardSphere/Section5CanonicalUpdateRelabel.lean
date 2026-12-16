@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
-import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
+public import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
 
 /-!
 # Exact ambient relabeling of the molecule's own geometric update
@@ -9,6 +11,8 @@ The underlying molecule data and selected geometric path are unchanged;
 only the ambient input and output names move. This supplies the flow part
 of the nonroot normalization step without any supplied covariance premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

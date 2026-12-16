@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217OriginalWeakPairCount
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalWeakPairCount
 
 /-!
 # Attach the actual cut history to unchanged original physical data
@@ -10,6 +12,8 @@ the free-first tree order, and free/bond ports in the recorded state at
 which each piece was cut. Both history readers are exact. This does not
 assert that arbitrary pre-filled history fields of D were faithful.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

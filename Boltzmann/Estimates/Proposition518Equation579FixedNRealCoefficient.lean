@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Fixed-particle-number real coefficient in equation (5.79)
@@ -65,6 +67,8 @@ full signed equation (5.79), estimate (5.71), printed (5.81), full printed
 (5.82), Proposition 5.18, the zero-time correlation bound, or Theorem 1.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Molecule Boltzmann.Statistical MeasureTheory
@@ -82,7 +86,7 @@ private theorem retainedTailCoverageIndicator_le_one
     retainedTailCoverageIndicator retained tail epsilon ≤ 1 := by
   classical
   unfold retainedTailCoverageIndicator
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro p _
     split_ifs <;> simp
   · intro p _

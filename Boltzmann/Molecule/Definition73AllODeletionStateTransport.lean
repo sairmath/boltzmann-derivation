@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Actual regular states along an entire certified all-O deletion
@@ -30,6 +32,8 @@ This constructs state transport and its regularity/order invariants,
 not an iterated trajectory equality, physical grazing removal, singular
 measure identity, shortened Footnote 6 oracle or prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

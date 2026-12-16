@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.SmallSoleComponentIso
-import Boltzmann.Molecule.RetainedTopIsoSource
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+module
+
+public import Boltzmann.Molecule.SmallSoleComponentIso
+public import Boltzmann.Molecule.RetainedTopIsoSource
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
 
 /-!
 # The actual sole component has its own retained source
@@ -11,6 +13,8 @@ then the existing every-input retained source covariance applies. The state
 map is the actual component decoder, not a freely chosen same-size carrier.
 No source, AE, volume or schedule/presentation matching premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

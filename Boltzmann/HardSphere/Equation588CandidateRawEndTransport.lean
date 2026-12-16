@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
+module
+
+public import Boltzmann.HardSphere.Equation588GlobalLineEdgeFiber
 
 /-!
 # Equation (5.88): candidate raw endpoint transport
@@ -22,6 +24,8 @@ global uniqueness of line ends, no `LineEndWellFormed`, no
 `LinePathWellFormed`, no layer data or molecule package, and does not assert
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

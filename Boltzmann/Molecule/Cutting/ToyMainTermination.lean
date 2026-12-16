@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainMono
-import Boltzmann.Molecule.Cutting.ToyMainLower
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainMono
+public import Boltzmann.Molecule.Cutting.ToyMainLower
 
 /-!
 # Termination of the model-I state machine
@@ -9,6 +11,8 @@ The final lower sweep cannot get stuck: if any lower atoms survive after the
 upper layer is removed, connectedness of the original molecule gives an
 actual cut boundary, whose surviving endpoint has degree three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

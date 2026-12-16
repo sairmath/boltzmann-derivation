@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
+module
+
+public import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
 
 /-!
 # The printed position, velocity and layer support is compact
@@ -13,6 +15,8 @@ No continuity, physical source law or extra bound on the number of layers
 is needed. The radius can be any real number; an impossible support simply
 forces the corresponding values of Q to vanish.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RegularContactPositionSurface
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
-import Boltzmann.HardSphere.SphereReflection
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactPositionSurface
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
+public import Boltzmann.HardSphere.SphereReflection
 
 /-!
 # The first-fixed position/sphere formula in the original serial order
@@ -21,6 +23,8 @@ disintegration premise, contact-existence assumption, or fiber L1 premise
 is introduced. This local formula does not identify a molecule source,
 cancel its epsilon normalization, or prove a native cut-composition law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

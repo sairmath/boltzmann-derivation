@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PhysicalGaussianDerivativeCauchy
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Mathlib.Analysis.Calculus.UniformLimitsDeriv
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDerivativeCauchy
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 
 /-!
 # The measurable derivative limit of the actual physical iteration
@@ -23,6 +25,8 @@ That conditional consumer requires genuine pointwise value convergence,
 not derivative continuity. No additional density is chosen and no
 existing density, horizon, equation, or ordinary Bol norm is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,21 +114,21 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_derivative_
     measurable_intervalSpatialFDeriv (hiter n).1 (fun t ht z => ((hiter n).2.2.2 t ht z).1)
   have hFCauchy (p : ℝ × PhasePoint d) : CauchySeq (fun n : ℕ => F n p) := by
     by_cases hp : p.1 ∈ Icc 0 T
-    · simpa only [F, intervalSpatialFDeriv, if_pos hp] using hCauchy p.1 hp p.2
-    · simpa only [F, intervalSpatialFDeriv, if_neg hp] using
+    · simpa only [F, intervalSpatialFDeriv, ite_eq_left hp] using hCauchy p.1 hp p.2
+    · simpa only [F, intervalSpatialFDeriv, ite_eq_right hp] using
         (cauchySeq_const (0 : Position d →L[ℝ] ℝ) : CauchySeq (fun _ : ℕ => (0 : Position d →L[ℝ] ℝ)))
   choose L hL using fun p : ℝ × PhasePoint d => cauchySeq_tendsto_of_complete (hFCauchy p)
   have hLm : Measurable L := measurable_of_tendsto_metrizable hFm (tendsto_pi_nhds.mpr hL)
   let D : ℝ → PhasePoint d → Position d →L[ℝ] ℝ := fun t z => L (t,z)
   have houtside (t : ℝ) (ht : t ∉ Icc 0 T) (z : PhasePoint d) : D t z = 0 := by
     apply tendsto_nhds_unique (hL (t,z))
-    simpa only [F, intervalSpatialFDeriv, if_neg ht] using
+    simpa only [F, intervalSpatialFDeriv, ite_eq_right ht] using
       (tendsto_const_nhds : Tendsto (fun _ : ℕ => (0 : Position d →L[ℝ] ℝ)) atTop (𝓝 0))
   have hconv (t : ℝ) (ht : t ∈ Icc 0 T) (z : PhasePoint d) :
       Tendsto (fun n : ℕ => fderiv ℝ (fun x : Position d =>
         (physicalFrozenGainLossIterate initial n t (x,z.2)).toReal) z.1)
         atTop (𝓝 (D t z)) := by
-    simpa only [F, intervalSpatialFDeriv, if_pos ht] using hL (t,z)
+    simpa only [F, intervalSpatialFDeriv, ite_eq_left ht] using hL (t,z)
   have hcap (t : ℝ) (ht : t ∈ Icc 0 T) (z : PhasePoint d) :
       ‖D t z‖ ≤ B * Real.exp (-(beta0-c*t)*‖z.2‖^2) :=
     le_of_tendsto' (hconv t ht z).norm (fun n => ((hiter n).2.2.2 t ht z).2)

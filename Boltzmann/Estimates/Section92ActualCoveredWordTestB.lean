@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualWordPairingB
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordPairingB
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The Covered graph-masked test on the extended co-spine
@@ -13,6 +15,8 @@ extended-co-spine parameter graph `wordReadbackGraphB`. Its original
 support and single gain stay; the test is jointly measurable. No
 `NoThirtyThreeB` is assumed; no integral bound or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

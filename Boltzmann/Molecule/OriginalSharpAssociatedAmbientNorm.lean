@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OpenSharpDomainAmbientNorm
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73OpenSharpDomainAmbientNorm
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original associated sharp test has its own pointwise ambient bound
@@ -15,6 +17,8 @@ to the existing full regular-source estimates without changing coordinates,
 adding a fixed tuple, assuming fullness, or changing the original test.
 This is a continuous-compact subclass, not arbitrary measurable trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

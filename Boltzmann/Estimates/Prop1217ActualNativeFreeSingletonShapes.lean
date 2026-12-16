@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
 
 /-!
 # Produce actual native singleton shapes from original selected pieces
@@ -12,6 +14,8 @@ APIs. The Two proof transports the actual C fixed side and derives the
 O condition from actual regularity. No all-C surrogate or target shape is
 assumed. Empty edges remain in the actual output carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

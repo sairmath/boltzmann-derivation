@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentArity
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentArity
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Complete lines of the Section 14 root-segment regularization
@@ -10,6 +12,8 @@ same original ports and old owners. The existing serial-component backend
 then constructs actual complete lines, including retained empty lines.
 This supplies the incidence used by Section 14.3, Point 4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

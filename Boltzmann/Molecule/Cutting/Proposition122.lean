@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.RunHistory
+module
+
+public import Boltzmann.Molecule.Cutting.RunHistory
 
 /-!
 # Proposition 12.2, bundled
@@ -22,6 +24,8 @@ This module packages clauses (1) to (3) for one complete execution of UP, so
 that Section 13 can consume a single statement.  Clause (4) is in
 `Prop124.lean`, per sub-case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

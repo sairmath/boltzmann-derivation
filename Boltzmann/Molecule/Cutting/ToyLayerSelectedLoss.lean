@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerFSource
-import Boltzmann.Molecule.Cutting.ToyLayerPairedLoss
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerFSource
+public import Boltzmann.Molecule.Cutting.ToyLayerPairedLoss
 
 /-!
 # A separate quantitative loss bound at the actual source layer choices
@@ -14,6 +16,8 @@ This is a separate diagnostic estimate. It does not replace or close the
 printed Proposition 11.24 assertion of at least `rho''` paired bonds, and
 it makes no new claim about physical support or Proposition 10.4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

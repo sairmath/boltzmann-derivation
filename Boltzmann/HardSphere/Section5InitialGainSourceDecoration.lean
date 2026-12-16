@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
-import Boltzmann.HardSphere.Section5InitialGainForestRealization
-import Boltzmann.HardSphere.Section5InitialGainNativeGluing
-import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
-import Boltzmann.HardSphere.Section5Equation588TerminalAnchoring
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
+public import Boltzmann.HardSphere.Section5InitialGainForestRealization
+public import Boltzmann.HardSphere.Section5InitialGainNativeGluing
+public import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
+public import Boltzmann.HardSphere.Section5Equation588TerminalAnchoring
 
 /-!
 # The actual initial gain decoration of every corrected source
@@ -12,6 +14,8 @@ the finite recursive source. The previous-label inclusion and ordinary-edge
 realization construct its genuine gain ends, with no new support hypothesis.
 The existing native gluing then carries that exact decoration to the output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

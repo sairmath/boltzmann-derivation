@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedClusterIdentification
-import Boltzmann.HardSphere.AllODeletionRestrictedEdgeNaturality
-import Boltzmann.HardSphere.AllODeletionRestrictedTerminalComponentEdgeReader
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedClusterIdentification
+public import Boltzmann.HardSphere.AllODeletionRestrictedEdgeNaturality
+public import Boltzmann.HardSphere.AllODeletionRestrictedTerminalComponentEdgeReader
 
 /-!
 # Raw-edge ancestry for the existing actual cluster comparison
@@ -20,6 +22,8 @@ All original component sets, supplied complete deletion chains and actual
 cluster maps are retained. No dynamics, interaction, or overlap-order
 compatibility is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

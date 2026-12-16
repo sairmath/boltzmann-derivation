@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537Factorial
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedPlacementOrbit
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootSupportedRegularSourceFactorization
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Factorial
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedPlacementOrbit
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootSupportedRegularSourceFactorization
 
 /-!
 # Realized subset and factorial normalization in equation (5.37)
@@ -21,6 +23,8 @@ The final specialization uses only the support-restricted factorized term.
 It does not identify that term with a full complementary flow or equation
 (5.6), and it assumes no unrealized placement coverage.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

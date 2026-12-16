@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # Exact atom-line incidence through O-deletion
@@ -15,6 +17,8 @@ no additional numeric identification or atom-line transport premise. This
 file proves only incidence transport, not a governing-property comparison,
 flow conjugacy, or compatibility of deletion with component restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

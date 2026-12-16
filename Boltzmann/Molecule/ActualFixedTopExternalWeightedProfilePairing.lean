@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Original external-position weighted sharp-profile pairing
@@ -26,6 +28,8 @@ C/O restriction. It is neither every-fixed profile convergence nor a
 weighted analytic gain, arbitrary Borel trace, or full physical operator
 identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

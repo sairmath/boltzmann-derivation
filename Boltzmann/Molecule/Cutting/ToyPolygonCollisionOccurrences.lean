@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonCollisionRanks
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationSimplicity
-import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonCollisionRanks
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationSimplicity
+public import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
 
 /-!
 # Actual polygon collision occurrences and their original native indices
@@ -14,6 +16,8 @@ the converse uses the proved collision law at the original native ranks.
 The perturbation bound precedes dimension, direction and particle diameter.
 No candidate-molecule atom identification or segment reduction is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

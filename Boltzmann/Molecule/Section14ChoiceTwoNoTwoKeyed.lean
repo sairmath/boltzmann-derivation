@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterGoodBlocks
-import Boltzmann.Molecule.Section14ClusterGoodTree
+module
+
+public import Boltzmann.Molecule.Section14ClusterGoodBlocks
+public import Boltzmann.Molecule.Section14ClusterGoodTree
 
 /-!
 # Section 14.3 Choice 2 keyed on NoTwo instead of a physical trajectory
@@ -24,6 +26,8 @@ Unrealizable classes are thereby admitted: Section14FixedTopNoTwoZero shows
 that a NoTwo failure has zero retained fixed-top mass at every root.
 No published statement or proof is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

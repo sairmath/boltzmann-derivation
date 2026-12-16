@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualIncomingPositionPairBound
-import Boltzmann.Estimates.ActualOutgoingPositionPairBound
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualIncomingPositionPairBound
+public import Boltzmann.Estimates.ActualOutgoingPositionPairBound
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original incoming and outgoing position-pair logarithmic gains
@@ -30,6 +32,8 @@ depends on epsilon, a uniform bound is needed before one threshold is
 chosen. Other pairs, fixed orientations, unrestricted Delta, ambient
 essential-supremum transfer and complete Proposition 9.2 are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

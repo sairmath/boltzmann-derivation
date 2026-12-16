@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedTopIsoVolume
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.FixedTopIsoVolume
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Every-boundary retained-bottom source transport
@@ -22,6 +24,8 @@ not an EMPTY-cut current-boundary identification, TOTAL-cut composition or
 bottom fixed-tree recursion.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -37,7 +41,7 @@ variable {M N : RawIncidence} {d : ℕ}
 
 attribute [local instance 2000] Fintype.ofFinite
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

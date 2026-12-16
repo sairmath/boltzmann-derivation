@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIIInitial
-import Boltzmann.Molecule.Cutting.ToyCutModelIILower
-import Boltzmann.Molecule.Cutting.ToyCutModelIIUpper
-import Boltzmann.Molecule.Cutting.ToyCutThreeCompGoodOutputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIInitial
+public import Boltzmann.Molecule.Cutting.ToyCutModelIILower
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIUpper
+public import Boltzmann.Molecule.Cutting.ToyCutThreeCompGoodOutputs
 
 /-!
 # Good actual outputs of the supplied Model II branches
@@ -17,6 +19,8 @@ cut and cleanup action. These facts give the exact good-output count of
 the same supplied upper run, and its component bound from Proposition
 11.19. No inverse reader from the raw lower free piece is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualPairReadback
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualPairReadback
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
 
 /-!
 # Exact original raw readback of the incoming mixed two-contact decoder
@@ -24,6 +26,8 @@ actual O contact support in a later source consumer. No radius, dimension
 positivity, contact, source law, alignment, L1 or AE premise is added.
 Both bond slots and arbitrary proposed backward pairs/clocks are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition814TerminalOutputComplementTop
-import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition814TerminalOutputComplementTop
+public import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
 
 /-!
 # Inherited fixed-output tops are omitted free-output spectators
@@ -18,6 +20,8 @@ No owner equality, allocation certificate, fullness, fixed-ends-are-top or
 measure hypothesis is added. All readbacks are pointwise, with arbitrary
 phase tuples, and do not discard original empty lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

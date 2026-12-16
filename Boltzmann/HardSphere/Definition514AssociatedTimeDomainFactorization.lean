@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # The strict associated domain over the actual Definition 5.14 parts
@@ -20,6 +22,8 @@ positive layer width. Empty parts impose precisely their vacuous atom
 conditions. No collision-word replacement, dynamics, event alignment,
 independent partition assumption or measure factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

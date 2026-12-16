@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The second C serial pair retains the same original source bound
@@ -23,6 +25,8 @@ ambient-AE restriction, source-law premise, or assumed L1 is used. This
 does not cover the O serial pair, other fixed orientations, or the whole
 of Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

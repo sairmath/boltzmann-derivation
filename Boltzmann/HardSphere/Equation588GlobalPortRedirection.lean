@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588AllEligiblePortRedirection
-import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
+module
+
+public import Boltzmann.HardSphere.Equation588AllEligiblePortRedirection
+public import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
 
 /-!
 # Global port redirection for equation (5.88)
@@ -18,6 +20,8 @@ all-empty ends have no ports.  Every statement below is pointwise.  No fact is
 deduced from an aggregate cardinality identity, and no `RawIncidence`, line
 path, lifespan, layer, link, or molecule-well-formedness data are constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -273,7 +277,7 @@ noncomputable def equation588TaggedPortPartition
       (equation588TaggedPortEdge sequence port)) :
     equation588TaggedPortPartition port = Sum.inl ⟨port, survives⟩ := by
   classical
-  simp only [equation588TaggedPortPartition, dif_neg survives.2]
+  simp only [equation588TaggedPortPartition, dite_eq_right survives.2]
 
 @[simp] theorem equation588TaggedPortPartition_boundaryPort
     {parameters : Proposition325Parameters}
@@ -290,7 +294,7 @@ noncomputable def equation588TaggedPortPartition
     refine ⟨boundary.1, boundary.2, ?_⟩
     exact (equation588GlobalCompressionBoundaryPort_edge boundary).symm
   classical
-  simp only [equation588TaggedPortPartition, dif_pos consumed]
+  simp only [equation588TaggedPortPartition, dite_eq_left consumed]
   rw [equation588GlobalCompressionBoundaryOfConsumedPort_eq
     _ consumed boundary rfl]
 

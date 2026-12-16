@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCarrier
 
 /-!
 # The actual serial O atoms in SELECT's allowed carrier
@@ -14,6 +16,8 @@ Intactness is always evaluated in the whole current state. They do not
 require an entire maximal ov-segment to lie in lower, or replace current
 adjacency by adjacency after cutting the upper carrier as free.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CoherentFullPlacementFamily
-import Boltzmann.HardSphere.Section5FullActualStandardTail
-import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
-import Boltzmann.HardSphere.Section5NativeActualMarginalPhysical
+module
+
+public import Boltzmann.HardSphere.Section5CoherentFullPlacementFamily
+public import Boltzmann.HardSphere.Section5FullActualStandardTail
+public import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
+public import Boltzmann.HardSphere.Section5NativeActualMarginalPhysical
 
 /-!
 # Each original full regular sector uses one fixed native molecule
@@ -12,6 +14,8 @@ Their full original root marginals are exactly the standard k-tail rows of
 that one fixed native operator. This is the row consumed by the already
 proved original nonroot correlation series.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

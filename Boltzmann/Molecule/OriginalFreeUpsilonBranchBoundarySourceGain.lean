@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
-import Boltzmann.Molecule.NativeTwoFluxClockWindowBound
-import Boltzmann.Molecule.NativeFreeUpsilonTerminalMarginal
-import Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain
-import Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
+public import Boltzmann.Molecule.NativeTwoFluxClockWindowBound
+public import Boltzmann.Molecule.NativeFreeUpsilonTerminalMarginal
+public import Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain
+public import Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # Actual original one-branch source gain for every printed exponent
@@ -28,6 +30,8 @@ C1423 likewise reuses the existing proved Haar transport.
 Four-branch sum, logarithmic absorption, RN/signed profile and every-fixed
 physical claims remain separate; this is not full P9.3/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

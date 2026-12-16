@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
 
 /-!
 # Actual matching comparison across two center charts
@@ -18,6 +20,8 @@ smooth transition, inverse formula or new trajectory certificate is
 assumed. This module proves actual phase identities before any smooth
 coordinate argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

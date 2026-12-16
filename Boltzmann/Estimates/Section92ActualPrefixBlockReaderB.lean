@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualEventTransfersB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventTransfersB
 
 /-!
 # The refined plan block of every node of the actual extended prefix
@@ -37,6 +39,8 @@ alone (its frames are private and are not used or copied).
 
 Nonclaims: no estimate and no measure statement; nothing about goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -441,11 +445,11 @@ theorem peelNodeB_selected_kindB (wf : T.WellFormed) (treg : T.incidence.IsRegul
     simp only [peelNodeOfTagB, threeNodeB]
     split_ifs
     · unfold threeCNodeB
-      rw [if_pos selected]
+      rw [ite_eq_left selected]
       exact Or.inr rfl
     · unfold threeONodeB
       dsimp only
-      rw [if_pos selected]
+      rw [ite_eq_left selected]
       exact Or.inl rfl
   exact key B.tag rfl three
 

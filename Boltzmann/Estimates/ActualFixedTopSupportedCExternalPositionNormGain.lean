@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCExternalPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCExternalPositionNormGain
 
 /-!
 # Original C external-position-supported sharp input and its SAME own norm
@@ -22,6 +24,8 @@ is added. This is the stated continuous compact sharp-input subclass,
 not O, all (9.14) alternatives, arbitrary physical Q, an unrestricted
 Delta/profile identity or complete P9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

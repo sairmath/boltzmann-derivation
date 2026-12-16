@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # Proposition 12.18: the numerical estimates in Stages 1--6
@@ -24,6 +26,8 @@ For Stage 6 we retain the full-component and `mu` losses: the available
 inequalities imply `rho3 / 35 - (full + mu) / 5`, not `rho3 / 35` without a
 loss. The final gain estimate and its constant condition keep these terms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

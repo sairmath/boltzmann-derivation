@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalRestrictionChosenAllowed
-import Boltzmann.HardSphere.PhysicalRestrictionInducedForest
+module
+
+public import Boltzmann.HardSphere.PhysicalRestrictionChosenAllowed
+public import Boltzmann.HardSphere.PhysicalRestrictionInducedForest
 
 /-!
 # Recomputed physical local AL-prime is original internal AL-prime
@@ -23,6 +25,8 @@ Empty and rootless retained regions are allowed. No general Case-2 deletion
 locality, local dynamical factor equality, multiplier or operator identity
 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

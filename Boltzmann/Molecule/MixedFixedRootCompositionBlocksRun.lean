@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.Cutting.PieceShape
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.Cutting.PieceShape
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Refined co-spine blocks, I: the run output read chronologically
@@ -44,6 +46,8 @@ and every validity theorem assumes that no component is `{33B}`. A good
 ends on both sides at one C atom, which is not available here. Nothing about
 measures, kernels or integrals is stated in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -520,27 +524,27 @@ theorem chronoValid_refineComponent {X : M.CutComponent} {E : Finset M.Atom}
   have equiv := equiv_piece_of_dead hdead
   unfold refineComponent
   by_cases htwo : X.IsTwo
-  · rw [if_pos htwo]
+  · rw [ite_eq_left htwo]
     exact ⟨⟨valid_two hpath hacyclic hreg equiv htwo false source, disjoint, trivial⟩,
       by simp [atomsOf]⟩
-  rw [if_neg htwo]
+  rw [ite_eq_right htwo]
   by_cases hthree : X.IsThree
-  · rw [if_pos hthree]
+  · rw [ite_eq_left hthree]
     exact ⟨⟨valid_three hpath hacyclic hreg equiv hthree select source, disjoint, trivial⟩,
       by simp [atomsOf]⟩
-  rw [if_neg hthree]
+  rw [ite_eq_right hthree]
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · rw [if_pos hiso]
+  · rw [ite_eq_left hiso]
     exact ⟨⟨valid_isolated hpath hacyclic hreg equiv hiso false source, disjoint, trivial⟩,
       by simp [atomsOf]⟩
-  rw [if_neg hiso]
+  rw [ite_eq_right hiso]
   have hA : X.IsThirtyThreeA := by
     rcases shape_cases elementary notB with h | h | h | h
     · exact absurd h htwo
     · exact absurd h hthree
     · exact absurd h hiso
     · exact h
-  rw [dif_pos hA]
+  rw [dite_eq_left hA]
   obtain ⟨hne, hatoms, _⟩ := thirtyThreeA_spec hA
   obtain ⟨vm, vn⟩ := valid_thirtyThreeA hpath hacyclic hreg hdead hA select source
   have hm : thirtyThreeAFirst hA ∈ X.atoms := by rw [hatoms]; simp

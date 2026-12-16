@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutRawLineAlternatives
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.LayerCutRawLineAlternatives
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # Global line-path well-formedness of the actual temporal raw incidence
@@ -14,6 +16,8 @@ The original physical layer and arbitrary initial-link count are retained.
 This closes the raw line-path dependency, not the still separate temporal
 LayerData, InitialLinkData, or a full well-formed target MoleculeData.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

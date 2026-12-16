@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213DisjointRootDefects
+module
+
+public import Boltzmann.Estimates.Prop1213DisjointRootDefects
 
 /-!
 # The actual ascent inventory retains the printed coefficient
@@ -8,6 +10,8 @@ complete-root-defect budget. Charge that budget at most twice and positive
 thin components twice. The result is the original (2 Gamma + 4) R, on the
 same target molecule and original selected-layer deletion trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

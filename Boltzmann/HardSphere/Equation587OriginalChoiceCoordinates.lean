@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
 
 /-!
 # Actual boundary coordinates of recursive original source-choice changes
@@ -9,6 +11,8 @@ isomorphism restricts to the specified current-root correspondence. The
 incoming correspondence is the same physical map on the selected lines.
 These coordinates retain the original product volumes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

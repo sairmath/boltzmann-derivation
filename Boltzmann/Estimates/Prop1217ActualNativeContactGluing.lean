@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFreeConsumedClockPairing
-import Boltzmann.Molecule.ActualCutNativeCopyFactor
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.ActualFreeConsumedClockPairing
+public import Boltzmann.Molecule.ActualCutNativeCopyFactor
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Contact compatibility of the actual free/fixed cut
@@ -13,6 +15,8 @@ anchor of the SAME free state. No ambient almost-everywhere assertion is
 restricted to a singular boundary. This is a contact compatibility result;
 it does not identify the mass or boundary marginal of native kernels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -93,7 +97,7 @@ private theorem free_bonds_equal
       apply sub_eq_zero.mpr
       cases hbranch : row.2 <;>
         simpa only [branchTopEdge, branchBottomEdge, hbranch, Bool.false_eq_true,
-          if_false, if_true, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+          ite_false, ite_true, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
           RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair] using pair
     change branchPrintedResidual (cutFamily data wf selection p true) epsilon
       (definition73GlueFixedPhase d Free fixed input.1, input.2) row =

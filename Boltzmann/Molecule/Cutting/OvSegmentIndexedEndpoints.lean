@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.OvSegmentBondAtomAdjacency
-import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentBondAtomAdjacency
+public import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
 
 /-!
 # Indexed original bond endpoints in the actual atom order
@@ -15,6 +17,8 @@ No cut-output carrier, nearest-anchor assignment, or operator identity is
 assumed or asserted. When there are no bonds the indexed statements have
 their literal empty `Fin 0` domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

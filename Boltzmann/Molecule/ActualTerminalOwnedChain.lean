@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
-import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
-import Boltzmann.Molecule.Definition83AffectedSegmentPorts
-import Mathlib.Data.Finset.Max
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+public import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
+public import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+public import Mathlib.Data.Finset.Max
 
 /-!
 # One original chain owned by its first actual terminal
@@ -17,6 +19,8 @@ terminal-split classes by their separate geometric producer. There is no
 new P8.18 premise, tree abstraction, contact law or joint tree conclusion.
 All original labels, empty terminal components and dimension zero remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
 
 /-!
 # Exact old and new marks at the actual upper region endpoint
@@ -9,6 +11,8 @@ whole-state boundary law therefore identifies the post-region marks as
 precisely the old marks outside the closure and the new boundary atoms.
 The source consumer applies this to the same actual upper region Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
 
 /-!
 # Actual candidate root labels under compatible labeled piece maps
@@ -19,6 +21,8 @@ explicit so that both labeled candidates exist. No all-line label law,
 forest, H0 equality, or global candidate molecule isomorphism is assumed.
 This is not arbitrary coarse source-class descent or the full (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

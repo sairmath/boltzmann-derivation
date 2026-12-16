@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.OriginalUnionStarSource
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
-import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
+module
+
+public import Boltzmann.Molecule.OriginalUnionStarSource
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
+public import Boltzmann.Molecule.Definition814SelectedBondConditionalMeasure
 
 /-!
 # Actual first-side splitting of an arbitrary original union chain source
@@ -19,6 +21,8 @@ Empty class groups, empty complements and dimension zero are included.
 Untouched stars, physical events, contact/radial factors and arbitrary-tree
 source refinement are separate; this is the bounded original class source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -82,15 +86,15 @@ local notation "XZ" => RetainedClassPhases data wf first second d
 local notation "RP" => CP → PhasePoint d
 local notation "RZ" => CZ → PhasePoint d
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedRootVolume_sigmaFinite : SigmaFinite (volume : Measure RZ) := by
+instance fixedRootVolume_sigmaFinite : SigmaFinite (volume : Measure RZ) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance freeRootVolume_sigmaFinite : SigmaFinite (volume : Measure RP) := by
+instance freeRootVolume_sigmaFinite : SigmaFinite (volume : Measure RP) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
@@ -266,18 +270,18 @@ theorem measurable_classJoin : Measurable (classJoin data wf first second d) := 
           pair.1 (⟨edgeClass, nonempty⟩ : CP) (⟨bond, member⟩ : FreeBond data wf first second edgeClass)) :=
         (measurable_pi_apply (⟨bond, member⟩ : FreeBond data wf first second edgeClass)).comp
           ((measurable_pi_apply (⟨edgeClass, nonempty⟩ : CP)).comp measurable_fst)
-      simpa only [classJoin, dif_pos nonempty, dif_pos member] using hm
+      simpa only [classJoin, dite_eq_left nonempty, dite_eq_left member] using hm
     · have hm : Measurable (fun pair : F × X =>
           pair.2.1 (⟨edgeClass, nonempty⟩ : CP) (⟨bond, member⟩ : CopyBond data wf first second edgeClass)) :=
         (measurable_pi_apply (⟨bond, member⟩ : CopyBond data wf first second edgeClass)).comp
           ((measurable_pi_apply (⟨edgeClass, nonempty⟩ : CP)).comp
             (measurable_fst.comp measurable_snd))
-      simpa only [classJoin, dif_pos nonempty, dif_neg member] using hm
+      simpa only [classJoin, dite_eq_left nonempty, dite_eq_right member] using hm
   · have hm : Measurable (fun pair : F × X => pair.2.2 (⟨edgeClass, nonempty⟩ : CZ) bond) :=
       (measurable_pi_apply bond).comp
         ((measurable_pi_apply (⟨edgeClass, nonempty⟩ : CZ)).comp
           (measurable_snd.comp measurable_snd))
-    simpa only [classJoin, dif_neg nonempty] using hm
+    simpa only [classJoin, dite_eq_right nonempty] using hm
 
 theorem classJoin_split (original : UnionBondPhases wf.linePathWellFormed first second d) :
     classJoin data wf first second d (classSplit data wf first second d original) = original := by
@@ -289,12 +293,12 @@ theorem classSplit_join (pair : F × X) :
     classSplit data wf first second d (classJoin data wf first second d pair) = pair := by
   apply Prod.ext
   · funext edgeClass bond
-    simp only [classSplit, classJoin, dif_pos edgeClass.property, dif_pos bond.property]
+    simp only [classSplit, classJoin, dite_eq_left edgeClass.property, dite_eq_left bond.property]
   · apply Prod.ext
     · funext edgeClass bond
-      simp only [classSplit, classJoin, dif_pos edgeClass.property, dif_neg bond.property]
+      simp only [classSplit, classJoin, dite_eq_left edgeClass.property, dite_eq_right bond.property]
     · funext edgeClass bond
-      simp only [classSplit, classJoin, dif_neg edgeClass.property]
+      simp only [classSplit, classJoin, dite_eq_right edgeClass.property]
 
 def rootSplit : (C → PhasePoint d) ≃ᵐ (RP × RZ) :=
   MeasurableEquiv.piEquivPiSubtypeProd (fun _ : C => PhasePoint d)

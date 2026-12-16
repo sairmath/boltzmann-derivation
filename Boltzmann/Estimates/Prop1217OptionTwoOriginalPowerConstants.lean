@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
 
 /-!
 # The original powers pay the full actual Option 2 weak gain
@@ -9,6 +11,8 @@ coefficient implies the linear upsilon coefficient available from the
 proved weak count / 2 gain. Keep all printed hundredth-power choices and
 the full 100*cFive inverse Four cost; no net-gain premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

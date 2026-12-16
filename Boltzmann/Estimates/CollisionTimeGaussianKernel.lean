@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
 
 /-!
 # The exact square-root time singularity in the Appendix-A kernel
@@ -14,6 +16,8 @@ weight difference. No Duhamel estimate, dyadic decomposition, Bol-norm
 propagation, spatial covering, or pointwise upgrade of an essential bound
 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Full non-strict pre-collision exclusion after one actual E-collision
@@ -27,6 +29,8 @@ used. The third-contact premise remains pointwise and explicit; its later
 almost-everywhere discharge is a separate theorem. The incoming path value
 is not identified with this outgoing configuration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

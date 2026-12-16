@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
-import Boltzmann.Molecule.LineTraversalRestriction
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
+public import Boltzmann.Molecule.LineTraversalRestriction
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Actual source paths of a parsed incoming prefix
@@ -11,6 +13,8 @@ block retains the original bottom edge and the actual last outgoing edge.
 Both atom and edge fibers are proved complete by real port witnesses.
 No target traversal, end certificate, or physical realization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

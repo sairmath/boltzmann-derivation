@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOne
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOne
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
 
 /-!
 # Section 13.5, Stage 2: the counted upper finishing producer
@@ -15,6 +17,8 @@ The separate lower execution remains an explicit input only to the
 composition lemma. That lemma does not assert a 3COMPDN producer or its
 Proposition 13.7 gain. The original universal obligation is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

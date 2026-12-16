@@ -1,8 +1,10 @@
-import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
-import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Main.Section14ActualMixedAbsoluteJointBound
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+public import Boltzmann.Main.Section14ActualFullSourceSignedClassResidualJointReadback
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # A measurable conditional source for the complete actual native step
@@ -27,6 +29,8 @@ Consumer: the complete measurable native recursion and its future own-root
 leading and subleading estimates. This file first supplies positive-atom sources;
 it does not identify the empty-atom backward kernel with an empty index block.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -207,7 +211,7 @@ private theorem rawDensity_integrable {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ}
       rawDensity M two supported permutation hd positive tau g := by
     funext state
     unfold actualMixedOrbitRootJointTest rawDensity
-    simp only [Set.mem_univ, if_true]
+    simp only [Set.mem_univ, ite_true]
   rw [read] at input
   exact input
 
@@ -560,11 +564,11 @@ private theorem row_originalJoint_pairing {d : ℕ} (hd : 2 ≤ d) {epsilon : �
         if Kinetic.freeTransport clock (fixed (retainedRoot M supported hasAtom)) ∈ s
           then marginal fixed else 0
       by_cases member : Kinetic.freeTransport clock (fixed (retainedRoot M supported hasAtom)) ∈ s
-      · rw [if_pos member]
+      · rw [ite_eq_left member]
         apply integral_congr_ae
         exact ae_of_all _ fun state => Set.indicator_of_mem
           (show (fixed, state) ∈ event from member) _
-      · rw [if_neg member]
+      · rw [ite_eq_right member]
         calc
           _ = ∫ _state, (0 : ℝ) ∂K fixed := integral_congr_ae
             (ae_of_all _ fun state => Set.indicator_of_notMem
@@ -637,8 +641,8 @@ theorem actualCompletePointwiseNativeRow_setIntegral_readback {d : ℕ}
         actualMixedOrbitMask M two supported permutation hd positive tau state *
           M.1.data.section14InputQ tau g state else 0)
     by_cases member : originalRootPhase M supported hasAtom tau state ∈ s
-    · rw [if_pos member, if_pos member, equal]
-    · rw [if_neg member, if_neg member]
+    · rw [ite_eq_left member, ite_eq_left member, equal]
+    · rw [ite_eq_right member, ite_eq_right member]
   rw [originalRead] at pairing
   exact pairing.trans
     (actualMixedOrbit_maskedJoint_readback M two supported permutation hd positive tau

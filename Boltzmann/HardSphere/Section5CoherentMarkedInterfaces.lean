@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
-import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
-import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
+public import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Marked input transport from the actual coherent interfaces
@@ -18,6 +20,8 @@ Intermediate literal label sets may change; no equality of those sets or
 additional marking-preservation premise is introduced. This construction
 does not itself prove Penrose covariance or the iterated class-sum identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

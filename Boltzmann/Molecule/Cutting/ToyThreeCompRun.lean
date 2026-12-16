@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompUp
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompUp
 
 /-!
 # Section 11: existence of the selected-region UP sweep
@@ -13,6 +15,8 @@ survives unchanged in the region, or a boundary to an already cut region
 atom supplies a non-full survivor. Thus this run cannot get stuck at the
 source's restricted anchor choice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

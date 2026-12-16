@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedComplementForest
-import Boltzmann.HardSphere.Section5CreationChainDisjointUnion
-import Boltzmann.Molecule.DisjointUnionNaturality
+module
+
+public import Boltzmann.HardSphere.Section5RetainedComplementForest
+public import Boltzmann.HardSphere.Section5CreationChainDisjointUnion
+public import Boltzmann.Molecule.DisjointUnionNaturality
 
 /-!
 # Actual creation after replacing the complementary C-molecule
@@ -11,6 +13,8 @@ constructed global selection forest. Thus an original creation trace is
 produced for every bounded complement, with a complete physical isomorphism
 to the requested union; no gluing certificate is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

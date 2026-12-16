@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
-import Boltzmann.Molecule.Cutting.Prop132FourBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
+public import Boltzmann.Molecule.Cutting.Prop132FourBudget
 
 /-!
 # One original 2CONNUP phase followed by whole-state cleanup
@@ -9,6 +11,8 @@ The cleanup is replayed with its literal singleton list. The output is
 canonical, strictly smaller, and the same Run's Four count is paid by the
 actual decrease of the upper full-component count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,11 +113,11 @@ theorem p132_upper_round_exists
   have phaseBudget : P.fourCount + M.proposition1217FullComponentNumber W ≤ M.proposition1217FullComponentNumber U := by
     rw [pFour]
     by_cases degree : M.degreeIn U.state n = 4
-    · rw [if_pos degree]
+    · rw [ite_eq_left degree]
       have drop := p132_four_anchor_full_component_drop path acyclic regular top bottom
         canonical anchor choice degree wSubset wUpper nGone
       omega
-    · rw [if_neg degree, Nat.zero_add]
+    · rw [ite_eq_right degree, Nat.zero_add]
       exact proposition1217FullComponentNumber_mono_cut path regular top bottom U W wSubset wUpper
   have cleanupBudget := proposition1217FullComponentNumber_mono_cut path regular top bottom W V vSubset vUpper
   refine ⟨R, V, pStart, remaining, ?_, vSubset.trans wSubset,

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.SoleComponentBottomSource
-import Boltzmann.Molecule.ActualEmptyBottomSource
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Molecule.SoleComponentBottomSource
+public import Boltzmann.Molecule.ActualEmptyBottomSource
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Actual retained-bottom terminal laws at their literal current boundary
@@ -19,6 +21,8 @@ source equality, AE restriction or matching premise is introduced. These
 are local laws for the existing dependent finite update executor; no general
 bottom-tree source identity is asserted by their definition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

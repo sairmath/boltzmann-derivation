@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Mono
-import Boltzmann.Molecule.Cutting.PostCutAdjacency
+module
+
+public import Boltzmann.Molecule.Cutting.Mono
+public import Boltzmann.Molecule.Cutting.PostCutAdjacency
 
 /-!
 # Actual parent bonds in the fixed current state
@@ -14,6 +16,8 @@ The bound is independent of a choice of parent carrier, atom kinds, and
 NoTwo.  It is a local input for selecting a region, not a DOWN execution or
 a quantitative gain statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -189,12 +193,12 @@ theorem p1218_liveParents_mark_card_le_two_at (M : RawIncidence)
       exact hnotbond hqbond
     have hcap := Finset.card_le_card hsub
     rw [Finset.card_erase_of_mem hp, M.card_topPortsAt htop n] at hcap
-    simp only [if_pos hdeg]
+    simp only [ite_eq_left hdeg]
     omega
   · have hcap := Finset.card_le_card
       (Finset.filter_subset (fun p => M.portForm S p = .bond) (M.topPortsAt n))
     rw [M.card_topPortsAt htop n] at hcap
-    simp only [if_neg hdeg]
+    simp only [ite_eq_right hdeg]
     omega
 
 /-- The branching input on any lower carrier in the fixed state.  The

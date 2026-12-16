@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
 
 /-!
 # Exact degree loss at the boundary of a terminal SELECT union
@@ -16,6 +18,8 @@ degree identity gives the exact boundary indicator, with all old adjacency
 and intactness read in the same whole current state. No connectivity of
 the entire union or original degree-four premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,12 +117,12 @@ theorem p1218_selectTerminal_degree_law
   have fixedCard : (M.newlyFixedPortsAt U.state (U.state \ C) q).card =
       if q ∈ M.proposition1218StageTwoOvBoundary U.state H C then 1 else 0 := by
     by_cases boundary : q ∈ M.proposition1218StageTwoOvBoundary U.state H C
-    · rw [if_pos boundary]
+    · rw [ite_eq_left boundary]
       have positive : 0 < (M.newlyFixedPortsAt U.state (U.state \ C) q).card :=
         Finset.card_pos.mpr
           ((p1218_boundary_newlyFixed_nonempty_iff hpath hreg hHS hq).mpr boundary)
       omega
-    · rw [if_neg boundary,
+    · rw [ite_eq_right boundary,
         p1218_boundary_newlyFixed_eq_empty_of_not_mem hpath hreg hHS hq boundary,
         Finset.card_empty]
   have law := M.degreeIn_add_card_newlyFixedPortsAt hpath hreg Finset.sdiff_subset

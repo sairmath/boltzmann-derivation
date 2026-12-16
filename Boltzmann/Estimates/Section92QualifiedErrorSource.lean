@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Section92OriginalPlusNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Section92OriginalPlusNoTwo
 
 /-!
 # The actual bounded error source enters qualified I2 unchanged
@@ -12,6 +14,8 @@ occurs once. NoTwo eligibility is handled on the whole original collision
 measure: a violation has zero contribution, without restricting a null set
 to any fixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -103,9 +107,9 @@ theorem actual_error_lintegral_eq_eligible_input
     else 0 := by
   classical
   by_cases noTwo : original.molecule.data.incidence.NoTwoOvSegments
-  · rw [if_pos noTwo]
+  · rw [ite_eq_left noTwo]
     exact (qualifiedErrorInput_lintegral_eq_original input parameters.epsilon_positive schedule).symm
-  · rw [if_neg noTwo]
+  · rw [ite_eq_right noTwo]
     exact Section92OriginalPlusNoTwo.original_plus_gain_lintegral_eq_zero_of_not_noTwo
       original.molecule.data original.molecule.wellFormed input.dimension input.full input.lowest
       input.labels input.presentations schedule input.tau parameters.epsilon

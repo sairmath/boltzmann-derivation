@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OriginalTwoTopCrudeSourceBound
-import Boltzmann.Estimates.OriginalTwoTopOCrudeSourceBound
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.StrongClosePhasePairVolume
+module
+
+public import Boltzmann.Estimates.OriginalTwoTopCrudeSourceBound
+public import Boltzmann.Estimates.OriginalTwoTopOCrudeSourceBound
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
 
 /-!
 # Strongly close original two-top endpoints in the actual joint source
@@ -27,6 +29,8 @@ two-top joint bound BEFORE a fixed-end marking normalization ratio; other
 orientations and the complete {44} gain are not asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

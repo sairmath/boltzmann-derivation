@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # The actual collision word has a genuine regular-contact state
@@ -23,6 +25,8 @@ zero is included when strictly before the query; a collision at the query
 is not executed. No unrestricted-future assembled equality, associated
 domain layer condition, maximal-piece bijection or reduction is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,7 +130,6 @@ theorem strictPastCollisionWordAssociatedState_mem_regularContactStateSet
     rw [certificate.strictPastCollisionWordEdgePhases_bottom_port regular event false,
       certificate.strictPastCollisionWordEdgePhases_bottom_port regular event true,
       firstLine, secondLine]
-    rfl
   have outgoingPair :
       (physicalCollisionWordAtomBranchPresentation regular.strictPastCollisionOrderedPairs event).outgoingPhasePair
           (certificate.strictPastCollisionWordAssociatedState regular).1 =
@@ -142,7 +145,6 @@ theorem strictPastCollisionWordAssociatedState_mem_regularContactStateSet
     rw [certificate.strictPastCollisionWordEdgePhases_top_port regular event false,
       certificate.strictPastCollisionWordEdgePhases_top_port regular event true,
       firstLine, secondLine]
-    rfl
   have update := certificate.strictPastLinePhases_actualUpdate (M := physicalCollisionWordRawIncidence regular.strictPastCollisionOrderedPairs) labels regular index
   have source : (incoming pair.1.1, incoming pair.1.2) ∈
       definition73StrictIncomingContactDomain epsilon := update.1
@@ -161,7 +163,7 @@ theorem strictPastCollisionWordAssociatedState_mem_regularContactStateSet
       _ = definition73ActualCollisionMap epsilon (incoming pair.1.1, incoming pair.1.2) := actualPair
       _ = _ := by rw [definition73ActualCollisionMap, selected]
   unfold RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet
-  simp only [Set.mem_setOf_eq]
+  simp only [Set.mem_ofPred_eq]
   rw [incomingPair, outgoingPair, certificate.strictPastCollisionWordAssociatedState_time_naming regular]
   exact ⟨contact.1, contact.2, serial⟩
 

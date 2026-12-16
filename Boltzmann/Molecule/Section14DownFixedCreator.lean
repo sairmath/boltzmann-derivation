@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14DownFirstPair
+module
+
+public import Boltzmann.Molecule.Section14DownFirstPair
 
 /-!
 # Locate the three-piece that created an actual first-pair fixed port
@@ -8,6 +10,8 @@ that prefix, initially nonfixed and finally fixed, therefore has an earlier
 three-piece creator. The facing port is proved free in that creator's piece.
 This is the chronology needed by Section 14.3 Point 5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Boltzmann.Molecule.TrajectoryPieceTransport
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Boltzmann.Molecule.TrajectoryPieceTransport
 
 /-!
 # The finite Definition-3.17 governing test under molecule isomorphism
@@ -19,6 +21,8 @@ Footnote-6 layer choices, governing contexts or prescribed trajectories are
 claimed equal. No such objects are chosen or constructed here. The finite
 test retains its C-atom requirement even without a global C-molecule premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -140,8 +144,9 @@ theorem decide_moleculePrescribedGateForReductionView_map
     (compatible : iso.NormalizedLineLabelingCompatible sourceLabels targetLabels)
     (view : CMoleculePrefixReductionView source)
     (pair : DistinctParticlePair source.incidence.lineCount) :
-    (by classical exact decide (MoleculePrescribedGateForReductionView target targetLabels
-        (iso.mapPrefixReductionView view) (distinctLabelPairCongr iso.lineFinEquiv pair))) =
+    ((by classical exact decide (MoleculePrescribedGateForReductionView target targetLabels
+        (iso.mapPrefixReductionView view) (distinctLabelPairCongr iso.lineFinEquiv pair))) :
+        Bool) =
       (by classical exact decide (MoleculePrescribedGateForReductionView source sourceLabels
         view pair)) := by
   classical
@@ -150,7 +155,6 @@ theorem decide_moleculePrescribedGateForReductionView_map
   | submolecule completed =>
       simp only [mapPrefixReductionView, MoleculePrescribedGateForReductionView,
         iso.moleculePrescribedGate_map_iff sourceLabels targetLabels compatible completed pair]
-      rfl
 
 end
 

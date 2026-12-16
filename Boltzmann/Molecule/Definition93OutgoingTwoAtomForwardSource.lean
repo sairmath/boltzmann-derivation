@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomSchedule
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Original outgoing-bond source as its actual two forward contacts
@@ -19,6 +21,8 @@ bottom carrier. A subsequent geometric singleton chart identifies that
 carrier with the free F.bottom1 phase; this module does not assume that
 chart or any original fixed-end classification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

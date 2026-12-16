@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ActualSweep
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ActualSweep
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # Native-component emptiness of actual complete-sweep residuals
@@ -13,6 +15,8 @@ sweep on a nonempty atom carrier performs such a cut. Combining this
 fact with its proved zero atom count eliminates the native component
 carrier; atom count alone is never used to discard a residual.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem section15Residual_mainActions_noEmpty (M : RawIncidence) (allC : M.IsCMo
         have fold : rest.foldl (fun T op => T \ op.atoms) S =
             (op :: rest).foldl (fun T op => T \ op.atoms) S := by
           simp only [List.foldl_cons, empty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos empty]
+        rw [toyCutMainActions, dite_eq_left empty]
         rw [residual_cast_remainder M fold (congrArg M.ToyCutMainResult fold.symm)]
         exact ih
       · let selection := M.toyCutStateSelection S stateMap op.atoms
@@ -79,7 +83,7 @@ theorem section15Residual_mainActions_noEmpty (M : RawIncidence) (allC : M.IsCMo
           (data.toyCutMacroExecution_wellFormed wf selection innerCuts).2
           (M.toyCutStateTransition S stateMap allC wf op.atoms) rest
           (Or.inl (data.section15Residual_fixed_noEmpty wf selection))
-        rw [toyCutMainActions, dif_neg empty]
+        rw [toyCutMainActions, dite_eq_right empty]
         exact ih
 termination_by ops.length
 

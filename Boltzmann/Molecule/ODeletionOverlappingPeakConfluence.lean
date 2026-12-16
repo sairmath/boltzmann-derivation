@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionCanonicalConsequences
-import Boltzmann.Molecule.ODeletionDoubleOverlapCompositeEdgeForms
-import Boltzmann.Molecule.ODeletionSingleOverlapCompositeEdgeForms
+module
+
+public import Boltzmann.Molecule.ODeletionCanonicalConsequences
+public import Boltzmann.Molecule.ODeletionDoubleOverlapCompositeEdgeForms
+public import Boltzmann.Molecule.ODeletionSingleOverlapCompositeEdgeForms
 
 /-!
 # Confluence for overlapping distinct-atom O-deletion peaks
@@ -10,6 +12,8 @@ coherence required by the generic final-target isomorphism.  Given deletion
 certificates remain the two literal peak legs; only their transported second
 steps are chosen canonically.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteFiber
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteFiber
 
 /-!
 # The O-site fixed-leaf step law of a fixed-top source (node B4)
@@ -25,6 +27,8 @@ recovery, is the source's native top law. Proof:
 
 Not claimed: any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhaseP
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance piVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance piVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -146,7 +150,7 @@ theorem lintegral_oSiteLeafKernel (kind : data.incidence.atomKind site = .O)
     have kernelEq : oSiteLeafKernel (generalCutOutputData data wf S false) lwf d epsilon =
         pinnedOKernel (generalCutOutputData data wf S false) lwf d epsilon := by
       unfold oSiteLeafKernel
-      rw [if_pos fixedTop]
+      rw [ite_eq_left fixedTop]
     have volumeU : (volume : Measure (ULine data wf site → PhasePoint d)) =
         Measure.dirac (fun line => isEmptyElim line) := by
       rw [volume_pi]
@@ -163,7 +167,7 @@ theorem lintegral_oSiteLeafKernel (kind : data.incidence.atomKind site = .O)
         fixedSideKernel (generalCutOutputData data wf S false) lwf (canonicalFamily lwf) .bottom d
           epsilon := by
       unfold oSiteLeafKernel
-      rw [if_neg fixedTop]
+      rw [ite_eq_right fixedTop]
     rw [kernelEq]
     change ∫⁻ leaf, G leaf ∂retainedFixedBottomKernel (canonicalSchedule lwf) (canonicalFamily lwf) epsilon
       (fun edge : FixedBottomEdge (OutF) => fixedValues ⟨edge.1.val, edge.property⟩) = _

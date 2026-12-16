@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Mathlib.Topology.Order.OrderClosed
+module
+
+public import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Mathlib.Topology.Order.OrderClosed
 
 /-!
 # Unwindowed event-time exclusion and the boundary of the original domain
@@ -21,6 +23,8 @@ boundary. The whole-{33A} unwindowed tie/null-frontier application remains
 separate, as do physical Delta and prescribed-fiber identifications.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -31,6 +35,7 @@ open scoped ENNReal ProbabilityTheory
 
 noncomputable section
 
+set_option maxHeartbeats 400000 in
 /-- The original unwindowed scheduled joint measure avoids any prescribed
 real event time at every atom. No layer or parent-time restriction is used. -/
 theorem ae_scheduledRegularJointMeasure_avoids_atomTimes
@@ -57,7 +62,7 @@ theorem ae_scheduledRegularJointMeasure_avoids_atomTimes
   have measurableAvoidance : MeasurableSet
       {state : Definition73AllEdgeRealAssociatedVariables d M |
         ∀ atom : M.Atom, state.2 atom ≠ excludedTimes atom} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom ↦
       (measurableSet_eq_fun
         ((measurable_pi_apply atom).comp measurable_snd) measurable_const).compl

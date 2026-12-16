@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15TransversalRank
-import Boltzmann.Molecule.Cutting.ToyComponents
+module
+
+public import Boltzmann.Molecule.Section15TransversalRank
+public import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # Section 15: lowest-parent and highest-child transversal extensions
@@ -10,6 +12,8 @@ chosen lowest parent from the upper part to the lower part. The dual
 construction moves strict ancestors of a highest child upward. No atom
 carrier or parent relation is replaced by an abstract graph.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

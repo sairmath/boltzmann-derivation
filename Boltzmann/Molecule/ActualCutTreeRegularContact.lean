@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # Genuine original regular contact through the actual cut tree
@@ -28,6 +30,8 @@ Scope is genuine original regular-source support. It is not propagation
 from arbitrary selected-only P9.9 assignments, contact of an unrestricted
 ordinary-profile tuple, a decoded-source coupling, or a physical Delta law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalODistinctLayerGain
-import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
-import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalODistinctLayerGain
+public import Boltzmann.Molecule.Definition93OriginalRetainedBottomEndpointSpeed
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+public import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform original O-source logarithmic gain for different original layers
@@ -31,6 +33,8 @@ retained-bottom regular source. No endpoint-speed, L1 or source-law premise
 is added. Other orientations, ambient essential-norm transfer, physical
 Delta and all Proposition 9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateProper
-import Boltzmann.Molecule.Cutting.Section15MacroSweeps
-import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateProper
+public import Boltzmann.Molecule.Cutting.Section15MacroSweeps
+public import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
 
 /-!
 # Section 15: one literal componentwise SELECT2/cut-S/DOWN operation
@@ -16,6 +18,8 @@ The marked set is a general supplied set, not a theorem identifying the
 paper's weak-degeneracy set Y1. No good/bad or numerical output count is
 claimed. The standard structural no-two condition remains explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

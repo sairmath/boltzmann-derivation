@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionGain
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionGain
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Original O second-bottom external-position bound at an actual fixed top
@@ -30,6 +32,8 @@ This is only the legal O BOTTOM1 external-position bound. It asserts no
 ambient-AE restriction, excluded O BOTTOM0 gain, logarithmic/own-norm
 endpoint, profile/physical-operator identification or full Proposition9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

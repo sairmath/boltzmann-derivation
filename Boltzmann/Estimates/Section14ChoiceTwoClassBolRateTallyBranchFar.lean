@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranch
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranch
 
 /-!
 # The far steps of a branch of a tally spine (node B5, generic)
@@ -12,6 +14,8 @@ recorded pair's ports, possibly swapped (`tallyFarFirstPort`,
 block's references is the far case of these ports (`tallyFarPorts_far`). The
 far predicate is that of `TallyFarPairStatement` (`tallyFarPred`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,13 +93,13 @@ theorem tallyFarPorts_spec (i : I) :
   have different := (pkg.pairs i).different
   unfold tallyFarFirstPort tallyFarSecondPort
   rcases tallyFarAtoms_cases wf noEmpty fixedTop regular pkg leaves i with ⟨first, second⟩ | ⟨first, second⟩
-  · simp only [if_pos first]
+  · simp only [ite_eq_left first]
     rw [first, second]
     exact ⟨(pkg.pairs i).firstOwner, (pkg.pairs i).firstForm, (pkg.pairs i).secondOwner,
       (pkg.pairs i).secondForm⟩
   · have notFirst : ¬ tallyFarFirst wf noEmpty fixedTop regular pkg leaves i = (pkg.pairs i).firstAtom := by
       rw [first]; exact fun same => different same.symm
-    simp only [if_neg notFirst]
+    simp only [ite_eq_right notFirst]
     rw [first, second]
     exact ⟨(pkg.pairs i).secondOwner, (pkg.pairs i).secondForm, (pkg.pairs i).firstOwner,
       (pkg.pairs i).firstForm⟩

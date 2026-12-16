@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # Actual section-ambient normalization and its marked orbit average
@@ -23,6 +25,8 @@ replaced. No normalization or class-average identity is inferred for the
 independently chosen retained component, and no product factorization or
 unrestricted weighted (5.61) identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

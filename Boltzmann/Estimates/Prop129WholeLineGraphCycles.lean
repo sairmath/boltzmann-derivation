@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop129ActualLineGraphConnections
-import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
-import Boltzmann.Molecule.ActualThinComponentOwner
+module
+
+public import Boltzmann.Estimates.Prop129ActualLineGraphConnections
+public import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
+public import Boltzmann.Molecule.ActualThinComponentOwner
 
 /-!
 # The original whole-molecule cycle predicate in the line graph
@@ -12,6 +14,8 @@ actual atom on the line; empty lines are included and cannot carry a cycle.
 This is a whole-carrier reader, to be applied to a genuine closed-prefix
 restriction only after its literal bond and line graphs are identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.Cutting.Regular
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.Cutting.Regular
 
 /-!
 # Native regularity of an actual complete-component restriction
@@ -15,6 +17,8 @@ and original regularity. It assumes no target regularity, fullness,
 absence of empty edges, elementary shape or successful cutting run.
 Unselected components and their empty edges remain in the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

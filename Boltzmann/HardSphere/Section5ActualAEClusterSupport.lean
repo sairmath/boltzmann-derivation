@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
-import Boltzmann.HardSphere.Definition53DisjointReductionAtomTimesAE
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.Molecule.AllODeletionRetainedCAtomCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
+public import Boltzmann.HardSphere.Definition53DisjointReductionAtomTimesAE
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.Molecule.AllODeletionRetainedCAtomCoordinates
 
 /-!
 # Actual AE subset dynamics on the original cluster-event support
@@ -15,6 +17,8 @@ product admissibility and the collision implications required by the
 geometric source bridge. Nothing asserts that arbitrary truncated initial
 states satisfy these molecule events or that they form a (5.2) partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

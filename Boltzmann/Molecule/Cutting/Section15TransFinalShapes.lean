@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15ActualSweep
-import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
-import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
-import Boltzmann.Molecule.Cutting.ToyCutUpActual
-import Boltzmann.Molecule.Cutting.ToyCutDownActual
-import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ActualSweep
+public import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
+public import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
+public import Boltzmann.Molecule.Cutting.ToyCutUpActual
+public import Boltzmann.Molecule.Cutting.ToyCutDownActual
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
 
 /-!
 # Exact actual-output shape transport for the final TRANS sweeps
@@ -13,6 +15,8 @@ The A/B distinction is transported through the actual free-output map,
 including the additional singleton deletion in its definition. The maps
 are produced by the existing cut executor, not supplied output certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -118,11 +122,11 @@ theorem ToyUpRun.section15_actual_output_shapes
       have hfold : ops.foldl (fun S op => S \ op.atoms) st.remaining =
           (op :: ops).foldl (fun S op => S \ op.atoms) st.remaining := by
         simp only [List.foldl_cons, hop, Finset.sdiff_empty]
-      rw [toyCutMainActions, dif_pos hop]
+      rw [toyCutMainActions, dite_eq_left hop]
       rw [result_cast_outputs (M := M) hfold (congrArg M.ToyCutMainResult hfold.symm)]
       simpa [hempty] using ih' data wf stateMap
     · have hop : op.atoms ≠ ∅ := fun h => hempty (hcode.1.symm.trans h)
-      have href : op.refinement = [A] := by simpa only [if_neg hempty] using hcode.2
+      have href : op.refinement = [A] := by simpa only [ite_eq_right hempty] using hcode.2
       have hcut := toyUpStep_cut_subset step inv
       have localShape := M.section15Trans_actual_free_shapes st.remaining stateMap path hC wf A hcut
       rw [toyUpStep_remaining_eq_sdiff step, ← hatoms] at ih'
@@ -137,7 +141,7 @@ theorem ToyUpRun.section15_actual_output_shapes
         simp only [inner, href, List.dropLast_singleton, List.map_nil,
           MoleculeData.toyCutMacroExecution_nil]
         exact List.Forall₂.cons (by simpa only [actualA, hcode.1] using localShape) List.Forall₂.nil
-      rw [toyCutMainActions, dif_neg hop]
+      rw [toyCutMainActions, dite_eq_right hop]
       simpa [hempty, actualA, inner] using List.rel_append hlocal later
 
 /-- The DOWN control relation is reversed, but actual outputs and every
@@ -176,11 +180,11 @@ theorem ToyDownRun.section15_actual_output_shapes (M : RawIncidence)
       have hfold : ops.foldl (fun S op => S \ op.atoms) st.remaining =
           (op :: ops).foldl (fun S op => S \ op.atoms) st.remaining := by
         simp only [List.foldl_cons, hop, Finset.sdiff_empty]
-      rw [toyCutMainActions, dif_pos hop]
+      rw [toyCutMainActions, dite_eq_left hop]
       rw [result_cast_outputs (M := M) hfold (congrArg M.ToyCutMainResult hfold.symm)]
       simpa [hempty] using ih' data wf stateMap
     · have hop : op.atoms ≠ ∅ := fun h => hempty (hcode.1.symm.trans h)
-      have href : op.refinement = [A] := by simpa only [if_neg hempty] using hcode.2
+      have href : op.refinement = [A] := by simpa only [ite_eq_right hempty] using hcode.2
       have hcut := toyUpStep_cut_subset step inv
       have localShape := M.section15Trans_actual_free_shapes st.remaining stateMap path hC wf A hcut
       rw [toyUpStep_remaining_eq_sdiff step, ← hatoms] at ih'
@@ -195,7 +199,7 @@ theorem ToyDownRun.section15_actual_output_shapes (M : RawIncidence)
         simp only [inner, href, List.dropLast_singleton, List.map_nil,
           MoleculeData.toyCutMacroExecution_nil]
         exact List.Forall₂.cons (by simpa only [actualA, hcode.1] using localShape) List.Forall₂.nil
-      rw [toyCutMainActions, dif_neg hop]
+      rw [toyCutMainActions, dite_eq_right hop]
       simpa [hempty, actualA, inner] using List.rel_append hlocal later
 
 /-- The existing UP local theorem already distinguishes `{33A}` from

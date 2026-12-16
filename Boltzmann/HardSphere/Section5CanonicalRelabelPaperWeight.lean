@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CanonicalRelabelPresentation
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalRelabelPresentation
 
 /-!
 # Complete paper weight under admissible ambient relabeling
@@ -7,6 +9,8 @@ Transport every genuine O contact at its unchanged time. Since the molecule
 data are unchanged, this preserves the original order event. The established
 BODY-times-ordered-contact identity then transports all three paper factors.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

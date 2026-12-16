@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition72CutSequenceAtRoot
-import Boltzmann.HardSphere.Proposition72ActualMatchingInterface
-import Boltzmann.HardSphere.Proposition72FixedCodeMoleculeIso
-import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
+module
+
+public import Boltzmann.HardSphere.Proposition72CutSequenceAtRoot
+public import Boltzmann.HardSphere.Proposition72ActualMatchingInterface
+public import Boltzmann.HardSphere.Proposition72FixedCodeMoleculeIso
+public import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
 
 /-!
 # Actual common cut codes imply the existing full interface compatibility
@@ -12,6 +14,8 @@ complete matching-graph coordinates then prove the precise existing
 Equation588PiecewiseInterfaceCompatible square, through the proved identity
 of the counted matching and the source-derived original interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

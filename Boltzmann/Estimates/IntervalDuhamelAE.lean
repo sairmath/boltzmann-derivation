@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionGaussianAE
-import Boltzmann.Kinetic.IntervalDuhamelMeasurable
-import Boltzmann.Kinetic.IntervalDuhamelSignedIntegral
+module
+
+public import Boltzmann.Estimates.CollisionGaussianAE
+public import Boltzmann.Kinetic.IntervalDuhamelMeasurable
+public import Boltzmann.Kinetic.IntervalDuhamelSignedIntegral
 
 /-!
 # Almost-everywhere Duhamel integrability from the essential Maxwellian bound
@@ -24,6 +26,8 @@ phase set may depend on the target time. No every-point mild-solution field,
 uncountable intersection of full-measure sets, or outside-time equation is
 asserted. The source weight `2 * beta` is supplied by specialization of `b`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 
@@ -64,7 +68,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_jointIntervalCollisi
         p.1.1 p.2 p.1.2
     rw [identification]
     exact h
-  · have hz : domainᶜ.restrict (fun p ↦
+  · have hz : domainᶜ.domRestrict (fun p ↦
         intervalCollisionOperator T f solution.equation.collision_finite p.1 p.2) =
         fun _ ↦ 0 := by
       funext p

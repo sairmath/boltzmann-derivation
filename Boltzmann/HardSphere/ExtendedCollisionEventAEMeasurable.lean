@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Almost-everywhere measurability of actual sorted E collision events
@@ -16,6 +18,8 @@ an almost-everywhere equal measurable representative at each fixed query
 and rank. A collision at the query remains excluded by the strict-past
 convention, so the zero query reads no event for any initial state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ theorem extendedActualCollisionEvent_of_not_mem
     input.extendedActualCollisionEvent query rank initial =
       if inRange : rank < regular.strictPastCollisionCount then
         some (regular.strictPastCollisionEvent ⟨rank, inRange⟩) else none := by
-  simp only [extendedActualCollisionEvent, dif_pos outside]
+  simp only [extendedActualCollisionEvent, dite_eq_left outside]
 
 /-- No trajectory is selected or evaluated on the original exceptional set. -/
 theorem extendedActualCollisionEvent_of_mem
@@ -67,7 +71,7 @@ theorem extendedActualCollisionEvent_of_mem
     (query : ℝ≥0) (rank : ℕ) (initial : Configuration d N)
     (exceptional : initial ∈ input.exceptional) :
     input.extendedActualCollisionEvent query rank initial = none := by
-  rw [extendedActualCollisionEvent, dif_neg (not_not.mpr exceptional)]
+  rw [extendedActualCollisionEvent, dite_eq_right (not_not.mpr exceptional)]
 
 /-- Every rank is absent at the zero query, including exceptional states:
 there is no strictly-past event at time zero. -/
@@ -146,9 +150,9 @@ theorem aemeasurable_extendedActualCollisionEvent_of_lineLabeling
     (definition73PhysicalLineClockMeasurableEquiv labels 0 initial) = _
   rw [chart, input.extendedActualCollisionEvent_of_not_mem query rank initial outside regular]
   by_cases inRange : rank < regular.strictPastCollisionCount
-  · rw [dif_pos inRange]
+  · rw [dite_eq_left inRange]
     exact everyEvent ⟨rank, inRange⟩
-  · rw [dif_neg inRange]
+  · rw [dite_eq_right inRange]
     exact definition73ActualCollisionWordEvent_none_of_length_le
       he labels word rank (fun line => initial (labels line))
       (length ▸ le_of_not_gt inRange)
@@ -175,7 +179,7 @@ theorem aemeasurable_extendedActualCollisionEventSequence
     (query : ℝ≥0) :
     AEMeasurable (fun initial : Configuration d N =>
       fun rank : ℕ => input.extendedActualCollisionEvent query rank initial) volume :=
-  aemeasurable_pi_lambda _ (fun rank =>
+  AEMeasurable.of_eval (fun rank =>
     input.aemeasurable_extendedActualCollisionEvent query rank)
 
 end

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationMoleculeRecovery
-import Boltzmann.Estimates.Proposition72RealTruncationCompleteCode
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationMoleculeRecovery
+public import Boltzmann.Estimates.Proposition72RealTruncationCompleteCode
 
 /-!
 # Actual full truncation readers imply original labeled recovery
@@ -10,6 +12,8 @@ and the full original labeled isomorphism is constructed from these data.
 No regularity of the exceptional top, decoder conclusion or class equality
 is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

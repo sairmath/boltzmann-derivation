@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72CompleteCodeRealization
-import Boltzmann.HardSphere.Proposition72ActualNumericalProfile
+module
+
+public import Boltzmann.HardSphere.Proposition72CompleteCodeRealization
+public import Boltzmann.HardSphere.Proposition72ActualNumericalProfile
 
 /-!
 # Equality of actual profiled codes recovers the original equivalence class
@@ -10,6 +12,8 @@ the proved readbacks into a common complete code. The original labeled
 isomorphism is then constructed by the established full decoder. Class
 equality holds in the original representative predicate's own setoid.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

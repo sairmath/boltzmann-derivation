@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+module
+
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
 
 /-!
 # Literal physical indices and root family of the actual temporal cuts
@@ -15,6 +17,8 @@ Proposition 3.25. Source: Definitions 3.18--3.20, printed pages 31--32,
 Definition 5.7, pages 40--42, and (5.87)--(5.88), pages 57--58. No root
 descent, coherent sequence, gluing inverse or quotient descent is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,7 +115,7 @@ theorem layerCutRootFamily_of_pos (k : CumulantLayerIndex ell.1)
       (M.data.layers.linesCrossingAt
         (layerCutSourcePhysicalLayer parameters ell M representative
           ⟨k.1, Finset.mem_Icc.mpr ⟨positive, (Finset.mem_Icc.mp k.2).2⟩⟩)).image M.labels := by
-  simp only [layerCutRootFamily, dif_pos positive]
+  simp only [layerCutRootFamily, dite_eq_left positive]
 
 /-- The root index attached to an actual piece has its original crossing labels. -/
 @[simp] theorem layerCutRootFamily_current

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588Definition57RootEmptyNonimplication
-import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.Equation588Definition57RootEmptyNonimplication
+public import Boltzmann.HardSphere.Definition514MarkedClassComponentRepresentation
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # A current-model initial link outside every canonical component slot
@@ -22,6 +24,8 @@ are not identified with this unrestricted marked representative.
 No forward-choice equality, global decoder noninjectivity, or operator
 identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,7 @@ private theorem crossSlot_edgesOfLine (line : crossSlotRaw.Line) :
     crossSlotRaw.edgesOfLine line = {crossSlotOwner.symm line} := by
   ext edge
   exact (RawIncidence.mem_edgesOfLine crossSlotRaw line edge).trans
-    (crossSlotOwner.apply_eq_iff_eq_symm_apply.trans Finset.mem_singleton.symm)
+    (crossSlotOwner.eq_symm_apply.symm.trans Finset.mem_singleton.symm)
 
 private theorem crossSlot_lineEnds : crossSlotRaw.LineEndWellFormed where
   bottomEnd_card line := by
@@ -62,7 +66,7 @@ private theorem crossSlot_lineEnds : crossSlotRaw.LineEndWellFormed where
       ext edge
       exact (RawIncidence.mem_bottomEndsOfLine crossSlotRaw line edge).trans
         ((and_iff_right (crossSlotRaw.isBottomEnd_of_emptyEnd rfl)).trans
-          (crossSlotOwner.apply_eq_iff_eq_symm_apply.trans Finset.mem_singleton.symm))
+          (crossSlotOwner.eq_symm_apply.symm.trans Finset.mem_singleton.symm))
     rw [fiber]
     exact Finset.card_singleton _
   topEnd_card line := by
@@ -70,7 +74,7 @@ private theorem crossSlot_lineEnds : crossSlotRaw.LineEndWellFormed where
       ext edge
       exact (RawIncidence.mem_topEndsOfLine crossSlotRaw line edge).trans
         ((and_iff_right (crossSlotRaw.isTopEnd_of_emptyEnd rfl)).trans
-          (crossSlotOwner.apply_eq_iff_eq_symm_apply.trans Finset.mem_singleton.symm))
+          (crossSlotOwner.eq_symm_apply.symm.trans Finset.mem_singleton.symm))
     rw [fiber]
     exact Finset.card_singleton _
 
@@ -106,7 +110,6 @@ private theorem crossSlot_linePath : crossSlotRaw.LinePathWellFormed where
       exact (crossSlotOwner.apply_symm_apply line).trans
         (crossSlot_lineEnds.lineOfEdge_bottomEndOf line).symm
     rw [edgeEqual]
-    rfl
 
 private def crossSlotLayers : LayerData crossSlotRaw where
   bounds := equation588RootedEmptyLineBounds 1

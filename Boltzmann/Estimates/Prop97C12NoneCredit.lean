@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudget
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
+module
+
+public import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudget
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Estimates.Prop97ActualWordFreeSparseGoodReflection
 
 /-!
 # Reduction 1's credit on a NONE profile cell
@@ -31,6 +33,8 @@ No word, tally, refiner or profile is chosen here, and no Four/EMPTY,
 budget are reused verbatim; only the context restriction `R0`, which both
 position sets override by the cell, is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

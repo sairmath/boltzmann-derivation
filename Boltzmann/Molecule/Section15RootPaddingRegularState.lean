@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RootPadding
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Section15RootPadding
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Genuine local contact data survive empty-root padding
@@ -15,6 +17,8 @@ physical E law for the padded particle system is imposed. The theorem
 transports the genuine regular-contact equations, not an indicator,
 prescribed governing identity or final support assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -158,7 +162,7 @@ theorem section15RootPaddingState_regular_iff {d : ℕ}
       (section15RootPaddingAtomEquiv M ell H noLinks atom) = M.data.incidence.atomKind atom :=
     disjointUnion_atomKind_inl _ _ _
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+    Set.mem_ofPred_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
     RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair,
     section15RootPaddingPresentation, reader, section15RootPaddingState_original_time, kind]
 

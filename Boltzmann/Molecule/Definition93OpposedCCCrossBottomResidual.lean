@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
-import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Actual cross-bottom contact and its first-contact residual
@@ -22,6 +24,8 @@ All natural dimensions are admitted through the supplied unit normal.
 No source identity, contact-event hypothesis, coarea/Dirac law, measure
 normalization, almost-everywhere transfer or norm estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

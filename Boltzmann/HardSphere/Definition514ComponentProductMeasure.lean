@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
 
 /-!
 # Actual component product coordinates in Proposition 5.16
@@ -20,6 +22,8 @@ carrier partition alone does not supply the prescribed-flow or reduction
 indicator independence.  No such desired identity is added as a premise.
 There is no claim of (5.61), the recurrence, or Proposition 5.16 in full.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

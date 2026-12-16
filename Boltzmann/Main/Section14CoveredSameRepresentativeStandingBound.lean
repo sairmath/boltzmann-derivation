@@ -1,4 +1,6 @@
-import Boltzmann.Main.Section14ActualCoveredNativeLeadingComparison
+module
+
+public import Boltzmann.Main.Section14ActualCoveredNativeLeadingComparison
 
 /-!
 # The standing Bol bound on the SAME covered leading-comparison q
@@ -21,6 +23,8 @@ it asserts nothing about the original density's exceptional point values.
 It supersedes the standalone pointwise-Duhamel representative packaging,
 which had no same-q guarantee and no consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

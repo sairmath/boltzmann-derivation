@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAERealization
-import Boltzmann.HardSphere.RegularTrajectory
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAERealization
+public import Boltzmann.HardSphere.RegularTrajectory
 
 /-!
 # Selecting a finite certified AE history with its OWN finiteness witness
@@ -16,6 +18,8 @@ majorant or (3.20) is added as an axiom. The input remains an explicit
 ordinary hypothesis; the selected exceptional set is exactly the failure
 set of this joint property. It never asks for bad-state certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,7 +47,7 @@ theorem section15_exists_finiteAERealization
   let bad : Set (Configuration d N) := {initial | ¬ good initial}
   have badNull : volume bad = 0 := by
     apply measure_eq_zero_iff_ae_notMem.mpr
-    simpa only [bad, Set.mem_setOf_eq, not_not] using input
+    simpa only [bad, Set.mem_ofPred_eq, not_not] using input
   let realization : ModifiedDynamicsAERealization epsilon Pro :=
     { exceptional := bad
       exceptional_null := badNull

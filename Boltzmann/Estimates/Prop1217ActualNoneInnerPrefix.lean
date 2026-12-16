@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNoneForestSource
-import Boltzmann.Estimates.Prop1217NoneInnerPrefix
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNoneForestSource
+public import Boltzmann.Estimates.Prop1217NoneInnerPrefix
 
 /-!
 # Original none selection produces the actual Option 1 inner prefix
@@ -10,6 +12,8 @@ chronological run. Transfer the outside cost back to the original source
 component count. All final forest, guard, Y and terminality properties
 come from this execution, without selecting a replacement output Y.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

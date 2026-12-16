@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerRepairStep
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerRepairStep
 
 /-!
 # Termination and actual output of Lemma 13.14 normalization
@@ -10,6 +12,8 @@ state, with the same reference geometry, only Three/33 pieces, no Four,
 and no degree two at any recorded intermediate state. The atom cost is
 charged to the actual one-33 output of each literal macro.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

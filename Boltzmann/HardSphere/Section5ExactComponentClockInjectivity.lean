@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ExactComponentRegularState
-import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
+module
+
+public import Boltzmann.HardSphere.Section5ExactComponentRegularState
+public import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
 
 /-!
 # Distinct original clocks of all actual component body reductions
@@ -10,6 +12,8 @@ already has injective C-clocks. The proved source/component atom partition
 therefore gives injective clocks on the reconstructed ORIGINAL ambient
 state. One input conull set precedes every actual witness family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorChronology
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorChronology
 
 /-!
 # Actual degree-four MAINUD anchors satisfy the original component budget
@@ -9,6 +11,8 @@ upper component is literally an original full component. Strict chronology
 prevents reuse of either charge. The X1 childless injection then gives exactly
 the original full-upper plus X1 ov-component budget of Proposition 13.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,7 +88,7 @@ theorem p1218_mainud_anchor_count_le_original_components
     obtain ⟨V, state, source, upper, lower, anchor, degrees, lowest⟩ := sources sa.val member
     have degreeV : M.degreeIn V.state sa.val.2 = 4 := state.symm ▸ degree
     by_cases available : (M.proposition1218MainudCandidates U V).Nonempty
-    · rw [if_pos available] at lowest
+    · rw [ite_eq_left available] at lowest
       have inX1 := p1218_mainud_four_candidate_anchor_mem_x1 path acyclic regular noTwo top bottom
         source lower none degreeV lowest
       have childless := p1218_mainud_four_lowest_no_label_child path top bottom lower degreeV lowest

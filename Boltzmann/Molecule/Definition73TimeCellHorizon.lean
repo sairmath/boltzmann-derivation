@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OvSegmentTimeCells
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCells
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Original edge and maximal-ov-segment cells meet the closed horizon
@@ -21,6 +23,8 @@ Empty ends and singleton segments remain present. No C-only, regular-contact,
 phase, injectivity, fixed-end exclusion, order-connectedness, free-flight,
 maximal-piece, associated-reduction or Proposition 7.5 claim is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

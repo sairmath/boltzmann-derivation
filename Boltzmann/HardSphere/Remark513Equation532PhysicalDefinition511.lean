@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.HardSphere.Remark513Equation532Definition511
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
 
 /-!
 # Physical-coordinate equation (5.32) on Definition-5.11 classes
@@ -26,6 +28,8 @@ families, carrier-exact equation (5.15), and density covariance all remain
 explicit inputs.  This file does not construct any of those inputs, prove
 summability, or assert equation (5.34).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -146,7 +150,7 @@ theorem definition57ExactFEquation532PhysicalSignedRawTerm_eq_of_normalized
         epsilon tau density (integrableFamily M normalized) z := by
   classical
   unfold definition57ExactFEquation532PhysicalSignedRawTerm
-  rw [dif_pos normalized]
+  rw [dite_eq_left normalized]
 
 /-- On a non-normalized regular representative, the dependent raw term is
 zero. -/
@@ -165,7 +169,7 @@ theorem definition57ExactFEquation532PhysicalSignedRawTerm_eq_zero
         epsilon tau density integrableFamily M z = 0 := by
   classical
   unfold definition57ExactFEquation532PhysicalSignedRawTerm
-  rw [dif_neg notNormalized]
+  rw [dite_eq_right notNormalized]
 
 /-- On a normalized error representative, the dependent raw term unfolds to
 the literal physical-coordinate paper term. -/
@@ -191,7 +195,7 @@ theorem
         epsilon tau density (integrableFamily M normalized) z := by
   classical
   unfold definition57ExactFErrorEquation532PhysicalSignedRawTerm
-  rw [dif_pos normalized]
+  rw [dite_eq_left normalized]
 
 /-- On a non-normalized error representative, the dependent raw term is
 zero. -/
@@ -210,7 +214,7 @@ theorem definition57ExactFErrorEquation532PhysicalSignedRawTerm_eq_zero
         penrose epsilon tau density integrableFamily M z = 0 := by
   classical
   unfold definition57ExactFErrorEquation532PhysicalSignedRawTerm
-  rw [dif_neg notNormalized]
+  rw [dite_eq_right notNormalized]
 
 end
 

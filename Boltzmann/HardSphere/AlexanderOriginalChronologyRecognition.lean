@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingConfiguration
-import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
-import Boltzmann.HardSphere.AlexanderOriginalBranchChronology
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingConfiguration
+public import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
+public import Boltzmann.HardSphere.AlexanderOriginalBranchChronology
 
 /-!
 # Recognizing an actual isolated collision as a geometric chronology cell
@@ -11,6 +13,8 @@ of its unordered particle pair. The resulting root, normal and both whole
 flight configurations are derived from the source equations. No candidate
 trajectory or chronology-membership premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

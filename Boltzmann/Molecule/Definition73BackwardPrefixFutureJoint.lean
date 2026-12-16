@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
-import Boltzmann.Molecule.Definition73GrowingPrefixForwardJoint
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+public import Boltzmann.Molecule.Definition73GrowingPrefixForwardJoint
 
 /-!
 # Actual backward prefix with its genuine remaining future attached
@@ -25,6 +27,8 @@ is no assumed ordinary-volume past law, target joint identity, history
 support, missing-future default or Markov normalization. Physical source
 acceptance, unrestricted Delta and global cut gluing remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,6 +100,7 @@ theorem actualPrefixFutureJoint_zero
   letI := sFinite_actualPrefixMeasure (d := d)
     schedule hpath presentations epsilon start hbound
   rw [actualPrefixFutureJoint, growingHistorySuffixKernel_zero, Measure.compProd_id]
+  rfl
 
 /-- Explicit backward-prefix/future kernel at the actual split live state.
 Both histories are retained; the suffix depends on the complete old prefix. -/

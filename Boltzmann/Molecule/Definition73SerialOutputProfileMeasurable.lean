@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
 
 /-!
 # Joint measurability of both actual serial output profiles
@@ -20,6 +22,8 @@ contact, source-law, dimension/radius positivity, standard-Borel or
 prescribed-output conditional-measure premise is introduced. This does
 not itself reorder any clock or output integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

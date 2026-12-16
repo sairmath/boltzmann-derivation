@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
-import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
-import Boltzmann.Molecule.OriginalNonserialCCPartnerFluxBounds
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
+public import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
+public import Boltzmann.Molecule.OriginalNonserialCCPartnerFluxBounds
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original time windows and scalar flux cutoffs in fixed native frames
@@ -17,6 +19,8 @@ No atom layer is relabeled, no signed time is discarded, and no window
 or scalar support is separately assumed in the transformed coordinates.
 This pointwise support implication does not assert a source/fiber law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

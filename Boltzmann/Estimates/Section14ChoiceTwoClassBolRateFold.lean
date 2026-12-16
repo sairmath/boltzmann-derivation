@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Integral.Marginal
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Mathlib.MeasureTheory.Integral.Marginal
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # The reverse integration of a Section 14.3 word with far pairs (node B5)
@@ -30,6 +32,8 @@ steps. Then (`block_clock_fold_le`) the word is at most
 This generalizes the private `clock_fold_le` of
 `Section14NormalNearClockWord` (single steps only) by the far pairs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

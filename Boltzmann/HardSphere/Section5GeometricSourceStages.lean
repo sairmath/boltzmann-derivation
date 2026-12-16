@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5GeometricFlowInjection
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
-import Boltzmann.Molecule.Section5ActualLifespanShears
+module
+
+public import Boltzmann.HardSphere.Section5GeometricFlowInjection
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+public import Boltzmann.Molecule.Section5ActualLifespanShears
 
 /-!
 # Original ordered stages with genuine geometric mixed source flows
@@ -11,6 +13,8 @@ original T1. Actual adjacent root interfaces match pointwise, including
 exceptional fallback inputs. No global composition or support identity
 is presumed by these definitions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

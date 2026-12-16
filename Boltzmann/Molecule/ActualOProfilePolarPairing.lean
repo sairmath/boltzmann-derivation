@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # The original O printed-flux profile in position/time polar coordinates
@@ -22,6 +24,8 @@ partner-position chart has supplied the displayed native position volume.
 This theorem does not assume or establish that source chart, a profile
 limit, or the complete native cut-operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

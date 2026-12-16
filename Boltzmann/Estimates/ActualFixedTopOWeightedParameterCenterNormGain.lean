@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopOWeightedExternalPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOWeightedExternalPositionNormGain
 
 /-!
 # Actual O external-position weights with a measurable fixed-parameter center
@@ -27,6 +29,8 @@ near/far exponents, original phase boxes, inherited clock domain, labels
 and epsilon normalization are unchanged. This is not an excluded O serial
 edge, arbitrary Borel trace, physical Delta or weighted-profile assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -154,7 +158,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

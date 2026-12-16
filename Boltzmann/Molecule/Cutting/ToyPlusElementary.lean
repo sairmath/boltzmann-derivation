@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPlusMono
-import Boltzmann.Molecule.Cutting.ToyMainElementary
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusMono
+public import Boltzmann.Molecule.Cutting.ToyMainElementary
 
 /-!
 # Proposition 11.14: actual elementary outputs of model I plus
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, printed pages 112--113. The initial
 MONO and lower-state invariants are proved from the source structure, then
 applied to the actual ordered refinements of the recorded execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

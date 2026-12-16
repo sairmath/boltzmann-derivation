@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.FixedPairTimedInitialConfigurationTransport
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairLocality
-import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
+module
+
+public import Boltzmann.HardSphere.FixedPairTimedInitialConfigurationTransport
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairLocality
+public import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
 
 /-!
 # Paper overlap times under changes outside the original particle set
@@ -20,6 +22,8 @@ assumed, and no pointwise covariance of the opaque choice in the total
 paper multiplier is claimed. The separate certified full-reduction order
 factor and its trajectory are not used or identified with the paper factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

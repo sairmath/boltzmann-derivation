@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerCut
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerCut
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 
 /-!
 # Section 15 tree, file 9: the layer cuts of `M°` below the top
@@ -28,6 +30,8 @@ every case, including `ℓ = 1`.
 Nonclaims: the top layer is not compared here, and no representative
 predicate is assembled.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

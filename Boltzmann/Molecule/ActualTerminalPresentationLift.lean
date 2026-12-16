@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # A genuine terminal branch presentation lifts to the original family
@@ -15,6 +17,8 @@ It does not identify unswapped ordered fibers by symmetry, change any
 carrier, erase other components, or assert a new source/measure law.
 Ignored draft, uncompiled; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

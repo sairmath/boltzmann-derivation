@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.GaussianCollisionFrequencyTailBound
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.GaussianCollisionFrequencyTailBound
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Time estimates for the literal Gaussian collision moment
@@ -17,6 +19,8 @@ singular bound is asserted at the diagonal. The exact coefficients and
 the zero-time endpoint are retained. These are kernel time estimates,
 not a density/derivative invariant, iteration, or convergence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

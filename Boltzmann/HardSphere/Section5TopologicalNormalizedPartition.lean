@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalPhysicalUniqueness
-import Boltzmann.HardSphere.Section5ActualAECanonicalBounded
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation52
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalPhysicalUniqueness
+public import Boltzmann.HardSphere.Section5ActualAECanonicalBounded
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation52
 
 /-!
 # The actual body-event partition with one fixed root marking
@@ -16,6 +18,8 @@ This is the Definition 5.3 body event on the stated fixed-marking carrier.
 It is not a partition for the separate stronger Footnote-7 witness or for
 the old unrestricted decorated carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,14 +111,14 @@ theorem ae_normalizedPhysicalCClass_indicator_sum
   obtain ⟨moleculeClass, event, unique⟩ := selected
   have outside (other : NormalizedPhysicalCClass N ell Lambda Gamma) (different : other ≠ moleculeClass) :
       (if normalizedPhysicalCClassEvent hd positive tau.1 initial other then (1 : ℝ) else 0) = 0 :=
-    if_neg (fun active => different (unique other active))
+    ite_eq_right (fun active => different (unique other active))
   constructor
   · apply summable_of_hasFiniteSupport
     apply (Set.finite_singleton moleculeClass).subset
     intro other nonzero
     by_contra different
     exact nonzero (outside other different)
-  · rw [tsum_eq_single moleculeClass outside, if_pos event]
+  · rw [tsum_eq_single moleculeClass outside, ite_eq_left event]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

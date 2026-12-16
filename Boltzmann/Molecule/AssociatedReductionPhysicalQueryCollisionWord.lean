@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+module
+
+public import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 
 /-!
 # Atom-count bounded collision words at actual physical queries
@@ -21,6 +23,8 @@ new positivity premise is imposed. Positivity is taken from the actual
 reduction certificate. Physical supported-fiber finiteness and operator
 summability are separate consequences, not conclusions of this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

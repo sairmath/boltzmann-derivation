@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Actual original O-serial boundary readback under the scheduled joint source
@@ -24,6 +26,8 @@ All dimensions and real radii, arbitrary molecule size and the original
 fixed flags are retained. This is not a pointwise equality on arbitrary
 states, a new source identity, or an every-fixed-fiber assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneRestWordJoint
-import Boltzmann.Estimates.Section14FixedThreePullback
-import Boltzmann.Molecule.ActualFirstCUnitKernel
-import Boltzmann.Molecule.ActualLastCUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneRestWordJoint
+public import Boltzmann.Estimates.Section14FixedThreePullback
+public import Boltzmann.Molecule.ActualFirstCUnitKernel
+public import Boltzmann.Molecule.ActualLastCUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # One genuine normal-C elimination with a retained Choice1 head
@@ -28,6 +30,8 @@ free ancestor and literal retained-head readback across those ancestors.
 The fixed-tail order of a cutting is not asserted to be the original atom
 schedule; every source identity below keeps the true scheduled source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,7 +68,7 @@ private theorem measurable_clock_cap_unit (data : MoleculeData) (d : ℕ)
       measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       data.incidence | ∀ edge, ‖(state.1 edge).2‖ ≤ L}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le
       (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
 

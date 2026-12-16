@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FullWindowedAssociatedMeasureProduct
+module
+
+public import Boltzmann.HardSphere.Definition514FullWindowedAssociatedMeasureProduct
 
 /-!
 # A literal nonnegative product on the original strict associated domain
@@ -21,6 +23,8 @@ all dimensions, empty ends and empty parts remain. No epsilon prefactor is
 inserted, no physical observable is assumed to split, and no full Delta,
 physical-indicator or Proposition-7.5 identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

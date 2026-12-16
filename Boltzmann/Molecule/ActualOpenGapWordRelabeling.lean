@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
-import Mathlib.Logic.Equiv.List
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+public import Mathlib.Logic.Equiv.List
 
 /-!
 # Exact label changes for actual physical open-gap collision words
@@ -25,6 +27,8 @@ uniqueness, exceptional-set premise or disjoint coding assertion is used.
 The off-source output equality is only an exact implementation identity;
 it does not assign physical meaning to off-domain collision selectors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

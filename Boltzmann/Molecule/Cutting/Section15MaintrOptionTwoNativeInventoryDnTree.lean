@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryUpTree
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoDnReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryUpTree
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoDnReaders
 
 /-!
 # Actual MAINTRDN Option 2 native cut tree
@@ -9,6 +11,8 @@ the control run: every actual cut, saved reader and native leaf below
 belongs to the original incidence and original all-edge coordinates.
 Inner residual leaves retain their genuine free-before-fixed positions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

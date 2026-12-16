@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14RootSegmentRegular
-import Boltzmann.Molecule.Section14RootSegmentPhases
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentRegular
+public import Boltzmann.Molecule.Section14RootSegmentPhases
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # An initial root fixed end has a free reference at the first cut
@@ -12,6 +14,8 @@ the root must be O. Its original serial bottom port is a literal free end
 after regularization, and reads the original root-segment phase. This is
 the missing reference for the one-initial-fixed-end case of Point 5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentTopEnds
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentTopEnds
 
 /-!
 # Native complementary top volume for the root-segment split
@@ -9,6 +11,8 @@ ends. The actual line-end equivalences convert this to the complementary
 line variables used by retainedFixedTopKernel, with their native volume.
 No volume on newly fixed copies and no extra scalar factor is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

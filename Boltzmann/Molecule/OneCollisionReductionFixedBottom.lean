@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73OneCollisionOccurrences
-import Boltzmann.Molecule.Definition73OneCollisionMaximalPieces
-import Boltzmann.HardSphere.SingleCollisionFixedEnd
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionOccurrences
+public import Boltzmann.Molecule.Definition73OneCollisionMaximalPieces
+public import Boltzmann.HardSphere.SingleCollisionFixedEnd
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # An actual single-collision associated reduction
@@ -19,6 +21,8 @@ The existing molecule has one FIXED bottom end. That status is preserved:
 this is not a full-molecule construction, prescribed-flow realization,
 physical-indicator identity, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

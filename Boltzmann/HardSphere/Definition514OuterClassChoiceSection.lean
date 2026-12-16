@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514IndependentClassChoiceRealization
-import Boltzmann.HardSphere.Definition514OuterClassChoiceDecoder
-import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition514IndependentClassChoiceRealization
+public import Boltzmann.HardSphere.Definition514OuterClassChoiceDecoder
+public import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
 
 /-!
 # A constructed section of the outer marked-class decoder
@@ -17,6 +19,8 @@ injectivity, independence of the chosen assembly as an inverse quotient
 map, the label-average identity, pointwise Penrose factorization, or the
 full Proposition 5.16. Display order equality is not required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

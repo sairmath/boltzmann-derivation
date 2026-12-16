@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
 
 /-!
 # Printed coordinates with the actual bottom phases fixed as a parameter
@@ -26,6 +28,8 @@ mass, a Jacobian, volume transport, or a global Delta identity. All real
 diameters, dimensions, stored times and bottom ends, including empty ends,
 are retained, including empty-atom and empty-stratum cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,7 +101,7 @@ theorem measurableEmbedding_definition73FixedBottomPrintedResidual
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) :
     MeasurableEmbedding
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   letI : StandardBorelSpace (Definition73LocalPhaseTimeOutput d) := by infer_instance

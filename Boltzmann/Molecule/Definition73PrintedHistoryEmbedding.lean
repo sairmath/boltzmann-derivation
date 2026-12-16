@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryResidual
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryResidual
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Measurable embedding of the actual strict printed-history coordinates
@@ -26,6 +28,8 @@ of distributions, or global Delta identification is claimed. Every real
 diameter, dimension, actual bottom end and empty-atom case is retained.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -37,7 +41,7 @@ noncomputable section
 
 variable {M : RawIncidence} {d : ℕ}
 
-private instance printedHistory_standardBorel : StandardBorelSpace
+instance printedHistory_standardBorel : StandardBorelSpace
     (Definition73BottomEndPhaseConfiguration d M ×
       (M.Atom → Definition73LocalPhaseTimeOutput d)) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
@@ -54,7 +58,7 @@ theorem measurableEmbedding_definition73PrintedHistoryResidual
     (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
     MeasurableEmbedding
-      ((definition73PrintedHistoryStrictStratum (d := d) hpath presentations).restrict
+      ((definition73PrintedHistoryStrictStratum (d := d) hpath presentations).domRestrict
         (definition73PrintedHistoryResidual hpath presentations epsilon)) := by
   letI : StandardBorelSpace
       (definition73PrintedHistoryStrictStratum (d := d) hpath presentations) :=

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Exact raw/STAR reconstruction on every bottom-only retained fixed fiber
@@ -17,6 +19,8 @@ its zero or infinite mass. No top-kernel renaming, ambient-AE restriction,
 source equality, fullness, all-C, noEmpty, positive dimension/epsilon,
 finite mass or normalization premise is used. Empty carriers remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,7 +56,7 @@ theorem measurable_fixedBottomToAllFixed (data : MoleculeData)
     (fixedAreBottom : ∀ edge : data.incidence.Edge,
       edge ∈ data.incidence.fixedEndEdges → data.incidence.IsBottomEnd edge) :
     Measurable (fixedBottomToAllFixed (d := d) data fixedAreBottom) :=
-  measurable_pi_lambda _ fun edge =>
+  Measurable.of_eval fun edge =>
     measurable_pi_apply (fixedEdgeAsBottom data fixedAreBottom edge)
 
 /-- Expanding the actual bottom reader gives exactly the complete literal

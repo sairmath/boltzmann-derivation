@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ZeroOrderTransport
-import Boltzmann.Molecule.Section14PhysicalInputNormalization
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderTransport
+public import Boltzmann.Molecule.Section14PhysicalInputNormalization
 
 /-!
 # The actual zero-order physical integral in (14.6)
@@ -9,6 +11,8 @@ the literal input Q, the epsilon prefactor and the actual non-root product
 volume. The resulting signed and absolute integrals are precisely the
 previous-layer density transported freely for one layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

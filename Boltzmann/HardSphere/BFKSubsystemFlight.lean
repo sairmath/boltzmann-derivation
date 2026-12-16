@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKSubsystem
+module
+
+public import Boltzmann.HardSphere.BFKSubsystem
 
 /-!
 # Exact flights between isolated subsystem events
@@ -7,6 +9,8 @@ Complement particles may collide inside each gap. Only collisions involving
 the selected particles are excluded. Incoming endpoint values and outgoing
 right limits are retained, including at the original time zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

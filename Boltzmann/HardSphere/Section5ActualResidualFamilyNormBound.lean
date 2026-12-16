@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualResidualSupportedBound
-import Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient
+module
+
+public import Boltzmann.HardSphere.Section5ActualResidualSupportedBound
+public import Boltzmann.HardSphere.Section5SupportedClassEpsilonCoefficient
 
 /-!
 # The actual second-error estimate with a finite residual-family norm
@@ -14,6 +16,8 @@ No comparison with a fixed-root-count residual norm is asserted. In
 particular, the residual at a class's own particle count is never replaced
 by its value at the output root count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeLift
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLift
 
 /-!
 # Actual original marked input gives the existing component output product
@@ -9,6 +11,8 @@ with those same native lifts; the complete original retained operator thus
 gives the residual/single product on one physical output conull set. This
 is the actual (5.59) input identity for the original E_H recurrence.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

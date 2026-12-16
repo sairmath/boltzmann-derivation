@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedSeparationRegularity
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparationRegularity
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Conditional E separation on the genuine common AE certificate domain
@@ -20,6 +22,8 @@ The arbitrary raw fallback need not be physical; its actual identity choice
 is irrelevant off the common null set. No new realization, regularity input,
 flow measurability, E/O identity or unconditional Remark 4.2 is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

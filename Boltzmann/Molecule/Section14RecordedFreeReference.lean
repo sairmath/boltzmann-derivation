@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14PairCreatorGeometry
+module
+
+public import Boltzmann.Molecule.Section14PairCreatorGeometry
 
 /-!
 # Free references on the literal first-pair prefix
@@ -8,6 +10,8 @@ Its nonserial condition is required only for a later reference; the root
 reference is the first cut. Newly created fixed ends supply all these data
 from the actual recorded DOWN execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

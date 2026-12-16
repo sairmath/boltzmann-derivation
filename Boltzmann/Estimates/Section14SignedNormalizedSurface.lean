@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
-import Boltzmann.Molecule.Section14SurfaceFluxFinite
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
+public import Boltzmann.Molecule.Section14SurfaceFluxFinite
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-! # Section 14: the original normalized signed retained integral in surface coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

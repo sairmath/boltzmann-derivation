@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588FixedEndLiteralForest
-import Boltzmann.HardSphere.Equation588AllRootSequenceInheritedKernel
-import Boltzmann.HardSphere.Equation588CandidateLayerCutFixedEndLoss
-import Boltzmann.Molecule.LayerCutLabeledMolecule
+module
+
+public import Boltzmann.HardSphere.Equation588FixedEndLiteralForest
+public import Boltzmann.HardSphere.Equation588AllRootSequenceInheritedKernel
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutFixedEndLoss
+public import Boltzmann.Molecule.LayerCutLabeledMolecule
 
 /-!
 # Qualified fixed-end sequence and failure of ordinary-cut recovery
@@ -25,6 +27,8 @@ Source: Definitions 3.1--3.3, pages 25--27; Definition 5.7, pages 40--42;
 the literal forest in (5.71), page 54; (5.87)--(5.88), pages 57--58; and
 the ordinary submolecule Definition 8.1(3), pages 67--68.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

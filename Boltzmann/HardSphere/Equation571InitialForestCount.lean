@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+module
+
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 
 /-!
 # Quantitative counting of literal initial-forest summands
@@ -23,6 +25,8 @@ without asserting that every nonempty H0 admits a full-support forest.
 This is the initial-link factor of Proposition 7.2, not Proposition 7.2.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -46,7 +50,7 @@ private theorem parentCode_ne_of_nonrepresentative
     (hroot : vertex ≠
       (equation571InitialPairGraph forest.pairs).vertexComponentRepresentative vertex) :
     forest.parentCode vertex ≠ vertex := by
-  simp only [parentCode, dif_neg hroot]
+  simp only [parentCode, dite_eq_right hroot]
   exact ((equation571InitialPairGraph forest.pairs).edgeDescent vertex hroot).adjacent.ne.symm
 
 /-- The complete literal pair set is recovered from the non-fixed parent
@@ -74,16 +78,16 @@ theorem mem_pairs_iff_parentCode
         Sym2.mk vertex (G.edgeDescent vertex hroot).neighbor at connects
       have pairEqual : (G.edgeDescent vertex hroot).edge.1 = pair :=
         congrArg Subtype.val edgeEqual
-      simpa only [parentCode, dif_neg hroot] using connects.symm.trans pairEqual
+      simpa only [parentCode, dite_eq_right hroot] using connects.symm.trans pairEqual
   · rintro ⟨vertex, nonfixed, naming⟩
     by_cases hroot : vertex =
         (equation571InitialPairGraph forest.pairs).vertexComponentRepresentative vertex
-    · exact (nonfixed (by simp only [parentCode, dif_pos hroot])).elim
+    · exact (nonfixed (by simp only [parentCode, dite_eq_left hroot])).elim
     · have connects := (G.edgeDescent vertex hroot).connects
       change (G.edgeDescent vertex hroot).edge.1 =
         Sym2.mk vertex (G.edgeDescent vertex hroot).neighbor at connects
       have pairEqual : (G.edgeDescent vertex hroot).edge.1 = pair :=
-        connects.trans (by simpa only [parentCode, dif_neg hroot] using naming)
+        connects.trans (by simpa only [parentCode, dite_eq_right hroot] using naming)
       rw [← pairEqual]
       exact (G.edgeDescent vertex hroot).edge.2
 

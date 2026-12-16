@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopHalfAxisGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopScaledHighSpeedGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopSmallAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopHalfAxisGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopScaledHighSpeedGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSmallAxisGain
 
 /-!
 # Original two-fixed-top branch assembly
@@ -27,6 +29,8 @@ three original coefficients, with one common epsilon^upsilon factor.
 No L1, source identity, unrestricted Delta or every-physical-fiber
 premise or conclusion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

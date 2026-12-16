@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationHistorySource
-import Boltzmann.Molecule.Section5ActualLayerReplayAE
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationHistorySource
+public import Boltzmann.Molecule.Section5ActualLayerReplayAE
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # The actual padded bad-history input follows the same selected replay
@@ -17,6 +19,8 @@ This supplies the actual terminal input to the existing ordered source
 piece consumers. It does not reconstruct lower histories, identify the
 geometric Definition-3.17 rule, or assert a global truncation splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

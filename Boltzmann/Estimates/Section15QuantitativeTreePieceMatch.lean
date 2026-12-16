@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.Cutting.CutComponent
 
 /-!
 # Section 15 trees: matching piece states of two molecules
@@ -32,6 +34,8 @@ the same edge phases and atom times (`PhaseMatch`), the toy good `{33A}` and
 Nonclaims: no correspondence is constructed here, and nothing about a word,
 a classification or Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

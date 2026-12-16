@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OrientedActualOriginalLogGain
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+module
+
+public import Boltzmann.Estimates.OrientedActualOriginalLogGain
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
 
 /-!
 # Logarithmic domination of the original weighted ALL-fixed marginal
@@ -24,6 +26,8 @@ This is domination for the independently constructed original REGULAR
 joint source. Identifying the unrestricted printed Delta distribution,
 other orientations and the remaining Proposition 9.3 cases is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

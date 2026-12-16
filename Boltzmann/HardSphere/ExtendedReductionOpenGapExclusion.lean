@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionFrontierContactExclusion
 
 /-!
 # Actual E-frontiers exclude strict contact inside their event gaps
@@ -18,6 +20,8 @@ added. Both event-gap inequalities remain STRICT. In particular, no
 outgoing lower-endpoint reader, selected-flow construction, complete
 chronological-word characterization or measurable partition is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

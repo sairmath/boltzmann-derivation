@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14ClusterNativeBoundary
-import Boltzmann.Molecule.Section14ClusterNativeState
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.Cutting.Prop122Down
+module
+
+public import Boltzmann.Molecule.Section14ClusterNativeBoundary
+public import Boltzmann.Molecule.Section14ClusterNativeState
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.Cutting.Prop122Down
 
 /-!
 # Every actual nonempty Choice 2 cluster DOWN block has zero Four count
@@ -10,6 +12,8 @@ The actual free output is connected and contains its produced degree-three
 atom. A positive Four counter would force this same molecule to be full,
 contradicting that atom. The counter belongs to the supplied execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

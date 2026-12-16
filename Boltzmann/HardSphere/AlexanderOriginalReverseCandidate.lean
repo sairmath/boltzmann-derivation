@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalFlowNullity
-import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalFlowNullity
+public import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
 
 /-!
 # Actual forward trajectories for a prospective reverse endpoint
@@ -13,6 +15,8 @@ supplies both actual forward trajectories needed for that comparison.
 Neither measurability of the original flow nor backward existence is an
 input. The observation time is fixed outside every AE quantifier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

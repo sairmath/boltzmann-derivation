@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
-import Boltzmann.Estimates.Section92ActualLinkDeficitInputB
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
+public import Boltzmann.Estimates.Section92ActualLinkDeficitInputB
 
 /-!
 # The deficit ledger input supplies the sector input with deficits
@@ -34,6 +36,8 @@ in the epsilon exponent and carries the two side conditions `2 · #canonicalUnpa
 No node or terminal transfer, no (9.54) count and neither of the two other named producers is
 proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

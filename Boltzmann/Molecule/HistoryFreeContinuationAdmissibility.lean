@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.HistoryFreeContinuation
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.Molecule.HistoryFreeContinuation
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Complete admissibility of the literal history free continuation
@@ -17,6 +19,8 @@ The exact velocity-discontinuity set is the original set restricted to the
 strict past. No global maximal-piece equivalence, prescribed reduction,
 governing oracle, layer-band convention or physical-indicator claim follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,7 @@ theorem velocityDiscontinuityTimes_historyFreeContinuation
         =ᶠ[nhds query] gamma := by
       filter_upwards [Iio_mem_nhds hquery] with time htime
       exact continuation_eq_of_le terminal time (le_of_lt htime)
-    simp only [velocityDiscontinuityTimes, mem_setOf_eq, mem_inter_iff, mem_Iio,
+    simp only [velocityDiscontinuityTimes, mem_ofPred_eq, mem_inter_iff, mem_Iio,
       hquery, and_true]
     apply exists_congr
     intro particle
@@ -172,10 +176,10 @@ theorem admissibleTrajectory_historyFreeContinuation
       else (gamma terminal particle).1 +
         ((query : ℝ) - (terminal : ℝ)) • (gamma terminal particle).2) = _
     by_cases hquery : query ≤ terminal
-    · simp only [if_pos hquery, trajectoryPosition, Boltzmann.position,
-        historyFreeContinuation, dif_pos hquery, restrictTrajectory]
-    · simp only [if_neg hquery, trajectoryPosition, Boltzmann.position,
-        historyFreeContinuation, dif_neg hquery, restrictTrajectory, Kinetic.freeTransport]
+    · simp only [ite_eq_left hquery, trajectoryPosition, Boltzmann.position,
+        historyFreeContinuation, dite_eq_left hquery, restrictTrajectory]
+    · simp only [ite_eq_right hquery, trajectoryPosition, Boltzmann.position,
+        historyFreeContinuation, dite_eq_right hquery, restrictTrajectory, Kinetic.freeTransport]
   · intro particle query
     by_cases hquery : query ≤ terminal
     · apply (admissible.velocityLeftContinuous particle query).congr

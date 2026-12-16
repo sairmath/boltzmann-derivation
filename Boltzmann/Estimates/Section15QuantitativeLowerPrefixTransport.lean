@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixConstruction
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixConstruction
 
 /-!
 # Section 15, Case 1: incidence, layers, links and gains of `M<ℓ`
@@ -22,6 +24,8 @@ proved:
 Nonclaims: no Definition 3.20 clause and no exact cluster quantity is stated
 here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

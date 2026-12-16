@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # Selected geometric history from actual physical gate compatibility
@@ -15,6 +17,8 @@ rule equality, a supplied target certificate or an endpoint-germ premise.
 Compatibility is an explicit intermediate input; the original full-piece
 support construction supplies it separately on one original conull set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

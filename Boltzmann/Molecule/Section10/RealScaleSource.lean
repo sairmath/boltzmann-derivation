@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RealScaleBounds
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleBounds
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Original real regular-F inequalities and a proved bounding inclusion
@@ -17,6 +19,8 @@ predicate for those auxiliary parameters. It does not identify this family
 with the earlier floor-before-power Proposition325Parameters model, and
 does not change either existing core definition or the source inequalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

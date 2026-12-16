@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5ChronologicalMixedWord
-import Boltzmann.Molecule.FiniteTouchRank
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
-import Boltzmann.Molecule.ScheduledFrontierIndexCut
+module
+
+public import Boltzmann.HardSphere.Section5ChronologicalMixedWord
+public import Boltzmann.Molecule.FiniteTouchRank
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
+public import Boltzmann.Molecule.ScheduledFrontierIndexCut
 
 /-!
 # Mixed-word gap phases from the actual chronological prefix states
@@ -14,6 +16,8 @@ or the terminal state when there is none. The existing finite touch ranks
 identify both port readers. Only updates on the two participating particles
 are used; C and O events share this same construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem gapPhase_bottom (event : Fin word.length) (slot : Bool) :
     (physicalCollisionWordTouches word (physicalCollisionWordParticipant word event slot))
     event (participant_mem_touches word event slot)
   unfold gapPhase
-  simp only [physicalCollisionWordPortEdge, Nat.add_zero, dif_pos bound]
+  simp only [physicalCollisionWordPortEdge, Nat.add_zero, dite_eq_left bound]
   unfold physicalCollisionWordRank
   erw [decoded]
 
@@ -102,7 +106,7 @@ theorem gapPhase_top
     unfold gapPhase
     have nextBound : physicalCollisionWordRank word event slot + 1 <
         physicalCollisionWordTouchCount word (physicalCollisionWordParticipant word event slot) := hasNext
-    simp only [physicalCollisionWordPortEdge, dif_pos nextBound]
+    simp only [physicalCollisionWordPortEdge, dite_eq_left nextBound]
     exact persistence
   · have persistence := states_eq_of_noTouch word states locality particle
       (event.val + 1) word.length (Nat.succ_le_of_lt event.isLt) le_rfl (by
@@ -115,7 +119,7 @@ theorem gapPhase_top
     unfold gapPhase
     have nextAbsent : ¬ physicalCollisionWordRank word event slot + 1 <
         physicalCollisionWordTouchCount word (physicalCollisionWordParticipant word event slot) := hasNext
-    simp only [physicalCollisionWordPortEdge, dif_neg nextAbsent]
+    simp only [physicalCollisionWordPortEdge, dite_eq_right nextAbsent]
     exact persistence
 
 /-- The actual edge phases use the unchanged literal gap-edge naming. -/

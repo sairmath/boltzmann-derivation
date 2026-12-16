@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # Actual literal Q_M 1_P domination by the retained physical-flux word
@@ -15,6 +17,8 @@ The regular-contact indicator is derived and retained for the next actual
 weight estimate. No arbitrary-tree coverage, chronological remainder or
 complete Proposition 8.18/6.2/Theorem 1 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

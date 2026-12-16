@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15StrongDegeneracy
-import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
-import Boltzmann.Molecule.Cutting.ToyCutInitialSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongDegeneracy
+public import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
+public import Boltzmann.Molecule.Cutting.ToyCutInitialSelection
 
 /-!
 # The actual first cut of a strongly degenerate primitive pair
@@ -16,6 +18,8 @@ reader image then give Definition 9.4(3d) goodness. Primitivity is needed
 for the later remainder argument, not for this first-output fact. No claim
 that the entire remaining cut sequence has zero bad components is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeCarrierEquivalences
-import Boltzmann.Molecule.Section14TreeRootFiniteCoordinates
+module
+
+public import Boltzmann.Molecule.Section14TreeCarrierEquivalences
+public import Boltzmann.Molecule.Section14TreeRootFiniteCoordinates
 
 /-! # Proposition 14.4: literal incidence inside each original root branch -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

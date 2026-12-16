@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ComponentRestrictionPossibleOverlapOrder
-import Boltzmann.HardSphere.ComponentRestrictionExternalRoots
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionPossibleOverlapOrder
+public import Boltzmann.HardSphere.ComponentRestrictionExternalRoots
 
 /-!
 # Explicit physical orders for sparse-label restriction carriers
@@ -16,6 +18,8 @@ Root lines are ordered by their literal physical labels, never by their
 finite line names. Actual restriction gives an ordered equivalence to the
 surviving ORIGINAL roots. No selection or forbidden-set naturality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

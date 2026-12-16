@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OrientedActualDistinctLayerOriginalLogGain
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+module
+
+public import Boltzmann.Estimates.OrientedActualDistinctLayerOriginalLogGain
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
 
 /-!
 # Different-layer domination of the original weighted ALL-fixed marginal
@@ -26,6 +28,8 @@ measure, whose compact joint distributional profile limit is established
 separately. Discontinuous physical indicators inside approximation limits,
 other orientations and the remaining Proposition 9.3 cases are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

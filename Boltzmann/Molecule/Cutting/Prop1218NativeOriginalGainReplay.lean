@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133NativePairGain
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedOriginalPairGood
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133NativePairGain
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedOriginalPairGood
 
 /-!
 # Native Proposition 13.3 gain evaluated with the original physical D
@@ -10,6 +12,8 @@ the original Reduction 1 and physical D. The literal step list and Four
 count are retained, and the original hundredth powers and cTwo threshold
 give (12.26) in the original surviving state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

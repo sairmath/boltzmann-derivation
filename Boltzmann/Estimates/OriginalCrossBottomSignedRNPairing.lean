@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalCrossBottomActualSignedRNBound
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Estimates.OriginalCrossBottomActualSignedRNBound
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # The actual original Case 2 signed RN pairing on native boundary L1
@@ -22,6 +24,8 @@ lemma through its visibility-only export from the nonserial module.
 No Case3 geometric or analytic theorem is applied. No physical prescribed
 fiber, arbitrary ambient-AE restriction or unrestricted Delta law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

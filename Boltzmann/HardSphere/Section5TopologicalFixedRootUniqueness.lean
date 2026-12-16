@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalRerooting
-import Boltzmann.HardSphere.Section5TopologicalPhysicalUniqueness
-import Boltzmann.HardSphere.SingleLayerRerootingRecovery
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalRerooting
+public import Boltzmann.HardSphere.Section5TopologicalPhysicalUniqueness
+public import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 
 /-!
 # Actual body-event uniqueness with any one fixed external root set
@@ -11,6 +13,8 @@ preservation transports any prescribed common root marking back; existing
 single-layer recovery restores the original full molecule data. No new
 incidence comparison, canonical trajectory or source quotient is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

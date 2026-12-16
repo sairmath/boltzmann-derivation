@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualTerminalFreeBirth
-import Boltzmann.Molecule.Definition818ActualTerminalRetainedFixed
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+module
+
+public import Boltzmann.Molecule.ActualTerminalFreeBirth
+public import Boltzmann.Molecule.Definition818ActualTerminalRetainedFixed
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
 
 /-!
 # A retained free/fixed O simple pair stays together at an actual cut
@@ -18,6 +20,8 @@ It assumes the actual input pair, not output preservation, an alignment map,
 fullness, regularity of every other atom or a source/measure identity.
 Draft released to root without compilation; root owns the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

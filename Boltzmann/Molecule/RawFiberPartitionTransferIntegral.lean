@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MeasurablePartialEquivBranchSeries
-import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
-import Boltzmann.Molecule.SigmaBranchFiberSummability
+module
+
+public import Boltzmann.Molecule.MeasurablePartialEquivBranchSeries
+public import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
+public import Boltzmann.Molecule.SigmaBranchFiberSummability
 
 /-!
 # Exact raw-fiber integrals from the same genuine full-domain partition
@@ -20,6 +22,8 @@ termwise facts, and no everywhere summability or finite fiber is claimed.
 The data are abstract geometric premises, later constructed for the
 conditional actual T consumer; they are not new project axioms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

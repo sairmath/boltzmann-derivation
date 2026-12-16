@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteReverse
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteReverse
 
 /-!
 # Fixed copies at unselected collision endpoints of an affected segment
@@ -26,6 +28,8 @@ Nonclaims: no statement for unselected oscillator atoms; no measure, law or
 estimate.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -52,7 +56,7 @@ theorem twoSite_toOutput_selected_upper {q : ℕ} (A : Finset (Fin (q + 1)))
     have minimum := anchor_le A nonempty selected
     simp only [Fin.val_castSucc] at minimum
     omega
-  rw [toOutput, dif_neg notHigher, dif_pos selected]
+  rw [toOutput, dite_eq_right notHigher, dite_eq_left selected]
 
 /-- The bond just above the highest selected atom is assigned the top free
 boundary. -/
@@ -61,7 +65,7 @@ theorem twoSite_toOutput_above_anchor {q : ℕ} (A : Finset (Fin (q + 1)))
     (reaches : bond.val + 1 = (anchor A nonempty).val) :
     toOutput A nonempty bond = Sum.inr (Sum.inl ⟨(), by omega⟩) := by
   have higher : bond.val < (anchor A nonempty).val := by omega
-  rw [toOutput, dif_pos higher, dif_pos reaches]
+  rw [toOutput, dite_eq_left higher, dite_eq_left reaches]
 
 section Ordered
 

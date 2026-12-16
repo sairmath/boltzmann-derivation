@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedBranchAssembly
-import Boltzmann.Molecule.Definition93IncomingOMixedDistinctLayerShortGain
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedBranchAssembly
+public import Boltzmann.Molecule.Definition93IncomingOMixedDistinctLayerShortGain
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Signed incoming mixed native-source bounds for the original paper cases
@@ -30,6 +32,8 @@ kernel-composition Fubini identity. No input L1, source law, contact,
 profile-measurability, alignment, fixed-speed or ambient-AE premise is
 added. This is not a uniform-log, every-physical-fiber or full P9.3 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

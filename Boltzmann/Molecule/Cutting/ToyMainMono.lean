@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyMainInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainInvariant
 
 /-!
 # Monotonicity of upper cuts in toy model I
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, Proposition 11.7, printed pages 104--107.
 The no-top-fixed-end assertion is proved on the upper atoms in the whole
 ambient state, and is preserved through actual lower greedy cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

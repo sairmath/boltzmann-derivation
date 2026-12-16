@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualFortyFourCertificateB
+module
+
+public import Boltzmann.Estimates.Section92ActualFortyFourCertificateB
 
 /-!
 # The `{44}` transfers of the B fold, derived from the run (no regularity)
@@ -32,6 +34,8 @@ regularity after fixing (which is not a clause of Definition 9.4(3d)):
 The thresholds and costs are those of the regular transfers; the thresholds
 depend on `d` and `τ` only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

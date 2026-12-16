@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryKernel
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryKernel
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Actual scheduled regular assembly in output-history coordinates
@@ -25,6 +27,8 @@ Delta identification, fixed-end disintegration, chronological restriction,
 physical realization or probability normalization is asserted. All real
 diameters and natural dimensions are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

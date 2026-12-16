@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeActualTopPieceReadback
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
-import Boltzmann.Estimates.Section92QualifiedNormalizedErrorSource
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeActualTopPieceReadback
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalRepresentative
+public import Boltzmann.Estimates.Section92QualifiedNormalizedErrorSource
 
 /-!
 # Actual truncation sources entering the Section 15 class argument
@@ -14,6 +16,8 @@ remaining candidates have the actual Section 15 qualification and root cap.
 This supplies the source predecessor of Proposition 6.3. No class rate,
 caps producer, or provenance for an unattained whole class is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

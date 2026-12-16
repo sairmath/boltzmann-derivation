@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14TwistJointMeasure
-import Boltzmann.Molecule.Section14TwistFreeEnds
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+module
+
+public import Boltzmann.Molecule.Section14TwistJointMeasure
+public import Boltzmann.Molecule.Section14TwistFreeEnds
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 
 /-!
 # Proposition 14.2: actual fixed-top regular integrals agree almost everywhere
@@ -19,6 +21,8 @@ set can depend on this test. No new conditional law, physical-flow identity,
 every-root assertion or quotient class cancellation is claimed.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -29,12 +33,12 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance phaseVolume_sigmaFinite {d : ℕ} :
+instance phaseVolume_sigmaFinite {d : ℕ} :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ} :
+instance fixedTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ} :
     SigmaFinite (volume : Measure (FixedTopPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -62,7 +66,7 @@ private theorem fixedTop_set_lintegral_eq_joint
   apply lintegral_congr
   intro fixed
   by_cases member : fixed ∈ region <;>
-    simp only [Set.indicator_apply, member, if_true, if_false, lintegral_zero]
+    simp only [Set.indicator_apply, member, ite_true, ite_false, lintegral_zero]
 
 namespace RawIncidence.Definition73AtomLinearization
 

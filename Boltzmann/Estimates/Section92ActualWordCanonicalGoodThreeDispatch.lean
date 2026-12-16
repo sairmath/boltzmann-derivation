@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThree
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThree
 
 /-!
 # The original unselected C-three at the SAME word-spine head
@@ -12,6 +14,8 @@ canonical C kernel. No independently chosen tree or native kernel is used.
 This only identifies the root head; remaining heads and whole rates are
 separate necessary producers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ private theorem last_three_reverse {M : RawIncidence} (select : ℕ → Bool)
   have component : refineComponent (select i) i X =
       [⟨{site}, .three, false, i⟩] := by
     unfold refineComponent
-    rw [if_neg (not_two_of_three three), if_pos three, atoms, unselected]
+    rw [ite_eq_right (not_two_of_three three), ite_eq_left three, atoms, unselected]
   unfold refinePlan
   conv_lhs => rw [split]
   rw [refinePlanFrom_append, List.reverse_append]
@@ -124,7 +128,7 @@ private theorem root_three_peel (target : MoleculeData) (wf : target.WellFormed)
         valid disjoint image = threeCNode target wf full s kindS shapeS false := by
     unfold threeNode
     dsimp only
-    rw [dif_pos kindR]
+    rw [dite_eq_left kindR]
     exact ⟨_, rfl⟩
   obtain ⟨shapeS, factor⟩ := factor
   obtain ⟨shape, transport⟩ := threeCNode_transport target wf full site kind s kindS shapeS picked

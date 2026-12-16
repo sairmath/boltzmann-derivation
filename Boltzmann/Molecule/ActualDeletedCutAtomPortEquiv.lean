@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OSurgery
-import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
+module
+
+public import Boltzmann.Molecule.OSurgery
+public import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
 
 /-!
 # Actual atom and port carriers of cutting after original O deletion
@@ -17,6 +19,8 @@ replacement/empty and changed-affected cases must be handled separately.
 In particular it does not assert the existence of a deletion on a fixed-end
 output, unchanged first owners, or equality of contact measures.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

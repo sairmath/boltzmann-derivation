@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalNodeStepsB
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual Gaussian inventory fold on the extended co-spine
@@ -26,6 +28,8 @@ prefix.
 Nonclaims: no rate and no uniform-in-epsilon bound; the coefficient is
 finite and constructed from the literal prefix costs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -634,7 +638,7 @@ theorem gaussian_inventory_actual_prefix_costB
               (actualPrefixGaussianCostB p output leaf select noTwo Bq gamma alpha Cv M index)
                 headInventory nodeRead.2.2.2.2
         rw [actualPrefixGaussianCostB_succ]
-        simpa only [actualPrefixGaussianStepCostB, dif_pos more, R, exposed, node,
+        simpa only [actualPrefixGaussianStepCostB, dite_eq_left more, R, exposed, node,
           a, b, center, radius] using folded
   exact allPrefixes n guard
 

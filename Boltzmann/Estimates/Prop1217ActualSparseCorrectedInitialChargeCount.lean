@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualSparseStoppingCoverage
-import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseStoppingCoverage
+public import Boltzmann.Estimates.Prop1217ActualUniformWitnessGood
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
 
 /-!
 # Corrected initial charges on the same actual sparse cell
@@ -13,6 +15,8 @@ physical witness. Map the union of these steps and raw 33A steps into
 the SAME initial charged positions once, so overlapping charges are
 counted only once. No tally, cell, refinement or profile is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

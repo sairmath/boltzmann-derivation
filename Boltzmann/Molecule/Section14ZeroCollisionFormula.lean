@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14AngularSurfaceForm
-import Boltzmann.HardSphere.SphereReflection
+module
+
+public import Boltzmann.Molecule.Section14AngularSurfaceForm
+public import Boltzmann.HardSphere.SphereReflection
 
 /-!
 # Equation (14.20): actual zero-radius gain and loss coordinates
@@ -10,6 +12,8 @@ maps preserve the original full sphere and signed-time product measure.
 The zero-radius draw then reads exactly as the paper's gain/loss pair and
 positive collision flux, retaining the original ordered bottom slots.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

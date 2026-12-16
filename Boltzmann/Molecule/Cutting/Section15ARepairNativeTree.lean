@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
-import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
+public import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
 
 /-!
 # Actual native trees and provenance for one A-repair macro
@@ -9,6 +11,8 @@ free, its genuine internal cuts are executed, and the outer fixed branch
 is saved unchanged. The inner final fixed leaf is an emitted output, not
 an erased residual. All readers and original edge/atom decoders are kept.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

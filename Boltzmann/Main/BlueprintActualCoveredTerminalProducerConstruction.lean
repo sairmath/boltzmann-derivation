@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintActualTerminalProducers
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneContract
-import Boltzmann.Main.BlueprintActualCumulantBridge
+module
+
+public import Boltzmann.Main.BlueprintActualTerminalProducers
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneContract
+public import Boltzmann.Main.BlueprintActualCumulantBridge
 
 /-!
 # The necessary actual terminal producer record, covered-family version
@@ -14,6 +16,8 @@ Through, covered actual Proposition 6.2 at Delta and actual Proposition
 estimates. The legacy native constructors are unchanged and remain
 alongside.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

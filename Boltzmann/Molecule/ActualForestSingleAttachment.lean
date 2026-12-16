@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.TreeCount
-import Boltzmann.Molecule.Cutting.ToyComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.TreeCount
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
 
 /-!
 # One literal attachment to each surviving forest component
@@ -24,6 +26,8 @@ branches and isolated empty edges are unchanged; empty edges cannot be
 attachment bonds. This does not construct the alternating block cover.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

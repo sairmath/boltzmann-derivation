@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualPrefixCrossing
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPrefixCrossing
 
 /-!
 # Complete physical component reflection through the same actual prefix
@@ -8,6 +10,8 @@ particle-line maps. Complete components may split but cannot join. The
 induced collapse on exact complete components is surjective and retains
 each original line owner. Empty-line reflexive components are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

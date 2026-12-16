@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Real-power smallness of the literal residual coefficient
@@ -19,6 +21,8 @@ and no spatial dimension, derivative bound, injectivity or source law
 is supplied or asserted. The clock gap retains its original sign inside
 the quotient and its absolute value in the separation assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CollisionPolarDyadicLinearBound
-import Boltzmann.HardSphere.DyadicLogDepth
+module
+
+public import Boltzmann.HardSphere.CollisionPolarDyadicLinearBound
+public import Boltzmann.HardSphere.DyadicLogDepth
 
 /-!
 # An exact logarithmic bound for the actual polar inverse integral
@@ -18,6 +20,8 @@ by this same explicit expression.
 This proves a finite-selection logarithmic estimate, not a source-cut
 identity, a distributional Delta estimate or closure of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
 
 /-!
 # Actual terminal laws on their causal prefix
@@ -16,6 +18,8 @@ causal boundary. It does not sample future coordinates, assert terminal
 independence, normalize total mass, or identify profiles with singular Delta.
 Ordinary-profile construction; this alone is not global ordered execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

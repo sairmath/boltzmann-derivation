@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5FullSourcePaperRecursion
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5FullSourcePaperRecursion
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # Flatten the actual next PAPER row on the original source carrier
@@ -10,6 +12,8 @@ restricted to its original full pieces. The previously proved last-step
 reader identifies each actual PAPER integral. The unrelated gluing-to-target
 bijection and all analytic integral arguments are reused elsewhere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,13 +41,13 @@ private abbrev FullUpper := {upper : Upper layer Q //
 private abbrev Rows := Σ upper : FullUpper layer Q,
   Full layer (normalizedSourceChoiceMarked (layer := layer) upper.1).previousLabels
 
-private instance upperFinite : Finite (Upper layer Q) := choice_finite _
-private instance upperFintype : Fintype (Upper layer Q) := Fintype.ofFinite _
-private instance fullFinite (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
+instance upperFinite : Finite (Upper layer Q) := choice_finite _
+instance upperFintype : Fintype (Upper layer Q) := Fintype.ofFinite _
+instance fullFinite (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
     Finite (Full atLayer roots) := by
   letI := sourceChoice_finite (normalizedSections parameters) atLayer.1 roots
   infer_instance
-private instance fullFintype (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
+instance fullFintype (atLayer : PositiveCumulantLayerIndex parameters.L) (roots : Finset ℕ) :
     Fintype (Full atLayer roots) := Fintype.ofFinite _
 
 private def head (source : Full (nextLayer layer nextBound) Q) : Upper layer Q := source.1.1.1
@@ -69,7 +73,7 @@ private theorem head_full (source : Full (nextLayer layer nextBound) Q) :
     (show Tree (normalizedSections parameters) (layer.1 + 1) Q from ⟨upper, lower⟩)
     ⟨layer.1 + 1, Finset.mem_Icc.mpr ⟨by omega, le_rfl⟩⟩).data.IsFull at selected
   change ((normalizedSections parameters (layer.1 + 1) Q).choose upper.1).1.data.IsFull
-  simpa only [pieceAt, dif_neg (by omega : ¬layer.1 + 1 ≤ layer.1)] using selected
+  simpa only [pieceAt, dite_eq_right (by omega : ¬layer.1 + 1 ≤ layer.1)] using selected
 
 private theorem tail_full (source : Full (nextLayer layer nextBound) Q) :
     ∀ piece, ((sequence (normalizedSections parameters) (tail layer nextBound Q source)).pieces piece).1.data.IsFull := by
@@ -82,7 +86,7 @@ private theorem tail_full (source : Full (nextLayer layer nextBound) Q) :
     (show Tree (normalizedSections parameters) (layer.1 + 1) Q from ⟨upper, lower⟩)
     ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, bounded.trans (Nat.le_succ _)⟩⟩).data.IsFull at selected
   change (pieceAt (normalizedSections parameters) lower piece).data.IsFull
-  simpa only [pieceAt, dif_pos bounded] using selected
+  simpa only [pieceAt, dite_eq_left bounded] using selected
 
 private def joinEquiv : Rows layer Q ≃ Full (nextLayer layer nextBound) Q where
   toFun row := ⟨joinNormalizedSourceChoice (layer := layer) row.1.1 row.2.1,
@@ -103,9 +107,9 @@ private theorem sum_full_rows {A : Type*} [Fintype A]
     _ = _ := by
       have present : (∑ a : {a // qualifies a}, if h : qualifies a.1 then value a.1 h else 0) =
           ∑ a : {a // qualifies a}, value a.1 a.2 :=
-        Finset.sum_congr rfl (fun a _ => dif_pos a.2)
+        Finset.sum_congr rfl (fun a _ => dite_eq_left a.2)
       have absent : (∑ a : {a // ¬qualifies a}, if h : qualifies a.1 then value a.1 h else 0) = 0 :=
-        Finset.sum_eq_zero (fun a _ => dif_neg a.2)
+        Finset.sum_eq_zero (fun a _ => dite_eq_right a.2)
       rw [present, absent, add_zero]
 
 variable (positiveQ : ∀ label ∈ Q, 1 ≤ label)

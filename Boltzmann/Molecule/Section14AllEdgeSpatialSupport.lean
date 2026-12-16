@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14EveryEdgeDisplacement
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Molecule.Section14EveryEdgeDisplacement
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # All original edge positions on the actual localized retained source
@@ -9,6 +11,8 @@ supply all original edge balls on every retained fixed-root fiber. Actual
 contact is supplied by the existing kernel. No all-edge spatial support,
 line alignment, tree or zero-recollision condition is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

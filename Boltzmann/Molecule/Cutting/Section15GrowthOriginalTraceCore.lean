@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyOriginal
 
 /-!
 # Original records of the literal unsplit growth executor
@@ -10,6 +12,8 @@ original survivor set before each action. The positionwise shape relation
 uses the unchanged actual output list. No elementary shape, physical
 goodness, positive degree, or final shape count is a construction premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -105,7 +109,7 @@ theorem section15GrowthOriginalRecords_output_shapes
       simp only [inner, refinement, List.dropLast_singleton, List.map_nil,
         MoleculeData.toyCutMacroExecution_nil]
       exact List.Forall₂.cons localShape List.Forall₂.nil
-    rw [toyCutMainActions, dif_neg valid.2]
+    rw [toyCutMainActions, dite_eq_right valid.2]
     exact List.rel_append head later
 
 /-- Extract literal records from an unsplit actual main-action replay. -/

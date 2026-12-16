@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity
+module
+
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity
 
 /-!
 # Signed compact phase-box tests in the nonfull joint profile limit
@@ -19,6 +21,8 @@ finiteness, supplied integrability or nullity premise is introduced.
 This is a joint regular-source profile limit, not an arbitrary Borel limit,
 a relative-edge gap cutoff theorem or an every-fixed physical Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,7 +95,7 @@ theorem tendsto_compact_original_phase_box
     exact (isClosed_le (phaseContinuous.fst.sub continuous_const).norm continuous_const).inter
       (isClosed_le phaseContinuous.snd.norm continuous_const)
   have closedBox : IsClosed box := by
-    simpa only [box, Set.setOf_forall] using isClosed_iInter closedEach
+    simpa only [box, Set.ofPred_forall] using isClosed_iInter closedEach
   have boundary := OriginalPhaseBoxFrontierNullity.nonfull_joint_original_phase_box_frontier_eq_zero
     schedule hpath presentations hd he centers R
   exact NonfullSignedNullFrontierProfileLimit.tendsto_compact_indicator_of_null_frontier

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RootPaddingTime
-import Boltzmann.Molecule.Section15RootPaddingWord
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingTime
+public import Boltzmann.Molecule.Section15RootPaddingWord
 
 /-!
 # Original word clocks on the selected padded component
@@ -15,6 +17,8 @@ The next actual-history client derives the local event-window premise
 from regularity, query <= tau and pointwise noncollision at zero. Neither
 an associated reduction indicator nor a terminal splice is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

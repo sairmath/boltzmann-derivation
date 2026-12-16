@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Original complementary tops of the literal oriented two-atom molecule
@@ -24,6 +26,8 @@ not needed for this original-top classification; in particular the result
 applies to the explicit oriented j=2 geometry without retagging any end.
 No all-C, source-law, output-classification or native cut equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

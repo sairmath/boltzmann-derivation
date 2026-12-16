@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualCompleteFiniteCode
-import Boltzmann.HardSphere.Proposition72LabeledCodeRecovery
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCompleteFiniteCode
+public import Boltzmann.HardSphere.Proposition72LabeledCodeRecovery
 
 /-!
 # Readback of complete finite codes implies original labeled recovery
@@ -11,6 +13,8 @@ The established complete labeled decoder then reconstructs the original
 molecule. No interface compatibility, isomorphism or class equality is a
 realization field. The actual finite reader supplies every readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

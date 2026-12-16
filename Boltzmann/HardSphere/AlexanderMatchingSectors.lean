@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
-import Mathlib.Topology.LocallyFinite
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
+public import Mathlib.Topology.LocallyFinite
 
 /-!
 # Fixed-side matching branches and their relative closed sectors
@@ -17,6 +19,8 @@ At a root both closed sectors contain the point, although their ambient
 velocity values need not agree. Their future quotient identification is
 a separate genuine collision-boundary gluing theorem, not assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -61,7 +65,7 @@ theorem matchingFixedSideRealBranch_apply_of_contains {d N m : ℕ}
   have hasEdge : ∃ f, M.Contains f k := ⟨e, contains⟩
   have same : Classical.choose hasEdge = e :=
     M.contains_unique (Classical.choose_spec hasEdge) contains
-  simp only [matchingFixedSideRealBranch, dif_pos hasEdge, same]
+  simp only [matchingFixedSideRealBranch, dite_eq_left hasEdge, same]
 
 /-- Exact first-endpoint formula for every mask and real time. -/
 theorem matchingFixedSideRealBranch_apply_left {d N m : ℕ}
@@ -93,7 +97,7 @@ theorem matchingFixedSideRealBranch_apply_unused {d N m : ℕ}
     matchingFixedSideRealBranch ε M σ Z t k = configurationFreeTransport t Z k := by
   classical
   have noEdge : ¬ ∃ e, M.Contains e k := not_exists.mpr unused
-  simp only [matchingFixedSideRealBranch, dif_neg noEdge]
+  simp only [matchingFixedSideRealBranch, dite_eq_right noEdge]
 
 /-- For an empty matching every fixed-mask branch is exactly free
 transport. No arbitrary phase is certified as a physical initial state. -/
@@ -170,14 +174,14 @@ theorem continuousOn_matchingFixedSideRealBranch {d N m : ℕ}
       exact matchingFixedSideRealBranch_apply_of_contains ε M σ q.1 q.2 e k contains
     rw [formula]
     by_cases outgoing : σ e = true
-    · simp only [if_pos outgoing]
+    · simp only [ite_eq_left outgoing]
       exact (continuous_apply k).continuousAt.comp
         (x := p)
         (f := fun q : Boltzmann.Configuration d N × ℝ =>
           configurationFreeTransport (q.2 - oneCollisionTime ε (M.left e) (M.right e) q.1)
             (oneCollisionRealCandidatePostState ε (M.left e) (M.right e) q.1))
         (continuousAt_actualOutgoingPairFlight (M.left_ne_right e) p (hp.1 e))
-    · simp only [if_neg outgoing]
+    · simp only [ite_eq_right outgoing]
       unfold configurationFreeTransport freeTransport
       fun_prop
   · have unused : ∀ e, ¬ M.Contains e k := not_exists.mp hasEdge
@@ -258,16 +262,16 @@ theorem isClosed_matchingClosedSector {d N m : ℕ}
           oneCollisionTime ε (M.left e) (M.right e) p.1.1 ≤ p.2.1
         else p.2.1 ≤ oneCollisionTime ε (M.left e) (M.right e) p.1.1} := by
     ext p
-    simp only [matchingClosedSector, mem_setOf_eq, mem_iInter]
+    simp only [matchingClosedSector, mem_ofPred_eq, mem_iInter]
   rw [equal]
   apply isClosed_iInter
   intro e
   have time : Continuous
       (fun p : MatchingChronologyWindow (d := d) ε T M => p.2.1) := by fun_prop
   by_cases outgoing : σ e = true
-  · simp only [if_pos outgoing]
+  · simp only [ite_eq_left outgoing]
     exact isClosed_le (continuous_matchingWindow_root ε T M e) time
-  · simp only [if_neg outgoing]
+  · simp only [ite_eq_right outgoing]
     exact isClosed_le time (continuous_matchingWindow_root ε T M e)
 
 /-- The finite family of all Boolean sectors covers the whole genuine

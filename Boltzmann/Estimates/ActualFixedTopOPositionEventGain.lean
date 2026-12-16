@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairLogGain
-import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
-import Boltzmann.Molecule.ActualOCompositeWeakEvent
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairLogGain
+public import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
+public import Boltzmann.Molecule.ActualOCompositeWeakEvent
 
 /-!
 # Literal O-legal position-event gain on the actual fixed-top source
@@ -22,6 +24,8 @@ law, readback equality, finite mass or input-L1 premise is supplied.
 No own-norm, other alternative, unrestricted Delta, full P9.2 or
 Section6 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -124,7 +128,7 @@ theorem integrable_and_abs_normalizedIntegral_le_O_weak_position_event_log
       (state.1 (p.topEdgeAtSlot 1)).1‖ ≤ epsilon ^ (1 - upsilon)}
   let cutoff := target.indicator selected
   have measurableWeak : MeasurableSet weak := by
-    simp only [weak, Set.setOf_exists, Set.setOf_and]
+    simp only [weak, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter

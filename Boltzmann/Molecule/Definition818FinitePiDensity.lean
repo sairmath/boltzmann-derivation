@@ -1,5 +1,8 @@
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Finite dependent products of ordinary densities
@@ -10,6 +13,8 @@ identifies a product of independently constructed ordinary component
 measures with the original product density. It imposes no factorization
 on the joint test function and makes no assertion about singular Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -38,7 +43,6 @@ private theorem lintegral_fin_prod {n : ℕ} {X : Fin n → Type*}
           simp_rw [MeasurableEquiv.piFinSuccAbove_symm_apply, Fin.insertNthEquiv,
             Fin.prod_univ_succ, Fin.insertNth_zero, Equiv.coe_fn_mk, Fin.cons_succ,
             Fin.zero_succAbove, Fin.cons_zero, cast_eq]
-          rfl
         _ = (∫⁻ x, f 0 x ∂μ 0) *
             ∫⁻ x : ∀ i : Fin n, X i.succ, ∏ i, f i.succ (x i)
               ∂Measure.pi (fun i : Fin n => μ i.succ) := by

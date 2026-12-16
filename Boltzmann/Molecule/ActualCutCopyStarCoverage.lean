@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualInternalCopyRoute
-import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Prop125Choice3
+module
+
+public import Boltzmann.Molecule.ActualInternalCopyRoute
+public import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
 
 /-!
 # Actual affected STAR coordinates on the fixed side have their own copied end
@@ -17,6 +19,8 @@ identification, not a global tree coverage or singular measure theorem.
 
 Draft released to root without compilation; root owns the only compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

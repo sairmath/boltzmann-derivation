@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualMultilayerGaussianClock
-import Boltzmann.Estimates.ActualGaussianVelocityScaling
+module
+
+public import Boltzmann.Estimates.ActualMultilayerGaussianClock
+public import Boltzmann.Estimates.ActualGaussianVelocityScaling
 
 /-!
 # Gamma-scaled original multilayer Gaussian and clock prefactor
@@ -24,6 +26,8 @@ The raw-rho and logarithmic bounds remain separate; this does not assert
 the final printed (9.85) without those still explicit losses.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

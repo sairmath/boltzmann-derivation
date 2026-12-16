@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelection
 
 /-!
 # A source-generated Stage 5 region in the unchanged whole remaining state
@@ -10,6 +12,8 @@ and closed under all current children in the whole remaining state.
 This selects the actual first region; it does not assert an executed
 3COMPUP cutting sequence or its gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

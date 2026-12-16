@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMajorantIntegral
-import Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMajorantIntegral
+public import Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
 
 /-!
 # Concrete-signed canonical-`H0` zero-time terminal
@@ -46,6 +48,8 @@ not proved epsilon-small, so the conclusion is finite but not a decaying
 zero-time rate.  This module proves neither complete equation (5.82),
 Proposition 5.18, the full zero-time paper rate, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

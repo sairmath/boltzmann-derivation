@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOpenGapWordRelabeling
-import Boltzmann.Molecule.PhysicalOpenGapWordChoice
-import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
+module
+
+public import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+public import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+public import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 
 /-!
 # A jointly measurable query extension for every supplied actual E-reduction
@@ -24,6 +26,8 @@ reduction is constructed. Outside the branch union the extension is only
 its declared fallback. Neither original-word disjointness, global physical
 flow existence, global volume preservation nor an integral law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

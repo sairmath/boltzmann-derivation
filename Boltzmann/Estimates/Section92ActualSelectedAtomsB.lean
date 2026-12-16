@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordTestB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordTestB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The selected-atom machinery on the extended co-spine
@@ -13,6 +15,8 @@ clocks. A `thirtyThreeB` node contributes no selected site; its atoms are
 read through the actual free-output decoder of its cut, exactly as a kept
 node. No `NoThirtyThreeB` is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

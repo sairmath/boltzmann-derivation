@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionSourcePieceCutComparison
-import Boltzmann.HardSphere.Equation588CandidateLayerCutInitialLinks
-import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+module
+
+public import Boltzmann.Molecule.AllODeletionSourcePieceCutComparison
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutInitialLinks
+public import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
 
 /-!
 # Exact original-particle history of the complete Figure-11 comparison
@@ -11,6 +13,8 @@ piece particles inside the original whole-deletion target. The equality
 is pointwise and retains every empty line and both closed endpoints. No
 selected-flow equality or original-piece history alignment is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

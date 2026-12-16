@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeActiveInputs
-import Boltzmann.Molecule.Section14OriginalTreeFreeAngular
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeActiveInputs
+public import Boltzmann.Molecule.Section14OriginalTreeFreeAngular
 
 /-!
 # Section 14: finite-product split of the actual active free-top integral
@@ -9,6 +11,8 @@ schedule index. The inner law remains the existing backwardPrefixKernel
 at each supplied full live tuple, with the same complete joint test.
 No independence, probability mass, time restriction or source law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

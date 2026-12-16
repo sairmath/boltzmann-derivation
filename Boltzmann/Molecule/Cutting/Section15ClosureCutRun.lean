@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutOrder
 
 /-!
 # Finite original-carrier runs of qualified closure cleanup
@@ -9,6 +11,8 @@ order of `Section15ClosureCutOrder`; the mixed-closure global-lowest source
 identification remains open. Its endpoint is the literal closure, its
 measure strictly decreases, and singleton two-shapes are derived.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

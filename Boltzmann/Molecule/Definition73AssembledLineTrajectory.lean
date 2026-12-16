@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual line-by-line assembly on normalized particle labels
@@ -21,6 +23,8 @@ the latter is derived from the whole strict domain and actual lifespan law.
 No local-clock shift, literal-minus input replacement, layer reindexing,
 admissibility, reduction certificate or physical-indicator equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,7 +101,7 @@ theorem definition73LinePhasePath_of_empty (hpath : M.LinePathWellFormed)
     (times : Definition73RealAtomTimes M) (query : ℝ) :
     hpath.definition73LinePhasePath line phases times query =
       Kinetic.freeTransport query (phases (hpath.lineEnds.bottomEndOf line).1) := by
-  simp only [definition73LinePhasePath, dif_pos hempty]
+  simp only [definition73LinePhasePath, dite_eq_left hempty]
 
 private theorem linePhasePath_of_le_all (hpath : M.LinePathWellFormed)
     (line : M.Line) (phases : Definition73AllEdgePhaseConfiguration d M)
@@ -107,7 +111,7 @@ private theorem linePhasePath_of_le_all (hpath : M.LinePathWellFormed)
       Kinetic.freeTransport query (phases (hpath.lineEnds.bottomEndOf line).1) := by
   by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
   · exact hpath.definition73LinePhasePath_of_empty line hempty phases times query
-  · simp only [definition73LinePhasePath, dif_neg hempty]
+  · simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact (hpath.definition73CertifiedLineTraversal line hempty).2.1.definition73PhasePath_of_le
       phases times (hquery _)
 
@@ -180,7 +184,7 @@ theorem definition73AssembledTrajectory_inputStart_of_realDomain
         (NNReal.coe_nonneg tau.1)).trans (htimes.1 chosen.1).1.le
       simpa only [associatedInputStartTime, NNReal.coe_mul, NNReal.coe_natCast] using hbound
     change hpath.definition73LinePhasePath line phases times _ = _
-    simp only [definition73LinePhasePath, dif_neg hempty]
+    simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact chosen.2.1.definition73PhasePath_of_le phases times hstartTime
 
 end

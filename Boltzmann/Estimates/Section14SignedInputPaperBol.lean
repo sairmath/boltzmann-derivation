@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalTreePaperBol
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreePaperBol
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proposition 14.3: the literal signed bottom-input product
@@ -11,6 +13,8 @@ integrability at EVERY root phase and the signed Bol norm bound. No
 target bound or integrability is assumed. Physical IN from (14.2) remains
 a separate identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -82,16 +86,16 @@ theorem section14_signed_inputProduct_paper_bol_bound
   have product (state : State) : absolute state ≤ ∏ edge, inputs edge (state.1 edge.1) := by
     by_cases member : state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau
     · dsimp only [absolute, Q, inputs]
-      rw [if_pos member, Finset.abs_prod, ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
+      rw [ite_eq_left member, Finset.abs_prod, ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
     · dsimp only [absolute, Q]
-      rw [if_neg member, abs_zero, ENNReal.ofReal_zero]
+      rw [ite_eq_right member, abs_zero, ENNReal.ofReal_zero]
       exact zero_le
   have domain (state : State) (nonzero : absolute state ≠ 0) :
       state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau := by
     by_contra outside
     apply nonzero
     dsimp only [absolute, Q]
-    rw [if_neg outside, abs_zero, ENNReal.ofReal_zero]
+    rw [ite_eq_right outside, abs_zero, ENNReal.ofReal_zero]
   have actual := M.section14_originalTree_paper_bol_bound uniqueRoot connected hasAtom allDescendants rhoZero
     schedule presentations hd positiveLayers betaPositive largeLayers tau timeBudget layer layerInRange singleLayer he previous inRange
     smallEpsilon inputs finite absolute hQ.abs.ennreal_ofReal product domain
@@ -111,7 +115,8 @@ theorem section14_signed_inputProduct_paper_bol_bound
     have weighted : maxwellianWeight (section14IntermediateBeta L beta previous) phase * density phase ≤
         bolNorm (section14IntermediateBeta L beta previous) density :=
       (le_iSup (fun point : {z : PhasePoint d // ‖z.1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} =>
-        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans (ENNReal.le_tsum cell)
+        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans
+        (ENNReal.le_tsum (f := bolLocalSup (section14IntermediateBeta L beta previous) density) cell)
     have densityFinite : density phase < ⊤ := ENNReal.lt_top_of_mul_ne_top_right
       (ne_top_of_le_ne_top normFinite weighted) (ENNReal.ofReal_ne_zero_iff.mpr (Real.exp_pos _))
     have rawFinite := ENNReal.lt_top_of_mul_ne_top_right densityFinite.ne

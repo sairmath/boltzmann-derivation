@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIIActual
-import Boltzmann.Molecule.Cutting.ToyCutModelIIGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIActual
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
 
 /-!
 # The literal weighted gain of the supplied actual Model II execution
@@ -20,6 +22,8 @@ and -d, including the loss from the unique Four. No run, executor, or
 carrier is redefined. The model's rho remains its displayed parameter;
 this does not identify it with a different source rho or close 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

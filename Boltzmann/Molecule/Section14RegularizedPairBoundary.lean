@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentNoTwo
-import Boltzmann.Molecule.Section14RegularizedNoFour
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentNoTwo
+public import Boltzmann.Molecule.Section14RegularizedNoFour
 
 /-!
 # The actual physical DOWN pair has a newly created fixed end
@@ -10,6 +12,8 @@ has a fixed port created after initial regularization. This is the
 specific boundary-source fact used by Point 5's two-case good-piece split.
 No creator chronology or good-piece cardinality is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

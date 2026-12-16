@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
 
 /-!
 # The incoming original bond at the first actual ov-segment atom
@@ -16,6 +18,8 @@ out a two-end segment with no bond and any interior non-bond edge.
 Only original line-path well-formedness is needed. There is no maximality,
 global parent-acyclicity, or cut-output anchor-assignment premise or claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
-import Mathlib.MeasureTheory.Function.Jacobian
+module
+
+public import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
+public import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # Fixed-incoming second-outgoing null-set pullback in source dimensions
@@ -31,6 +33,8 @@ No velocity-pair AE event is restricted to a fixed incoming fiber. No
 density bound, representative regularity, spatial cover, norm estimate,
 or Appendix-A collision estimate is inferred from this geometric theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -129,7 +133,7 @@ in every dimension at least two. The proof uses its explicit inverse and
 differentiable-image nullity, not an unproved submersion principle. -/
 theorem quasiMeasurePreserving_secondOutgoingNormalInvolution
     (hd : 2 ≤ d) (u : Boltzmann.Velocity d) (hu : u ≠ 0) :
-    Measure.QuasiMeasurePreserving (secondOutgoingNormalInvolution u)
+    MeasureTheory.QuasiMeasurePreserving (secondOutgoingNormalInvolution u)
       (volume : Measure (Boltzmann.Velocity d)) volume := by
   have hm : Measurable (secondOutgoingNormalInvolution u) := by
     unfold secondOutgoingNormalInvolution
@@ -296,7 +300,7 @@ pulls back ambient null sets for each fixed incoming velocity, under partner
 volume times the full unnormalized collision sphere measure. -/
 theorem quasiMeasurePreserving_postPartnerVelocity_fixedIncoming
     (hd : 2 ≤ d) (v : Boltzmann.Velocity d) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun p : Boltzmann.Velocity d × CollisionNormal d => postPartnerVelocity v p.1 p.2)
       ((volume : Measure (Boltzmann.Velocity d)).prod (collisionSphereMeasure d))
       volume := by
@@ -307,7 +311,7 @@ theorem quasiMeasurePreserving_postPartnerVelocity_fixedIncoming
   refine ⟨hm, Measure.AbsolutelyContinuous.mk fun s hs hnull => ?_⟩
   rw [Measure.map_apply hm hs]
   have hsAE : ∀ᵐ u : Boltzmann.Velocity d ∂volume, u ∉ s := by
-    simpa only [ae_iff, not_not, Set.setOf_mem_eq] using hnull
+    simpa only [ae_iff, not_not, Set.ofPred_mem_eq] using hnull
   have horder := ae_ae_postPartner_of_ae_internal hd v hsAE
   have hmeas : MeasurableSet
       {p : Boltzmann.Velocity d × CollisionNormal d | postPartnerVelocity v p.1 p.2 ∉ s} :=

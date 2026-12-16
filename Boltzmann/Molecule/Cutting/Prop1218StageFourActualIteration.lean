@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedStep
-import Boltzmann.Molecule.Cutting.Prop1218StageFourUpperPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedStep
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourUpperPotential
 
 /-!
 # Actual Stage 4 execution with isolated and unique-boundary rules
@@ -9,6 +11,8 @@ standalone free output. Atom-cardinality induction stops both rules on the
 same final carrier. Its Four budget, GoodUD loss and upper-component budget
 are derived for this one generated execution and its native tally list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -151,9 +155,9 @@ theorem p1218_stageFour_actual_iteration
             (last.incidence.proposition1218GoodUDConnections V).card +
               2 * (n + if data.incidence.proposition1217IsUDConnection U e.val then 1 else 0) := by
           by_cases boundaryUD : data.incidence.proposition1217IsUDConnection U e.val
-          · rw [if_pos boundaryUD] at loss ⊢
+          · rw [ite_eq_left boundaryUD] at loss ⊢
             omega
-          · rw [if_neg boundaryUD] at loss ⊢
+          · rw [ite_eq_right boundaryUD] at loss ⊢
             omega
         refine ⟨last, wfLast, V, ⟨generalCutOutputData data wf Aᶜ false, tally⟩ :: tail,
           n + if data.incidence.proposition1217IsUDConnection U e.val then 1 else 0,

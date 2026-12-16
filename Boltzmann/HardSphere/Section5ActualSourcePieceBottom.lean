@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceState
-import Boltzmann.Molecule.Section5ActualLifespanShears
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceState
+public import Boltzmann.Molecule.Section5ActualLifespanShears
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # The actual physical bottom of every original source piece
@@ -10,6 +12,8 @@ The edge's lower atom is strictly in an earlier layer and its upper atom is
 in the source piece's layer. Thus the true layer start is in its time cell.
 Zero-port source lines read the actual layer-start phase directly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ private theorem state_port {d : ℕ}
           (equation588CandidateRawPort piece port)) := by
   have hasPort : ∃ other, (sequence.pieces piece).1.data.incidence.portEdge other =
       (sequence.pieces piece).1.data.incidence.portEdge port := ⟨port, rfl⟩
-  simp only [structuralSourcePieceState, dif_pos hasPort]
+  simp only [structuralSourcePieceState, dite_eq_left hasPort]
   change state.1 (equation588CandidateRawPortTargetEdge piece hasPort.choose) =
     state.1 ((equation588CandidateRawIncidence sequence).portEdge _)
   rw [equation588CandidateRawPort_edge,
@@ -225,7 +229,7 @@ theorem actualReduction_sourcePiece_bottomPhases
         (sequence.pieces piece).1.wellFormed.linePathWellFormed.emptyEndArity empty] at member
       exact Finset.notMem_empty _ member
     change Kinetic.freeTransport (start : ℝ) (state.1 bottom.1) = _
-    simp only [state, structuralSourcePieceState, dif_neg noPort, emptyPhases,
+    simp only [state, structuralSourcePieceState, dite_eq_right noPort, emptyPhases,
       bottomOwner, ← Kinetic.freeTransport_add, add_neg_cancel, Kinetic.freeTransport_zero]
     rfl
   · obtain ⟨_, parent, walk, _⟩ :=

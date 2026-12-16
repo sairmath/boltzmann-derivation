@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentExecution
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentExecution
 
 /-!
 # Section 15: no-two preservation on every componentwise output
@@ -8,6 +10,8 @@ fixed cuts and through every action of DOWN. This includes each retained
 atomless inner remainder, not only the saved outer state. No output-side
 no-two conclusion is supplied as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5LayerCutNaturality
+module
+
+public import Boltzmann.Molecule.Section5LayerCutNaturality
 
 /-!
 # Isomorphic actual layer cuts from a layer-local carrier correspondence
@@ -27,6 +29,8 @@ of `M<ℓ` and the same layer of `M` have isomorphic actual cuts, although
 Nonclaims: nothing is said about any other layer, about the whole molecules,
 or about physical labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -284,9 +288,9 @@ def dataIso : MoleculeDataIso (source.layerCutMoleculeData sourceWF sourceLayer)
     rw [rawLineEquiv_naming, target.layerCutLayerData_finishLayer_naming,
       source.layerCutLayerData_finishLayer_naming]
     by_cases sourceCrosses : source.layers.LineCrossesAt original.1 sourceLayer
-    · rw [if_pos sourceCrosses, if_pos ((corr.crosses_iff original).mpr sourceCrosses)]
+    · rw [ite_eq_left sourceCrosses, ite_eq_left ((corr.crosses_iff original).mpr sourceCrosses)]
       rfl
-    · rw [if_neg sourceCrosses, if_neg (fun h => sourceCrosses ((corr.crosses_iff original).mp h))]
+    · rw [ite_eq_right sourceCrosses, ite_eq_right (fun h => sourceCrosses ((corr.crosses_iff original).mp h))]
       exact congrArg some corr.sameLayer.symm
   linkEnds_map link := by
     apply (corr.rawIso.linkEnds_map_iff_linkLines_map

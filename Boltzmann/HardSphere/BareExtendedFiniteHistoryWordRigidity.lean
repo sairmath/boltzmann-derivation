@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
-import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
-import Boltzmann.Molecule.ActualOpenGapTerminalWord
+module
+
+public import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
+public import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
+public import Boltzmann.Molecule.ActualOpenGapTerminalWord
 
 /-!
 # Bare finite E-history word rigidity with explicit boundary exclusions
@@ -26,6 +28,8 @@ No associated reduction, ordered-word uniqueness, disjoint branch source,
 trajectory existence, Alexander input, selected-flow measurability or
 integral identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

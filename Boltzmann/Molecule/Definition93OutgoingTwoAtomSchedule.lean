@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Mathlib.Data.List.OfFn
 
 /-!
 # The literal outgoing two-atom bond forces F then G
@@ -17,6 +19,8 @@ layer, source law, contact, or integrability premise is added. This is a
 finite schedule bridge, not an original source factorization or a symmetry
 classification of all {33A} molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

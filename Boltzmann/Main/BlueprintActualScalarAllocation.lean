@@ -1,8 +1,10 @@
-import Boltzmann.Main.BlueprintTheoremOneContract
-import Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+module
+
+public import Boltzmann.Main.BlueprintTheoremOneContract
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 
 /-!
 # The actual five-term scalar allocation at a fixed payment width
@@ -15,6 +17,8 @@ Dimension, layer count, Delta, beta, amplitude and C14 precede epsilon0;
 the actual parameter slice and particle number vary afterward. No class rate,
 native estimate or correlation bound is assumed or produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

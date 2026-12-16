@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkSmallness
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkSmallness
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # The geometric triangle step inside a close component
@@ -9,6 +11,8 @@ a path bounds its number of edges by the number of supported vertices.
 The conclusion is strict at the relaxed threshold, so it is valid under
 either explicit equality-boundary convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Kinetic.StandingBound
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Kinetic.StandingBound
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
 
 /-!
 # The shared context and the three main estimates of Section 6
@@ -51,6 +53,8 @@ one-based, matching both the source and the particle-label convention of
 `Bol` norm is the signed one of equation (1.15), which carries the absolute
 value inside the supremum.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

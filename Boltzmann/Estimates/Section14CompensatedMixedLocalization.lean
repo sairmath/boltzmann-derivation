@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14MixedInputLocalization
-import Boltzmann.Estimates.Section14MixedGaussianCompensation
+module
+
+public import Boltzmann.Estimates.Section14MixedInputLocalization
+public import Boltzmann.Estimates.Section14MixedGaussianCompensation
 
 /-!
 # Actual compensated inputs retain the original localization budget
@@ -10,6 +12,8 @@ original coefficient gain; no gain is assumed for the new input family.
 Each localized piece retains its separately reduced exponent, original
 strict clocks, plus input shift and all-original-edge velocity cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,14 +84,14 @@ theorem section14_compensated_mixed_input_localization {d L : ℕ} (data : Molec
       state.2 ∈ definition73RealAssociatedTimeDomain data.layers tau := by
     by_contra outside
     apply nonzero
-    simp only [Q, MoleculeData.section14SubleadingInputQ, if_neg outside, abs_zero, ENNReal.ofReal_zero]
+    simp only [Q, MoleculeData.section14SubleadingInputQ, ite_eq_right outside, abs_zero, ENNReal.ofReal_zero]
   obtain ⟨A, q, sum, pieces, dominates⟩ := section14_all_bottom_input_localization data tau weights inputs finite Q input domain speed
   refine ⟨A, q, ?_, pieces, dominates⟩
   calc
     _ = ∏ edge, bolNorm (weights edge) (inputs edge) := sum
     _ ≤ ∏ edge : data.incidence.BottomEnd, if edge.1 ∈ V then
         ENNReal.ofReal (epsilon ^ Boltzmann.layerTheta L d previous) else ENNReal.ofReal R :=
-      Finset.prod_le_prod' (fun edge _ => norms edge)
+      Finset.prod_le_prod (fun edge _ => norms edge)
     _ = _ := by
       rw [section14_selected_bottom_coefficient_product V subset, ← ENNReal.ofReal_pow (Real.rpow_nonneg positive.le _),
         ← ENNReal.ofReal_pow nonnegativeR, ← ENNReal.ofReal_mul (pow_nonneg (Real.rpow_nonneg positive.le _) _),

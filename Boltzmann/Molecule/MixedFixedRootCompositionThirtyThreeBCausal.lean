@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.Definition73RegularContactKernel
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.Definition73RegularContactKernel
 
 /-!
 # Causality of regular-contact states
@@ -48,6 +50,8 @@ explicit argument (one exists under `ParentAcyclic`); no acyclicity is
 derived from `LinePathWellFormed`, and the conclusions do not depend on the
 chosen linearization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

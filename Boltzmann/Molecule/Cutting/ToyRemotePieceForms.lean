@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # Current piece forms are unchanged by remote original deletions
@@ -14,6 +16,8 @@ This is a pointwise state identity. It does not assemble different component
 runs or identify an initial full piece with a piece after earlier adjacent
 cuts. No new molecule, segment, port, or chronological execution is defined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

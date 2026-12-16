@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Exact structural transport for the actual Definition 5.14 components
@@ -18,6 +20,8 @@ canonical realization. Singleton maximal segments of atom-free lines are
 retained. No trajectory-event correspondence, equation (5.59), equation
 (5.60), or Proposition 5.16 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

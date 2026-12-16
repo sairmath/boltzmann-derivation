@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKRawCollisionBound
-import Boltzmann.HardSphere.OrdinaryLocus
+module
+
+public import Boltzmann.HardSphere.BFKRawCollisionBound
+public import Boltzmann.HardSphere.OrdinaryLocus
 
 /-!
 # BFK for the original Definition 1.1 trajectory semantics
@@ -9,6 +11,8 @@ here from nonoverlap on a genuine outgoing affine interval and the velocity
 reflection law. No-simultaneity then yields the exactly-two clause required
 by Definition 3.7. Finite original horizons remain explicit regularity data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

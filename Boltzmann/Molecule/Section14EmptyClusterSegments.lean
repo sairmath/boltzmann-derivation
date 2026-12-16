@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterCollisionDegrees
-import Boltzmann.Molecule.Section14RootSegmentDegreeThree
+module
+
+public import Boltzmann.Molecule.Section14ClusterCollisionDegrees
+public import Boltzmann.Molecule.Section14RootSegmentDegreeThree
 
 /-!
 # Empty Choice 2 clusters are single ov-segments
@@ -9,6 +11,8 @@ C-atom. Thus a cluster with no C-atom has one ov-segment. At the empty root
 cluster, its incident O-atoms consequently lie on the original root
 segment and receive degree three under the actual regularization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

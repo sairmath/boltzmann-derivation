@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532Definition57BottomBranchEquiv
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Definition57BottomBranchEquiv
 
 /-!
 # Global collision-atom bound for Remark 5.13
@@ -14,6 +16,8 @@ equivalence with `Definition57ExactClusterCAtom` is the explicit bridge from
 that implementation-oriented selection to the paper-facing cluster fiber.
 No arbitrary finite-cardinality equivalence is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

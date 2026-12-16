@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Original two-top signed boundary RN logarithmic gain
@@ -19,6 +21,8 @@ AE, not an arbitrary physical-fiber or ambient essential-input transfer.
 The exact C659 threshold, strict upsilon range, original support/cases,
 epsilon factor and logarithmic exponent p+3 are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,7 +164,7 @@ theorem measurable_ae_eq_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_
     exact congrArg (fun value : ℝ => factor * value)
       (integral_eq_lintegral_pos_part_sub_lintegral_neg_part (gain originalFixed).1).symm
   refine ⟨measurableRQ, actualEquality, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top measurableRQ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   filter_upwards [actualEquality] with originalFixed equality
   rw [equality]

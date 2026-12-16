@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
 
 /-!
 # Concrete signed equation-(5.79) layer-zero cumulant boundary
@@ -49,6 +51,8 @@ zero-time bound itself, nor Theorem 1.  As in the upstream aggregate boundary,
 `ENNReal.ofReal` can clip a negative real sum; the conditional exact bridge is
 what relates that sum to the nonnegative initial series.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

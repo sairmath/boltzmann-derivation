@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventLayers
-import Boltzmann.Molecule.Cutting.ToyPathCandidateParentStage
-import Boltzmann.Molecule.Cutting.ToyPolygonParticleEventOrder
-import Boltzmann.Molecule.Cutting.ToyPolygonEarlyTime
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventLayers
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateParentStage
+public import Boltzmann.Molecule.Cutting.ToyPolygonParticleEventOrder
+public import Boltzmann.Molecule.Cutting.ToyPolygonEarlyTime
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Actual native event times preserve original layers and parent order
@@ -14,6 +16,8 @@ only its displayed actual evaluations. A common geometric perturbation
 bound discharges the ordering and layer conclusions uniformly before the
 time map is supplied; no upper-atom incidence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderFiniteChronologyWord
-import Boltzmann.HardSphere.AlexanderOriginalChronologyRecognition
-import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
-import Mathlib.Data.Finset.Max
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteChronologyWord
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyRecognition
+public import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+public import Mathlib.Data.Finset.Max
 
 /-!
 # Exact local recognition and endpoint scope of finite chronology words
@@ -21,6 +23,8 @@ contact at its input, including a zero-duration free block. Passing to the
 collision quotient does not remove that obstruction because gluing fixes
 all positions. This file does not claim finite-window openness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

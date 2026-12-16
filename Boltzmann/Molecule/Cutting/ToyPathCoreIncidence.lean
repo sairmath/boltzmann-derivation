@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # One layer of alternating neighboring-particle collisions
@@ -10,6 +12,8 @@ matching and odd indices the second. Boundary ranks have two original
 edges; interior ranks have three. All names below are actual finite
 identities. No two-layer incidence or cutting operation is redefined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -93,7 +97,7 @@ def upperAtom (m : ℕ) (i : Fin (2 * m)) : (raw m).Atom :=
     (raw m).edgeForm (boundaryEdge m s) = .nonemptyEnd .free := by
   have := s.isLt
   simp only [raw, boundaryEdge]
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
 
 @[simp] theorem interiorEdge_form (m : ℕ) (i : Fin (2 * m)) (k : Fin 3) :
     (raw m).edgeForm (interiorEdge m i k) =
@@ -109,8 +113,8 @@ def upperAtom (m : ℕ) (i : Fin (2 * m)) : (raw m).Atom :=
   apply Fin.ext
   have hk := k.isLt
   simp only [raw, interiorEdge, line,
-    if_neg (show ¬ 4 + 3 * i.val + k.val < 2 by omega),
-    if_neg (show ¬ 4 + 3 * i.val + k.val < 4 by omega)]
+    ite_eq_right (show ¬ 4 + 3 * i.val + k.val < 2 by omega),
+    ite_eq_right (show ¬ 4 + 3 * i.val + k.val < 4 by omega)]
   change 1 + (4 + 3 * i.val + k.val - 4) / 3 = i.val + 1
   omega
 
@@ -272,7 +276,7 @@ theorem oneArity (m : ℕ) : (raw m).NonemptyEndsHaveOnePort := by
     exact Finset.card_singleton _
   · have hk := k.isLt
     rw [interiorEdge_form] at hform
-    have hne : k.val ≠ 1 := by intro he; rw [if_pos he] at hform; cases hform
+    have hne : k.val ≠ 1 := by intro he; rw [ite_eq_left he] at hform; cases hform
     have he : k = 0 ∨ k = 2 := by
       have hv : k.val = 0 ∨ k.val = 2 := by omega
       exact hv.imp Fin.ext Fin.ext

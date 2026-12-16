@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.HardSphere.Lemma59TruncatedIndicatorBound
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.HardSphere.Lemma59TruncatedIndicatorBound
 
 /-!
 # Lemma 5.9, equation (5.16): the O-atom half at the certified boundary
@@ -25,6 +27,8 @@ O-molecule itself, is not made here: it needs the Definition-3.8 event of the
 whole one-layer molecule with O-atoms on the ambient carrier, which this
 development does not yet state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -162,13 +166,13 @@ theorem lemma59_equation516
           (boundary.clusters.molecule cluster) z0) ≤
       ∏ cluster : Definition57ExactCluster M.molecule,
         definition38MoleculeIndicator truncated (boundary.clusters.molecule cluster) z0 :=
-    Finset.prod_le_prod (fun cluster _ => clusterIndicator_nonneg truncated _ z0)
+    Finset.prod_le_prod₀ (fun cluster _ => clusterIndicator_nonneg truncated _ z0)
       fun cluster _ => lemma59_definition53TruncatedMoleculeIndicator_le truncated _ z0
   have hpairs : (∏ pair : Definition57ExactJoinedClusterEdgePair M,
         definition57ExactJoinedPairInteractionIndicator truncated M boundary z0 pair) ≤
       ∏ pair : Definition57ExactJoinedClusterEdgePair M,
         definition57ExactJoinedPairOverlapIndicator truncated M boundary z0 pair :=
-    Finset.prod_le_prod (fun pair _ => propositionIndicator_nonneg _)
+    Finset.prod_le_prod₀ (fun pair _ => propositionIndicator_nonneg _)
       fun pair _ =>
         definition57ExactJoinedPairInteractionIndicator_le_overlapIndicator
           truncated M boundary z0 pair

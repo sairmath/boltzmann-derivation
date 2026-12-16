@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
 
 /-!
 # Replay the initial band cut and its generated complementary UP/DOWN branch
@@ -12,6 +14,8 @@ component source budget for the complement, and preservation of the
 band's actual 33 count. Original 33B pieces can occur only in the decoded
 band. Their physical goodness remains a separate requirement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

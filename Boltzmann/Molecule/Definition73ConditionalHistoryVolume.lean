@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
-import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
+module
+
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
 
 /-!
 # Direct volume preservation in conditional history coordinates
@@ -22,6 +24,8 @@ No equality with a singular measure, residual-Dirac pullback, chronological
 or physical indicator, global Delta product, or arbitrary fixed-end integral
 is claimed. No schedule, contact, diameter or dimension premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ theorem measurePreserving_definition73ConditionalHistoryMeasurableEquiv
                 hpath presentations (atom, 0)),
               phases (definition73TopSlotsEquivIntegrationEdge
                 hpath presentations (atom, 1)))) := by
-      apply measurable_pi_lambda
+      apply Measurable.of_eval
       intro atom
       exact (measurable_pi_apply (definition73TopSlotsEquivIntegrationEdge
           hpath presentations (atom, 0))).prodMk

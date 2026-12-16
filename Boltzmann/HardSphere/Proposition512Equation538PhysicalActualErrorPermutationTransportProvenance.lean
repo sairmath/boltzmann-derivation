@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance
 
 /-!
 # Physical permutation transport for the actual source-tail marginal
@@ -20,6 +22,8 @@ full-tail-to-iterated-tail integral identity indexed by this constructed
 transport.  No source-sector coherence, measure/Fubini theorem, coverage, or
 full-flow premise is inferred here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualThirtyThreeNormalBound
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
+module
+
+public import Boltzmann.Estimates.Section14ActualThirtyThreeNormalBound
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
 
 /-!
 # SAME actual terminal 33A source with readback, normal bound and gain
@@ -11,6 +13,8 @@ and good bounds to that SAME supported source at every fixed input.
 Consumer: the complete original q and causal support factors in14.28/P6.1.
 This does not identify an arbitrary whole mixed fixed-spine source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -168,7 +172,7 @@ theorem section14_actual_terminal_thirtyThree_supported_normal_and_gain
   letI : IsSFiniteKernel K := hK
   have hc : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d target.incidence |
       ∀ atom, state ∈ (p atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (p atom).measurableSet_definition73RegularContactStateSet epsilon
   obtain ⟨L, hL, law, dominated, contact⟩ := supported_joint_kernel

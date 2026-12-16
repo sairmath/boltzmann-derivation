@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
-import Boltzmann.Molecule.LineTraversalTransport
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+public import Boltzmann.Molecule.LineTraversalTransport
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Actual original walks in the all-line raw atom prefix
@@ -30,6 +32,8 @@ the original bottom end and exact retained edge fiber. No target end,
 line-path, layer, link, realization or complete well-formedness certificate
 is assumed here. No history oracle or prescribed dynamics is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,7 +95,7 @@ theorem allLineAtomPrefixTraversalAtomMap_of_mem (data : MoleculeData)
     (atom : data.incidence.Atom) (member : atom ∈ selected) :
     data.allLineAtomPrefixTraversalAtomMap selected walk selectedAtoms atom =
       data.allLineAtomPrefixAtomEquivIdentity selected ⟨atom, member⟩ := by
-  simp only [allLineAtomPrefixTraversalAtomMap, dif_pos member]
+  simp only [allLineAtomPrefixTraversalAtomMap, dite_eq_left member]
 
 /-- Total edge naming is exact on the ENTIRE retained original edge carrier. -/
 theorem allLineAtomPrefixTraversalEdgeMap_of_meets (data : MoleculeData)
@@ -102,7 +106,7 @@ theorem allLineAtomPrefixTraversalEdgeMap_of_meets (data : MoleculeData)
     (edge : data.incidence.Edge) (member : EdgeMeetsAtomSubmolecule data selected edge) :
     data.allLineAtomPrefixTraversalEdgeMap selected walk selectedAtoms edge =
       data.allLineAtomPrefixEdgeEquivIdentity selected (.inl ⟨edge, member⟩) := by
-  simp only [allLineAtomPrefixTraversalEdgeMap, dif_pos member]
+  simp only [allLineAtomPrefixTraversalEdgeMap, dite_eq_left member]
 
 /-- An actual original parent bond between selected atoms remains a parent
 bond in the target. The proof derives all-port retention from original

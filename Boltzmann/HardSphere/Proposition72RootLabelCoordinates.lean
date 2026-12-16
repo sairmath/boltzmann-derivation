@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72FixedCodeMoleculeIso
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import Boltzmann.HardSphere.Proposition72FixedCodeMoleculeIso
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-!
 # Actual terminal root labels in the common incidence-code coordinates
@@ -10,6 +12,8 @@ carrier has the required power bound, including empty root fibers. Equality
 of the actual graphs proves the root-label law for the already decoded line
 map; no preservation of non-root or intermediate-layer labels is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

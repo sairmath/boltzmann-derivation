@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.UpSigma
-import Boltzmann.Molecule.Cutting.Prop1215ThreeC
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+module
+
+public import Boltzmann.Molecule.Cutting.UpSigma
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeC
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 
 /-!
 # An original counted component supplies an old-state lower seed
@@ -16,6 +18,8 @@ This stops at the SAME old finished state. Cleanup transport, current lower
 component counting, and the selected-line rhoThird/4 bound remain consumers.
 No affected/stays, output seed, current/ambient equality or mark is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

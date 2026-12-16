@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationShapes
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
-import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationShapes
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+public import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
 
 /-!
 # Definition 9.4 on an actual whole free output
@@ -11,6 +13,8 @@ proved to be the original free-piece reader, pointwise at every edge and
 atom. Thus whole-output goodness is equivalent to the original goodness
 predicate for the original selected atoms. No goodness premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -32,7 +36,7 @@ private theorem freePiece_goodness (M : RawIncidence) (hpath : M.LinePathWellFor
   have hform : ∀ e : R.Edge, F.edgeForm e = R.edgeForm e := by
     intro e
     change _ = if M.SegmentIntact Finset.univ _ then _ else _
-    rw [if_pos (M.segmentIntact_univ _)]
+    rw [ite_eq_left (M.segmentIntact_univ _)]
   have ht := RawIncidence.toyReline_goodThirtyThree
     (M := R) (N := F) (Equiv.refl _) (Equiv.refl _) (Function.Embedding.refl _)
     (M.toyRefinementPiece_isCMolecule hC Finset.univ A) (M.toyFreePiece_isCMolecule hC A)

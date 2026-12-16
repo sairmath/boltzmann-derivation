@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualTerminalTransferB
-import Boltzmann.Estimates.Section92ActualWordComponentFactorB
-import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
+module
+
+public import Boltzmann.Estimates.Section92ActualTerminalTransferB
+public import Boltzmann.Estimates.Section92ActualWordComponentFactorB
+public import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
 
 /-!
 # The per-leaf (9.81) rate on the capped sector, from node and terminal costs
@@ -66,6 +68,8 @@ R4 head), and so are the extended (`{33B}`) versions of the two proved
 imports this module).
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -103,15 +107,15 @@ theorem prod_cost_le_of_unit_or_loss (N k : ℕ) (cost : ℕ → ℝ≥0∞) (f 
     intro j member
     have small := Finset.mem_range.mp member
     by_cases flagged : P j
-    · rw [if_pos flagged]
+    · rw [ite_eq_left flagged]
       exact loss j small flagged
-    · rw [if_neg flagged, one_mul]
+    · rw [ite_eq_right flagged, one_mul]
       exact unit j small flagged
   have aOne : 1 ≤ ENNReal.ofReal a := ENNReal.one_le_ofReal.mpr one_le_a
   calc
     ∏ j ∈ Finset.range N, cost j ≤
         ∏ j ∈ Finset.range N, (if P j then ENNReal.ofReal a else 1) * ENNReal.ofReal (f j) :=
-      Finset.prod_le_prod' termwise
+      Finset.prod_le_prod termwise
     _ = ENNReal.ofReal a ^ ((Finset.range N).filter P).card *
           ENNReal.ofReal (∏ j ∈ Finset.range N, f j) := by
       rw [Finset.prod_mul_distrib, Finset.prod_ite, Finset.prod_const_one, mul_one,
@@ -326,12 +330,12 @@ private theorem nonUnitCount_refineComponentB {M : RawIncidence} (b : Bool) (i :
     nonUnitCountB (refineComponentB b i X) ≤ (if b = true then 0 else 1) := by
   cases b with
   | false =>
-      rw [if_neg Bool.false_ne_true]
+      rw [ite_eq_right Bool.false_ne_true]
       unfold refineComponentB
       split_ifs <;> simp [nonUnitCountB, BlockUnitB]
   | true =>
       have isThree := three rfl
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       unfold refineComponentB
       split_ifs
       all_goals simp [nonUnitCountB, BlockUnitB]
@@ -911,9 +915,9 @@ theorem sector_constant_le_nineEightyOneB_of_unweighted
             ((refinePlanB (normalThreeSelectCore output leaf)
               (outputMolecule output.word leaf)).length - 1) *
           emptyGainWeightCore output leaf) * t ≤ 1 * t :=
-        mul_le_mul' (ENNReal.ofReal_le_one.mpr (mul_le_one₀
-          (prefixGainWeightB_le_one output leaf _ positive small _)
+        mul_le_mul' (ENNReal.ofReal_le_one.mpr ((mul_le_of_le_one_left
           (emptyGainWeightCore_nonneg output leaf positive)
+          (prefixGainWeightB_le_one output leaf _ positive small _)).trans
           (emptyGainWeightCore_le_one output leaf positive small))) le_rfl
       _ = t := one_mul _
 

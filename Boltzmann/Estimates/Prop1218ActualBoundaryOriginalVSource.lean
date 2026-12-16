@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualBoundaryPhysicalSource
-import Boltzmann.Estimates.Prop1218ActualBoundaryWeakCount
+module
+
+public import Boltzmann.Estimates.Prop1218ActualBoundaryPhysicalSource
+public import Boltzmann.Estimates.Prop1218ActualBoundaryWeakCount
 
 /-!
 # The physical boundary source uses the printed alternative on original V
@@ -12,6 +14,8 @@ alternative on original V supplies the previous terminal alternative.
 No terminal weak-count premise, Opt1Geometry or replacement D/Y is used.
 The complementary weak case and absent-lower case remain separate work.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

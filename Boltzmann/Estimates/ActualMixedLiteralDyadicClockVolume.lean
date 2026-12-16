@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.ActualMixedGraphVolumeSupremum
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Estimates.ActualMixedGraphGaussian
-import Boltzmann.Estimates.ActualEndDyadicGaussian
-import Boltzmann.Estimates.ActualEndDyadicSupremum
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualMixedGraphVolumeSupremum
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Estimates.ActualMixedGraphGaussian
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
+public import Boltzmann.Estimates.ActualEndDyadicSupremum
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # Actual literal mixed source: dyadic clock/volume bound with the SAME B
@@ -22,6 +24,8 @@ supremum is enlarged to all named times/partners before integrating
 normals, so no measurable selection of Y is needed. The final dyadic
 supremum encloses the complete normal integral, not individual operators.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,7 +68,7 @@ private theorem measurable_dyadic_radius {d : ℕ} (M : RawIncidence)
     (n : ↥M.endEdges → ℕ) :
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       ∀ edge : ↥M.endEdges, ‖(state.1 edge.val).2‖ ≤ (2 : ℝ) ^ n edge} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

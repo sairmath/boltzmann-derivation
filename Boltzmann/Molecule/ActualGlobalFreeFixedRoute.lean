@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
-import Boltzmann.Molecule.ActualFixedCreationInjection
+module
+
+public import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
+public import Boltzmann.Molecule.ActualFixedCreationInjection
 
 /-!
 # Actual terminal free origins and their injective created-fixed route
@@ -23,6 +25,8 @@ global route, rank, termination certificate or energy inequality. The
 same-decoded-source phase transport and consume-once energy step remain
 separate; no singleton incoming anchor is identified with an external end.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,8 +127,8 @@ private theorem localOrigin_spec (edge : OriginalNonemptyFree (Whole)) :
     | Sum.inr label => edge.val = createdFreeStar data wellFormed selection label.1 label.2 := by
   by_cases original : data.incidence.edgeForm
       (generalCutStarEdgeEquiv hp ha selection edge.val).val = .nonemptyEnd .free
-  · simp only [localOrigin, dif_pos original]
-  · simp only [localOrigin, dif_neg original]
+  · simp only [localOrigin, dite_eq_left original]
+  · simp only [localOrigin, dite_eq_right original]
     exact Classical.choose_spec ((classify_local data wellFormed selection edge).resolve_left original)
 
 private theorem localOrigin_injective : Function.Injective
@@ -173,7 +177,7 @@ theorem cutFreeRoute_original_iff (edge : OriginalNonemptyFree (Whole))
         (generalCutStarEdgeEquiv hp ha selection edge.val).val = .nonemptyEnd .free := by
       rw [readback]
       exact original.property
-    simp only [cutFreeRoute, localOrigin, dif_pos originalForm, Sum.map_inl, id_eq]
+    simp only [cutFreeRoute, localOrigin, dite_eq_left originalForm, Sum.map_inl, id_eq]
     exact congrArg Sum.inl (Subtype.ext readback)
 
 /-- A literal current birth is mapped to its same chosen class/copy. -/

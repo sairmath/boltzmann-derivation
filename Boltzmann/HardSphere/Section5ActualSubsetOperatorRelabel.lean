@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
-import Boltzmann.HardSphere.Section5ArbitrarySubsetNullImages
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
+public import Boltzmann.HardSphere.Section5ArbitrarySubsetNullImages
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
 
 /-!
 # Actual complementary subset operators under ambient relabeling
@@ -10,6 +12,8 @@ null-image laws. The frozen complement is retained in the original physical
 coordinates. The output AE set controls every raw predecessor before all
 densities, including the empty subset.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -61,8 +65,8 @@ theorem ae_actualSubsetOperator_relabel (lambda : Definition51ParticleSubset N) 
             (fun initial => density (fun label => initial (sigma label))) output := by
   let P : Definition51FullConfiguration d N ≃ᵐ Definition51FullConfiguration d N := {
     toEquiv := particleRelabelEquiv sigma
-    measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-    measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _) }
+    measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+    measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _) }
   have preserving : MeasurePreserving P volume volume := particleRelabel_measurePreserving sigma
   let first := actualSubsetExtendedFlow lambda hd positive Lambda Gamma query
   let second := actualSubsetExtendedFlow (lambda.image sigma) hd positive Lambda Gamma query

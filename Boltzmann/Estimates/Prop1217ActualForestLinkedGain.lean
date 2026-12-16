@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
-import Boltzmann.Estimates.Prop1217ActualLinkedSegmentsGoodStep
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
+public import Boltzmann.Estimates.Prop1217ActualLinkedSegmentsGoodStep
 
 /-!
 # Actual retained forest UP produces good pieces from its original links
@@ -10,6 +12,8 @@ argument for EVERY pair of retained linked original bottom segments on
 that same tally. The physical Reduction 1 remains explicit; the source
 link-pair set, variables, algorithm and original Four budget are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

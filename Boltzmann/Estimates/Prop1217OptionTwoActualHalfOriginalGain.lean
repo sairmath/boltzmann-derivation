@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualHalfSingletonNumeric
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualHalfSingletonNumeric
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 
 /-!
 # Corrected half-selector Option 2 at the original full density
@@ -15,6 +17,8 @@ those supplied, with actual history generated from this same tally.
 This is a complete N tally after the actual deletion prefix, not yet a
 combined pre-deletion M operation witness or closure of other branches.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

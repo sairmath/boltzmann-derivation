@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814SingletonFirstAnchor
+module
+
+public import Boltzmann.Molecule.Definition814SingletonFirstAnchor
 
 /-!
 # The singleton-first anchor depends only on the local atom selection
@@ -15,6 +17,8 @@ actual selected child-bond carrier is empty, without maximality or global
 parent acyclicity. No standalone output edge or fixed-variable assignment
 is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

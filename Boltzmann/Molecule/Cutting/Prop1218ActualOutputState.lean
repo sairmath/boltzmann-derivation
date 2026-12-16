@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.Cutting.Cut
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.Cutting.Cut
 
 /-!
 # Arbitrary states on actual standalone outputs
@@ -11,6 +13,8 @@ back with exactly the same canonical port forms and degrees. The public
 results construct the restriction of the actual general-cut output;
 neither a state correspondence nor a degree equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

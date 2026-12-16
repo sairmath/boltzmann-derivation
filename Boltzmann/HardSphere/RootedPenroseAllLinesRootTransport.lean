@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.HardSphere.SingleLayerRerootingRecovery
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 
 /-!
 # Transport of the all-lines-root normalization
@@ -14,6 +16,8 @@ Every result is conditional on an explicitly supplied all-lines-root source.
 No base molecule, creation target, or restriction carrier is asserted to
 satisfy that source condition.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

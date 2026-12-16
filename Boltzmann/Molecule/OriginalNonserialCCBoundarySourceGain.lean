@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 
 /-!
 # The whole original nonserial C/C boundary source gain
@@ -22,6 +24,8 @@ The boundary test may be infinite. No branch estimate, transformed support,
 source law, integrability or fixed-fiber identity is assumed. Logarithmic,
 signed and physical-boundary conclusions remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

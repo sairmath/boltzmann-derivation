@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWord
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWord
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
 
 /-!
 # The leaf pairing of (9.66) for an actual qualified word: algebra
@@ -26,6 +28,8 @@ assembly:
 
 No estimate and no almost-everywhere statement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -171,7 +175,7 @@ theorem measurableSet_wordReadbackGraph (output : Output constants input)
       {state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
         ∀ atom : source.molecule.data.incidence.Atom, state ∈
           (sourcePresentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (sourcePresentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSelectionGraph
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveParents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSelectionGraph
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveParents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCounts
 
 /-!
 # Section 13.5: actual two-mark regions and the initial live focus
@@ -28,6 +30,8 @@ may choose a pair partner outside the fixed region; detaching that region
 first would change the source operation. The endpoint-exact output bridge,
 Lemma 13.4 boundary charge, later stages, and original obligation remain open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

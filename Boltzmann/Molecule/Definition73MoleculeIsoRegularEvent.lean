@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Exact whole-domain regular events under molecule isomorphism
@@ -15,6 +17,8 @@ The associated-integral conclusions are regular-only and integrate all
 bottom ends. No unrestricted Delta, physical-prescription or full
 Proposition 7.5 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

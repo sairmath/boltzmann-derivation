@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalDeletionPaperTransport
-import Boltzmann.HardSphere.Section5ActualAEProductPresentation
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalDeletionPaperTransport
+public import Boltzmann.HardSphere.Section5ActualAEProductPresentation
 
 /-!
 # The actual source cluster product reads the original base product
@@ -9,6 +11,8 @@ all-O docking. First compare the two deletions of the literal target;
 then the trace reconstruction is the already proved canonical base component.
 These are equalities at every input and time, including exceptional inputs.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

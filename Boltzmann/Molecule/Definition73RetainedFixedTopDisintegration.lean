@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardRawTopReadback
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73BackwardRawTopReadback
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Simultaneous literal fixed-top fibers of the actual regular source
@@ -23,6 +25,8 @@ This does not condition the original fixed-bottom coordinates as well,
 prove every-input regular-contact support, identify unrestricted Delta, or
 close the fixed-end/star operator identity of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -108,21 +112,21 @@ theorem topSplit_apply (hpath : M.LinePathWellFormed)
       hpath.lineEnds.lineOfEdge_topEndOf]
   · rfl
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedTopVolume_sigmaFinite :
+instance fixedTopVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FixedTopPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance complementTopVolume_sigmaFinite (hpath : M.LinePathWellFormed) :
+instance complementTopVolume_sigmaFinite (hpath : M.LinePathWellFormed) :
     SigmaFinite (volume : Measure (ComplementTopPhase d hpath)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance lineVolume_sigmaFinite :
+instance lineVolume_sigmaFinite :
     SigmaFinite (volume : Measure (Definition73LinePhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -156,7 +160,7 @@ def fixedTopReader (state : Definition73AllEdgeRealAssociatedVariables d M) :
 
 theorem measurable_fixedTopReader :
     Measurable (fixedTopReader (d := d) (M := M)) := by
-  exact measurable_pi_lambda _ fun edge =>
+  exact Measurable.of_eval fun edge =>
     (measurable_pi_apply edge.1.1).comp measurable_fst
 
 /-- The selected native line block is EXACTLY the literal fixed-top reader,

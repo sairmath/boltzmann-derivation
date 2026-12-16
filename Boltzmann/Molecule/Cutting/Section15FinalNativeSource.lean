@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
 
 /-!
 # Same-E source construction gives one actual native cell gain
@@ -19,6 +21,8 @@ physical support are qualified here, not derived from bare Proposition
 15.1. The wrapper neither asserts the unrestricted source proposition
 nor supplies finite splitting or the exact-root equation (3.20) bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

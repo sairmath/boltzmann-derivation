@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomRemovalBoundary
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomRemovalBoundary
 
 /-!
 # Proposition 7.5: structural atom-kind retagging
@@ -18,6 +20,8 @@ when the current atom was a collision atom.  Nor does this file identify an
 O-deletion from the retagged source with an O-deletion from the original
 source.  In particular, no collision/overlap analytic kernel is transported.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

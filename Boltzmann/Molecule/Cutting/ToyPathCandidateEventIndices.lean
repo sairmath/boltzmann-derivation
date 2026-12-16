@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.TopologicalReduction
-import Mathlib.Logic.Equiv.Sum
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.TopologicalReduction
+public import Mathlib.Logic.Equiv.Sum
 
 /-!
 # Actual native candidate atoms and original polygon event indices
@@ -13,6 +15,8 @@ piece carrier. Both upper empty-line atom carriers are actually empty.
 All inverses preserve the original core atom index. No equivalence is
 chosen from a cardinality equality and no dynamical event is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,9 +100,9 @@ private def atomSumEquivIndex (m : ℕ) :
     | .inr current => .inl (.inr current)
   left_inv current := by
     rcases current with ((atom | current) | atom)
-    · simp only [Nat.mod_lt _ (by omega : 0 < 2), if_true]
+    · simp only [Nat.mod_lt _ (by omega : 0 < 2), ite_true]
     · rfl
-    · simp only [show ¬ 2 + atom.val % 2 < 2 by omega, if_false]
+    · simp only [show ¬ 2 + atom.val % 2 < 2 by omega, ite_false]
   right_inv current := by
     rcases current with index | current
     · rcases index with ⟨⟨group, atom⟩, hparity⟩

@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop1217ActualPairRestrictionMarkedBridge
-import Boltzmann.Estimates.Prop1217ActualWholePairSpectators
-import Boltzmann.Estimates.Prop1217ActualEmptyBoxMass
-import Boltzmann.Estimates.RegularMarkedFortyFourStrongCloseDispatch
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPairRestrictionMarkedBridge
+public import Boltzmann.Estimates.Prop1217ActualWholePairSpectators
+public import Boltzmann.Estimates.Prop1217ActualEmptyBoxMass
+public import Boltzmann.Estimates.RegularMarkedFortyFourStrongCloseDispatch
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Actual whole {44}, empty spectators, and the SAME signed Q
@@ -24,6 +26,8 @@ signed Fubini and the exact original component chart are used only after
 that step. No section L1, norm-integral bound, joint L1 or successful gain
 bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,15 +101,15 @@ private theorem exists_anchored_family
   refine ⟨presentations, ?_, ?_⟩
   · rw [atFirst]
     by_cases onBottom : data.incidence.portSide first = .bottom
-    · rw [if_pos onBottom] at firstAnchor ⊢
+    · rw [ite_eq_left onBottom] at firstAnchor ⊢
       exact congrArg data.incidence.portEdge firstAnchor
-    · rw [if_neg onBottom] at firstAnchor ⊢
+    · rw [ite_eq_right onBottom] at firstAnchor ⊢
       exact congrArg data.incidence.portEdge firstAnchor
   · rw [atLast]
     by_cases onBottom : data.incidence.portSide last = .bottom
-    · rw [if_pos onBottom] at lastAnchor ⊢
+    · rw [ite_eq_left onBottom] at lastAnchor ⊢
       exact congrArg data.incidence.portEdge lastAnchor
-    · rw [if_neg onBottom] at lastAnchor ⊢
+    · rw [ite_eq_right onBottom] at lastAnchor ⊢
       exact congrArg data.incidence.portEdge lastAnchor
 
 private theorem oriented_pair_integrable_norm_bound

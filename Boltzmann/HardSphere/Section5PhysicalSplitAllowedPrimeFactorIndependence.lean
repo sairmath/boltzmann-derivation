@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
-import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
-import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimeDynamics
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
-import Boltzmann.HardSphere.SameLabelPairInteractionExistence
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
+public import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+public import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimeDynamics
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
+public import Boltzmann.HardSphere.SameLabelPairInteractionExistence
 
 /-!
 # Actual retained AL-prime factors and operators do not depend on boundary choices
@@ -26,6 +28,8 @@ equation-(5.29) operator with the same associated transport. The proof uses
 pointwise equality of the entire input function and does not invoke AE
 context existence, compare different splits or prove equation (5.15).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -259,16 +263,16 @@ private theorem retainedFactor_interaction_iff
         transported targetContext pair₂.firstEdge pair₂.secondEdge
       rw [Definition510Equation529RetainedBoundary.allowedPrimeInteraction,
         Definition510Equation529RetainedBoundary.allowedPrimeInteraction,
-        dif_pos firstGood, dif_pos firstGood', dif_pos secondGood, dif_pos secondGood']
+        dite_eq_left firstGood, dite_eq_left firstGood', dite_eq_left secondGood, dite_eq_left secondGood']
       exact natural.symm.trans independent
     · have secondBad' : ¬ second.allowedPrimeSecondClusterEvent index z0 :=
         fun event => secondGood (secondEvent.mpr event)
       simp only [Definition510Equation529RetainedBoundary.allowedPrimeInteraction,
-        dif_pos firstGood, dif_pos firstGood', dif_neg secondGood, dif_neg secondBad']
+        dite_eq_left firstGood, dite_eq_left firstGood', dite_eq_right secondGood, dite_eq_right secondBad']
   · have firstBad' : ¬ second.allowedPrimeFirstClusterEvent index z0 :=
       fun event => firstGood (firstEvent.mpr event)
     simp only [Definition510Equation529RetainedBoundary.allowedPrimeInteraction,
-      dif_neg firstGood, dif_neg firstBad']
+      dite_eq_right firstGood, dite_eq_right firstBad']
 
 /-- The original total noninteraction factor is independent of the two
 stored reconstruction families and their conditional context choices. -/

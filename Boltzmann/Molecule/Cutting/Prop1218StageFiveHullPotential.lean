@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeCarrierGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeCarrierGain
 
 /-!
 # Potential drop at the actual whole-component hull complement
@@ -10,6 +12,8 @@ marked classes therefore split into those in the hull and those at the
 actual complement. The same hull has its own identical internal ov graph.
 This bounds the endpoint potential drop below; it does not bound outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

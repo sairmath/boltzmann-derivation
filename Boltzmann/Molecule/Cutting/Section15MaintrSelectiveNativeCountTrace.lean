@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlocks
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlocks
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCount
 
 /-!
 # Original pair/greedy occurrence count in a selective native inventory
@@ -15,6 +17,8 @@ The concrete algorithm must construct this trace and its qualified
 inventory elsewhere. This bridge assumes neither a final gain nor an
 injection and does not by itself close an original paper proposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -42,15 +46,11 @@ theorem section15Selective_flag_count_eq_card {α : Type*}
     simp only [List.get_eq_getElem, Fin.val_zero, Fin.val_succ,
       List.getElem_cons_zero, List.getElem_cons_succ] at ih ⊢
     by_cases hit : flag entry = true
-    · simp only [List.filter_cons, hit, if_true, List.length_cons]
+    · simp only [List.filter_cons, hit, ite_true, List.length_cons]
       rw [ih, Nat.add_comm]
-      congr 1
     · have miss : flag entry = false := Bool.eq_false_iff.mpr hit
-      simp only [List.filter_cons, miss, Bool.false_eq_true, if_false]
+      simp only [List.filter_cons, miss, Bool.false_eq_true, ite_false]
       rw [ih, Nat.zero_add]
-      apply Finset.sum_congr rfl
-      intro i _
-      split_ifs <;> rfl
 
 namespace RawIncidence
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
-import Boltzmann.Molecule.Definition91ActualEmptyEndSource
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
+public import Boltzmann.Molecule.Definition91ActualEmptyEndSource
 
 /-!
 # The actual complete component of an original empty edge
@@ -21,6 +23,8 @@ Other complete source components remain untouched. This is the missing
 actual geometry for the existing empty-source and support estimates,
 not a duplicate integral estimate or a physical Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

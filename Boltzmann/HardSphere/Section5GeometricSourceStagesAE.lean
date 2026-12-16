@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStages
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStages
 
 /-!
 # Common original-initial conull sets for genuine geometric stages
@@ -10,6 +12,8 @@ all actual mixed reductions at these inputs have the proved regular
 contacts, strict time domain and injective original atom clocks.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -20,7 +24,7 @@ open Definition322323GeometricDynamicsIntegral
 open scoped NNReal
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -93,7 +97,7 @@ private theorem configuration_restrict_quasiMeasurePreserving
     volume_measurePreserving_piCongrLeft (fun _ : Fin K => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : Fin K => PhasePoint d) index.symm ((split phases).1) (index particle)
   rw [Equiv.symm_apply_apply] at read

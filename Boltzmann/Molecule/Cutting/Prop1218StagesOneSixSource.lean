@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeAfterStageOne
-import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeAfterStageOne
+public import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
 
 /-!
 # Both Stage 2 branches on one original Stage 1 source
@@ -11,6 +13,8 @@ Stage 4 and one terminal branch, replay under the original D and append the
 same prefix. The small MAINUD branch uses its proved original rho/35
 bound. No independently produced Stage 1 witnesses are identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

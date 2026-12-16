@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
+module
+
+public import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
 
 /-!
 # Original constant powers pay the joint near/far count
@@ -8,6 +10,8 @@ The already-used original cTwo threshold and exact hundredth powers pay
 the full printed 100*d/C5 Four cost and still leave 1/C4. No modified
 constants or assumed net-gain inequality are needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

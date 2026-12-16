@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Characteristic continuity of an all-velocity spatial representative
@@ -22,6 +24,8 @@ target-continuity premise, or common uncountable spatial AE event is assumed.
 Both endpoints and the singleton physical interval are retained. Nothing is
 asserted about outside-time dynamics or original exceptional spatial values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,7 +70,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.continuous_characteristic_realR
   have hF : ∀ᵐ x : Boltzmann.Position d ∂volume,
       Continuous (fun s : I ↦ F s x) :=
     Filter.Eventually.of_forall fun x ↦
-      (solution.equation.characteristic_continuousOn (x, w.2)).restrict
+      (solution.equation.characteristic_continuousOn (x, w.2)).domRestrict
   exact continuous_parameter_of_ae_eq_uniform_spatial_lipschitz hR hRF hF w.1
 
 /-- Ambient notation for the same closed-interval result. Only admitted
@@ -81,7 +85,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.continuousOn_characteristic_rea
       ∀ᵐ x : Boltzmann.Position d ∂volume, q s (x, v) = (f s (x, v)).toReal)
     (w : Boltzmann.PhasePoint d) :
     ContinuousOn (fun s : ℝ ↦ q s (freeTransport s w)) (paperSolutionTimeInterval T) := by
-  apply continuousOn_iff_continuous_restrict.mpr
+  apply continuousOn_iff_continuous_domRestrict.mpr
   exact solution.continuous_characteristic_realRepresentative_of_forall_velocity_ae_eq
     (q := fun s ↦ q s.1) (fun s ↦ hlip s.1 s.2) (fun s ↦ heq s.1 s.2) w
 

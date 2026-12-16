@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14AngularFluxBound
-import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
+module
+
+public import Boltzmann.Molecule.Section14AngularFluxBound
+public import Boltzmann.Molecule.Section14OriginalTreeAngularRawReaders
 
 /-!
 # Section 14: all native fluxes are bounded by original top-pair speeds
@@ -9,6 +11,8 @@ same full history's recorded relative speeds. The actual terminal chart
 then reads this product in the original raw atom/top-edge labels. No
 source density, contact support or AE premise is required for this bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

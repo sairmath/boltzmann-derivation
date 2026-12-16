@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeCoordinates
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeCoordinates
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Proposition 14.3: the original tree normalization cancels every radius factor
@@ -10,6 +12,8 @@ Consequently the original Definition 7.3 exponent is -n(d-1), and its
 factor cancels one native radius power per original atom. No normalized
 source or desired scalar identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

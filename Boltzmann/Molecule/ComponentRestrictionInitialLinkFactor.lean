@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionLinkLines
-import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionLinkLines
+public import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # Initial-link distances on actual restricted bottom coordinates
@@ -25,6 +27,8 @@ real epsilon, unordered/diagonal endpoint pairs and empty ends are retained.
 This does not assert that crossing links belong to a component or that a
 complete physical input, measure or associated operator already factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
-import Boltzmann.Molecule.ActualAngularSourceMajorant
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
+public import Boltzmann.Molecule.ActualAngularSourceMajorant
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # The actual original Gaussian inside its complete angular integral
@@ -22,6 +24,8 @@ unweighted angular AE assertion, or normalization of future mass.
 Full (9.74), remaining-operator composition and P8.18 are not asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

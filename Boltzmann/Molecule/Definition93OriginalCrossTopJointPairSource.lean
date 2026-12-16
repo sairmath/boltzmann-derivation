@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalNonserialCCJointPairSource
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition93OriginalNonserialCCJointPairSource
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # Original cross-top C/C source with literal bond slots one/one
@@ -19,6 +21,8 @@ whole F top pair, as required by the two-contact joint reversal. That
 reversal is not performed here: no reflected time-domain identity,
 fixed-fiber measure, physical Delta or gain conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75HeadConditionalRecursion
-import Boltzmann.Molecule.Definition75ConditionalHeadTailCarrier
+module
+
+public import Boltzmann.Molecule.Definition75HeadConditionalRecursion
+public import Boltzmann.Molecule.Definition75ConditionalHeadTailCarrier
 
 /-!
 # Proposition 7.5: head recursion for the actual source conditional kernel
@@ -24,6 +26,8 @@ and inherited target schedules are used. No arbitrary-family equality,
 chronological restriction, endpoint-null assertion, probability
 normalization, global associated Delta or physical recursion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

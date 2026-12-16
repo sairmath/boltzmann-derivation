@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LocalHistoryFreeContinuationPointwiseFlight
-import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
+module
+
+public import Boltzmann.HardSphere.LocalHistoryFreeContinuationPointwiseFlight
+public import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
 
 /-!
 # Constructing a cutoff certificate from genuinely local governing laws
@@ -22,6 +24,8 @@ this does NOT turn local AdmissibleTrajectoryOn into global admissibility.
 There is no initial-data existence, selected-map measurability, finite-word
 source equivalence or original-flow claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,7 +111,7 @@ def historyFreeContinuationCutoffOfLocalLaws
             (history.collisionAtPair_iff_of_lt before epsilon first second normal).mpr collision⟩
       have enabled := modifiedCollisionEnabledAt_iff_of_prefixEquivalent Pro
         admissible regular.admissible (historyAt time before) pair
-      simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, if_pos before] using
+      simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, ite_eq_left before] using
         pairs.trans ((collisions time before pair).trans enabled.symm)
     · constructor
       · rintro ⟨first, second, normal, _pairEq, collision⟩
@@ -116,7 +120,7 @@ def historyFreeContinuationCutoffOfLocalLaws
         exact (before impossible).elim
       · rintro ⟨_precollisional, enabled⟩
         have impossible : false = true := by
-          simpa only [cutoffGoverningProperty, if_neg before] using enabled
+          simpa only [cutoffGoverningProperty, ite_eq_right before] using enabled
         exact (Bool.false_ne_true impossible).elim
   · intro particle time notEnabled
     by_cases before : time < query
@@ -128,7 +132,7 @@ def historyFreeContinuationCutoffOfLocalLaws
           (distinctParticlePair particle partner different)).mpr enabled
         apply notEnabled
         refine ⟨partner, different, ?_⟩
-        simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, if_pos before] using
+        simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, ite_eq_left before] using
           transported
       have agrees : continuation =ᶠ[𝓝 time] gamma := by
         filter_upwards [Iio_mem_nhds before] with earlier earlierBound

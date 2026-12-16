@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalRegularSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalOrbitAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalRegularSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalOrbitAssembly
 
 /-!
 # Concrete physical source construction of the equation-(5.39) boundary
@@ -22,6 +24,8 @@ The construction is conditional on the explicit placement covariance,
 coordinate transport, Fubini, faithfulness, and summability data contained in
 the two global bridges.  It adds no further analytic or geometric premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualScaleDiameter
+module
+
+public import Boltzmann.Estimates.Section14ActualScaleDiameter
 
 /-! # The literal real order cutoff in the paper's finite tree approximation -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

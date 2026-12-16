@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
 
 /-!
 # The native local vector and the SAME updated whole-source continuation
@@ -13,6 +15,8 @@ together, with every original fixed parameter and signed clock unchanged.
 This is an exact vector-source substitution for the Section 9 local contact
 consumer, not yet that contact-kernel identification or a profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

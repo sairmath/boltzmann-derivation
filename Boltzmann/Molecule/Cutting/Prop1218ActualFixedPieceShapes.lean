@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeShapes
 
 /-!
 # Elementary pieces of the same actual fixed branch on the original input
@@ -10,6 +12,8 @@ Three, Four and ThirtyThreeA pieces retain their classification, and the
 Four predicate is equivalent. The intermediate erase in ThirtyThreeA is
 one more deletion on the same branch, not a fresh execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

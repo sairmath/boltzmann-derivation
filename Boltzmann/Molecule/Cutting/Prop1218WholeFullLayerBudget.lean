@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
-import Boltzmann.Molecule.Cutting.ForestUnion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
+public import Boltzmann.Molecule.Cutting.ForestUnion
 
 /-!
 # Charge original whole full components to the original layer budgets
@@ -9,6 +11,8 @@ containing that atom. Fullness restricts to this actual layer component.
 Mapping back to the whole component proves the choice is injective into
 the disjoint sum of full upper and full lower components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

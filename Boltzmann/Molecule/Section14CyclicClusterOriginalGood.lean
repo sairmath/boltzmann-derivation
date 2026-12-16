@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CyclicClusterCopiedSupport
-import Boltzmann.Molecule.Section14NativeBlockOriginalGood
+module
+
+public import Boltzmann.Molecule.Section14CyclicClusterCopiedSupport
+public import Boltzmann.Molecule.Section14NativeBlockOriginalGood
 
 /-!
 # Every original cyclic cluster supplies a good original Choice 2 block
@@ -9,6 +11,8 @@ that same tally on the regularized original molecule, retaining its Three
 prefix and the actual earlier free-reference witnesses. Both near/far
 subcases now have a good piece on the ORIGINAL copied contact support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

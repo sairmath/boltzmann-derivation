@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
 
 /-!
 # Actual molecule events under physical presentation isomorphism
@@ -11,6 +13,8 @@ preserves all carriers, event clocks and full piece time sets. The literal
 Footnote-7 clause is transported as well. No total dynamics realization,
 flow covariance premise or event-invariance premise is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
-import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
-import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
+module
+
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+public import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
+public import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
 
 /-!
 # The actual terminal edge over the literal incoming free continuation
@@ -23,6 +25,8 @@ continuation equivalence, not requested as an alignment premise.
 No regularity, chosen oracle, reduction existence, cluster bound,
 selected-flow measurability or equality of governing gates is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition317PhysicalClusterPrecollision
-import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
-import Boltzmann.HardSphere.Section5PhysicalCreatedPaperReadback
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.HardSphere.Definition317PhysicalClusterPrecollision
+public import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+public import Boltzmann.HardSphere.Section5PhysicalCreatedPaperReadback
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # The original physical source has the geometric prescribed closed history
@@ -15,6 +17,8 @@ selected geometric trajectory throughout the original CLOSED layer.
 No equality between the two governing properties on arbitrary histories,
 no unique ambient embedding and no additional source support is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

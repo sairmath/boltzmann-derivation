@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualMiddleSegmentSweep
-import Boltzmann.Molecule.Cutting.Prop1213ThinBoundaryBonds
+module
+
+public import Boltzmann.Estimates.Prop1215ActualMiddleSegmentSweep
+public import Boltzmann.Molecule.Cutting.Prop1213ThinBoundaryBonds
 
 /-!
 # An actual bond leaves no intervening thin atom on its particle line
@@ -10,6 +12,8 @@ bond directly joining the two thin boundaries has no strict-middle atom
 anywhere on its maximal ov-segment, so the literal middle-outside cut keeps
 that segment intact. No all-port segment-zone condition is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderChronologyBlockNonsimultaneity
-import Boltzmann.HardSphere.AlexanderOriginalFiniteWordRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderChronologyBlockNonsimultaneity
+public import Boltzmann.HardSphere.AlexanderOriginalFiniteWordRealization
 
 /-!
 # Nonsimultaneity on actual finite chronological histories
@@ -16,6 +18,8 @@ word's domain is unrestricted and cannot certify a regular initial phase.
 The final existence statement constructs its local original from geometric
 word membership; no replacement realization or nonsimultaneity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

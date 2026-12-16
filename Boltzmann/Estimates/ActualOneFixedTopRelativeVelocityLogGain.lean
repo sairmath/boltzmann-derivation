@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original top relative-velocity logarithmic gain
@@ -26,6 +28,8 @@ top pair, not other velocity pairs, own ambient norms, arbitrary singular
 AE trace, unrestricted Delta, or full Proposition9.2/Section6 closure.
 An epsilon-dependent tau requires a separate uniform bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

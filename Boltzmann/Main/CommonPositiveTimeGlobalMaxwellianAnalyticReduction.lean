@@ -1,14 +1,16 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.FinalTimeCommonContextBridge
-import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Kinetic.PaperSolution
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Main.Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.FinalTimeCommonContextBridge
+public import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Kinetic.PaperSolution
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Main.Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Global Maxwellian reduction for common analytic inputs
@@ -101,6 +103,8 @@ A legacy-to-common projection is lower-priority compatibility work.  This
 module proves neither printed equation (5.81), complete equation (5.82),
 Proposition 5.18, `B0`, nor Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

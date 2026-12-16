@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocks
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocks
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Refined co-spines of a qualified Proposition 9.7 output
@@ -31,6 +33,8 @@ Nonclaims: no estimate (9.51) is used or produced; the gain factor and the
 classification are not read by the identity; outputs with a `{33B}`
 component are not covered (they need a two-sided C `{2}` native kernel).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

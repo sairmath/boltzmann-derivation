@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierIso
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierIso
 
 /-!
 # Actual graph distances under ordered rooted-carrier renaming
@@ -14,6 +16,8 @@ The root-distance consumer compares the existing independently defined
 rooted data and graphAt constructions through the same primitive CarrierIso.
 No distance, reachability, parent-choice or algorithm conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ theorem simpleGraph_dist_eq (iso : FiniteUndirectedMultigraphIso source target)
       let back := (walk.map graphIso.symm.toHom).copy
         (iso.vertexEquiv.symm_apply_apply first) (iso.vertexEquiv.symm_apply_apply second)
       refine ⟨back, ?_⟩
-      simp only [back, SimpleGraph.Walk.length_copy, SimpleGraph.Walk.length_map]
+      exact (SimpleGraph.Walk.length_copy _ _ _).trans (SimpleGraph.Walk.length_map _ _)
   rw [SimpleGraph.dist_eq_sInf, SimpleGraph.dist_eq_sInf]
   exact congrArg sInf ranges.symm
 

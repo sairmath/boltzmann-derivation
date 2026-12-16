@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588TaggedLinePushout
+module
+
+public import Boltzmann.HardSphere.Equation588TaggedLinePushout
 
 /-!
 # Matched-end replacement boundary for equation (5.88)
@@ -22,6 +24,8 @@ Empty-run compression is not constructed or claimed.  Atom carriers, global
 port redirection, `portAtom`, line paths, lifespans, and the equation-(5.88)
 merged molecule remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

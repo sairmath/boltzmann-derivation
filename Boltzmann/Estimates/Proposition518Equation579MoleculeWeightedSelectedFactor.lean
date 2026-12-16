@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
 
 /-!
 # A weighted selected factor inside the complete molecule initial-link factor
@@ -48,6 +50,8 @@ correlation bound, or Theorem 1 conclusion is proved.  Empty selected and
 remaining carriers are retained whenever the explicit premises permit them.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Combinatorics Boltzmann.Molecule
@@ -80,7 +84,7 @@ private theorem initialLinkFarFactor_pow_remainingCard_le_remainingProduct
           (bridge.configurationMap z) link := by
   classical
   rw [← Finset.prod_const]
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro link _
     exact (initialLinkFarFactor_pos hepsilon).le
   · intro link _

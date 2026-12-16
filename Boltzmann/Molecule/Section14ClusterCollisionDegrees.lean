@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterRegularizedState
+module
+
+public import Boltzmann.Molecule.Section14ClusterRegularizedState
 
 /-!
 # All C-atoms in a non-root Choice 2 piece still have degree four
@@ -9,6 +11,8 @@ therefore leaves all four ports nonfixed at every C-atom of another
 cluster when its piece is cut. Only its unique joining O-atom can have
 degree three there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

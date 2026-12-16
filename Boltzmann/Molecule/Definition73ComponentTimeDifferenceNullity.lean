@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ComponentClockCoordinates
-import Boltzmann.Molecule.Definition73FixedEventTimeNullity
+module
+
+public import Boltzmann.Molecule.Definition73ComponentClockCoordinates
+public import Boltzmann.Molecule.Definition73FixedEventTimeNullity
 
 /-!
 # Fixed time differences between distinct complete components
@@ -26,6 +28,8 @@ and layer-domain invariance are not claimed. All real diameters, dimensions
 and actual bottom ends, including empty ends, remain unchanged.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -47,14 +51,14 @@ private theorem measurable_bottomComponentPulse (chosen : M.MoleculeComponent) :
     Measurable (fun input : Definition73BottomEndPhaseConfiguration d M × ℝ ↦
       definition73BottomComponentClockMeasurableEquiv (M := M) (d := d)
         (fun component ↦ if component = chosen then input.2 else 0) input.1) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   simp_rw [bottomComponentClock_apply]
   by_cases hcomponent : M.moleculeComponentOfEdge edge.1 = chosen
-  · simp only [if_pos hcomponent]
+  · simp only [ite_eq_left hcomponent]
     unfold Kinetic.freeTransport
     fun_prop
-  · simp only [if_neg hcomponent]
+  · simp only [ite_eq_right hcomponent]
     simp only [neg_zero, Kinetic.freeTransport_zero]
     exact (measurable_pi_apply edge).comp measurable_fst
 
@@ -183,8 +187,8 @@ theorem volume_definition73RegularTimeExtensionBottomSet_fixedDifference
       (Prod.mk bottom ⁻¹' shiftedEvent).Subsingleton :=
     componentTimeDifference_shiftSection_subsingleton schedule hpath hbottom presentations
       epsilon firstAtom secondAtom difference origins
-      (fun _ ↦ if_pos rfl)
-      (fun _ ↦ if_neg hcomponents.symm)
+      (fun _ ↦ ite_eq_left rfl)
+      (fun _ ↦ ite_eq_right hcomponents.symm)
   have hproduct :
       ((volume : Measure (Definition73BottomEndPhaseConfiguration d M)).prod
         (volume : Measure ℝ)) shiftedEvent = 0 :=

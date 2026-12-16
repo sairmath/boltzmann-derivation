@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderInvariantQuotientResidual
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+module
+
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientResidual
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
 
 /-!
 # The literal two-sided finite-window domain in the full ordinary quotient
@@ -17,6 +19,8 @@ These results do not prove openness, a measured-quotient theorem, or smooth
 fixed-time flow maps. Those require the separate actual local-flow argument;
 none of them is inserted in the definition as a replacement premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

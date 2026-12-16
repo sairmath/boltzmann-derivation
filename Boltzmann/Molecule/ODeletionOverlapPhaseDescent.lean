@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Original O-copy phases descend through actual deletion
@@ -18,6 +20,8 @@ radial, diameter, clock, normal, source-measure or fixed-fiber assumption is
 introduced. This is a pointwise phase identity, not a measure comparison or
 a realization of a general legal operation sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

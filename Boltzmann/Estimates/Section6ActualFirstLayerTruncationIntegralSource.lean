@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
-import Boltzmann.Molecule.Definition73Equation78PlusIntegral
-import Boltzmann.Molecule.Definition73Equation78PlusInitialWeight
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+public import Boltzmann.Molecule.Definition73Equation78PlusIntegral
+public import Boltzmann.Molecule.Definition73Equation78PlusInitialWeight
 
 /-!
 # First-layer physical truncation sources with their original integral weight
@@ -27,6 +29,8 @@ AdmissibleInitialLinkFactor supplies its link factor only. A nonempty set
 of corrected isolated initial gains is not covered by this input and is
 not set to one merely because the initial-link carrier is empty.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -211,7 +215,7 @@ theorem firstLayer_initialSectorMass_le_fullRegularAssociatedLIntegral
   intro initial
   rw [initialSectorDensity_eq]
   by_cases allowed : Boltzmann.Nonoverlap parameters.epsilon initial <;>
-    simp only [nonoverlapIndicator, allowed, if_true, if_false, mul_one, mul_zero,
+    simp only [nonoverlapIndicator, allowed, ite_true, ite_false, mul_one, mul_zero,
       zero_le, le_refl]
 
 end

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
-import Boltzmann.HardSphere.SeparatedProfileFirstTime
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+module
+
+public import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
+public import Boltzmann.HardSphere.SeparatedProfileFirstTime
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 
 /-!
 # The actual flight before a profile's first collision
@@ -27,6 +29,8 @@ itself. It neither drops that reflection nor identifies its incoming and
 outgoing values. No two-sided fixed-table germ, absence of a cut collision,
 separate billiard certificate or collision bound is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

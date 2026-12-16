@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+module
+
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
 
 /-!
 # The actual two-step backward raw-state expansion
@@ -22,6 +24,8 @@ This is an exact two-step recursion formula, not the two-atom top carrier
 chart, a new schedule theorem, a fixed-bottom disintegration, or the full
 mixed-fixed cutting identity (9.26).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -114,7 +118,15 @@ theorem lintegral_backwardRegularStateKernel_two
         (Q := fun pair => Q (decode (definition73GrowingHistoryAppend 1
           (pair.2, (actualTopOutputPair schedule presentations last top, lastStep.1)))))
         first_test_measurable
-      simpa only [backwardPrefixZero, Kernel.deterministic_apply, lintegral_dirac]
+      letI : StandardBorelSpace (PhasePoint d) := inferInstance
+      letI : StandardBorelSpace (Definition73LocalPhaseTimeOutput d) :=
+        StandardBorelSpace.prod
+      letI : StandardBorelSpace (Definition73BottomEndPhaseConfiguration d M) :=
+        StandardBorelSpace.pi_countable
+      letI : StandardBorelSpace (Fin 0 → Definition73LocalPhaseTimeOutput d) :=
+        StandardBorelSpace.pi_countable
+      haveI : MeasurableSingletonClass (Definition73GrowingHistoryPrefix d M 0) := inferInstance
+      simpa only [first, backwardPrefixZero, Kernel.deterministic_apply, lintegral_dirac]
         using first_expansion
 
 end

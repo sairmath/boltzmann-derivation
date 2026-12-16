@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualEndpointCutGuards
-import Boltzmann.Molecule.Cutting.Prop1215ThinLowerSweepGuard
+module
+
+public import Boltzmann.Estimates.Prop1215ActualEndpointCutGuards
+public import Boltzmann.Molecule.Cutting.Prop1215ThinLowerSweepGuard
 
 /-!
 # Actual upper-boundary guard through arbitrary degree-two deletions
@@ -10,6 +12,8 @@ C-top guard, and a degree-two deletion on it uses the existing local erase
 law. This is the upper analogue of the established lower-boundary argument,
 with no all-port segment-zone hypothesis and no assumption about Y.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

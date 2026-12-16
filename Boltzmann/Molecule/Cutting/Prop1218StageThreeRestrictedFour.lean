@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
 
 /-!
 # Stage 3: the restricted Four bound for the same native execution
@@ -12,6 +14,8 @@ counted execution bounds its Four counter by one and identifies original
 degree four throughout any part with positive count. No execution is
 reselected and no global native connectivity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransDnNativeInventory
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransDnNativeInventory
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCounts
 
 /-!
 # Proposition 15.6's central lower bound becomes actual native Good
@@ -11,6 +13,8 @@ terminal sweeps need only be Good or Normal. The printed rational lower
 bound and exact Bad count use the SAME complete qualified inventory.
 No atom-shape predicate is renamed Good.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition57TerminalSummandCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition57TerminalSummandCarrierGluing
 
 /-!
 # Strict order in terminal coproduct summands
@@ -7,6 +9,8 @@ This production module proves that the strict parent order is
 preserved and reflected by each literal coproduct injection.  It contains
 no dependent primitive-structure record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

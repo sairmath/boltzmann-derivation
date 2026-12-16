@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeIsoChildIncidence
-import Boltzmann.Molecule.Section14RootChildClassEquality
+module
+
+public import Boltzmann.Molecule.Section14TreeIsoChildIncidence
+public import Boltzmann.Molecule.Section14RootChildClassEquality
 
 /-! # Proposition 14.4: the original root/child descriptor is representative independent -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

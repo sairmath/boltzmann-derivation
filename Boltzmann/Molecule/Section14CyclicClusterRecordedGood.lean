@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CyclicClusterDownRun
-import Boltzmann.Molecule.Section14UniqueThreeRecordedGood
+module
+
+public import Boltzmann.Molecule.Section14CyclicClusterDownRun
+public import Boltzmann.Molecule.Section14UniqueThreeRecordedGood
 
 /-!
 # Actual cyclic cluster DOWN has a good recorded native tally
@@ -8,6 +10,8 @@ Original physical contacts supply NoTwo. Original exact cluster rho
 forces a pair in its actual native execution. The unique-three geometry
 then produces both reference edges and a good count on each subcase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

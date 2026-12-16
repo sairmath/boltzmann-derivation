@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
-import Mathlib.Logic.Equiv.Option
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+public import Mathlib.Logic.Equiv.Option
 
 /-!
 # Transporting one literal inserted edge through a graph isomorphism
@@ -15,6 +17,8 @@ is added. In particular, loops and parallel edge identities are retained.
 This generic construction supplies only an exact graph representation;
 it makes no assertion about collision occurrence, chronology or dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

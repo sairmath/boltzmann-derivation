@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
-import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
-import Boltzmann.Molecule.IteratedSignedLowerDecomposition
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
+public import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
+public import Boltzmann.Molecule.IteratedSignedLowerDecomposition
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Signed original mixed-boundary O density and its uniform gain
@@ -32,6 +34,8 @@ part of a signed profile. No global fixed-volume integrability,
 ambient-AE input restriction, every physical fiber or unrestricted
 Delta/full Proposition 9.3 identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -277,7 +281,7 @@ theorem measurable_ae_eq_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_
       factor * ∫ original, Q original ∂originalSlice originalFixed
     rw [hpos, hneg, signedDecomposition originalFixed]
   refine ⟨measurableRQ, actualEquality, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top measurableRQ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   filter_upwards [actualEquality] with originalFixed equality
   rw [equality]

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514TrajectoryRelativeLocalContext
-import Boltzmann.HardSphere.Definition514PhysicalLocalityFrontier
+module
+
+public import Boltzmann.HardSphere.Definition514TrajectoryRelativeLocalContext
+public import Boltzmann.HardSphere.Definition514PhysicalLocalityFrontier
 
 /-!
 # A genuine component realization from the exact history-locality boundary
@@ -24,6 +26,8 @@ where semantic soundness/locality of the unresolved reduction oracle is
 needed.  No all-oracle locality, complement independence, equation (5.59), or
 Proposition 5.16 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

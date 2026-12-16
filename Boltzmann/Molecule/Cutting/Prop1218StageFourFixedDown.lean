@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
-import Boltzmann.Molecule.Cutting.Prop122DownOne
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+public import Boltzmann.Molecule.Cutting.Prop122DownOne
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # Stage 4: an actual incoming fixed-upper DOWN branch
@@ -9,6 +11,8 @@ Fullness and the unique incoming surviving bond give the local no-bottom
 condition. One native terminal DOWN reach constructs a legal cutting branch
 on the fixed subset, retaining the literal free complement and its ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

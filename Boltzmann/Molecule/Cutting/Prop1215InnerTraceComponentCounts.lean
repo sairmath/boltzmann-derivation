@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCountedSeed
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCountedSeed
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 
 /-!
 # Original G is bounded by both lower component counts after actual traces
@@ -11,6 +13,8 @@ path inside thin-D. A separate injection supplies the ambient component
 count. Generate the strong cleanup once and retain its entire conclusion
 while adding both original G bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

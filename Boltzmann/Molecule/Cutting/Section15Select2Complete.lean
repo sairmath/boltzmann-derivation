@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15Select2
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2
 
 /-!
 # Section 15 SELECT2: the clean-shortest-choice boundary
@@ -9,6 +11,8 @@ The shortest-pair argument below supplies the clean-interior condition used
 by the finite executor; it does not insert that condition into the paper's
 terminal specification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

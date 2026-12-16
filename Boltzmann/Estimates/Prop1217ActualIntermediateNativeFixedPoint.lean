@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualSuffixNativeFixedPoint
-import Boltzmann.Estimates.Prop1217ActualBackwardNativeFixedPoint
-import Boltzmann.Molecule.Definition73IntermediateRegularSource
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSuffixNativeFixedPoint
+public import Boltzmann.Estimates.Prop1217ActualBackwardNativeFixedPoint
+public import Boltzmann.Molecule.Definition73IntermediateRegularSource
 
 /-!
 # Exact intermediate original-state mass at each genuine frontier
@@ -15,6 +17,8 @@ that state. No mass, source identity, clock or history-alignment hypothesis
 is introduced. This prepares a zero-or-unit description of the real rest
 before the native fixed-tail phase-volume comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

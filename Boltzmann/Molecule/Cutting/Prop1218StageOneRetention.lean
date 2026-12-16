@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
-import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+public import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 
 /-!
 # Section 13.5, Stage 1: cleanup loses no further UD connections
@@ -15,6 +17,8 @@ It proves that the subsequent cleanup adds no loss.  Its final consumer
 constructs a terminal cleanup and derives canonical structure and retention
 internally, using the previously established canonical cleanup producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

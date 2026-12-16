@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93SecondForwardNativeProfileIncidence
-import Boltzmann.Molecule.Definition93CrossBottomNativeClockOrder
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomNormalizedSource
-import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+module
+
+public import Boltzmann.Molecule.Definition93SecondForwardNativeProfileIncidence
+public import Boltzmann.Molecule.Definition93CrossBottomNativeClockOrder
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomNormalizedSource
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 /-!
 # The original normalized C/C source in native incidence coordinates
@@ -17,6 +19,8 @@ profile measurability, conditional law or finite-test premise is supplied.
 This whole-source identity does not itself identify every prescribed
 physical fixed-boundary integral or the unrestricted Delta convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

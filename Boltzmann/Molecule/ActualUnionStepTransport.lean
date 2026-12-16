@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualUnionResidualRows
-import Boltzmann.Molecule.ActualUnionLocalResidualTransport
-import Boltzmann.Molecule.FiniteTailResidualAlgebra
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.PiCoordinateEventTransport
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualRows
+public import Boltzmann.Molecule.ActualUnionLocalResidualTransport
+public import Boltzmann.Molecule.FiniteTailResidualAlgebra
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.PiCoordinateEventTransport
 
 /-!
 # One actual scheduled original-union residual substitution
@@ -30,6 +32,8 @@ law or image-measurability premise is supplied. This proves one actual
 step, not the whole finite induction or a global physical/Delta identity.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -47,13 +51,13 @@ noncomputable section
 
 variable {M : RawIncidence} {d : ℕ}
 
-private instance block_standardBorel (mask : Finset Bool) :
+instance block_standardBorel (mask : Finset Bool) :
     StandardBorelSpace (CompressedOutput d mask) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace ((Remaining mask → PhasePoint d) × ℝ)
   infer_instance
 
-private instance block_sigmaFinite (mask : Finset Bool) :
+instance block_sigmaFinite (mask : Finset Bool) :
     SigmaFinite (volume : Measure (CompressedOutput d mask)) := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
     change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))

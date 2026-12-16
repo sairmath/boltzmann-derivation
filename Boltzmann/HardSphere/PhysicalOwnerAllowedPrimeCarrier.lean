@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
-import Boltzmann.HardSphere.PhysicalRestrictionOriginalAllowed
+module
+
+public import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
+public import Boltzmann.HardSphere.PhysicalRestrictionOriginalAllowed
 
 /-!
 # Recomputed physical AL-prime for an exact retained owner region
@@ -21,6 +23,8 @@ a bare equation-(5.29) boundary. Its factor-locality field is unused. No
 local dynamics, equation-(5.29) boundary, factor equality, deletion square,
 or operator factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

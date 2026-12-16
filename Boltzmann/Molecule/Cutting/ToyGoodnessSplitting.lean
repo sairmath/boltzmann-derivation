@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Actual singleton/complement splitting on the full real input carrier
@@ -17,6 +19,8 @@ selected Q-support is characterized separately by the exact value of the
 same supplied Q at the inverse reader. No collision-supported contribution,
 physical trajectory, or goodness of the complement branch is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

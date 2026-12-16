@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.Data.List.OfFn
 
 /-!
 # The actual one-fixed-bottom source retains the second bottom phase volume
@@ -22,6 +24,8 @@ clock. No positivity, dimension, contact, integrability, source-equivalence
 or normalization premise is added. This is not a physical-indicator,
 weak-contact AE, unrestricted Delta or native cut-composition theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

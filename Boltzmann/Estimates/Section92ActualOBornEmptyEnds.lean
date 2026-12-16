@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.ActualFiniteLayerRefinement
-import Boltzmann.Molecule.ActualLayerRefinementPrefix
-import Boltzmann.Molecule.ODeletionExactLayerSeparation
-import Boltzmann.Molecule.ODeletionExactLayerComponents
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.ActualOperationStaged
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+module
+
+public import Boltzmann.Estimates.ActualFiniteLayerRefinement
+public import Boltzmann.Molecule.ActualLayerRefinementPrefix
+public import Boltzmann.Molecule.ODeletionExactLayerSeparation
+public import Boltzmann.Molecule.ODeletionExactLayerComponents
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.ActualOperationStaged
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
 
 /-!
 # O-born empty ends: the separating deletions of Definition 12.8 create none
@@ -73,6 +75,8 @@ arbitrary `PerLeafCore`; an arbitrary certified prefix may delete the only atom
 of a line.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -103,9 +107,9 @@ theorem sameComponent_erase_pendant_edge {dec : DecidableEq Edge}
     · rw [he] at ends
       have pair : Sym2.mk x y = Sym2.mk pendant w := ends.symm.trans hw
       rcases Sym2.eq_iff.mp pair with ⟨hx, hy⟩ | ⟨hx, hy⟩
-      · rw [hx, hy, if_pos rfl, ite_self]
+      · rw [hx, hy, ite_eq_left rfl, ite_self]
         exact Relation.EqvGen.refl _
-      · rw [hx, hy, if_pos rfl, ite_self]
+      · rw [hx, hy, ite_eq_left rfl, ite_self]
         exact Relation.EqvGen.refl _
     · have notMeet : pendant ∉ G.endpoints edge := fun meet => he (only edge meet)
       have hx : x ≠ pendant := by
@@ -118,7 +122,7 @@ theorem sameComponent_erase_pendant_edge {dec : DecidableEq Edge}
         apply notMeet
         rw [ends, ← equal]
         exact Sym2.mem_mk_right x y
-      rw [if_neg hx, if_neg hy]
+      rw [ite_eq_right hx, ite_eq_right hy]
       exact Relation.EqvGen.rel _ _
         ⟨⟨edge, Finset.mem_erase.mpr ⟨he, Finset.mem_univ _⟩⟩, ends⟩
   have lift : ∀ x y, G.SameComponent x y →
@@ -131,7 +135,7 @@ theorem sameComponent_erase_pendant_edge {dec : DecidableEq Edge}
     | symm a b _ ih => exact Relation.EqvGen.symm _ _ ih
     | trans a b c _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
   have result := lift u v same
-  rw [if_neg hu, if_neg hv] at result
+  rw [ite_eq_right hu, ite_eq_right hv] at result
   exact result
 
 end Boltzmann.Combinatorics.FiniteUndirectedMultigraph

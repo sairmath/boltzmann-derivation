@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
+module
+
+public import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
 
 /-!
 # Literal Definition-3.8 reduction on the same one-layer original data
@@ -10,6 +12,8 @@ physical owner; the layer-window equality is the already proved original
 first-layer-one identity. It avoids treating an associated carrier as an
 unproved stand-in for the paper's literal TopologicalReduction carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

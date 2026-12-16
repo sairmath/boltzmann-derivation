@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section4ActualHistoryGate
-import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
-import Boltzmann.HardSphere.AlexanderTruncatedSignedIntegral
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+public import Boltzmann.HardSphere.AlexanderTruncatedSignedIntegral
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # Agreement of the two actual particle-cap truncation rules
@@ -25,6 +27,8 @@ has exactly the physical T map, finite original fibers and the signed L1
 law. Exceptional inputs are retained in the raw fibers; no input-AE equality
 is substituted inside an inverse-image sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -169,7 +173,7 @@ theorem section4Causal_trajectory_eq_alexanderTruncated
     simp only [ModifiedDynamicsRegularRealization.trajectory,
       ModifiedDynamicsRegularRealization.extendTrajectory,
       show initial ∈ source.exceptional from exceptional,
-      show initial ∈ target.exceptional from exceptional, dif_pos]
+      show initial ∈ target.exceptional from exceptional, dite_eq_left]
 
 /-- Fixed-time pointwise readback retains every original input and output,
 so the literal preimage carriers and arbitrary weighted sums can be rewritten. -/
@@ -227,14 +231,14 @@ theorem section4ActualTruncatedAERealization_flowMap_eq
           ModifiedDynamicsRegularRealization.trajectory,
           ModifiedDynamicsRegularRealization.extendTrajectory,
           section4ActualTruncatedAERealization, alexanderModifiedDynamicsRegularRealization,
-          exceptional, not_true_eq_false, dite_false, dif_pos]
+          exceptional, not_true_eq_false, dite_false, dite_eq_left]
       · simp only [ModifiedDynamicsAERealization.flowMap,
           ModifiedDynamicsAERealization.flowMapWithFallback,
           ModifiedDynamicsRegularRealization.flowMap,
           ModifiedDynamicsRegularRealization.trajectory,
           ModifiedDynamicsRegularRealization.extendTrajectory,
           section4ActualTruncatedAERealization, alexanderModifiedDynamicsRegularRealization,
-          exceptional, not_false_eq_true, dif_neg, dif_pos]
+          exceptional, not_false_eq_true, dite_eq_right, dite_eq_left]
     _ = _ := section4Causal_flowMap_eq_alexanderTruncated hd positive Lambda Gamma query
 
 /-- Pointwise equality of the literal all-preimage sums for every density.

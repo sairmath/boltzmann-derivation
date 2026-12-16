@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517PhysicalCarriers
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517PhysicalCarriers
 
 /-!
 # Conditional complementary equation-(5.6) expansion for equation (5.17)
@@ -23,6 +25,8 @@ an exact factorization of each pair summand into a supplied retained Penrose
 block followed by its discarded block.  It does not construct those data and
 is not the full physical equation (5.17).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

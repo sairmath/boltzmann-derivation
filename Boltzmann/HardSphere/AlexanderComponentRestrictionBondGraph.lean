@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Literal bond graphs under complete-component restriction
@@ -17,6 +19,8 @@ connectivity assumption on an arbitrary atom subset is substituted for
 whole-component restriction. Canonical restriction existence is already
 proved in the imported source API.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

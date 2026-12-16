@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # Exact atom, port and incident-edge carriers of a further cut
@@ -8,6 +10,8 @@ of an existing induced submolecule. Restricting that realization then gives
 exact equivalences of the cut atoms, all ports based there and all edges
 meeting them. No line, link, layer or phase alignment is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

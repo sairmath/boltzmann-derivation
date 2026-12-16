@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ActualFNativePaperStep
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.IntervalClassicalSolution
+module
+
+public import Boltzmann.Estimates.Section14ActualFNativePaperStep
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.IntervalClassicalSolution
 
 /-!
 # I3: the pinned native recursion and its actual AE readback
@@ -17,6 +19,8 @@ whose estimates only concern strictly earlier layers. The final consumer
 uses `NativeProposition61Through parameters.L`. AE readback is for genuine
 integrals; it never asserts pointwise evaluation equality on contacts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ProperNonDescendantSum
-import Boltzmann.Molecule.Section14DescendantTreeClass
+module
+
+public import Boltzmann.Molecule.Section14ProperNonDescendantSum
+public import Boltzmann.Molecule.Section14DescendantTreeClass
 
 /-!
 # The positive-order leading subset of the original T family
@@ -9,6 +11,8 @@ the original atom order and the paper's fixed-root convention. Both tree
 parts enter this family by their unchanged original representatives.
 This supplies the actual carrier for the class reindexing in (14.4)-(14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

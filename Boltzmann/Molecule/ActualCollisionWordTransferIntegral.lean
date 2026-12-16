@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionWordInverseVolume
-import Boltzmann.Molecule.ActualCollisionWordFiberTransfer
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordInverseVolume
+public import Boltzmann.Molecule.ActualCollisionWordFiberTransfer
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Integral laws for the genuine source-restricted collision-word fiber sum
@@ -21,6 +23,8 @@ This is a fixed genuine collision-word branch, not a disjoint chronological
 partition or coverage theorem for a selected flow. It does not establish
 a global raw PAPER or associated transport L1 law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawRelations
+module
+
+public import Boltzmann.Molecule.LayerCutRawRelations
 
 /-!
 # Exact atom-on-line incidence in the named temporal layer
@@ -11,6 +13,8 @@ uses its retained original edge, never the synthetic empty branch.
 No target line-path certificate, target atom-coverage assertion, target
 well-formedness, or choice of the arbitrary initial-link count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

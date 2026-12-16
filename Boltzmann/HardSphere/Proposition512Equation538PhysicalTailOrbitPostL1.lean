@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitFactorialCollapse
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitFactorialCollapse
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
 
 /-!
 # Permutation-average form of the physical tail collapse
@@ -20,6 +22,8 @@ They do not construct the physical covariance needed for that identification,
 identify the orbit values with equation-(5.32) terms, perform an integral--
 series interchange, or construct the global equation-(5.39) boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

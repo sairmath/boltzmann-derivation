@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop132LastEndpointCharge
-import Boltzmann.Molecule.Cutting.Prop132PendingAccounting
-import Boltzmann.Molecule.Cutting.Prop132UpperLoopCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132LastEndpointCharge
+public import Boltzmann.Molecule.Cutting.Prop132PendingAccounting
+public import Boltzmann.Molecule.Cutting.Prop132UpperLoopCharge
 
 /-!
 # Actual last-endpoint charge throughout the same original upper loop
@@ -11,6 +13,8 @@ label degrees retain the threshold bound. Literal cleanup contributes
 zero edge completions. Canonical replay composes these facts through the
 same original rounds and loop.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

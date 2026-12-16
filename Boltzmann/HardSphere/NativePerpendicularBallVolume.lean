@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.MeasurableNormalReflection
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+module
+
+public import Boltzmann.HardSphere.MeasurableNormalReflection
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 /-!
 # Native perpendicular ball volumes
@@ -19,6 +21,8 @@ An actual unit normal suffices for every natural dimension. The closed-ball
 scaling formula includes the zero-dimensional perpendicular space and radius
 zero; it does not introduce a spurious nontriviality hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

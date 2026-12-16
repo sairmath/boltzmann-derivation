@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomRemovalBoundary
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomRemovalBoundary
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Proposition 7.5: exact integration edges after smallest-O deletion
@@ -18,6 +20,8 @@ An explicit full-molecule bridge below identifies it with E_* after the
 bottom-end parameters have been removed. No kernel factorization, strict-time
 replacement, physical indicator identity or Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathCoreIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCoreIncidence
 
 /-!
 # Original line paths of the alternating matching core
@@ -8,6 +10,8 @@ the even-index atom followed by its odd-index neighbor. All traversals
 retain their original edge lists and complete owner fibers. This file
 constructs no second, two-layer raw incidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ private theorem at_of_fiber (m : ℕ) (e : (raw m).Edge) (a : (raw m).Atom)
 theorem lower_bottom_at (m : ℕ) (i : Fin (2 * m)) :
     (raw m).EdgeAtAtomOnSide (lowerAtom m i) .bottom (interiorEdge m i 0) := by
   apply at_of_fiber m _ _ _ _ (interior_lower_end_fiber m i) (port_atom m _ _)
-  rw [port_side, if_neg]
+  rw [port_side, ite_eq_right]
   change ¬ 3 - i.val % 2 < 2
   have := Nat.mod_lt i.val (by omega : 0 < 2)
   omega
@@ -77,7 +81,7 @@ theorem lower_bottom_at (m : ℕ) (i : Fin (2 * m)) :
 theorem upper_top_at (m : ℕ) (i : Fin (2 * m)) :
     (raw m).EdgeAtAtomOnSide (upperAtom m i) .top (interiorEdge m i 2) := by
   apply at_of_fiber m _ _ _ _ (interior_upper_end_fiber m i) (port_atom m _ _)
-  rw [port_side, if_pos]
+  rw [port_side, ite_eq_left]
   exact Nat.mod_lt _ (by omega)
 
 theorem boundary_at (m : ℕ) (s : Fin 4) :

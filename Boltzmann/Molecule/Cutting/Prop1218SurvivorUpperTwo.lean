@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorUDGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorUDGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
 
 /-!
 # The original upper M2 source set survives the same cleanup exactly
@@ -10,6 +12,8 @@ survive. Conversely, any survivor witness was already an original witness.
 This preserves the actual source set of atom identities, not a substitute
 count or direct-bond selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

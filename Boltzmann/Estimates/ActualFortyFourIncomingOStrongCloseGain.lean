@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFortyFourOutgoingMixedStrongCloseGain
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.ActualFortyFourOutgoingMixedStrongCloseGain
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # The actual incoming-O whole-{44} strong-close gain
@@ -28,6 +30,8 @@ Its exact real-power coefficient and single inverse normalization remain
 unchanged. This is the incoming-O regular-joint orientation, not physical
 Delta, arbitrary singular traces or all of Proposition9.3/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
 
 /-!
 # Joint measurability seam for paper-root physical actual errors
@@ -22,6 +24,8 @@ the supported majorant to the pointwise absolute value of the signed density,
 exactly as required by Definition 1.6(7).
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -40,7 +44,7 @@ private theorem measurable_assembleMoleculeConfiguration_fixedRoot
     Measurable (fun nonroot : MoleculeNonrootConfiguration d moleculeData ↦
       assembleMoleculeConfiguration labels (root, nonroot)) := by
   classical
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro label
   let line := labels.symm label
   by_cases hroot : moleculeData.layers.IsRootLine line

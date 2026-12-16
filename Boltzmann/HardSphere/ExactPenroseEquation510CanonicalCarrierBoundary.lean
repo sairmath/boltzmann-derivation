@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510BottomEndTransport
-import Boltzmann.HardSphere.ExactPenroseEquation510ClauseDischarge
-import Boltzmann.HardSphere.ExactPenroseEquation510UniformCarrierFamily
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510BottomEndTransport
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClauseDischarge
+public import Boltzmann.HardSphere.ExactPenroseEquation510UniformCarrierFamily
 
 /-!
 # The conditional canonical equation-(5.10) carrier boundary
@@ -24,6 +26,8 @@ boundary — the per-molecule input of the uniform certified factor family —
 whose only named inputs are the two label hypotheses, the bottom-end
 transport, and the bundled reconstruction clauses.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

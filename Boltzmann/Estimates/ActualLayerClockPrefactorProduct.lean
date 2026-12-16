@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualLayerProjectedClockProduct
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Estimates.ActualLayerProjectedClockProduct
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # Multiplying the same actual layer clock prefactors
@@ -25,6 +27,8 @@ full Proposition9.8 statement here. No source measure or physical operator
 factorization is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -153,7 +157,7 @@ theorem product_prefactors_mul_projected_volume_le
   have bNonnegative (layer : AtomLayer data.layers.bounds) : 0 ≤ B layer :=
     zero_le_one.trans (bOne layer)
   refine ⟨?_, ?_⟩
-  · exact Finset.one_le_prod (fun layer _ => bOne layer)
+  · exact Finset.one_le_prod₀ (fun layer _ => bOne layer)
   · intro L K oneLeL kNonnegative countBound inverseWidth omitted
     let mass := fun layer : AtomLayer data.layers.bounds =>
       volume (ActualProjectedClockDomain.projectedDomain
@@ -216,7 +220,7 @@ theorem product_prefactors_mul_projected_volume_le
         rw [ENNReal.ofReal_prod_of_nonneg (fun layer _ => bNonnegative layer),
           Finset.prod_mul_distrib]
       _ ≤ ∏ layer : AtomLayer data.layers.bounds, ENNReal.ofReal (bound layer) :=
-        Finset.prod_le_prod' (fun layer _ => perLayer layer)
+        Finset.prod_le_prod (fun layer _ => perLayer layer)
       _ = ENNReal.ofReal (∏ layer : AtomLayer data.layers.bounds, bound layer) :=
         (ENNReal.ofReal_prod_of_nonneg (fun layer _ => boundNonnegative layer)).symm
       _ = _ := congrArg ENNReal.ofReal scalar

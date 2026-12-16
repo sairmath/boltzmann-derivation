@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualFreeFullRegionBudget
-import Boltzmann.Estimates.Prop1215OptionTwoTraceDecisionBalance
+module
+
+public import Boltzmann.Estimates.Prop1215ActualFreeFullRegionBudget
+public import Boltzmann.Estimates.Prop1215OptionTwoTraceDecisionBalance
 
 /-!
 # Original upper full-component budget along the actual Option 2 trace
@@ -9,6 +11,8 @@ component family through a convex free output. A free component cut uses
 the actual fixed-output full-layer injection and restriction monotonicity.
 The resulting inequality holds on the same changing-carrier trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

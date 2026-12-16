@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TerminalAnchoredCoordinates
-import Boltzmann.HardSphere.Section5InitialForestRelabeling
+module
+
+public import Boltzmann.HardSphere.Section5TerminalAnchoredCoordinates
+public import Boltzmann.HardSphere.Section5InitialForestRelabeling
 
 /-!
 # Complete original source weight under actual terminal anchoring
@@ -10,6 +12,8 @@ all previous integrals are transported along the proved boundary maps.
 At the terminal original H the complete nested terms agree pointwise.
 This does not identify original source classes or evaluate their fibers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,7 @@ theorem iteratedSourceWeight_terminalAnchored
         forest boundary false n (by omega)
       let factor := fA (((piece.1 - 1 : ℕ) : ℝ≥0) * tau.1)
       funext phases
-      simp only [Section5GeometricMixedSourceWeight.iteratedSourceWeight, Bool.false_eq_true, if_false,
+      simp only [Section5GeometricMixedSourceWeight.iteratedSourceWeight, Bool.false_eq_true, ite_false,
         Function.comp_apply]
       rw [ih (by omega)]
       change Section5GeometricMixedSourceWeight.sourceStep ((anchoredSequence sequence).pieces piece).1

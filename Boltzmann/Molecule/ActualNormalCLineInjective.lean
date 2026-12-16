@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCLineSplit
-import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
+module
+
+public import Boltzmann.Molecule.ActualNormalCLineSplit
+public import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
 
 /-!
 # The actual retained-line embedding for a normal-C complement
@@ -13,6 +15,8 @@ Together with the proved exact image this gives the literal line-sum map.
 Original empty lines are retained throughout. No source or kernel identity
 is asserted and no injectivity, cardinality, or endpoint oracle is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

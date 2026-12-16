@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySortedLineTraversalPieces
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedLineTraversalPieces
 
 /-!
 # Actual traversal ports touch their original collision pieces on the correct side
@@ -13,6 +15,8 @@ The final sorted constructor derives participation from the original local
 admissibility and original per-particle jump classification. Its hypotheses
 do not assume the resulting oriented incidence statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

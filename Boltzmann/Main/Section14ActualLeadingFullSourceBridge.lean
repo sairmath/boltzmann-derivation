@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section14ActualFNativePaperStep
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.Section14ActualLeadingFamily
-import Boltzmann.Molecule.Section14RegularizedPairCount
-import Boltzmann.Molecule.Section14RootBoundaryBackward
-import Boltzmann.Molecule.Section14RootBoundaryInput
-import Boltzmann.Molecule.Section14PhysicalPrefactor
+module
+
+public import Boltzmann.Estimates.Section14ActualFNativePaperStep
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.Section14ActualLeadingFamily
+public import Boltzmann.Molecule.Section14RegularizedPairCount
+public import Boltzmann.Molecule.Section14RootBoundaryBackward
+public import Boltzmann.Molecule.Section14RootBoundaryInput
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
 
 /-!
 # The numerical leading branch of the original full F source
@@ -20,6 +22,8 @@ locus. Its complete regular joint measure, whole input, original physical
 root reader, overlap sign and epsilon factor retain the original source.
 No equality of the native mask with the regular kernel is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -172,8 +176,8 @@ private theorem boundary_free_form (M : LabeledMolecule)
       | other => other) = M.data.incidence.edgeForm edge
   simp only [Finset.mem_singleton]
   by_cases same : edge = rootTop
-  · rw [if_pos same, same, rootFree]
-  · rw [if_neg same]
+  · rw [ite_eq_left same, same, rootFree]
+  · rw [ite_eq_right same]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl

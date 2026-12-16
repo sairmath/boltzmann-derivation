@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionReducedSource
-import Boltzmann.Molecule.Definition73ClockBlockPrefixReconstruction
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+module
+
+public import Boltzmann.Molecule.ActualODeletionReducedSource
+public import Boltzmann.Molecule.Definition73ClockBlockPrefixReconstruction
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
 
 /-!
 # The original O-deletion source with its actual deleted clock restored
@@ -19,6 +21,8 @@ bottom reindexing to give the actual target regular joint source. No kernel
 mass is normalized or replaced by ordinary clock volume. General fixed-end
 cut composition, physical indicator acceptance and (9.77) remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

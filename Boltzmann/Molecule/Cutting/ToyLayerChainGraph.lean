@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainCore
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCore
 
 /-!
 # Literal layer forests and cross-bond counts in the chain family
@@ -8,6 +10,8 @@ original indices gives an injective child assignment and hence a forest in
 the literal multigraph, retaining edge identities. Cross bonds are exactly
 the central spine bond together with the explicitly indexed side bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -22,7 +26,7 @@ theorem mem_bottom (n : ℕ) (a : (raw n).Atom) :
   change (if _ then bounds.bottom else bounds.top) = bounds.bottom ↔ _
   by_cases h : a.val.val < n ∨ a.val.val = 2 * n
   · simp [h]
-  · rw [if_neg h]
+  · rw [ite_eq_right h]
     constructor
     · intro heq
       have hv := congrArg (fun l : AtomLayer bounds => l.val) heq
@@ -57,7 +61,7 @@ theorem same_layer_bond_spine (n : ℕ) (layer : AtomLayer bounds)
     rw [hp, hc] at heq
     have hpnot : ¬ (n + i < n ∨ n + i = 2 * n) := by omega
     have hcpos : i < n ∨ i = 2 * n := Or.inl hi
-    simp only [if_neg hpnot, if_pos hcpos] at heq
+    simp only [ite_eq_right hpnot, ite_eq_left hcpos] at heq
     have hval := congrArg (fun l : AtomLayer bounds => l.val) heq
     norm_num [bounds, LayerBounds.bottom, LayerBounds.top] at hval
 

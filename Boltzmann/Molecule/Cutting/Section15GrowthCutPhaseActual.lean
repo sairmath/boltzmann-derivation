@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhase
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhase
 
 /-!
 # Actual complete outputs of the ordered Section 15 growth phase
@@ -9,6 +11,8 @@ of the existing macro executor. Consequently the no-{4} theorem counts
 real emitted molecules, not source pieces or a same-cardinality surrogate.
 The distinguished atom's forced {33A} pair is not yet proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,8 @@ theorem section15GrowthCutPhase_output_shapes
       (M.section15GrowthCutPhase m S added).1 := by
   induction added generalizing S data with
   | nil =>
-      simp only [section15GrowthCutPhase, List.map_nil, toyCutMainActions]
+      simp only [section15GrowthCutPhase]
+      rw [List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | cons n rest ih =>
       let op := M.section15GrowthCutAction m n S
@@ -73,7 +78,7 @@ theorem section15GrowthCutPhase_output_shapes
         (M.toyCutMainActions allC S data wf stateMap
           (op :: (M.section15GrowthCutPhase m (S \ op.atoms) rest).1.map Prod.snd)).outputs
         ((S, op) :: (M.section15GrowthCutPhase m (S \ op.atoms) rest).1)
-      rw [toyCutMainActions, dif_neg nonempty]
+      rw [toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append head later
 
 /-- The named actual replay, with its exact final-state transport, has the

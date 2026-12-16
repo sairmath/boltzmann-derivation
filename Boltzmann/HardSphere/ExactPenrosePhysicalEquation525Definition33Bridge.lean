@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
 
 /-!
 # Definition-3.3 quotient of equation-(5.25) created targets
@@ -18,6 +20,8 @@ It also records that an all-label-preserving physical isomorphism is a
 particular order-preserving non-root relabeling from Footnote 8.  This too is
 only a one-way implication.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

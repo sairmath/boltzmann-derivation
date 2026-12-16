@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutStepInvariant
-import Boltzmann.Estimates.Section14FirstCutCollisionKernel
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Estimates.Section14FirstCutStepInvariant
+public import Boltzmann.Estimates.Section14FirstCutCollisionKernel
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # The actual first-cut full-history backward-prefix source exchange
@@ -12,6 +14,8 @@ induction from the actual C/O exchanges and the preserved pending O pins.
 It is not an input hypothesis or a volume-AE identity on a copied slice.
 Consumer: the SAME original-root physical14.28 integral comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

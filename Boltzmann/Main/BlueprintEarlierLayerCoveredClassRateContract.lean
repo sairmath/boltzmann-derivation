@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BlueprintEarlierLayerClassRateContract
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+module
+
+public import Boltzmann.Estimates.BlueprintEarlierLayerClassRateContract
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
 
 /-!
 # I1's uniform producer contract on the actual covered factor family
@@ -18,6 +20,8 @@ covered Before is introduced; the native recursion geometry is simply
 not needed by the covered family. No constructor of this contract is
 proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedOriginalAgreementAE
+module
+
+public import Boltzmann.HardSphere.ExtendedOriginalAgreementAE
 
 /-!
 # Actual E pushforward of the original non-overlap volume
@@ -25,6 +27,8 @@ the raw E map. Input-AE equality suffices for this pushforward law, but does
 not supply forward-null images of arbitrary fallbacks or equality of their
 literal raw-fiber sums. No such fiber or operator assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

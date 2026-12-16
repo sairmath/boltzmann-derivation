@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Literal endpoint uniqueness in a finite multigraph forest
@@ -9,6 +11,8 @@ swapped alternative contradicts the strict rank inequalities. Thus actual
 edge identities are unique, without replacing the multigraph by a simple
 graph or identifying its edge carrier through a cardinality equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

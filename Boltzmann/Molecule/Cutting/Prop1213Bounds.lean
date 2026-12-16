@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.Prop129Transfer
-import Boltzmann.Molecule.Cutting.ForestUnion
-import Boltzmann.Molecule.Cutting.PLAscentRecursion
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.Prop129Transfer
+public import Boltzmann.Molecule.Cutting.ForestUnion
+public import Boltzmann.Molecule.Cutting.PLAscentRecursion
 
 /-!
 # Proposition 12.13(1)-(3): the component bounds
@@ -230,6 +232,8 @@ rather than by restricting the remark from the untrimmed set.  Proposition
 likewise named hypotheses, as allowed.  Nothing else of the printed proof is
 assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

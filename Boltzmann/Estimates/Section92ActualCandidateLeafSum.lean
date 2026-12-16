@@ -1,7 +1,9 @@
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromScaledProducers
-import Boltzmann.Estimates.Prop97C12ErrorFinaleExport
-import Boltzmann.Estimates.Section92WholeRateNumericAbsorption
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromScaledProducers
+public import Boltzmann.Estimates.Prop97C12ErrorFinaleExport
+public import Boltzmann.Estimates.Section92WholeRateNumericAbsorption
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
 
 /-!
 # The per-candidate (9.81) leaf sum and the scaled rooted per-candidate rates
@@ -65,6 +67,8 @@ bounds on the `originalCell`s of an Output's word into the leaf-sum input.
   positive-root heads below are its restriction to the instances the
   consumers use (`uniformActualImageCandidateRateProducerScaledPositive_of_scaled`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

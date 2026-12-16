@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBComposition
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSite
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNodeCut
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialFiber
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBComposition
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSite
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNodeCut
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialFiber
 
 /-!
 # The one-step laws of all `{33B}` cuts, and the unconditional composition
@@ -30,6 +32,8 @@ pp. 71–73), Proposition 8.18 (p. 74) and Proposition 9.3(2) with all its cases
 No estimate and no signed statement. The (9.23) restriction factor on the
 left side is discharged separately, from (9.23) on the leaf cell.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

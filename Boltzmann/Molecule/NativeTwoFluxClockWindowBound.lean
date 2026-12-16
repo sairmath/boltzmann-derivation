@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeScalarFluxWindow
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.HardSphere.NativeScalarFluxWindow
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Two positive scalar fluxes and two original clock windows
@@ -19,6 +21,8 @@ even need a finiteness hypothesis. Measurability of the scalar flux
 allows the constant K to be infinite. All real R are permitted.
 This is only a window integration bound, not an original source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

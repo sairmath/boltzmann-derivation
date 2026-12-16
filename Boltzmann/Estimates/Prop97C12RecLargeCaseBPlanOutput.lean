@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBLeafPlans
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBPayment
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBLeafPlans
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBPayment
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 /-!
 # From correct leaf plans to a qualified Output (cc, P12.11)
@@ -20,6 +22,8 @@ leaves of Case B are `C12ChoiceTwo.caseB_G_pay` and `C12ChoiceTwo.caseB_J_pay`.
 
 Nonclaims: no choice of plan for a particular word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

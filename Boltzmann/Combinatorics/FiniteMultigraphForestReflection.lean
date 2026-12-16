@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Forest reflection under a complete embedded graph correspondence
@@ -9,6 +11,8 @@ endpoint pairs commute. Extra target vertices are retained as isolated
 vertices. Reflection recovers actual source endpoint witnesses from the
 target ranked certificate; no source forest or certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

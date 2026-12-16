@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderIncomingContinuationAdmissible
-import Boltzmann.HardSphere.AlexanderIncomingContinuationPointwise
-import Boltzmann.HardSphere.AlexanderIncomingClosedCut
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingContinuationAdmissible
+public import Boltzmann.HardSphere.AlexanderIncomingContinuationPointwise
+public import Boltzmann.HardSphere.AlexanderIncomingClosedCut
 
 /-!
 # A constructed physical certificate for the incoming continuation
@@ -11,6 +13,8 @@ constructed from the actual path, including the pointwise derivative.
 This is not a replacement hypothesis and is not a claim that the continued
 path obeys the original governing property at or after the observation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,7 +55,7 @@ def ModifiedDynamicsCertificate.incomingFreeContinuation
       apply trajectoryPrefixEquivalent_iff.mpr
       intro s bound
       exact trajectoryPrefixEquivalent_iff.mp sameHistory s (bound.trans before.le)
-    simpa only [ModifiedCollisionEnabledAt, alexanderIncomingStoppedGoverningProperty, if_pos before]
+    simpa only [ModifiedCollisionEnabledAt, alexanderIncomingStoppedGoverningProperty, ite_eq_left before]
       using modifiedCollisionEnabledAt_iff_of_prefixEquivalent Pro admissible
         certificate.admissible smaller pair
   refine
@@ -75,7 +79,7 @@ def ModifiedDynamicsCertificate.incomingFreeContinuation
         exact (alexanderIncomingFreeContinuation_noCollision certificate.trajectory
           (order.trans_le (le_of_not_gt before)) ⟨i, j, ω, event⟩).elim
       · rintro ⟨_pre, gate⟩
-        simp only [alexanderIncomingStoppedGoverningProperty, if_neg before, Bool.false_eq_true] at gate
+        simp only [alexanderIncomingStoppedGoverningProperty, ite_eq_right before, Bool.false_eq_true] at gate
   · intro i t noEnabled
     by_cases before : t < T
     · have source := certificate.freeFlight i t (by

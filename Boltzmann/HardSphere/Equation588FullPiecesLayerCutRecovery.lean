@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutQualification
-import Boltzmann.HardSphere.Equation588ExactRegularIndexDatum
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutQualification
+public import Boltzmann.HardSphere.Equation588ExactRegularIndexDatum
 
 /-!
 # Layer-cut recovery of full pieces in equation (5.88)
@@ -24,6 +26,8 @@ pieces are full is recorded as `Equation588ExactRegularFullIndexDatum`.
 Not claimed: equation (5.88) as a summation identity, or that the candidate
 map is a bijection onto the layer-`ℓ` family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

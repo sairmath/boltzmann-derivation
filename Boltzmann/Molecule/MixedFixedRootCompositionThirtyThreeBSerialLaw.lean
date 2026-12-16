@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
 
 /-!
 # The step law of a serial `{33B}` cut in kernel form
@@ -28,6 +30,8 @@ kernel in dimension zero, where the unit sphere is empty).
 The incidence facts are produced separately; the printed Case 3 is treated
 separately; no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,7 +79,7 @@ theorem Geometry.lintegral_leafKernel (g : Geometry L lwf) (hd : 0 < d) (epsilon
     ∫⁻ state, P state ∂g.leafKernel d epsilon pair =
       g.density d epsilon (Classical.choice (collisionNormal_nonempty hd)) P pair := by
   unfold Geometry.leafKernel
-  rw [dif_pos (collisionNormal_nonempty hd)]
+  rw [dite_eq_left (collisionNormal_nonempty hd)]
   exact g.lintegral_kernel d epsilon _ hP pair
 
 /-- **Fixed-tuple readback.** -/

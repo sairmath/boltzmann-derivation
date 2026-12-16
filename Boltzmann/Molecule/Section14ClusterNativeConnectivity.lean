@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14JoiningConnectivity
+module
+
+public import Boltzmann.Molecule.Section14JoiningConnectivity
 
 /-!
 # Every actual Choice 2 free piece is ov-connected
@@ -8,6 +10,8 @@ unique joining O-atom connects to that C-part if it is nonempty; otherwise
 the non-root piece is just that O-atom. The root piece is C-only. Apply the
 existing actual fixed-then-free connectivity theorem to these exact paths.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

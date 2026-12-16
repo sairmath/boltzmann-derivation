@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # The retained equation-(5.29) boundary of an actual physical split
@@ -12,6 +14,8 @@ allowed-prime pair, this supplies the geometry of the existing retained
 equation-(5.29) boundary. Its stored reconstruction family and dynamic data,
 including event-conditional interaction contexts, remain explicit inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineFluxObservation
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineFluxObservation
 
 /-!
 # Removing the selected density in the same finite actual observation
@@ -11,6 +13,8 @@ proved joint observation. No extra flux is integrated on that source.
 There is no division, mass-one assertion, fixed-angular support transfer,
 or identification with a different source or terminal presentation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

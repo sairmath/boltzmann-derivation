@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ZeroInputBol
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.Section14ZeroInputBol
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proposition 14.4: the literal signed integral (14.18) and estimate (14.19)
@@ -9,6 +11,8 @@ bottom factor. The absolute bound proves integrability at every root and
 the signed Bol estimate with a constant independent of L and epsilon.
 The original tree sum and prescribed-solution identification remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,7 +117,7 @@ theorem section14_zero_signed_inputProduct_bol_bound
       measurableSet_lt ((measurable_pi_apply atom).comp hclocks)
         (measurable_const : Measurable (fun _ : Fin M.data.incidence.atomCount → Parameters => time))) using 1
     ext parameters
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   have hF (phase : PhasePoint d) : Measurable (F phase) := by
     have hrealized : Measurable (realized phase) :=
@@ -133,10 +137,10 @@ theorem section14_zero_signed_inputProduct_bol_bound
       0 M.data.incidence.atomCount le_rfl (fun _ => freeTransport (-(tau.1 : ℝ)) phase) parameters
     dsimp only [F, A]
     by_cases member : clocks parameters ∈ D ∧ ∀ atom, clocks parameters atom < time
-    · rw [if_pos member, if_pos member.1, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg,
+    · rw [ite_eq_left member, ite_eq_left member.1, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg,
         ENNReal.ofReal_mul ENNReal.toReal_nonneg, ENNReal.ofReal_toReal fluxFinite, Finset.abs_prod,
         ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
-    · rw [if_neg member, mul_zero, abs_zero, ENNReal.ofReal_zero]
+    · rw [ite_eq_right member, mul_zero, abs_zero, ENNReal.ofReal_zero]
       exact zero_le
   have actual := M.section14_originalTree_zero_input_bol_bound uniqueRoot connected hasAtom allDescendants rhoZero
     schedule presentations hd positiveLayers betaPositive largeLayers tau timeBudget singleLayer previous inRange
@@ -150,7 +154,8 @@ theorem section14_zero_signed_inputProduct_bol_bound
     have weighted : maxwellianWeight (section14IntermediateBeta L beta previous) phase * density phase ≤
         bolNorm (section14IntermediateBeta L beta previous) density :=
       (le_iSup (fun point : {z : PhasePoint d // ‖z.1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} =>
-        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans (ENNReal.le_tsum cell)
+        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans
+          (ENNReal.le_tsum (f := bolLocalSup (section14IntermediateBeta L beta previous) density) cell)
     have densityFinite : density phase < ⊤ := ENNReal.lt_top_of_mul_ne_top_right
       (ne_top_of_le_ne_top normFinite weighted) (ENNReal.ofReal_ne_zero_iff.mpr (Real.exp_pos _))
     refine ⟨(hF phase).aestronglyMeasurable, (hasFiniteIntegral_iff_norm (F phase)).mpr ?_⟩

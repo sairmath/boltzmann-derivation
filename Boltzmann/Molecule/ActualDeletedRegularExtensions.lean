@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeletedFreePresentation
-import Boltzmann.Molecule.ActualDeletedFreeBottom
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreePresentation
+public import Boltzmann.Molecule.ActualDeletedFreeBottom
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
 
 /-!
 # Actual free-output regular extensions across deletion
@@ -12,6 +14,8 @@ regular-extension existence for arbitrary complete-state events.
 No source law, normalization, linked isomorphism or singleton-empty premise
 is supplied. This is the concrete existence input for the raw zero/Dirac law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -181,7 +185,7 @@ theorem exists_regularExtension_deletedFreeState_iff {source target : MoleculeDa
         (generalCutOutputData source deletion.sourceWellFormed selection true).incidence,
       definition73BottomEndPhaseRestriction state.1 = bottom ∧
         ∀ atom, state ∈ (pA atom).definition73RegularContactStateSet epsilon) := by
-  simpa only [definition73RegularExtensionBottomSet, mem_setOf_eq, mem_univ,
+  simpa only [definition73RegularExtensionBottomSet, mem_ofPred_eq, mem_univ,
     and_true] using regularExtensionBottomSet_deletedFreeState_iff deletion selection outside
       pA pB epsilon bottom extra Set.univ
 

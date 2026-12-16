@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LiveClockSource
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Section14LiveClockSource
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # The actual backward histories under the Section 14 clock change
@@ -10,6 +12,8 @@ bounded backward recursion proves the source identity at every supplied
 top configuration. The only successor source law is the proved actual
 C/O live-line law. This is needed to normalize (14.2) at every fixed root.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

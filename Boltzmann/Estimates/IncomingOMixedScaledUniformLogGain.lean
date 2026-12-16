@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.IncomingOMixedUniformLogGain
+module
+
+public import Boltzmann.Estimates.IncomingOMixedUniformLogGain
 
 /-!
 # Finite bounded original incoming mixed uniform logarithmic gain
@@ -20,6 +22,8 @@ is unchanged and precedes upsilon, the fixed tuple, arbitrary real Cstar,
 Q and B. No endpoint-speed, L1, source-law, contact or ambient-AE input
 is added. No physicalDelta or complete P9.3/Section6 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

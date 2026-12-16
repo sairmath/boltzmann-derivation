@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixEdges
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixSerialPairing
-import Boltzmann.Molecule.Cutting.ToyLineTraversalIndices
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixEdges
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixSerialPairing
+public import Boltzmann.Molecule.Cutting.ToyLineTraversalIndices
 
 /-!
 # The literal original-prefix port-to-edge square
@@ -28,6 +30,8 @@ initial-link or RawIncidenceIso theorem. Original fixed/free distinctions
 and initial links have not been erased. No full-molecule premise, oracle
 acceptance, terminal-germ identification or uncapped layer claim is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

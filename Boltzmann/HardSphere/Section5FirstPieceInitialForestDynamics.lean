@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestAttachment
-import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestAttachment
+public import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
 
 /-!
 # The original O-deletion chain after attaching the initial forest
@@ -10,6 +12,8 @@ forest pairs through the original bottom-end map.  The final geometric
 predicate reads the same relative candidates and the same next-atom gate.
 This does not identify the old and new full molecule quotient classes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -365,7 +369,6 @@ theorem attached_allOGeometricGoverning (deleted : AllODeletedCMolecule M.molecu
     rw [show (attachedDeleted M forest included noLinks deleted).deletion.lineEquiv =
       deleted.deletion.lineEquiv from linkedChain_lines deleted.deletion M.molecule.labels
         M.lowestLayer_eq M.highestLayer_eq noLinks forest included]
-    rfl
   unfold allOGeometricGoverning
   rw [names]
   exact congrArg (reindexGoverningPropertyParticleCount deleted.deletion.lineCount_eq)

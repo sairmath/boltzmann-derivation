@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15InitialTree
-import Boltzmann.Molecule.Section15ClosureRankUpper
-import Boltzmann.Molecule.Section15TransversalOriented
+module
+
+public import Boltzmann.Molecule.Section15InitialTree
+public import Boltzmann.Molecule.Section15ClosureRankUpper
+public import Boltzmann.Molecule.Section15TransversalOriented
 
 /-!
 # The actual finite transversal growth chain in Proposition 15.1
@@ -15,6 +17,8 @@ This is the graph construction of the sets A_j and X_j. It is not yet the
 subsequent elementary cutting sequence, the degeneracy case splitting, or
 Proposition 15.1's good/bad inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

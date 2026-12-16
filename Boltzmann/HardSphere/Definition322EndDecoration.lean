@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317EndDecoration
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+module
+
+public import Boltzmann.Molecule.Definition317EndDecoration
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
 
 /-!
 # Actual C-molecule transport and end decorations
@@ -12,6 +14,8 @@ operators, including their exceptional fallback; it does not erase classes
 or justify dropping any source term in (5.87). It does not assert that a
 particular input has nonzero weight.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,6 @@ theorem trajectory_freeEndRetag {data : MoleculeData} (wf : data.WellFormed)
         wf.definition73FreeEndRetag isC) labels hd positive tau =
       geometricAllOTrajectory (allODeletedCMoleculeSelf data wf isC) labels hd positive tau := by
   rw [selfTrajectory, selfTrajectory, Definition317EndDecoration.geometricGoverning_freeEndRetag wf]
-  rfl
 
 /-- The actual named support of the SAME selected trajectory is identical.
 No integrability, fullness or zero-weight assumption is used. -/

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14SelectedGainFamily
-import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Boltzmann.Estimates.Section14SelectedGainFamily
+public import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # The actual reserved native gain product absorbs its logarithmic loss
@@ -15,6 +17,8 @@ Consumer: the reserved gain factor in physical (14.28), P6.1 and Theorem 1.
 The joint source and every-boundary readback laws remain attached to the
 kernels chosen before q. This is not a whole-source integral factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -207,7 +211,7 @@ theorem physical_choice_two_native_gain_log_absorption
     exact Real.rpow_le_rpow_of_exponent_ge positive small exponent
   calc
     _ ≤ ∏ _i : I, ENNReal.ofReal (epsilon ^ (initialLinkUpsilon d / 10)) :=
-      Finset.prod_le_prod' (fun i _ => (gains i).2.2.trans (ENNReal.ofReal_le_ofReal localBound))
+      Finset.prod_le_prod (fun i _ => (gains i).2.2.trans (ENNReal.ofReal_le_ofReal localBound))
     _ = ENNReal.ofReal ((epsilon ^ (initialLinkUpsilon d / 10)) ^ Fintype.card I) := by
       rw [← ENNReal.ofReal_prod_of_nonneg
         (fun _ _ => Real.rpow_nonneg positive.le _), Finset.prod_const, Finset.card_univ]

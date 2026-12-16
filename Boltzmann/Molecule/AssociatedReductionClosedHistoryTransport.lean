@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.StrictPrefixOverlapLocality
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.StrictPrefixOverlapLocality
 
 /-!
 # Transport full C/O reductions along an equal closed history
@@ -16,6 +18,8 @@ explicit, as in the existing C-only transport. Nothing identifies an
 outgoing terminal germ. This constructs the original thirteen-field
 associated reduction, without a new reduction interface or a dynamics law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

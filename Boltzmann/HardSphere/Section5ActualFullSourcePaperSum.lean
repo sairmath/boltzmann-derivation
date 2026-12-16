@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualRawCumulantPaperSum
-import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
+module
+
+public import Boltzmann.HardSphere.Section5ActualRawCumulantPaperSum
+public import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
 
 /-!
 # The complete lower PAPER source sum enters the next actual class row
@@ -11,6 +13,8 @@ existing marked-prior AE theorem, and finite actual fibers distribute the
 whole source sum through the next original PAPER operator. Nonfull next
 choices retain weight zero. No geometric integral is used as a real prior.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -31,13 +35,13 @@ private abbrev FullSource (parameters : Proposition325Parameters)
   {choice : SourceChoice (normalizedSections parameters) layer.1 H //
     ∀ piece, ((sequence (normalizedSections parameters) choice).pieces piece).1.data.IsFull}
 
-private instance fullSourceFinite (parameters : Proposition325Parameters)
+instance fullSourceFinite (parameters : Proposition325Parameters)
     (layer : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Finite (FullSource parameters layer H) := by
   letI := sourceChoice_finite (normalizedSections parameters) layer.1 H
   infer_instance
 
-private instance fullSourceFintype (parameters : Proposition325Parameters)
+instance fullSourceFintype (parameters : Proposition325Parameters)
     (layer : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Fintype (FullSource parameters layer H) := Fintype.ofFinite _
 
@@ -262,8 +266,8 @@ variable (Q : Finset ℕ) (positiveQ : ∀ label ∈ Q, 1 ≤ label)
 
 private abbrev NextChoice := Choice (normalizedSections parameters (layer.1 + 1) Q)
 
-private instance nextChoiceFinite : Finite (NextChoice parameters layer Q) := choice_finite _
-private instance nextChoiceFintype : Fintype (NextChoice parameters layer Q) := Fintype.ofFinite _
+instance nextChoiceFinite : Finite (NextChoice parameters layer Q) := choice_finite _
+instance nextChoiceFintype : Fintype (NextChoice parameters layer Q) := Fintype.ofFinite _
 
 private def nextMarked (choice : NextChoice parameters layer Q) :
     Definition514MarkedExactFAtRoot (layerCaps parameters (layer.1 + 1)) (layer.1 + 1) Q where
@@ -373,9 +377,9 @@ private theorem ae_choice_expand (choice : NextChoice parameters layer Q) :
         (nextPrevious_positive parameters layer Q positiveQ choice) hd positive tau fA
         (boundaries _ (forest (normalizedSections parameters) source.1)) root)
       (lowerBound M.previousLabels (nextPrevious_positive parameters layer Q positiveQ choice))
-    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dif_pos full] using law
+    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_left full] using law
   · exact Filter.Eventually.of_forall (fun _ => by
-      simp only [previousChoicePaperRow, expandedChoicePaperRow, dif_neg full, le_refl])
+      simp only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_right full, le_refl])
 
 include small capPositive two f0 finite initialL1 factorL1 previousL1 lowerBound in
 /-- The actual next raw cumulant enters the COMPLETE lower PAPER source
@@ -555,9 +559,9 @@ private theorem ae_choice_expand_of_bounded_prior (choice : NextChoice parameter
         (boundaries _ (forest (normalizedSections parameters) source.1)) root)
       (lowerBound M.previousLabels (nextPrevious_positive parameters layer Q positiveQ choice)
         (boundedNextPrevious_card_le parameters layer Q choice dimension hd nextBound rootCap))
-    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dif_pos full] using law
+    simpa only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_left full] using law
   · exact Filter.Eventually.of_forall (fun _ => by
-      simp only [previousChoicePaperRow, expandedChoicePaperRow, dif_neg full, le_refl])
+      simp only [previousChoicePaperRow, expandedChoicePaperRow, dite_eq_right full, le_refl])
 
 include small capPositive two f0 finite initialL1 factorL1 previousL1 dimension nextBound rootCap lowerBound in
 /-- The same actual next raw cumulant and full PAPER choice sum, requiring

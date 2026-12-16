@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Literal initial-link graph of the actual bottom temporal cut
@@ -17,6 +19,8 @@ multigraph isomorphism, not merely through adjacency or support equality.
 Loops and parallel edge identities are not collapsed. No forest is supplied
 or inferred without the corresponding original forest condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

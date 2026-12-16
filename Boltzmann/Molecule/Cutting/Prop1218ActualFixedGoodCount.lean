@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedConnections
 
 /-!
 # Exact good-UD count of the actual retained molecule
@@ -7,6 +9,8 @@ Lower degree at least three equates ambient and post-cut goodness in the
 original state. The actual intact-bond bijection therefore preserves the
 number of good UD connections exactly, including parallel bond identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudPairCrossingCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudPairCrossingCharge
 
 /-!
 # Crossing capacity of a priority-respecting lower repair triple
@@ -8,6 +10,8 @@ At a merge the two internal top ports cover every crossing through the
 middle atom. Pair priority separates these two ports. Hence the actual
 three-atom repair carrier meets at most four original crossing identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

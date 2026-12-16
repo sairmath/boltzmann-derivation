@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.PLExceptions
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.PLExceptions
 
 /-!
 # Proposition 12.15(3c): the counting core
@@ -194,6 +196,8 @@ and (12.25) are fields of `Definition1212Upper` and `Definition1212`.
   `LayerSelection`, over the thin layers of Definition 12.8, that is those
   with index at most `Gamma + 1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -771,7 +775,7 @@ theorem c1215partner_spec (sel : Definition1212Upper data hbond Rf gamma K)
           (c1215Partner sel zeta p) := by
   classical
   unfold c1215Partner
-  rw [dif_pos h]
+  rw [dite_eq_left h]
   exact h.choose_spec
 
 /-- The printed set `S3`, page 148: "same as `S2`, but with the extra

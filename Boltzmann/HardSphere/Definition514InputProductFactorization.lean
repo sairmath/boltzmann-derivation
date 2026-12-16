@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514SingleComponentExactT
+module
+
+public import Boltzmann.HardSphere.Definition514SingleComponentExactT
 
 /-!
 # Actual input-product factorization for Definition 5.14
@@ -15,6 +17,8 @@ This is the algebraic input-tensor part of (5.60).  It does not assert the
 Penrose-operator factorization (5.59), an integral factorization, (5.58),
 (5.61), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -133,7 +137,7 @@ theorem definition514_lineLabel_prod_outsidePrevious_eq
       intro root
       apply Fintype.prod_congr
       intro line
-      rw [if_neg]
+      rw [ite_eq_right]
       exact definition514SingleComponent_label_not_mem_previous
         M Hprev root line
 

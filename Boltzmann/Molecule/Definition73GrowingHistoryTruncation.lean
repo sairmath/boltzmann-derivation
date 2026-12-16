@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryCoordinates
 
 /-!
 # Literal truncation of actual growing output histories
@@ -16,6 +18,8 @@ projection retains the literal original schedule indices. These are
 measurable coordinate identities only: no equality of future and stopped
 kernel measures, normalization or input alignment is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

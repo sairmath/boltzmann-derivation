@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCountsSelect
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCountsSelect
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsComponents
 
 /-!
 # Original lower-connection identities and MAINTRDN deletion budgets
@@ -10,6 +12,8 @@ lower closure. Control reversal is proved to preserve exactly these
 edges, including multiplicity of parallel bonds. The actual selected
 union supplies the original `10^4` loss and `1000` component estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

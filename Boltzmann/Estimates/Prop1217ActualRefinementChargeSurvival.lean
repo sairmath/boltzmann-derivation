@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeFiniteOvRefinement
-import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeFiniteOvRefinement
+public import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
 
 /-!
 # Actual refinement retains every near-edge charge
@@ -11,6 +13,8 @@ construction therefore retains the charge count, alongside its actual
 finished condition, elementary inventory, Four count and old good credits.
 This does not identify the old raw bad count with the final bad family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -424,9 +428,9 @@ private theorem charge_count_of_replacement {data : MoleculeData} {d : ℕ}
     rcases lt_trichotomy j i with earlier | rfl | later
     · obtain ⟨earlierPrefix, entry⟩ := proper_cut_earlier before.molecule atX proper earlier
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, entry]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, entry]
         exact atY
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, earlierPrefix]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, earlierPrefix]
         rcases charged with good | shape
         · apply Or.inl
           rcases good with old | marked
@@ -435,14 +439,14 @@ private theorem charge_count_of_replacement {data : MoleculeData} {d : ℕ}
         · exact Or.inr shape
     · obtain ⟨Y, atY, good⟩ := newGood
       refine ⟨Y, ?_, ?_⟩
-      · simpa only [index, if_pos (le_refl j)] using atY
-      · simp only [index, if_pos (le_refl j)]
+      · simpa only [index, ite_eq_left (le_refl j)] using atY
+      · simp only [index, ite_eq_left (le_refl j)]
         exact Or.inl (Or.inl good)
     · obtain ⟨oldPrefix, newPrefix, entry⟩ := proper_cut_later before.molecule atX proper later
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, entry]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, entry]
         exact atY
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, newPrefix]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, newPrefix]
         rcases charged with good | shape
         · apply Or.inl
           rw [oldPrefix] at good

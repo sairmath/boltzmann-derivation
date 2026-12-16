@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
+module
+
+public import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
 
 /-!
 # Section 15 exports: a word that deletes nothing has no O-born empty end
@@ -23,6 +25,8 @@ word and is not one of its deletions.
 
 Nonclaims: no word is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

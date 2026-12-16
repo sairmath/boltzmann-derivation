@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedStateDegree
 
 /-!
 # Section 15: working-macro properness on the original current carrier
@@ -9,6 +11,8 @@ Definition 11.3 from the SELECT2 working macro to its original surviving
 base. This is a transport theorem; it does not assume that MAINTR already
 has a proper final or initial state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

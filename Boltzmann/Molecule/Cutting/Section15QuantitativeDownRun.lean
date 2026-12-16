@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15QuantitativeDownBad
-import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
-import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeDownBad
+public import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
+public import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 
 /-!
 # DOWN on `M<ℓ` after cutting `Mℓ` as free: `#{4} + #ee + κ ≤ s`
@@ -74,6 +76,8 @@ constructed, no standalone output molecule is built, and no
 classification is produced.  The empty ends are counted by `emptyEndCount`
 of the whole molecule and are not attached to any output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

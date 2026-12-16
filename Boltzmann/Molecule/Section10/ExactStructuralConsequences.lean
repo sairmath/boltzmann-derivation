@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ExactDefinition320SizeBound
-import Boltzmann.Molecule.LayerOccurrenceInterfaces
+module
+
+public import Boltzmann.Molecule.ExactDefinition320SizeBound
+public import Boltzmann.Molecule.LayerOccurrenceInterfaces
 
 /-!
 # Proposition 10.4: exact layer caps, occurrences and roots
@@ -11,6 +13,8 @@ cap only below its top: its distinct top saturation condition is retained.
 No physical realization, initial-link normalization, or cutting hypothesis
 is used for these consequences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

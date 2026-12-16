@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
-import Boltzmann.Estimates.Prop1217ActualHalfNoneOriginalFactorGain
+module
+
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudget
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneOriginalFactorGain
 
 /-!
 # Original full-rho factor upper bound with isolated initial gains
@@ -11,6 +13,8 @@ exception and Four costs. This is a pointwise factor upper bound; it does
 not reclassify unary support as an old good piece or assert an integral
 identity or a pure equation-(12.11) count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

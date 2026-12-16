@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
-import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+public import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Forward null images on the SAME flow's actual associated-reduction support
@@ -26,6 +28,8 @@ from bare support to an arbitrarily supplied labeling. These are supported
 forward-null statements, not coverage of the complete selected flow, an
 arbitrary `TopologicallyReducesToM` assertion, or a raw-operator AE theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedEventsB
-import Boltzmann.Estimates.Section92ActualTerminalEventTransferB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedEventsB
+public import Boltzmann.Estimates.Section92ActualTerminalEventTransferB
 
 /-!
 # The weighted terminal of the extended fold
@@ -40,6 +42,8 @@ empty end (Proposition 9.2(3), Definition 9.4(3f)) is not produced, and the
 terminal bound still asks that every good empty end be paid by an
 initial-gain mark (`linkedEmptyPaid`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

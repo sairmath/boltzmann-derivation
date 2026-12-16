@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualSingleCWeight
-import Boltzmann.HardSphere.Section14ActualSingleCSignedBranch
-import Boltzmann.HardSphere.Section14ActualSingleOOrbit
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.ActualCollisionOrientationInvariance
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCWeight
+public import Boltzmann.HardSphere.Section14ActualSingleCSignedBranch
+public import Boltzmann.HardSphere.Section14ActualSingleOOrbit
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.ActualCollisionOrientationInvariance
 
 /-!
 # The original single-C orbit row and its actual window branch
@@ -19,6 +21,8 @@ supply one output conull set before all whole density functions. The same
 root/nonroot product chart and Fubini then read the actual permutation row,
 with its original epsilon factor and tensor input unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -154,7 +158,7 @@ private def uniqueRootPhaseCoordinates {data : MoleculeData}
         rw [unique line]
       right_inv := fun _ => rfl }
   measurable_toFun := measurable_pi_apply _
-  measurable_invFun := measurable_pi_lambda _ fun _ => measurable_id
+  measurable_invFun := Measurable.of_eval fun _ => measurable_id
 
 private def isoPhaseNonrootCoordinates {source target : MoleculeData}
     (iso : MoleculeDataIso source target) (root : RootLine target.layers)
@@ -513,8 +517,8 @@ private theorem ae_nativeFlow_branch (one : M.1.data.incidence.atomCount = 1)
           Section14ActualSingleCWeight.actualSingleCNativePair
             (split M two supported permutation) (small M two supported permutation) (marking M two supported permutation)
             (roots M two supported permutation) none (nativeAtom M two supported permutation atom) initial)).2) at secondRead
-  rw [if_neg after, if_pos rfl] at firstRead
-  rw [if_neg after, if_neg canonDifferent] at secondRead
+  rw [ite_eq_right after, ite_eq_left rfl] at firstRead
+  rw [ite_eq_right after, ite_eq_right canonDifferent] at secondRead
   have originalCount := Section14ActualOneAtomGeometry.actualF_oneAtom_lineCount M one
   have readOriginal : coordinates (nativeFlow M two supported permutation hd positive tau initial) =
       fun line => Kinetic.freeTransport (tau.1 : ℝ)

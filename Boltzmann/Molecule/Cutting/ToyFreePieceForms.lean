@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceIncidence
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceIncidence
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # A realized toy free piece agrees with the existing Cut operation
@@ -8,6 +10,8 @@ The decisive equality is pointwise at every original retained port:
 the new raw edge form equals `piecePortForm univ A`. In particular a cross
 bond becomes a free end, rather than the fixed end of the complementary cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,8 +73,8 @@ theorem toy_piecePortForm_univ (M : RawIncidence)
       else .nonemptyEnd .free := by
   have hu : M.SegmentIntact Finset.univ (M.portEdge p) := Finset.subset_univ _
   by_cases hi : M.SegmentIntact A (M.portEdge p)
-  · rw [if_pos hi, M.piecePortForm_of_inside hu hi]
-  · rw [if_neg hi]
+  · rw [ite_eq_left hi, M.piecePortForm_of_inside hu hi]
+  · rw [ite_eq_right hi]
     apply M.piecePortForm_eq_free hu hi
     rintro ⟨n, hn, _, hsee⟩
     exact hi (M.toy_segmentIntact_of_seesAtom hpath hC hp hn hsee)

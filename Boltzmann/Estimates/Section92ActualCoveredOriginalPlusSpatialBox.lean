@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Estimates.ActualOriginalClockHorizon
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Estimates.ActualOriginalClockHorizon
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Original PLUS spatial sectors at the same actual C-three frame
@@ -21,6 +23,8 @@ cap's high tail and the co-spine joint transport into each native fiber are
 separate obligations. No source AE is restricted to a copied boundary,
 and no reader alignment or desired box is a qualification hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,7 +60,7 @@ theorem measurableSet_plusBottomCellSector
     (input : QualifiedSourceInput source family d epsilon)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) :
     MeasurableSet (plusBottomCellSector input alpha) := by
-  simp only [plusBottomCellSector, Set.setOf_forall]
+  simp only [plusBottomCellSector, Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro bottom
   change MeasurableSet {raw : Definition73AllEdgeRealAssociatedVariables d
@@ -164,7 +168,7 @@ private theorem original_support_domain
     have outsideInput :
         ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm raw).2 ∉
           definition73RealAssociatedTimeDomain source.molecule.data.layers input.tau := outside
-    rw [if_neg outsideInput, mul_zero]
+    rw [ite_eq_right outsideInput, mul_zero]
   · intro atom
     simpa only [MeasurableEquiv.apply_symm_apply] using inside.2 atom
 
@@ -212,7 +216,7 @@ theorem covered_sector_payload_eq_original_box_indicator
   · by_cases cap : ∀ edge : source.molecule.data.incidence.Edge, ‖(raw.1 edge).2‖ ≤ V
     · by_cases zero : coveredPlusPayload p hd two f0 finite input raw = 0
       · have payloadZero : payload raw = 0 := by
-          simp only [payload, Set.indicator_apply, Set.mem_setOf_eq, if_pos sector, if_pos cap,
+          simp only [payload, Set.indicator_apply, Set.mem_ofPred_eq, ite_eq_left sector, ite_eq_left cap,
             zero]
         simp only [Set.indicator_apply, payloadZero, ite_self]
       · have support : (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
@@ -228,7 +232,7 @@ theorem covered_sector_payload_eq_original_box_indicator
           regular sector domain V nonnegativeV cap edge
         rw [Set.indicator_of_mem inBox]
     · have payloadZero : payload raw = 0 := by
-        simp only [payload, Set.indicator_apply, Set.mem_setOf_eq, if_pos sector, if_neg cap]
+        simp only [payload, Set.indicator_apply, Set.mem_ofPred_eq, ite_eq_left sector, ite_eq_right cap]
       simp only [Set.indicator_apply, payloadZero, ite_self]
   · have payloadZero : payload raw = 0 := Set.indicator_of_notMem sector _
     simp only [Set.indicator_apply, payloadZero, ite_self]

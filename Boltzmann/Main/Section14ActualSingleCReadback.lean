@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualSingleCOrbit
-import Boltzmann.Main.Section14ActualSingleCPaperRow
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCOrbit
+public import Boltzmann.Main.Section14ActualSingleCPaperRow
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 /-!
 # The same original actual single-C tensor and paper row
@@ -17,6 +19,8 @@ product and the original epsilon factor. Their proved L1 laws identify
 the rows on physical phase volume. No prescribed retained slice, inverse
 flow, row-equality premise or extra density bound is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,9 +115,9 @@ private theorem conditional_read (left right : Prop) (first second : ℝ)
     (leftDecision : Decidable left) (rightDecision : Decidable right) :
     @ite ℝ left leftDecision first 0 = @ite ℝ right rightDecision second 0 := by
   by_cases active : left
-  · rw [if_pos active, if_pos (events.mp active)]
+  · rw [ite_eq_left active, ite_eq_left (events.mp active)]
     exact weights
-  · rw [if_neg active, if_neg (fun member => active (events.mpr member))]
+  · rw [ite_eq_right active, ite_eq_right (fun member => active (events.mpr member))]
 
 private theorem double_indicator_read {X : Type*}
     (source test : Set X) (input : X → ℝ) (point : X) :
@@ -122,9 +126,9 @@ private theorem double_indicator_read {X : Type*}
   by_cases active : point ∈ source
   · rw [Set.indicator_of_mem active]
     by_cases observed : point ∈ test
-    · rw [if_pos ⟨active, observed⟩, Set.indicator_of_mem observed]
-    · rw [if_neg (fun member => observed member.2), Set.indicator_of_notMem observed]
-  · rw [if_neg (fun member => active member.1), Set.indicator_of_notMem active]
+    · rw [ite_eq_left ⟨active, observed⟩, Set.indicator_of_mem observed]
+    · rw [ite_eq_right (fun member => observed member.2), Set.indicator_of_notMem observed]
+  · rw [ite_eq_right (fun member => active member.1), Set.indicator_of_notMem active]
 
 private def allMarked {parameters : Definition57Parameters} {ell : ℕ}
     (M : Definition57ExactF parameters ell 1) :

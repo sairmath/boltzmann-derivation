@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
-import Mathlib.Data.Finset.Max
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,7 +48,7 @@ theorem q1217_classified_family_original_dense_layer
       rcases ha with rfl | rfl
       · rfl
       · exact same.symm
-    simpa only [tag, dif_pos nonempty] using (onLayer atom belongs).trans (onLayer _ chosen).symm
+    simpa only [tag, dite_eq_left nonempty] using (onLayer atom belongs).trans (onLayer _ chosen).symm
   have layers : Fintype.card (AtomLayer source.layers.bounds) ≤ L := by
     let encode (layer : AtomLayer source.layers.bounds) : Fin L := ⟨layer.val - 1, by
       have low := AtomLayer.lower_le layer

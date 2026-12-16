@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514NormalizedIndependentRHSRealization
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedIndependentRHSRealization
 
 /-!
 # Class weights of the genuinely normalized independent components
@@ -17,6 +19,8 @@ old raw representative is assumed. The retained marking, root coordinates,
 epsilon weight and factorial remain unchanged. No old raw-average
 invariance, Penrose product law or separated class-series identity follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

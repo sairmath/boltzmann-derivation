@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBonds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBonds
 
 /-!
 # Original cross bonds and the fixed upper set X
@@ -8,6 +10,8 @@ cross-bond count follows from the two actual bottom ports at each upper
 atom. Each original bond is mapped to its actual bottom port before any
 cardinality is taken. Parallel bond identities remain distinct.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

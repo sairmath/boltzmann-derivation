@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
-import Boltzmann.Molecule.Definition93OutgoingUnfixedDoubleUpdateReadback
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
+public import Boltzmann.Molecule.Definition93OutgoingUnfixedDoubleUpdateReadback
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
 
 /-!
 # Unwindowed time-diagonal nullity for the original two-atom source
@@ -24,6 +26,8 @@ independence of the two kernels is assumed. This is the explicit-geometry
 core only; actual whole-{33A} geometry and sharp-D profile convergence are
 separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -261,7 +265,7 @@ theorem scheduledRegularJointMeasure_time_diagonal_eq_zero
     change (((presentations G).updateAllEdgePhaseTimeState
       ((presentations F).updateAllEdgePhaseTimeState (seed phases) firstOutput) secondOutput).2 G)
       = secondOutput.2 at secondTime
-    simp only [test, event, nextTest, Set.indicator, Set.mem_setOf_eq, firstTime, secondTime]
+    simp only [test, event, nextTest, Set.indicator, Set.mem_ofPred_eq, firstTime, secondTime]
     exact if_congr eq_comm rfl rfl
   have hRaw : Measurable (fun bottom : Definition73BottomEndPhaseConfiguration d data.incidence =>
       ∫⁻ state, test state

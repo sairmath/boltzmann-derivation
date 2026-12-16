@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorSource
-import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorSource
+public import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
 
 /-!
 # The complete corrected prefix at a fixed original error terminal
@@ -13,6 +15,8 @@ zero-layer support before corrected source faithfulness is applied.
 The original error terminal is fixed throughout; no outer class or orbit
 coordinate is identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -264,7 +268,7 @@ private theorem prefix_eq_of_recovered : first = second := by
     rw [← gains, Finset.map_eq_image, Finset.image_image]
     apply Finset.image_congr
     intro edge _
-    simp only [Function.comp_apply, Equiv.toEmbedding_apply, RawIncidenceIso.coe_bottomEndEquiv,
+    simp only [piece, Function.comp_apply, Equiv.toEmbedding_apply, RawIncidenceIso.coe_bottomEndEquiv,
       RawIncidenceIso.lineOfEdge_map]
     exact (labels (equation588FirstPositiveLayer (prefixLayer two)) _).symm
   have pieces : ((source two retained firstIncluded first).pieces piece).1 =

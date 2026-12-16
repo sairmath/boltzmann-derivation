@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogGain
+module
+
+public import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogGain
 
 /-!
 # Finite bounded original serial two-top uniform logarithmic gain
@@ -23,6 +25,8 @@ contact, source-law, orientation-transfer or ambient-AE premise is added.
 This is a pointwise-bounded actual regular-source theorem, not an ambient
 essential-input trace, unrestricted Delta or full Proposition 9.3 result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

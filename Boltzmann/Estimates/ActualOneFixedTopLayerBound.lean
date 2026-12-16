@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The event-free layer bound for the actual fixed-TOP source
@@ -28,6 +30,8 @@ An epsilon-dependent tau needs its own uniform bound. This is not an
 epsilon^upsilon gain, a weighted estimate, an own-ambient-norm theorem,
 a source law assumption, a physical profile claim or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

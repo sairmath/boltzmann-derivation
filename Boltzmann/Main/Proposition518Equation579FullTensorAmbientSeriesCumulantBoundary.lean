@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum
-import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum
+public import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
 
 /-!
 # Full-tensor ambient-series equation-(5.79) cumulant boundary
@@ -59,6 +61,8 @@ cumulant representation, all of signed (5.79), estimate (5.71), Proposition
 5.18, the zero-time bound, or Theorem 1.  The existing `ENNReal.ofReal`
 clipping caveat for a negative real aggregate is unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

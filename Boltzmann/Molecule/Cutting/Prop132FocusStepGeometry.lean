@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
 
 /-!
 # Replaying the actual geometry at every original focus step
@@ -8,6 +10,8 @@ actually recorded in a trace. After the anchor, the existing cut
 preservation theorem propagates local geometry to every recorded whole
 state, retaining literal upper and lower carrier restrictions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -33,7 +37,7 @@ theorem p132_upper_choice_strict_focus_four
   rcases p132_canonical_upper_degrees path acyclic regular top bottom canonical m upper with three | four
   · have selected : m ∈ M.proposition132UpperCandidates U := Finset.mem_filter.mpr ⟨upper, three⟩
     have nonempty : (M.proposition132UpperCandidates U).Nonempty := ⟨m, selected⟩
-    rw [if_pos nonempty] at choice
+    rw [ite_eq_left nonempty] at choice
     have chain := (Finset.mem_filter.mp live).2
     have strict := (Relation.reflTransGen_iff_eq_or_transGen.mp chain).resolve_left
       (fun equal => notAnchor (Finset.mem_singleton.mpr equal))

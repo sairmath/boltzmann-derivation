@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # The actual normal-O two-original-clock gain at the current free state
@@ -21,6 +23,8 @@ not cutting-order classification, a finite residual trace or an all-word
 norm product. Every real upsilon is allowed; shrinking gain additionally
 uses the paper's positive exponent and small-epsilon regime.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -175,10 +179,10 @@ theorem normalStepKernel_original_external_clock_unit_bound
       (Definition73AllEdgeRealAssociatedVariables d (B)) := fun selected => match selected with
     | .bottom => (retainedFixedBottomKernel schedule pB epsilon).comap
         (fun fixed (edge : FixedBottomEdge (B)) => fixed ⟨edge.1.val, edge.property⟩)
-        (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+        (Measurable.of_eval fun _ => measurable_pi_apply _)
     | .top => (retainedFixedTopKernel schedule (bwf).linePathWellFormed pB epsilon).comap
         (fun fixed (edge : FixedTopEdge (B)) => fixed ⟨edge.1.val, edge.property⟩)
-        (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+        (Measurable.of_eval fun _ => measurable_pi_apply _)
   let native := nativeAt side
   letI : IsSFiniteKernel native := by
     cases hside : side with
@@ -202,7 +206,7 @@ theorem normalStepKernel_original_external_clock_unit_bound
     · apply MeasurableSet.inter
       · change MeasurableSet {original : Definition73AllEdgeRealAssociatedVariables d
           source.incidence | ∀ edge, ‖(original.1 edge).2‖ ≤ L}
-        simp only [Set.setOf_forall]
+        simp only [Set.ofPred_forall]
         exact MeasurableSet.iInter fun edge => measurableSet_le
           (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
       · exact measurableSet_le

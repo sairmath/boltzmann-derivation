@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeChildrenCanonicalLimit
-import Boltzmann.Molecule.ActualOrderedLiteralIntegral
+module
+
+public import Boltzmann.Molecule.ActualNativeChildrenCanonicalLimit
+public import Boltzmann.Molecule.ActualOrderedLiteralIntegral
 
 /-!
 # Actual native-child joint realization and the literal original event input
@@ -19,6 +21,8 @@ fullness is required here only for the original literal Q_M definition.
 This is one cut in the joint-distribution sense, not arbitrary P8.18
 iteration or an every-fixed classical child kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # A time-window bound for the actual original one-fixed-bottom source
@@ -22,6 +24,8 @@ source identity, support-volume or conditional disintegration premise.
 No logarithmic corollary, ambient essential-supremum transfer, unrestricted
 Delta, other case of (9.14), or complete Proposition 9.2 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -182,7 +186,7 @@ theorem retainedFixedBottom_bound_of_original_time_support
         simpa only [Metric.mem_closedBall, dist_zero_right] using hv₂
       have flux : -min (⟪z₁.2 - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ R₁ + R₂ :=
         (negative_flux_le_speed_sum z₁.2 v₂ omega).trans (add_le_add norm₁ norm₂)
-      rw [show box time v₂ = C by simp only [box, if_pos ht, if_pos hv₂]]
+      rw [show box time v₂ = C by simp only [box, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal (R₁ + R₂) * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514PaperComponentOrder
-import Boltzmann.HardSphere.Definition514PhysicalLocalityFrontier
+module
+
+public import Boltzmann.HardSphere.Definition514PaperComponentOrder
+public import Boltzmann.HardSphere.Definition514PhysicalLocalityFrontier
 
 /-!
 # Actual-support separation of local operators and input multipliers
@@ -16,6 +18,8 @@ bare component operators are commuted.  In particular, the supplied local
 operators are not identified with physical flows or Penrose operators, and
 this file does not prove (5.58), (5.59), (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

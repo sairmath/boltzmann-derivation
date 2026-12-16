@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowShift
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowShift
 
 /-!
 # Smoothness and volume of the one whole-domain finite-time shift
@@ -13,6 +15,8 @@ Actual physical forward/inverse recognition supplies exact volume
 preservation between its true source and true target. This is not just
 AE equality of untracked maps or a family of unrelated local results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72TruncationEdgeRecovery
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationEdgeRecovery
 
 /-!
 # Complete original edge forms, including fixed and free end status
@@ -7,6 +9,8 @@ Actual per-edge port fibers distinguish bonds from ends. Fixed/free status
 is recovered separately from the literal inherited form in the actual
 physical cut; it is never inferred from arity alone.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ActualBranchSourceReaders
-import Boltzmann.Molecule.Section14DescendantOriginalSource
+module
+
+public import Boltzmann.Molecule.Section14ActualBranchSourceReaders
+public import Boltzmann.Molecule.Section14DescendantOriginalSource
 
 /-! # Proposition 14.4: actual branch source equals the original branch contribution -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ theorem section14OriginalBranchSource_eq_original
       have source := congrArg (fun value => value.2.2) readers
       dsimp only at flux product source
       rw [source, flux, product]
-      simp only [reduceCtorEq, false_implies, implies_true, if_true, ENNReal.toReal_one, one_mul]
+      simp only [reduceCtorEq, false_implies, implies_true, ite_true, ENNReal.toReal_one, one_mul]
   | some child =>
       let edge := M.data.incidence.portEdge (if slot = 0 then (rootPorts).bottomFirst else (rootPorts).bottomSecond)
       let via := (M.section14OriginalChildAtSlot_some_iff (R) (rootPorts) slot child).mp occupied
@@ -87,12 +91,12 @@ theorem section14OriginalBranchSource_eq_original
             clocks ∈ ActualRootClockDomain.rootClockDomain M.data.incidence other 0 time := by
           intro other equal
           exact Option.some.inj equal ▸ member
-        rw [if_pos member, if_pos all]
+        rw [ite_eq_left member, ite_eq_left all]
         exact product.symm
       · have missing : ¬ (∀ other : M.data.incidence.Atom, some child = some other →
             clocks ∈ ActualRootClockDomain.rootClockDomain M.data.incidence other 0 time) :=
           fun all => member (all child rfl)
-        rw [if_neg member, if_neg missing]
+        rw [ite_eq_right member, ite_eq_right missing]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

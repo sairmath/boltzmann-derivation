@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathLocalEnds
-import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
-import Boltzmann.HardSphere.Equation588CandidateParentAcyclic
-import Boltzmann.HardSphere.Equation588CandidateSourceAtomDisjointness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLocalEnds
+public import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
+public import Boltzmann.HardSphere.Equation588CandidateParentAcyclic
+public import Boltzmann.HardSphere.Equation588CandidateSourceAtomDisjointness
 
 /-!
 # Original crossing-bond uniqueness of the native path candidate
@@ -14,6 +16,8 @@ The existing maximal-gap uniqueness theorem then identifies the original
 compression slots themselves. No rank or cardinality is used to identify
 individual bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

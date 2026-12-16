@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.CompletedCandidateMixedTimeDomain
-import Boltzmann.Molecule.Definition317CandidateSourceParticles
-import Boltzmann.Molecule.LayerCutAssociatedHistory
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+module
+
+public import Boltzmann.Molecule.CompletedCandidateMixedTimeDomain
+public import Boltzmann.Molecule.Definition317CandidateSourceParticles
+public import Boltzmann.Molecule.LayerCutAssociatedHistory
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
 
 /-!
 # Actual regular source-particle coordinates of an arbitrary candidate
@@ -19,6 +21,8 @@ target atom reads its own decoded original candidate event time.
 No target state, regularity, time domain or history equality is supplied.
 The physical-history and full local relative-witness consumers follow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

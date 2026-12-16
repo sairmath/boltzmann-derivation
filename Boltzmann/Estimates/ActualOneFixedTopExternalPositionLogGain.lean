@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionGain
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionGain
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original second-TOP position support and its logarithmic gain
@@ -36,6 +38,8 @@ other position slots/orientations, ambient essential-supremum transport,
 unrestricted Delta and complete Proposition 9.2 remain separate. A tau
 depending on epsilon needs a uniform bound before choosing one threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Incidence completeness of an actual C-reduction
@@ -10,6 +12,8 @@ reverse follows from the actual binary collision law and uniqueness of a
 maximal same-particle piece approaching from a prescribed side. This retains
 edge identities and is independent of endpoint or layer normalization.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.AssociatedTopologicalReduction

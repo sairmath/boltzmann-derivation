@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOriginalLinkEndpoints
-import Boltzmann.Molecule.ActualTerminalEmptyBudget
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+module
+
+public import Boltzmann.Estimates.ActualOriginalLinkEndpoints
+public import Boltzmann.Molecule.ActualTerminalEmptyBudget
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
 
 /-!
 # An original empty initial-link endpoint in the same actual terminal tuple
@@ -17,6 +19,8 @@ only their private modifiers. Their existing proofs are not duplicated.
 Current scope: no earlier rank, native integral, independent
 gain per good empty, physical realization or finite remainder is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

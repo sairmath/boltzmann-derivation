@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingCutGate
-import Boltzmann.HardSphere.AlexanderPrescribedObservationReduction
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingCutGate
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationReduction
 
 /-!
 # A same-band physical reduction of the actual incoming event prefix
@@ -16,6 +18,8 @@ the whole original closed history at the later endpoint, nor an inhabitant
 of its semantic-oracle interface. First-band/zero-layer and layer-boundary
 cases are not silently reindexed or erased.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

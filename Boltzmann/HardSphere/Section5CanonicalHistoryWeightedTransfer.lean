@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualHistoryProductTransfer
-import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5ActualHistoryProductTransfer
+public import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
 
 /-!
 # Original weighted canonical transfer with frozen histories
@@ -10,6 +12,8 @@ transfer supplies joint output L1. The original paper weight supplies its
 own measurability, bound, support and cluster caps; only joint input L1
 remains. This does not identify an iterated source kernel with this operator.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
-import Boltzmann.Molecule.ODeletionCSkeleton
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
+public import Boltzmann.Molecule.ODeletionCSkeleton
 
 /-!
 # The original maximal-ov-segment temporal partition
@@ -24,6 +26,8 @@ order-connected, horizon-meeting, free flight or genuinely maximal.
 No C-only law, regularity, phase agreement, time injectivity, supplied
 piece equivalence, associated reduction or Proposition 7.5 is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

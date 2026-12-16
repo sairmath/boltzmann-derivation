@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
 
 /-!
 # The initial-gain ledger of the same legal Proposition 9.7 leaf
@@ -8,6 +10,8 @@ has been deleted. The inherited original marks still pay through `onEmpty`.
 Every legal cut preserves the atom partition and the literal allocated
 product, so the same final leaf supplies `Output.paidOnce`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.Section14RootAtom
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
-import Boltzmann.HardSphere.AlexanderSignedTransfer
-import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.Section14RootAtom
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
+public import Boltzmann.HardSphere.AlexanderSignedTransfer
+public import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
 
 /-!
 # The actual atom-free F source and its raw free fiber
@@ -19,6 +21,8 @@ This is the geometric part of the zero-atom native step readback. The
 complete actual weight and normalized orbit still require their own
 identification; they are not discarded by this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Proposition 7.5: the original head presentation at the actual surgery site
@@ -19,6 +21,8 @@ the output time and ordered output pair into the existing head boundary.
 No all-source presentation family, head-kernel factorization, chronological
 restriction, physical-indicator identity or global Delta is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

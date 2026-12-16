@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation580EmptyCandidate
-import Boltzmann.Main.Proposition518Equation582CorrectedCandidateThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580EmptyCandidate
+public import Boltzmann.Main.Proposition518Equation582CorrectedCandidateThreshold
 
 /-!
 # Corrected candidate threshold for all retained subsets
@@ -39,6 +41,8 @@ missing external-factor, Penrose, forest, cumulant, sign, or
 pointwise-to-correlation steps.  Consequently it proves neither Proposition
 5.18 nor the zero-time correlation bound or the full Theorem 1 conclusion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

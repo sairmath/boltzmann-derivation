@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedOriginalAgreementAE
-import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.ExtendedOriginalAgreementAE
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Supported E raw-fiber transport equals the original inverse pullback
@@ -29,6 +31,8 @@ flow operator. No full-fiber singleton claim, arbitrary-fallback null-image
 claim, all-output convergence, common output set for all queries, legacy
 total realization, or pointwise full-D_N part-(2) package is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,7 +94,7 @@ theorem ae_extendedAE_rawFiber_supported_transport_eq_original
     by_contra bad
     exact outside ⟨initial, bad, preimage⟩
   let μ := originalRegularMeasure d N epsilon original.exceptional
-  have inclusionQuasi : Measure.QuasiMeasurePreserving
+  have inclusionQuasi : MeasureTheory.QuasiMeasurePreserving
       ((↑) : OriginalRegularConfiguration d N epsilon original.exceptional →
         Configuration d N) μ volume := by
     constructor

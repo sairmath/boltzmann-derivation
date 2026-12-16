@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
-import Boltzmann.HardSphere.ActualCollisionProfilePartition
-import Boltzmann.HardSphere.FreeFlight
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
+public import Boltzmann.HardSphere.ActualCollisionProfilePartition
+public import Boltzmann.HardSphere.FreeFlight
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Actual consecutive collision gaps inside a fixed pair profile
@@ -23,6 +25,8 @@ cuts are retained. There is no proposed event list, no assumed absence of
 extra events, and no claim that a cut itself is collision-free. No pair
 orientation, separate billiard realization or BFK bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

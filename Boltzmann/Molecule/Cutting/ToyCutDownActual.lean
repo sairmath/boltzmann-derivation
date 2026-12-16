@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownShapes
-import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownShapes
+public import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
 
 /-!
 # Original DOWN counts on the actual encoded outputs
@@ -20,6 +22,8 @@ four-count statement transfers Proposition 11.12 to these actual outputs;
 this is part of the DOWN operation semantics invoked in Remark 11.25, and
 does not establish Proposition 11.24's lower bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

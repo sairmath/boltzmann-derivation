@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.FinalTimeRepresentationBridge
-import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
+module
+
+public import Boltzmann.Estimates.FinalTimeRepresentationBridge
+public import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 
 /-!
 # Positive-time context families
@@ -23,6 +25,8 @@ packaged by the family, not an arbitrary external evolution.  The allowed
 dependencies of `L` and `Cstar14` remain unresolved, so this is not the
 allowed-dependency conclusion of Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

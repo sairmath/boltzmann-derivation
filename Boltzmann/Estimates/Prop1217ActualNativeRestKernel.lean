@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualThreeNativeJointSource
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThreeNativeJointSource
 
 /-!
 # A genuine S-finite kernel for the actual native past and complete future
@@ -13,6 +15,8 @@ terminal when the real presentations agree directly. For O, the kernel's
 integral equals the existing wholeSourceRest at every such native contact.
 No new equality of source measures or normalized rest mass is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

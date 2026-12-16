@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native fixed-bottom disintegration of the actual free output
@@ -23,6 +25,8 @@ all raw coordinates, signed clocks, real epsilon and actual schedule remain.
 This is not a disintegration of the original mixed-fixed source, nor an
 unrestricted Delta or general cutting identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

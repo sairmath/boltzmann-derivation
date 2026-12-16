@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.BolLocalizationShift
-import Boltzmann.Estimates.FreeTransportGaussianShell
-import Mathlib.MeasureTheory.Function.EssSup
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Estimates.BolLocalizationShift
+public import Boltzmann.Estimates.FreeTransportGaussianShell
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Spatially essential localization with every velocity retained
@@ -24,6 +26,8 @@ spatial lower semicontinuity at every velocity. Phase-essential spatial
 Lipschitz propagation alone does not provide that every-velocity premise.
 No collision integration, norm propagation, or full (A.5) is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

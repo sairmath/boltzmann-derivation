@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseMetric
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseMetric
 
 /-!
 # Fiber invariants of the rooted and truncated Penrose map
@@ -8,6 +10,8 @@ six page-47 forbidden clauses.  It starts with the forward Case-1 direction:
 an edge present in the original set `G` cannot satisfy any Case-1 forbidden
 clause for the concrete output `F = selection Lambda G`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

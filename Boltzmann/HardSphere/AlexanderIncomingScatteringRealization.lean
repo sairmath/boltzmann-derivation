@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingScatteringTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingScatteringTopology
 
 /-!
 # Genuine originals and invariance of the same incoming raw regular set
@@ -8,6 +10,8 @@ injectivity identifies its initial representative with the ACTUAL raw input.
 Every physical time remains in the same incoming raw carrier. The already
 constructed real-time representative agrees there pointwise, not merely AE.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

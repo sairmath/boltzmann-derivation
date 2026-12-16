@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualUnionResidualTransport
-import Boltzmann.Molecule.JointEventResidualTransport
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualTransport
+public import Boltzmann.Molecule.JointEventResidualTransport
 
 /-!
 # Actual union residual transport with every original bottom retained
@@ -25,6 +27,8 @@ strata, empty schedules and fixed/empty ends remain. This is native radial
 event transport, not an off-contact printed-flux identification, source
 disintegration, physical Delta claim or profile-limit result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

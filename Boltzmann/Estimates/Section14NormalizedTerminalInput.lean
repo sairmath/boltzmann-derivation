@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ActualTTerminalGaussianFlux
+module
+
+public import Boltzmann.Estimates.Section14ActualTTerminalGaussianFlux
 
 /-!
 # The original mixed input supplies the complete normalized terminal factors
@@ -12,6 +14,8 @@ SAME B, original layer/root/V weights and omitted-clock budget remain.
 Consumer: the factor allocation for reverse14.28/P6.1. This is pointwise
 allocation, not the whole physical/native source identity or integration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

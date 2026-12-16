@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualFreeRefinementTransport
-import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementTransport
+public import Boltzmann.Estimates.Prop1217ActualFreeEarlierLivePortReflection
 
 /-!
 # Literal history of the same actual free refinement branch
@@ -10,6 +12,8 @@ including their broken segments, are thereby read on the original molecule.
 The fixed side of the first whole cut remains the final suffix.  No tree,
 tally, refiner, goodness certificate or numerical budget is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -304,7 +308,7 @@ private theorem initial_cut_prefix (N : MoleculeData) (A : Finset N.incidence.At
       (CutMolecule.optional (CutComponent.remainderOf N.incidence Finset.univ)) =
     (CutMolecule.optional (CutComponent.remainderOf N.incidence Finset.univ)).cutAt 0 A := by
   by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
-  · simp only [if_pos nonempty, List.foldl_cons, List.foldl_nil]
+  · simp only [ite_eq_left nonempty, List.foldl_cons, List.foldl_nil]
   · have empty := not_ne_iff.mp nonempty
     simp [empty, CutMolecule.optional, CutMolecule.cutAt, CutComponent.remainderOf]
 
@@ -376,11 +380,11 @@ theorem actual_free_refinement_history
     constructor
     · rw [nativeEqual]
       change (steps.map native)[i]? = some (native sa)
-      simp only [List.getElem?_map, atIndex, Option.map_some]
+      rw [List.getElem?_map, atIndex, Option.map_some]
     · rw [parentEqual]
       change (steps.map parent ++ tail)[i]? = some (parent sa)
       rw [List.getElem?_append_left (by simpa only [List.length_map] using bound)]
-      simp only [List.getElem?_map, atIndex, Option.map_some]
+      rw [List.getElem?_map, atIndex, Option.map_some]
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

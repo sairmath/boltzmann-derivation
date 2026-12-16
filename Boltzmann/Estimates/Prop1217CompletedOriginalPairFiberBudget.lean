@@ -1,4 +1,8 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeNumeric
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeNumeric
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,11 +87,11 @@ theorem q1217_completed_original_pair_fiber_budget
   have bounds (c : Component) (hc : c ∈ selected) :
       (fiber c).card ≤ score c + 2 * parameters.recollisionCap + 2 := by
     have count := (Classical.choose_spec (localTallies c hc)).2.2.2.2.2.1
-    simpa only [score, dif_pos hc] using count
+    simpa only [score, dite_eq_left hc] using count
   refine ⟨selected, fiber, score, cardinal, owners, ?_, ?_⟩
   · intro c hc
     refine ⟨Classical.choose (localTallies c hc), ?_, Classical.choose_spec (localTallies c hc)⟩
-    simp only [score, dif_pos hc]
+    simp only [score, dite_eq_left hc]
   · calc
       family.card = ∑ c ∈ selected, (fiber c).card := cardinal
       _ ≤ ∑ c ∈ selected, (score c + 2 * parameters.recollisionCap + 2) :=

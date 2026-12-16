@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualNumericSource
-import Boltzmann.Molecule.Cutting.Prop1215OriginalDenseCleanup
+module
+
+public import Boltzmann.Estimates.Prop1213ActualNumericSource
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalDenseCleanup
 
 /-!
 # The actual original-selection cleanup supplies Reduction 2
@@ -12,6 +14,8 @@ entire Reduction 2 record is constructed internally on the SAME retained
 UD partition. Original Option 1 geometry and the stated structural fiber
 source laws remain explicit; no final numerical or Reduction 2 oracle is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

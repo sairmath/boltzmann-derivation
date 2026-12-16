@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ComposedTrajectoryAdmissibility
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.HardSphere.Section5ComposedTrajectoryAdmissibility
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # Actual event-set regularity from the supplied semantic reduction context
@@ -16,6 +18,8 @@ admissibility. Time-disjointness remains explicit. No semantic oracle is
 constructed, and no common good set, AE statement, unconditional interaction
 context, equation (5.15), Proposition 3.25 or chapter closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

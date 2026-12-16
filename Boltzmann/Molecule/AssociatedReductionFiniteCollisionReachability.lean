@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Every actual C/O reduction has finite genuine collision reachability
@@ -26,6 +28,8 @@ with a collision retains the incoming phase under the source's left-continuous
 convention, so the outgoing top tuple is not asserted to equal that query.
 There is no unrestricted prescribed-flow or integral-law conclusion here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

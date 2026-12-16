@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ErrorProposition98
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.Section92ErrorProposition98
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The two-family P9.8 bound inside the same mixed retained word
@@ -16,6 +18,8 @@ The existing geometric Selection has a mixed free-spine skeleton. This
 local application does not claim arbitrary legal-operation coverage or the
 remaining joint clock and Y estimate (9.75), and its threshold is fixed-tau.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,13 +84,13 @@ private theorem selected_flux_le_full_speed
     (∏ atom ∈ selected, definition73IncomingFlux epsilon
         (state.2 atom, (presentations atom).incomingPhasePair state.1)) ≤
         ∏ atom ∈ selected, ENNReal.ofReal (speed atom) :=
-      Finset.prod_le_prod' (fun atom _ => localBound atom)
+      Finset.prod_le_prod (fun atom _ => localBound atom)
     _ = ENNReal.ofReal (∏ atom ∈ selected, speed atom) :=
       (ENNReal.ofReal_prod_of_nonneg
         (fun atom _ => zero_le_one.trans (one_le_speed atom))).symm
     _ ≤ ENNReal.ofReal (∏ atom : M.Atom, speed atom) :=
       ENNReal.ofReal_le_ofReal
-        (Finset.prod_le_prod_of_subset_of_one_le (Finset.subset_univ selected)
+        (Finset.prod_le_prod_of_subset_of_one_le₀ (Finset.subset_univ selected)
           (fun atom _ => zero_le_one.trans (one_le_speed atom))
           (fun atom _ _ => one_le_speed atom))
 

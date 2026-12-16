@@ -1,5 +1,7 @@
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Statistical.HardSphereEvolution
+module
+
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Statistical.HardSphereEvolution
 
 /-!
 # Zero-time correlation boundary
@@ -24,6 +26,8 @@ and uses
 solution's value at zero by the fixed initial datum.  It makes no claim about
 arbitrary external evolutions.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

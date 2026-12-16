@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition45
-import Boltzmann.HardSphere.TruncatedDomain
-import Boltzmann.Statistical.Correlation
-import Boltzmann.Statistical.HardSphereEvolution
+module
+
+public import Boltzmann.HardSphere.Proposition45
+public import Boltzmann.HardSphere.TruncatedDomain
+public import Boltzmann.Statistical.Correlation
+public import Boltzmann.Statistical.HardSphereEvolution
 
 /-!
 # Truncated correlation functions
@@ -29,6 +31,8 @@ operators are evaluated only through supplied Proposition-4.5 integral
 preservation witnesses.  The comparison used in (4.11) is a separate
 `Proposition47Claim` argument.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

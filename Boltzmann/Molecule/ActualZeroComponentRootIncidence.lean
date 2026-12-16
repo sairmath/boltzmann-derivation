@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualZeroComponentPrefix
-import Boltzmann.Molecule.Section10.ExactStructuralConsequences
+module
+
+public import Boltzmann.Molecule.ActualZeroComponentPrefix
+public import Boltzmann.Molecule.Section10.ExactStructuralConsequences
 
 /-!
 # An original root still meets the actual atom-bearing zero component
@@ -15,6 +17,8 @@ or global nonempty-component premise is assumed. The query is atom-bearing;
 isolated empty-line components are retained but are not assigned atoms.
 The final zero-thin index and multi-layer assembly remain later consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

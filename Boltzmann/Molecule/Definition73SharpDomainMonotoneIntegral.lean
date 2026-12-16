@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalCarrierCompactExhaustion
+module
+
+public import Boltzmann.Molecule.Definition73OriginalCarrierCompactExhaustion
 
 /-!
 # Noncompact nonnegative tests in the original sharp-domain cut estimate
@@ -23,6 +25,8 @@ arbitrary fixed-end singular composition, general O-segment surgery,
 discontinuous physical-test equivalence or unrestricted Delta. The source
 and output epsilon factors are unchanged. See docs/NONCOMPACT_SHARP_DOMAIN_C547.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,16 +63,16 @@ theorem tendsto_lintegral_definition73CompactCutoff_wholeDomain
   · exact Filter.Eventually.of_forall fun input => by
       intro a b hab
       by_cases member : input.2 ∈ definition73RealAssociatedTimeDomain layers tau
-      · simp only [Set.indicator, Set.mem_preimage, member, if_true]
+      · simp only [Set.indicator, Set.mem_preimage, member, ite_true]
         exact ENNReal.ofReal_le_ofReal (mul_le_mul_of_nonneg_right
           (monotone_definition73RealAssociatedCompactCutoff input hab) (nonnegativeQ input))
-      · simp only [Set.indicator, Set.mem_preimage, member, if_false, le_refl]
+      · simp only [Set.indicator, Set.mem_preimage, member, ite_false, le_refl]
   · exact Filter.Eventually.of_forall fun input => by
       by_cases member : input.2 ∈ definition73RealAssociatedTimeDomain layers tau
-      · simp only [Set.indicator, Set.mem_preimage, member, if_true]
+      · simp only [Set.indicator, Set.mem_preimage, member, ite_true]
         simpa only [one_mul, Function.comp_def] using ENNReal.continuous_ofReal.continuousAt.tendsto.comp
           ((tendsto_definition73RealAssociatedCompactCutoff input).mul_const (Q input))
-      · simp only [Set.indicator, Set.mem_preimage, member, if_false]
+      · simp only [Set.indicator, Set.mem_preimage, member, ite_false]
         exact tendsto_const_nhds
 
 /-- Compact radial tests have genuine original regular-source L1 on the

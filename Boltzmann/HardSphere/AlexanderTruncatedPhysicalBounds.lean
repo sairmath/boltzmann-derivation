@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Actual truncated histories: existence and the Alexander collision bound
@@ -15,6 +17,8 @@ identities as edges. Equivalence to a source layered C-molecule, and the signed
 integral theorem for this particular history-dependent flow, are not asserted
 here. No no-overlap assumption is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

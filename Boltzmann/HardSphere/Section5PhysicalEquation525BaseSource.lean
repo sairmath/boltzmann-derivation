@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5PhysicalSourceClusterProductReadback
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSourceClusterProductReadback
 
 /-!
 # Equation-(5.25) paper fibers on the original base-component product
@@ -8,6 +10,8 @@ readback and bound to the EXISTING original base C-component product. The
 forest sign, original AL(F) multiplier, original physical carrier and exact
 paper indexing are unchanged. No flow comparison premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

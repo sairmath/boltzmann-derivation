@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Section14GeneralTreeReaders
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Estimates.Section14OriginalTreeNormalization
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeReaders
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Estimates.Section14OriginalTreeNormalization
 
 /-!
 # Section 14: the pinned-line identity on the actual root boundary
@@ -29,6 +31,8 @@ boundary `B` (any schedule and presentation family):
 
 No physical trajectory, conditional law or estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,12 +79,12 @@ theorem lintegral_complementTop_eq_lmarginal (fixed : FixedTopPhase d N)
     funext line
     simp only [Function.updateFinset_def]
     by_cases member : line ∈ S
-    · rw [dif_pos member]
+    · rw [dite_eq_left member]
       have free : (path.lineEnds.topEndOf line).1 ∉ N.fixedEndEdges := (Finset.mem_filter.mp member).2
       have atLine := congrFun (congrArg Prod.snd readers) ⟨line, free⟩
       exact atLine.trans (MeasurableEquiv.piCongrLeft_apply_apply σ
         (β := fun _ : ComplementTopLine path => PhasePoint d) y ⟨line, member⟩)
-    · rw [dif_neg member]
+    · rw [dite_eq_right member]
       have fixedTop : (path.lineEnds.topEndOf line).1 ∈ N.fixedEndEdges := by
         by_contra notFixed
         exact member (Finset.mem_filter.mpr ⟨Finset.mem_univ _, notFixed⟩)

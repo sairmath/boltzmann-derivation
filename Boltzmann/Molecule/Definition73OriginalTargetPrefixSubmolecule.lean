@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixEdgeForms
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixEdgeForms
 
 /-!
 # The actual prescribed word realizes the original strict atom prefix
@@ -25,6 +27,8 @@ are outside this existing certificate. In particular, this is neither a
 RawIncidenceIso nor the old uncapped positive-candidate certificate, and
 asserts no semantic oracle acceptance or terminal-germ identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

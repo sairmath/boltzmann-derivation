@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Literal original normalization for the outgoing two-atom geometry
@@ -22,6 +24,8 @@ fixed-end and no-empty hypotheses used to obtain the bottom carrier remain
 explicit. This is not a source identity, an analytic gain, an indicator
 identification, or a classification of all Proposition 9.3 orientations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

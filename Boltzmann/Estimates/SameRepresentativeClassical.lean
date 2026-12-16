@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionCharacteristicContinuity
+module
+
+public import Boltzmann.Estimates.CollisionCharacteristicContinuity
 
 /-!
 # Same-density mild-to-classical bridge with discharged collision continuity
@@ -14,6 +16,8 @@ wrapper keeps the same q, exact initial equality and physical time interval.
 No outside-time derivative, every-point spatial differentiability or general
 weak/classical solution equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

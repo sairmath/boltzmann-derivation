@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TreeMembership
-import Boltzmann.Molecule.Section15RootPaddingCore
+module
+
+public import Boltzmann.Molecule.Section14TreeMembership
+public import Boltzmann.Molecule.Section15RootPaddingCore
 
 /-!
 # An actual original representative of the free source term
@@ -8,6 +10,8 @@ Reuse the already constructed empty-word spectator on the original label
 {1}. Its original single layer, complete connectedness and zero bond rank
 produce every exact T clause below the strict particle cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

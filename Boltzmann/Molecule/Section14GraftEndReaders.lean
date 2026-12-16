@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftLineEnds
+module
+
+public import Boltzmann.Molecule.Section14GraftLineEnds
 
 /-! # Proposition 14.4: exact chosen endpoints of every grafted particle -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

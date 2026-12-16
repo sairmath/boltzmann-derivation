@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Actual final physical coordinates from original absolute top phases
@@ -28,6 +30,8 @@ The final clock is kept literally as H + realClockOrigin; no layer
 simplification, off-window equality, prescribed-flow identification,
 input-sign bridge or Proposition 7.5 indicator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

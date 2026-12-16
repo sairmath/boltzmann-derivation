@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Estimates.Section14SupportedThirtyThreeNormalGain
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Estimates.Section14SupportedThirtyThreeNormalGain
 
 /-!
 # The SAME original Section 14 test has actual 33A normal and good bounds
@@ -11,6 +13,8 @@ no good event, log cutoff or smallness. The SAME source also keeps the
 original far/time gain. Both statements hold at every inherited boundary.
 Consumer: unselected and selected actual 33A factors in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

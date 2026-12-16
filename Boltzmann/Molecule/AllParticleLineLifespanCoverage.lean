@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerLineAggregation
+module
+
+public import Boltzmann.Molecule.LayerLineAggregation
 
 /-!
 # All-particle-line lifespan coverage
@@ -17,6 +19,8 @@ endpoint order and occurrence in some physical layer, and derives the other
 two line-occurrence assertions in Proposition 10.4(5) from the already stored
 atom lifespan law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

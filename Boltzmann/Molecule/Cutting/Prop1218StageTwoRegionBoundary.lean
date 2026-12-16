@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # A surviving degree-three atom in a partly removed original region
@@ -14,6 +16,8 @@ the matching lower bound and the endpoint has degree exactly three.
 Only one boundary edge is needed. This does not assert a boundary-to-component
 bijection, current connectivity of the surviving region, or a charge bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

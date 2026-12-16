@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132OutsideTwoCharge
-import Boltzmann.Molecule.Cutting.Prop132PreprocessingLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OutsideTwoCharge
+public import Boltzmann.Molecule.Cutting.Prop132PreprocessingLabels
 
 /-!
 # Original equation (13.3) on the actual 2CONNUP execution
@@ -9,6 +11,8 @@ upper loop are linked by their literal states. M1, P1 and P2 charges then
 refer to the same original graph and the same Run. The exception count
 is the actual crowded-cut length plus actual upper Four outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIPlusActual
-import Boltzmann.Molecule.Cutting.ToyCutModelIPlusGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainSource
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIPlusActual
+public import Boltzmann.Molecule.Cutting.ToyCutModelIPlusGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainSource
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
 
 /-!
 # A complete actual Model I plus execution with one common source reader
@@ -15,6 +17,8 @@ theorems then give the original (11.6) counts on this same actual output list.
 The positive rho, original delta ratio, and NoTwo condition are retained in the
 source inputs; no additional output certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

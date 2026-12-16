@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # The auxiliary-cluster endpoint law for one O-creation
@@ -13,6 +15,8 @@ clusters owned by the two selected source edges.  The statement allows a
 loop when those source owners coincide; no distinct-cluster premise is
 silently added.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

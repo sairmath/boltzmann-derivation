@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93OriginalComponentSerialCaseExhaustion
-import Boltzmann.Estimates.OriginalComponentCrossTopSignedOutput
-import Boltzmann.Estimates.OriginalComponentNonserialSignedOutput
-import Boltzmann.Estimates.OriginalComponentSerialSignedOutput
-import Boltzmann.Estimates.OriginalComponentCrossBottomSignedOutput
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentSerialCaseExhaustion
+public import Boltzmann.Estimates.OriginalComponentCrossTopSignedOutput
+public import Boltzmann.Estimates.OriginalComponentNonserialSignedOutput
+public import Boltzmann.Estimates.OriginalComponentSerialSignedOutput
+public import Boltzmann.Estimates.OriginalComponentCrossBottomSignedOutput
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
 
 /-!
 # Original complete-component signed output without a serial-case premise
@@ -29,6 +31,8 @@ visibility-only export. No exponent-range premise or replacement proof
 is supplied. No physical prescribed-fiber law,
 common-profile limit, unrestricted Delta or full P9.3 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

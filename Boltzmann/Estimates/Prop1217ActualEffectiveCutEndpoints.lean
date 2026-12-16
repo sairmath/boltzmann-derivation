@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
-import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
-import Boltzmann.Molecule.Section10.InitialLinkPhysicalFactor
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
+public import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
+public import Boltzmann.Molecule.Section10.InitialLinkPhysicalFactor
 
 /-!
 # Effective OWN pair identities on the actual whole general cut
@@ -12,6 +14,8 @@ original one, including empty endpoints. Endpoint degree remains at most
 two on the actual whole cut. Restriction to an internal free-output pair
 and the good-piece charging argument remain subsequent obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

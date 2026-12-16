@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.HistoryFreeContinuation
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.HistoryFreeContinuation
 
 /-!
 # The actual assembly after all its recorded events
@@ -15,6 +17,8 @@ The result does not assume target history equality, regular contacts,
 event injectivity or a topological reduction. It concerns the existing
 assembled path on its actual normalized particle labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,7 +43,7 @@ theorem definition73AssembledTrajectory_top_of_gt_all
   by_cases empty : M.edgeForm (path.lineEnds.bottomEndOf line).1 = .emptyEnd
   · rw [path.definition73LinePhasePath_of_empty line empty,
       path.lineEnds.bottomEndOf_eq_topEndOf_of_emptyEnd line empty]
-  · simp only [definition73LinePhasePath, dif_neg empty]
+  · simp only [definition73LinePhasePath, dite_eq_right empty]
     exact (path.definition73CertifiedLineTraversal line empty).2.1.definition73PhasePath_of_gt_all_atoms
       phases times (query : ℝ) (fun atom _ => after atom)
 
@@ -52,11 +56,11 @@ theorem definition73AssembledTrajectory_eq_historyFreeContinuation_of_all_before
         (path.definition73AssembledTrajectory labels phases times) terminal) := by
   funext query particle
   by_cases inHistory : query ≤ terminal
-  · simp only [historyFreeContinuation, dif_pos inHistory, restrictTrajectory]
+  · simp only [historyFreeContinuation, dite_eq_left inHistory, restrictTrajectory]
   · obtain ⟨line, rfl⟩ := labels.surjective particle
     have later : (terminal : ℝ) ≤ (query : ℝ) := by
       exact_mod_cast (le_of_not_ge inHistory : terminal ≤ query)
-    simp only [historyFreeContinuation, dif_neg inHistory, restrictTrajectory]
+    simp only [historyFreeContinuation, dite_eq_right inHistory, restrictTrajectory]
     rw [path.definition73AssembledTrajectory_top_of_gt_all labels phases times query
         (fun atom => (before atom).trans_le later) line,
       path.definition73AssembledTrajectory_top_of_gt_all labels phases times terminal before line,

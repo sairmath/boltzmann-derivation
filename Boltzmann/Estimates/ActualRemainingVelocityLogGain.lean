@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition92ActualOutgoingVelocityBound
-import Boltzmann.Molecule.Definition92ActualOCrossVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualOutgoingVelocityBound
+public import Boltzmann.Molecule.Definition92ActualOCrossVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original outgoing and O-cross velocity logarithmic gains
@@ -28,6 +30,8 @@ These are pointwise-test actual regular-source estimates. Other fixed
 orientations, position/tube gains, singular essential-supremum comparison,
 unrestricted Delta, full Proposition9.2 and Section6 closure remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

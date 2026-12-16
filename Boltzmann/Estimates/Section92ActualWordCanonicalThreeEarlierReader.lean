@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
 
 /-!
 # Original earlier witnesses at the same actual C-three free child
@@ -9,6 +11,8 @@ same erase-site free output. Their literal atom/port lifts and pointwise
 phase/clock readers supply the fixed external parameters of THIS canonical
 kept C integral, without replacing its original correlated copied tuple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

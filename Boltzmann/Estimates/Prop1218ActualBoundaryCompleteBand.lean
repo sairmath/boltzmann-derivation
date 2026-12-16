@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryNumericCleanup
-import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
-import Boltzmann.Estimates.Prop1218ActualCurrentNativeTail
-import Boltzmann.Estimates.Prop1218ActualNumericPrefixAppend
-import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryNumericCleanup
+public import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
+public import Boltzmann.Estimates.Prop1218ActualCurrentNativeTail
+public import Boltzmann.Estimates.Prop1218ActualNumericPrefixAppend
+public import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
 
 /-!
 # Complete the same actual boundary band under the supplied current-source D
@@ -14,6 +16,8 @@ apply the original remaining-alternative tail. Append to that exact prefix,
 retaining actual costs and the same-D gain. Opt1Geometry is absent; the
 original RemainingAlternative and Reduction 1 remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

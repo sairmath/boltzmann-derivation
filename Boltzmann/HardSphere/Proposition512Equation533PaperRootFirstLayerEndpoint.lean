@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PaperRootCanonicalInvarianceEndpoint
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PaperRootCanonicalInvarianceEndpoint
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 
 /-!
 # Equation (5.33) at one paper root at the first layer
@@ -27,6 +29,8 @@ the FullFlow/L1 family, the off-support target vanishing, the
 dominated-convergence inputs, the canonical actual `L1` data, and the
 Definition-5.7(2c) source invariance all remain.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

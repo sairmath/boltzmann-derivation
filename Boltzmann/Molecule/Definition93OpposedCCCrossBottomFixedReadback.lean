@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
 
 /-!
 # Literal original cross-bottom fixed phases and clocks
@@ -21,6 +23,8 @@ These are pointwise coordinate identities, requiring neither different
 clocks, radius positivity, atom-kind hypotheses nor a source/AE/contact
 premise. They do not assert a conditional law at a prescribed boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeTransport
-import Boltzmann.HardSphere.ExactPenroseEquation510UniformFactorNaturality
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeTransport
+public import Boltzmann.HardSphere.ExactPenroseEquation510UniformFactorNaturality
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Joined cluster-edge pair transport under exact incidence renaming
@@ -19,6 +21,8 @@ chosen at two different molecules and stay open.
 
 Everything proved here is boundary-free.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

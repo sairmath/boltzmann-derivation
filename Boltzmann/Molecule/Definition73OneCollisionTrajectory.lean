@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Boltzmann.HardSphere.Trajectory
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Boltzmann.HardSphere.Trajectory
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # A genuine one-collision trajectory from the literal affine contact data
@@ -24,6 +26,8 @@ event for every real diameter and incoming datum. No global admissibility,
 topological reduction, prescribed governing gate, physical indicator,
 multi-event gluing, or exceptional-set theorem is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -61,9 +65,9 @@ theorem continuous_trajectoryPosition_definition73OneCollisionTrajectory
   have hjoin : (Kinetic.freeTransport (time : ℝ) before).1 =
       (Kinetic.freeTransport (time : ℝ) after).1 := by
     by_cases hparticle : particle = 0
-    · simpa only [before, after, hparticle, if_true, outgoing] using
+    · simpa only [before, after, hparticle, ite_true, outgoing] using
         (congrArg Prod.fst hgeometry.1).symm
-    · simpa only [before, after, hparticle, if_false, outgoing] using
+    · simpa only [before, after, hparticle, ite_false, outgoing] using
         (congrArg Prod.fst hgeometry.2).symm
   have hposition : trajectoryPosition
       (definition73OneCollisionTrajectory epsilon incoming time) particle =

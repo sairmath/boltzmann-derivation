@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
 
 /-!
 # The original 2CONNUP upper anchor and frozen focus
@@ -9,6 +11,8 @@ Definition 13.1(3) prefers precisely the current degree-three upper atoms.
 All other atoms of the selected live upper descendant focus have degree
 four. The source canonical geometry supplies the degree range internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem p132_next_upper_anchor
     by_cases hasCandidate : C.Nonempty
     · obtain ⟨n, lowest⟩ := M.exists_isLowestIn acyclic hasCandidate
       refine ⟨n, (Finset.mem_filter.mp lowest.1).1, ?_, ?_⟩
-      · simpa only [if_pos hasCandidate] using lowest
+      · simpa only [ite_eq_left hasCandidate] using lowest
       · intro m member inC
         obtain ⟨focus, different⟩ := Finset.mem_sdiff.mp member
         have chain := (Finset.mem_filter.mp (Finset.mem_inter.mp focus).2).2
@@ -81,7 +85,7 @@ theorem p132_next_upper_anchor
         exact lowest.2 m inC (p1218_precedes_of_liveDown strict)
     · obtain ⟨n, lowest⟩ := M.exists_isLowestIn acyclic nonempty
       refine ⟨n, lowest.1, ?_, ?_⟩
-      · simpa only [if_neg hasCandidate] using lowest
+      · simpa only [ite_eq_right hasCandidate] using lowest
       · intro m _ inC
         exact hasCandidate ⟨m, inC⟩
   obtain ⟨n, member, lowest, avoid⟩ := choice

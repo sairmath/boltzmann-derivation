@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
 
 /-!
 # Precomposition of the existing actual execution readers
@@ -8,6 +10,8 @@ output molecule and its order. Every emitted reader and the saved final reader
 are precomposed by the same map. The existing residual, macro and main
 executors are used throughout; no new execution or output carrier is defined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -106,7 +110,7 @@ theorem toyCutMainActionsReaders_comp (M : RawIncidence) (hC : M.IsCMolecule)
       by_cases hempty : op.atoms = ∅
       · have ih := M.toyCutMainActionsReaders_comp hC S data hdata stateMap rest
           source origin d reader f
-        simp only [toyCutMainActionsReaders, if_pos hempty]
+        simp only [toyCutMainActionsReaders, ite_eq_left hempty]
         exact ih
       · let A := M.toyCutStateSelection S stateMap op.atoms
         let innerCuts := op.refinement.dropLast.map (M.toyCutStateSelection S stateMap)
@@ -124,8 +128,8 @@ theorem toyCutMainActionsReaders_comp (M : RawIncidence) (hC : M.IsCMolecule)
           List (ToyCutReadOutput origin d) × ToyCutReadOutput origin d => result.1) hi
         have hiFinal := congrArg (fun result :
           List (ToyCutReadOutput origin d) × ToyCutReadOutput origin d => result.2) hi
-        rw [toyCutMainActionsReaders, if_neg hempty,
-          toyCutMainActionsReaders, if_neg hempty]
+        rw [toyCutMainActionsReaders, ite_eq_right hempty,
+          toyCutMainActionsReaders, ite_eq_right hempty]
         dsimp only
         simp only [List.map_append]
         exact Prod.ext (congrArg₂ List.append hbOutputs hiOutputs) hiFinal

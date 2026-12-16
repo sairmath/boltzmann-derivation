@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NonfullPrimitiveRemainder
-import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonfullPrimitiveRemainder
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeCounts
 
 /-!
 # Actual primitive native accounting under original endpoint compatibility
@@ -14,6 +16,8 @@ component-index counts are reused unchanged. The two original one-sided
 endpoint conditions remain explicit INTERNAL qualifications; this is not
 the unrestricted nonfull proposition or a finite support partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

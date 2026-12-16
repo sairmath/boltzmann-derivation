@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5PhysicalLabeledPenroseIso
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalLabeledPenroseIso
 
 /-!
 # Ordered labeled Penrose carriers for the actual (5.61) component maps
@@ -9,6 +11,8 @@ root threshold. Their primitive line-order and root-membership laws suffice
 to transport the original four-coordinate overlap order and root priority.
 The edge map retains both original raw edges without reversing their order.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

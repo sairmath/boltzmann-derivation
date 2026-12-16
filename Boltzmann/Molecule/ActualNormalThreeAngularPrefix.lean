@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # Finite actual normal-O angular prefixes
@@ -16,6 +18,8 @@ all empty components and signed clocks. There is no source/independence/L1
 premise, probability normalization, or shrinking-limit interchange. This is
 not arbitrary C/mixed-node coverage or the complete statement of (9.66).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,7 +130,7 @@ def remainingSource (chain : NormalPrefix spine) (d : ℕ) (epsilon : ℝ) :
     Measure (Definition73AllEdgeRealAssociatedVariables d (remainderData chain).incidence) :=
   regularSource (remainderData chain) (remainderWellFormed chain) d epsilon
 
-private instance remainingSource_sfinite (chain : NormalPrefix spine) (d : ℕ)
+instance remainingSource_sfinite (chain : NormalPrefix spine) (d : ℕ)
     (epsilon : ℝ) : SFinite (remainingSource chain d epsilon) :=
   (remainderWellFormed chain).parentAcyclic.definition73AtomLinearization.sFinite_definition73ScheduledRegularJointMeasure
       (remainderWellFormed chain).definition73AtomBranchPresentationFamily epsilon

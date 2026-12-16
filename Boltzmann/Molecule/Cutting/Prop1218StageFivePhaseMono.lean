@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseInvariant
 
 /-!
 # Local MONO throughout the fixed upper focus
@@ -8,6 +10,8 @@ searched in the whole current state. A parent partner is outside the focus;
 a child partner is inside it. Their local fixed-end conditions control the
 additional boundaries, including ordinary O-atoms along an ov-segment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

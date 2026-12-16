@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalMiddleLift
-import Boltzmann.Molecule.Definition93OutgoingOriginalContactWitness
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalMiddleLift
+public import Boltzmann.Molecule.Definition93OutgoingOriginalContactWitness
 
 /-!
 # One original support witness from the actual free-state lift
@@ -23,6 +25,8 @@ distinct-layer source estimates, but is not itself a source gain or a
 general physical cut identity. Empty spectators are excluded only by the
 explicit original noEmpty hypothesis used by the carrier/readback APIs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

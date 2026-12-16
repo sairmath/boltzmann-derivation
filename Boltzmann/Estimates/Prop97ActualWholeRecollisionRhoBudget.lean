@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
-import Boltzmann.Estimates.ActualCrossLayerBondCount
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
+public import Boltzmann.Estimates.ActualCrossLayerBondCount
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # The original whole bond rank is paid by the original bare rho
@@ -13,6 +15,8 @@ or the complement of exactly one layer forest. No source-family budget or
 target graph condition is supplied. Empty lines introduce no bond edges;
 the zero-atom case uses the same finite carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -218,8 +222,8 @@ private def recoverDropped (M : LabeledMolecule) : DroppedCode M → WholeBond M
 private theorem recover_droppedCode (M : LabeledMolecule) (bond : DroppedBond M) :
     recoverDropped M (droppedCode M bond) = bond.1 := by
   by_cases same : childLayer M bond.1 = parentLayer M bond.1
-  · simp only [droppedCode, dif_pos same, recoverDropped, wholeName, sameLayerBond]
-  · simp only [droppedCode, dif_neg same, recoverDropped, crossLayerName]
+  · simp only [droppedCode, dite_eq_left same, recoverDropped, wholeName, sameLayerBond]
+  · simp only [droppedCode, dite_eq_right same, recoverDropped, crossLayerName]
 
 private theorem droppedCode_injective (M : LabeledMolecule) : Function.Injective (droppedCode M) := by
   intro first second equal

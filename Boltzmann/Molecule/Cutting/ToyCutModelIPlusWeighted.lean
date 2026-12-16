@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIPlusActual
-import Boltzmann.Molecule.Cutting.ToyCutModelIPlusGoodness
-import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
-import Boltzmann.Molecule.Cutting.ToyCutGoodShapeCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIPlusActual
+public import Boltzmann.Molecule.Cutting.ToyCutModelIPlusGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
+public import Boltzmann.Molecule.Cutting.ToyCutGoodShapeCount
 
 /-!
 # The literal weighted gain of the same actual Model I plus run
@@ -12,6 +14,8 @@ Only the separate quantitative corollary requires a small component ratio
 and large rho. The same supplied run, actual outputs and original support
 are used throughout; no source-rho identification or new execution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

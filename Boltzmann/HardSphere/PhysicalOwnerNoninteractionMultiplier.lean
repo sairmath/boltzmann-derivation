@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeFactorProduct
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeFactorProduct
 
 /-!
 # Actual fixed-part physical owner noninteraction multipliers
@@ -25,6 +27,8 @@ boundary, local associated transport, or complete operator identity is
 constructed, and the base C-restriction is not equated with its O-joined
 retained component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -130,7 +134,7 @@ theorem physicalOwnerNoninteractionFactor_eq_one_of_not_events
     rcases notEvents with firstAbsent | secondAbsent
     · exact firstAbsent ⟨context.firstReduction⟩
     · exact secondAbsent ⟨context.secondReduction⟩
-  simp only [physicalOwnerNoninteractionFactor, penroseEventIndicator, if_neg absent, sub_zero]
+  simp only [physicalOwnerNoninteractionFactor, penroseEventIndicator, ite_eq_right absent, sub_zero]
 /-- Product of the actual fixed-part factors over the independently
 computed physical local AL-prime carrier. Empty carriers give one. -/
 def physicalOwnerNoninteractionMultiplier (part : OwnerPart)

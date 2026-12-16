@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFreeSourceFactorization
-import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFreeSourceFactorization
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
 
 /-!
 # The actual nested output sources in the oriented two-atom cut
@@ -21,6 +23,8 @@ is proved explicitly. No product-test restriction, source/alignment law,
 contact support, AE transfer, mass normalization or all-C premise occurs.
 All original and actual-output phases and signed clocks remain in Q.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
-import Mathlib.Logic.Equiv.Option
+module
+
+public import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
+public import Mathlib.Logic.Equiv.Option
 
 /-!
 # Measurable collision-event readers on genuine physical word branches
@@ -13,6 +15,8 @@ collision updates. Ordered line pairs are sent through the original physical
 labeling before their orientation is forgotten. Measurability of a selected
 word is obtained from measurable, disjoint priority cells.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

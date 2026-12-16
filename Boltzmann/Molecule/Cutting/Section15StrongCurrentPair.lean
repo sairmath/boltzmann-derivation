@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15StrongFirstCutDecode
-import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
-import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongFirstCutDecode
+public import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
+public import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
 
 /-!
 # A later A-pair supplies an eligible original strong-pair test
@@ -12,6 +14,8 @@ those two actual ends recovers the current A shape through explicit atom,
 port and edge maps. The original phase readers commute pointwise. Thus
 eligibility is proved from the current shape, not a user-supplied premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

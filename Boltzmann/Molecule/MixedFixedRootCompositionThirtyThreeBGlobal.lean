@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
 
 /-!
 # The serial leaf's fixed carrier and the record of a two-sided cut
@@ -27,6 +29,8 @@ stated symmetry (pp. 79–81).
 Nonclaims: the incidence facts are produced separately; no measure statement
 and no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -195,7 +199,7 @@ theorem joinAt_ne {M : RawIncidence} (edge : M.BottomEnd)
     (pair : PhasePoint d × ({other : M.BottomEnd // other ≠ edge} → PhasePoint d))
     {other : M.BottomEnd} (different : other ≠ edge) :
     joinAt edge pair other = pair.2 ⟨other, different⟩ := by
-  simp only [joinAt, dif_neg different]
+  simp only [joinAt, dite_eq_right different]
 
 end Law
 

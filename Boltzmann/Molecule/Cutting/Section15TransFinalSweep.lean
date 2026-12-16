@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
-import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
-import Boltzmann.Molecule.Cutting.ToyDownFourComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransFinalShapes
+public import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
+public import Boltzmann.Molecule.Cutting.ToyDownFourComponents
 
 /-!
 # Actual UP/DOWN terminal sweep output bounds
@@ -10,6 +12,8 @@ the proved Section 11 sweep theorems. These statements concern the exact
 chosen `section15ActualSweep` output list. No replacement sweep, physical
 goodness assumption, or target-output certificate is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

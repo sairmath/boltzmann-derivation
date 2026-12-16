@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEventO
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
+module
+
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldSupport
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEventO
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
 
 /-!
 # The `{33A}` node transfer cost at the `{3}` step: tube plus near window
@@ -45,6 +47,8 @@ is a combinatorial input; the derivation of the node event from the
 `{2}` contact and Definition 9.4(3b) is in `..._node_event`.  No fold over a
 whole word, no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -184,7 +188,7 @@ theorem isClosed_farPairs {MF MT : RawIncidence} (bondEdge fixedEdge : MF.Edge) 
     IsClosed (farPairs (d := d) bondEdge fixedEdge atom sevenEdge epsilon upsilon T Rcap) := by
   have caps : IsClosed {pair : Definition73AllEdgeRealAssociatedVariables d MF ×
       Definition73AllEdgeRealAssociatedVariables d MT | ∀ edge, ‖(pair.1.1 edge).2‖ ≤ Rcap} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact isClosed_iInter fun edge => isClosed_le (by fun_prop) continuous_const
   have seven : IsClosed {pair : Definition73AllEdgeRealAssociatedVariables d MF ×
       Definition73AllEdgeRealAssociatedVariables d MT | ‖(pair.2.1 sevenEdge).2‖ ≤ Rcap} :=
@@ -199,7 +203,7 @@ theorem isClosed_farPairs {MF MT : RawIncidence} (bondEdge fixedEdge : MF.Edge) 
       (epsilon ^ (1 - upsilon) ≤ max ‖(q.1.1.1 fixedEdge).1 - (q.1.2.1 sevenEdge).1‖
           ‖(q.1.1.1 fixedEdge).2 - (q.1.2.1 sevenEdge).2‖ ∨
         epsilon ^ upsilon ≤ |q.1.1.2 atom - q.2|)} := by
-    simp only [Set.setOf_and, Set.setOf_or]
+    simp only [Set.ofPred_and, Set.ofPred_or]
     refine (isClosed_le ?_ continuous_const).inter
       ((isClosed_le continuous_const ?_).union (isClosed_le continuous_const ?_))
     · fun_prop

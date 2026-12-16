@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FirstPairWitness
-import Boltzmann.Molecule.Section14RunFreeReference
-import Boltzmann.Molecule.Section14ReferenceNearFar
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Section14FirstPairWitness
+public import Boltzmann.Molecule.Section14RunFreeReference
+public import Boltzmann.Molecule.Section14ReferenceNearFar
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # First-pair goodness on the actual original chronological replay
@@ -11,6 +13,8 @@ pair fixed ends were initially nonfixed at the beginning of the block.
 Their proved original free creators and the original contact equations
 supply Definition 9.4 goodness directly on the original component list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

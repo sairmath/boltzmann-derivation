@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalClassFamily
-import Boltzmann.Molecule.OriginalUnionStarSource
+module
+
+public import Boltzmann.Molecule.ActualTerminalClassFamily
+public import Boltzmann.Molecule.OriginalUnionStarSource
 
 /-!
 # The whole original STAR source for actual terminal-split classes
@@ -17,6 +19,8 @@ then normalized to one native root per original class by the proved family
 law. No terminal native-kernel, consumed-mask, singular-contact or operation
 inequality is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,7 +93,7 @@ private theorem blockEncode_decode (block : StarBlocks tree) :
     blockEncode tree (blockDecode tree block) = block := by
   rcases block with untouched | ⟨⟨edgeClass, classSplit⟩, ⟨⟨edge, isBond⟩, member⟩⟩
   · unfold blockDecode blockEncode
-    rw [dif_neg untouched.property]
+    rw [dite_eq_right untouched.property]
   · have classEq : data.incidence.maximalOvSegmentOf edge = edgeClass :=
       canonicalBond_class (wf := wf) edgeClass ⟨⟨edge, isBond⟩, member⟩
     have splitBond : IsSplitBond tree edge := by
@@ -98,7 +102,7 @@ private theorem blockEncode_decode (block : StarBlocks tree) :
       exact classSplit
     change blockEncode tree
       ⟨edge, (data.incidence.mem_starEdges _).mpr (Or.inl isBond)⟩ = _
-    rw [blockEncode, dif_pos splitBond]
+    rw [blockEncode, dite_eq_left splitBond]
     subst edgeClass
     rfl
 

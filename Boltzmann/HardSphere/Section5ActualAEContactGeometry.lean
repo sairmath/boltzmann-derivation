@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
-import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
-import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
-import Boltzmann.HardSphere.PenroseMolecules
+module
+
+public import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
+public import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
+public import Boltzmann.Molecule.IndependentRegularStateFixedTimeContact
+public import Boltzmann.HardSphere.PenroseMolecules
 
 /-!
 # Actual selected AE edge contacts are interior overlaps with original clocks
@@ -25,6 +27,8 @@ body witnesses. The original stronger-event interfaces are retained below. No le
 closed-window contacts are proved interior using fixed-clock nullity;
 the input event itself is not strengthened or redefined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

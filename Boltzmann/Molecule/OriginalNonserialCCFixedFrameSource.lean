@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCTwoEquatorSource
-import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCTwoEquatorSource
+public import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
 
 /-!
 # The original nonserial C/C whole source on two fixed native spheres
@@ -25,6 +27,8 @@ finiteness, contact, alignment or source-law premise is supplied. This
 does not assert a hemisphere partition, a gain, or an every-fixed
 physical conditional law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

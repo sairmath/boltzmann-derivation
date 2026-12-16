@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
 
 /-!
 # The Three prefix remains Three under both literal replay maps
@@ -8,6 +10,8 @@ Use the existing actual surviving-degree identities at the original
 remaining state. This preserves the first-pair prefix used to construct
 original free-reference witnesses for Choice 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

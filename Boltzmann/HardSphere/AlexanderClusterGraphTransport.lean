@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
 
 /-!
 # Transport of the literal Alexander cluster carriers
@@ -9,6 +11,8 @@ inside each connected component. Cardinalities and Euler excess are consequences
 of those equivalences, not a way to manufacture a correspondence. In particular,
 parallel collisions and isolated particles survive the transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
 
 /-!
 # Literal complementary top for two original fixed tops
@@ -21,6 +23,8 @@ identity, integrability or almost-everywhere premise is imposed. The
 F.bottom1 incidence of the bond is unnecessary for this coordinate step.
 No two-contact expansion or general Proposition 9.3 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

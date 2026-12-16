@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualBothChildClassFamily
+module
+
+public import Boltzmann.Molecule.ActualBothChildClassFamily
 
 /-!
 # The finite newly affected family is the actual child chain family
@@ -17,6 +19,8 @@ The lower-integral consumer keeps one arbitrary joint nonnegative test.
 This is the finite newly affected family step, not a complete operator,
 radial/contact law or whole cut-tree source/limit theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

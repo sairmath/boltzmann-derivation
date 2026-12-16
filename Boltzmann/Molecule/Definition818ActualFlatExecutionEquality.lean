@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionBlocks
-import Boltzmann.Molecule.Definition818ActualTerminalLeafExecution
-import Boltzmann.Molecule.Definition818ActualOrderedCutEvaluator
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionBlocks
+public import Boltzmann.Molecule.Definition818ActualTerminalLeafExecution
+public import Boltzmann.Molecule.Definition818ActualOrderedCutEvaluator
 
 /-!
 # Actual flat terminal execution equals the dependent cut evaluator
@@ -20,6 +22,8 @@ positive-epsilon and measurable finite-profile hypotheses. Both results
 concern ordinary profile integration, not native singular contraction,
 general C/O source closure or the full physical Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

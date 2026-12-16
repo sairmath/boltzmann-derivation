@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionExactCluster
-import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionExactCluster
+public import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 
 /-!
 # Exact O-deletion transport through a genuine disjoint union
@@ -17,6 +19,8 @@ carriers, endpoint carriers, initial links, layers, and maximal ov-segment
 law must all be transported explicitly before an `AllODeletion` sequence can
 be lifted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -548,7 +552,7 @@ private def retainedODeletionAtomDisjointUnionInlSourceInverse
           heq.symm⟩
 
 @[simp]
-private theorem retainedODeletionAtomDisjointUnionInlSource_apply_inl
+theorem retainedODeletionAtomDisjointUnionInlSource_apply_inl
     {left : RawIncidence} (site : ODeletionSite left)
     (right : RawIncidence) (atom : RetainedODeletionAtom site)
     (retained : RawIncidence.inlAtom left right atom.1 ≠
@@ -572,7 +576,7 @@ private theorem retainedODeletionAtomDisjointUnionInlSource_apply_inl
     contradiction
 
 @[simp]
-private theorem retainedODeletionAtomDisjointUnionInlSource_apply_inr
+theorem retainedODeletionAtomDisjointUnionInlSource_apply_inr
     {left : RawIncidence} (site : ODeletionSite left)
     (right : RawIncidence) (atom : right.Atom)
     (retained : RawIncidence.inrAtom left right atom ≠
@@ -629,7 +633,7 @@ private def retainedODeletionAtomDisjointUnionInlSourceEquiv
           site right sourceAtom _
 
 @[simp]
-private theorem retainedODeletionAtomDisjointUnionInlSourceEquiv_apply_inl
+theorem retainedODeletionAtomDisjointUnionInlSourceEquiv_apply_inl
     {left : RawIncidence} (site : ODeletionSite left)
     (right : RawIncidence) (atom : RetainedODeletionAtom site)
     (retained : RawIncidence.inlAtom left right atom.1 ≠
@@ -641,7 +645,7 @@ private theorem retainedODeletionAtomDisjointUnionInlSourceEquiv_apply_inl
     site right atom retained
 
 @[simp]
-private theorem retainedODeletionAtomDisjointUnionInlSourceEquiv_apply_inr
+theorem retainedODeletionAtomDisjointUnionInlSourceEquiv_apply_inr
     {left : RawIncidence} (site : ODeletionSite left)
     (right : RawIncidence) (atom : right.Atom)
     (retained : RawIncidence.inrAtom left right atom ≠
@@ -1405,7 +1409,7 @@ private def disjointUnionBottomEndSourceEquiv (left right : RawIncidence) :
     (RawIncidence.disjointUnion_isBottomEnd_inr_iff left right)
 
 @[simp]
-private theorem disjointUnionBottomEndSourceEquiv_apply_inl
+theorem disjointUnionBottomEndSourceEquiv_apply_inl
     (left right : RawIncidence) (endEdge : left.BottomEnd) :
     disjointUnionBottomEndSourceEquiv left right
         (RawIncidence.inlBottomEnd left right endEdge) =
@@ -1418,7 +1422,7 @@ private theorem disjointUnionBottomEndSourceEquiv_apply_inl
     endEdge
 
 @[simp]
-private theorem disjointUnionBottomEndSourceEquiv_apply_inr
+theorem disjointUnionBottomEndSourceEquiv_apply_inr
     (left right : RawIncidence) (endEdge : right.BottomEnd) :
     disjointUnionBottomEndSourceEquiv left right
         (RawIncidence.inrBottomEnd left right endEdge) =
@@ -1431,7 +1435,7 @@ private theorem disjointUnionBottomEndSourceEquiv_apply_inr
     endEdge
 
 @[simp]
-private theorem disjointUnionBottomEndSourceEquiv_symm_apply_inl
+theorem disjointUnionBottomEndSourceEquiv_symm_apply_inl
     (left right : RawIncidence) (endEdge : left.BottomEnd) :
     (disjointUnionBottomEndSourceEquiv left right).symm (.inl endEdge) =
       RawIncidence.inlBottomEnd left right endEdge := by
@@ -1440,7 +1444,7 @@ private theorem disjointUnionBottomEndSourceEquiv_symm_apply_inl
   exact (disjointUnionBottomEndSourceEquiv_apply_inl left right endEdge).symm
 
 @[simp]
-private theorem disjointUnionBottomEndSourceEquiv_symm_apply_inr
+theorem disjointUnionBottomEndSourceEquiv_symm_apply_inr
     (left right : RawIncidence) (endEdge : right.BottomEnd) :
     (disjointUnionBottomEndSourceEquiv left right).symm (.inr endEdge) =
       RawIncidence.inrBottomEnd left right endEdge := by
@@ -1459,7 +1463,7 @@ private def disjointUnionTopEndSourceEquiv (left right : RawIncidence) :
     (RawIncidence.disjointUnion_isTopEnd_inr_iff left right)
 
 @[simp]
-private theorem disjointUnionTopEndSourceEquiv_apply_inl
+theorem disjointUnionTopEndSourceEquiv_apply_inl
     (left right : RawIncidence) (endEdge : left.TopEnd) :
     disjointUnionTopEndSourceEquiv left right
         (RawIncidence.inlTopEnd left right endEdge) =
@@ -1472,7 +1476,7 @@ private theorem disjointUnionTopEndSourceEquiv_apply_inl
     endEdge
 
 @[simp]
-private theorem disjointUnionTopEndSourceEquiv_apply_inr
+theorem disjointUnionTopEndSourceEquiv_apply_inr
     (left right : RawIncidence) (endEdge : right.TopEnd) :
     disjointUnionTopEndSourceEquiv left right
         (RawIncidence.inrTopEnd left right endEdge) =
@@ -1485,7 +1489,7 @@ private theorem disjointUnionTopEndSourceEquiv_apply_inr
     endEdge
 
 @[simp]
-private theorem disjointUnionTopEndSourceEquiv_symm_apply_inl
+theorem disjointUnionTopEndSourceEquiv_symm_apply_inl
     (left right : RawIncidence) (endEdge : left.TopEnd) :
     (disjointUnionTopEndSourceEquiv left right).symm (.inl endEdge) =
       RawIncidence.inlTopEnd left right endEdge := by
@@ -1494,7 +1498,7 @@ private theorem disjointUnionTopEndSourceEquiv_symm_apply_inl
   exact (disjointUnionTopEndSourceEquiv_apply_inl left right endEdge).symm
 
 @[simp]
-private theorem disjointUnionTopEndSourceEquiv_symm_apply_inr
+theorem disjointUnionTopEndSourceEquiv_symm_apply_inr
     (left right : RawIncidence) (endEdge : right.TopEnd) :
     (disjointUnionTopEndSourceEquiv left right).symm (.inr endEdge) =
       RawIncidence.inrTopEnd left right endEdge := by

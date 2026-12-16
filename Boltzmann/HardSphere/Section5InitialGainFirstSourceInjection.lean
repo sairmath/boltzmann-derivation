@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainForestRelabeling
-import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestSourceInjection
-import Boltzmann.HardSphere.Equation587RegularSequenceTransport
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainForestRelabeling
+public import Boltzmann.HardSphere.Section5InitialGainRecursiveSource
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestSourceInjection
+public import Boltzmann.HardSphere.Equation587RegularSequenceTransport
 
 /-!
 # Faithful actual first sources with isolated initial gains
@@ -13,6 +15,8 @@ pairs. Consequently two sources with identical links but different isolated
 gains are never identified. The target is the corrected recursive source
 itself, with the original class and previous-line choices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

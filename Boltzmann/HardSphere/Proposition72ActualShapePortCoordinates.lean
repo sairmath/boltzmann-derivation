@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ActualDecoratedForest
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualDecoratedForest
 
 /-!
 # Actual layer ports in label-free genuine-node and local-slot coordinates
@@ -9,6 +11,8 @@ atom, mapped to that atom's genuine shape node and its original local slot.
 The map is an equivalence and its inverse recovers the same original port.
 This removes raw port names from the later extra-bond word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

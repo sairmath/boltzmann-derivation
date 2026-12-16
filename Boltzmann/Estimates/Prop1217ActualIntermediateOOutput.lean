@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualIntermediateNativeContact
-import Boltzmann.Molecule.Definition73IntermediateFiberReadback
+module
+
+public import Boltzmann.Estimates.Prop1217ActualIntermediateNativeContact
+public import Boltzmann.Molecule.Definition73IntermediateFiberReadback
 
 /-!
 # Actual atom output and signed O clock in every intermediate fiber
@@ -13,6 +15,8 @@ All statements hold at each supplied live tuple under the constructed
 backward-prefix/full-future source. No ambient exceptional set is traced
 onto a native boundary, and no conditional mass is normalized.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedOriginalSupportedFiberTransport
-import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
+module
+
+public import Boltzmann.HardSphere.ExtendedOriginalSupportedFiberTransport
+public import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
 
 /-!
 # Exact L1 isometry for original-domain supported E densities
@@ -29,6 +31,8 @@ query, unsupported signed inputs, a molecule-prescribed indicator, or the
 legacy total-realization Proposition-4.5 package. No original or Alexander
 certificate is constructed from nothing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

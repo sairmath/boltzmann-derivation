@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildJointPairing
-import Boltzmann.Molecule.ActualBothChildJointProfileLimit
+module
+
+public import Boltzmann.Molecule.ActualFixedChildJointPairing
+public import Boltzmann.Molecule.ActualBothChildJointProfileLimit
 
 /-!
 # Actual first-fixed-child ordered profile consumer
@@ -11,6 +13,8 @@ compact joint test. No extra integrability or source equality is assumed.
 This is the fixed-child counterpart to the already proved free-child
 consumer, serving the joint-distribution interpretation of Proposition8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

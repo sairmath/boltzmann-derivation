@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalOutgoingRegularity
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOutgoingRegularity
 
 /-!
 # The incoming representative of a finite reversed original prefix
@@ -14,6 +16,8 @@ subtraction, but only the interval through the displayed horizon is a
 reversed prefix. No original equation or continuation claim is made for
 the constant extension after that horizon.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,7 +130,7 @@ private theorem reverse_prefix_time_tendsto_right (T u : ℝ≥0) :
   constructor
   · exact (show ContinuousAt (fun s : ℝ≥0 => T - s) u by fun_prop).tendsto.mono_left
       nhdsWithin_le_nhds
-  · exact Filter.eventually_of_mem self_mem_nhdsWithin (fun s hs => tsub_le_tsub_left hs T)
+  · exact Filter.eventually_of_mem self_mem_nhdsWithin (fun s hs => Set.mem_Ici.mpr (tsub_le_tsub_left (Set.mem_Iic.mp hs) T))
 
 private theorem reverse_prefix_time_tendsto_left (T u : ℝ≥0) (hu : u < T) :
     Tendsto (fun s : ℝ≥0 => T - s) (𝓝[>] u) (𝓝[<] (T - u)) := by

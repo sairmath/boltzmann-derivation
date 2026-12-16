@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320SizeBound
+module
+
+public import Boltzmann.Molecule.ExactDefinition320SizeBound
 
 /-!
 # Gate B1 for the truncation-error family: all raw particle lines
@@ -26,6 +28,8 @@ This file proves the line half only.  It proves no atom, port, edge or link
 bound, no finiteness of any truncation-error root fiber, no enumeration, and
 no Proposition 3.25 statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,10 +72,10 @@ theorem ExactIsFTruncationErrorRepresentative.card_linesOccurringAt_le
   classical
   unfold Definition320Parameters.truncationLayerLineBound
   by_cases hlt : layer.1 < parameters.ell
-  · rw [if_pos hlt]
+  · rw [ite_eq_left hlt]
     exact card_linesOccurringAt_le_particleCap_mul_clusterCap_sq parameters M.data
       M.wellFormed layer (hF.2.2.2.1 layer hlt) (hF.2.2.2.2.1 layer hlt)
-  · rw [if_neg hlt]
+  · rw [ite_eq_right hlt]
     have hle : layer.1 ≤ M.data.layers.bounds.ellHi :=
       (Finset.mem_Icc.mp layer.2).2
     have hell : M.data.layers.bounds.ellHi = parameters.ell := hF.2.1

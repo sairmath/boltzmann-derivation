@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.InitialGainNormalization
-import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
-import Boltzmann.Molecule.Cutting.Prop123Count
+module
+
+public import Boltzmann.Molecule.Section10.InitialGainNormalization
+public import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
+public import Boltzmann.Molecule.Cutting.Prop123Count
 
 /-!
 # The actual same-incidence molecule of a forest replacement
@@ -12,6 +14,8 @@ source, and epsilon normalizer retain their literal original carriers.
 The original selected gains remain unlinked. Exact F membership and the
 relaxed-distance analytic input must still be connected separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

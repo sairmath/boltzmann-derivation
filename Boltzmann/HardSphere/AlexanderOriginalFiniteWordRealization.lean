@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalChronologyBlockRealization
-import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
-import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyBlockRealization
+public import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
 
 /-!
 # Genuine finite chronological concatenation with free endpoint germs
@@ -18,6 +20,8 @@ realization and concatenates them. No realization certificate is assumed
 for that aggregate theorem, and the empty word's unrestricted domain is
 not declared physically realizable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,7 +56,7 @@ private theorem glue_eventuallyEq_first_of_le
     · rfl
     · exact hs.symm
   · filter_upwards [Iio_mem_nhds before] with s hs
-    exact if_pos hs.le
+    exact ite_eq_left hs.le
 
 private theorem glue_eventuallyEq_second_of_le
     {d N : ℕ} {Γ Δ : ℝ → Boltzmann.Configuration d N} {cut t : ℝ}
@@ -65,7 +69,7 @@ private theorem glue_eventuallyEq_second_of_le
     · exact hs
     · rfl
   · filter_upwards [Ioi_mem_nhds after] with s hs
-    exact if_neg (not_le.mpr hs)
+    exact ite_eq_right (not_le.mpr hs)
 
 /-- Concatenate two actual local physical realizations with the same
 intermediate phase. Their free germs prove the real overlap equality;

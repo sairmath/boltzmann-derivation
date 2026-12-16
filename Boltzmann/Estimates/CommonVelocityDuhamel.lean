@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DuhamelCharacteristicContinuity
-import Mathlib.Topology.Bases
+module
+
+public import Boltzmann.Estimates.DuhamelCharacteristicContinuity
+public import Mathlib.Topology.Bases
 
 /-!
 # One velocity event for every admitted Duhamel time and position
@@ -22,6 +24,8 @@ ALL positions, not an every-velocity equation. The time interval may be
 a singleton, and dimension zero is included. No candidate equation,
 collision time continuity, or time-integrability hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem ae_velocity_forall_time_forall_position_duhamel_of_characteristic_contin
         (transportDensity (q n).1 initial (freeTransport (q n).1 (y, v))).toReal +
           ∫ s in (0 : ℝ)..(q n).1,
             intervalDuhamelIntegrand T f finite (q n).1 (freeTransport (q n).1 (y, v)) s at h
-      simpa only [Set.mem_setOf_eq, transportDensity, ← freeTransport_add, neg_add_cancel,
+      simpa only [Set.mem_ofPred_eq, transportDensity, ← freeTransport_add, neg_add_cancel,
         freeTransport_zero] using h
     exact closure_minimal hsubset hclosed (hq t)
   intro t ht x

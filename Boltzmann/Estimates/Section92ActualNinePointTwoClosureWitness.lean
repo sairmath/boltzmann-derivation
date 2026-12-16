@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkLedgerWitnessB
-import Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkLedgerWitnessB
+public import Boltzmann.Estimates.Section92ActualLinkWitnessDeficit2B
 
 /-!
 # The capped (9.81) leaf sum with the canonical deficit on admissible Outputs
@@ -36,6 +38,8 @@ of its canonical unpaid empty ends `canonicalUnpaidB`.
 The restricted witness input is not produced here, and nothing is claimed for
 Outputs that are not admissible.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

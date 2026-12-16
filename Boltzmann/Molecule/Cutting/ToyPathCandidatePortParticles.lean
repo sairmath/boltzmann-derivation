@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateParticleLabels
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateParticleLabels
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
 
 /-!
 # Actual native candidate ports, physical particles, and event indices
@@ -10,6 +12,8 @@ final target edge, including boundary compression. The core atom interface
 retain their original free-piece owner, whose source line is 3 or 4. These
 are incidence identities; no maximal trajectory-piece map is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

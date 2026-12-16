@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
 
 /-!
 # Exact original high-to-low atom coordinates of an ov-segment
@@ -16,6 +18,8 @@ joint bond/atom-order proof and is not inferred from the count. Original
 end edges are not added to the bond coordinates, and no cut-output or
 fixed-parameter assignment is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Literal component invariance away from an inserted edge
@@ -18,6 +20,8 @@ components are covered, and all old loops and parallel IDs are retained.
 This is graph bookkeeping for componentwise Definition 3.13/4.3 arguments,
 not a trajectory, oracle, governing-rule bound, or measurability claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

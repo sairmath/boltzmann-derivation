@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517Series
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularError
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517Series
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularError
 
 /-!
 # Physical regular/error operator split toward equation (5.17)
@@ -15,6 +17,8 @@ two operator compatibility statements, and source pointwise summability.  It
 does not construct the concrete Penrose/error operator terms, collapse the
 discarded complement fiber, or pass to Definition-3.3 classes.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

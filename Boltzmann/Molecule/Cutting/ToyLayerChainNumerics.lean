@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
-import Boltzmann.Molecule.Cutting.ToyLayerChainGraph
-import Boltzmann.Molecule.Cutting.ToyLayerBonds
-import Boltzmann.Molecule.Equation588AdjacentInterface
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
+public import Boltzmann.Molecule.Cutting.ToyLayerChainGraph
+public import Boltzmann.Molecule.Cutting.ToyLayerBonds
+public import Boltzmann.Molecule.Equation588AdjacentInterface
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # Literal Definition 7.1 and 11.23 counts for the chain diagnostic
@@ -13,6 +15,8 @@ The two Definition 11.23 maxima are then computed in order from their actual
 candidate sets. This is a pure incidence diagnostic, without a phase-space
 Good33 certificate or a full physical F-membership assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

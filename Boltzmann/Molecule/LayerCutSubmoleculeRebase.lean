@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutSubmoleculeRealization
-import Boltzmann.Molecule.SubmoleculeRealizationComposition
+module
+
+public import Boltzmann.Molecule.LayerCutSubmoleculeRealization
+public import Boltzmann.Molecule.SubmoleculeRealizationComposition
 
 /-!
 # Rebase an actual induced realization onto the original temporal layer
@@ -15,6 +17,8 @@ The target realization against the whole ambient is the input, not the
 desired realization against the local layer. No carrier alignment, line
 occurrence, recut form or local seriality is an extra hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

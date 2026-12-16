@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
-import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
-import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
-import Boltzmann.Molecule.Definition93ActualOOutputOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
+public import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
+public import Boltzmann.Molecule.Definition93ActualOOutputOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Original outgoing source gain for the legal O second output
@@ -26,6 +28,8 @@ coefficient. No profile support, L1, contact, source-law or alignment
 premise is supplied. This covers only the stated bottom-fixed orientation,
 not arbitrary O slots, physical Delta, all Proposition 9.3 or Section 6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

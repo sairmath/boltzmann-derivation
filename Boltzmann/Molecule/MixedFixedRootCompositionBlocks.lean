@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksSteps
-import Boltzmann.Molecule.MixedFixedRootCompositionPlus
-import Boltzmann.Molecule.ActualOperationWord
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksSteps
+public import Boltzmann.Molecule.MixedFixedRootCompositionPlus
+public import Boltzmann.Molecule.ActualOperationWord
 
 /-!
 # Refined co-spine of a legal word's output, with readback
@@ -40,6 +42,8 @@ Nonclaims: components of shape `{33B}` are excluded by hypothesis (no native
 kernel with fixed ends on both sides of one C atom is available); no
 quantitative bound and no signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -245,7 +249,6 @@ theorem blocks_cut_leaf (R : FreeRemainder T) (B : Finset T.incidence.Atom)
     rfl
   rw [hfree]
   simp only [key]
-  rfl
 
 /-- **Leaf-block readback of `build`.** The atom-nonempty leaf blocks of the
 built tree, read in the target, are the plan's blocks in their original
@@ -411,14 +414,14 @@ theorem refineComponent_atoms {M : RawIncidence} (select : Bool) (source : ℕ)
         (refineComponent select source X).map Block.atoms = [{m}, {n}] := by
   unfold refineComponent
   by_cases htwo : X.IsTwo
-  · left; rw [if_pos htwo]; rfl
-  rw [if_neg htwo]
+  · left; rw [ite_eq_left htwo]; rfl
+  rw [ite_eq_right htwo]
   by_cases hthree : X.IsThree
-  · left; rw [if_pos hthree]; rfl
-  rw [if_neg hthree]
+  · left; rw [ite_eq_left hthree]; rfl
+  rw [ite_eq_right hthree]
   by_cases hiso : X.IsFour ∨ X.IsFortyFour
-  · left; rw [if_pos hiso]; rfl
-  rw [if_neg hiso]
+  · left; rw [ite_eq_left hiso]; rfl
+  rw [ite_eq_right hiso]
   have hA : X.IsThirtyThreeA := by
     rcases shape_cases elementary notB with h | h | h | h
     · exact absurd h htwo
@@ -426,7 +429,7 @@ theorem refineComponent_atoms {M : RawIncidence} (select : Bool) (source : ℕ)
     · exact absurd h hiso
     · exact h
   right
-  rw [dif_pos hA]
+  rw [dite_eq_left hA]
   obtain ⟨hne, hatoms, _⟩ := thirtyThreeA_spec hA
   exact ⟨_, _, hne, hatoms, hA, rfl⟩
 

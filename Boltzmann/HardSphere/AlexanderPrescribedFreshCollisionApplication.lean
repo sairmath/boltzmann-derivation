@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedEnabledCollision
-import Boltzmann.HardSphere.AlexanderPrescribedFreshCollisionCount
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedEnabledCollision
+public import Boltzmann.HardSphere.AlexanderPrescribedFreshCollisionCount
 
 /-!
 # The fresh final collision in the prescribed atom-count argument
@@ -16,6 +18,8 @@ construction of those data for every selected history and not a claim of
 the full arbitrary-history prescribed-count theorem. No new reduction of
 the post-collision state is assumed or constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14IncomingMixedNativeShapes
-import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.Definition93OrientedSharedFixedTupleReadback
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+module
+
+public import Boltzmann.Estimates.Section14IncomingMixedNativeShapes
+public import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.Definition93OrientedSharedFixedTupleReadback
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
 
 /-!
 # SAME standard copied tuple of the incoming mixed33A native word
@@ -12,6 +14,8 @@ remains the supplied original phase. An auxiliary complete raw assignment
 proves only this coordinate identity and is never an integration source.
 Consumer: EACH-input incoming33A native word in14.28/P6.1.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.Section14IncomingMixedCopiedBoundary

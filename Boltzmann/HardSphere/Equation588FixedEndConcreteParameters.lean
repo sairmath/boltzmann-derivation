@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Proposition325ParameterConstruction
+module
+
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
 
 /-!
 # A concrete fixed-scale numerical window for the fixed-end obstruction
@@ -16,6 +18,8 @@ semantics. It does NOT assert the unspecified qualitative hierarchies in
 (1.31) or (1.33), allowed-dependency claims, sufficiently-small thresholds,
 an analytic input or Section-4--5 dependency package, or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

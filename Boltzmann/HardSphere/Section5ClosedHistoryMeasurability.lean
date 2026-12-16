@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
-import Mathlib.Topology.Order.IsLUB
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
+public import Mathlib.Topology.Order.IsLUB
 
 /-!
 # Measurable agreement of actual closed histories
@@ -11,6 +13,8 @@ Consequently fixed-query AE measurability gives a null-measurable CLOSED
 history-agreement event. No outgoing germ or pointwise measurable choice
 of a complete trajectory is required.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere
@@ -76,7 +80,7 @@ theorem nullMeasurableSet_trajectoryPrefixEquivalent
     by_cases bounded : query.1 ≤ horizon
     · simpa only [bounded, true_implies] using
         nullMeasurableSet_eq_fun (firstMeasurable query.1) (secondMeasurable query.1)
-    · simpa only [bounded, false_implies, Set.setOf_true] using
+    · simpa only [bounded, false_implies, Set.ofPred_true] using
         (MeasurableSet.univ.nullMeasurableSet : NullMeasurableSet (Set.univ : Set X) measure)
   have tested := initialMeasurable.inter (NullMeasurableSet.iInter queryMeasurable)
   apply tested.congr
@@ -85,7 +89,7 @@ theorem nullMeasurableSet_trajectoryPrefixEquivalent
   change initial ∈ ({x | first x 0 = second x 0} ∩
     ⋂ query : queries, {x | query.1 ≤ horizon → first x query.1 = second x query.1}) ↔
     TrajectoryPrefixEquivalent horizon (first initial) (second initial)
-  simp only [Set.mem_inter_iff, Set.mem_setOf_eq, Set.mem_iInter]
+  simp only [Set.mem_inter_iff, Set.mem_ofPred_eq, Set.mem_iInter]
   rw [trajectoryPrefixEquivalent_iff_dense_queries firstGood secondGood queries dense]
   simp only [Subtype.forall]
 

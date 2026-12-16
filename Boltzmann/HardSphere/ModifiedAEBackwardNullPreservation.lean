@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
+module
+
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
 
 /-!
 # Backward null preservation of finite modified histories without measurability
@@ -19,6 +21,8 @@ The T specialization uses only the guarded Alexander finite-history field.
 This does NOT imply measurability or a Mathlib QuasiMeasurePreserving
 record, which also requires an everywhere measurable map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem volume_flowMap_preimage_eq_zero_of_finiteCollisions
     exact member
   · apply Or.inl
     have fallback : realization.flowMap query initial = initial := by
-      simp only [flowMap, flowMapWithFallback, dif_neg outside]
+      simp only [flowMap, flowMapWithFallback, dite_eq_right outside]
     have member' : realization.flowMap query initial ∈ exceptional := member
     rw [fallback] at member'
     exact member'

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyMainLower
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
-import Boltzmann.Molecule.Section15Transversal
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainLower
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+public import Boltzmann.Molecule.Section15Transversal
 
 /-!
 # Section 15: the literal MAINTRUP central cutting procedure
@@ -16,6 +18,8 @@ Maximal does not mean complete: the printed final step chooses degree three
 only. Full degree-four base components can obstruct it unless the source
 context excludes them. No degree-four fallback is inserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

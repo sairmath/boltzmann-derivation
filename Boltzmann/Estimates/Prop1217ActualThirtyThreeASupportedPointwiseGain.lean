@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeAPointwiseKernelGain
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeAPointwiseKernelGain
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
 
 /-!
 # Actual supported 33A terminal kernels retain every-boundary integral gains
@@ -16,6 +18,8 @@ The resulting SAME supported kernel retains every-boundary signed gains,
 original geometry, threshold, exponent, clocks, D and paper alternatives.
 No ancestor-source identity or physical conditional-fiber equality is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,7 +164,7 @@ theorem q1217_actual_terminal_thirtyThreeA_supported_pointwise_gain
   letI : IsSFiniteKernel K := hK
   have hc : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d target.incidence |
       ∀ atom, state ∈ (p atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (p atom).measurableSet_definition73RegularContactStateSet epsilon
   obtain ⟨L, hL, law, dominated, contact⟩ := supported_joint_kernel

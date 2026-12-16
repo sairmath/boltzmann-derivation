@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
-import Boltzmann.Molecule.Cutting.Section15OptionOneFullReaders
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
-import Boltzmann.Molecule.Cutting.ToyCutNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
+public import Boltzmann.Molecule.Cutting.Section15OptionOneFullReaders
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutNoTwo
 
 /-!
 # Actual cut-tree provenance and inherited native invariants
@@ -11,6 +13,8 @@ cut on both branches. Joint reader pullback changes neither molecule data
 nor the recursive free-before-fixed leaf order. Empty edges are not erased.
 The elementary/one-component qualification is deliberately separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

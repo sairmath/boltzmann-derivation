@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+module
+
+public import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
 
 /-!
 # Literal first, last and adjacent indices for the complete counting code
@@ -8,6 +10,8 @@ The physical index carrier is exactly [1:ell]. Adjacent interfaces use
 of every actual adjacent pair are proved, including the empty interface
 carrier when ell=1. No molecule-specific index renumbering is counted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

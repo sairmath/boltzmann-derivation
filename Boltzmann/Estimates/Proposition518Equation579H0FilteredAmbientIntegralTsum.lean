@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
 
 /-!
 # Canonical-H0 ambient integration of the equation-(5.79) coefficient series
@@ -44,6 +46,8 @@ identified with all paper forests.  This module constructs no cumulant
 identity, no complete forest sum, no full equation (5.79), no estimates
 (5.81)--(5.82) from printed page 56, and no proof of Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -355,7 +359,7 @@ theorem integrable_equation579H0FilteredFixedNRealCoefficientSum_of_full
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     exact (integrable_equation579FixedNRealCoefficient_of_full
       h316 H H1 hHfull n).mul_bdd
         (measurable_equation579FixedPenroseMultiplier
@@ -363,7 +367,7 @@ theorem integrable_equation579H0FilteredFixedNRealCoefficientSum_of_full
         (Filter.Eventually.of_forall fun z ↦
           norm_equation579FixedPenroseMultiplier_le_one
             H1 F parameters.epsilon z)
-  · simp only [hH0, if_false]
+  · simp only [hH0, ite_false]
     simp
 
 /-- For a full literal tensor carrier `H`, the exact canonical-`H0`
@@ -388,7 +392,7 @@ theorem integrable_equation579H0FilteredAmbientSeriesSum_of_full
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     exact (integrable_equation579AmbientSeriesRealCoefficient_of_full
       h316 H H1 hHfull).mul_bdd
         (measurable_equation579FixedPenroseMultiplier
@@ -396,7 +400,7 @@ theorem integrable_equation579H0FilteredAmbientSeriesSum_of_full
         (Filter.Eventually.of_forall fun z ↦
           norm_equation579FixedPenroseMultiplier_le_one
             H1 F parameters.epsilon z)
-  · simp only [hH0, if_false]
+  · simp only [hH0, ite_false]
     simp
 
 private theorem integrable_tsum_equation579H0FilteredFixedNRealCoefficientSum_of_full
@@ -448,7 +452,7 @@ theorem integrable_equation579H0FilteredAmbientSeriesPrintedSum_of_full
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     exact (integrable_equation579AmbientSeriesRealCoefficient_of_full
       h316 H H1 hHfull).mul_bdd
         (measurable_equation579PrintedPenroseFactor
@@ -456,7 +460,7 @@ theorem integrable_equation579H0FilteredAmbientSeriesPrintedSum_of_full
         (Filter.Eventually.of_forall fun z ↦
           norm_equation579PrintedPenroseFactor_le_one
             H1 F parameters.epsilon z)
-  · simp only [hH0, if_false]
+  · simp only [hH0, ite_false]
     simp
 
 private noncomputable def
@@ -549,7 +553,7 @@ private theorem
       by_cases hH0 :
           (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F = H0
-      · simp only [hH0, if_true, norm_mul, Real.norm_eq_abs,
+      · simp only [hH0, ite_true, norm_mul, Real.norm_eq_abs,
           abs_of_nonneg
             (equation579FixedNRealCoefficient_nonnegative
               h316 H n H1 z)]
@@ -557,7 +561,7 @@ private theorem
           (equation579FixedNRealCoefficient_nonnegative h316 H n H1 z)
           (norm_equation579FixedPenroseMultiplier_le_one
             H1 F parameters.epsilon z)
-      · simp only [hH0, if_false, norm_zero]
+      · simp only [hH0, ite_false, norm_zero]
         exact equation579FixedNRealCoefficient_nonnegative h316 H n H1 z
 
 private theorem

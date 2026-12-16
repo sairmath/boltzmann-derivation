@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CertifiedClosedHistoryCollisionGraph
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+module
+
+public import Boltzmann.HardSphere.CertifiedClosedHistoryCollisionGraph
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 
 /-!
 # Propagating equal certified histories across a common collision-free cell
@@ -26,6 +28,8 @@ There is no arbitrary-admissible-extension assertion, event alignment,
 normal alignment, molecule reduction, finite-history, oracle, AE or
 measurability hypothesis or conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

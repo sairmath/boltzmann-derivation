@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14TwistWholeRawComposition
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Section14TwistWholeRawComposition
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Proposition 14.2: retain the actual initial volume and the whole time domain
@@ -17,6 +19,8 @@ No new conditional measure or dynamics is defined. Physical prescribed-flow
 identification, pointwise fixed-root disintegration and quotient selection
 remain distinct obligations before the full Proposition 14.2 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

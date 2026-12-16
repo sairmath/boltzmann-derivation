@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderObservationLayers
-import Boltzmann.HardSphere.AlexanderPrescribedClosedPhysicalPrefix
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderObservationLayers
+public import Boltzmann.HardSphere.AlexanderPrescribedClosedPhysicalPrefix
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixRealization
 
 /-!
 # An actual event-layer completion of the literal prescribed prefix
@@ -18,6 +20,8 @@ are preserved or that Definition 3.8 determines unique initial links. The
 printed governing-rule comparison and the zero-layer first-band problem
 remain separate. The physical reduction is assembled in the next module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopBackwardPrefixSurface
-import Boltzmann.Molecule.Definition73BackwardRawTopReadback
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopBackwardPrefixSurface
+public import Boltzmann.Molecule.Definition73BackwardRawTopReadback
 
 /-!
 # The last actual C surface, with literal global ends and the full raw state
@@ -23,6 +25,8 @@ integrating the first top phase does not preserve that phase if it is also
 an original fixed end. This is not a general retained-fixed-top, mixed
 bottom/top, unrestricted Delta or complete Proposition 8.14 theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

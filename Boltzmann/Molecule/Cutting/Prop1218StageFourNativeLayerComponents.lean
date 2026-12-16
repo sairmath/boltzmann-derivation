@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourRetainedLayerComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourRetainedLayerComponents
 
 /-!
 # Original identities of native retained layer components
@@ -8,6 +10,8 @@ the removed set. Exact parenthood and restricted connectivity transport its
 component relation in both directions, yielding a literal component
 injection into the original layer components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

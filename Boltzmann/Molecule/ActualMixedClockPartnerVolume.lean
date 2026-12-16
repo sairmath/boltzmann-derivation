@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedGraphClockDomain
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import Boltzmann.Molecule.ActualMixedGraphClockDomain
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-!
 # Coefficient-one volume for actual mixed named clocks and partners
@@ -14,6 +16,8 @@ This is the coordinate-volume step for the SAME T and V preimages, not
 normal marginalization, a sphere-mass factor, a source law, support proof,
 kernel permutation or an interchange of an integral and a supremum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -103,6 +107,7 @@ private theorem measurePreserving_partners (selection : Selection tree) (d : ℕ
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 /-- Exact product-volume transport to the SAME original projected-clock
 carrier and the SAME canonical Euclidean outputName used by the Y factory.

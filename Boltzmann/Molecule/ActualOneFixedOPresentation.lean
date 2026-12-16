@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualThreeNativePairing
+module
+
+public import Boltzmann.Molecule.ActualThreeNativePairing
 
 /-!
 # Actual whole-{3} nonowner copies have a native one-fixed O presentation
@@ -20,6 +22,8 @@ This is only the finite presentation input to the retained bottom/top O
 kernel consumer. It asserts neither source symmetry nor a measure law.
 Ignored draft, uncompiled; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -138,7 +142,7 @@ theorem exists_native_oneFixed_O_presentation
       (if side = .bottom then p.topEdgeAtSlot 0 else p.bottomEdgeAtSlot 0) := by
     cases hside : side with
     | bottom =>
-        simp only [hside, if_true] at anchor ⊢
+        simp only [hside, ite_true] at anchor ⊢
         rw [anchor] at pair
         rcases pair.2.2 with forward | backward
         · exact (terminalWellFormed tree terminal).linePathWellFormed.oSerialNext_right_unique
@@ -148,7 +152,7 @@ theorem exists_native_oneFixed_O_presentation
               ((bottom _).mpr (Or.inl rfl)) (by rw [pair.1]; simp)
               atom backward.2.1)
     | top =>
-        simp only [hside, reduceCtorEq, if_false] at anchor ⊢
+        simp only [hside, reduceCtorEq, ite_false] at anchor ⊢
         rw [anchor] at pair
         rcases pair.2.2 with forward | backward
         · exact False.elim

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ActualOutputNormal
+module
+
+public import Boltzmann.HardSphere.ActualOutputNormal
 
 /-!
 # Joint measurability of the actual output normal
@@ -11,6 +13,8 @@ direction may vary. The equality diagonal uses the given fixed unit
 normal; its complement uses the normalized difference. No nonzero
 displacement, finite measure or continuous-frame premise is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

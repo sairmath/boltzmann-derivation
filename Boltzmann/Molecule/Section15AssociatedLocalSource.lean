@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15LocalLayerRenumbering
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.Section15LocalLayerRenumbering
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 
 /-!
 # The original associated history on exact local layers
@@ -17,6 +19,8 @@ Its purpose is to reuse proved event geometry with the actual shifted
 associated clock and with label agreement derived from that same reduction.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -32,12 +36,11 @@ private theorem local_prescribed_window (data : MoleculeData) (tau : ℝ≥0)
   rw [← data.section15LocalLayers_window tau layer]
   by_cases earlier : (section15LocalLayerEquiv data.layers.bounds layer).1 <
       data.section15LocalLayers.layers.bounds.ellHi
-  · simp only [prescribedLayerTimeWindow, earlier, if_pos]
-    rfl
+  · simp only [prescribedLayerTimeWindow, earlier, ite_eq_left]
   · have last : (section15LocalLayerEquiv data.layers.bounds layer).1 =
         data.section15LocalLayers.layers.bounds.ellHi :=
       le_antisymm (AtomLayer.le_upper _) (le_of_not_gt earlier)
-    simp only [prescribedLayerTimeWindow, earlier, if_false, layerTimeWindow]
+    simp only [prescribedLayerTimeWindow, earlier, ite_false, layerTimeWindow]
     rw [last]
     rfl
 

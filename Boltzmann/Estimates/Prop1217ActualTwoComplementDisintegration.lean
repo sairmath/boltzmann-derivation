@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTwoAncestorCompatibility
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTwoAncestorCompatibility
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
 
 /-!
 # Remove an actual Two terminal and reconstruct its exact joint source
@@ -17,6 +19,8 @@ to supply the omitted Two input. Every measurable joint observable is
 retained; no independence or normalization of the complementary marginal
 is asserted. Its identification with other native child laws remains open.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,7 +100,7 @@ theorem q1217_actual_two_complement_disintegration
     (measurable_definition73RestrictFixedPhase d data.incidence).comp measurable_fst
   have measurableErase : Measurable erase := by
     refine measurableFixed.prodMk ?_
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro other
     exact (measurable_pi_apply other.val).comp measurableInputs
   have measurablePast : Measurable (fun context : Context =>
@@ -104,7 +108,7 @@ theorem q1217_actual_two_complement_disintegration
           terminalEquivFin tree part < terminalEquivFin tree terminal} =>
         context.2 ⟨earlier.val,
           fun equal => (ne_of_lt earlier.property) (congrArg (terminalEquivFin tree) equal)⟩) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro earlier
     exact (measurable_pi_apply (⟨earlier.val,
       fun equal => (ne_of_lt earlier.property) (congrArg (terminalEquivFin tree) equal)⟩ :

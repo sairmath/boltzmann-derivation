@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFiniteLayerRefinement
-import Boltzmann.Estimates.ActualThinPrefixSingleRoot
+module
+
+public import Boltzmann.Estimates.ActualFiniteLayerRefinement
+public import Boltzmann.Estimates.ActualThinPrefixSingleRoot
 
 /-!
 # The original total R for actual finite refinement and single-root exceptions
@@ -18,6 +20,8 @@ This is the actual ordered deletion-phase consumer, not a construction of
 simultaneously valid thin indices or a claim that all P12.9 clauses close.
 Original fullness remains explicit; no target-F or total-budget premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

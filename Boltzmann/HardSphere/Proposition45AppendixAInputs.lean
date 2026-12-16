@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedDynamicsAESemigroupData
-import Boltzmann.HardSphere.ContactBoundaryNull
-import Boltzmann.HardSphere.TruncatedDomainAEOfProposition45
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamicsAESemigroupData
+public import Boltzmann.HardSphere.ContactBoundaryNull
+public import Boltzmann.HardSphere.TruncatedDomainAEOfProposition45
 
 /-!
 # Proposition 4.5 from the Appendix-A inputs
@@ -31,6 +33,8 @@ The forward invariance of the good set is a field of the E-input: on
 Appendix A's exceptional set, which is defined by the collision behaviour of
 the trajectory through a point, it is part of the construction of that set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

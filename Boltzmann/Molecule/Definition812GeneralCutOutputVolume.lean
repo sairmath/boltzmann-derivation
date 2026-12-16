@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
-import Boltzmann.Molecule.Definition812GeneralCutPhaseVolume
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseVolume
 
 /-!
 # Actual general-cut output integration volumes
@@ -18,6 +20,8 @@ Their dependent anchor prescription, original singular factors, whole
 strict domain, SAME Q and the ordered operator identity remain separate.
 Cross-side initial links are not silently assigned to an output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

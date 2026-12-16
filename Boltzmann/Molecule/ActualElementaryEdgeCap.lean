@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+module
+
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
 
 /-!
 # Actual terminal edge counts for Proposition 9.9
@@ -30,6 +32,8 @@ constant. This file does not remove coordinates, construct the contraction
 matrix P, prove its exploration termination, or claim Proposition9.9.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ private theorem canonical_edgeCount_le_four_atoms_or_one
   change target.incidence.edgeCount ≤
     if target.incidence.atomCount = 0 then 1 else 4 * target.incidence.atomCount
   by_cases zero : target.incidence.atomCount = 0
-  · simpa only [if_pos zero] using
+  · simpa only [ite_eq_left zero] using
       (canonical_zero_atoms_edgeCount_eq_one source wellFormed component zero).le
   · have targetWellFormed : target.WellFormed :=
       ComponentRestrictionConstruction.canonicalRestrictionWellFormed wellFormed {component}
@@ -122,7 +126,7 @@ private theorem canonical_edgeCount_le_four_atoms_or_one
       targetWellFormed.linePathWellFormed targetWellFormed.atomsHaveTwoTopPorts
       targetWellFormed.atomsHaveTwoBottomPorts
     simp only [Identity.card, emptySet, Finset.card_empty] at edgeCount bondCount
-    simp only [if_neg zero]
+    simp only [ite_eq_right zero]
     omega
 
 private theorem atomCount_le_two_of_elementary
@@ -180,9 +184,9 @@ theorem terminal_edgeCount_le_eight_of_elementary_or_empty
     (terminalData tree terminal).incidence.edgeCount ≤ 8 := by
   have bound := terminal_edgeCount_le_four_atoms_or_one tree terminal
   by_cases zero : (terminalData tree terminal).incidence.atomCount = 0
-  · simp only [if_pos zero] at bound
+  · simp only [ite_eq_left zero] at bound
     omega
-  · simp only [if_neg zero] at bound
+  · simp only [ite_eq_right zero] at bound
     have elementary := shape.resolve_right zero
     have atoms := atomCount_le_two_of_elementary _ elementary
     omega

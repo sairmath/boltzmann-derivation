@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
-import Boltzmann.Estimates.Prop1217ActualFreeChoiceThreePortReflection
-import Boltzmann.Estimates.Prop1217ActualDensePrimitiveFamily
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
+public import Boltzmann.Estimates.Prop1217ActualFreeChoiceThreePortReflection
+public import Boltzmann.Estimates.Prop1217ActualDensePrimitiveFamily
 
 /-!
 # The dense original family and retained charges come from one refinement
@@ -12,6 +14,8 @@ indices produce the disjoint dense original family, while the original
 charged count is retained on that same output. The existing point readers
 and original epsilon, layer, incidence and pair ownership are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

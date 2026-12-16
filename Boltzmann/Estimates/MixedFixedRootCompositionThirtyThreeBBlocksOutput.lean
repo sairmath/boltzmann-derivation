@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocks
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksOutput
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocks
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksOutput
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
 
 /-!
 # Extended refined co-spines of a qualified Proposition 9.7 output
@@ -33,6 +35,8 @@ classified `{33B}` component with two parallel bonds would have no two-sided
 leaf geometry; this case is not covered. No analytic identity, estimate or
 signed statement is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

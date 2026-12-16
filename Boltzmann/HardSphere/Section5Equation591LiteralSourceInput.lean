@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation588InitialForestWeight
-import Boltzmann.HardSphere.Section5Equation591NativeUnsignedQ
+module
+
+public import Boltzmann.HardSphere.Section5Equation588InitialForestWeight
+public import Boltzmann.HardSphere.Section5Equation591NativeUnsignedQ
 
 /-!
 # Original literal-L and birth-density input in (5.87)
@@ -12,6 +14,8 @@ inverse T1 uses no arbitrary weight or supplied input-equality premise.
 This does not assert the missing prescribed-flow composition or source
 class sum identity on the unrestricted independently selected domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

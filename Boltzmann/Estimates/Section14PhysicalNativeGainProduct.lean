@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SelectedGainFamily
-import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
+module
+
+public import Boltzmann.Estimates.Section14SelectedGainFamily
+public import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
 
 /-!
 # Actual native gain integrals pay the original recollision exponent
@@ -13,6 +15,8 @@ readback laws. No product of fiber integrals is identified with an ancestor
 integral here. That source composition is a separate remaining obligation.
 Consumer: the reserved gain product in (14.28), P6.1 and Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,7 +136,7 @@ theorem physical_choice_two_native_gain_product
     mul_nonneg (Real.rpow_nonneg positive.le _) (Real.rpow_nonneg (abs_nonneg _) _)
   calc
     _ ≤ ∏ _i : I, ENNReal.ofReal (epsilon ^ initialLinkUpsilon d * |Real.log epsilon| ^ E) :=
-      Finset.prod_le_prod' (fun i _ => (gains i).2.2)
+      Finset.prod_le_prod (fun i _ => (gains i).2.2)
     _ = ENNReal.ofReal ((epsilon ^ initialLinkUpsilon d) ^ Fintype.card I *
         |Real.log epsilon| ^ (E * Fintype.card I)) := by
       rw [← ENNReal.ofReal_prod_of_nonneg (fun _ _ => nonnegative), Finset.prod_const, Finset.card_univ, mul_pow,

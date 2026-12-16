@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedCutNoTwo
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedCutMultigraph
-import Boltzmann.Molecule.Cutting.Proposition1210ActualFourCount
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedSubset
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedCutNoTwo
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedCutMultigraph
+public import Boltzmann.Molecule.Cutting.Proposition1210ActualFourCount
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedSubset
 
 /-!
 # Proposition 12.11's two actual marked-cut bounds
@@ -17,6 +19,8 @@ inequalities are proved on that same run and passed to `p1211_1221`; neither
 the target hypotheses, a count conclusion, nor the run is an input.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

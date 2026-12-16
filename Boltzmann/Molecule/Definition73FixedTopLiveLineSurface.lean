@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSurface
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSurface
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # Actual two-line reverse contact with a fixed top anchor and spectators
@@ -18,6 +20,8 @@ carriers cause no exception. No spectator source law, independent marginal,
 null-fiber conditioning, Markov normalization, mixed prescribed bottom/top
 kernel, or global Proposition 8.14 claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -187,7 +191,7 @@ def reverseLiveMeasure (epsilon : ℝ) (anchor : PhasePoint d) (spectators : Res
       (point.2.1, (point.2.2,
         topState first second distinct anchor spectators point.1)))
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ODeletionExactLayerClusterRank
-import Boltzmann.Molecule.ActualOffLayerRecollision
-import Boltzmann.Molecule.LayerCutCSkeletonAnchors
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerClusterRank
+public import Boltzmann.Molecule.ActualOffLayerRecollision
+public import Boltzmann.Molecule.LayerCutCSkeletonAnchors
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # Individual exact cluster ranks under an actual off-layer O-deletion
@@ -20,6 +22,8 @@ correspondence proves its integer rank equality, including C-empty fibers.
 No whole-layer sum is used to infer a termwise equality; no forest, cap,
 fullness, target-source-family or graph-correspondence premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

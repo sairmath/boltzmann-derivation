@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedJointActualFreeSource
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedJointActualFreeSource
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
 
 /-!
 # Explicit outgoing mixed kernel from the actual free source
@@ -15,6 +17,8 @@ and actual cutoff readback, tested on measurable indicators. It does not
 restrict any outer null set to a fiber or identify an arbitrary ancestor
 with an independent tail law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,7 +113,7 @@ theorem q1217_actual_outgoing_mixed_native_joint_kernel
     isSFiniteKernel_retainedFixedBottomKernel freeSchedule freePresentations epsilon
   let bottom := fun (fixed : Boundary) (_ : FixedBottomEdge free) => (fixedChart fixed).1
   have hbottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _
     exact fixedChart.measurable.fst
   let freeSource := freeKernel.comap bottom hbottom

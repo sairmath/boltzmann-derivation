@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutOccurrenceFibers
-import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
+module
+
+public import Boltzmann.HardSphere.LayerCutOccurrenceFibers
+public import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
 
 /-!
 # Exact original lifespans of actual cut-sequence candidate lines
@@ -17,6 +19,8 @@ and the original lifespan recovery in (5.87)--(5.88), pages 57--58. All
 atom-free lines are retained by the supplied source ExactF lifespan field.
 No edge recovery, target incidence isomorphism or class equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -176,7 +180,6 @@ theorem layerCutCandidate_finishLayer
     change (if M.data.layers.LineCrossesAt
       ((M.data.layerCutLineEquivIdentity physical).symm occurrence.1.2).1 physical then _ else _) = _
     rw [sameOwner]
-    rfl
   change FinishLayer.exactCode (equation588CandidateFinishLayer sequence line) =
     FinishLayer.exactCode (M.data.layers.finishLayer originalLine)
   unfold equation588CandidateFinishLayer Section15StructuralEngine.equation588CandidateFinishLayer
@@ -196,7 +199,7 @@ theorem layerCutCandidate_finishLayer
         rw [finish] at bound
         change physical.1 + 1 ≤ last.1 at bound
         omega
-      rw [if_neg notCrossing]
+      rw [ite_eq_right notCrossing]
       exact congrArg some (sameIndex.trans lastIndex)
   | rootSentinel =>
       rw [finish] at lastIndex
@@ -206,7 +209,7 @@ theorem layerCutCandidate_finishLayer
         · rw [currentIndex]
           exact AtomLayer.le_upper (M.data.layers.startLayer originalLine)
         · simp [finish, FinishLayer.StrictlyAfter]
-      rw [if_pos crossing]
+      rw [ite_eq_left crossing]
       rfl
 
 end

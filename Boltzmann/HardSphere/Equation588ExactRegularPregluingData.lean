@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+module
+
+public import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
 
 /-!
 # First-piece initial-link boundary for equation (5.88)
@@ -13,6 +15,8 @@ construct an incidence quotient, insert bonds, glue lifespans, prove global
 clause (1d), or construct the molecule on the right-hand side of equation
 (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

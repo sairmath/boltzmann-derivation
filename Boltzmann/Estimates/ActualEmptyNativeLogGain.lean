@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualEmptyNativeBoxWeight
-import Boltzmann.Estimates.ActualEmptyWeightedLogGain
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Estimates.ActualEmptyNativeBoxWeight
+public import Boltzmann.Estimates.ActualEmptyWeightedLogGain
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # One actual empty native box gains the original initial-link exponent
@@ -19,6 +21,8 @@ No generic ball-volume/log-absorption proof, source identity premise,
 finite continuation, joint factorization or independent per-empty gain
 is added. Verification evidence is recorded in the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -197,8 +201,8 @@ theorem normalized_actualSource_initialLink_box_log_gain
         (if ‖(state.1 edge).1 - externalCenter‖ ≤ epsilon ^ (1 - u)
           then 1 else epsilon ^ u)
       by_cases close : ‖(state.1 edge).1 - externalCenter‖ ≤ epsilon
-      · simp only [if_pos close, if_pos (close.trans radiusEnlargement), le_refl]
-      · rw [if_neg close]
+      · simp only [ite_eq_left close, ite_eq_left (close.trans radiusEnlargement), le_refl]
+      · rw [ite_eq_right close]
         split_ifs
         · exact farLeOne
         · exact le_rfl

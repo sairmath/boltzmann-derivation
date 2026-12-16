@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # The deleted C-skeleton under one O-deletion
@@ -15,6 +17,8 @@ is exactly membership in the two boundary slots of the oriented C-skeleton
 edge.  This formulation is insensitive to how many raw O-edges are collapsed
 by the deletion while retaining the two slots of loops.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

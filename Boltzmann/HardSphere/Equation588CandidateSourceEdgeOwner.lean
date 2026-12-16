@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeMembership
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeMembership
 
 /-!
 # Equation (5.88): candidate source-segment edge owners
@@ -13,6 +15,8 @@ This is only the inclusion from one source segment into its final owner fiber.
 It does not prove reverse coverage, cross-piece disjointness, splice nodup,
 `LinePathWellFormed`, a molecule, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

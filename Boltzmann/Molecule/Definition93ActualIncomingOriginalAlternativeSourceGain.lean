@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedWeightedSource
-import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisWeightedSource
-import Boltzmann.Molecule.Definition93ActualSmallAxisIncomingSourceGain
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedWeightedSource
+public import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisWeightedSource
+public import Boltzmann.Molecule.Definition93ActualSmallAxisIncomingSourceGain
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # The original clock alternative covers every incoming contact branch
@@ -29,6 +31,8 @@ clock map, assumed branch estimate, L1 or source identity is used. The
 explicit original second-clock witness and native mixed-fixed cut (9.26)
 reconstruction remain separate; this is not complete Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectionComplete
-import Boltzmann.Molecule.Cutting.ToyLayerIncidence
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
-import Boltzmann.Molecule.Cutting.Cut
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectionComplete
+public import Boltzmann.Molecule.Cutting.ToyLayerIncidence
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
+public import Boltzmann.Molecule.Cutting.Cut
 
 /-!
 # Original layer geometry of the selected submolecule
@@ -13,6 +15,8 @@ existing free-side restriction forms. In particular no deletion-state form
 is silently substituted for that restriction. The separate paired-bond claim
 is not asserted by these theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

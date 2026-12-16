@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Original single-empty-end source and its literal normalization
@@ -13,6 +15,8 @@ No event time, flux, sphere, support bound, or extra source-law premise is
 inserted. All real epsilon and natural dimensions retain the existing
 totalized integer-power convention. The source remains regular-only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ theorem scheduledJointMeasure_eq_map_seed
       (fun phase : PhasePoint d =>
         definition73BottomSeed (fun _ : M.BottomEnd => phase)) :=
     measurable_definition73BottomSeed.comp
-      (measurable_pi_lambda _ (fun _ => measurable_id))
+      (Measurable.of_eval (fun _ => measurable_id))
   apply Measure.ext_of_lintegral _
   intro Q hQ
   rw [schedule.lintegral_definition73ScheduledRegularJointMeasure presentations epsilon hQ,
@@ -139,7 +143,7 @@ theorem lintegral_fullRegularAssociated_normalized
       (fun phase : PhasePoint d =>
         definition73BottomSeed (fun _ : M.BottomEnd => phase)) :=
     measurable_definition73BottomSeed.comp
-      (measurable_pi_lambda _ (fun _ => measurable_id))
+      (Measurable.of_eval (fun _ => measurable_id))
   have source : ∫⁻ input, Q input
         ∂schedule.definition73FullRegularAssociatedMeasure full hpath presentations epsilon =
       ∫⁻ state, Q (chart.symm state)

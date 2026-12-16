@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveRefinement
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveRefinement
 
 /-!
 # Section 15: the literal two-branch nonprimitive time splitting
@@ -14,6 +16,8 @@ Physical support order, chronological trace realization, and transport
 through the complete cut executor remain explicit. These local branches
 are not a replacement error function or an equation-(3.20) claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

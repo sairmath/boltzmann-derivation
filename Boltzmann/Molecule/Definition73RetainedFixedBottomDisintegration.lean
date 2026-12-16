@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
+public import Mathlib.Probability.Kernel.Composition.Prod
 
 /-!
 # Actual fixed-bottom disintegration with all original fixed labels retained
@@ -23,6 +25,8 @@ and its independently constructed residual-Dirac realization. It does not
 prove an unrestricted Delta identity, a pointwise density in fixed-top
 parameters, the independent source/cut gluing identity, or Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -60,16 +64,16 @@ def bottomSplit (d : ℕ) (M : RawIncidence) :
     (fun _ : M.BottomEnd => PhasePoint d)
     (fun edge => edge.1 ∈ M.fixedEndEdges)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance fixedBottomVolume_sigmaFinite :
+instance fixedBottomVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FixedBottomPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance complementBottomVolume_sigmaFinite :
+instance complementBottomVolume_sigmaFinite :
     SigmaFinite (volume : Measure (ComplementBottomPhase d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -114,7 +118,7 @@ def fixedBottomReader (state : Definition73AllEdgeRealAssociatedVariables d M) :
 
 theorem measurable_fixedBottomReader :
     Measurable (fixedBottomReader (d := d) (M := M)) := by
-  exact measurable_pi_lambda _ fun edge =>
+  exact Measurable.of_eval fun edge =>
     (measurable_pi_apply edge.1.1).comp measurable_fst
 
 /-- Fixed-bottom coordinates are the first genuine bottom-partition block. -/

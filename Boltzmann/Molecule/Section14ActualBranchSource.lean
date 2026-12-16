@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14ZeroTreeInputSource
-import Boltzmann.Molecule.Section14ActualBranchParameterLaw
-import Boltzmann.Molecule.Section14DescendantNativeCoordinates
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeInputSource
+public import Boltzmann.Molecule.Section14ActualBranchParameterLaw
+public import Boltzmann.Molecule.Section14DescendantNativeCoordinates
 
 /-! # Proposition 14.4: literal actual child source on its original parameter branch -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

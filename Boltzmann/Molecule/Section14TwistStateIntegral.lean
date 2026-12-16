@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14Twist
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Section14Twist
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
 
 /-!
 # Proposition 14.2: retain every other edge and every actual atom time
@@ -16,6 +18,8 @@ states: collision and overlap generally have different outgoing phases.
 No new integral kernel is constructed. Global physical realization,
 chronological composition and the original class sum remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

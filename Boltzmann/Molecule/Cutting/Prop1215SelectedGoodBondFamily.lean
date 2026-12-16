@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedYBondCounted
-import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBondCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedYBondCounted
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBondCount
 
 /-!
 # One actual original S3 family with counted lower endpoints
@@ -9,6 +11,8 @@ The resulting single injective family has original lower components that
 satisfy the two-boundary test. Its choice is independent of the earlier
 arbitrary candidate family and is passed explicitly to later consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

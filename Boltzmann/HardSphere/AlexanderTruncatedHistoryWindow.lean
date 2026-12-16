@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
 
 /-!
 # The computed truncation rule is constant on a free-flight history window
@@ -8,6 +10,8 @@ includes the old observation and excludes the new one, exactly matching
 incoming values. This is not a restart that erases the past, and does not
 assert a semigroup for truncated dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

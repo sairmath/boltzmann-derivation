@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
 
 /-!
 # Original current-layer particle occurrence through complete O-deletion
@@ -8,6 +10,8 @@ root finish sentinel. The SAME composed line map therefore preserves and
 reflects occurrence in each original layer. No atom incidence, fullness or
 extra lifespan coverage is imposed on the line, so empty lines are kept.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

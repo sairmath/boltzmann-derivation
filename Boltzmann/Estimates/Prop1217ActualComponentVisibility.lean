@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualComponentStateReaders
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentStateReaders
 
 /-!
 # Literal visibility and retention inside complete components
@@ -8,6 +10,8 @@ path, including all its intermediate edges. A visible original atom is
 retained whenever the owner of its sight port is retained. These facts
 construct the complete component of a paired native leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # Canonical second steps for distinct-atom O-deletion peaks
@@ -10,6 +12,8 @@ strands.  This file proves that a second O-site at a distinct atom survives
 that surgery even when the sites share one or two bonds.  It then constructs
 both canonical second deletions.  No final-target coherence is assumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

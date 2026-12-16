@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyChildBound
-import Boltzmann.Molecule.Cutting.ToyProper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyChildBound
+public import Boltzmann.Molecule.Cutting.ToyProper
 
 /-!
 # The lowest atoms used in Propositions 11.7 and 11.14
@@ -9,6 +11,8 @@ A component of the original induced carrier `X` has at most one atom without
 an `X` child, provided each `X` atom has at most one `X` child. The injection
 below sends each such atom to its actual induced component class.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

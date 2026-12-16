@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceHighLevelFirstLayer
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitAssemblyFamily
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceHighLevelFirstLayer
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitAssemblyFamily
 
 /-!
 # The first-layer recurrence constructors from source-coherent reindexing
@@ -37,6 +39,8 @@ the regular and upper analytic families, the upper naturality family, and the
 supplied Tonelli assembly -- is carried through verbatim, and the conclusion is
 the same boundary at the same arguments.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

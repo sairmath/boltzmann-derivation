@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutConnections
-import Boltzmann.Molecule.LayerCutInitialLinkIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutConnections
+public import Boltzmann.Molecule.LayerCutInitialLinkIncidence
 
 /-!
 # Exact regular-clause transport with the bottom boundary retained
@@ -11,6 +13,8 @@ Clause (1d) is transported at the ORIGINAL bottom only: every singleton
 cut selects its own bottom branch, so no above-layer predecessor clause
 is silently replaced by a statement about the cut's initial links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,7 @@ theorem layerCutDefinition320ClauseDAt_bottom_iff (data : MoleculeData)
   change (data.layerCutMoleculeData h layer).Definition320ClauseDAt
     (data.layerCutMoleculeData_wellFormed h layer) (data.layerCutSoleLayer layer) ↔
     data.Definition320ClauseDAt h layer
-  erw [Definition320ClauseDAt, if_pos soleBottom, Definition320ClauseDAt, if_pos rfl]
+  erw [Definition320ClauseDAt, ite_eq_left soleBottom, Definition320ClauseDAt, ite_eq_left rfl]
   constructor
   · intro clause line crossing
     let original : data.ExactLayerLine layer :=
@@ -177,7 +181,7 @@ theorem layerCutDefinition320ClauseDAt_of_ne_one_iff (data : MoleculeData)
         data.ConnectedToAnotherCrossingLine layer line := by
   have soleBottom : data.layerCutSoleLayer layer =
       (data.layerCutMoleculeData h layer).layers.bounds.bottom := Subtype.ext rfl
-  erw [Definition320ClauseDAt, if_pos soleBottom]
+  erw [Definition320ClauseDAt, ite_eq_left soleBottom]
   constructor
   · intro clause line crossing
     let original : data.ExactLayerLine layer :=

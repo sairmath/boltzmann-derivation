@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedNativePhysicalWeight
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+module
+
+public import Boltzmann.HardSphere.Section5RetainedNativePhysicalWeight
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
 
 /-!
 # Actual native raw operators for independent retained presentations
@@ -9,6 +11,8 @@ laws identify all raw predecessors. The complete retained weight identity
 then gives the original signed operator covariance on one output conull
 set before all densities, across independent ambient sectors.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -31,8 +35,8 @@ theorem ae_nativeGeometricRawOperator_iso
             (fun initial => density (iso.configurationEquiv d initial)) output := by
   let P : Configuration d target.incidence.lineCount ≃ᵐ Configuration d source.incidence.lineCount := {
     toEquiv := iso.configurationEquiv d
-    measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-    measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _) }
+    measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+    measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _) }
   have preserving : MeasurePreserving P volume volume := by
     convert volume_measurePreserving_piCongrLeft
       (fun _ : Fin source.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93TwoContactAffineTube
-import Boltzmann.HardSphere.NonunitAffineVelocityTubeVolume
+module
+
+public import Boltzmann.Molecule.Definition93TwoContactAffineTube
+public import Boltzmann.HardSphere.NonunitAffineVelocityTubeVolume
 
 /-!
 # Actual incoming angular contacts and their native velocity volume
@@ -23,6 +25,8 @@ is only the incoming j=2 branch, legal for both C and O; the C normal and
 perpendicular joint angular cases and the two-atom cut law remain separate.
 Dimension one and zero radii are retained, with no transverse gain in d=1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

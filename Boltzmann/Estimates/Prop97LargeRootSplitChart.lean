@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop123Tree
-import Boltzmann.Molecule.ActualSplittingOperationTree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Tree
+public import Boltzmann.Molecule.ActualSplittingOperationTree
 
 /-!
 # Proposition 12.3, large root: the near/far splittings read through a chart
@@ -33,6 +35,8 @@ measurable certification of the whole tree.
 Nonclaims: no goodness, no count of good molecules, no part of
 Proposition 9.7 or of the large-root producer is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

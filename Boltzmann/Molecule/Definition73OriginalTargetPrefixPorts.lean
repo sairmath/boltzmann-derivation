@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixAtomLayers
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixAtomLayers
 
 /-!
 # Literal original-target ports and all physical lines of a strict prefix
@@ -24,6 +26,8 @@ particular, two word ports sharing a bond have NOT yet been proved to map
 to the same original edge. The strict cutoff and C1597's Footnote-6 capped
 layer interpretation remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

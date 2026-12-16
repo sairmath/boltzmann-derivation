@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSubsetNullImages
-import Boltzmann.HardSphere.Section5EmptyCComplement
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetNullImages
+public import Boltzmann.HardSphere.Section5EmptyCComplement
 
 /-!
 # Actual forward null images on every literal particle subset
@@ -9,6 +11,8 @@ C carrier for its coordinate chart. The existing empty-word molecule gives
 that chart on every subset, including the empty subset; no dynamics are
 changed and no new flow or collision construction is introduced.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # The actual final truncation gap in the Proposition 6.3 norm
@@ -15,6 +17,8 @@ No molecular estimate, small-error bound, supplied L1, pointwise version of
 an AE identity, or replacement error function is introduced. The extended
 norm equality does not by itself assert a quantitative rate or finiteness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

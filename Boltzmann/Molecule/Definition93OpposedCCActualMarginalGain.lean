@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCActualNativeDensityGain
-import Boltzmann.Molecule.Definition93OpposedCCBoundaryDensity
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCActualNativeDensityGain
+public import Boltzmann.Molecule.Definition93OpposedCCBoundaryDensity
 
 /-!
 # Actual opposed C/C marginal domination from original support
@@ -20,6 +22,8 @@ original signed layer widths. Arbitrary nonnegative B, including infinity,
 is allowed. This is not an every-prescribed physical fiber, an unrestricted
 Delta identity or the complete signed/logarithmic paper conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

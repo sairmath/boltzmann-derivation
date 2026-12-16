@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
-import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
-import Mathlib.Logic.Equiv.PartialEquiv
+module
+
+public import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+public import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
+public import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Actual single-contact partial equivalences on the original line carrier
@@ -18,6 +20,8 @@ No contact time, normal, map, or inverse is supplied as a new hypothesis.
 This is a single branch; no chronological word, chosen physical-flow cover,
 or complete prescribed-flow integral formula is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

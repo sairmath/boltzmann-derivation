@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+public import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
 
 /-!
 # The actual atom-free BODY event
@@ -13,6 +15,8 @@ The explicit regular assembly constructs their complete reduction.
 Single-particle coordinates also prove the original particle-line reader
 and Footnote 7. No actual molecule event is assumed as a producer input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -129,7 +133,7 @@ theorem ae_clusterSupportIndicator_atomFree
       (fun _ event => actualTopologicalMoleculeEvent_of_footnoteEvent hd positive event)
   filter_upwards [ae_all_iff.mpr each] with initial events
   unfold Section5ActualAE.Topological.clusterSupportIndicator
-  exact Finset.prod_eq_one (fun cluster _ => if_pos (events cluster))
+  exact Finset.prod_eq_one (fun cluster _ => ite_eq_left (events cluster))
 
 /-- BODY and the full original ordered-contact factor are one AE at zero
 atoms. BODY is proved from the actual selected trajectories above. -/

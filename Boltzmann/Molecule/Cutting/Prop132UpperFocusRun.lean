@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseRun
 
 /-!
 # Actual finite 2CONNUP frozen-focus sweep
@@ -9,6 +11,8 @@ fixed. Each recorded choice is highest among the surviving focus atoms
 and uses the prescribed current-state pair test. Cardinal descent produces
 the original elementary Run and the literal terminal UD partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

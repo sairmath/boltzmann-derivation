@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # Literal components of Definition 12.14 V
@@ -8,6 +10,8 @@ to the target. Its own component type therefore embeds into the original
 lower component type, with identical atom sets and precisely that range.
 This keeps the printed G component identities available to Option 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

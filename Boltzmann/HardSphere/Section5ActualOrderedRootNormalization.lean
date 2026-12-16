@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
-import Boltzmann.Molecule.FiniteTouchRank
+module
+
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
+public import Boltzmann.Molecule.FiniteTouchRank
 
 /-!
 # Increasing normalization of all labels of an actual component
@@ -15,6 +17,8 @@ underlying molecule data are unchanged. When every original root precedes
 every nonroot, the normalized roots are exactly the initial root interval.
 This is the normalization needed for the actual equation-(5.61) class scalar.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

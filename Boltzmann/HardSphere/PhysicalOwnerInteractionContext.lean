@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
-import Boltzmann.HardSphere.Definition529ActualComponentInteractionContext
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
+public import Boltzmann.HardSphere.Definition529ActualComponentInteractionContext
 
 /-!
 # Genuine contexts for independently computed physical owner AL-prime
@@ -22,6 +24,8 @@ existing full physical split link stays explicit. This is one actual
 context field, not a new local retained boundary, associated transport,
 prescribed flow, or operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

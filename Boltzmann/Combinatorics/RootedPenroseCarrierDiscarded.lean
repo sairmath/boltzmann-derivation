@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierRegions
-import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierRegions
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 
 /-!
 # Actual discarded clusters and internal edges under carrier renaming
@@ -11,6 +13,8 @@ not a supplied residual region. Every endpoint and root is covered by the
 same CarrierIso. No component-deletion locality, actual physical factor,
 forbidden-set, or operator identity is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

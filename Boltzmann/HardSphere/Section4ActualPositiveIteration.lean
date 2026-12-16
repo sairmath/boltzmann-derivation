@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section4ActualAEIteration
+module
+
+public import Boltzmann.HardSphere.Section4ActualAEIteration
 
 /-!
 # Positive and signed expressions for the same actual ordered transport
@@ -9,6 +11,8 @@ including on the stationary exceptional fallback. This identifies the
 positive density of (4.14) with the real density used in (4.13), without
 inhabiting the legacy total-dynamics or semantic-oracle records.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperation
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperation
 
 /-!
 # No parallel ov-segments in either actual cut output
@@ -10,6 +12,8 @@ so the original no-parallel-segment assumption passes to either output.
 The free and fixed outputs retain their independently constructed serial
 line carriers; no original line carrier or output hypothesis is reused.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.Molecule.Cutting.ToyLineCycle
+module
+
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.Molecule.Cutting.ToyLineCycle
 
 /-!
 # Actual closed-prefix roots for the author-corrected initial support
@@ -12,6 +14,8 @@ needed by the actual Proposition 12.9(8) exception producer used in the
 Proposition 12.15/12.17 initial branch. No support conclusion or single-root
 vanishing is added as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -127,7 +131,7 @@ private theorem initialGain_closedPrefix_roots_alternative
       have hlocalUpper := data.layers.regularClosedPrefixAtoms_contains_layer hcurrentUpper
       have hclause := hD current hcurrentUpper
       by_cases hbottom : current = data.layers.bounds.bottom
-      · rw [InitialGainSet.Definition320ClauseDAt, if_pos hbottom] at hclause
+      · rw [InitialGainSet.Definition320ClauseDAt, ite_eq_left hbottom] at hclause
         rcases hclause line (hbottom ▸ hline) with ⟨other, ho, hne, hconn⟩ | ⟨linked, hlink, hconn⟩ | hlink
         · exact Or.inl ⟨other, hbottom.symm ▸ ho, hne,
             data.incidence.toy_linesConnectedVia_mono hlocalCurrent (hbottom.symm ▸ hconn)⟩
@@ -135,7 +139,7 @@ private theorem initialGain_closedPrefix_roots_alternative
             (data.incidence.toy_linesConnectedVia_mono hlocalUpper (hbottom.symm ▸ hconn)), hlink⟩)
         · exact Or.inr (Or.inr
             ⟨line, Or.inl rfl, hlink⟩)
-      · rw [InitialGainSet.Definition320ClauseDAt, if_neg hbottom] at hclause
+      · rw [InitialGainSet.Definition320ClauseDAt, ite_eq_right hbottom] at hclause
         obtain ⟨previous, hprevious, hclause⟩ := hclause
         rcases hclause line hline with hother | hold
         · obtain ⟨other, ho, hne, hconn⟩ := hother

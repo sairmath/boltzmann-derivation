@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
-import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
-import Boltzmann.Molecule.ExactClusterIsomorphism
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
+public import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+public import Boltzmann.Molecule.ExactClusterIsomorphism
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Physical-isomorphism transport for exact Penrose carriers
@@ -17,6 +19,8 @@ Recollision multigraphs and the auxiliary deleted-cluster forest are handled
 in separate modules.  No representative predicate is declared invariant
 until all of its structural and numerical clauses have been transported.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

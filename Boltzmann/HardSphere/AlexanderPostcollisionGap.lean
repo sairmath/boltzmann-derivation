@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderLinearBadSet
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.AlexanderLinearBadSet
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # A genuine contact-free interval after an ordinary collision
@@ -11,6 +13,8 @@ unique, nongrazing unordered pair satisfies precisely this condition.
 Thus a rational checkpoint strictly after the event can be chosen inside
 a contact-free interval, as required in Alexander's countable-word argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,10 +43,10 @@ theorem finite_affineContactTimes_of_velocity_ne_zero
     have hc := congrArg (fun p : ℝ[X] => p.coeff 2) h
     simp only [p, coeff_add, coeff_C_mul_X_pow, coeff_C_mul_X, coeff_C,
       coeff_zero, reduceIte] at hc
-    rw [if_neg (by omega : (2 : ℕ) ≠ 1), if_neg (by omega : (2 : ℕ) ≠ 0),
+    rw [ite_eq_right (by omega : (2 : ℕ) ≠ 1), ite_eq_right (by omega : (2 : ℕ) ≠ 0),
       add_zero, add_zero] at hc
     exact hu (norm_eq_zero.mp (sq_eq_zero_iff.mp hc))
-  apply (Polynomial.finite_setOf_isRoot hp).subset
+  apply (Polynomial.finite_setOfPred_isRoot hp).subset
   intro t ht
   change p.eval t = 0
   rw [heval, ht, sub_self]

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
-import Boltzmann.Molecule.FixedTopIsoVolume
-import Boltzmann.Molecule.ActualEmptyCutCollapse
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
+public import Boltzmann.Molecule.FixedTopIsoVolume
+public import Boltzmann.Molecule.ActualEmptyCutCollapse
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
 
 /-!
 # Actual child invariants for singleton-or-zero fixed-subtree recursion
@@ -10,6 +12,8 @@ Only the existing actual output carriers are used. The fixed output either
 inherits every original coordinate at empty selection or is genuinely empty
 at total selection; no new copied boundary is declared harmless by assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

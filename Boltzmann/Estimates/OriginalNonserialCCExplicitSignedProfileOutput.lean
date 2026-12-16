@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OriginalNonserialCCLogNativeDensity
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
-import Boltzmann.Estimates.OriginalNonserialCCCompactProfileGain
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCLogNativeDensity
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+public import Boltzmann.Estimates.OriginalNonserialCCCompactProfileGain
 
 /-!
 # The explicit signed native density represents the original profile distribution
@@ -22,6 +24,8 @@ profile convergence at every prescribed fixed tuple, extend the compact
 profile limit to arbitrary discontinuous physical indicators, or replace
 the actual paper exponent by an arbitrary upsilon.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

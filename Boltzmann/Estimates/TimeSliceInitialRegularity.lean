@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MildJointBolControl
-import Boltzmann.Estimates.IntervalMassPropagation
+module
+
+public import Boltzmann.Estimates.MildJointBolControl
+public import Boltzmann.Estimates.IntervalMassPropagation
 
 /-!
 # Genuine normalized initial regularity of each actual time slice
@@ -21,6 +23,8 @@ weight. The finite joint coefficient is established before its real inverse
 is used. This proves admissible time-slice data, not a restarted solution,
 continuation, old/new solution identification or general class equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

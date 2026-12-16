@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
-import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
+public import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Original normalized labels of the actual candidate reduction
@@ -11,6 +13,8 @@ canonical normalized line chart, without a cardinality correspondence or a
 new label-match hypothesis. The final certificate concerns this actual
 pulled-back trajectory; it makes no prescribed-flow or nonzero-integral claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

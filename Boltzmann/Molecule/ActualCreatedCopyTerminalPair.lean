@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCutCreatedSimplePair
-import Boltzmann.Molecule.ActualTerminalRetainedSimplePair
-import Boltzmann.Molecule.Definition818ActualCreatedEventOrigin
+module
+
+public import Boltzmann.Molecule.ActualCutCreatedSimplePair
+public import Boltzmann.Molecule.ActualTerminalRetainedSimplePair
+public import Boltzmann.Molecule.Definition818ActualCreatedEventOrigin
 
 /-!
 # An actual fixed-side copied STAR follows its own creation event
@@ -20,6 +22,8 @@ selected-spine induction, not arbitrary-owner coverage or a measure law.
 No source, class-alignment, terminal-coverage or preservation premise is
 introduced. Uncompiled scratch; root owns compilation and promotion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

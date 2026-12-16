@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualRetainedComplementIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualRetainedComplementIntegral
 
 /-!
 # Original complete regular quotient terms after complementary integration
@@ -7,6 +9,8 @@ The full retained-class representative has exactly the original complementary
 particle set. Specialize the proved actual Penrose marginal without changing
 its placement, chronological weight, AL-prime factors or input density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

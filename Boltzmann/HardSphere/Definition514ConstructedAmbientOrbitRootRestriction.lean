@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitEndpoint
+module
+
+public import Boltzmann.HardSphere.Definition514ConstructedAmbientOrbitEndpoint
 
 /-!
 # The component root configurations induced by the ambient root configuration
@@ -19,6 +21,8 @@ This file defines the induced restriction and restates the endpoint and its
 premise at it.  The realized single components carry the paper's normalized
 root label set `[1]`, so the restriction places `z_r` at label `1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

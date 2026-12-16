@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # Complete original atom and port recovery from actual layer cuts
@@ -14,6 +16,8 @@ actual layer decomposition preceding (5.88), pages 57--58. These carrier
 and incidence squares do not assert edge/end recovery, a raw incidence
 isomorphism, a gluing inverse, source-class descent or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

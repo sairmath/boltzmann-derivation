@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryMaximalPieces
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryMaximalPieces
 
 /-!
 # Global maximal pieces from actual open free-flight intervals
@@ -10,6 +12,8 @@ At a participating collision, the incoming and outgoing original maximal
 pieces are different because one free-flight carrier cannot contain a
 neighborhood of its particle's velocity discontinuity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

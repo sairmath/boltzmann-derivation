@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
 
 /-!
 # Original two-fixed-top distinct-layer short-gap gain
@@ -25,6 +27,8 @@ All real delta are retained, including zero and negative totalization.
 There is no source, second-contact, time-window, profile measurability or
 L1 premise, and no unrestricted Delta or mixed-fixed-fiber conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -172,7 +176,7 @@ theorem lintegral_retainedFixedTopKernel_distinct_layer_short_le
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

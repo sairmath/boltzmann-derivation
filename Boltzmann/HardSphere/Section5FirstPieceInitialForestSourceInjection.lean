@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestAttachment
-import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestAttachment
+public import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Actual first regular sources after attaching the literal initial forest
@@ -18,6 +20,8 @@ and its support. The final representative change uses the existing actual
 choice/forest transport. This regular consumer keeps precisely the original
 root-descent condition; it makes no restriction or claim about error marks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -157,7 +161,7 @@ private def localSection (selector : RepresentativeSection caps 1 Q) (source : S
 private theorem localSection_chosen (selector : RepresentativeSection caps 1 Q) (source : Source selector) :
     (localSection selector source).choose (linkedClass selector source) = member selector source := by
   change (if linkedClass selector source = linkedClass selector source then _ else _) = _
-  exact if_pos rfl
+  exact ite_eq_left rfl
 
 private theorem literalChoice_exists (selector : RepresentativeSection caps 1 Q)
     (literal : LiteralChoice selector)
@@ -237,14 +241,14 @@ theorem firstSource_full_iff {parameters : Proposition325Parameters}
       ((selectors 1 Q).choose source.1.1).1.data.IsFull) :=
   (Classical.choose_spec (chosenSource_exists selectors Q source)).2
 
-private instance sourceFinite (selector : RepresentativeSection caps 1 Q) : Finite (Source selector) := by
+instance sourceFinite (selector : RepresentativeSection caps 1 Q) : Finite (Source selector) := by
   letI : Finite (Definition511FAtRoot caps 1 Q) := definition511FAtRoot_finite
   exact Finite.of_injective (linkedClass selector) (linkedClass_injective selector)
 
-private instance sourceFintype (selector : RepresentativeSection caps 1 Q) : Fintype (Source selector) :=
+instance sourceFintype (selector : RepresentativeSection caps 1 Q) : Fintype (Source selector) :=
   Fintype.ofFinite _
 
-private instance targetFintype {parameters : Proposition325Parameters}
+instance targetFintype {parameters : Proposition325Parameters}
     (selectors : Sections parameters) (Q : Finset ℕ) : Fintype (SourceChoice selectors 1 Q) := by
   letI := sourceChoice_finite selectors 1 Q
   exact Fintype.ofFinite _

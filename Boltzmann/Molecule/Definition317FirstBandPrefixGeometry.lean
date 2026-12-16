@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixGridLayers
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixGridLayers
 
 /-!
 # The actual strict prefix in the partial first layer
@@ -13,6 +15,8 @@ and with its actual clock, maximal pieces and incidences unchanged.
 This supplies real geometry for the corrected positive first band,
 including histories with earlier collisions; zero time remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

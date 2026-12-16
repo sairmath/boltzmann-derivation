@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
+module
+
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
 
 /-!
 # Literal edge slots and their unique oriented endpoints
@@ -9,6 +11,8 @@ not a count-based assignment. Nonempty-end arity and bond side arity then
 give exactly the endpoint uniqueness needed by physical flight assembly.
 No target path certificate, event map or physical realization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

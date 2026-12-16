@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCBoundaryReadback
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCBoundaryReadback
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original Case 1 support in the actual native boundary coordinates
@@ -23,6 +25,8 @@ This pointwise support theorem imposes no contact, source, AE, L1,
 measurable-profile or transformed-coordinate hypothesis. It does not
 identify an every-fixed physical fiber or claim an integral estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

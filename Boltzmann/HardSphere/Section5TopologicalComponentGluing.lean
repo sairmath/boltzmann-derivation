@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExactComponentAssembledHistory
-import Boltzmann.HardSphere.Section5ActualFullMoleculeChart
-import Boltzmann.HardSphere.Section5TopologicalAmbientComponentFlow
+module
+
+public import Boltzmann.HardSphere.Section5ExactComponentAssembledHistory
+public import Boltzmann.HardSphere.Section5ActualFullMoleculeChart
+public import Boltzmann.HardSphere.Section5TopologicalAmbientComponentFlow
 
 /-!
 # Actual component conditions imply the original ambient BODY event
@@ -12,6 +14,8 @@ then give the same closed ambient history. Derived terminal regularity
 and existing global-piece transport produce the actual ambient BODY event.
 The final equivalence keeps the original exact family and actual events.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

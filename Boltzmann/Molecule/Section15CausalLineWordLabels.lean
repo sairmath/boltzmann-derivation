@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalOpenGapGate
-import Boltzmann.HardSphere.Section15CausalCollisionCaps
+module
+
+public import Boltzmann.Molecule.Section15CausalOpenGapGate
+public import Boltzmann.HardSphere.Section15CausalCollisionCaps
 
 /-!
 # Exact physical labels on the original causal line word
@@ -21,6 +23,8 @@ No trajectory realization, layer oracle, physical coverage or agreement
 with an unrelated prescribed flow is concluded. This is a carrier-exact
 label bridge for the causal finite-history gate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

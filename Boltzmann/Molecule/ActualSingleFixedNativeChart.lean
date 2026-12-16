@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native ALL-fixed coordinates for an original single fixed port
@@ -25,6 +27,8 @@ positive dimension and epsilon; both charts and the bottom law do not.
 This is a native measure bridge, not a top/bottom symmetry, a replacement
 of the actual source, a physical Delta assertion or an analytic estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

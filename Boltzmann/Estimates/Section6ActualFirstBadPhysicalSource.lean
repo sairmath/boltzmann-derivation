@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section15FirstLayerTruncation
-import Boltzmann.Estimates.Section6ActualFullTruncationHistorySource
-import Boltzmann.HardSphere.Section15PhysicalBadWordIdentity
-import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.HardSphere.Section15FirstLayerTruncation
+public import Boltzmann.Estimates.Section6ActualFullTruncationHistorySource
+public import Boltzmann.HardSphere.Section15PhysicalBadWordIdentity
+public import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # The first actual bad component is an exact truncation physical source
@@ -18,6 +20,8 @@ and initial restriction. The source is the original associated physical
 labeled reduction time set. No geometric Definition-3.17 reduction,
 multi-layer splice, source partition or quantitative majorant is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

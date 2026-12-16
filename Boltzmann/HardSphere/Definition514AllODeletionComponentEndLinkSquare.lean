@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AllODeletionComponentLineSquare
-import Boltzmann.HardSphere.AllODeletionEndLinkTransport
+module
+
+public import Boltzmann.HardSphere.Definition514AllODeletionComponentLineSquare
+public import Boltzmann.HardSphere.AllODeletionEndLinkTransport
 
 /-!
 # Actual all-O-deletion/component square for ends and internal links
@@ -19,6 +21,8 @@ This does not construct a deletion of the restricted source or a full
 molecule-data surgery/restriction square. Atom, port and edge surgery, and
 prescribed-flow compatibility, remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1BoundaryConstructor
-import Boltzmann.HardSphere.Proposition512Equation538ComplementFlowL1
-import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorIntegral
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1BoundaryConstructor
+public import Boltzmann.HardSphere.Proposition512Equation538ComplementFlowL1
+public import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorIntegral
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
 
 /-!
 # The physical fixed-tail majorant bridge in equation (5.38)
@@ -26,6 +28,8 @@ charts identify the remaining integral with the equation-(5.35) tail
 integral.  The resulting equality has exactly one reciprocal `k!` on both
 sides.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

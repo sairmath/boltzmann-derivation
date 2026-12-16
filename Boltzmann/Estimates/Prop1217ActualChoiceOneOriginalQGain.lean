@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNativeJointSource
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadPhysicalGain
-import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition83GeneralCutParent
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNativeJointSource
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadPhysicalGain
+public import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition83GeneralCutParent
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The same original signed Q through its actual Choice1 head
@@ -26,6 +28,8 @@ The resulting normalized bound explicitly retains the original/native
 epsilon-factor ratio and both spectator costs. Paying that ratio by the
 remaining actual normal Run is a later operation-tree obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,9 +68,9 @@ private theorem whole_original_edge_phase
     generalCutPhaseReader wf.linePathWellFormed wf.parentAcyclic A d phase edge =
       phase (whole_original_edge data wf A edge) := by
   by_cases star : edge ∈ (generalCutData data wf A).incidence.starEdges
-  · rw [whole_original_edge, dif_pos star]
+  · rw [whole_original_edge, dite_eq_left star]
     exact generalCutPhaseReader_star wf.linePathWellFormed wf.parentAcyclic A d phase ⟨edge, star⟩
-  · rw [whole_original_edge, dif_neg star]
+  · rw [whole_original_edge, dite_eq_right star]
     have evaluate := generalCutPhaseReader_fixed wf.linePathWellFormed wf.parentAcyclic A d phase
       ⟨edge, ((generalCutData data wf A).incidence.not_mem_starEdges_iff_mem_fixedEndEdges edge).mp star⟩
     rw [evaluate]
@@ -302,7 +306,7 @@ theorem q1217_actual_choice_one_original_q_gain
     rw [volume_pi]
     exact Measure.pi.sigmaFinite _
   have contactMeasurable : MeasurableSet contact := by
-    simp only [contact, Set.setOf_forall]
+    simp only [contact, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (nativeP atom).measurableSet_definition73RegularContactStateSet D.eps
   have contactAE : ∀ᵐ native ∂muNative, native ∈ contact := by

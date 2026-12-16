@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeFormRecovery
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutEdgeFormRecovery
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
 
 /-!
 # Exact raw-incidence restoration from retained fixed-boundary marks
@@ -22,6 +24,8 @@ not be unique because marking an already-fixed edge changes nothing.
 This raw-level bridge does not include layers, initial-link endpoints,
 labels, trajectories, physical support, a quotient inverse or weighted (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -95,8 +99,8 @@ theorem equation588CandidateLayerCut_marks_unique
     have original := equation588CandidateLayerCut_sourceEdgeForm_recovery
       sequence piece edge
     have other := recovers edge
-    simp only [RawIncidence.withFixedEndMarks, if_pos marked] at other
-    rw [if_neg notCanonical, free edge marked] at original
+    simp only [RawIncidence.withFixedEndMarks, ite_eq_left marked] at other
+    rw [ite_eq_right notCanonical, free edge marked] at original
     rw [other] at original
     cases original
   · intro canonical
@@ -104,8 +108,8 @@ theorem equation588CandidateLayerCut_marks_unique
     have original := equation588CandidateLayerCut_sourceEdgeForm_recovery
       sequence piece edge
     have other := recovers edge
-    simp only [RawIncidence.withFixedEndMarks, if_neg notMarked] at other
-    rw [if_pos canonical] at original
+    simp only [RawIncidence.withFixedEndMarks, ite_eq_right notMarked] at other
+    rw [ite_eq_left canonical] at original
     rw [equation588CandidateLayerCut_consumedFixedMark_free
       sequence piece edge canonical] at other
     rw [other] at original

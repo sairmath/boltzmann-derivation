@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalUnsignedIntegralNaturality
-import Boltzmann.HardSphere.Section5Equation588LiteralInitialForestIndex
-import Boltzmann.HardSphere.Section5SourcePieceForestIntegral
+module
+
+public import Boltzmann.HardSphere.Section5OriginalUnsignedIntegralNaturality
+public import Boltzmann.HardSphere.Section5Equation588LiteralInitialForestIndex
+public import Boltzmann.HardSphere.Section5SourcePieceForestIntegral
 
 /-!
 # Actual unsigned representative weight on the original literal-forest domain
@@ -13,6 +15,8 @@ transported through the genuine FIRST-PIECE link equivalence. This is an
 AE representative result; no pointwise quotient equality, inherited-label
 kernel, extra Full hypothesis or signed-Penrose replacement is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

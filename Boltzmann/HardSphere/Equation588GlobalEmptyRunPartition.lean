@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588EmptyRunCompressionBoundary
+module
+
+public import Boltzmann.HardSphere.Equation588EmptyRunCompressionBoundary
 
 /-!
 # Global finite ordered empty-run partition for equation (5.88)
@@ -8,6 +10,8 @@ occurrences of one line component.  The predicate `NonemptyAt` is deliberately
 abstract: later production code can instantiate it with literal nonempty source
 occurrences through an explicit occurrence-index equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

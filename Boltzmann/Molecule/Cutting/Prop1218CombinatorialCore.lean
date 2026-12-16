@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133NativePairGain
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133NativePairGain
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
 
 /-!
 # Proposition 12.18: the complete combinatorial conclusion
@@ -18,6 +20,8 @@ Option 1 execution, kernel, measure, integral, or assumed final tally is
 an input. General Proposition 13.13 is not asserted here: Stage 6 uses
 its already proved source-specific original bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

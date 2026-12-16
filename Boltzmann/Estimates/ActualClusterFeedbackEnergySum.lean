@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualClusterEnergyFrontier
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
-import Boltzmann.Estimates.FourThirdGaussianAbsorption
-import Mathlib.Analysis.MeanInequalitiesPow
+module
+
+public import Boltzmann.Estimates.ActualClusterEnergyFrontier
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
+public import Boltzmann.Estimates.FourThirdGaussianAbsorption
+public import Mathlib.Analysis.MeanInequalitiesPow
 
 /-!
 # Actual cluster feedback energy, with explicit fourth-third constants
@@ -29,6 +31,8 @@ For an actual layer incidence the bottom sum is its ORIGINAL layer bottom
 sum, not newly created ends of a feedback-deleted molecule.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,7 +143,7 @@ private theorem trimmed_of_incidence {d : ℕ} (M : RawIncidence)
     (incidence : M.EdgeAtAtomOnSide atom side edge) :
     trimmedVelocity M velocity edge = velocity edge := by
   obtain ⟨port, _atom, _side, atEdge⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp incidence
-  apply if_neg
+  apply ite_eq_right
   intro empty
   have member := (M.mem_portsOfEdge edge port).mpr atEdge
   rw [M.portsOfEdge_eq_empty_of_emptyEnd hpath.emptyEndArity empty] at member
@@ -162,20 +166,20 @@ private theorem trimmed_cluster_bottom_sum {d : ℕ} (M : RawIncidence)
   apply Finset.sum_congr rfl
   intro edge member
   by_cases owner : M.deletedClusterOfEdge edge = cluster
-  · rw [if_pos owner]
+  · rw [ite_eq_left owner]
     by_cases incident : ∃ atom, M.EdgeAtAtomOnSide atom .bottom edge
     · obtain ⟨atom, incidence⟩ := incident
-      rw [if_pos ⟨owner, atom, incidence⟩, trimmed_of_incidence M hpath velocity incidence]
-    · rw [if_neg (fun both => incident both.2)]
+      rw [ite_eq_left ⟨owner, atom, incidence⟩, trimmed_of_incidence M hpath velocity incidence]
+    · rw [ite_eq_right (fun both => incident both.2)]
       have empty : M.edgeForm edge = .emptyEnd := by
         rcases ((M.isBottomEnd_iff edge).mp member).2 with empty | ⟨port, atEdge, atSide⟩
         · exact empty
         · exact False.elim (incident ⟨M.portAtom port,
             (M.edgeAtAtomOnSide_iff _ _ _).mpr
               ⟨port, rfl, atSide, (M.mem_portsOfEdge edge port).mp atEdge⟩⟩)
-      simp only [trimmedVelocity, empty, if_true, norm_zero,
+      simp only [trimmedVelocity, empty, ite_true, norm_zero,
         Real.zero_rpow (by norm_num : (4 / 3 : ℝ) ≠ 0)]
-  · rw [if_neg owner, if_neg (fun both => owner both.1)]
+  · rw [ite_eq_right owner, ite_eq_right (fun both => owner both.1)]
 
 /-- The explicit finite-norm implication (9.100) to (9.101), strengthened
 to original cluster bottom ends incident to atoms. Its constant8 is

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentFamilyRelabeling
-import Boltzmann.HardSphere.Definition514CanonicalEquation569Factorization
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentFamilyRelabeling
+public import Boltzmann.HardSphere.Definition514CanonicalEquation569Factorization
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # Independent marked component choices for equation (5.61)
@@ -30,6 +32,8 @@ family.  Consequently the inverse theorem
 below is explicitly conditional on a named reconstruction certificate; it
 does not identify the independent carrier with a forward-image quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

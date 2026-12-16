@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14DescendantSignedClocks
-import Boltzmann.Molecule.Section14DescendantLayers
+module
+
+public import Boltzmann.Molecule.Section14DescendantSignedClocks
+public import Boltzmann.Molecule.Section14DescendantLayers
 
 /-! # Proposition 14.4: actual independent child native integral time domain -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,7 +60,7 @@ theorem child_native_time_domain
       (CB).data.incidence.Parent first second ↔ (molecule M.data M.wellFormed child).incidence.Parent first second :=
     (C).section14RootBoundary_parent_iff (cu) (cc) (ch) first second
   simp only [definition73RealAssociatedTimeDomain, ActualRootClockDomain.rootClockDomain,
-    Set.mem_setOf_eq, layers, Nat.cast_one, sub_self, zero_mul, one_mul,
+    Set.mem_ofPred_eq, layers, Nat.cast_one, sub_self, zero_mul, one_mul,
     Section14DescendantSubmolecule.allDescendants, Finset.mem_univ, forall_const]
   constructor
   · rintro ⟨⟨windows, ordered⟩, cutoff⟩

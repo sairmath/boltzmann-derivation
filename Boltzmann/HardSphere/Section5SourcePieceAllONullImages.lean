@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStagesAE
-import Boltzmann.Molecule.PhysicalCollisionWordNullImage
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStagesAE
+public import Boltzmann.Molecule.PhysicalCollisionWordNullImage
 
 /-!
 # Null images of actual source-piece prefix maps
@@ -10,6 +12,8 @@ images. The pointwise finite-word cover and stationary exceptional
 fallback give this for each genuine selected source-piece update.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -19,7 +23,7 @@ open Section5SourcePieceStages
 open scoped NNReal
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -42,7 +46,7 @@ private theorem volume_replay_prod_image_of_null
     have inverse := (measurePreserving_definition73PhysicalCollisionWordBranch_symm_restrict
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have inverseProduct := MeasureTheory.QuasiMeasurePreserving.prodMap inverse
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have sourceNull : ((volume : Measure (Configuration d data.incidence.lineCount)).restrict branch.source).prod volume bad = 0 := by
       rw [restrict_prod_eq_prod_univ]
       exact le_antisymm ((Measure.restrict_apply_le _ bad).trans_eq badNull) bot_le
@@ -62,7 +66,7 @@ private theorem volume_replay_prod_image_of_null
   · apply Or.inl
     change (realization.trajectory phases.1 query, phases.2) ∈ bad
     simpa only [ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using inBad
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using inBad
   · apply Or.inr
     let certificate := realization.certificate phases.1 exceptional
     obtain ⟨word, _length, admitted, output⟩ :=
@@ -208,7 +212,7 @@ private theorem layer_on_line
         (pieceLabels (deleted.deletion.lineEquiv line)) := by
   have occurs := (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   simp only [pieceLayerMap, Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line

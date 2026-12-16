@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSurface
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSurface
 
 /-!
 # Original signed-time contact surface with its native positive flux
@@ -13,6 +15,8 @@ This does not yet perform the output-velocity substitution or compose atoms.
 
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
 
 /-!
 # L1 of the original actual eligible marked class scalar
@@ -11,6 +13,8 @@ The existing native contraction and the established whole/none and root
 marginal readers then give L1 of every original orbit term. Finite averaging
 and the original eligible-class readback retain the literal root set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -162,7 +166,7 @@ private theorem representative_integrable
     Integrable (actualMarkedRepresentativeOrbitScalar marked qualified two hd positive tau fA cumulant.coherent) := by
   by_cases supported : marked.molecule.1.data.IsFull ∧ marked.molecule.1.data.incidence.linkCount = 0
   · unfold actualMarkedRepresentativeOrbitScalar
-    simp only [dif_pos supported]
+    simp only [dite_eq_left supported]
     apply Integrable.div_const
     apply integrable_finsetSum
     intro permutation _
@@ -170,7 +174,7 @@ private theorem representative_integrable
       (actualMarkedRepresentativeOrbitPresentation marked qualified two supported permutation)
       hd positive tau f0 finite fA factorL1 cumulant previousL1
   · unfold actualMarkedRepresentativeOrbitScalar
-    simp only [dif_neg supported]
+    simp only [dite_eq_right supported]
     exact integrable_zero _ _ _
 
 /-- The original eligible marked scalar is L1 on its literal root phase

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerRepairStep
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerRepairStep
 
 /-!
 # Finite lower repair with whole-state degrees and surviving upper atoms
@@ -9,6 +11,8 @@ state is restricted after each Run, retaining its original UD partition.
 The resulting finite Run reaches actual lower properness, preserves all
 upper atoms, and charges its lower atom cost to its own 33 pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

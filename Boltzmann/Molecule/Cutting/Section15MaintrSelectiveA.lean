@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlocks
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveBlocks
 
 /-!
 # Actual A-repair blocks supply selective MAINTR witnesses
@@ -9,6 +11,8 @@ block is genuinely good. The weak-three/two alternative creates no extra
 thirty-three output. This is a local consequence of the real repair, not
 an assumed final inventory or global count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

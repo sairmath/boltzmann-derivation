@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 
 /-!
 # Actual closed collision occurrences of complete regular C/O assemblies
@@ -26,6 +28,8 @@ terminal exclusion, pair alignment or event-count substitute is supplied.
 This event equivalence does not construct a closed-layer reduction or
 identify prescribed dynamics with the assembled trajectory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

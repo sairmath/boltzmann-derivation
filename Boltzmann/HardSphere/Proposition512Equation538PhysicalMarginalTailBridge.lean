@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalErrorIntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailIndex
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPostL1
-import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalErrorIntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailIndex
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPostL1
+public import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
 
 /-!
 # Physical retained marginals and the shifted tail boundary in equation (5.38)
@@ -38,6 +40,8 @@ Nor does this file commute an algebraic Penrose operator with an infinite
 `tsum`; the pullback result therefore stops at the genuine series of
 termwise pullbacks, before the full pullback from equation (5.39).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransDn
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransDn
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Replay a recorded TRANSDN prefix on complete actual molecules
@@ -15,6 +17,8 @@ selection is asserted below only when the invariant is supplied.
 This replay proves well-formed actual outputs and the final carrier. It
 does not infer elementary shape, goodness or Proposition 15.6 counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

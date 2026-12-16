@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterPieces
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Section14ClusterPieces
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # Earlier cluster cuts preserve every later-cluster segment
@@ -9,6 +11,8 @@ assigned no earlier than either incident cluster. Thus all atoms of a
 segment survive until its cluster is processed. This supplies the literal
 remaining-state geometry for the Choice 2 free pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,13 +66,13 @@ theorem port_owner_rank (port : M.data.incidence.Port) :
   by_cases isC : M.data.incidence.atomKind (M.data.incidence.portAtom port) = .C
   · have same := raw.deletedClusterOfCAtom_eq M.wellFormed.atomsHaveTwoBottomPorts
       ⟨raw.portAtom port, isC⟩ ((raw.edgeAtAtomOnSide_iff _ _ _).mpr ⟨port, rfl, rfl, rfl⟩)
-    simp only [atomOwner, dif_pos isC]
+    simp only [atomOwner, dite_eq_left isC]
     exact le_of_eq (congrArg (rank M member) same)
   · have isO : M.data.incidence.atomKind (M.data.incidence.portAtom port) = .O := by
       cases kind : M.data.incidence.atomKind (M.data.incidence.portAtom port) <;> simp_all
     have bound := endpoint_rank M member ⟨raw.portAtom port, isO⟩
       (raw.deletedClusterOfEdge (raw.portEdge port)) (port_endpoint M port isO)
-    simpa only [atomOwner, dif_neg isC] using bound
+    simpa only [atomOwner, dite_eq_right isC] using bound
 
 /-- The surviving atoms after all strictly earlier cluster pieces. -/
 def remainingAt (cluster : M.data.incidence.DeletedCluster) : Finset M.data.incidence.Atom :=

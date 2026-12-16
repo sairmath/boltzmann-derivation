@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualSingleOWeight
-import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
-import Boltzmann.Molecule.ExactClusterIsomorphism
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
-import Boltzmann.Molecule.Section14RootAtom
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleOWeight
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
+public import Boltzmann.Molecule.ExactClusterIsomorphism
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+public import Boltzmann.Molecule.Section14RootAtom
 
 /-!
 # The original single-O orbit row in its actual none presentation
@@ -19,6 +21,8 @@ literal epsilon factor, nonroot integral, permutation and tensor input are
 preserved. This is the actual single-O row consumer needed by I3; the
 subsequent retained contact-kernel marginal is not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

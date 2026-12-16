@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExtendedMeasuredPartition
-import Boltzmann.HardSphere.AlexanderExtendedNullImages
-import Boltzmann.HardSphere.AlexanderSignedPartitionIntegration
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedMeasuredPartition
+public import Boltzmann.HardSphere.AlexanderExtendedNullImages
+public import Boltzmann.HardSphere.AlexanderSignedPartitionIntegration
 
 /-!
 # The actual E signed all-preimage integral theorem
@@ -14,6 +16,8 @@ No branch, volume, finite-fiber or summability premise is added here.
 This theorem does not assert the history-dependent truncated analogue,
 source-exact cluster semantics or full closure of both supplied TeX files.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

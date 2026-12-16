@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 
 /-!
 # Original Good33A witnesses lift to the same physical free output
@@ -9,6 +11,8 @@ fixed ends literally. Exact later piece forms and the convex physical
 phase reader preserve all four original separation alternatives. No
 native phase assignment or additional goodness hypothesis is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

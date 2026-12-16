@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CanonicalMarginalSymmetry
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalMarginalSymmetry
 
 /-!
 # Original previous marginals inside complete native geometric operators
@@ -8,6 +10,8 @@ AE density symmetry identifies its signed and absolute complementary input
 marginals with the original standard tail. Genuine forward null images
 propagate both identities through every raw predecessor, before all weights.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

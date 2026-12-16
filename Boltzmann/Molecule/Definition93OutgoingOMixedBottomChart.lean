@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
-import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
+public import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
 
 /-!
 # Native three-bottom chart for the outgoing mixed-fixed O orientation
@@ -21,6 +23,8 @@ F.bottom0 and G.top1. Identifying G.top1 with G.bottom1 requires the actual
 O-source support law, and is not an arbitrary-state claim made here.
 No source factorization, contact condition or analytic estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

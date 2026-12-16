@@ -1,19 +1,21 @@
-import Boltzmann.HardSphere.Section14ActualOriginalClusterCaps
-import Boltzmann.HardSphere.Section14ActualSubsetEndpointContactExclusion
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.Section5ActualBodyMeasurability
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Section5ActualGeometricPrefix
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
-import Boltzmann.HardSphere.Section5GeometricComponentProduct
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AssembledClockOriginSourceCriterion
-import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.AssociatedReductionStrictDomainBoundary
-import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
+module
+
+public import Boltzmann.HardSphere.Section14ActualOriginalClusterCaps
+public import Boltzmann.HardSphere.Section14ActualSubsetEndpointContactExclusion
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.Section5ActualBodyMeasurability
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Section5ActualGeometricPrefix
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+public import Boltzmann.HardSphere.Section5GeometricComponentProduct
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AssembledClockOriginSourceCriterion
+public import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.AssociatedReductionStrictDomainBoundary
+public import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
 
 /-!
 # An original BODY failure produces an extra physical precollision
@@ -38,6 +40,8 @@ grazing precontacts are retained. This is the source predecessor for the
 extra-O residual in (5.85), not an O-insertion qualification producer or the
 completed residual estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,7 +85,7 @@ private theorem componentInitial_eq_actualMoleculeInitial {d N ell : ℕ}
 
 private theorem componentInitial_quasiMeasurePreserving {d N ell : ℕ}
     (C : Definition53OneLayerCMolecule N ell) :
-    Measure.QuasiMeasurePreserving (componentInitial C (d := d)) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (componentInitial C (d := d)) volume volume := by
   have same : componentInitial C (d := d) = actualMoleculeInitial C := by
     funext initial
     exact componentInitial_eq_actualMoleculeInitial C initial
@@ -384,7 +388,7 @@ private theorem originalAmbientInitial_quasiMeasurePreserving {N ell d : ℕ}
     (bounds : ∀ line, M.molecule.labels line ∈ Finset.Icc 1 N) (tau : PositiveLayerWidth)
     (schedule : M.molecule.data.incidence.Definition73AtomLinearization)
     (presentations : M.molecule.data.incidence.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
-    Measure.QuasiMeasurePreserving (originalAmbientInitial M bounds (d := d) tau)
+    MeasureTheory.QuasiMeasurePreserving (originalAmbientInitial M bounds (d := d) tau)
       (((schedule.definition73ScheduledRegularJointMeasure presentations epsilon).restrict
         {state | state.2 ∈ definition73RealAssociatedTimeDomain M.molecule.data.layers tau}).prod volume) volume := by
   let domain : Set (Definition73AllEdgeRealAssociatedVariables d M.molecule.data.incidence) :=
@@ -405,7 +409,7 @@ private theorem originalAmbientInitial_quasiMeasurePreserving {N ell d : ℕ}
   have same : Fintype.ofFinite M.molecule.data.incidence.BottomEnd =
       Subtype.fintype M.molecule.data.incidence.IsBottomEnd := Subsingleton.elim _ _
   rw [same] at law
-  have bottomQMP : Measure.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
+  have bottomQMP : MeasureTheory.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
     refine ⟨measurable_definition73BottomEndPhaseRestriction.comp measurable_fst, ?_⟩
     rw [law]
     exact Measure.absolutelyContinuous_restrict
@@ -467,7 +471,9 @@ private theorem originalCluster_event_of_no_extra {N ell d : ℕ}
     intro atom
     apply ((pres atom).definition73RegularContactStateSet_clockOrigin_iff epsilon
       (originalOrigin (ell := ell) tau) shifted).mp
-    simpa only [shifted, originalClusterShifted, MeasurableEquiv.apply_symm_apply] using localRegular atom
+    simp only [shifted, originalClusterShifted]
+    rw [MeasurableEquiv.apply_symm_apply]
+    exact localRegular atom
   have shiftedOrder : ∀ parent child, C.data.incidence.Parent parent child →
       shifted.2 child < shifted.2 parent := by
     intro parent child related
@@ -619,7 +625,7 @@ theorem ae_originalExactCluster_BODY_failure_extraPrecollision
       M.molecule.wellFormed.linePathWellFormed presentations epsilon)
   have distinctAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' measurableDomain, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       schedule.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         M.molecule.wellFormed.linePathWellFormed presentations (by omega : 0 < d)
         positive M.molecule.data.layers tau

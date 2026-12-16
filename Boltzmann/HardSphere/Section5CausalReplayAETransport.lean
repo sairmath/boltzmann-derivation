@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Actual cross-carrier replay transport on the output AE domain
@@ -26,6 +28,8 @@ This is not full (5.15), P3.25 or chapter closure. No all-query output AE set,
 all-point FiberSummable statement or finiteness of every ENNReal sum is claimed.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -43,8 +47,8 @@ private def coordinateMeasurableEquiv (d : ℕ)
     Configuration d targetData.incidence.lineCount ≃ᵐ
       Configuration d sourceData.incidence.lineCount where
   toEquiv := iso.configurationEquiv d
-  measurable_toFun := measurable_pi_lambda _ fun _ => measurable_pi_apply _
-  measurable_invFun := measurable_pi_lambda _ fun _ => measurable_pi_apply _
+  measurable_toFun := Measurable.of_eval fun _ => measurable_pi_apply _
+  measurable_invFun := Measurable.of_eval fun _ => measurable_pi_apply _
 
 private theorem coordinateMeasurePreserving (d : ℕ)
     (iso : MoleculeDataIso sourceData targetData) :

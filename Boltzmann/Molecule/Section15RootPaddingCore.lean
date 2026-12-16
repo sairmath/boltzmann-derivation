@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.DisjointUnion
-import Boltzmann.Molecule.PhysicalCollisionWordLayers
+module
+
+public import Boltzmann.Molecule.DisjointUnion
+public import Boltzmann.Molecule.PhysicalCollisionWordLayers
 
 /-!
 # Genuine one-layer roots and empty spectator particles
@@ -16,6 +18,8 @@ the exceptional layer onto earlier regular layers. The source raw
 incidence and initial links of the component are unchanged; the link-free
 condition is necessary to place it at an arbitrary positive layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

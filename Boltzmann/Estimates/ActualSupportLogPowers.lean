@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.TwoParticle
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Estimates.TwoParticle
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Exact real logarithmic powers in the elementary source bounds
@@ -23,6 +25,8 @@ threshold epsilon <= exp(-max 1 K). In a uniform application K is fixed
 before varying epsilon and the input test; an epsilon-dependent time width
 requires its own uniform bound. No ambient-AE transport is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14TreeClassRootSplit
-import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+module
+
+public import Boltzmann.Molecule.Section14TreeClassRootSplit
+public import Boltzmann.Molecule.Section14OriginalTreeFreeUpdate
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
 
 /-! # Proposition 14.4: the actual root anchor fixes the intrinsic branch order -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem root_anchor_direct_or_swapped
             (M.wellFormed.lineEndWellFormed.lineOfEdge_topEndOf (rootLine))))
     have notFirst : (freeLine) ≠ (actualBottomOwnerPair schedule presentations (index)).1 :=
       fun equal => free_ne_root tree schedule index (equal.trans firstRoot)
-    exact if_neg notFirst
+    exact ite_eq_right notFirst
   · right
     refine ⟨swapped, ?_⟩
     have secondRoot : (actualBottomOwnerPair schedule presentations (index)).2 = (rootLine) := by
@@ -85,7 +89,7 @@ theorem root_anchor_direct_or_swapped
       fun equal => free_ne_root tree schedule index (equal.trans secondRoot)
     have first := (M.section14OriginalTreeFreeOwner_is_owner tree.uniqueRoot tree.connected tree.hasAtom
       tree.allDescendants tree.rhoZero schedule presentations (index)).resolve_right notSecond
-    exact if_pos first
+    exact ite_eq_left first
 
 /-- Reading a root child through any actual port with the same intrinsic
 bottom port gives precisely the already defined original child class.

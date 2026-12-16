@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintActualCumulantBridge
-import Boltzmann.Main.BlueprintActualScalarAllocation
-import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
+module
+
+public import Boltzmann.Main.BlueprintActualCumulantBridge
+public import Boltzmann.Main.BlueprintActualScalarAllocation
+public import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
 
 /-!
 # The necessary actual terminal producer record
@@ -16,6 +18,8 @@ The actual page-62 constructor supplies the three terminal row bridges.
 Native Through, actual Proposition 6.2 at Delta and actual Proposition 6.3
 remain explicit inputs: this record assembly does not produce those estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

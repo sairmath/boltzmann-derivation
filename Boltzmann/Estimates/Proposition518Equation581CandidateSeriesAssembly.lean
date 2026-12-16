@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
+module
+
+public import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 
 /-!
 # Candidate-series reindexing into the equation-(5.82) activity series
@@ -30,6 +32,8 @@ summability.  It also does not perform the later activity cancellation or the
 factorial-tail estimate, prove the forest/cumulant estimates of Proposition 5.18,
 or establish the zero-time correlation bound.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

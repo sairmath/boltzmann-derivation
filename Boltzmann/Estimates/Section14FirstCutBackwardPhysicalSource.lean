@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutFreeRawReadback
-import Boltzmann.Estimates.Section14FirstCutRemainderRawReadback
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Estimates.Section14NextCutRemainderRawSource
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFreeRawReadback
+public import Boltzmann.Estimates.Section14FirstCutRemainderRawReadback
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Estimates.Section14NextCutRemainderRawSource
 
 /-!
 # SAME original physical test in the actual first-cut backward sources
@@ -13,6 +15,8 @@ recovered from the actual cut pair, with all original real clocks retained.
 This is the source consumer for physical14.28/P6.1/Theorem1; native original
 complement-volume assembly and global estimates remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -241,7 +245,7 @@ private theorem ae_selectedRaw_good
       originalTopReader hp state = top
   have hcontact : MeasurableSet {state : State |
       ∀ atom : data.incidence.Atom, state ∈ (presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   have hP : MeasurableSet {state | P state} :=
@@ -319,7 +323,7 @@ private theorem ae_selectedRaw_fixed_readback
   letI := isSFiniteKernel_actualReverseLiveKernel (d := d) schedule hp presentations last epsilon
   letI := isSFiniteKernel_predecessorHistoryKernel last previous
   have hread : Measurable (fun state : State => definition73RestrictFixedPhase d data.incidence state.1) := by
-    exact measurable_pi_lambda _ fun edge => (measurable_pi_apply edge.val).comp measurable_fst
+    exact Measurable.of_eval fun edge => (measurable_pi_apply edge.val).comp measurable_fst
   exact nested_ae_from_map reverse (predecessorHistoryKernel last previous) top
     (selectedRaw data wf schedule last hlast presentations top)
     (measurable_selectedRaw data wf schedule last hlast presentations top)

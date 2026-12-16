@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129ActualLineGraphConnections
-import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
+module
+
+public import Boltzmann.Estimates.Prop129ActualLineGraphConnections
+public import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
 
 /-!
 # One literal collision edge can destroy at most two single roots
@@ -16,6 +18,8 @@ edge-deletion model. Original/actual molecular source alternatives and
 their cycle readers remain separate consumers; no final exception count
 is an input to this graph theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

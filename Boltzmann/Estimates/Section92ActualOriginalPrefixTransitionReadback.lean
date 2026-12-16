@@ -1,10 +1,14 @@
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
 
 /-!
 Pure typed readback of the original afterActualNode choice and actualPrefix
 successor. Whole CPSAt equality retains all choices, angles and lift inputs
 for the same-current numerical fold. No numerical estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -333,7 +337,7 @@ private theorem generic_afterActualNode_readback
             good nodeCases originalSupport).1
             (head'.afterKept R selection step next' epsilon)
     refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-    simp only [CPSAt.afterActualNode, dif_pos kept]
+    simp only [CPSAt.afterActualNode, dite_eq_left kept]
     exact original_rec_apply_two_three_proofs_val_heq Next Head G Cases
       (fun index _ _ => Kept index) Value Test same _
       next current good nodeCases kept
@@ -383,7 +387,7 @@ private theorem generic_afterActualNode_readback
               good nodeCases originalSupport).1
               (head'.afterSelectedO R deletion shape next' epsilon)
       refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-      simp only [CPSAt.afterActualNode, dif_neg kept, dif_pos selectedO]
+      simp only [CPSAt.afterActualNode, dite_eq_right kept, dite_eq_left selectedO]
       exact original_rec_apply_two_four_proofs_val_heq Next Head G Cases
         (fun index _ _ => ¬ Kept index) (fun index _ _ => SelectedO index)
         Value Test same _ next current good nodeCases kept selectedO
@@ -437,7 +441,7 @@ private theorem generic_afterActualNode_readback
               good nodeCases originalSupport).1
               (head'.afterSelectedC R site kind shape next' epsilon)
       refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-      simp only [CPSAt.afterActualNode, dif_neg kept, dif_neg selectedO]
+      simp only [CPSAt.afterActualNode, dite_eq_right kept, dite_eq_right selectedO]
       exact original_rec_apply_two_five_proofs_val_heq Next Head G Cases
         (fun index _ _ => ¬ Kept index) (fun index _ _ => ¬ SelectedO index)
         (fun index _ _ => SelectedC index) Value Test same _

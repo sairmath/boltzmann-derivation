@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Original full-source C serial velocity gain
@@ -21,6 +23,8 @@ normalization then yields genuine unscaled-source L1 before the signed
 bound. This is not an incoming delta^d volume gain, a logarithmic consumer,
 an O-serial assertion, or complete Proposition 9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -227,7 +231,7 @@ theorem fullRegularAssociated_bound_of_original_C_serial_velocity_support
         rw [← max_neg_neg, neg_zero]
         exact (max_le (neg_le_abs _) (abs_nonneg _)).trans close
       rw [show box x₁ v₁ time v₂ = C by
-        simp only [box, innerBox, if_pos hx, if_pos hv₁, if_pos ht, if_pos hv₂]]
+        simp only [box, innerBox, ite_eq_left hx, ite_eq_left hv₁, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

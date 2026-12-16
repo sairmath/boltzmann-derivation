@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualGeometricGateNormalForm
-import Boltzmann.HardSphere.Section5ActualGeometricBoundary
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualGeometricGateNormalForm
+public import Boltzmann.HardSphere.Section5ActualGeometricBoundary
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
 
 /-!
 # No excess geometric contact on the genuine selected support
@@ -16,6 +18,8 @@ pair already accepted by the actual gate. The residual itself is retained.
 This is a necessary property of genuine support, not a construction of
 whole support from piece supports or an identification of the two flows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

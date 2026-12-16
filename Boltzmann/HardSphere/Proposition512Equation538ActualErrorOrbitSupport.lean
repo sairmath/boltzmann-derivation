@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1Series
-import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPostL1Series
+public import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
 
 /-!
 # Physical support of the equation-(5.38) actual-error orbit
@@ -16,6 +18,8 @@ terms are zero solely because the total output family was extended by zero.
 These conclusions are support bookkeeping; they do not assert a physical
 vanishing theorem for a linked molecule.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

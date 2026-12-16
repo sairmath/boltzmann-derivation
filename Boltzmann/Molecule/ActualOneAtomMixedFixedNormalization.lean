@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedSource
+module
+
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedSource
 
 /-!
 # Exact original normalization for a mixed two-fixed one-atom carrier
@@ -17,6 +19,8 @@ the separate genuine mixed-fixed source identity; it does not assert an
 elementary mixed C case, erase isolated empty components elsewhere, or
 claim unrestricted Delta/physical-operator correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

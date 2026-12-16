@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.FiniteCorrelationError
+module
+
+public import Boltzmann.Statistical.FiniteCorrelationError
 
 /-!
 # Almost-everywhere invariance in the one-particle comparison density
@@ -19,6 +21,8 @@ is assumed. The evolution, diameter, particle number, time, indicator and
 numerical bound remain unchanged. This is a representation identity, not a
 quantitative convergence estimate or an ordinary-supremum norm transfer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CommonParameterSpatialRepresentative
+module
+
+public import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 
 /-!
 # A common measured-parameter event for the joint spatial representative
@@ -20,6 +22,8 @@ relationship with the zero hull are retained in the conclusion.
 No measure or topology on the outer parameter, velocity continuity,
 candidate dynamics, or identity at original exceptional points is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,12 +76,12 @@ theorem exists_measurable_spatialLipschitz_representative_common_velocity
     if hv : p.2 ∈ N then fun _ ↦ 0 else Classical.choose (hexists p.2 hv p.1)
   have hRlip (p : ι × Ω) : LipschitzWith K (R p) := by
     by_cases hv : p.2 ∈ N
-    · simpa only [R, dif_pos hv] using
+    · simpa only [R, dite_eq_left hv] using
         (LipschitzWith.const (0 : ℝ)).weaken (show 0 ≤ K from bot_le)
-    · simpa only [R, dif_neg hv] using (Classical.choose_spec (hexists p.2 hv p.1)).1
+    · simpa only [R, dite_eq_right hv] using (Classical.choose_spec (hexists p.2 hv p.1)).1
   have hReq (p : ι × Ω) (hv : p.2 ∉ N) :
       R p =ᵐ[volume] (fun x : Boltzmann.Position d ↦ F (x, p)) := by
-    simpa only [R, dif_neg hv] using (Classical.choose_spec (hexists p.2 hv p.1)).2
+    simpa only [R, dite_eq_right hv] using (Classical.choose_spec (hexists p.2 hv p.1)).2
   have hRsection (x : Boltzmann.Position d) : Measurable (fun p : ι × Ω ↦ R p x) := by
     let E : Set (ι × Ω) := {p | p.2 ∉ N}
     have hE : MeasurableSet E := hNmeas.compl.preimage measurable_snd
@@ -97,7 +101,7 @@ theorem exists_measurable_spatialLipschitz_representative_common_velocity
     have hlim (p : ι × Ω) : Tendsto (fun n : ℕ ↦ a n p) atTop (𝓝 (R p x)) := by
       by_cases hv : p.2 ∈ N
       · have hp : p ∉ E := fun hp ↦ hp hv
-        simpa only [a, indicator_of_notMem hp, R, dif_pos hv] using
+        simpa only [a, indicator_of_notMem hp, R, dite_eq_left hv] using
           (tendsto_const_nhds : Tendsto (fun _ : ℕ ↦ (0 : ℝ)) atTop (𝓝 0))
       · have havg := tendsto_setAverage_closedBall_of_ae_eq (hRlip p) (hReq p hv).symm x
         simpa only [a, indicator_of_mem (show p ∈ E from hv)] using havg
@@ -128,7 +132,7 @@ theorem exists_measurable_spatialLipschitz_representative_common_velocity
   refine ⟨G, hG, hcommon, hGF, fun t v ↦ hRlip (t, v),
     N, hNmeas, hNnull, fun v hv t ↦ hReq (t, v) hv, ?_⟩
   intro v hv t x
-  simp only [G, R, dif_pos hv]
+  simp only [G, R, dite_eq_left hv]
 
 end
 

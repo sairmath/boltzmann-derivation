@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTerminalContactGluing
-import Boltzmann.Estimates.Section14SubleadingInputGain
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTerminalContactGluing
+public import Boltzmann.Estimates.Section14SubleadingInputGain
 
 /-!
 # Original physical input Gaussian at the actual terminal tuple
@@ -12,6 +14,8 @@ This is the physical input used in (14.28)/P6.1, without restricting an
 ambient AE estimate to singular copied tuples. The whole source identity
 and terminal-by-terminal Gaussian consumption remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

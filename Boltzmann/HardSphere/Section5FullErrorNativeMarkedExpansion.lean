@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorMarkedHistoryIntegral
-import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorMarkedHistoryIntegral
+public import Boltzmann.HardSphere.Section5ActualRegularFiberCollapse
 
 /-!
 # Split the actual native error input before geometric majorization
@@ -19,6 +21,8 @@ is the previous-layer input condition; when the previous correlation and
 marked inputs are L1 it also follows from their original AE expansion by
 subtraction. No current output L1 or target recurrence is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

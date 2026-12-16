@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition45
-import Boltzmann.Statistical.ContactBoundary
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.Logic.Equiv.List
+module
+
+public import Boltzmann.HardSphere.Proposition45
+public import Boltzmann.Statistical.ContactBoundary
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.Logic.Equiv.List
 
 /-!
 # Alexander's countable exceptional-set construction
@@ -26,6 +28,8 @@ one-collision branch maps, and unique global trajectory construction remain
 separate dependencies.  All countability claims use rational times; no
 uncountable union over real event times is taken.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -204,7 +208,7 @@ No global volume-preserving extension of a local branch is required. -/
 theorem measure_alexanderRationalWordMap_localPreimage [MeasurableSpace X]
     (μ : Measure X) (domain : Branch → ℚ → Set X) (step : Branch → ℚ → X → X)
     (nonsingular : ∀ b q,
-      Measure.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
+      MeasureTheory.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
     {bad : Set X} (bad_null : μ bad = 0) (w : AlexanderRationalWord Branch) :
     μ ((alexanderRationalWordMap step w ⁻¹' bad) ∩
       alexanderRationalWordDomain domain step w) = 0 := by
@@ -237,7 +241,7 @@ branch is defined only on its own configuration-space domain. -/
 theorem measure_alexanderLocalExceptionalSet [MeasurableSpace X] [Countable Branch]
     (μ : Measure X) (domain : Branch → ℚ → Set X) (step : Branch → ℚ → X → X)
     (nonsingular : ∀ b q,
-      Measure.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
+      MeasureTheory.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
     {bad : Set X} (bad_null : μ bad = 0) :
     μ (alexanderLocalExceptionalSet domain step bad) = 0 :=
   measure_iUnion_null fun w =>
@@ -248,7 +252,7 @@ words and hence every trajectory-dependent rational restart choice. -/
 theorem ae_all_alexanderLocalWords_notMem [MeasurableSpace X] [Countable Branch]
     (μ : Measure X) (domain : Branch → ℚ → Set X) (step : Branch → ℚ → X → X)
     (nonsingular : ∀ b q,
-      Measure.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
+      MeasureTheory.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
     {bad : Set X} (bad_null : μ bad = 0) :
     ∀ᵐ x ∂μ, ∀ w : AlexanderRationalWord Branch,
       x ∈ alexanderRationalWordDomain domain step w →
@@ -264,7 +268,7 @@ theorem measure_alexander_localBadCheckpointSet
     [MeasurableSpace X] [Countable Branch]
     (μ : Measure X) (domain : Branch → ℚ → Set X) (step : Branch → ℚ → X → X)
     (nonsingular : ∀ b q,
-      Measure.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
+      MeasureTheory.QuasiMeasurePreserving (step b q) (μ.restrict (domain b q)) μ)
     {bad checkpoints : Set X} (bad_null : μ bad = 0)
     (represented : ∀ x ∈ checkpoints, ∃ w : AlexanderRationalWord Branch,
       x ∈ alexanderRationalWordDomain domain step w ∧
@@ -290,7 +294,7 @@ Alexander's proof of Proposition 4.5(4), with their domains kept explicit. -/
 theorem measure_preimage_null_of_countable_localBranchCover
     [MeasurableSpace X] {Index : Type*} [Countable Index]
     (μ : Measure X) (flow : X → X) (domain : Index → Set X) (branch : Index → X → X)
-    (nonsingular : ∀ i, Measure.QuasiMeasurePreserving (branch i) (μ.restrict (domain i)) μ)
+    (nonsingular : ∀ i, MeasureTheory.QuasiMeasurePreserving (branch i) (μ.restrict (domain i)) μ)
     {exceptional bad : Set X} (exceptional_null : μ exceptional = 0)
     (bad_null : μ bad = 0)
     (covered : ∀ x, x ∉ exceptional → ∃ i, x ∈ domain i ∧ flow x = branch i x) :
@@ -345,7 +349,7 @@ theorem volume_configurationContactBoundary {d N : ℕ} {epsilon : ℝ}
         {z : Boltzmann.Configuration d N |
           dist (Boltzmann.position (z i)) (Boltzmann.position (z j)) = epsilon} := by
     ext z
-    simp only [configurationContactBoundary, Set.mem_setOf_eq, Set.mem_iUnion]
+    simp only [configurationContactBoundary, Set.mem_ofPred_eq, Set.mem_iUnion]
   rw [hset]
   exact measure_iUnion_null fun i => measure_iUnion_null fun j =>
     Boltzmann.Statistical.configurationContactSet_volume_zero hepsilon i j
@@ -442,7 +446,7 @@ theorem volume_modifiedCollisionAtFixedTime_of_countable_localBranchCover
     (domain : Index → Set (Boltzmann.Configuration d N))
     (branch : Index → Boltzmann.Configuration d N → Boltzmann.Configuration d N)
     (nonsingular : ∀ i,
-      Measure.QuasiMeasurePreserving (branch i) (volume.restrict (domain i)) volume)
+      MeasureTheory.QuasiMeasurePreserving (branch i) (volume.restrict (domain i)) volume)
     {exceptional : Set (Boltzmann.Configuration d N)}
     (exceptional_null : volume exceptional = 0)
     (covered : ∀ z, z ∉ exceptional →

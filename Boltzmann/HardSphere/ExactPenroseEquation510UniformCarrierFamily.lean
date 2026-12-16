@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
 
 /-!
 # Uniform certified equation-(5.10) factor families over all one-layer molecules
@@ -39,6 +41,8 @@ ambient values through each molecule's normalized carrier chart.  At a
 retained equation-(5.29) boundary the slice of the uniform family is
 definitionally the existing retained factor family.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

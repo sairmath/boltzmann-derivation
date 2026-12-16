@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
 
 /-!
 # Explicit rerooting of a labeled molecule
@@ -17,6 +19,8 @@ set, and otherwise by the top physical layer.  The resulting molecule is
 well formed.  All exact deleted-cluster carriers, component counts, bond
 multigraphs, and forest predicates are therefore definitionally unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -78,7 +82,7 @@ theorem definition57RerootLayerData_wellFormed
     refine ⟨(M.wellFormed.atomsWithinLifespans hatom).1, ?_⟩
     by_cases hroot : M.labels line ∈ rootLabels
     · simp [definition57RerootLayerData, hroot, FinishLayer.Contains]
-    · simp only [definition57RerootLayerData, hroot, if_false,
+    · simp only [definition57RerootLayerData, hroot, ite_false,
         FinishLayer.Contains]
       exact AtomLayer.le_upper (M.data.layers.atomLayer atom)
 

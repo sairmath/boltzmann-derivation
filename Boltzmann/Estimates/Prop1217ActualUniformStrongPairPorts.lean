@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
-import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
+public import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
 
 /-!
 # SAME physical pair ports on an actual whole profile cell
@@ -18,6 +20,8 @@ outside the state quantifier. This supplies the physical entire-cell
 input to the actual Choice1 same-Q pair estimate, without a singleton
 restriction or an integral-success premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

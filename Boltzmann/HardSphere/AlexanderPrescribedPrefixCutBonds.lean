@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder
 
 /-!
 # Literal top boundary of a parsed source prefix
@@ -12,6 +14,8 @@ one-port carrier before taking a cardinality.
 Only the ambient bond-orientation law is used besides the actual parse;
 no acyclicity, layer-order or assumed prefix-boundary certificate is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

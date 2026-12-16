@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
 
 /-!
 # Actual native carriers for the incoming mixed33A source
@@ -9,6 +11,8 @@ proved from the existing port transport and unique original bond. No fixed
 flag, atom, edge or clock is reversed or retagged.
 Consumer: EACH-input incoming33A native source word in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

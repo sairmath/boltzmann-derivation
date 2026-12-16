@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # Stage 4: an actual outgoing fixed-upper UP branch
@@ -8,6 +10,8 @@ Fullness and the unique outgoing surviving bond produce the local no-top
 condition. Freeing the complement leaves the selected subset fixed, and one
 terminal UP trace runs legally there with the literal free complement retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -115,7 +119,7 @@ private theorem upRun_canonical_branch_legal_elementary
           have legal := tailLegal prefix_ (X := X) restriction
           rw [remaining] at legal
           exact legal
-        · simpa only [upRunPieces, if_true] using tailElementary
+        · simpa only [upRunPieces, ite_true] using tailElementary
       · have subset : A ⊆ st.remaining := step.cut_subset inv
         have nonempty : A.Nonempty := Finset.nonempty_iff_ne_empty.mpr empty
         let C : M.CutComponent := CutComponent.remainderOf M st.remaining
@@ -169,7 +173,7 @@ private theorem upRun_canonical_branch_legal_elementary
           exact tailLegal (prefix_ ++ [C.piece A]) (X := X) restriction
         · intro D member
           have member' : D ∈ C.piece A :: M.upRunPieces steps := by
-            simpa only [upRunPieces, if_neg empty] using member
+            simpa only [upRunPieces, ite_eq_right empty] using member
           rcases List.mem_cons.mp member' with equal | member
           · subst D
             exact pieceElementary

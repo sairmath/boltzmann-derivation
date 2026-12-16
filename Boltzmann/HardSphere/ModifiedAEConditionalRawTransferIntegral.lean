@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
-import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
+public import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Actual modified raw transfer integrals conditional on AE-measurability
@@ -22,6 +24,8 @@ from the semantically unresolved Definition-4.3 oracle. Both size readings
 remain explicit. The signed raw transfer is L1-contractive, not asserted
 isometric; the absolute-density transfer has the exact absolute integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

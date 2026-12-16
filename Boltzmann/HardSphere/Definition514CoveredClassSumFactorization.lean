@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
-import Boltzmann.HardSphere.Definition514LaterLayerClassSumFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514LaterLayerClassSumFactorization
 
 /-!
 # Equation (5.61) on link-covered classes, at every layer
@@ -30,6 +32,8 @@ single-root carrier, and the per-choice pointwise Penrose compatibility.
 Nothing here proves that compatibility, derives the coverage condition from
 Proposition 5.18, or claims Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -224,11 +228,11 @@ theorem definition514Equation561CoveredClassOrbitAverage_tsum_factorization
           (definition514Equation561IndependentRHSOfClassChoice choice))
         penrose equation515 epsilon fA cumulant (componentIntegrable choice) z
       simp only [retainedWeight, singleWeight,
-        dif_pos choice.retainedRootLabels_subset]
+        dite_eq_left choice.retainedRootLabels_subset]
       exact actualProduct
     · apply tsum_congr
       intro H
-      simp only [retainedWeight, singleWeight, dif_pos H.2]
+      simp only [retainedWeight, singleWeight, dite_eq_left H.2]
 
 end
 

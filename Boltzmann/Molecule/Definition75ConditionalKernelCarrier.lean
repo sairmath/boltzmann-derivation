@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
-import Boltzmann.Molecule.Definition75SmallestAtomTimePhaseBridge
+module
+
+public import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
+public import Boltzmann.Molecule.Definition75SmallestAtomTimePhaseBridge
 
 /-!
 # Proposition 7.5: the exact conditional phase-time kernel carrier
@@ -23,6 +25,8 @@ and does not identify its singular kernel with ordinary phase-time volume.
 No different-schedule equality, global Delta distribution, equation (7.6)
 operator or physical-indicator conclusion of Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15WordEventBridge
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
-import Boltzmann.HardSphere.Section15LowerClosureCollisionBound
-import Boltzmann.Molecule.Section15PhysicalNoTwoAssociated
+module
+
+public import Boltzmann.HardSphere.Section15WordEventBridge
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+public import Boltzmann.HardSphere.Section15LowerClosureCollisionBound
+public import Boltzmann.Molecule.Section15PhysicalNoTwoAssociated
 
 /-!
 # Nongrid actual-word closure bounds on the same E trajectory
@@ -17,6 +19,8 @@ The separately proved NoTwo fact uses the existing admissible associated
 reduction of the incoming free continuation. This structural use does
 NOT make the continuation E or use it for the collision bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

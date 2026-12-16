@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyUpSigma
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpSigma
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
 
 /-!
 # Four outputs of the same UP run on a disconnected molecule
@@ -14,6 +16,8 @@ No connectedness, nonempty input, or terminal-state assumption is required.
 This counting argument does not prove the separate NoTwoOvSegments premise
 used by the elementary-shape and actual-output theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

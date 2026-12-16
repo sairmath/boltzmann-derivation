@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBond
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBond
 
 /-!
 # Ordered adjacent nonempty occurrences as compression bonds
@@ -21,6 +23,8 @@ traversal coverage, mapped source traversal, a traversal splice,
 `LinePathWellFormed`, or any assertion about layers, links, molecules,
 representatives, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

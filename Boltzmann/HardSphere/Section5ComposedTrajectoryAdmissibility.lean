@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.InteractionIndicators
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Full-axis admissibility of the actual composed partial trajectory
@@ -12,6 +14,8 @@ The proof reuses the native append collision lifts and constructs the exact
 finite-coordinate equivalence to the original union particle carrier.
 The two joint time-set conditions remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

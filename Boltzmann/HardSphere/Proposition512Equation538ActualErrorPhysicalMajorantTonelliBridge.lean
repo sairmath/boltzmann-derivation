@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantBridge
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorPhysicalMajorantBridge
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # A Tonelli bridge for the physical equation-(5.38) majorant
@@ -24,6 +26,8 @@ countable, but no fiber injectivity is used below.  Removing that stronger
 legacy field requires a later redesign of the equation-(5.32) operator
 itself; it is not an additional premise of this bridge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.Molecule.LayerCutLabeledMolecule
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutAtomPorts
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.Molecule.LayerCutLabeledMolecule
 
 /-!
 The actual selected cut of an arbitrary candidate retains the source piece's
@@ -18,6 +20,8 @@ ends. If a consumed original endpoint was fixed, its status is not restored
 by that cut. These stored-layer and label laws neither assume away that
 separate form boundary nor assert a complete cut isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -143,7 +147,7 @@ theorem equation588CandidateLayerCut_finishLayer
         change (sequence.pieces piece).1.data.layers.finishLayer sourceLine = .rootSentinel at root
         rw [sourceFinish] at root
         cases root
-      rw [if_neg notCrossing]
+      rw [ite_eq_right notCrossing]
       change some last.1 = some piece.1
       rcases equation588Piece_singleLayerAt sequence piece with ⟨lowest, highest⟩
       have lower := AtomLayer.lower_le last
@@ -153,7 +157,7 @@ theorem equation588CandidateLayerCut_finishLayer
   | rootSentinel =>
       have crossing := (equation588PieceLineToCandidateRaw_crosses_iff_isRoot
         sequence piece sourceLine).mpr sourceFinish
-      rw [if_pos crossing]
+      rw [ite_eq_left crossing]
       rfl
 
 /-- Under its EXPLICIT inherited-label kernel, the actual labeled cut

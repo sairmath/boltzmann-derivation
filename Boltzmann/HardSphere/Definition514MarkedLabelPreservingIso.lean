@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
 
 /-!
 # Label-preserving marked isomorphisms are order preserving
@@ -14,6 +16,8 @@ every order.  This file records that step, so the (5.42) weight naturality
 `markedEquation542PenroseWeight_natural` applies to label-preserving marked
 isomorphisms with no further premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

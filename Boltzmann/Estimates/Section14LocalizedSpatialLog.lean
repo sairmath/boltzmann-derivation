@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14RegularizedLocalizedBol
+module
+
+public import Boltzmann.Estimates.Section14RegularizedLocalizedBol
 
 /-!
 # Point 2's literal localized lattice count is logarithmic
@@ -8,6 +10,8 @@ clock shift. The actual layer/time budget and logarithmic atom/speed
 bounds make its exact integer lattice count a fixed power of the log
 scale. The coefficient threshold depends only on dimension and final time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

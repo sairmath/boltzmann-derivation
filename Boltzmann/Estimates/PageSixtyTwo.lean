@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BolToL1
-import Boltzmann.Estimates.LayerErrorIteration
-import Boltzmann.Estimates.TensorDifference
+module
+
+public import Boltzmann.Estimates.BolToL1
+public import Boltzmann.Estimates.LayerErrorIteration
+public import Boltzmann.Estimates.TensorDifference
 
 /-!
 # Steps of the page-62 assembly
@@ -42,6 +44,8 @@ Step 3 has the same shape but is better off: its arithmetic is complete, and
 what the source adds is only the judgement that the resulting bound is
 `O_{L^1}(eps^theta)`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -437,15 +441,15 @@ theorem measurable_oneParticleTensorComplement {d s : ℕ}
   unfold oneParticleTensorComplement
   refine Finset.measurable_prod _ fun label _ ↦ ?_
   by_cases h : label.1 ∈ H
-  · simp only [h, if_true]
+  · simp only [h, ite_true]
     exact measurable_const
-  · simp only [h, if_false]
+  · simp only [h, ite_false]
     exact hf.comp (measurable_pi_apply label)
 
 theorem measurable_restrictPaperConfiguration {d s : ℕ}
     (H : PaperLabelSubset s) :
     Measurable (restrictPaperConfiguration (d := d) H) :=
-  measurable_pi_lambda _ fun _ ↦ measurable_pi_apply _
+  Measurable.of_eval fun _ ↦ measurable_pi_apply _
 
 /-- **Step 4, summed.**
 
@@ -494,7 +498,7 @@ theorem lintegral_cumulantSum_le {ctx : MainEstimateContext d} {ell s : ℕ}
 private def emptyPaperLabelSubset (s : ℕ) : PaperLabelSubset s :=
   ⟨∅, by simp [paperParticleLabelSet]⟩
 
-@[simp] private theorem emptyPaperLabelSubset_val (s : ℕ) :
+@[simp] theorem emptyPaperLabelSubset_val (s : ℕ) :
     (emptyPaperLabelSubset s).1 = ∅ := rfl
 
 private theorem paperLabelSubset_ne_empty_iff_nonempty

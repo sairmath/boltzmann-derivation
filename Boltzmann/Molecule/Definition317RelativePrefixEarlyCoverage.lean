@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativePrefixLayerReadback
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixLayerReadback
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Arbitrary relative geometric prefixes cover every genuinely earlier layer
@@ -13,6 +15,8 @@ the arbitrary relative witness. The candidate's last layer remains clipped.
 No equality of the full completed sets, uniqueness of their embeddings,
 descendant closure, or reverse governing law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

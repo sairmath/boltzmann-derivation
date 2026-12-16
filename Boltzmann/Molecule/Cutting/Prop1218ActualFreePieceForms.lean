@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
 
 /-!
 # All three incident piece forms retain their literal original meaning
@@ -9,6 +11,8 @@ are combined using the fact that an incident port cannot carry an empty
 end. Original parent acyclicity also preserves distinct edges at a single
 atom. These are structural readers, independent of any phase assignment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

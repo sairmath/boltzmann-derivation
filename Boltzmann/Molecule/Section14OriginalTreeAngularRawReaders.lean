@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularReaders
-import Boltzmann.Molecule.Section14SignedAngularClocks
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularReaders
+public import Boltzmann.Molecule.Section14SignedAngularClocks
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Section 14: actual raw output and clock readers in angular coordinates
@@ -10,6 +12,8 @@ at each actual atom. The full reconstructed raw clock tuple is precisely
 the signed angular tuple in the ORIGINAL atom labels, so the original
 whole time domain is retained literally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

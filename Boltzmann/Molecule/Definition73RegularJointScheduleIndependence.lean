@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+module
+
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
 
 /-!
 # Schedule-independent regular conditional kernels and joint measures
@@ -29,6 +31,8 @@ chronological restrictions. They do not construct the global paper Delta,
 identify the arbitrary-fixed-end integral in (7.6), or establish a physical
 indicator equivalence or grazing-null assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

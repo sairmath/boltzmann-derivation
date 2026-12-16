@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFirstSegmentCut
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFirstSegmentCut
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Initial-link position support gives actual singleton gain
@@ -11,6 +13,8 @@ The same-piece and earlier-piece position alternatives of Definition 9.4
 then give actual Three/Four goodness with the tally's generated history.
 The source selection and UP first-step shape are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

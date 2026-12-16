@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootSupport
-import Boltzmann.HardSphere.ExactPenroseEquation517TailMarginalO1
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootSupport
+public import Boltzmann.HardSphere.ExactPenroseEquation517TailMarginalO1
 
 /-!
 # Paper-root majorants for physical actual-error sectors
@@ -15,6 +17,8 @@ the existing equation-(5.38) sector API, whose majorant is definitionally the
 complete complementary flow.  Normalization and absence of links never imply
 paper-root realized support here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -286,7 +290,7 @@ theorem
         (definition536Equation517PhysicalActualErrorRetainedClass
           M support.1 support.2 k)) _
     rw [definition536Equation517PhysicalActualErrorPaperRootZeroExtendedMajorant,
-      dif_pos realizedSupport]
+      dite_eq_left realizedSupport]
     exact
       definition536Equation517PhysicalActualError_O1_paperRootSupportedMajorant
         realizedSupport (majorants M support k realizedSupport)
@@ -301,7 +305,7 @@ theorem
         (definition536Equation517PhysicalActualErrorRetainedClass
           M support.1 support.2 k)) _
     rw [definition536Equation517PhysicalActualErrorPaperRootZeroExtendedMajorant,
-      dif_neg realizedSupport, actual_zero]
+      dite_eq_right realizedSupport, actual_zero]
     intro density output
     simp
 

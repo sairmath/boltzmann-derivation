@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkOriginalSupport
-import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkOriginalSupport
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
 
 /-!
 # Literal bottom-end readers for the new initial links
@@ -13,6 +15,8 @@ No edge equivalence with the old initial-link forest is claimed or needed.
 These readers work for every member of the position-independent family;
 the product majorant must separately construct an appropriate member.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

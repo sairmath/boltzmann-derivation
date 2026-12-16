@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
-import Boltzmann.Molecule.AssociatedInputQNaturality
+module
+
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+public import Boltzmann.Molecule.AssociatedInputQNaturality
 
 /-!
 # Actual unsigned absolute-Q integral under the original molecule map
@@ -12,6 +14,8 @@ birth factors and transported initial-link boundary are retained. One
 root conull set works before all density and boundary choices; infinite
 nonnegative integrals are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

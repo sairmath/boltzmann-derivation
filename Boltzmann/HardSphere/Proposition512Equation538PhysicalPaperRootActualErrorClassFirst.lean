@@ -1,6 +1,10 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -29,7 +33,7 @@ derived.  No realized-support family, full complementary flow, equation-(5.6)
 bridge, post-`L1` orbit, unsigned upper term, or regular-source field occurs.
 -/
 
-private noncomputable instance actualErrorClassFirstTailVolumeSigmaFinite
+noncomputable instance actualErrorClassFirstTailVolumeSigmaFinite
     {d n : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d n)) := by
   change SigmaFinite (Measure.pi
@@ -560,7 +564,7 @@ private theorem ambient_product_norm_summable
         data i family sources z definition511Class k
   · intro definition511Class n unsupported
     unfold definition537PhysicalActualErrorNormalizedIntegratedClassTerm
-    rw [dif_neg unsupported]
+    rw [dite_eq_right unsupported]
 
 /-- The original actual ambient source series is genuinely summable.  Its
 proof uses only the shifted product-norm field and the actual-only fixed-tail
@@ -626,7 +630,7 @@ theorem eq_classFirstShifted
             data i family sources z definition511Class k
       · intro definition511Class n unsupported
         unfold definition537PhysicalActualErrorNormalizedIntegratedClassTerm
-        rw [dif_neg unsupported]
+        rw [dite_eq_right unsupported]
 
 end Definition538PhysicalPaperRootActualErrorClassFirstBoundary
 

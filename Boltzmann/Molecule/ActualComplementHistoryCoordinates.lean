@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementScheduleVolume
-import Boltzmann.Molecule.Definition814CompressedPrefixCoordinates
+module
+
+public import Boltzmann.Molecule.ActualComplementScheduleVolume
+public import Boltzmann.Molecule.Definition814CompressedPrefixCoordinates
 
 /-!
 # Actual complementary coordinates packed into the original causal history
@@ -25,6 +27,8 @@ condition, positivity premise, or source identification is asserted.
 Empty atom and empty remaining-phase carriers use the same definitions.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

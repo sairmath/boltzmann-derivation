@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronology
-import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronology
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
 
 /-!
 # Option 1: decode the actual UP chronology to original atoms
@@ -11,6 +13,8 @@ The generic lemmas below apply to that equivalence. Exterior original
 atoms are retained in every pre-cut state. Survivor equations, chronology,
 disjointness, and rank are proved; physical piece readers are not replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

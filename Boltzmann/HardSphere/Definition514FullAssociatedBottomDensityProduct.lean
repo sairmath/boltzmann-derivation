@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
-import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
-import Boltzmann.HardSphere.Definition514ComponentRawIncidenceReaders
+module
+
+public import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
+public import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
+public import Boltzmann.HardSphere.Definition514ComponentRawIncidenceReaders
 
 /-!
 # Literal bottom-density products over all actual Definition-5.14 parts
@@ -24,6 +26,8 @@ does not factor the initial-link contribution, insert a strict-domain
 indicator, identify a physical prescription indicator, or prove the full
 equation-(7.8) input or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

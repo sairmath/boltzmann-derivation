@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualOutputTallySplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputTallySplitting
 
 /-!
 # Original integral semantics for the actual measurable cutting choice
@@ -10,6 +12,8 @@ and exact epsilon-scaled integral summation. No measurable classifier is
 assumed. The quantitative number of branches and piecewise good-factor
 integration remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

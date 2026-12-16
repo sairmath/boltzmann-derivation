@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.TrajectoryPiecePointwiseFreeFlight
-import Boltzmann.Molecule.Definition73OvSegmentCellNeighborhood
-import Boltzmann.Molecule.Definition73AssembledOvSegmentFreeFlight
+module
+
+public import Boltzmann.Molecule.TrajectoryPiecePointwiseFreeFlight
+public import Boltzmann.Molecule.Definition73OvSegmentCellNeighborhood
+public import Boltzmann.Molecule.Definition73AssembledOvSegmentFreeFlight
 
 /-!
 # Actual assembled pointwise free flight away from particle jumps
@@ -27,6 +29,8 @@ This proves the pointwise motion law of the actual assembly. It does not
 identify an enabled-pair predicate, a history oracle or prescribed flow,
 remove grazing or singular time ties, or prove the physical indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

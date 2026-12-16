@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualBadChoiceThreePorts
-import Boltzmann.Estimates.Prop1217SourcePairActualFree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBadChoiceThreePorts
+public import Boltzmann.Estimates.Prop1217SourcePairActualFree
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

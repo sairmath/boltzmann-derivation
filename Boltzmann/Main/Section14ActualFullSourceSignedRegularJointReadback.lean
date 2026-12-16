@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualFixedTopSignedReadback
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+module
+
+public import Boltzmann.Main.Section14ActualFixedTopSignedReadback
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
 
 /-!
 # Signed regular readback on the original full-F joint source
@@ -14,6 +16,8 @@ Consumer: subtract this signed regular pairing from the actual masked-joint
 readback on the same original source, retaining the explicit residual in
 (3.16) and (5.85). Each original permutation slot is read separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -60,9 +64,9 @@ private theorem originalJointTest_read
     then M.1.data.section14InputQ tau g state else 0)
   by_cases member : Kinetic.freeTransport ((ell : ℝ) * (tau.1 : ℝ))
       (state.1 (M.1.wellFormed.lineEndWellFormed.topEndOf root).1) ∈ s
-  · simp only [if_pos member]
+  · simp only [ite_eq_left member]
     exact M.1.section14RootBoundary_inputQ r.uniqueRoot r.connected hasAtom tau g state
-  · simp only [if_neg member]
+  · simp only [ite_eq_right member]
 
 private theorem signed_test_of_map {X Y : Type*} [MeasurableSpace X] [MeasurableSpace Y]
     (mu : Measure X) (nu : Measure Y) (reader : X → Y) (measurableReader : Measurable reader)

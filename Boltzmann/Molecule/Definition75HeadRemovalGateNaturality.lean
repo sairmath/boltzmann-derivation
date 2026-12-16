@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition75SmallestAtomStructuralBridge
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.TrajectoryPieceTransport
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomStructuralBridge
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.TrajectoryPieceTransport
 
 /-!
 # The existing collision gate after actual smallest-atom removal
@@ -29,6 +31,8 @@ to an all-O-deleted target. No trajectory continuation, first-band convention,
 oracle acceptance, physical-indicator identity, or integral theorem is claimed.
 Fullness is precisely the field of the existing removal input used in P7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

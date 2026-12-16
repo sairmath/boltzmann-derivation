@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Molecule.ActualPrefixClusterCap
-import Boltzmann.Molecule.ActualPrefixClusterRank
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoSupport
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Molecule.ActualPrefixClusterCap
+public import Boltzmann.Molecule.ActualPrefixClusterRank
 
 /-!
 # The Case A region of Choice 2 on the recLarge target (cc, P12.11)
@@ -35,6 +37,8 @@ chain from all atoms to the complement of the Case A region, with
 
 Nonclaims: no complement run, no root ledger, no Word, no payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,10 +75,10 @@ theorem Setup.mem_atoms_iff {data : MoleculeData} (X : Setup data) {a : data.inc
   refine exists_congr fun h => ?_
   by_cases hc : data.incidence.atomKind a = .C
   · rw [X.ownerOf_C h hc]
-    simp only [atomComponent, dif_pos hc]
+    simp only [atomComponent, dite_eq_left hc]
   · have ho : data.incidence.atomKind a = .O := Setup.kind_O_of_not_C hc
     rw [X.ownerOf_O h ho]
-    simp only [atomComponent, dif_neg hc]
+    simp only [atomComponent, dite_eq_right hc]
     rcases X.owner_eq_side ⟨⟨a, ho⟩, h⟩ with eq | eq
     · rw [eq]
       rfl

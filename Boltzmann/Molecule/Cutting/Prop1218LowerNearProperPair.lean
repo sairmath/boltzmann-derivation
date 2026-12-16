@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 
 /-!
 # The adjacent-pair case of Lemma 13.14 in general C/O geometry
@@ -9,6 +11,8 @@ the proper reference. Every external neighbour is at reference distance
 at most two from that old mark, hence had degree four. It is unchanged
 because the component's changed atom belongs to the pair being removed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalEquation56
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalEquation56
 
 /-!
 # Subset-local Lemma 5.6 for equation (5.17)
@@ -35,6 +37,8 @@ claim.  This file proves the pointwise factorization from those fields; it
 does not construct their physical inhabitants and does not yet prove the
 subset-local density partition or operator equation (5.6).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

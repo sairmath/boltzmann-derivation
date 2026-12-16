@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
 
 /-!
 # Flow-level naturality criteria for equation (5.29)
@@ -21,6 +23,8 @@ families.  That construction still requires retained-boundary transport,
 locality of the ambient equation-(5.10) indicator, and naturality of the
 realized `AL'(F)` factors.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

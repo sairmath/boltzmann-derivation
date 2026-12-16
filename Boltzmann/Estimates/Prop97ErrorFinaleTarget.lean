@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ErrorFinalePackage
+module
+
+public import Boltzmann.Estimates.Prop97ErrorFinalePackage
 
 /-!
 # The `F^err` finale: the normalized-error target and the generic small-root target
@@ -31,6 +33,8 @@ Nonclaims: neither target is proved here. The small-root combination
 (Reduction 1, 12.5, 12.11, corrected 12.15/12.17, the global count) is not
 constructed, and no Section 9.2 rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

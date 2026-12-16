@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14TreeRootPresentation
+module
+
+public import Boltzmann.Molecule.Section14TreeRootPresentation
 
 /-! # Proposition 14.4: exact end forms at the original tree root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ theorem root_bottom_free_of_absent (slot : Fin 2)
     intro bond
     change (if hb : M.data.incidence.edgeForm (M.data.incidence.portEdge port) = .bond then
       some (M.wellFormed.bondOrientation.childAtom ⟨M.data.incidence.portEdge port, hb⟩) else none) = none at absent
-    rw [dif_pos bond] at absent
+    rw [dite_eq_left bond] at absent
     cases absent
   have notEmpty := M.data.incidence.edgeForm_ne_emptyEnd_of_edgeAtAtomOnSide
     M.wellFormed.linePathWellFormed.emptyEndArity (RawIncidence.edgeAtAtomOnBottom_portEdge member)

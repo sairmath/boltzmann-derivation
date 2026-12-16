@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OSurgery
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+module
+
+public import Boltzmann.Molecule.OSurgery
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
 
 /-!
 # Proposition 7.5: literal retained atom presentations
@@ -15,6 +17,8 @@ commuting laws. This is valid for any certified O-deletion. It asserts no
 phase-reader preservation for a general interior deletion and no kernel,
 trajectory or integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

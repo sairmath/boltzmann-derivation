@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6RegularDoubleSum
-import Boltzmann.Estimates.Section6ErrorDoubleSum
+module
+
+public import Boltzmann.Estimates.Section6RegularDoubleSum
+public import Boltzmann.Estimates.Section6ErrorDoubleSum
 
 /-!
 # A common epsilon threshold for all original positive layer widths
@@ -15,6 +17,8 @@ The threshold is chosen before the actual width, roots and profile set.
 No class-integral rate, physical source or actual Proposition 6.2 estimate
 is proved by this scalar adapter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping
-import Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping
-import Boltzmann.Estimates.Section6ActualFirstErrorSource
-import Boltzmann.Estimates.Section92QualifiedRegularNormalization
-import Boltzmann.Estimates.Section92QualifiedErrorSource
-import Boltzmann.Estimates.Section92QualifiedNormalizedErrorSource
-import Boltzmann.Estimates.Prop97PlusMagnitudeSupport
+module
+
+public import Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping
+public import Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping
+public import Boltzmann.Estimates.Section6ActualFirstErrorSource
+public import Boltzmann.Estimates.Section92QualifiedRegularNormalization
+public import Boltzmann.Estimates.Section92QualifiedErrorSource
+public import Boltzmann.Estimates.Section92QualifiedNormalizedErrorSource
+public import Boltzmann.Estimates.Prop97PlusMagnitudeSupport
 
 /-!
 # Actual attained source families enter the fixed Proposition 9.7 interface
@@ -17,6 +19,8 @@ The original error chart and the normalized error relaxed chart stay distinct.
 These inputs are used by the actual source-family consumers of the Section 9.2
 rates. The final Proposition 9.7 output estimate is a separate producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

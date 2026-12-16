@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
-import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+public import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Representation-neutral logarithmic boundary for page-62 Step 2
@@ -49,6 +51,8 @@ the exact common equation-(3.19) layer factor unfolded by the proof, the
 common context used in the public signatures, and the paper parameter fields
 projected throughout the logarithmic comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

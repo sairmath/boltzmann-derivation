@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualFreeTerminalGoodPair
-import Boltzmann.Estimates.Section14GoodThirtyThreeTestGain
+module
+
+public import Boltzmann.Estimates.Section14ActualFreeTerminalGoodPair
+public import Boltzmann.Estimates.Section14GoodThirtyThreeTestGain
 
 /-!
 # The selected original good 33A piece gives the actual same-input gain
@@ -11,6 +13,8 @@ proved cut and component readers. The existing local native factory gives
 the SAME original reassembled observable its paper epsilon gain.
 This retains the actual fixed continuation and causal boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualDeletedFreePhaseReadback
-import Boltzmann.Molecule.ActualDeletedComplementSource
-import Boltzmann.Molecule.ActualDeletedRegularExtensions
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreePhaseReadback
+public import Boltzmann.Molecule.ActualDeletedComplementSource
+public import Boltzmann.Molecule.ActualDeletedRegularExtensions
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
 
 /-!
 # Actual complement-source free-state readback
@@ -17,6 +19,8 @@ assumed. Every genuine extra tuple is allowed, with one own-source AE set
 working simultaneously for all extra tuples. The zero-extra APIs remain
 available for the mixed-{2} consumer. This does not normalize any source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -168,7 +172,7 @@ theorem free_readback_of_regular_extra
         (generalCutOutputAtomEquiv source deletion.sourceWellFormed S true atom).property)).1
     change (if h : original = deletion.site.atom then (0 : ℝ)
       else whole.2 (deletion.atomEquiv ⟨original, h⟩)) = state.2 atom
-    rw [dif_neg retained]
+    rw [dite_eq_right retained]
     have decoded := cutRetainedAtomEquiv_decode deletion S true ⟨atom, retained⟩
     change (generalCutOutputAtomEquiv target deletion.targetWellFormed
       (targetSelection deletion S) true (freeCutAtomEquiv deletion S

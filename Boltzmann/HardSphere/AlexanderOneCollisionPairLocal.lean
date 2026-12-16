@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionLocalInterval
-import Boltzmann.HardSphere.AlexanderOneCollisionSeparation
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionLocalInterval
+public import Boltzmann.HardSphere.AlexanderOneCollisionSeparation
 
 /-!
 # Pair-local geometry and actual events of the one-collision candidate
@@ -16,6 +18,8 @@ Only the displayed pair's geometry, nonzero impulses, velocity jumps, and
 genuine reflected strict-right limit are proved. The collision value is
 always incoming, and swapping the labels negates the same actual normal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

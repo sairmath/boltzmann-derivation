@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualFortyFourRegularityFreeTransfersB
-import Boltzmann.Estimates.Prop1217ActualPairRestrictionBridgeRegularityFree
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLeafShapes
-import Boltzmann.Molecule.ActualNestedConsumedMask
+module
+
+public import Boltzmann.Estimates.Section92ActualFortyFourRegularityFreeTransfersB
+public import Boltzmann.Estimates.Prop1217ActualPairRestrictionBridgeRegularityFree
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLeafShapes
+public import Boltzmann.Molecule.ActualNestedConsumedMask
 
 /-!
 # The regularity-free `{44}` certificate of a B-fold piece, from Definition 9.4(3d)
@@ -42,6 +44,8 @@ of `Section92ActualFortyFourRegularityFreeTransfersB`:
 
 No regularity after fixing is used or produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -232,13 +236,13 @@ theorem remainder_portForm_fixed_iff_of_full (full : M.IsFull) (X : M.CutCompone
     intro q
     unfold RawIncidence.CutComponent.brokenForm
     by_cases kind : M.atomKind (M.portAtom q) = .C
-    · rw [if_pos kind]
+    · rw [ite_eq_left kind]
       exact ⟨fun _ => Or.inl kind, fun _ => rfl⟩
-    · rw [if_neg kind]
+    · rw [ite_eq_right kind]
       by_cases side : M.portSide q = .bottom
-      · rw [if_pos side]
+      · rw [ite_eq_left side]
         exact ⟨fun _ => Or.inr side, fun _ => rfl⟩
-      · rw [if_neg side]
+      · rw [ite_eq_right side]
         refine ⟨fun h => ?_, fun h => ?_⟩
         · cases h
         · rcases h with k | s

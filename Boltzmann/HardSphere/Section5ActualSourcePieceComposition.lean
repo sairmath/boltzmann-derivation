@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
-import Boltzmann.Molecule.Section5ActualLifespanShears
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
+public import Boltzmann.Molecule.Section5ActualLifespanShears
 
 /-!
 # The actual source-piece AllO composition in equation (5.94)
@@ -8,6 +10,8 @@ The maps below use the supplied genuine AllO deletion of each original
 source piece and update precisely its complete occurrence carrier. The
 outer T1 and T2 are those of the original structural splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -169,7 +173,7 @@ private theorem composition_of_actual_pieces
       change pieceLayerMap sequence piece (deleted piece) r.lineParticleEquiv (pieceLabels piece)
         r.dimension_at_least_two r.epsilon_pos tau (state index.1) (r.lineParticleEquiv line) = _
       simp only [pieceLayerMap, Equiv.symm_apply_apply]
-      erw [dif_pos occurs]
+      erw [dite_eq_left occurs]
       rw [inputs, selected piece tau.1 le_rfl original, lineName]
       change gamma (tau.1 + ((piece.1 - 1 : ℕ) : ℝ≥0) * tau.1) (r.lineParticleEquiv line) =
         gamma ((frontierIndex data (r.lineParticleEquiv.symm (r.lineParticleEquiv line)) (index.1 + 1) : ℕ) * tau.1)
@@ -180,7 +184,7 @@ private theorem composition_of_actual_pieces
     · change pieceLayerMap sequence piece (deleted piece) r.lineParticleEquiv (pieceLabels piece)
         r.dimension_at_least_two r.epsilon_pos tau (state index.1) (r.lineParticleEquiv line) = _
       simp only [pieceLayerMap, Equiv.symm_apply_apply]
-      erw [dif_neg occurs]
+      erw [dite_eq_right occurs]
       simp only [state, Equiv.symm_apply_apply, frontierIndex_outside lowest index line occurs]
   have initial : equation593InitialShearMeasurableEquiv r.lineParticleEquiv (tau.1 : ℝ) (gamma 0) = state 0 := by
     funext particle

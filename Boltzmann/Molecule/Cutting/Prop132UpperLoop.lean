@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperRound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperRound
 
 /-!
 # Exhausting the original 2CONNUP upper layer
@@ -9,6 +11,8 @@ strictly reduces the whole state and spends its Four outputs against the
 actual decrease in upper full components. Their telescoping bound is
 proved on this same complete execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

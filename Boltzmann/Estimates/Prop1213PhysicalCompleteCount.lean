@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
-import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
+module
+
+public import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+public import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 
 /-!
 # Complete physical components and their exact rank count
@@ -9,6 +11,8 @@ The actual temporal cut identifies its complete components and supplies the
 line/collision rank identity. Original Clause (1b) bounds these complete
 components by crossing lines, including isolated empty lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

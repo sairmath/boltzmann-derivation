@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OriginalSelectorCountedCleanup
-import Boltzmann.Estimates.Prop1215ActualBoundaryGoodDensity
+module
+
+public import Boltzmann.Estimates.Prop1215OriginalSelectorCountedCleanup
+public import Boltzmann.Estimates.Prop1215ActualBoundaryGoodDensity
 
 /-!
 # Original selection generates one dense canonical strong cleanup
@@ -12,6 +14,8 @@ and the printed eight-tenths rhoThird bound on this very survivor. Derive
 strict boundary order from the original lower selection. No Opt1Geometry,
 replacement source or terminal Reduction 2 premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

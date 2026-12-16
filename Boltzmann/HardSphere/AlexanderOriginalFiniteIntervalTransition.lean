@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalIntervalTransition
-import Mathlib.Topology.UnitInterval
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalIntervalTransition
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Finite continuation along an actual compact original interval
@@ -16,6 +18,8 @@ times when needed. It does not postulate a globally realized identity
 map, exclude an initial collision, or extend the given path beyond its
 own open source interval. No local transition certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

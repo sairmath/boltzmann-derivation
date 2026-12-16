@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.TotalRetainedBottomSource
-import Boltzmann.Molecule.RetainedBottomStarFiber
-import Boltzmann.Molecule.EmptyRetainedBottomSource
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.TotalRetainedBottomSource
+public import Boltzmann.Molecule.RetainedBottomStarFiber
+public import Boltzmann.Molecule.EmptyRetainedBottomSource
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # Actual TOTAL-cut composition of the two retained-bottom sources
@@ -21,6 +23,8 @@ in FREE-before-FIXED order, with canonical actual schedules/presentations
 and arbitrary measurable complete original Q. No full, all-C, smallness,
 noEmpty, source, AE, positivity, or finite-mass premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -158,7 +162,7 @@ private theorem fixedBottomSeed_reader {N : RawIncidence} {d : ℕ}
   funext edge
   change (if h : N.IsBottomEnd edge.1.1 ∧ edge.1.1 ∈ N.fixedEndEdges then
     fixed ⟨⟨edge.1.1, h.1⟩, h.2⟩ else 0) = fixed edge
-  rw [dif_pos ⟨edge.1.property, edge.property⟩]
+  rw [dite_eq_left ⟨edge.1.property, edge.property⟩]
 
 /-- SAME actual ALL-fixed free parameters, at EVERY supplied original
 bottom tuple and EVERY outer STAR/time input, equal the inverse source chart. -/

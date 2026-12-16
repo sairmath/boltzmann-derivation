@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
-import Boltzmann.Molecule.Cutting.Prop125Choice3
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

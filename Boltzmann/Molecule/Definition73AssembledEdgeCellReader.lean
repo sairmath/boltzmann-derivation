@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
 
 /-!
 # The actual assembled phase on every original edge time cell
@@ -23,6 +25,8 @@ numbers; the query and incoming endpoint convention are unchanged.
 Some cells may be empty. No nonemptiness, maximality, trajectory-piece
 equivalence, associated reduction or Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,7 +85,7 @@ private theorem phasePath_of_mem_edgeCell
           phases times (cell.2 atom serial.1)
       · subst edge
         simp only [RawIncidence.LineTraversal.definition73PhasePath,
-          if_neg (not_le_of_gt (cell.1 atom serial.2.1))]
+          ite_eq_right (not_le_of_gt (cell.1 atom serial.2.1))]
   | @step incoming bond top child parent serial parentVia rest ih =>
       by_cases equal : edge = incoming
       · subst edge
@@ -94,7 +98,7 @@ private theorem phasePath_of_mem_edgeCell
           simp only [RawIncidence.LineTraversal.edges, List.mem_cons] at member
           exact member.resolve_left equal
         simp only [RawIncidence.LineTraversal.definition73PhasePath,
-          if_neg (not_le_of_gt after)]
+          ite_eq_right (not_le_of_gt after)]
         exact ih tailMember cell
 
 namespace RawIncidence.LinePathWellFormed
@@ -126,7 +130,7 @@ theorem definition73AssembledTrajectory_of_mem_edgeTimeCell
       apply List.mem_toFinset.mp
       rw [chosen.2.2.2.2]
       exact (M.mem_edgesOfLine _ _).mpr rfl
-    simp only [definition73LinePhasePath, dif_neg empty]
+    simp only [definition73LinePhasePath, dite_eq_right empty]
     exact phasePath_of_mem_edgeCell chosen.2.1 phases times horder member cell
 
 end RawIncidence.LinePathWellFormed

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.RealTruncationUniformGaussianClock
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.RealTruncationUniformGaussianClock
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # The original truncation Gaussian estimate on its actual joint source
@@ -14,6 +16,8 @@ The velocity cutoff is the original logarithmic support condition. This is
 an actual source-AE Gaussian/clock supplier, not the remaining geometric
 cut gain, physical associated-integral realization or Proposition 6.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

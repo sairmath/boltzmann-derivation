@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedSelection
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedSelection
 
 /-!
 # Extend a regular selected forest by isolated rootless clusters
@@ -8,6 +10,8 @@ no selected O-edges or roots. The existing restriction theorem can be
 reversed: a regular local selection fixed point is a global fixed point.
 This uses the original selection algorithm and its literal edge identities.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

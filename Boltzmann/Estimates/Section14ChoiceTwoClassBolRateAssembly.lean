@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateOuter
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSums
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSize
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateOuter
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSums
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSize
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # Assembly of the per-class (14.28) core from the per-piece bound (node B5)
@@ -35,6 +37,8 @@ and `n + 1 ≤ |log eps|^{s(L)}` by (1.32).
 The per-piece bound is NOT proved here; it is the remaining analytic producer
 obligation of node B5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

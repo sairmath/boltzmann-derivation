@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.HardSphere.NativeRadialSlabHeight
-import Boltzmann.HardSphere.NativeRadialHeightSlabComposition
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.HardSphere.NativeRadialSlabHeight
+public import Boltzmann.HardSphere.NativeRadialHeightSlabComposition
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Exact native unit-offset incidence in polar-height coordinates
@@ -21,6 +23,8 @@ paired test F. Its values and all integrals may be infinite. No prescribed
 height conditional law, ambient almost-everywhere restriction, source
 identity, extra profile hypothesis, epsilon, or clock gap is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,9 +113,9 @@ theorem lintegral_unit_offset_eq_polar_height
     apply setLIntegral_congr_fun measurableSet_Ioo
     intro a _ha
     by_cases cutoff : r * a ∈ Ioo (1 : ℝ) 2
-    · simp only [if_pos cutoff, Set.indicator_of_mem cutoff, mul_one]
+    · simp only [ite_eq_left cutoff, Set.indicator_of_mem cutoff, mul_one]
       exact lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
-    · simp only [if_neg cutoff, Set.indicator_of_notMem cutoff, mul_zero,
+    · simp only [ite_eq_right cutoff, Set.indicator_of_notMem cutoff, mul_zero,
         lintegral_zero, zero_mul]
   have radial (n : CollisionNormal d) :
       (∫⁻ r : ℝ in Ioi 0, ENNReal.ofReal (r ^ (d - 1)) * Q (r • (n : Velocity d))) =

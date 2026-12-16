@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
-import Mathlib.Logic.Equiv.Set
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+public import Mathlib.Logic.Equiv.Set
 
 /-!
 # Exact selected-line coordinates in ordinary all-line phase volume
@@ -23,6 +25,8 @@ This is REFERENCE volume factorization. It does not assert independence
 or absolute continuity of an actual live, history or contact measure,
 nor any four-line contact or simultaneous-time nullity application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,10 +79,10 @@ theorem definition73SelectedLinePhaseMeasurableEquiv_symm_apply
     coordinates
   rw [definition73SelectedLinePhaseMeasurableEquiv_apply] at readers
   by_cases member : line ∈ Set.range selected
-  · simpa only [dif_pos member, Equiv.apply_ofInjective_symm] using
+  · simpa only [dite_eq_left member, Equiv.apply_ofInjective_symm] using
       congrFun (congrArg Prod.fst readers)
         ((Equiv.ofInjective selected hinjective).symm ⟨line, member⟩)
-  · simpa only [dif_neg member] using
+  · simpa only [dite_eq_right member] using
       congrFun (congrArg Prod.snd readers) ⟨line, member⟩
 
 /-- Ordinary ALL-line phase volume is exactly the selected finite-product

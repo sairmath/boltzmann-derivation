@@ -1,9 +1,11 @@
-import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
-import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
-import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Statistical.FiniteCorrelationError
+module
+
+public import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+public import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
+public import Boltzmann.HardSphere.Section5ActualAllocatedRootProduct
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Statistical.FiniteCorrelationError
 
 /-!
 # The actual zero-time initial-series forest source
@@ -19,6 +21,8 @@ This source supplies the forest integral plus the original excluded-overlap
 integral. It does not estimate those forest integrals, absorb their counting
 costs, choose the final epsilon rate, or assume a desired correlation bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,7 +56,7 @@ private def zeroSubsetEmbedding {s : ℕ} (H : PaperLabelSubset s) :
     (congrArg (fun vertex : Equation571InitialVertex (paperParticleLabelSet s) => vertex.1) equal)
 
 private theorem zeroSubsetRestriction_quasiMeasurePreserving {d s : ℕ} (H : PaperLabelSubset s) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun z : LabelConfiguration d (paperParticleLabelSet s) =>
         fun vertex : Equation571InitialVertex H.1 => z (zeroSubsetEmbedding H vertex)) volume volume :=
   actualRootRestriction_quasiMeasurePreserving (Finset.mem_powerset.mp H.2)
@@ -86,11 +90,11 @@ private theorem zeroComplement_mul_selected {d s : ℕ} (H : PaperLabelSubset s)
     have selectedOne :
         (∏ vertex : {vertex : Equation571InitialVertex (paperParticleLabelSet s) // selected vertex},
           if vertex.1.1 ∈ H.1 then 1 else factor (z vertex.1)) = 1 :=
-      Finset.prod_eq_one (fun vertex _ => if_pos vertex.2)
+      Finset.prod_eq_one (fun vertex _ => ite_eq_left vertex.2)
     rw [selectedOne, one_mul]
     apply Finset.prod_congr rfl
     intro vertex _
-    exact if_neg vertex.2
+    exact ite_eq_right vertex.2
   rw [complementRead, priorRead, mul_comm]
   exact Fintype.prod_subtype_mul_prod_subtype selected
     (fun vertex : Equation571InitialVertex (paperParticleLabelSet s) => factor (z vertex))
@@ -126,7 +130,7 @@ private theorem zeroCoherentDifference_le_nonempty {d s : ℕ} (f0 : OneParticle
   have emptyTerm : zeroCoherentTerm empty (fun phase => (f0 phase).toReal) cumulant z =
       ∏ vertex : Equation571InitialVertex (paperParticleLabelSet s), (f0 (z vertex)).toReal := by
     simp only [zeroCoherentTerm, empty, cumulant.empty_eq_one, zeroComplementTensor,
-      Finset.notMem_empty, if_false, mul_one]
+      Finset.notMem_empty, ite_false, mul_one]
   have difference : actualCoherentTensorDensity s (fun phase => (f0 phase).toReal) cumulant z -
       (∏ vertex : Equation571InitialVertex (paperParticleLabelSet s), (f0 (z vertex)).toReal) =
       ∑ H ∈ (Finset.univ : Finset (PaperLabelSubset s)).erase empty,

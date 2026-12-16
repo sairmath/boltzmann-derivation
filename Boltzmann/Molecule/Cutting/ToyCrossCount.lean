@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainInvariant
-import Boltzmann.Molecule.Cutting.ToyCrossEffects
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainInvariant
+public import Boltzmann.Molecule.Cutting.ToyCrossEffects
 
 /-!
 # First breaking of the original cross bonds
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, printed pages 104--107 and 113.
 Original `BondEdge` identities are retained throughout the main execution.
 A bond is charged precisely at the first macro removing one of its endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFiniteCanonicalSelection
-import Boltzmann.Molecule.Section15PrescribedSelectedAssembly
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteCanonicalSelection
+public import Boltzmann.Molecule.Section15PrescribedSelectedAssembly
 
 /-!
 # Actual prescribed assembly selection without a finite-existence premise
@@ -17,6 +19,8 @@ premise. The rule is the computed history Boolean: identification with the
 legacy Definition-3.17 oracle and the original physical indicator, mixed
 all-O deletion transport and the printed (7.8) sign remain separate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

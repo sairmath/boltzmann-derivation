@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.GrandCanonical
+module
+
+public import Boltzmann.Statistical.GrandCanonical
 
 /-!
 # Non-overlap-domain representation of grand-canonical sector terms
@@ -16,6 +18,8 @@ cumulants, prove Proposition 5.18, transport the zero-time sector identity
 through the correlation series, or establish any zero-time correlation
 bound.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

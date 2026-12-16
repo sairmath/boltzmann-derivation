@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.PostCutAdjacency
+module
+
+public import Boltzmann.Molecule.Cutting.PostCutAdjacency
 
 /-!
 # Section 13.5: the actual current-state seed sets Z₀ and Z
@@ -19,6 +21,8 @@ or a numerical counting certificate is not an input.
 These are finite-set statements on the given current state. They assert
 neither a terminal cutting execution nor the gain of Proposition 13.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

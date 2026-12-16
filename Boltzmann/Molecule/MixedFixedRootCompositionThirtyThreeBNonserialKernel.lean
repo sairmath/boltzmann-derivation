@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBKernel
 
 /-!
 # The explicit s-finite kernel of a nonserial `{33B}` leaf
@@ -50,6 +52,8 @@ No source law, marginal identity, fiber law, finiteness or estimate is claimed
 here; the kernel is a representation of the existing explicit densities only,
 and outside the stated regime nothing is asserted about its integrals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -151,7 +155,7 @@ theorem mem_nonserialDomain_shift (epsilon : ℝ) (offset : PhasePoint d)
     (p : Parameters refF refG) (v : Velocity d) :
     (parameterShift offset p, v + offset.2) ∈ nonserialDomain epsilon refF refG ↔
       (p, v) ∈ nonserialDomain epsilon refF refG := by
-  simp only [nonserialDomain, separatedDomain, Set.mem_setOf_eq, parameterShift, Prod.snd_add,
+  simp only [nonserialDomain, separatedDomain, Set.mem_ofPred_eq, parameterShift, Prod.snd_add,
     add_sub_add_right_eq_sub]
 
 theorem positionFamily_shift (epsilon : ℝ) (n0 : CollisionNormal d) (offset : PhasePoint d)
@@ -243,7 +247,7 @@ theorem nonserialInverse_spec (epsilon : ℝ) (n0 : CollisionNormal d)
   have hex := (mem_nonserialImage_iff epsilon n0 (normalPoint q)).mp hn
   have base : baseInverse epsilon n0 refF refG (normalPoint q) = hex.choose := by
     unfold baseInverse
-    exact dif_pos hex
+    exact dite_eq_left hex
   have spec := hex.choose_spec
   have back : parameterShift q.1.1 (normalPoint q).1 = q.1 := parameterShift_neg q.1.1 q.1
   have backPosition : (normalPoint q).2 + q.1.1.1 = q.2 := by
@@ -281,7 +285,7 @@ theorem nonserialInverse_of_notMem (epsilon : ℝ) (n0 : CollisionNormal d)
       positionFamily epsilon n0 refF refG (normalPoint q).1 v = (normalPoint q).2 :=
     fun h => hn ((mem_nonserialImage_iff epsilon n0 (normalPoint q)).mpr h)
   unfold nonserialInverse baseInverse
-  rw [dif_neg hex, zero_add]
+  rw [dite_eq_right hex, zero_add]
 
 /-- Measurability of the chosen inverse from a measurable true image and one
 measurable left inverse. -/
@@ -762,12 +766,12 @@ theorem kernel_eq_kernelAt (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : �
     (h : Nonempty (CollisionNormal d)) :
     g.kernel d epsilon = g.kernelAt d epsilon (Classical.choice h) := by
   unfold kernel
-  rw [dif_pos h]
+  rw [dite_eq_left h]
 
 theorem kernel_of_isEmpty (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)
     (h : ¬ Nonempty (CollisionNormal d)) : g.kernel d epsilon = 0 := by
   unfold kernel
-  rw [dif_neg h]
+  rw [dite_eq_right h]
 
 /-! ### The regime of the existing theorem -/
 
@@ -863,7 +867,7 @@ theorem lintegral_kernelAt (g : NonserialGeometry L lwf) (hd : 2 ≤ d) {epsilon
     (pair : PhasePoint d × PhasePoint d) :
     ∫⁻ state, P state ∂g.kernelAt d epsilon n0 pair = g.density d epsilon n0 P pair := by
   unfold kernelAt density
-  rw [Kernel.add_apply, Kernel.add_apply, Kernel.add_apply, lintegral_add_measure,
+  rw [add_apply, add_apply, add_apply, lintegral_add_measure,
     lintegral_add_measure, lintegral_add_measure,
     g.lintegral_choiceKernel hd he small n0 (false, false) hP pair,
     g.lintegral_choiceKernel hd he small n0 (false, true) hP pair,

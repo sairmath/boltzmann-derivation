@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterJoinOrder
+module
+
+public import Boltzmann.Molecule.Section14ClusterJoinOrder
 
 /-!
 # Point 5: the original recollision number is carried by cyclic clusters
@@ -10,6 +12,8 @@ bond rank and the sum of exact cluster ranks. The cap in original T then
 bounds rho by Gamma times the number of cyclic clusters. This is the count
 consumed by the subsequent Choice 2 good-piece production in (14.30).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

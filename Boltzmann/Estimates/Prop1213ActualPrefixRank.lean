@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
-import Boltzmann.Molecule.Cutting.LayerSelection
+module
+
+public import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
+public import Boltzmann.Molecule.Cutting.LayerSelection
 
 /-!
 # Physical layer rank equality through the actual deletion prefix
@@ -9,6 +11,8 @@ the sum of its exact cluster ranks. Prove this via its actual temporal
 cut, then use the SAME prefix's cluster equivalence and pointwise rank
 transport. Complete components may split while the total rank stays fixed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

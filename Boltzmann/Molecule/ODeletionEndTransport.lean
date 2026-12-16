@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
 
 /-!
 # Endpoint transport for canonical raw O-deletion
@@ -8,6 +10,8 @@ source well-formedness.  It does not construct target well-formedness.
 Maximal ov-segment preservation is derived separately from the raw surgery's
 exact incidence maps and edge quotient.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -435,7 +439,7 @@ private def bottomEndMap (wellFormed : source.WellFormed)
               result.secondReplacementForm.second_ne_emptyEnd site.atom
               site.second.serial.2.1)
 
-@[simp] private theorem bottomEndMap_edge
+@[simp] theorem bottomEndMap_edge
     (endEdge : source.incidence.BottomEnd) :
     (result.bottomEndMap sourceWellFormed endEdge).1 =
       result.edgeMap endEdge.1 :=
@@ -530,7 +534,7 @@ private def bottomEndEquiv :
     ⟨result.bottomEndMap_injective sourceWellFormed,
       result.bottomEndMap_surjective sourceWellFormed⟩
 
-@[simp] private theorem bottomEndEquiv_edge
+@[simp] theorem bottomEndEquiv_edge
     (endEdge : source.incidence.BottomEnd) :
     (result.bottomEndEquiv sourceWellFormed endEdge).1 =
       result.edgeMap endEdge.1 :=
@@ -854,7 +858,7 @@ private def topEndMap (wellFormed : source.WellFormed)
         exact result.target_isTopEnd_edgeMap_upper_of_splice
           wellFormed site.second.serial maps_eq splice (h ▸ endEdge.2)
 
-@[simp] private theorem topEndMap_edge
+@[simp] theorem topEndMap_edge
     (endEdge : source.incidence.TopEnd) :
     (result.topEndMap sourceWellFormed endEdge).1 =
       result.edgeMap endEdge.1 :=
@@ -949,7 +953,7 @@ private def topEndEquiv :
     ⟨result.topEndMap_injective sourceWellFormed,
       result.topEndMap_surjective sourceWellFormed⟩
 
-@[simp] private theorem topEndEquiv_edge
+@[simp] theorem topEndEquiv_edge
     (endEdge : source.incidence.TopEnd) :
     (result.topEndEquiv sourceWellFormed endEdge).1 =
       result.edgeMap endEdge.1 :=

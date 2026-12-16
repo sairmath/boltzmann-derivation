@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SingleLineNativeSplit
-import Boltzmann.Molecule.Definition73IntermediateRegularSource
+module
+
+public import Boltzmann.Molecule.Definition73SingleLineNativeSplit
+public import Boltzmann.Molecule.Definition73IntermediateRegularSource
 
 /-!
 # One actual intermediate-frontier phase anchoring the complete regular source
@@ -24,6 +26,8 @@ fiber or arbitrary line-independent joint source is assumed. Identifying
 this frontier with the affected segment anchor, multiple-anchor gluing,
 unrestricted Delta and the global cut identity are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -196,7 +200,7 @@ theorem regularJointMeasure_eq_anchoredRawKernel_comp
   have same := congrArg Measure.snd
     (regularJointMeasure_anchor_joint_eq_anchoredRawKernel
       schedule hpath presentations hd he start hstart selected)
-  rw [Measure.snd_map_prodMk hfrontier] at same
+  rw [Measure.snd_map_prodMk hfrontier measurable_id'] at same
   change Measure.map id
     (schedule.definition73ScheduledRegularJointMeasure presentations epsilon) = _ at same
   rw [Measure.map_id, Measure.snd_compProd] at same

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentReaders
 
 /-!
 # Exact saved-reader identities for actual Option 2 tree continuation
@@ -10,6 +12,8 @@ the actual complete molecule or its stored reader. These identities let a
 later native cut tree continue at the exact saved leaf, not a same-data
 leaf with an unrelated coordinate function.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,20 +113,20 @@ theorem mainActions_pair {S : Finset M.Atom} {data : MoleculeData}
     · have fold : rest.foldl (fun T op => T \ op.atoms) S =
           (op :: rest).foldl (fun T op => T \ op.atoms) S := by
         simp only [List.foldl_cons, empty, Finset.sdiff_empty]
-      rw [toyCutMainActionsReaders, if_pos empty]
+      rw [toyCutMainActionsReaders, ite_eq_left empty]
       trans (⟨((congrArg M.ToyCutMainResult fold.symm).mpr
           (M.toyCutMainActions allC S data wf stateMap rest)).remainder,
         (resultCastReader fold (congrArg M.ToyCutMainResult fold.symm) _
           (reader.mainActions allC wf rest)).read⟩ : ToyCutReadOutput M d)
       · unfold mainActions
         dsimp only
-        rw [dif_pos empty]
+        rw [dite_eq_left empty]
         simp only [id_eq, mpr_mpr]
         apply cast_pair rfl
-        · rw [toyCutMainActions, dif_pos empty]
-        · rw [toyCutMainActions, dif_pos empty]
+        · rw [toyCutMainActions, dite_eq_left empty]
+        · rw [toyCutMainActions, dite_eq_left empty]
       · exact (result_cast_pair fold _ _ _).trans (ih reader wf)
-    · rw [toyCutMainActionsReaders, if_neg empty]
+    · rw [toyCutMainActionsReaders, ite_eq_right empty]
       trans (⟨(M.toyCutMainActions allC (S \ op.atoms)
           (data.toyCutOutput wf (M.toyCutStateSelection S stateMap op.atoms) false)
           (data.toyCutOutput_wellFormed wf (M.toyCutStateSelection S stateMap op.atoms) false)
@@ -132,11 +136,11 @@ theorem mainActions_pair {S : Finset M.Atom} {data : MoleculeData}
           rest).read⟩ : ToyCutReadOutput M d)
       · unfold mainActions
         dsimp only
-        rw [dif_neg empty]
+        rw [dite_eq_right empty]
         simp only [id_eq, mpr_mpr]
         apply cast_pair rfl
-        · rw [toyCutMainActions, dif_neg empty]
-        · rw [toyCutMainActions, dif_neg empty]
+        · rw [toyCutMainActions, dite_eq_right empty]
+        · rw [toyCutMainActions, dite_eq_right empty]
       · exact ih (reader.fixed allC wf op.atoms)
           (data.toyCutOutput_wellFormed wf (M.toyCutStateSelection S stateMap op.atoms) false)
 
@@ -154,34 +158,32 @@ theorem componentAdvance_pair {state : M.Section15MaintrComponentState}
   · have unchanged : state.remaining = entry.before \ entry.selected path allC := by
       rw [empty, Finset.sdiff_empty]
       rfl
-    rw [Section15MaintrComponentSelection.readCut, if_pos empty]
+    rw [Section15MaintrComponentSelection.readCut, ite_eq_left empty]
     trans (⟨state.data,
       (stateCastReader unchanged
         (congrArg (fun R => (M.toyRefinementPiece R R).ToyCutIncidenceMap state.data.incidence)
           unchanged.symm) reader).read⟩ : ToyCutReadOutput M d)
     · unfold componentAdvance
       dsimp only
-      rw [dif_pos empty]
+      rw [dite_eq_left empty]
       simp only [id_eq]
       apply cast_pair rfl
       · change state.data = (entry.cutDown path allC).remainder
-        rw [Section15MaintrComponentSelection.cutDown, dif_pos empty]
+        rw [Section15MaintrComponentSelection.cutDown, dite_eq_left empty]
         rfl
       · change HEq _ (entry.cutDown path allC).stateMap
-        rw [Section15MaintrComponentSelection.cutDown, dif_pos empty]
-        rfl
+        rw [Section15MaintrComponentSelection.cutDown, dite_eq_left empty]
     · exact state_cast_pair unchanged _ reader
-  · rw [Section15MaintrComponentSelection.readCut, if_neg empty]
+  · rw [Section15MaintrComponentSelection.readCut, ite_eq_right empty]
     unfold componentAdvance
     dsimp only
-    rw [dif_neg empty]
+    rw [dite_eq_right empty]
     simp only [id_eq]
     apply cast_pair rfl
     · change _ = (entry.cutDown path allC).remainder
-      rw [Section15MaintrComponentSelection.cutDown, dif_neg empty]
+      rw [Section15MaintrComponentSelection.cutDown, dite_eq_right empty]
     · change HEq _ (entry.cutDown path allC).stateMap
-      rw [Section15MaintrComponentSelection.cutDown, dif_neg empty]
-      rfl
+      rw [Section15MaintrComponentSelection.cutDown, dite_eq_right empty]
 
 /-- With no remaining components, the exact saved reader pair is unchanged. -/
 theorem components_nil_pair {state : M.Section15MaintrComponentState}

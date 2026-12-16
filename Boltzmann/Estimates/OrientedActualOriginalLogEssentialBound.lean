@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OrientedActualOriginalLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OrientedActualOriginalLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Native ALL-fixed essential bound for the actual signed nested source
@@ -23,6 +25,8 @@ the original fixed carrier. It does not identify an every-input original
 mixed-fixed fiber, a physical Delta or I_M operator, or an ambient-AE test
 restriction. The supplied test bound and original support are pointwise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,7 +164,7 @@ theorem measurable_and_eLpNorm_top_normalizedIntegral_le_original_log
   let bottom := fun (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge Free) => originalFixed firstFixed
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact measurable_pi_apply firstFixed
   let conditionalFree := freeKernel.comap bottom hBottom
@@ -177,7 +181,7 @@ theorem measurable_and_eLpNorm_top_normalizedIntegral_le_original_log
       ENNReal.ofReal (epsilon ^ upsilon *
         |Real.log epsilon| ^ (((d : ℝ) + 1) * max 0 Cstar + 2))
   refine ⟨hJ, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top hJ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   exact Filter.Eventually.of_forall fun originalFixed => by
     have gain := integrable_and_abs_normalizedIntegral_le_original_log

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutFrozenOwners
-import Boltzmann.Estimates.Section14FirstCutOverlapKernel
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFrozenOwners
+public import Boltzmann.Estimates.Section14FirstCutOverlapKernel
 
 /-!
 # Actual C updates preserve the still-pending copied O inputs
@@ -10,6 +12,8 @@ this backward recursion is currently above it. Thus neither ordered C
 update touches the remaining pins. This is the concrete invariant step
 needed by the SAME physical14.28 backward source comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

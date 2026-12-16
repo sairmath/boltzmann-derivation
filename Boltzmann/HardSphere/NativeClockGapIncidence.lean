@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeAffineIncidenceScale
-import Boltzmann.HardSphere.NativePositiveOffsetIncidence
+module
+
+public import Boltzmann.HardSphere.NativeAffineIncidenceScale
+public import Boltzmann.HardSphere.NativePositiveOffsetIncidence
 
 /-!
 # Actual signed clock-gap incidence in ambient coordinates
@@ -13,6 +15,8 @@ and the exact intrinsic sphere height density. The stronger formula keeps
 the original sigma in the SAME test using its exact inverse. This is not
 an every-prescribed-boundary physical source or an unrestricted Delta law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

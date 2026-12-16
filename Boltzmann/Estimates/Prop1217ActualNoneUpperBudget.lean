@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217AttachedSourceComponentBudget
-import Boltzmann.Estimates.Prop1217ActualNoneInnerPrefix
-import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
+module
+
+public import Boltzmann.Estimates.Prop1217AttachedSourceComponentBudget
+public import Boltzmann.Estimates.Prop1217ActualNoneInnerPrefix
+public import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
 
 /-!
 # The original none selector pays the actual forest tail's Four budget
@@ -12,6 +14,8 @@ the same free-band output, then inject the forest tail's counted original
 ambient components into upper components. Their count is finally bounded
 by the original upper-fiber component count, without a final-count premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

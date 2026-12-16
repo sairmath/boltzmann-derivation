@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73IncomingGrazingNullity
-import Boltzmann.Molecule.Definition73IncomingPairNullSetAvoidance
+module
+
+public import Boltzmann.Molecule.Definition73IncomingGrazingNullity
+public import Boltzmann.Molecule.Definition73IncomingPairNullSetAvoidance
 
 /-!
 # Almost every original bottom admits only regular-or-grazing states that are regular
@@ -25,6 +27,8 @@ time injectivity or ordering, physical reduction or history oracle is
 assumed. The supplied state dichotomy is pointwise geometry, not a
 regularity or kernel-mass premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

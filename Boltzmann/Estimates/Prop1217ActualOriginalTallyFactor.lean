@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
-import Boltzmann.Estimates.Prop1217ActualPrefixOutputFactor
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
+public import Boltzmann.Estimates.Prop1217ActualPrefixOutputFactor
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
 
 /-!
 # One original D, its actual O-prefix, actual cut and actual tally history
@@ -12,6 +14,8 @@ inherited link used at its cut ports evaluates the exact pre-deletion
 factor. Native contact and phase alignment are derived from original
 regular contact, not supplied as an output oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

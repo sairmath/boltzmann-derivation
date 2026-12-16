@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native original incoming mixed fixed-boundary pair
@@ -25,6 +27,8 @@ is needed for this boundary-only result. In particular, G.bottom1 is not
 retagged or replaced by G.top1. There is no source identity, physical
 fiber claim, or ambient-AE input restriction here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

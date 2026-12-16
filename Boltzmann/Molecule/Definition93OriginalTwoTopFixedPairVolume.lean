@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native original two-TOP fixed boundary
@@ -23,6 +25,8 @@ intended bond G.top0=F.bottom1 is not needed for these boundary-only facts;
 neither exhaustiveness, no-empty, atom kind, radius nor dimension positivity
 is assumed. This is not a source equality or a claim about physical fibers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

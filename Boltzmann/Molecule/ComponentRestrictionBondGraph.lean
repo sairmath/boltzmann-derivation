@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # The literal bond graph of an actual complete-component restriction
@@ -18,6 +20,8 @@ does not yet identify an original line-graph component or collision-event
 graph with that target. No C-only hypothesis is needed; an atom-free selected
 component yields an empty bond graph without a fabricated atom vertex.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

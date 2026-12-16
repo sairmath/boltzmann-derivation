@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineTraversalSplice
+module
+
+public import Boltzmann.Molecule.LineTraversalSplice
 
 /-!
 # Endpoint positions in a nodup line traversal
@@ -15,6 +17,8 @@ does not prove splice residual disjointness, edge-fiber coverage, endpoint
 well-formedness, `LinePathWellFormed`, layer or molecule packages, or any
 hard-sphere equation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Section 15, Case 1: the complete components of `M_<ℓ`
@@ -31,6 +33,8 @@ carrier-exact. Nonclaims: no restriction molecule is built here, no clause of
 Definition 3.20 is transported, and nothing about Proposition 9.7 or 6.3 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
 
 /-!
 # Four-piece counts can be read on actual cut outputs
@@ -8,6 +10,8 @@ free/fixed atom and port equivalences and edge embeddings. The second
 operation acts only on the actual first fixed remainder, retaining its
 fixed ends and the original chronological state `Aᶜ, B`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -26,7 +30,7 @@ private theorem freePiece_four (M : RawIncidence) (hpath : M.LinePathWellFormed)
   have hform : ∀ e : R.Edge, F.edgeForm e = R.edgeForm e := by
     intro e
     change _ = if M.SegmentIntact Finset.univ _ then _ else _
-    rw [if_pos (M.segmentIntact_univ _)]
+    rw [ite_eq_left (M.segmentIntact_univ _)]
   have ht := RawIncidence.toyReline_pieceIsFour
     (M := R) (N := F) (Equiv.refl _) (Equiv.refl _) (Function.Embedding.refl _)
     (M.toyRefinementPiece_isCMolecule hC Finset.univ A) (M.toyFreePiece_isCMolecule hC A)

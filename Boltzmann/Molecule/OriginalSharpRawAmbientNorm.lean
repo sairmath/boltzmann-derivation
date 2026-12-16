@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
+module
+
+public import Boltzmann.Molecule.Definition73OriginalSharpDomainAmbientNorm
 
 /-!
 # The sharp original raw test is bounded by its own ambient norm
@@ -14,6 +16,8 @@ ambient almost-everywhere bound is restricted to a singular source.
 All fixed labels and real clocks, arbitrary dimensions and empty carriers
 remain. No collision/source hypothesis or profile convergence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

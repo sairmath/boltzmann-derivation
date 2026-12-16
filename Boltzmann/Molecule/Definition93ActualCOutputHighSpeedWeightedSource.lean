@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCOutputHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original one-fixed source on a high-relative-speed C contact event
@@ -26,6 +28,8 @@ factor and finite-time-volume coefficient remain visible. This is neither
 the two-atom mixed-fixed cutting identity (9.26), unrestricted Delta,
 an essential-supremum assertion nor full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -190,12 +194,12 @@ theorem lintegral_retainedFixedBottomKernel_C_output_high_speed_le
       (∃ t₂ : ℝ, ‖((input time w).1 (presentation.topEdgeAtSlot slot)).1 - z₇.1 +
         t₂ • (((input time w).1 (presentation.topEdgeAtSlot slot)).2 - z₇.2)‖ ≤ epsilon)
       at original
-    simpa only [time_read, second_read, top_read, second, event, Set.mem_setOf_eq]
+    simpa only [time_read, second_read, top_read, second, event, Set.mem_ofPred_eq]
       using original
   have hseed : Measurable seed :=
     measurable_definition73BottomSeed.comp
       ((bottomSplit d M).symm.measurable.comp
-        (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id)))
+        (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id)))
   have hF (time : ℝ) : Measurable (F time) := by
     have hsecond : Measurable (second time) := by dsimp only [second]; fun_prop
     have houtput : Measurable (fun w : HardSphere.CollisionNormal d × Velocity d =>

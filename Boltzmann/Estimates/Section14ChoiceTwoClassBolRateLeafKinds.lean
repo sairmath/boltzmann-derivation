@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFlat
-import Boltzmann.Molecule.Section14FixedTopSpineOfTally
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFlat
+public import Boltzmann.Molecule.Section14FixedTopSpineOfTally
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # The leaf certificates of the tally sided spine (node B5, statement for B4)
@@ -27,6 +29,8 @@ two atoms of a `{33A}` step, in their peel order, are a `ThreeLeaf` then a
 
 Only definitions and the statement; the proof is a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

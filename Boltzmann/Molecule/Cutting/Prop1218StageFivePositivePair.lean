@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCycle
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoNoPair
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCycle
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoNoPair
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionSigma
 
 /-!
 # A positive pair count in the same actual upper region cycle
@@ -12,6 +14,8 @@ tests and terminal entry condition would force every cut to be a selected
 degree-three singleton. The forest census could then only decrease, in
 contradiction to its zero value on the actual exhausted region.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

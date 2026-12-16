@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition818ActualTerminalRetainedFixed
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
-import Boltzmann.Molecule.Definition818ActualTerminalStarNonempty
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalRetainedFixed
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+public import Boltzmann.Molecule.Definition818ActualTerminalStarNonempty
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
 
 /-!
 # Specified actual new fixed copies retain an earlier edge through later cuts
@@ -20,6 +22,8 @@ This current-node theorem does not yet tag arbitrary deeper creation nodes
 of a larger tree, identify the singleton-lowest-C anchor with the printed
 external bottom edge, or assert a singular source/integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

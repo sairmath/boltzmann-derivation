@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedIntrinsicForest
-import Boltzmann.HardSphere.Section5CreationChainBaseTransport
-import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
+module
+
+public import Boltzmann.HardSphere.Section5RetainedIntrinsicForest
+public import Boltzmann.HardSphere.Section5CreationChainBaseTransport
+public import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
 
 /-!
 # A genuine creation chain for the actual retained molecule
@@ -10,6 +12,8 @@ terminal to the proved retained C-base. Every creation pair is one of the
 retained molecule's own O pairs, exactly once. This supplies the actual
 left chain used when replacing the discarded complement in (5.30).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

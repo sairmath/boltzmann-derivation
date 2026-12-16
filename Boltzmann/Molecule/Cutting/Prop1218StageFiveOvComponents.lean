@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveCleanupReflection
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvInsert
-import Boltzmann.Molecule.Cutting.DegThree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveCleanupReflection
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvInsert
+public import Boltzmann.Molecule.Cutting.DegThree
 
 /-!
 # Stage 5's original X1 component count survives the O-atoms
@@ -11,6 +13,8 @@ ov-component. Inserting such atoms cannot decrease that component count.
 Restricting the surviving state cannot create an intact segment either.
 These two facts apply to the same actual upper cleanup of Stage 5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

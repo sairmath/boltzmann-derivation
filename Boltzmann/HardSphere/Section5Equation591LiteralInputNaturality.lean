@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5Equation591LiteralSourceInput
-import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
-import Boltzmann.Molecule.AssociatedInputQNaturality
+module
+
+public import Boltzmann.HardSphere.Section5Equation591LiteralSourceInput
+public import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
+public import Boltzmann.Molecule.AssociatedInputQNaturality
 
 /-!
 # Genuine literal input covariance for the coherent (5.87) index
@@ -13,6 +15,8 @@ boundary convention is identical on every source and target initial link.
 Operator, integration and complete weighted summation invariance are
 separate; this input covariance is not presented as their replacement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

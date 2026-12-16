@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15FinalNativeSource
-import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
-import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionInput
-import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionBudget
-import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionDisjoint
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalNativeSource
+public import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
+public import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionInput
+public import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionBudget
+public import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionDisjoint
 
 /-!
 # A finite family of actual native cutting trees for the original input
@@ -24,6 +26,8 @@ the same-E realization and the printed large-Gamma scale remain explicit
 qualifications. Thus this is not the unrestricted Proposition 15.1 or
 the corrected exact-root equation (3.20) / Proposition 6.3 bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # Section 13: recording a genuine general UP execution
@@ -19,6 +21,8 @@ no terminal-state, elementary-output or numerical certificate is required.
 This is an UP execution bridge. It does not assert the 3COMPUP gain of
 Proposition 13.7 or the completion of Stage 2's large-component branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

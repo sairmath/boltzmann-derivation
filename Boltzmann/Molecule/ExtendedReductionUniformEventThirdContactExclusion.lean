@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionUniformFrontierThirdLineNullity
-import Boltzmann.HardSphere.ExtendedReductionEventThirdLineExclusion
+module
+
+public import Boltzmann.Molecule.AssociatedReductionUniformFrontierThirdLineNullity
+public import Boltzmann.HardSphere.ExtendedReductionEventThirdLineExclusion
 
 /-!
 # A uniform physical exclusion of third contacts at actual E-events
@@ -25,6 +27,8 @@ arbitrary selected E-history admits such a reduction. Fixed data and tau
 precede the AE assertion. Full selected-flow separation, outgoing
 endpoint regularity, existence and uniqueness remain separate tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

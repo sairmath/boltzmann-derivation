@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionData
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionData
 
 /-!
 # The canonical reconstructed cluster molecule
@@ -17,6 +19,8 @@ injective.  Both express that the molecule's particle lines name distinct
 ambient particles, exactly the ambient-embedding half of the open carrier
 boundary; everything else in this file is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveStep
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveA
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountActual
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageMacro
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveStep
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveA
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageMacro
 
 /-!
 # Construct one complete selective MAINTRUP block certificate
@@ -13,6 +15,8 @@ possibly the inner fixed leaf of a triple, on the same reader and support.
 Elementarity, exclusions and chronological time coverage are all derived
 from actual cuts. No final native count or inventory is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

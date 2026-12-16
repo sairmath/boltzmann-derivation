@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
 
 /-!
 # Measurable truncation and decoding of collision-event sequences
@@ -8,6 +10,8 @@ collision events.  They impose no measurable choice of a collision word.
 An optional event is retained precisely when its time is strictly before the
 observation time.  The integer decoder reads the first absent event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,7 @@ theorem collisionEventSequenceLength_eq {N : ℕ}
     collisionEventSequenceLength events = length := by
   classical
   have finite : ∃ rank, events rank = none := ⟨length, (exhausted length).2 le_rfl⟩
-  rw [collisionEventSequenceLength, dif_pos finite]
+  rw [collisionEventSequenceLength, dite_eq_left finite]
   exact le_antisymm (Nat.find_min' finite ((exhausted length).2 le_rfl))
     ((exhausted (Nat.find finite)).1 (Nat.find_spec finite))
 
@@ -131,7 +135,7 @@ theorem measurable_collisionEventSequenceLength (N : ℕ) :
     fun rank => (measurableSet_collisionEvent_none N).preimage (measurable_pi_apply rank)
   have noneAbsentMeasurable : MeasurableSet
       {events : ℕ → Option (ℝ × DistinctParticlePair N) | ∀ rank, ¬ absent events rank} := by
-    simp only [setOf_forall]
+    simp only [ofPred_forall]
     exact MeasurableSet.iInter (fun rank => (absentMeasurable rank).compl)
   let predicate := fun (events : ℕ → Option (ℝ × DistinctParticlePair N)) rank =>
     absent events rank ∨ (rank = 0 ∧ ∀ other, ¬ absent events other)
@@ -153,7 +157,7 @@ theorem measurable_collisionEventSequenceLength (N : ℕ) :
       obtain ⟨rank, hrank⟩ := finite
       exact fun noRank => noRank rank hrank
     simp only [collisionEventSequenceLength, absent] at finite ⊢
-    rw [dif_pos finite]
+    rw [dite_eq_left finite]
     apply le_antisymm
     · apply Nat.find_min' finite
       exact (Nat.find_spec (existsRank events)).resolve_right (fun h => noEmpty h.2)
@@ -161,7 +165,7 @@ theorem measurable_collisionEventSequenceLength (N : ℕ) :
   · have noRank : ∀ rank, ¬ absent events rank := fun rank hrank => finite ⟨rank, hrank⟩
     have zeroRank : Nat.find (existsRank events) = 0 :=
       Nat.eq_zero_of_le_zero (Nat.find_min' (existsRank events) (Or.inr ⟨rfl, noRank⟩))
-    simp only [collisionEventSequenceLength, absent, dif_neg finite, zeroRank]
+    simp only [collisionEventSequenceLength, absent, dite_eq_right finite, zeroRank]
 
 end
 

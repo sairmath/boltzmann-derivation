@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ResidualDiracRawBoundary
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracRawBoundary
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Joint assembly of the independent residual-Dirac fibers
@@ -25,6 +27,8 @@ real times and diameters, dimensions and empty atom carriers remain.
 There is no epsilon prefactor, arbitrary fixed-end integral, full equation
 (7.6), physical indicator, grazing nullity or endpoint replacement claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

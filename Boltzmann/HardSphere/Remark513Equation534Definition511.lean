@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532Definition511
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
 
 /-!
 # Concrete equation-(5.34) orbit sums
@@ -20,6 +22,8 @@ comparison with the normalized physical `j |-> j - 1` chart, construction of
 the integrability family, or analytic estimate implying summability is made
 here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

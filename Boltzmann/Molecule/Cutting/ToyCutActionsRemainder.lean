@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 
 /-!
 # Empty complete remainder from the actual action fold
@@ -10,6 +12,8 @@ The separate explicit absence of input empty edges is propagated by the
 actual cuts, and both facts eliminate the full native component carrier.
 No `ToyMainRun` or algorithm-specific output certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

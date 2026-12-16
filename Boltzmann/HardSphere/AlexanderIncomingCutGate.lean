@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingClosedCut
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingClosedCut
 
 /-!
 # Exact incoming words and governing predicates at an earlier closed cut
@@ -9,6 +11,8 @@ all pair/normal witnesses. Both concrete governing Booleans consequently
 agree for every unordered particle pair. No comparison identifies an incoming
 history with a later history which has already included its terminal event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

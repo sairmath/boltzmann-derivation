@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Representation-neutral Section 6 main estimates
@@ -42,6 +44,8 @@ iteration, finite-tensor-product bound, overlap estimate, quantitative rate,
 Proposition 5.18 result, or Theorem 1.  In particular, no class-level fact is
 inferred from an aggregate identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutHistoryCoordinates
-import Boltzmann.Estimates.Section14FirstCutFrozenLines
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+module
+
+public import Boltzmann.Estimates.Section14FirstCutHistoryCoordinates
+public import Boltzmann.Estimates.Section14FirstCutFrozenLines
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
 
 /-!
 # Actual C update through the first mixed-cut live reader
@@ -12,6 +14,8 @@ original live changes. Thus the actual C two-coordinate update commutes
 with the same first-cut reader, without a global old-line injection.
 Consumer: the C reverse step in the SAME physical14.28 source comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,10 +108,10 @@ theorem measurable_firstCutLive : Measurable (fun pair : Definition73FixedPhaseC
       Definition73LinePhaseConfiguration d data.incidence =>
         (pair.1, ((fun bottom : data.incidence.BottomEnd => pair.2 (data.incidence.lineOfEdge bottom.val)),
           fun index : Fin 0 => (Fin.elim0 index : Definition73LocalPhaseTimeOutput d)))) :=
-    measurable_fst.prodMk ((measurable_pi_lambda _ fun bottom =>
+    measurable_fst.prodMk ((Measurable.of_eval fun bottom =>
       (measurable_pi_apply (data.incidence.lineOfEdge bottom.val)).comp measurable_snd).prodMk measurable_const)
   have history := (measurable_firstCutHistory (d := d) data wf schedule last 0).comp input
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro line
   exact (measurable_pi_apply ((fixedPath).lineEnds.bottomEndOf line)).comp
     (measurable_fst.comp history)
@@ -118,7 +122,7 @@ private theorem firstCutLive_frozen
     (member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges) :
     firstCutLive data wf schedule last fixed live line =
       fixed ⟨((fixedPath).lineEnds.bottomEndOf line).val, member⟩ := by
-  simp only [firstCutLive, firstCutBottomReader, dif_pos member]
+  simp only [firstCutLive, firstCutBottomReader, dite_eq_left member]
 
 private theorem firstCutLive_principal
     (fixed : Definition73FixedPhaseConfiguration d (Fixed))

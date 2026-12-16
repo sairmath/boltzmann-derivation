@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularSourceFactorization
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularSourceFactorization
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
 
 /-!
 # Regular source bridge to the coupled equation-(5.38) placement term
@@ -33,6 +35,8 @@ construction, equation-(5.32) identification, epsilon rescaling, actual-error
 claim, or equation-(5.39) conclusion is asserted here.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -57,7 +61,7 @@ abbrev Definition538PhysicalRegularSourceNonrootConfiguration
       (parameters.definition57ParametersAt i) (i.1 + 1) s
       definition511Class).1.data
 
-private noncomputable instance regularSourceNonrootVolume_sigmaFinite
+noncomputable instance regularSourceNonrootVolume_sigmaFinite
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by

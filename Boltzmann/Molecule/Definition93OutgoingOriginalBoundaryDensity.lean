@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # Original all-bottom fixed boundary density
@@ -28,6 +30,8 @@ target sigma-finiteness, L1 or source-law premise is added. No epsilon
 normalization or analytic gain is asserted, and no independently defined
 physical conditional fiber or unrestricted Delta is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

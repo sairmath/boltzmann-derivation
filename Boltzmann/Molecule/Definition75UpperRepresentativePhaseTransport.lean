@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OSurgery
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.OSurgery
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Proposition 7.5: upper representatives for the reduced phase boundary
@@ -18,6 +20,8 @@ premise. It does not identify a C-deletion with an O-deletion of the original
 source, nor transport collision kernels, physical indicators or the integral
 identities (7.13)--(7.16).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -205,7 +209,7 @@ def upperRepresentativePhaseTransport {d : ℕ}
 theorem measurable_upperRepresentativePhaseTransport (d : ℕ) :
     Measurable (deletion.upperRepresentativePhaseTransport (d := d)) := by
   apply (deletion.upperRepresentativePhaseMeasurableEquiv d).measurable.comp
-  exact measurable_pi_lambda _ (fun edge ↦ measurable_pi_apply edge.1)
+  exact Measurable.of_eval (fun edge ↦ measurable_pi_apply edge.1)
 
 end ODeletion
 

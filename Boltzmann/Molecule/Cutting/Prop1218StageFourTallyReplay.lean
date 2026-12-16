@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayLower
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayLower
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
 
 /-!
 # Replay the recorded Stage 4 physical cuts on the original input
@@ -12,6 +14,8 @@ recorded Four costs and at least the terminal tally's actual pair count.
 33B pieces remain in the original lower layer through every literal
 free-output decoder. The physical source and terminal producers are never rerun.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

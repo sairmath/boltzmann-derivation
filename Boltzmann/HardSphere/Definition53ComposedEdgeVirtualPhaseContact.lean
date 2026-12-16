@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.InteractionIndicators
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Exact affine readers for the actual composed edge contact
@@ -16,6 +18,8 @@ piece memberships. The pre-collisional sign remains non-strict. No first
 contact, uniqueness, regularity, positive diameter, or identification with
 an independently supplied affine trajectory is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

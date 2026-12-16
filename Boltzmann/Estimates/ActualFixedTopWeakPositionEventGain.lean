@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.ActualOneFixedTopSerialPositionPairLogGain
-import Boltzmann.Estimates.ActualOneFixedTopCrossPositionPairLogGain
-import Boltzmann.Estimates.ActualOneFixedTopBottomPositionPairLogGain
-import Boltzmann.Estimates.ActualOneFixedTopSecondSerialPositionPairLogGain
-import Boltzmann.Estimates.ActualOneFixedTopSecondCrossPositionPairLogGain
-import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairLogGain
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopSerialPositionPairLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopCrossPositionPairLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopBottomPositionPairLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopSecondSerialPositionPairLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopSecondCrossPositionPairLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairLogGain
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
 
 /-!
 # The original weak-position event on every actual fixed-top C source
@@ -31,6 +33,8 @@ finite-source, fixed-speed, readback or ambient-AE premise is supplied.
 This is the C-only position alternative, not the O case, the full
 composite event, an own-norm/profile law or the whole Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

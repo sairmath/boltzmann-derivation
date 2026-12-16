@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14AllBottomLocalization
-import Boltzmann.Molecule.Section14MixedInputProduct
-import Boltzmann.Estimates.Section14SubleadingInputGain
+module
+
+public import Boltzmann.Estimates.Section14AllBottomLocalization
+public import Boltzmann.Molecule.Section14MixedInputProduct
+public import Boltzmann.Estimates.Section14SubleadingInputGain
 
 /-!
 # The actual mixed input supplies Point 2's local pieces and epsilon gain
@@ -11,6 +13,8 @@ layer remainder bound. Their finite product pays epsilon^(theta |V|);
 every piece retains the two original Maxwellian exponents, the strict
 clock domain, every original bottom factor and the velocity cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -98,14 +102,14 @@ theorem section14_mixed_input_localization {d L : ℕ} (data : MoleculeData)
       state.2 ∈ definition73RealAssociatedTimeDomain data.layers tau := by
     by_contra outside
     apply nonzero
-    simp only [Q, MoleculeData.section14SubleadingInputQ, if_neg outside, abs_zero, ENNReal.ofReal_zero]
+    simp only [Q, MoleculeData.section14SubleadingInputQ, ite_eq_right outside, abs_zero, ENNReal.ofReal_zero]
   obtain ⟨A, q, sum, pieces, dominates⟩ := section14_all_bottom_input_localization data tau weights inputs finite Q input domain speed
   refine ⟨A, q, ?_, pieces, dominates⟩
   calc
     _ = ∏ edge, bolNorm (weights edge) (inputs edge) := sum
     _ ≤ ∏ edge : data.incidence.BottomEnd, if edge.1 ∈ V then
         ENNReal.ofReal (epsilon ^ Boltzmann.layerTheta L d previous) else ENNReal.ofReal R :=
-      Finset.prod_le_prod' (fun edge _ => norms edge)
+      Finset.prod_le_prod (fun edge _ => norms edge)
     _ = _ := by
       rw [selected_constant_product V subset, ← ENNReal.ofReal_pow (Real.rpow_nonneg positive.le _),
         ← ENNReal.ofReal_pow nonnegativeR, ← ENNReal.ofReal_mul (pow_nonneg (Real.rpow_nonneg positive.le _) _),

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
 
 /-!
 # Side-resolved C incidence of the actual canonical reconstruction
@@ -9,6 +11,8 @@ compose to the already constructed canonical reconstruction maps. This
 retains the side in the previous unoriented incidence calculation; no
 additional reconstruction field or side-coherence assumption is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

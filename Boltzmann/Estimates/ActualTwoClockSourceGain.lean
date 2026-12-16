@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualTwoClockSectorGain
-import Boltzmann.Estimates.ActualCappedSourceSectorSum
+module
+
+public import Boltzmann.Estimates.ActualTwoClockSectorGain
+public import Boltzmann.Estimates.ActualCappedSourceSectorSum
 
 /-!
 # Two literal clock gains in the original capped source-sector sum
@@ -11,6 +13,8 @@ The finite remainder is chosen before the later atom, both window exponents
 and the measurable source event. No spatial coverage, cap removal, physical
 goodness/count correspondence or sharp whole-word estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -200,9 +204,10 @@ theorem exists_original_two_normalKeep_clock_source_gain_bound {d : ℕ}
         ac_rfl
       _ ≤ ENNReal.ofReal yBase * ∏ _edge : ↥M.data.incidence.endEdges, p := by
         apply mul_le_mul' le_rfl
-        apply Finset.prod_le_prod'
+        apply Finset.prod_le_prod
         intro edge _member
-        exact ENNReal.le_tsum (n edge)
+        exact ENNReal.le_tsum (f := fun k : ℕ => ENNReal.ofReal (Real.exp (-(gamma / 16) * ((2 : ℝ) ^ k) ^ 2)) *
+          ENNReal.ofReal (((2 : ℝ) ^ k) ^ d)) (n edge)
       _ = _ := by simp only [Finset.prod_const, Finset.card_univ, Fintype.card_coe]
   have normalFinite : normals Set.univ < ∞ := by
     dsimp only [normals]

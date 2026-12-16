@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.MildSpatialIncrementPropagation
-import Boltzmann.Estimates.CoordinateQuotientBolControl
-import Boltzmann.Estimates.TotalizedSpatialGradientBolBound
-import Boltzmann.Estimates.InitialLocalIncrementNorm
+module
+
+public import Boltzmann.Estimates.MildSpatialIncrementPropagation
+public import Boltzmann.Estimates.CoordinateQuotientBolControl
+public import Boltzmann.Estimates.TotalizedSpatialGradientBolBound
+public import Boltzmann.Estimates.InitialLocalIncrementNorm
 
 /-!
 # Ordinary gradient Bol control for the same specified mild density
@@ -30,6 +32,8 @@ increment/gradient norm, desired quotient bound or time-integrability
 premise is added. This is not global continuation or identification with
 a separately given solution class.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

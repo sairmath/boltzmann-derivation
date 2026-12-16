@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
-import Boltzmann.HardSphere.ExactPenroseEquation510
+module
+
+public import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
+public import Boltzmann.HardSphere.ExactPenroseEquation510
 
 /-!
 # Cluster-owned post-deletion edge transport under exact incidence renaming
@@ -16,6 +18,8 @@ toward the full joined-pair transport are the layer O-atom transport and
 the naturality of the O-atom bottom-branch edge pair; they are not treated
 here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

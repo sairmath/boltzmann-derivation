@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualThreeNativePairing
-import Boltzmann.Molecule.ActualTerminalConsumedMask
+module
+
+public import Boltzmann.Molecule.ActualThreeNativePairing
+public import Boltzmann.Molecule.ActualTerminalConsumedMask
 
 /-!
 # The joint original source of an actual `{3}` complementary strand
@@ -23,6 +25,8 @@ the SAME original fixed tuple and C2010's actual copy-coordinate override.
 There is no substitution of a signed-clock volume by radial contact law.
 Ignored draft: ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition529AllowedPrimeOwnerProduct
-import Boltzmann.HardSphere.Definition514PhysicalLocalityFrontier
-import Boltzmann.HardSphere.Definition514LiftedComponentOperators
+module
+
+public import Boltzmann.HardSphere.Definition529AllowedPrimeOwnerProduct
+public import Boltzmann.HardSphere.Definition514PhysicalLocalityFrontier
+public import Boltzmann.HardSphere.Definition514LiftedComponentOperators
 
 /-!
 # Actual physical-component charts for the retained allowed-prime multiplier
@@ -21,6 +23,8 @@ index, and physical label remain unchanged. No local forest, new AL' index
 set, dynamics identity, truncated-order factorization, or complete Penrose
 operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

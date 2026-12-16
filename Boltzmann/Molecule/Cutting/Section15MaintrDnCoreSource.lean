@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesInvariant
 
 /-!
 # MAINTRDN's literal source prefix supplies the core invariants
@@ -10,6 +12,8 @@ lower two-connection seed. All supplied original base marks are actually
 removed. These facts derive the core's no-bottom and seed-exclusion
 conditions. No physical goodness or later-state invariant is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
 
 /-!
 # Proposition 13.2: degree-two cleanup never breaks a relevant segment
@@ -10,6 +12,8 @@ memberships in its exact changing partition. Thus cleanup adds no broken
 labels to an original upper-crossing family, including the original M1/M2
 family used in Proposition13.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

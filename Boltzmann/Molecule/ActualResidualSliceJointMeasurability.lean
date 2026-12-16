@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualConsumedResidualSlice
-import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+module
+
+public import Boltzmann.Molecule.ActualConsumedResidualSlice
+public import Boltzmann.Molecule.Definition73PrintedHistoryEmbedding
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
 
 /-!
 # Joint measurability of the actual weighted inverse test and its zero slice
@@ -15,6 +17,8 @@ complementary-residual pullback is therefore jointly measurable, including
 empty carriers. No ambient AE assertion is restricted to the zero slice.
 This prerequisite makes no measure transport, limit or physical Q claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem measurable_inverseTest_joint
           definition73FixedBottomPrintedFluxProduct hpath presentations epsilon history.val.1
             (coordinates.symm (coordinates history.val.2))).toReal *
           Q (history.val.1, coordinates.symm (coordinates history.val.2)) else 0) = _
-      rw [if_pos inTarget, coordinates.left_inv strict]
+      rw [ite_eq_left inTarget, coordinates.left_inv strict]
     · have outside : input.2 ∉ definition73FixedBottomLiteralPrintedResidual
           hpath presentations epsilon input.1 ''
             definition73FixedBottomPrintedStrictStratum hpath presentations input.1 := by
@@ -98,7 +102,7 @@ theorem measurable_inverseTest_joint
           hpath presentations epsilon input.1 ''
             definition73FixedBottomPrintedStrictStratum hpath presentations input.1 then
           _ else 0) = extended input
-      rw [if_neg outside]
+      rw [ite_eq_right outside]
       exact (Function.extend_apply'
         (fun history : S => weighted history.val) (fun _ : B × R => (0 : ℝ))
         input member).symm

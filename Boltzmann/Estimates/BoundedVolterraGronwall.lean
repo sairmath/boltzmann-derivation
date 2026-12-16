@@ -1,5 +1,7 @@
-import Mathlib.Analysis.ODE.Gronwall
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import Mathlib.Analysis.ODE.Gronwall
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Scalar Volterra comparison without continuity of the input
@@ -10,6 +12,8 @@ solution. The input is merely integrable on the closed time interval.
 Two genuine primitives provide the continuous differentiable comparison
 function required by the derivative form of Gronwall's inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

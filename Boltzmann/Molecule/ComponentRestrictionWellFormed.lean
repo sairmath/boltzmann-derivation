@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
 
 /-!
 # Well-formedness of canonical component restrictions
@@ -8,6 +10,8 @@ canonical complete-component restriction.  Every argument is still the
 original well-formed source and a finite set of complete molecule components;
 no closure or nonemptiness premise is added.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

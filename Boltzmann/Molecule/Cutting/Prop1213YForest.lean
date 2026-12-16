@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.Proposition1124
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.Proposition1124
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # The actual Definition 12.13 Y is a forest
@@ -12,6 +14,8 @@ since its Y paths remain middle paths. Forest monotonicity and the original
 component decomposition therefore prove Y itself is a forest, without a
 source-forest certificate for Y.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

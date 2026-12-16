@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15QuantitativeCombination
+module
+
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeCombination
 
 /-!
 # Section 15 trees: the (15.2') selection with up to two artificial roots
@@ -30,6 +32,8 @@ Arithmetic only.  No cut, word, molecule or integral is used, and nothing
 here asserts (15.4), (15.5), Proposition 9.7, 15.1 or 6.3.  In particular the
 operation sequences whose ledgers satisfy these bounds are not constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

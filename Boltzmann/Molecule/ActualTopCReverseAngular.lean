@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTopCAngularVariables
+module
+
+public import Boltzmann.Molecule.ActualTopCAngularVariables
 
 /-!
 # The actual reverse-C phase integral in original angular variables
@@ -12,6 +14,8 @@ private helpers in ActualOneFixedTopAngular, without their singleton
 normalization: the parent molecule need not have one atom.
 No new disintegration, mass-one premise or source identity is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

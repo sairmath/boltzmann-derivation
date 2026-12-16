@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # Actual reduction events supply the prescribed replay atoms
@@ -14,6 +16,8 @@ derived actual particle-owner chart, not an arbitrary independent labeling.
 This is a semantic bridge for actual reductions, not a reduction oracle.
 Terminal events remain excluded from the strict incoming history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

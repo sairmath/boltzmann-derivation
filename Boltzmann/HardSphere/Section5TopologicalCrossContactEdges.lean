@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
 
 /-!
 # Cross-particle contacts occur on original component edges
@@ -9,6 +11,8 @@ each actual component at any closed-window time, including collision
 endpoints. Physical labels and the unordered pair are unchanged. No
 extra piece-coverage or first-contact premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ActualProfileOwnerChoice13Gain
+module
+
+public import Boltzmann.Estimates.Prop97ActualProfileOwnerChoice13Gain
 
 /-!
 # The owner family on the completed upper layers (cc, P12.11, J side)
@@ -24,6 +26,8 @@ carries at least half of the family.
 Nonclaims: no completion, Word, replacement reader or payment is produced
 here, and nothing is said about the pairs at or below `one`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

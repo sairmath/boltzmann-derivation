@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 /-!
 # Remaining actual angular velocity-pair identities
@@ -22,6 +24,8 @@ original relative norm. No small-gap gain is asserted for the forbidden
 O pairs {1,3} and {2,4}. These are pointwise algebraic readbacks only,
 not a source-integral estimate or full Proposition 9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

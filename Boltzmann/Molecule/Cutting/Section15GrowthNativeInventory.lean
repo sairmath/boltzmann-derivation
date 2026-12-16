@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthNativePlan
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
-import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
-import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
-import Boltzmann.Molecule.Section15NativeAtomComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativePlan
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
+public import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
+public import Boltzmann.Molecule.Section15NativeAtomComponent
 
 /-!
 # Qualified complete native inventory of the actual growth tree
@@ -16,6 +18,8 @@ emitted leaves therefore have exactly one native component. The terminal
 fixed leaf has zero atoms AND no empty ends, so its native component carrier
 is truly empty. No leaf is deleted to obtain these conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

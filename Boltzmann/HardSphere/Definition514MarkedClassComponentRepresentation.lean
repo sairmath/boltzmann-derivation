@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
-import Boltzmann.HardSphere.Definition514CanonicalResidualRootDescent
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
-import Boltzmann.HardSphere.Definition514ComponentProductMeasure
-import Boltzmann.HardSphere.Definition514SingleComponentExactT
-import Boltzmann.HardSphere.Definition514AssociatedEpsilonIntegralFactorization
-import Boltzmann.HardSphere.Proposition516Equations567To569ClassAverageFactorization
-import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+public import Boltzmann.HardSphere.Definition514CanonicalResidualRootDescent
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+public import Boltzmann.HardSphere.Definition514ComponentProductMeasure
+public import Boltzmann.HardSphere.Definition514SingleComponentExactT
+public import Boltzmann.HardSphere.Definition514AssociatedEpsilonIntegralFactorization
+public import Boltzmann.HardSphere.Proposition516Equations567To569ClassAverageFactorization
+public import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
 
 /-!
 # Marked component representation boundary for equation (5.61)
@@ -30,6 +32,8 @@ also proving all cluster-forest, O-deletion, and Definition-5.14 canonicality
 laws.  Consequently no quotient-level bijection or equation-(5.61) sum
 reindexing is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

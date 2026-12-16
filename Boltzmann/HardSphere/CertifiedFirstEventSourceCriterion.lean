@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CertifiedFreeContinuationSourceCriterion
+module
+
+public import Boltzmann.HardSphere.CertifiedFreeContinuationSourceCriterion
 
 /-!
 # A genuine first-event source criterion on the incoming free continuation
@@ -26,6 +28,8 @@ not a constructed global trajectory or a full finite-word partition.
 No oracle identification, strict replacement of grazing pre-collisions,
 measurability or existence of a certified initial state is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

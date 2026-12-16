@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalRegularity
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalRegularity
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Three actual particlewise fields of the assembled trajectory
@@ -19,6 +21,8 @@ the original complete regular C-state and strict parent-time inequalities.
 No global velocity-discontinuity discreteness, collision law, admissibility,
 maximal-piece certificate, physical indicator or Proposition 7.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,7 +56,7 @@ theorem piecewiseAffineParticle_definition73AssembledTrajectory
       hpath.definition73LinePhasePath_of_empty line hempty]
   · unfold PiecewiseAffineParticle ParticleFreeFlightOn trajectoryPosition trajectoryVelocity
     simp_rw [hpath.definition73AssembledTrajectory_line]
-    simp only [definition73LinePhasePath, dif_neg hempty]
+    simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact (hpath.definition73CertifiedLineTraversal line hempty).2.1.piecewiseAffineParticle_definition73PhasePath_nonnegative
       phases times
 
@@ -71,9 +75,9 @@ theorem velocityLeftContinuousAt_definition73AssembledTrajectory
     (Iic query) query
   simp_rw [hpath.definition73AssembledTrajectory_line]
   by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [definition73LinePhasePath, dif_pos hempty]
+  · simp only [definition73LinePhasePath, dite_eq_left hempty]
     exact continuousWithinAt_const
-  · simp only [definition73LinePhasePath, dif_neg hempty]
+  · simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact (hpath.definition73CertifiedLineTraversal line hempty).2.1.velocityLeftContinuousAt_definition73PhasePath_nonnegative
       phases times query
 
@@ -95,12 +99,12 @@ theorem continuous_position_definition73AssembledTrajectory_of_regular
     (hpath.definition73AssembledTrajectory labels state.1 state.2 time (labels line)).1)
   simp_rw [hpath.definition73AssembledTrajectory_line]
   by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [definition73LinePhasePath, dif_pos hempty, Kinetic.freeTransport]
+  · simp only [definition73LinePhasePath, dite_eq_left hempty, Kinetic.freeTransport]
     fun_prop
   · have hcontinuous :=
       (hpath.definition73CertifiedLineTraversal line hempty).2.1.continuous_position_definition73PhasePath_of_regular
         hpath presentations epsilon state hC hregular horder
-    simp only [definition73LinePhasePath, dif_neg hempty]
+    simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact hcontinuous.comp NNReal.continuous_coe
 
 end

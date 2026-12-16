@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop129ClosedPrefixLineGraph
-import Boltzmann.Estimates.Prop129PrefixBondGraph
-import Boltzmann.Estimates.Prop129BondComponentCycles
+module
+
+public import Boltzmann.Estimates.Prop129ClosedPrefixLineGraph
+public import Boltzmann.Estimates.Prop129PrefixBondGraph
+public import Boltzmann.Estimates.Prop129BondComponentCycles
 
 /-!
 # Original closed-prefix cycles are actual line-component cycles
@@ -11,6 +13,8 @@ original regional collision graph. Transport component ranks and the
 incident atom through these exact maps. Thus the conclusion uses the
 original Definition 3.19 predicate on the unchanged original atom region.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

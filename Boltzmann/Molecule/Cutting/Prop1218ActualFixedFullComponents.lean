@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
-import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
+public import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
 
 /-!
 # Original full components of an actual standalone fixed output
@@ -12,6 +14,8 @@ Original component closure and the actual parent-path decoder identify
 its image with a whole original full component, entirely inside the fixed
 selection. Distinct native full components have distinct original images.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,11 +76,7 @@ theorem p1218_actual_fixed_state_degree
       wf.parentAcyclic Aᶜ).degreeIn (A \ (A \ B.image decode)) (decode a) =
     data.incidence.degreeIn (A \ (A \ B.image decode)) (decode a) at original
   rw [state] at original
-  have rawState := congrArg
-    (fun T : Finset data.incidence.Atom =>
-      (OvSegment.GeneralCutLinePath.generalCutIncidence wf.linePathWellFormed
-        wf.parentAcyclic Aᶜ).degreeIn T (decode a)) state
-  exact native.trans (rawState.symm.trans original)
+  exact native.trans original
 
 /-- Every parent bond of either actual output decodes to a genuine nonempty
 original parent path, including newly joined bonds through skipped O-atoms. -/

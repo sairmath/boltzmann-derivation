@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorAllPlacementClassFirst
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorAllPlacementClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Automatic actual-error shifted summability for class-first integration
@@ -24,6 +26,8 @@ pre-existing integrated reindexing boundary, which would already require the
 actual-error class-first boundary being constructed.  It introduces no new
 coverage, positivity, domination, or upper-error hypothesis.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

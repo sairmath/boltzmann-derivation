@@ -1,7 +1,9 @@
-import Boltzmann.Main.Proposition61ClassRateHeads
-import Boltzmann.Main.Proposition61CoveredClosureOfContextualPieceRates
-import Boltzmann.Kinetic.BolNormTsum
-import Boltzmann.Molecule.Section14TreeParticleCount
+module
+
+public import Boltzmann.Main.Proposition61ClassRateHeads
+public import Boltzmann.Main.Proposition61CoveredClosureOfContextualPieceRates
+public import Boltzmann.Kinetic.BolNormTsum
+public import Boltzmann.Molecule.Section14TreeParticleCount
 
 /-!
 # Summing the per-class (14.28) bounds of the covered Proposition 6.1
@@ -35,6 +37,8 @@ with `2 eps^{theta_ell} / 5` is made in
 No per-class bound, count or piece-rate is assumed beyond the displayed
 hypotheses, and none is produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -406,7 +410,7 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
     · have hz : coveredSubleadingClassTerm parameters ell epsilon tau g cls = fun _ => 0 := by
         funext phase
         unfold coveredSubleadingClassTerm
-        rw [dif_neg hsup]
+        rw [dite_eq_right hsup]
       rw [hz, bolNorm_zero]
       exact zero_le
     by_cases hatom : Nonempty (Quotient.out cls).1.data.incidence.Atom
@@ -414,7 +418,7 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
     · have hz : coveredSubleadingClassTerm parameters ell epsilon tau g cls = fun _ => 0 := by
         funext phase
         unfold coveredSubleadingClassTerm
-        rw [dif_pos hsup, dif_neg hatom]
+        rw [dite_eq_left hsup, dite_eq_right hatom]
       rw [hz, bolNorm_zero]
       exact zero_le
     by_cases hlead : (Quotient.out cls).1.data.incidence.recollisionNumber
@@ -423,14 +427,14 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
     · have hz : coveredSubleadingClassTerm parameters ell epsilon tau g cls = fun _ => 0 := by
         funext phase
         unfold coveredSubleadingClassTerm
-        rw [dif_pos hsup, dif_pos hatom, if_pos hlead]
+        rw [dite_eq_left hsup, dite_eq_left hatom, ite_eq_left hlead]
       rw [hz, bolNorm_zero]
       exact zero_le
     have hmass : coveredSubleadingClassTerm parameters ell epsilon tau g cls =
         coveredSubleadingClassMass parameters ell cls hsup hatom epsilon tau g := by
       funext phase
       unfold coveredSubleadingClassTerm
-      rw [dif_pos hsup, dif_pos hatom, if_neg hlead]
+      rw [dite_eq_left hsup, dite_eq_left hatom, ite_eq_right hlead]
     rw [hmass]
     rcases Nat.eq_zero_or_pos (coveredMoleculeRho (Quotient.out cls).1) with hr | hr
     · have hrZ := (coveredMoleculeRho_eq_zero_iff (Quotient.out cls).1).mp hr
@@ -449,7 +453,7 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
               (Quotient.out cls).1.data.incidence.atomCount 0 0) :=
             rateT cls hsup hatom hr hline
         _ ≤ FT (keyT cls) := ENNReal.ofReal_le_ofReal (treeTailRate_le hCT hwidth hnN)
-        _ = fT cls := (if_pos hT).symm
+        _ = fT cls := (ite_eq_left hT).symm
         _ ≤ fS cls + fT cls := le_add_self
     · have hS : SPred cls := ⟨hsup, hr⟩
       obtain ⟨good, hgood, hrg, hbound⟩ := rateS cls hsup hatom hr
@@ -461,15 +465,15 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
         _ ≤ FS (keyS cls) := ENNReal.ofReal_le_ofReal
             (coveredClassRate_le_keyRate hCS hwidth he he1.le hGamma
               (nine_add_le_of_subleading hgood hrg))
-        _ = fS cls := (if_pos hS).symm
+        _ = fS cls := (ite_eq_left hS).symm
         _ ≤ fS cls + fT cls := le_self_add
   have groupS : ∑' cls, fS cls ≤ ∑' k : ℕ × ℕ,
       ENNReal.ofReal (D ^ k.1 * |Real.log epsilon| ^ (J * (1 + (k.2 : ℝ)))) * FS k := by
     apply tsum_le_tsum_mul_of_card_le SPred keyS fS FS
     · intro cls h
-      exact if_neg h
+      exact ite_eq_right h
     · intro cls h
-      exact le_of_eq (if_pos h)
+      exact le_of_eq (ite_eq_left h)
     · intro k
       obtain ⟨hfin, hcard⟩ := count k.1 k.2
       haveI := hfin
@@ -486,9 +490,9 @@ theorem subleadingClassSum_le {d : ℕ} (parameters : Definition57Parameters) (e
       ENNReal.ofReal (D ^ n * |Real.log epsilon| ^ (J * (1 + ((0 : ℕ) : ℝ)))) * FT n := by
     apply tsum_le_tsum_mul_of_card_le TPred keyT fT FT
     · intro cls h
-      exact if_neg h
+      exact ite_eq_right h
     · intro cls h
-      exact le_of_eq (if_pos h)
+      exact le_of_eq (ite_eq_left h)
     · intro n
       obtain ⟨hfin, hcard⟩ := count n 0
       haveI := hfin

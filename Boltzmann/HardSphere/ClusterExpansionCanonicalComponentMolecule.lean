@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
-import Boltzmann.HardSphere.RootedPenroseComponentExtraction
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
+public import Boltzmann.HardSphere.RootedPenroseComponentExtraction
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # The canonical component molecule and its realization inhabitant
@@ -18,6 +20,8 @@ realization.  This is the first complete inhabitant of the Lemma-5.5
 component-realization layer: for every ambient component there now exists
 a concrete component molecule realizing it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

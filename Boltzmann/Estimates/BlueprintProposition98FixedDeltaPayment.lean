@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ErrorProposition98
+module
+
+public import Boltzmann.Estimates.Section92ErrorProposition98
 
 /-!
 # The P9.8 common prefactor at a fixed numerical payment width
@@ -15,6 +17,8 @@ changed; the physical-width form is recovered at
 `Delta = parameters.tau.1`. This module does not assert the
 uniform-in-final-time I1 or I4 contract and proves no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

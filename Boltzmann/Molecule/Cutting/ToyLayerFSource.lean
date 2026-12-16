@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteFinal
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteFinal
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Exact F representatives supply the Section 11 layer-source inputs
@@ -10,6 +12,8 @@ are the displayed Section 11 simplifications, not consequences of F. The
 exact source parameter and root labels are reused from Definitions 7.1 and
 3.3. No phase-space Good33 assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

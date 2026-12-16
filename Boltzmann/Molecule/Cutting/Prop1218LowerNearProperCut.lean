@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 
 /-!
 # The connected-cut induction in the general C/O Lemma 13.14
@@ -10,6 +12,8 @@ law creates one new three per affected remaining component. The forest
 boundary injection separates these changes, while untouched components
 retain their previous single loss.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,7 +84,7 @@ theorem p1218_lower_nearProper_cut_connected
     have law := p1218_boundary_degree_law path acyclic regular noTwo hbond
       (U := U) state.proper.1 noReverse inside nonempty connected alive
     change M.degreeIn (S \ B) q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-    rw [if_pos boundary, old, four] at law
+    rw [ite_eq_left boundary, old, four] at law
     exact ⟨four, by omega⟩
   refine ⟨Finset.sdiff_subset.trans state.subset,
     p1218_ovProper_restrict_carrier state.proper Finset.sdiff_subset, ?_, ?_⟩

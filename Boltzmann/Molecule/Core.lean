@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Classification
-import Boltzmann.Molecule.InitialLink
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.Molecule.Classification
+public import Boltzmann.Molecule.InitialLink
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # Implemented molecule core
@@ -23,6 +25,8 @@ path/class equivalence. Thus the certificate below contains the complete
 well-formedness inputs needed for the implemented Definition 3.1 core without
 duplicating a derived partition.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

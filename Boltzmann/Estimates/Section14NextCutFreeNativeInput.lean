@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NextCutOtherVolume
-import Boltzmann.Estimates.Section14FirstCutAllFixedSource
-import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
+module
+
+public import Boltzmann.Estimates.Section14NextCutOtherVolume
+public import Boltzmann.Estimates.Section14FirstCutAllFixedSource
+public import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
 
 /-!
 # SAME actual free native input for the continued ALL-fixed source
@@ -11,6 +13,8 @@ therefore the SAME actual restricted top for EACH OWN next Other tuple,
 with the SAME signed selected clock. This supplies the next native source
 consumer of physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

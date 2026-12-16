@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedMajorantLocality
-import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedMajorantLocality
+public import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 
 /-!
 # Local-mass integration of the equation-(5.79) selected forest
@@ -55,6 +57,8 @@ certificate, sum over `H0`, `H1`, or outputs, prove the printed (5.81) or
 (5.82), obtain an epsilon-rate threshold, prove Proposition 5.18, or prove
 Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -720,9 +724,9 @@ private theorem equation579SelectedRankOnH0_decreases
   intro edge
   unfold equation579SelectedRankOnH0
     equation579SelectedParentOnH0 equation579SelectedChildOnH0
-  simp only [dif_neg
+  simp only [dite_eq_right
     ((equation579SelectedRankedForestCertificate H1 F).edgeParent edge).2.2,
-    dif_neg
+    dite_eq_right
       ((equation579SelectedRankedForestCertificate H1 F).edgeChild edge).2.2]
   exact (equation579SelectedRankedForestCertificate H1 F).rank_decreases edge
 

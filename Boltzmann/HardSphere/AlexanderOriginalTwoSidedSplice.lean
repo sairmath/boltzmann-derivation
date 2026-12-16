@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalReversePrefixFreeMotion
-import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalReversePrefixFreeMotion
+public import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
 
 /-!
 # Actual reversed-prefix and forward-future splicing
@@ -15,6 +17,8 @@ The construction makes no existence or regularity assumption about the
 new initial state, and has no no-simultaneity premise. A zero-length
 prefix is treated separately and gives the supplied future itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,7 +47,7 @@ theorem OriginalHardSphereTrajectory.twoSidedSplice_zero
     (α : RawTrajectory d N) (T : ℝ≥0) :
     backward.twoSidedSplice α T 0 =
       reverseConfigurationVelocities (backward.outgoingConfiguration T) := by
-  simp only [OriginalHardSphereTrajectory.twoSidedSplice, zero_le, if_true,
+  simp only [OriginalHardSphereTrajectory.twoSidedSplice, zero_le, ite_true,
     backward.reversePrefix_zero]
 
 private theorem outgoing_zero_eq_initial_of_strictFree
@@ -66,7 +70,7 @@ theorem OriginalHardSphereTrajectory.twoSidedSplice_horizon
     (α : RawTrajectory d N) (T : ℝ≥0) :
     backward.twoSidedSplice α T T = Z := by
   have initialOutgoing := outgoing_zero_eq_initial_of_strictFree backward hε strictFree
-  simp only [OriginalHardSphereTrajectory.twoSidedSplice, le_refl, if_true,
+  simp only [OriginalHardSphereTrajectory.twoSidedSplice, le_refl, ite_true,
     backward.reversePrefix_horizon, initialOutgoing,
     reverseConfigurationVelocities_involutive d N Z]
 
@@ -254,7 +258,7 @@ private theorem delay_pointLaws
     exact (original.velocityLeftContinuous i (u - T)).comp
       (f := fun s : ℝ≥0 => s - T) (x := u)
       (show ContinuousWithinAt (fun s : ℝ≥0 => s - T) (Iic u) u by fun_prop)
-      (fun s hs => tsub_le_tsub_right hs T)
+      (fun s hs => Set.mem_Iic.mpr (tsub_le_tsub_right (Set.mem_Iic.mp hs) T))
   contact := by
     intro i j ω distinct contact
     exact delay_collision T u after (original.contact_is_collision distinct contact)
@@ -327,7 +331,7 @@ private theorem splice_eventuallyEq_free_at_horizon
   filter_upwards [nearBackward, nearForward] with u backwardBound forwardBound
   by_cases before : u ≤ T
   · obtain ⟨formula, outgoing⟩ := freeBackward (T - u) backwardBound.le
-    simp only [OriginalHardSphereTrajectory.twoSidedSplice, if_pos before,
+    simp only [OriginalHardSphereTrajectory.twoSidedSplice, ite_eq_left before,
       OriginalHardSphereTrajectory.reversePrefix, outgoing, formula]
     funext i
     apply Prod.ext
@@ -338,7 +342,7 @@ private theorem splice_eventuallyEq_free_at_horizon
     · change -(-(Z i).2) = (Z i).2
       exact neg_neg _
   · have after : T < u := lt_of_not_ge before
-    simp only [OriginalHardSphereTrajectory.twoSidedSplice, if_neg before,
+    simp only [OriginalHardSphereTrajectory.twoSidedSplice, ite_eq_right before,
       (freeForward (u - T) forwardBound.le).1, NNReal.coe_sub after.le]
 
 private theorem free_horizon_pointLaws
@@ -415,14 +419,14 @@ theorem OriginalHardSphereTrajectory.twoSidedSplice_original
       · subst u
         rw [backward.twoSidedSplice_zero α 0, initial, forward.initial]
       · simp only [OriginalHardSphereTrajectory.twoSidedSplice,
-          not_le.mpr (pos_iff_ne_zero.mpr atZero), if_false, tsub_zero]
+          not_le.mpr (pos_iff_ne_zero.mpr atZero), ite_false, tsub_zero]
     simpa only [initial, same] using forward
   · have pointwise (u : ℝ≥0) : OriginalPointLaws ε (backward.twoSidedSplice α T) u := by
       rcases lt_trichotomy u T with before | atHorizon | after
       · have same : backward.twoSidedSplice α T =ᶠ[𝓝 u] backward.reversePrefix T := by
           filter_upwards [Iio_mem_nhds before] with s hs
           have before : s < T := hs
-          simp only [OriginalHardSphereTrajectory.twoSidedSplice, if_pos before.le]
+          simp only [OriginalHardSphereTrajectory.twoSidedSplice, ite_eq_left before.le]
         exact pointLaws_congr_of_eventuallyEq (prefix_pointLaws backward hε T u before) same
       · subst u
         exact pointLaws_congr_of_eventuallyEq (free_horizon_pointLaws Z hε strictFree T)
@@ -430,7 +434,7 @@ theorem OriginalHardSphereTrajectory.twoSidedSplice_original
       · have same : backward.twoSidedSplice α T =ᶠ[𝓝 u] fun s => α (s - T) := by
           filter_upwards [Ioi_mem_nhds after] with s hs
           have after : T < s := hs
-          simp only [OriginalHardSphereTrajectory.twoSidedSplice, if_neg (not_le.mpr after)]
+          simp only [OriginalHardSphereTrajectory.twoSidedSplice, ite_eq_right (not_le.mpr after)]
         exact pointLaws_congr_of_eventuallyEq (delay_pointLaws forward T u after) same
     exact
       { initial := backward.twoSidedSplice_zero α T

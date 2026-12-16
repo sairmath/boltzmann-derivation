@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.InitialGainDecoration
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.InitialGainDecoration
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # The author-corrected initial-gain branch of Definition 9.4
@@ -16,6 +18,8 @@ excludes the new good branch as well. These are the classification readers
 needed by the Section 10 normalization and Section 12 initial-support cases.
 The scalar payment and its disjoint allocation are proved separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

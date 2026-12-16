@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutInitialLinkIncidence
-import Boltzmann.Molecule.LayerCutLabeledMolecule
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.Molecule.LayerCutInitialLinkIncidence
+public import Boltzmann.Molecule.LayerCutLabeledMolecule
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # Complete original initial-link label support in actual temporal cuts
@@ -18,6 +20,8 @@ the literal initial-link support H_0 in (5.87)--(5.88), pages 57--58,
 of locked arXiv:2408.07818v3. No forest, F qualification, endpoint
 distinctness, or absence of original first-piece links is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

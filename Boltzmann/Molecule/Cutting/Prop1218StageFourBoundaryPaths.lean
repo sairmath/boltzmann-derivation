@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 
 /-!
 # Original parent paths through a unique Stage 4 boundary
@@ -9,6 +11,8 @@ through the removed fixed set: whichever way the unique bond points, one
 side is closed under taking children. This is source graph structure for
 the actual-output edge argument, not a target graph certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

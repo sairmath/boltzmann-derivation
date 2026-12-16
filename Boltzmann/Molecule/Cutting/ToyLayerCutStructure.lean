@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Classification
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Classification
 
 /-!
 # C and full structure on the actual native temporal layer cut
@@ -10,6 +12,8 @@ their status, a cut bond becomes a free end, and a layer-empty line has an
 empty end. In particular, this is not the asymmetric free/fixed cutting
 operation, and no absence of empty lines or initial links is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

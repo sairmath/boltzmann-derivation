@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback
-import Boltzmann.Estimates.Section15QuantitativeTreeTopProvenance
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationClassReadback
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopProvenance
 
 /-!
 # Section 15: the actual top-piece readback and the same-E core provenance
@@ -40,6 +42,8 @@ Nonclaims: only atoms, ports, edges, kinds, forms and sides of the core are
 matched with `N₂`; nothing about particle lines or initial links of the core
 is derived; nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

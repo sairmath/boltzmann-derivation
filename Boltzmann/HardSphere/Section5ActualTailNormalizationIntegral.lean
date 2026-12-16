@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullRegularTailNormalization
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
-import Boltzmann.Statistical.ConfigurationAppendMeasure
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularTailNormalization
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+public import Boltzmann.Statistical.ConfigurationAppendMeasure
 
 /-!
 # Actual tail integrals from physical normalization covariance
@@ -10,6 +12,8 @@ Pull the ambient conull set through the existing volume-preserving append
 coordinates and apply product AE slicing before choosing any summand or
 density. Tail volume invariance then removes the output coordinate action.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

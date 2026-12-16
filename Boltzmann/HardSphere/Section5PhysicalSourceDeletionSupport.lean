@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedNormalization
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Definition511Bridge
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
-import Boltzmann.Molecule.ODeletionComponentRestrictionNormalization
-import Boltzmann.Molecule.AllODeletionSourceIsoTransport
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RetainedNormalization
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Definition511Bridge
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+public import Boltzmann.Molecule.ODeletionComponentRestrictionNormalization
+public import Boltzmann.Molecule.AllODeletionSourceIsoTransport
 
 /-!
 # Genuine physical source support supplies deletion on original components
@@ -22,6 +24,8 @@ Nonzero activity refers to the existing concrete physical source object;
 no operator or weight is redefined. This is a support theorem for that
 source, not a proof that every static LiteralInitialForestIndex is in it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

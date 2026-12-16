@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RestrictedCSelectedConditions
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedCSelectedConditions
 
 /-!
 # The original discarded forest multiplier is the actual C BODY
@@ -7,6 +9,8 @@ Both original finite products are reindexed without changing any physical
 edge. The resulting indicator belongs to the literal complementary C-base
 on its inherited ambient labels, in both forest regimes.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

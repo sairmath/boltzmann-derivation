@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
-import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+module
+
+public import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
+public import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
 
 /-!
 # Literal free continuation of a complete incoming history
@@ -11,6 +13,8 @@ may collide at that terminal time; the continuation does not perform its
 outgoing reflection. Ordered labels, normals and the event at time zero
 are preserved strictly before the positive terminal time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -32,7 +36,7 @@ def alexanderIncomingFreeContinuation {d N : ℕ} (γ : RawTrajectory d N)
 theorem alexanderIncomingFreeContinuation_eq_of_le
     {d N : ℕ} (γ : RawTrajectory d N) {U t : ℝ≥0} (before : t ≤ U) :
     alexanderIncomingFreeContinuation γ U t = γ t := by
-  simp only [alexanderIncomingFreeContinuation, if_pos before]
+  simp only [alexanderIncomingFreeContinuation, ite_eq_left before]
 
 /-- The free tail includes the cut itself with zero elapsed time. -/
 theorem alexanderIncomingFreeContinuation_eq_free_of_le
@@ -42,7 +46,7 @@ theorem alexanderIncomingFreeContinuation_eq_free_of_le
   rcases eq_or_lt_of_le after with rfl | strict
   · funext i
     simp [alexanderIncomingFreeContinuation, configurationFreeTransport]
-  · exact if_neg (not_le_of_gt strict)
+  · exact ite_eq_right (not_le_of_gt strict)
 
 /-- The actual event-free incoming window supplies equality of the WHOLE
 closed history, even if the original trajectory reflects just after `T`. -/

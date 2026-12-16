@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
 
 /-!
 # Reduction 2 supplies the original full-lower connecting condition
@@ -8,6 +10,8 @@ When that component is full in the whole source state, this same bond's
 maximal segment is intact. This gives the actual connecting condition
 needed by the complete original 2CONNUP construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

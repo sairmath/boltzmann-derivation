@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeGCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeGCount
 
 /-!
 # A specified original component and its boundary in the actual free band
@@ -8,6 +10,8 @@ direction. The resulting component retains every literal atom reader and
 the exact number of bonds to a retained target. This transports goodness
 for the specified source component without choosing another source bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

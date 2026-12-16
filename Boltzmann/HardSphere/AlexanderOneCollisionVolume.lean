@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
-import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
+public import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
 
 /-!
 # Exact volume preservation of the actual one-collision branch
@@ -9,6 +11,8 @@ smooth branch and its proved Jacobian, on the exact collision-time domain.
 Its image is the actual time-reversed inverse domain. No volume-preservation
 or determinant assumption is supplied by the caller.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

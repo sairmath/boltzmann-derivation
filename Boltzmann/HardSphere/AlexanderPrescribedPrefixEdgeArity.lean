@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidenceLaws
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixCutBonds
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidenceLaws
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixCutBonds
 
 /-!
 # Proved edge arities of the actual raw prefix
@@ -11,6 +13,8 @@ keeps precisely its child-side top port; and vacant particle edges have no
 ports. The arity conclusions are derived from these carriers, never stored
 as replacement prefix-validity assumptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

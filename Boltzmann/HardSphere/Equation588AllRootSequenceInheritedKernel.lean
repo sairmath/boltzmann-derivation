@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # The full inherited-label kernel for an all-root representative sequence
@@ -16,6 +18,8 @@ explicit sufficient condition, not a property asserted for arbitrary
 equation-(5.87) sequences. No constant root family, cardinality, end form,
 forest, global isomorphism or desired label-kernel hypothesis is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualReductionTwoCleanup
-import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
+module
+
+public import Boltzmann.Estimates.Prop1215ActualReductionTwoCleanup
+public import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
 
 /-!
 # The same actual original cleanup has its numerical Four budget
@@ -9,6 +11,8 @@ Retain every structural output, the original good family and Reduction 2.
 Its proved source-cost inequality and the actual band numerical bounds
 now give Q.fourCount <= 20 C5^-1 rhoThird on that SAME run and partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

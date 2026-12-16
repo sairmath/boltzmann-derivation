@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadSourceIso
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadSourceIso
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNestedHeadReaders
 
 /-!
 # The actual nested head reader is the exact source-isomorphism reader
@@ -11,6 +13,8 @@ No source identity, successful phase comparison or physical gain is an
 input. This is the necessary compatibility for retaining arbitrary head W
 through genuine co-singleton CURRENT cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

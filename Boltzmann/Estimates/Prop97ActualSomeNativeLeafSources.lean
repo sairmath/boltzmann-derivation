@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualSomeFinalCellWord
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
-import Boltzmann.Estimates.Prop97ActualSomeEmptyNativeLeafSource
-import Boltzmann.Estimates.Prop97ActualSomeActiveNativeLeafSource
+module
+
+public import Boltzmann.Estimates.Prop97ActualSomeFinalCellWord
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
+public import Boltzmann.Estimates.Prop97ActualSomeEmptyNativeLeafSource
+public import Boltzmann.Estimates.Prop97ActualSomeActiveNativeLeafSource
 
 /-!
 # Native sources of the same actual SOME final word
@@ -10,6 +12,8 @@ The recorded replacement, weak flag and active phase are read from the
 single actual result. Replacements use their literal output tally; kept
 leaves use the native execution recorded by the same selected phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -133,7 +137,7 @@ private theorem mixed_replacement_cuts
         (T.steps.map Prod.snd) 0 := by
     change (if weak old = true then leafWeakWitnessProgram input word originalD replacements old
       else leafReplacementProgram word replacements old) = _
-    rw [if_neg flag, leafReplacementProgram, selected]
+    rw [ite_eq_right flag, leafReplacementProgram, selected]
   rw [← cast_branch_cutList same leaf.2]
   exact congrArg Branch.cutList (OperationTree.Branch.eq_branchOfCuts (word.target old.1).incidence
     (Definition73RealAssociatedVariables d (word.target old.1).incidence)

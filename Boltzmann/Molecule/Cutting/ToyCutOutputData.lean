@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputComponents
 
 /-!
 # Canonical standalone free and fixed cut outputs
@@ -11,6 +13,8 @@ side atoms, ports and edge copies. Internal links are retained by that
 construction. Cross-side links remain in the whole cut and are not asserted
 to be the union of the standalone link carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

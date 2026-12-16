@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
-import Boltzmann.HardSphere.Section5ComposedTrajectoryAEContext
-import Boltzmann.HardSphere.ReductionWitnessComparison
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
+public import Boltzmann.HardSphere.Section5ComposedTrajectoryAEContext
+public import Boltzmann.HardSphere.ReductionWitnessComparison
 
 /-!
 # Actual physical AL-prime factors and equation (5.29) from supplied dynamics
@@ -18,6 +20,8 @@ and equality of the full input function. The AE assertion concerns factors
 before transport; it does not construct an old global builder or identify
 the post-transport paper operator from an ambient AE identity alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -261,7 +265,7 @@ private theorem rawAllowedPrimeFactor_eq_old
       (boundary.clusters.molecule pair.first.1) z0
   · by_cases secondEvent : Definition53TruncatedMoleculeEvent truncated
         (boundary.clusters.molecule pair.second.1) z0
-    · rw [dif_pos firstEvent, dif_pos secondEvent]
+    · rw [dite_eq_left firstEvent, dite_eq_left secondEvent]
       exact rawFixedContextFactor_eq_definition53
         (oldContext z0 index firstEvent secondEvent) pair.firstEdge pair.secondEdge
     · have absent : ¬ (∃ context : Definition57FixedInteractionContext truncated
@@ -271,8 +275,8 @@ private theorem rawAllowedPrimeFactor_eq_old
             pair.firstEdge pair.secondEdge) := by
         rintro ⟨context, _⟩
         exact secondEvent ⟨context.secondReduction⟩
-      simp only [dif_pos firstEvent, dif_neg secondEvent,
-        penroseEventIndicator, if_neg absent, sub_zero]
+      simp only [dite_eq_left firstEvent, dite_eq_right secondEvent,
+        penroseEventIndicator, ite_eq_right absent, sub_zero]
   · have absent : ¬ (∃ context : Definition57FixedInteractionContext truncated
         (boundary.clusters.molecule pair.first.1)
         (boundary.clusters.molecule pair.second.1) z0,
@@ -280,7 +284,7 @@ private theorem rawAllowedPrimeFactor_eq_old
           pair.firstEdge pair.secondEdge) := by
       rintro ⟨context, _⟩
       exact firstEvent ⟨context.firstReduction⟩
-    simp only [dif_neg firstEvent, penroseEventIndicator, if_neg absent, sub_zero]
+    simp only [dite_eq_right firstEvent, penroseEventIndicator, ite_eq_right absent, sub_zero]
 
 private theorem rawAllowedPrimeMultiplier_eq_old
     (z0 : Definition51FullConfiguration d N) :

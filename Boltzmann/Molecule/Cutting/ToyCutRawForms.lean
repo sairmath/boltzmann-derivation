@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutRawSerial
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRawSerial
 
 /-! # Definition 8.3 at each actual output port
 
@@ -7,6 +9,8 @@ semantics, pointwise at the original ports. This is an incidence-level
 statement used in assembling the complete molecule, not a substitute for
 the separate line-path, layer and link construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

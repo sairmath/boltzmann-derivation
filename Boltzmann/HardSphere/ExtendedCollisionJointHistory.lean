@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
-import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
-import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
-import Mathlib.Order.Interval.Finset.Fin
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
+public import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
+public import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
+public import Mathlib.Order.Interval.Finset.Fin
 
 /-!
 # Exact truncation of actual E collision histories
@@ -13,6 +15,8 @@ precisely an initial segment of the same trajectory's later history.
 Both the event time and the original unordered physical particle pair
 agree at every retained rank. No collision-word selection is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -198,23 +202,23 @@ theorem extendedActualCollisionEvent_truncate
     rw [input.extendedActualCollisionEvent_of_not_mem query rank initial outside earlier,
       input.extendedActualCollisionEvent_of_not_mem horizon rank initial outside later]
     by_cases laterInRange : rank < later.strictPastCollisionCount
-    · rw [dif_pos laterInRange]
+    · rw [dite_eq_left laterInRange]
       by_cases earlierInRange : rank < earlier.strictPastCollisionCount
-      · rw [dif_pos earlierInRange]
+      · rw [dite_eq_left earlierInRange]
         have sameEvent := earlier.strictPastCollisionEvent_eq_of_le_horizon later ordered
           ⟨rank, earlierInRange⟩
         rw [← sameEvent, collisionEventBefore_some]
-        exact (if_pos (show (earlier.strictPastCollisionEvent ⟨rank, earlierInRange⟩).1 <
+        exact (ite_eq_left (show (earlier.strictPastCollisionEvent ⟨rank, earlierInRange⟩).1 <
           (query : ℝ) from (earlier.strictPastCollisionTime_spec ⟨rank, earlierInRange⟩).2)).symm
-      · rw [dif_neg earlierInRange, collisionEventBefore_some]
-        apply (if_neg _).symm
+      · rw [dite_eq_right earlierInRange, collisionEventBefore_some]
+        apply (ite_eq_right _).symm
         exact fun before => earlierInRange
           ((earlier.strictPastCollisionTime_lt_query_iff later ordered
             ⟨rank, laterInRange⟩).mp before)
     · have earlierOut : ¬ rank < earlier.strictPastCollisionCount :=
         fun inRange => laterInRange (lt_of_lt_of_le inRange
           (earlier.strictPastCollisionCount_mono_horizon later ordered))
-      rw [dif_neg earlierOut, dif_neg laterInRange, collisionEventBefore_none]
+      rw [dite_eq_right earlierOut, dite_eq_right laterInRange, collisionEventBefore_none]
   · rw [input.extendedActualCollisionEvent_of_mem query rank initial (not_not.mp outside),
       input.extendedActualCollisionEvent_of_mem horizon rank initial (not_not.mp outside),
       collisionEventBefore_none]

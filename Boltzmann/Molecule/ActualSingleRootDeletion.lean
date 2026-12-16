@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualClosedPrefixDeletionGraph
-import Boltzmann.Molecule.ActualClosedPrefixCycle
-import Boltzmann.Molecule.Cutting.Prop129Transfer
-import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
+module
+
+public import Boltzmann.Molecule.ActualClosedPrefixDeletionGraph
+public import Boltzmann.Molecule.ActualClosedPrefixCycle
+public import Boltzmann.Molecule.Cutting.Prop129Transfer
+public import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
 
 /-!
 # One actual O-deletion creates at most two single roots
@@ -15,6 +17,8 @@ particular-component cycle law supply every representation bridge.
 Only the original pure tr129 predicates are used; no ambient-erasure
 refinement, assumed add-back bound, source-F or forest input is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

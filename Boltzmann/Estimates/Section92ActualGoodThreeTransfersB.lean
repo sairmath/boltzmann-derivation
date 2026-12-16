@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
-import Boltzmann.Estimates.Section92ActualGoodThreeEventParent
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
+public import Boltzmann.Estimates.Section92ActualGoodThreeEventParent
 
 /-!
 # Event transfers of kept `{3}` nodes of the extended fold, and the good `{3}` branches
@@ -32,6 +34,8 @@ bounds (9.78) (pp. 88–89).
 Nonclaims: the initial-link branches and the external position branch of
 (3a)(i) are not treated here; no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -463,14 +467,14 @@ variable {d : ℕ}
 theorem measurableSet_regularSetB (data : MoleculeData) (wf : data.WellFormed) (epsilon : ℝ) :
     MeasurableSet (regularSet (d := d) data wf epsilon) := by
   unfold regularSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   exact MeasurableSet.iInter fun atom =>
     (canonicalFamily wf atom).measurableSet_definition73RegularContactStateSet epsilon
 
 theorem measurableSet_speedCapSetB (M : RawIncidence) (R : ℝ) :
     MeasurableSet (speedCapSet (d := d) M R) := by
   unfold speedCapSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   exact MeasurableSet.iInter fun edge => measurableSet_le (by fun_prop) measurable_const
 
 theorem measurableSet_velocityPairEventB (M : RawIncidence) (P₁ P₂ : M.Port) (delta : ℝ) :

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegral
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegral
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
 
 /-!
 # The (9.75) word-rate assembly on the capped sector
@@ -19,6 +21,8 @@ the word count (9.54) are the documented predecessors of the uncapped
 whole-`Q` rate. No uncapped sector, no {33B} word and no (9.53) rate is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -275,7 +279,7 @@ private theorem measurableSet_endRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (endRadiusSector (source := source) (d := d) X) := by
   unfold endRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -290,7 +294,7 @@ private def fullVelocityCap (Cv : ℝ) :
 private theorem measurableSet_fullVelocityCap (Cv : ℝ) :
     MeasurableSet (fullVelocityCap (p := p) (source := source) (d := d) Cv) := by
   unfold fullVelocityCap
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le
@@ -443,7 +447,7 @@ private theorem sectorOriginalTest_eval
       Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload p hd two f0 finite
         input beta obs.2 := by
   unfold Section92ActualCoveredWordSpeedGaussian.sectorOriginalTest
-  rw [if_pos graph]
+  rw [ite_eq_left graph]
   show (∏ atom ∈ sourceSelectedAtoms output leaf no33B, definition73IncomingFlux p.epsilon
       (obs.2.2 atom, (input.presentations atom).incomingPhasePair obs.2.1)) *
     (Section92ActualCoveredOriginalPlusSpatialBox.plusBottomCellSector input alpha ∩
@@ -504,10 +508,13 @@ private theorem graphTest_le_tsum_task1Test_pos
     Section92ActualCoveredOriginalPlusSpatialBox.plusBottomCellSector_cover input obs.2
   have cell : obs.2 ∈ Section92ActualCoveredOriginalPlusSpatialBox.plusBottomCellSector
       input alpha ∩ fullVelocityCap (p := p) (source := source) (d := d) Cv := ⟨inside, cap⟩
-  rw [if_pos graph, cappedRadiusPayload_eval (input := input) p hd two f0 finite X Cv beta obs.2 radius cap]
+  rw [ite_eq_left graph, cappedRadiusPayload_eval (input := input) p hd two f0 finite X Cv beta obs.2 radius cap]
   exact (le_of_eq (sectorOriginalTest_eval p hd two f0 finite output leaf no33B choices
     orientations theta Cv beta alpha obs graph cell).symm).trans
-    ((le_of_eq (if_pos radius).symm).trans (ENNReal.le_tsum alpha))
+    ((le_of_eq (ite_eq_left radius).symm).trans (ENNReal.le_tsum (f := fun alpha =>
+      if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
+        Section92ActualCoveredWordSpeedGaussian.sectorOriginalTest p hd two f0 finite output leaf
+          no33B choices orientations theta beta alpha Cv obs else 0) alpha))
 
 /-- The outside-cap branch of the lattice cover: on the graph but beyond the
 velocity cap, the capped payload vanishes. -/
@@ -533,7 +540,7 @@ private theorem graphTest_le_tsum_task1Test_zero_of_notCap
         if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
           Section92ActualCoveredWordSpeedGaussian.sectorOriginalTest p hd two f0 finite output leaf
             no33B choices orientations theta beta alpha Cv obs else 0 := by
-  rw [if_pos graph, cappedRadiusPayload_zero_of_notCap (input := input) p hd two f0 finite
+  rw [ite_eq_left graph, cappedRadiusPayload_zero_of_notCap (input := input) p hd two f0 finite
       X Cv beta obs.2 notCap, mul_zero]
   exact bot_le
 
@@ -558,7 +565,7 @@ private theorem graphTest_le_tsum_task1Test_zero_of_notGraph
         if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
           Section92ActualCoveredWordSpeedGaussian.sectorOriginalTest p hd two f0 finite output leaf
             no33B choices orientations theta beta alpha Cv obs else 0 := by
-  rw [if_neg notGraph, mul_zero]
+  rw [ite_eq_right notGraph, mul_zero]
   exact bot_le
 
 /-- The outside-radius branch of the lattice cover: the capped payload
@@ -587,9 +594,9 @@ private theorem graphTest_le_tsum_task1Test_zero_of_notRadius
       obs.2 notRadius]
   by_cases graph : (parameterProjection (wordSpine output leaf no33B).2 d theta, obs.2) ∈
       wordReadbackGraph output leaf no33B choices orientations input.presentations
-  · rw [if_pos graph, mul_zero]
+  · rw [ite_eq_left graph, mul_zero]
     exact bot_le
-  · rw [if_neg graph, mul_zero]
+  · rw [ite_eq_right graph, mul_zero]
     exact bot_le
 
 /-- The graph-form capped test is pointwise bounded by the lattice cell

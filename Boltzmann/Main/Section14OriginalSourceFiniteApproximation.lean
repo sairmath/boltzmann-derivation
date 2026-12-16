@@ -1,7 +1,11 @@
-import Boltzmann.Main.FullHorizonGenuineRepresentative
-import Boltzmann.Estimates.Section14UniformSameRepresentativeApproximation
+module
+
+public import Boltzmann.Main.FullHorizonGenuineRepresentative
+public import Boltzmann.Estimates.Section14UniformSameRepresentativeApproximation
 
 /-! # The original data produce one genuine q and its uniform finite leading approximation -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

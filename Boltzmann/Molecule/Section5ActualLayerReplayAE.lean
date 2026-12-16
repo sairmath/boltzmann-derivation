@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section5ActualLayerTrajectory
-import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
-import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
+module
+
+public import Boltzmann.Molecule.Section5ActualLayerTrajectory
+public import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+public import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
 
 /-!
 # One original initial-volume set for every actual selected layer replay
@@ -20,6 +22,8 @@ initial/query preservation law is assumed. The conclusion remains for
 C-only source reductions; mixed sources require their actual all-O deletion
 correspondence. No statement at every fixed root is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,7 +50,7 @@ theorem configuration_restrict_quasiMeasurePreserving
     volume_measurePreserving_piCongrLeft (fun _ : Fin K => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : Fin K => PhasePoint d) index.symm ((split phases).1) (index particle)
   rw [Equiv.symm_apply_apply] at read

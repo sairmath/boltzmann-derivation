@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132FocusStepGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132FocusStepGeometry
 
 /-!
 # Terminal geometry of the same actual frozen-focus trace
@@ -7,6 +9,8 @@ The terminal partition and invariant are replayed through the literal
 trace. This recovers canonical boundary geometry at its actual endpoint,
 so later whole-state cleanup can be analyzed without replacing the run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

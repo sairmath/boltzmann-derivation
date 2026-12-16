@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14PaperSpatialFactor
+module
+
+public import Boltzmann.Estimates.Section14PaperSpatialFactor
 
 /-!
 # Proposition 14.3: the original logarithmic tree estimate
@@ -9,6 +11,8 @@ depends only on dimension, beta and the final-time budget, not on L.
 The threshold is chosen after L, exactly as in the paper's convention.
 Physical IN identification from (14.2) is a separate statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

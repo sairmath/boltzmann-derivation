@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualIntermediateNativeDecoder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualIntermediateNativeDecoder
 
 /-!
 # Exact actual original source as restricted intermediate phase volume
@@ -15,6 +17,8 @@ decoder. This identifies the true phase-volume input for the remaining
 cut-tail comparison; it does not identify an arbitrary ALL-fixed fiber or
 the required canonical fixed-tail source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,10 +95,10 @@ theorem q1217_actual_frontier_source_volume
     by_cases member : live ∈ valid
     · have mass : intermediateRegularStateKernel schedule hpath p epsilon start hstart live Set.univ = 1 :=
         member
-      rw [if_pos mass, lintegral_dirac' _ hQ, Set.indicator_of_mem member]
+      rw [ite_eq_left mass, lintegral_dirac' _ hQ, Set.indicator_of_mem member]
     · have mass : intermediateRegularStateKernel schedule hpath p epsilon start hstart live Set.univ ≠ 1 :=
         member
-      rw [if_neg mass, lintegral_zero_measure, Set.indicator_of_notMem member]
+      rw [ite_eq_right mass, lintegral_zero_measure, Set.indicator_of_notMem member]
   have inverse : (fun live => frontier (decode live)) =ᵐ[
       (volume : Measure (Definition73LinePhaseConfiguration d M)).restrict valid] id := by
     filter_upwards [ae_restrict_mem hvalid] with live member

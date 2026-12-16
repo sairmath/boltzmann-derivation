@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Mathlib.Analysis.SpecialFunctions.Exp
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Mathlib.Analysis.SpecialFunctions.Exp
 
 /-!
 # Linear Gaussian collision frequency and the exact tail-square bound
@@ -20,6 +22,8 @@ This yields a bound valid even at r=0, without introducing a spurious
 inverse-time singularity. No density derivative, iteration invariant,
 Cauchy convergence, ordinary Bol norm, or full (A.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
-import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
+public import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
 
 /-!
 # Collision words are determined by the actual incoming history
@@ -14,6 +16,8 @@ The equivalence below maps literal word positions to actual collision times
 and preserves their physical unordered pair. It is constructed event by
 event, not inferred from an equality of cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

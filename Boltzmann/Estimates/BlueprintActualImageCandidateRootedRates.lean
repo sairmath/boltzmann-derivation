@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.BlueprintActualImageClassRateAssembly
+module
+
+public import Boltzmann.Estimates.BlueprintActualImageClassRateAssembly
 
 /-!
 # Rooted per-candidate rates: the I1 glue retaining the ingress root factor
@@ -40,6 +42,8 @@ The repair keeps the paper's shape:
 The original definitions and theorems are retained; nothing here changes an
 existing statement.  No rate is proved in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

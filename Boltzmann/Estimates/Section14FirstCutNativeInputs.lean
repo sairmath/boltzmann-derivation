@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutComplementVolume
-import Boltzmann.Estimates.Section14FirstCutInitialPins
-import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
+module
+
+public import Boltzmann.Estimates.Section14FirstCutComplementVolume
+public import Boltzmann.Estimates.Section14FirstCutInitialPins
+public import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
 
 /-!
 # Actual first-cut native inputs from the original root chart
@@ -12,6 +14,8 @@ fixed coordinates and the SAME complementary volume coordinates agree.
 These are the finite coordinate inputs needed to assemble the physical
 14.28/P6.1/Theorem1 source in its already constructed all-fixed kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,7 +79,7 @@ private theorem live_read_of_pin
     firstCutLive data wf schedule last fixed live line =
       live (outputOldLine data wf selection false line) := by
   by_cases member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges
-  · simp only [firstCutLive, firstCutBottomReader, dif_pos member]
+  · simp only [firstCutLive, firstCutBottomReader, dite_eq_left member]
     exact pin member
   · obtain ⟨original, _, inherited⟩ := nonfixed_remainder_bottom_inherited
       data wf schedule last ((fixedPath).lineEnds.bottomEndOf line) member

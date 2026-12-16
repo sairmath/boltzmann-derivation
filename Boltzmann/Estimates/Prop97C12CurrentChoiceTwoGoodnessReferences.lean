@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Section14FirstPairWitness
-import Boltzmann.Molecule.Section14RunPrefix
-import Boltzmann.Molecule.Section14RecordedClusterReplay
-import Boltzmann.Molecule.Section14ReplaySingletonDegrees
-import Boltzmann.Molecule.Section14UniqueThreeFirstPair
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Section14FirstPairWitness
+public import Boltzmann.Molecule.Section14RunPrefix
+public import Boltzmann.Molecule.Section14RecordedClusterReplay
+public import Boltzmann.Molecule.Section14ReplaySingletonDegrees
+public import Boltzmann.Molecule.Section14UniqueThreeFirstPair
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Choice 2 original-reference goodness for the current Definition 9.4
@@ -16,6 +18,8 @@ ThirtyThreeA witness. Neither case uses the repaired FortyFour reader.
 The replay and native-block proofs retain the original source, support,
 contact eligibility and chronological order, with no goodness premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

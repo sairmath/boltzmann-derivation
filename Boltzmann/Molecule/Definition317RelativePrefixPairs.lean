@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317RelativePrefixEvents
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixEvents
 
 /-!
 # Original ambient particle pairs of arbitrary geometric prefix events
@@ -9,6 +11,8 @@ are exactly those of its actual strict-past collision. This derives the
 physical pair from incidence, retaining repeated pairs and original atom
 identities. It does not assert uniqueness of the relative embedding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

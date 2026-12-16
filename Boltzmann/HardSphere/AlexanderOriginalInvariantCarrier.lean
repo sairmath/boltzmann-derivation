@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalConullImage
-import Boltzmann.HardSphere.AlexanderIntegerPastCore
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalConullImage
+public import Boltzmann.HardSphere.AlexanderIntegerPastCore
 
 /-!
 # A conull carrier with arbitrarily long actual past
@@ -13,6 +15,8 @@ backward-existence certificate or an uncountable null-set union.
 The carrier includes genuine incoming collision states. It does not remove
 all contact times, and no Borel regularity is inferred from null measurability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

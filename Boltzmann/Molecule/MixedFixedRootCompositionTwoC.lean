@@ -1,13 +1,15 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionSteps
-import Boltzmann.Molecule.ActualFreeChildClassPreservation
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutCForms
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Section14BackwardStateFixedPoint
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionSteps
+public import Boltzmann.Molecule.ActualFreeChildClassPreservation
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutCForms
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Section14BackwardStateFixedPoint
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
 
 /-!
 # The C `{2}` leaf law: a collision atom whose two fixed ends lie on one side
@@ -35,6 +37,8 @@ ends are relabelled by the inherited original ends.
 Not claimed: a law for a C `{2}` leaf with one top and one bottom fixed end,
 any fixed-root (Section 14.3) source, or any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -152,7 +156,7 @@ theorem originalState_regular_iff_of_diagonal
   have pairs := generalCutOriginalBranchPresentation_phasePairs hp ha selection
     (presentations atom) state.1 diagonal
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq]
+    Set.mem_ofPred_eq]
   simp only [generalCutOriginalBranchPresentationFamily, generalCutOriginalState]
   rw [pairs.1, pairs.2]
   rfl

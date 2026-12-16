@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
-import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
-import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
+public import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
 
 /-!
 # Nonempty reader goodness on the original chain and strict source times
@@ -17,6 +19,8 @@ support. It does not assert collision compatibility, a physical trajectory,
 nonempty actual kernel support, or provenance from a splitting subcase of
 the source Q. It does not change the original incidence or selected counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

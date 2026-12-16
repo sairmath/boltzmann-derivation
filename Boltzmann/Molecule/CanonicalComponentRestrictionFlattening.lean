@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Flattening actual nested complete-component restrictions
@@ -12,6 +14,8 @@ component set is obtained through the proved component equivalence of that
 restriction.  All five retained carriers are decoded literally, including
 atom-free lines and links whose two endpoints are both retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

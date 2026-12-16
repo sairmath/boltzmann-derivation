@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualCReductionIncidenceComparison
-import Boltzmann.Molecule.AllODeletionLayerCutDecoration
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+module
+
+public import Boltzmann.Molecule.ActualCReductionIncidenceComparison
+public import Boltzmann.Molecule.AllODeletionLayerCutDecoration
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
 
 /-!
 # Exact temporal-cut comparison from actual common physical reductions
@@ -18,6 +20,8 @@ link omission or local deletion/cut commutation is assumed. The actual
 reductions and their physical names remain explicit inputs. Constructing
 those inputs on the Figure 11 source-piece history is a separate consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

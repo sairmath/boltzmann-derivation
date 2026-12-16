@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
 
 /-!
 # Literal ordered-top pair integral for the original retained-top source
@@ -18,6 +20,8 @@ contact kernels, or claim the mixed-fixed cutting/source identity. No
 positivity, atom-kind, normalization, integrability or source-law premise
 is added. All original raw coordinates and signed atom times remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

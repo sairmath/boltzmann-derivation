@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualOCompositeWeakEvent
-import Boltzmann.Estimates.ActualIncomingVelocityLogGain
-import Boltzmann.Estimates.ActualRemainingVelocityLogGain
-import Boltzmann.Estimates.ActualOneFixedTimeLogGain
-import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
-import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
+module
+
+public import Boltzmann.Molecule.ActualOCompositeWeakEvent
+public import Boltzmann.Estimates.ActualIncomingVelocityLogGain
+public import Boltzmann.Estimates.ActualRemainingVelocityLogGain
+public import Boltzmann.Estimates.ActualOneFixedTimeLogGain
+public import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
+public import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
 
 /-!
 # The actual legal one-O-atom composite (9.14) gain
@@ -25,6 +27,8 @@ velocity and position exponents is used even for negative Cv; a further
 log power absorbs ten. No source finiteness, input L1, disjointness,
 globally selected witness, ambient trace or full-paper closure is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

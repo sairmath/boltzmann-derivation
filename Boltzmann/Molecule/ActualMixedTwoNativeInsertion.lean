@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.ActualMixedFixedClockKernel
-import Boltzmann.Molecule.ActualMixedTwoClockSource
-import Boltzmann.Molecule.ActualMixedFixedPortPresentation
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.ActualComplementPartnerReadback
+module
+
+public import Boltzmann.Molecule.ActualMixedFixedClockKernel
+public import Boltzmann.Molecule.ActualMixedTwoClockSource
+public import Boltzmann.Molecule.ActualMixedFixedPortPresentation
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.ActualComplementPartnerReadback
 
 /-!
 # The actual mixed-two fixed output: native coordinates and copied parameters
@@ -24,6 +26,8 @@ incoming pair, and of the recovered local update with the zero expansion,
 is recorded in the handoff; it is not made a premise here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

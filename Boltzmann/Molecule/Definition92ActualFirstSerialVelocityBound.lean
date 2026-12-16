@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Actual first-serial velocity proximity controls the incoming flux
@@ -27,6 +29,8 @@ This is the regular-source C-only {1,3} branch, not its invalid O-atom
 analogue, all velocity pairs, perpendicular/tube geometry, ambient-AE
 transport, unrestricted Delta or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -216,7 +220,7 @@ theorem retainedFixedBottom_bound_of_original_first_serial_velocity_support
       have flux : -min (⟪z₁.2 - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ delta := by
         rw [← max_neg_neg, neg_zero]
         exact (max_le (neg_le_abs _) (abs_nonneg _)).trans close
-      rw [show box time v₂ = C by simp only [box, if_pos ht, if_pos hv₂]]
+      rw [show box time v₂ = C by simp only [box, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantSchedule
-import Mathlib.Order.Interval.Finset.Fin
+module
+
+public import Boltzmann.Molecule.Section14DescendantSchedule
+public import Mathlib.Order.Interval.Finset.Fin
 
 /-!
 # Proposition 14.4: actual child counts inside an original prefix
@@ -8,6 +10,8 @@ Original child steps may interleave with the other branch. These counts
 identify the precise inherited child prefix without rearranging the
 original schedule or assuming source invariance under a permutation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

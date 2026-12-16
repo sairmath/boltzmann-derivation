@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCore
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCore
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsFour
 
 /-!
 # MAINTRDN's actual componentwise UP four budget
@@ -11,6 +13,8 @@ uses the original selected atom decoder and original marked seeds.
 Different original components have disjoint marks. Extra marks remain
 generic, not an assumed physical weak-degeneracy set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

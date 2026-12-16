@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Up
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Rat.Defs
+module
+
+public import Boltzmann.Molecule.Cutting.Up
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Rat.Defs
 
 /-!
 # Section 11: connected no-bottom sets and the component potential
@@ -12,6 +14,8 @@ Connectivity uses the existing induced bond graph: every intermediate atom
 belongs to the displayed carrier.  Descendants and cuts use the existing
 `descendantsOf`, `Parent`, and `degreeIn` definitions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -224,11 +228,11 @@ theorem toy_exists_two_marked_descendants (M : RawIncidence)
       have hi := Finset.card_insert_le n
         (((M.toyChildren n).biUnion M.descendantsOf) ∩ T)
       have hb := hbranch n
-      simp only [if_pos hnT] at hb
+      simp only [ite_eq_left hnT] at hb
       omega
     · rw [Finset.insert_inter_of_notMem hnT]
       have hb := hbranch n
-      simp only [if_neg hnT] at hb
+      simp only [ite_eq_right hnT] at hb
       omega
   exact ⟨n, Nat.le_antisymm hupper (Finset.mem_filter.mp hn).2⟩
 

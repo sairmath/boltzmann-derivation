@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPlusTermination
-import Boltzmann.Molecule.Cutting.ToyMainPotential
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusTermination
+public import Boltzmann.Molecule.Cutting.ToyMainPotential
 
 /-!
 # The exact lower potential in model I plus
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, Proposition 11.14, proof part 4.
 Equation (11.4) survives unchanged: the extra degree-two priority cut has
 no live lower neighbor, so its actual lower potential change is zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem ToyMainStep.lowerPotential_modelIPlus {M : RawIncidence}
         rintro ⟨q, hq, hnq⟩
         exact hnot q hq hnq
       simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy,
-        if_neg hnex, if_false, add_zero, sub_zero]
+        ite_eq_right hnex, ite_false, add_zero, sub_zero]
       rw [hE]
       apply M.toyLowerPotential_congr_state Finset.inter_subset_left
       · intro q hq

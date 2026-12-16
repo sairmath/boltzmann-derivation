@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ManyConnectionComponents
-import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ManyConnectionComponents
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
 
 /-!
 # Original-power source completion of the connection-containing half of 13.3
@@ -8,6 +10,8 @@ The original Reduction 2 source, its actual component half split and the
 original hundredth powers produce a complete tally for the same physical
 D and the original rho3. No final scalar gain condition remains an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # Stage 4(i): an actual UP operation on an isolated upper subset
@@ -9,6 +11,8 @@ port-local equivalence of the actual free component with its original
 remainder. A single terminal UP trace then runs legally on that component,
 preserving the fixed complement and producing elementary outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -140,7 +144,7 @@ private theorem upRun_equiv_component_branch
           exact legal
         · rw [M.upRunCuts_cons_of_empty]
           exact run
-        · simpa only [upRunPieces, if_true] using paired
+        · simpa only [upRunPieces, ite_true] using paired
       · have subset : A ⊆ st.remaining := step.cut_subset inv
         have atoms : C.atoms = st.remaining := equiv.atoms_eq
         have cutInside : A ⊆ C.atoms := by
@@ -219,7 +223,7 @@ private theorem upRun_equiv_component_branch
               exact tailRun
             _ = ⟨prefix_ ++ (C.piece A :: outputs) ++ suffix, restriction⟩ := by
               simp only [List.append_assoc, List.cons_append, List.nil_append]
-        · simpa only [upRunPieces, if_neg empty] using
+        · simpa only [upRunPieces, ite_eq_right empty] using
             (List.Forall₂.cons pieceEquiv paired)
         · intro D member
           rcases List.mem_cons.mp member with equal | member

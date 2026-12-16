@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakBoundaryEquation
-import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakBoundaryEquation
+public import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
 
 /-!
 # The actual nonweak completion with faithful generated history
@@ -11,6 +13,8 @@ then be attached: no goodness or gain proved with empty initial history
 is lost. This gives the same physical-source branch with faithful final
 order and cut-time ports, without an input history-faithfulness premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

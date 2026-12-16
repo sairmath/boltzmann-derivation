@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorPaperMajorant
-import Boltzmann.HardSphere.Section5ChosenFirstErrorGeometricMajorant
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorPaperMajorant
+public import Boltzmann.HardSphere.Section5ChosenFirstErrorGeometricMajorant
 
 /-!
 # The original given-forest first error PAPER term has its whole-Q majorant
@@ -11,6 +13,8 @@ epsilon and time-zero density. The whole candidate is the one used by the
 existing attached-source injection into the original exact error root fiber.
 No initial E0 forest expansion or additional product backend is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

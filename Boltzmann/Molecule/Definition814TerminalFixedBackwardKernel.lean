@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Actual terminal all-C fixed-output backward law
@@ -20,6 +22,8 @@ arbitrary dimension and real epsilon, including zero fibers and empty fixed
 carriers. It neither reconstructs discarded spectator bottoms nor replaces
 any source marginal by volume. Native cut-source composition is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

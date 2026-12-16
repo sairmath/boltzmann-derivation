@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutPortEdgeReflectionBasics
-import Boltzmann.HardSphere.LayerCutOriginalBondRoles
-import Boltzmann.HardSphere.LayerCutPortEdgeKernel
+module
+
+public import Boltzmann.HardSphere.LayerCutPortEdgeReflectionBasics
+public import Boltzmann.HardSphere.LayerCutOriginalBondRoles
+public import Boltzmann.HardSphere.LayerCutPortEdgeKernel
 
 /-!
 # Complete reverse kernel for the actual cut-candidate port-edge map
@@ -18,6 +20,8 @@ label comparison, end-status inference from counts, or kernel premise is
 assumed. Source: Definition 3.1, pages 25--27, and (5.87)--(5.88), pages
 57--58, with the literal atom-induced cut convention of Definition 8.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

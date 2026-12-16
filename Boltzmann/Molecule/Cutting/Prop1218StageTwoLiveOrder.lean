@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
 
 /-!
 # Intact ov paths and the first live-focus cut
@@ -15,6 +17,8 @@ cut's local MONO proof. It does not equate live focus with ambient
 ancestors, and it does not recompute focus after deleting the anchor.
 The phase keeps its original focus and removes the atoms actually cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

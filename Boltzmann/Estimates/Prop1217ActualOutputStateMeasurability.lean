@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
 
 /-!
 # Pull actual cut-output states back to the original physical carrier
@@ -11,6 +13,8 @@ splitting data and then cutting agrees exactly with first reading this
 output state and then evaluating native data, including all fixed link,
 layer and history metadata.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,11 +38,11 @@ theorem q1217_actual_output_state_measurable (data : MoleculeData) (wf : data.We
     (selection : Finset data.incidence.Atom) (side : Bool) (d : ℕ) :
     Measurable (q1217ActualOutputState data wf selection side d) := by
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     exact (measurable_pi_apply (generalCutOutputEdgeEquiv data wf selection side edge).val).comp
       ((measurable_generalCutPhaseReader wf.linePathWellFormed wf.parentAcyclic selection d).comp measurable_fst)
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     exact (measurable_pi_apply (generalCutOutputAtomEquiv data wf selection side atom).val).comp measurable_snd
 

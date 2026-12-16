@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15InitialCutActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15InitialCutActual
 
 /-!
 # Constructed lowest initial tree and its active cutting branch
@@ -10,6 +12,8 @@ For a chosen activation atom in X0(A1), the actual original executor emits
 exactly one {4} and one {33A}, with exact remaining original carrier.
 The active-case and full-working-carrier qualifications remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

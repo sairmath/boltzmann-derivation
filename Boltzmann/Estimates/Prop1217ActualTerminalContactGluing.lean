@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeContactGluing
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeContactGluing
 
 /-!
 # Reassemble actual terminal contacts in the original molecule
@@ -10,6 +12,8 @@ components. Thus terminal contacts suffice to recover original contacts,
 without adding an affected-diagonal premise at any recursive node.
 This is pointwise compatibility, not native source normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

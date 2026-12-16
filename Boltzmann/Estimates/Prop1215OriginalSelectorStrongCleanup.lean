@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OriginalSelectorFreePrefix
-import Boltzmann.Estimates.Prop1215ActualBoundaryStrongCleanup
-import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpperBound
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
+module
+
+public import Boltzmann.Estimates.Prop1215OriginalSelectorFreePrefix
+public import Boltzmann.Estimates.Prop1215ActualBoundaryStrongCleanup
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpperBound
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
 
 /-!
 # Original selector, actual boundary prefix and the same strong cleanup
@@ -12,6 +14,8 @@ original Y preimage, canonicality before and after cleanup, the original upper
 full-component budget, and the strong lower-component condition. No
 Opt1Geometry or final Reduction 2 or numerical conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

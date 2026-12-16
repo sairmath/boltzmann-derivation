@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # Joint measurability of the actual fixed-top surface profile
@@ -18,6 +20,8 @@ No measurable-family, finite-profile, contact, radius-sign, dimension,
 standard-Borel, source-law or mixed-boundary premise is supplied. This
 is not the composition of two contacts or a fixed-output conditional law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

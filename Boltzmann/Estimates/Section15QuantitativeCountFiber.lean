@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeCountCard
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountCard
 
 /-!
 # Section 15 count: the `ρ'`/`κ` class count on the gain-preserving quotient
@@ -35,6 +37,8 @@ Nonclaims: this is not Proposition 6.3, not equation (3.20) and not an
 integral estimate; the carrier is not FRONT's; no representative or class
 count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

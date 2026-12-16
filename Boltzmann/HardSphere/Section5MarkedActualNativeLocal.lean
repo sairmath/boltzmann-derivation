@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MarkedActualOperatorReadback
-import Boltzmann.HardSphere.Section5CanonicalFiberMarginal
-import Boltzmann.HardSphere.Definition514MarkedInputOperatorProduct
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualOperatorReadback
+public import Boltzmann.HardSphere.Section5CanonicalFiberMarginal
+public import Boltzmann.HardSphere.Definition514MarkedInputOperatorProduct
 
 /-!
 # Native local operators for the original marked-input factorization
@@ -10,6 +12,8 @@ frozen complement. Its complete multiplier depends only on its own labels.
 This identifies the actual operator used above with the native local linear
 operator required by the existing equation-(5.42) input/product interface.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

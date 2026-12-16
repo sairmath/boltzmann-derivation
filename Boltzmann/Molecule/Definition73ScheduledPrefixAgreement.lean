@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73DescendantKernelRecursion
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition73DescendantKernelRecursion
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Definition 7.3: literal scheduled prefix agreement
@@ -24,6 +26,8 @@ compatibility nor asserts a complete scheduled-kernel seed-independence
 theorem, chronological time support, a global associated measure, or
 Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

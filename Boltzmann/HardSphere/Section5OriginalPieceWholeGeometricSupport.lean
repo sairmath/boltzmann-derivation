@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalPieceSelectedWholeHistory
-import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceSelectedWholeHistory
+public import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
 
 /-!
 # Original full-piece geometric supports imply whole geometric support
@@ -11,6 +13,8 @@ The original T1/pieces/T2 endpoint is the SAME whole geometric endpoint.
 No target support, gate compatibility, history agreement or terminal
 condition is assumed. The reverse support direction remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 /-!
 # Half-singular Volterra comparison for a bounded measurable input
@@ -17,6 +19,8 @@ norm, its temporal measurability, or its preliminary finite bound. It makes
 no lattice-cover assumption, changes no Euclidean unit-ball definition, and
 claims neither the density estimate (A.5) nor its derivative counterpart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ private theorem integrableOn_halfSingularKernel_exp {ρ : ℝ} (hρ : 0 < ρ) :
     IntegrableOn (fun u : ℝ ↦ u ^ (-1 / 2 : ℝ) * Real.exp (-(ρ * u))) (Ioi 0) := by
   simpa only [Real.rpow_one, neg_mul] using
     integrableOn_rpow_mul_exp_neg_mul_rpow
-      (p := (1 : ℝ)) (s := (-1 / 2 : ℝ)) (by norm_num) le_rfl hρ
+      (p := (1 : ℝ)) (s := (-1 / 2 : ℝ)) (by norm_num) zero_lt_one hρ
 
 private theorem integral_halfSingularKernel_exp {ρ : ℝ} (hρ : 0 < ρ) :
     (∫ u : ℝ in Ioi 0, u ^ (-1 / 2 : ℝ) * Real.exp (-(ρ * u))) =

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
 
 /-!
 # Actual general-cut output line projection to original owner labels
@@ -14,6 +16,8 @@ can fragment one original line. Terminal all-C fixed-output injectivity
 still requires the separate theorem that every bottom end of that output
 is inherited; no connected-fiber premise is silently assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

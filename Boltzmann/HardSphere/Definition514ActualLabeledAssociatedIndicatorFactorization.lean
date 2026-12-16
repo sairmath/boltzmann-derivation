@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ProjectedTopologicalReductionSplit
-import Boltzmann.HardSphere.Definition514LabeledAssociatedSupportFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedTopologicalReductionSplit
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedSupportFactorization
 
 /-!
 # Actual-flow labeled associated indicator factorization for Definition 5.14
@@ -20,6 +22,8 @@ predicates.  No converse from the bare associated support is asserted, and
 no identification with equation (5.59), equation (5.60), or Proposition 5.16
 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

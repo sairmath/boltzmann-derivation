@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerPaths
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerPaths
 
 /-!
 # Actual component ownership in the slab defining v-star
@@ -11,6 +13,8 @@ The transport results retain the original component quotient, line identities,
 and atom-incidence witnesses. They make no counting claim and do not replace
 the exact paired-bond conclusion of Proposition 11.24 by a deficit estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

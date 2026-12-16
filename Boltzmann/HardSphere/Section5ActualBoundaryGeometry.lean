@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceSupport
-import Boltzmann.Molecule.Definition317GeometricGateNormalForm
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceSupport
+public import Boltzmann.Molecule.Definition317GeometricGateNormalForm
 
 /-!
 # Geometric gate normal forms at the true original piece boundaries
@@ -15,6 +17,8 @@ The gate normal form retains its original initial-past residual. Its
 contactwise implication remains a separate proof obligation; this module
 supplies the legitimate boundary use of the already proved local theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

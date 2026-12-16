@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
 
 /-!
 # MAINUD (3)(b): the actual upper/lower pair has the lower singleton effect
@@ -9,6 +11,8 @@ segment incident to a lower atom. Thus every surviving lower degree is
 exactly its degree after the lower singleton alone. Monotonicity of actual
 remaining bond paths transports the proved component single-loss geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

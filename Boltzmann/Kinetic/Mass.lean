@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.PaperSolution
+module
+
+public import Boltzmann.Kinetic.PaperSolution
 
 /-!
 # Total mass and its behaviour under free transport
@@ -21,6 +23,8 @@ collisional symmetry of the hard-sphere kernel; the library does not have that,
 and it is not assumed here.  So no statement of the form `mass at time t = mass
 at time 0` appears in this file.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15QuantitativeDownBad
+module
+
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeDownBad
 
 /-!
 # The particle-large branch of (3.7): `Λℓ < 2·|M| + s`
@@ -59,6 +61,8 @@ No time integration, `τ`-power gain, class sum or (6.4)-type estimate is
 proved, and the particle-large branch of Proposition 6.3 is not closed.
 This is not Proposition 6.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

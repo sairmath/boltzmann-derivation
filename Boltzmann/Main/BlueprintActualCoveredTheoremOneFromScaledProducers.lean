@@ -1,5 +1,7 @@
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
-import Boltzmann.Estimates.BlueprintActualImageCandidateRootedRates
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromNamedProducers
+public import Boltzmann.Estimates.BlueprintActualImageCandidateRootedRates
 
 /-!
 # Covered Theorem 1 assembly from scaled producers (paper p. 62 order)
@@ -47,6 +49,8 @@ are gone: every constant is now chosen after the datum, and the atom
 smallness, the hierarchy and the coverage are proved, not assumed.  The
 original theorem is retained; this module is additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

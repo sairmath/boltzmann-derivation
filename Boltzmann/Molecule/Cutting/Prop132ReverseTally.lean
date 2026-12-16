@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132ReverseElementary
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReverseElementary
 
 /-!
 # Same chronological original tally decoded from general C/O reversal
@@ -8,6 +10,8 @@ classification makes each step elementary on the original incidence.
 Completeness and Four/33A/33B/44 counts are transported on that same list,
 without constructing an unrelated execution or changing splitting data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

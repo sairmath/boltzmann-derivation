@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
 
 /-!
 # Original goodness on the closure of a reader support
@@ -10,6 +12,8 @@ witnesses and, for subtype A, the same alternative therefore remain valid
 on the topological closure. This statement concerns reader supports only;
 it does not assert any collision-supported mass or new physical support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

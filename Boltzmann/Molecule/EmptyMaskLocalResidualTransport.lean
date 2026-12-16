@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalLocalLiteralResidualTransport
-import Boltzmann.Molecule.WeightedResidualEventComposition
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+module
+
+public import Boltzmann.Molecule.OriginalLocalLiteralResidualTransport
+public import Boltzmann.Molecule.WeightedResidualEventComposition
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
 
 /-!
 # Empty-mask native coordinates for the actual full local residual law
@@ -19,6 +21,8 @@ the mask carrier, without another determinant calculation. Every dimension,
 real epsilon and empty incoming stratum remains; only the original radial
 flux is used. No global history or hybrid-source law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutNativeTopPhysicalSource
-import Boltzmann.Estimates.Section14NextCutNativeRemainderIntegral
+module
+
+public import Boltzmann.Estimates.Section14NextCutNativeTopPhysicalSource
+public import Boltzmann.Estimates.Section14NextCutNativeRemainderIntegral
 
 /-!
 # Full actual next native physical integral with SAME Q
@@ -12,6 +14,8 @@ free state before the remainder kernel. This is the full source consumer
 required by physical14.28/P6.1/Theorem1; canonical old-source kernel
 specialization is the next direct integration consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,18 +94,18 @@ private def copied (root : Definition73FixedPhaseConfiguration d (firstR data wf
 
 private theorem measurable_copied (root : Definition73FixedPhaseConfiguration d (firstR data wf schedule last).incidence) :
     Measurable (copied (d := d) data wf schedule last nextSchedule nextLast root) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact (measurable_pi_apply (generalCutOutputFixedEdge (firstR data wf schedule last) (firstRWf data wf schedule last) ({nextSchedule.atomAt nextLast} : Finset (firstR data wf schedule last).incidence.Atom) false edge)).comp
     ((measurable_generalCutFixedPhaseFromFree (firstR data wf schedule last) (firstRWf data wf schedule last) ({nextSchedule.atomAt nextLast} : Finset (firstR data wf schedule last).incidence.Atom) d
       root).comp
         ((measurable_definition73RestrictStarPhase d ((MoleculeData.incidence (generalCutOutputData (firstR data wf schedule last) (firstRWf data wf schedule last) ({nextSchedule.atomAt nextLast} : Finset (firstR data wf schedule last).incidence.Atom) true)))).comp measurable_fst))
 
-private instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance other_sigmaFinite :
+instance other_sigmaFinite :
     SigmaFinite (volume : Measure (NextOtherPhase data wf schedule last nextSchedule nextLast d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

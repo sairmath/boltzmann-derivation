@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 
 /-!
 # The two thirty-three subtypes inside the actual freed macro
@@ -8,6 +10,8 @@ That extra deletion is transported as the original removed set enlarged by
 that actual atom. The B-subtype is then transported by the existing exact
 complement definition. All carrier maps are the existing free-piece maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

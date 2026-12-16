@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeGain
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemainderUp
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeGain
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemainderUp
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
 
 /-!
 # Finish the same Stage 5 upper execution and preserve the actual μ/10 gain
@@ -11,6 +13,8 @@ that H and is literally appended to E. The complete upper tally retains
 the original μ/10 actual 33A gain. Its Four outputs are charged to the
 original upper full-component number; 33B and 44 outputs are absent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

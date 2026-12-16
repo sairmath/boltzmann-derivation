@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537NormalizationIsOrderPreserving
-import Boltzmann.HardSphere.Definition537SubsetPointwiseCovariance
+module
+
+public import Boltzmann.HardSphere.Definition537NormalizationIsOrderPreserving
+public import Boltzmann.HardSphere.Definition537SubsetPointwiseCovariance
 
 /-!
 # The equation-(5.37) covariance as a Definition-5.7(2c) source invariance
@@ -27,6 +29,8 @@ recorded with the previous commit stands: the source data carries no
 invariance field, and the equation-(5.26) pair classes are quotients by
 label-preserving physical isomorphism, so this cannot be derived.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

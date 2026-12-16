@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutRootFamily
-import Boltzmann.Molecule.LayerCutRootDescent
+module
+
+public import Boltzmann.HardSphere.LayerCutRootFamily
+public import Boltzmann.Molecule.LayerCutRootDescent
 
 /-!
 # Actual cut representatives form the literal equation-(5.87) sequence
@@ -12,6 +14,8 @@ representative-level sequence, not a quotient of sequences or a gluing
 inverse. Source: Definition 3.20, printed pages 31--32; Definition 5.14
 and Remark 5.15, page 49; and (5.87)--(5.88), pages 57--58.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,10 +51,10 @@ theorem layerCutQualifiedPiece_rootDescends
       simp only [equation587PreviousRootIndex_value, equation588ZeroRootIndex_value, one]
     rw [previousZero, layerCutRootFamily_zero, bottom]
     apply (layerCutRootDescendsIntoLabels_initial_iff M).mpr
-    simpa only [MoleculeData.Definition320ClauseDAt, if_pos bottom] using clause
+    simpa only [MoleculeData.Definition320ClauseDAt, ite_eq_left bottom] using clause
   · have previousClause : ∃ previous : AtomLayer M.data.layers.bounds,
         M.data.Definition320ClauseDAbove physical previous := by
-      simpa only [MoleculeData.Definition320ClauseDAt, if_neg bottom] using clause
+      simpa only [MoleculeData.Definition320ClauseDAt, ite_eq_right bottom] using clause
     obtain ⟨previous, above⟩ := previousClause
     let previousIndex := (layerCutPhysicalLayerEquiv parameters ell M representative).symm previous
     have physicalPrevious :

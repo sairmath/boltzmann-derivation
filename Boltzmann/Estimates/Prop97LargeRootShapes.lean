@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop123Forest
-import Boltzmann.Molecule.Cutting.Prop125Choice1
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Molecule.Cutting.InitialGainGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Forest
+public import Boltzmann.Molecule.Cutting.Prop125Choice1
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Molecule.Cutting.InitialGainGoodness
 
 /-!
 # Proposition 12.3, large root: every UP piece is classified
@@ -27,6 +29,8 @@ hypothesis. It is used by the existing proof of Proposition 12.2(1)
 Nonclaims: no count of good or bad molecules, no part of Proposition 9.7 or
 of the large-root producer is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.OSurgery
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.OSurgery
 
 /-!
 # No newly empty splice in an actual singleton-complement {2} fixed output
@@ -14,6 +16,8 @@ This includes same-side fixed-end shapes. No other atom kind is restricted.
 Only the two new replacement edges are addressed; every old empty edge stays.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

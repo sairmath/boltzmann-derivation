@@ -1,14 +1,16 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFixedPortsProof
-import Boltzmann.Molecule.Section14FixedTopSpineLeafKinds
-import Boltzmann.Molecule.Section14TerminalPortPhase
-import Boltzmann.Molecule.Section14TerminalPortLift
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.ActualTerminalClassReflection
-import Boltzmann.Molecule.Definition818ActualTerminalFixedOrigin
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Cutting.RunDecomposition
-import Boltzmann.Molecule.Cutting.Prop122Three
-import Boltzmann.Molecule.Cutting.CutDirection
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFixedPortsProof
+public import Boltzmann.Molecule.Section14FixedTopSpineLeafKinds
+public import Boltzmann.Molecule.Section14TerminalPortPhase
+public import Boltzmann.Molecule.Section14TerminalPortLift
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.ActualTerminalClassReflection
+public import Boltzmann.Molecule.Definition818ActualTerminalFixedOrigin
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Cutting.RunDecomposition
+public import Boltzmann.Molecule.Cutting.Prop122Three
+public import Boltzmann.Molecule.Cutting.CutDirection
 
 /-!
 # Ports and classes of the far `{33A}` pair of a tally spine (node B5r, H1)
@@ -36,6 +38,8 @@ Combinatorial facts used to place the far `{33A}` pair bound on the tally sided 
 
 No law and no estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -242,7 +246,7 @@ theorem takeWhile_ne_eq_take_idxOf {α : Type*} [DecidableEq α] (a : α) :
       · subst same
         simp only [List.takeWhile_cons, ne_eq, not_true_eq_false, decide_false, List.idxOf_cons_self,
           List.take_zero, Bool.false_eq_true, ↓reduceIte]
-      · rw [List.takeWhile_cons, if_pos (by simpa only [ne_eq, decide_eq_true_eq] using same),
+      · rw [List.takeWhile_cons, ite_eq_left (by simpa only [ne_eq, decide_eq_true_eq] using same),
           List.idxOf_cons_ne _ same, List.take_succ_cons, takeWhile_ne_eq_take_idxOf a rest]
 
 /-! ## Terminal coordinates and original classes -/

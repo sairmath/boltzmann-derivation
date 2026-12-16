@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedSpineOriginalFlux
-import Boltzmann.Molecule.ActualSelectedSpineGraphMajorant
-import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineOriginalFlux
+public import Boltzmann.Molecule.ActualSelectedSpineGraphMajorant
+public import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
 
 /-!
 # The actual finite selected Gaussian with its joint readback graph
@@ -19,6 +21,8 @@ No source law, selected-product matching, Gaussian bound or measure
 normalization is assumed. This is not arbitrary C/fixed-subtree coverage,
 the later dyadic all-end step, full P8.18/P6.2 or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

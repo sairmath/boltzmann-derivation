@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
-import Boltzmann.Kinetic.MildSolution
+module
+
+public import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
+public import Boltzmann.Kinetic.MildSolution
 
 /-!
 # The actual interval spatial derivative, extended by zero
@@ -21,6 +23,8 @@ measurable derivative choice, or current-solution differentiability is
 asserted. The exact admitted equation also transfers any genuinely proved
 bound on the actual derivative to this same field, without a new estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,14 +50,14 @@ This equality needs no derivative hypothesis and does not manufacture one. -/
     (z : PhasePoint d) :
     intervalSpatialFDeriv T f s z =
       fderiv ℝ (fun x : Position d => (f s (x, z.2)).toReal) z.1 := by
-  simp only [intervalSpatialFDeriv, if_pos hs]
+  simp only [intervalSpatialFDeriv, ite_eq_left hs]
 
 /-- Outside the admitted interval the extension is zero, regardless of
 whether the original density has a spatial derivative there. -/
 @[simp] theorem intervalSpatialFDeriv_eq_zero
     (T : ℝ) (f : TimeDependentDensity d) {s : ℝ} (hs : s ∉ Icc 0 T)
     (z : PhasePoint d) : intervalSpatialFDeriv T f s z = 0 := by
-  simp only [intervalSpatialFDeriv, if_neg hs]
+  simp only [intervalSpatialFDeriv, ite_eq_right hs]
 
 /-- Genuine admitted spatial differentiability and joint density
 measurability make the canonical zero-extended field globally jointly
@@ -83,14 +87,14 @@ theorem measurable_intervalSpatialFDeriv
         (p.1.2.1, ((⟨p.1.1, p.2⟩ : Icc (0 : ℝ) T), p.1.2.2))) :=
       measurable_subtype_coe.snd.fst.prodMk (htime.prodMk measurable_subtype_coe.snd.snd)
     have hcomp := hder.comp hmap
-    have heq : S.restrict (fun p : ℝ × PhasePoint d =>
+    have heq : S.domRestrict (fun p : ℝ × PhasePoint d =>
         intervalSpatialFDeriv T f p.1 p.2) = fun p : S =>
           fderiv ℝ (fun x : Position d => (f p.1.1 (x, p.1.2.2)).toReal) p.1.2.1 := by
       funext p
       exact intervalSpatialFDeriv_eq_fderiv T f p.2 p.1.2
     rw [heq]
     exact hcomp
-  · have heq : Sᶜ.restrict (fun p : ℝ × PhasePoint d =>
+  · have heq : Sᶜ.domRestrict (fun p : ℝ × PhasePoint d =>
         intervalSpatialFDeriv T f p.1 p.2) = fun _ => 0 := by
       funext p
       exact intervalSpatialFDeriv_eq_zero T f p.2 p.1.2

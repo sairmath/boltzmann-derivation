@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Original strict-domain event bounds at the associated horizon
@@ -9,6 +11,8 @@ The actual collision occurrence equivalence then excludes a terminal
 collision, without global trajectory admissibility or an endpoint-germ
 assumption. Selected overlap clocks remain original event clocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

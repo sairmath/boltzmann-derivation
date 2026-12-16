@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeRadialSlabHeight
-import Boltzmann.HardSphere.PerpendicularOutputReadback
+module
+
+public import Boltzmann.HardSphere.NativeRadialSlabHeight
+public import Boltzmann.HardSphere.PerpendicularOutputReadback
 
 /-!
 # Pointwise geometry of the native clock-gap incidence fiber
@@ -18,6 +20,8 @@ source/measure/AE identity is assumed. The signed original clock gap is
 unchanged. An actual intrinsic sphere point is retained, so no additional
 dimension assumption is needed for this pointwise theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

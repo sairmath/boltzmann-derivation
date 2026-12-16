@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeFinalInitialAlias
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeFinalInitialAlias
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Original mixed-history residual gates carry a concrete same-pair alias
@@ -11,6 +13,8 @@ layer and a DIFFERENT retained original atom on the SAME unordered line
 pair, with candidate event time equal to the original initial atom's clock.
 This necessary witness is not a bad-trajectory or nonzero-weight claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

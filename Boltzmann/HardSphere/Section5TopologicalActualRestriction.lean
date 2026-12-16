@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalComponentIsolation
-import Boltzmann.HardSphere.Section5ActualSubsetComparison
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalComponentIsolation
+public import Boltzmann.HardSphere.Section5ActualSubsetComparison
 
 /-!
 # A genuine whole-component restriction reads the actual subsystem
@@ -11,6 +13,8 @@ the independently selected truncated subsystem agrees on the original
 closed interval with the retained particles of the actual source path.
 No isolation, certificate, or flow-agreement premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

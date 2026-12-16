@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFlatProofFold
-import Boltzmann.Molecule.Section14FixedTopSpineFlatProofLeaf
-import Boltzmann.Molecule.Section14FixedTopSpineFlatProofOSite
-import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFlatProofFold
+public import Boltzmann.Molecule.Section14FixedTopSpineFlatProofLeaf
+public import Boltzmann.Molecule.Section14FixedTopSpineFlatProofOSite
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
 
 /-!
 # The flat per-terminal form of a sided spine: proof of F1 (node B4f)
@@ -31,6 +33,8 @@ Induction on the spine, generalizing the fixed tuple, the test and the inputs:
 Pure unfolding: no step law (`FixedTopBottomPeelStatement`,
 `FixedTopOSitePeelStatement`) and no estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

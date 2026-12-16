@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Statistical.GrandCanonical
-import Mathlib.Analysis.Calculus.Gradient.Basic
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Statistical.GrandCanonical
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Theorem 1 initial spatial regularity
@@ -20,6 +22,8 @@ The actual `DifferentiableAt` field below implements that convention and the
 existing joint density/gradient bound. No additional velocity regularity or
 continuity of the derivative is required.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # A literal spanning forest and exactly circuit-rank many remaining edges
@@ -10,6 +12,8 @@ original integral circuit rank, after its proved nonnegativity. Loops and
 parallel edges are retained in this complement, rather than collapsed.
 This supplies the actual forest/extra-edge split, not its plane encoding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

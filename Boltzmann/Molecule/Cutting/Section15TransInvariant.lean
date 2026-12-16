@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransPrefix
-import Boltzmann.Molecule.Cutting.ToyTwoConnMono
-import Boltzmann.Molecule.Cutting.ToyPlusElementary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransPrefix
+public import Boltzmann.Molecule.Cutting.ToyTwoConnMono
+public import Boltzmann.Molecule.Cutting.ToyPlusElementary
 
 /-!
 # Section 15: the actual fixed-end invariant of TRANSDN
@@ -11,6 +13,8 @@ The phase anchor is retained existentially alongside the existing central
 state. All fixed-end and degree statements use the original surviving
 carrier and existing cut-state port forms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

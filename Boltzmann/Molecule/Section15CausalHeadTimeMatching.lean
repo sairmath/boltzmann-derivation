@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15CausalWordGate
+module
+
+public import Boltzmann.Molecule.Section15CausalWordGate
 
 /-!
 # Matching actual next-event times using only the enabled-pair rule
@@ -15,6 +17,8 @@ simultaneous contacts are silently excluded by finite history or an open
 gap. These are pointwise geometric lemmas for the later physical rigidity
 argument, not that argument's boundary-genericity or flow conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

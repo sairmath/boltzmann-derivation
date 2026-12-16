@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeNumeric
-import Boltzmann.Estimates.Prop1217ActualFreeChoiceThreeContextReflection
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeNumeric
+public import Boltzmann.Estimates.Prop1217ActualFreeChoiceThreeContextReflection
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
 
 /-!
 # Original component Run from the same completed Choice3 tally
@@ -12,6 +14,8 @@ to the same original physical point. The original family is bounded by
 this Run's contextual good count with the unchanged Gamma loss. Both raw
 and component normal classifications are produced for SELECT assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance
 
 /-!
 # Paper-root actual source provenance from class-first integration
@@ -18,6 +20,8 @@ actual ambient bridge.  The supplied assembly, its `FullFlow` data, all
 majorants, chart and post-`L1` integrability, and every support dependency are
 preserved unchanged.  No placement-coverage assertion is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

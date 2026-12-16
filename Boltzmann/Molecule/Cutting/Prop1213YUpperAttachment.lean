@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1213YComponents
-import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213YComponents
+public import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 
 /-!
 # Actual selected Y components are attached to the upper thin layer
@@ -10,6 +12,8 @@ joins the two atoms inside the actual half-open band. Since Y consists of
 whole middle components, leaving its component in that band must cross a
 bond into the upper thin layer. No attachment certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

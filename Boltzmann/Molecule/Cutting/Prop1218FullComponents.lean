@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # Section 13.5: full components of a surviving layer
@@ -19,6 +21,8 @@ component-count inequality or full-component preservation certificate is an
 input. The result covers free cuts represented by shrinking cut states;
 it does not identify fixed-cut outputs with such states.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section6InitialGainSourceSize
-import Boltzmann.Estimates.Section92ErrorProposition98
-import Boltzmann.Estimates.RealTruncationGaussianSource
-import Boltzmann.Molecule.InitialGainTruncationRepresentative
-import Boltzmann.Molecule.Definition320TruncationClusterRecollisionCap
-import Boltzmann.Molecule.Section15ExactTruncationLayerCount
+module
+
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
+public import Boltzmann.Estimates.Section92ErrorProposition98
+public import Boltzmann.Estimates.RealTruncationGaussianSource
+public import Boltzmann.Molecule.InitialGainTruncationRepresentative
+public import Boltzmann.Molecule.Definition320TruncationClusterRecollisionCap
+public import Boltzmann.Molecule.Section15ExactTruncationLayerCount
 
 /-!
 # The source facts of the per-leaf (9.81) engine for `F`, bounded `F^err` and `F^trc.err`
@@ -53,6 +55,8 @@ record used only by the existing prefactor factory.
 
 No integral, rate or Section 9.2 estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateParticleLabels
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
-import Boltzmann.Molecule.AssociatedSupportNaturality
-import Boltzmann.HardSphere.Remark513Equation532PhysicalConfigurationEquiv
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateParticleLabels
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+public import Boltzmann.Molecule.AssociatedSupportNaturality
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalConfigurationEquiv
 
 /-!
 # Actual candidate trajectory on its original line-count carrier
@@ -18,6 +20,8 @@ The certificate interface requires a supplied actual reduction on the
 native appended carrier; this file does not assert its existence or any
 kernel mass or prescribed-dynamics realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

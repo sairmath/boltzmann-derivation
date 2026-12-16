@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation526RegularError
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation526RegularError
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 
 /-!
 # Strict physical regular/error split after equation (5.26)
@@ -17,6 +19,8 @@ the signed summability/`tsum` split on strict physical pair classes.  It does
 not identify these strict branches with the later Definition-3.3 quotient
 classes and performs no non-root-label averaging.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

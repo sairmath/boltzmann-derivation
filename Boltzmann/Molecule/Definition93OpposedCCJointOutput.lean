@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SerialTwoContactOutput
-import Boltzmann.Molecule.Definition93OpposedCCJointSurface
+module
+
+public import Boltzmann.Molecule.Definition73SerialTwoContactOutput
+public import Boltzmann.Molecule.Definition93OpposedCCJointSurface
 
 /-!
 # The original opposed C/C joint source in both output coordinates
@@ -19,6 +21,8 @@ This is the unconditioned whole joint law, not a law at every prescribed
 mixed fixed boundary. Native boundary disintegration, normalization of the
 associated integral and remaining time/profile exchanges are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

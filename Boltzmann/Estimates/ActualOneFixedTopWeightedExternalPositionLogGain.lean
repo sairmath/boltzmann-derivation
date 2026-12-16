@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
-import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopLayerBound
 
 /-!
 # Original fixed-TOP weighted second-top position gain
@@ -32,6 +34,8 @@ source-law, finite-source, input L1 or extra fixed-speed premise is added.
 There is no own-norm, arbitrary ambient-AE trace, unrestricted Delta,
 full Proposition 9.2 or Section 6 closure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

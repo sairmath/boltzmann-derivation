@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.Cutting.Remark105
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.Cutting.Remark105
 
 /-!
 # Actual O-deletion preserves the original NoTwo property
@@ -12,6 +14,8 @@ Thus an original pair of intersecting segments reflects every possible
 target violation. Induct along the same actual prefix, with no assumption
 that the current molecule is all-C or already NoTwo.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

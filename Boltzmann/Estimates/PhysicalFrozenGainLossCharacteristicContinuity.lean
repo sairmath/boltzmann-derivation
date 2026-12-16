@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
 
 /-!
 # Characteristic continuity of the actual frozen step from time L1
@@ -25,6 +27,8 @@ continuity does not assert recovery of an infinite initial ENNReal value.
 Initial finiteness is needed only for the existing exact zero-time ENNReal
 recovery theorem, not for any continuity statement below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

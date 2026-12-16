@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
 
 /-!
 # Actual native A-repair block on a physical profile-cell support
@@ -11,6 +13,8 @@ explicit execution invariants; they are not new external inputs claiming
 the final proposition. Physical parent-time order is needed only on the
 chosen support contained in the combined cell.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

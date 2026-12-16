@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 
 /-!
 # Ordered naturality of the literal rooted Penrose construction
@@ -7,6 +9,8 @@ Source: arXiv:2408.07818v3, printed pages 43 and 46--47. The graph, root
 order, and possible-overlap order are retained. This is not naturality under
 an arbitrary molecule-data isomorphism: order preservation is essential.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

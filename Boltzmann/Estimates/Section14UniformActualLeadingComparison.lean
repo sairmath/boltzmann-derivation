@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14PaperLeadingRegularCutoff
-import Boltzmann.Estimates.Section14UniformLeadingComparison
+module
+
+public import Boltzmann.Estimates.Section14PaperLeadingRegularCutoff
+public import Boltzmann.Estimates.Section14UniformLeadingComparison
 
 /-!
 # Equation (14.27) for the entire original leading regular family
@@ -11,6 +13,8 @@ cutoff. The same solution q and preceding-layer input are retained.
 The identification of this expression with prescribed physical IN remains
 separate; this theorem supplies its complete regular leading estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

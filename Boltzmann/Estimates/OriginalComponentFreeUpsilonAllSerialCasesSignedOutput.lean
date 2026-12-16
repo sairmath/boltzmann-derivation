@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalComponentSerialCaseExhaustion
-import Boltzmann.Estimates.OriginalComponentCrossTopSignedOutput
-import Boltzmann.Estimates.OriginalComponentFreeUpsilonNonserialSignedOutput
-import Boltzmann.Estimates.OriginalComponentSerialSignedOutput
-import Boltzmann.Estimates.OriginalComponentCrossBottomSignedOutput
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentSerialCaseExhaustion
+public import Boltzmann.Estimates.OriginalComponentCrossTopSignedOutput
+public import Boltzmann.Estimates.OriginalComponentFreeUpsilonNonserialSignedOutput
+public import Boltzmann.Estimates.OriginalComponentSerialSignedOutput
+public import Boltzmann.Estimates.OriginalComponentCrossBottomSignedOutput
 
 /-!
 # Every original component case at every printed separation exponent
@@ -25,6 +27,8 @@ boundary L1 and source-product L1 facts and exact weak pairings remain.
 No common-profile, prescribed every-fixed fiber, unrestricted Delta or
 full Proposition9.3/Section6 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

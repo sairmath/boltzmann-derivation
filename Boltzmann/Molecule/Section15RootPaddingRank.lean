@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15RootPadding
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Section15RootPadding
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Exact bond rank of the genuinely root-padded component
@@ -17,6 +19,8 @@ equals the original component rank; this is not a connectedness claim
 about the padded molecule, nor an inference from particle counts alone.
 No padded physical E certificate or reduction indicator is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

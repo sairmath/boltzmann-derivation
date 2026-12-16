@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualBottomTerminalAngularConsumer
-import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
-import Boltzmann.Molecule.FiniteDependentAngularExtraction
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
+module
+
+public import Boltzmann.Molecule.ActualBottomTerminalAngularConsumer
+public import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
+public import Boltzmann.Molecule.FiniteDependentAngularExtraction
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
 
 /-!
 # One actual normalized angular step through the retained prefix
@@ -17,6 +19,8 @@ kernel is permuted and no flux is evaluated prematurely at the initial
 state. This is a single selected substitution, not multiple extraction,
 arbitrary mixed source coverage, (9.66), Proposition 8.18 or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -118,7 +122,7 @@ private theorem measurable_terminalAngularFlux_update
         (boundary point, fun _ : ComplementBottomEdge M => second point))) :=
     measurable_definition73BottomSeed.comp
       ((bottomSplit d M).symm.measurable.comp
-        (hBoundary.prodMk (measurable_pi_lambda _ fun _ => hSecond)))
+        (hBoundary.prodMk (Measurable.of_eval fun _ => hSecond)))
   have hSerial : Measurable (fun point : Input =>
       definition73SerialOutput (M.atomKind atom) epsilon
         (point.1.1, (anchor point, second point))) :=

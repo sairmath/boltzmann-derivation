@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectionComplete
-import Boltzmann.Molecule.Cutting.ToyLayerBottomIdentity
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectionComplete
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomIdentity
 
 /-!
 # The second actual maximum and the ordered constants in Section 11.6
@@ -7,6 +9,8 @@ import Boltzmann.Molecule.Cutting.ToyLayerBottomIdentity
 The finite arithmetic assembly retains the dependence of the connection
 carrier on the already selected upper predecessor and upper layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

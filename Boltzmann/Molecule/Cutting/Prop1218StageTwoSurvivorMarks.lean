@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCarrier
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedCarrier
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # Current marks in the surviving original large carrier
@@ -19,6 +21,8 @@ ordinary component. The proof does not assume that an original marked atom
 itself survives, and requires neither a cutting history nor a current tree.
 No boundary-component bijection or quantitative gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

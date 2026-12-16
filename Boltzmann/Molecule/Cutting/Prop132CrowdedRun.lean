@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
 
 /-!
 # Definition 13.1(1): elementary original run for the actual crowded trace
@@ -9,6 +11,8 @@ The original lower two-connection geometry proves the elementary shape of
 every singleton, including choices after earlier segments have been broken.
 The generated terminal trace and this run use the same list of choices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

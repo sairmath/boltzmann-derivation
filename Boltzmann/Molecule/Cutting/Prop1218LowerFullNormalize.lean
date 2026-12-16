@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
-import Boltzmann.Molecule.Cutting.Prop1218LowerFullSingle
-import Boltzmann.Molecule.Cutting.Prop1218LowerFullBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFullSingle
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFullBudget
 
 /-!
 # The full-component Four cut followed by the actual finite repair
@@ -10,6 +12,8 @@ geometry. Its actual normalization is invoked once, costs zero Four,
 and ends proper. The literal complete cycle costs exactly one Four;
 the selected atom's removed full component pays that cost.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem p1218_lower_full_normalize_exists
       · exact Or.inr (Or.inr pair)
   · change ((S, {n}) :: N.steps).countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 1
     change N.steps.countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0 at nFour
-    simp only [List.countP_cons, shape, decide_true, if_true, nFour]
+    simp only [List.countP_cons, shape, decide_true, ite_true, nFour]
   · intro sa entry
     change sa ∈ (S, {n}) :: N.steps at entry
     rcases List.mem_cons.mp entry with rfl | entry

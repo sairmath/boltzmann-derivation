@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness
-import Boltzmann.HardSphere.Section5Equation588LiteralInitialForestIndex
-import Boltzmann.HardSphere.Equation588FullPiecesLayerCutRecovery
-import Boltzmann.HardSphere.Section5TerminalAnchoredCoherentIso
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness
+public import Boltzmann.HardSphere.Section5Equation588LiteralInitialForestIndex
+public import Boltzmann.HardSphere.Equation588FullPiecesLayerCutRecovery
+public import Boltzmann.HardSphere.Section5TerminalAnchoredCoherentIso
 
 /-!
 # Original (5.87) gluing is injective on the actual full-piece source domain
@@ -13,6 +15,8 @@ asserted for the broader legacy SourceChoice carrier, where consumed fixed
 ends can destroy information. No source quotient or multiplicity premise
 is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

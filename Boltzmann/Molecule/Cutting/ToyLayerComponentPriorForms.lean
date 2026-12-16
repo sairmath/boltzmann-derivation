@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyRemotePieceForms
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRemotePieceForms
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceForms
 
 /-!
 # Earlier deletions in other original components preserve current port forms
@@ -15,6 +17,8 @@ and port equivalences give its form in `univ \ (E ∪ B)`: E records earlier
 other-component deletions and B records the entry's own removed atoms.
 This is an entrywise identity, not an assembled global chronological run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

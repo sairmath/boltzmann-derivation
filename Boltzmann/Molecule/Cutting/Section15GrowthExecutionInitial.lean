@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCounts
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsInitial
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCounts
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionCountsInitial
 
 /-!
 # Complete actual cutting sequence including the initial tree
@@ -11,6 +13,8 @@ restarts from an unrelated molecule or assumes output counts. This is an
 order-qualified existential cutting construction, not physical goodness
 and not identity with the printed global-lowest cleanup instruction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,13 +63,10 @@ def Section15GrowthExecutionPlan.complete_actual
     cleanup.remainder cleanup.remainderWellFormed cleanup.stateMap
   { outputs := first.outputs ++ (cleanup.outputs ++ later.outputs)
     remainder := later.remainder
-    outputsWellFormed := by
-      intro output member
-      rcases List.mem_append.mp member with initial | rest
-      · exact first.outputsWellFormed output initial
-      rcases List.mem_append.mp rest with middle | last
-      · exact cleanup.outputsWellFormed output middle
-      · exact later.outputsWellFormed output last
+    outputsWellFormed := fun output member =>
+      (List.mem_append.mp member).elim (first.outputsWellFormed output)
+        (fun rest => (List.mem_append.mp rest).elim
+          (cleanup.outputsWellFormed output) (later.outputsWellFormed output))
     remainderWellFormed := later.remainderWellFormed
     stateMap := later.stateMap }
 

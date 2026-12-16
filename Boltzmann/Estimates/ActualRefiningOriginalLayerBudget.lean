@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOffLayerRecollision
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
+module
+
+public import Boltzmann.Molecule.ActualOffLayerRecollision
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
 
 /-!
 # Actual refining blocks keep the next ORIGINAL layer's budget
@@ -14,6 +16,8 @@ block's current-source budget to the ORIGINAL molecule's budget.
 No target-rank, count, forest, fullness or source-family premise is added.
 This is not the finite all-layer construction or the final sum-R endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

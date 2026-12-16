@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualSubsetCollision
-import Boltzmann.HardSphere.Section5TopologicalComponentEvent
-import Boltzmann.HardSphere.Section5ActualComponentFlow
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetCollision
+public import Boltzmann.HardSphere.Section5TopologicalComponentEvent
+public import Boltzmann.HardSphere.Section5ActualComponentFlow
 
 /-!
 # An actual ambient body event gives the original pair-union no-cross event
@@ -13,6 +15,8 @@ physical collision back in the ambient trajectory, where distinct original
 components cannot collide. The closed endpoint is included by the existing
 fixed-time nullity result. No no-cross or component-event premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

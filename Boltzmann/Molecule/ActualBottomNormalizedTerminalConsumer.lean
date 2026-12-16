@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
-import Boltzmann.Molecule.ActualBottomCFlatTerminalConsumer
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
+public import Boltzmann.Molecule.ActualBottomCFlatTerminalConsumer
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # The literal bottom-C input consumes its own normalized terminal operators
@@ -13,6 +15,8 @@ No factor is canceled or normalized to mass one. This is the actual literal
 consumer for the selected angular substitution in (9.65)--(9.66), not the
 general mixed operation sequence or the later weight/volume estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

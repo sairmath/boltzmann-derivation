@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainRootWitness
-import Boltzmann.Molecule.Cutting.ToyLayerEntryPaths
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRootWitness
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryPaths
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
 
 /-!
 # Actual top-prefix cycle and root alternatives in the finite chain fixture
@@ -14,6 +16,8 @@ These are pointwise statements for the existing finite diagnostic family.
 They do not prove Proposition 10.4 for general molecules or assert a physical
 trajectory or good-support realization of this family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

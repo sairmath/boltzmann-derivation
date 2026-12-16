@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop133DetachedUpperPreprocessing
-import Boltzmann.Molecule.Cutting.Prop132OriginalPairGain
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DetachedUpperPreprocessing
+public import Boltzmann.Molecule.Cutting.Prop132OriginalPairGain
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Raw pair gain after actual original detached-upper preprocessing
@@ -10,6 +12,8 @@ Append the same actual detached-UP prefix to the constructed original
 geometry and dimension only. Physical splitting data can be evaluated
 later, after this exact list has been decoded to the original incidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualComponentVisibility
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentVisibility
 
 /-!
 # Construct component Two tests and bonds from the original witnesses
@@ -7,6 +9,8 @@ The actual complete-component port, degree and visibility readers lift
 both the later-state Two condition and the literal two-port bond. These
 are the two structural ingredients of a component ThirtyThreeA shape.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

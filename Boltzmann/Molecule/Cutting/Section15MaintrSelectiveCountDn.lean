@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountActual
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreNoFortyFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreNoFortyFour
 
 /-!
 # Literal original MAINTRDN macro outputs for selective repair
@@ -10,6 +12,8 @@ readers, internal cuts and counted positions below are those of the
 original actual macro. No physical trajectory is reversed, and no
 native connectedness or final goodness premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,7 +62,7 @@ theorem section15MaintrDnCoreStep_selective_actual_elementary_noFour_noFortyFour
     exact step.atoms_nonempty.ne_empty
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅
     (M.section15UnreverseAction op) inside disjoint
-  rw [if_neg nonempty] at shapes
+  rw [ite_eq_right nonempty] at shapes
   have original := section15MaintrDnCoreStep_original_refinement_shapes path acyclic allC noTwo
     top bottom orientation w step seedGone noTop
   have forgotten := congrArg Prod.fst (data.toyCutMacroExecutionReaders_forget wf
@@ -116,7 +120,7 @@ theorem section15MaintrDnCoreStep_selective_actual_thirtyThree_count :
     exact step.atoms_nonempty.ne_empty
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅
     (M.section15UnreverseAction op) inside disjoint
-  rw [if_neg nonempty] at shapes
+  rw [ite_eq_right nonempty] at shapes
   have count := section15ActualOutputCount_eq_of_forall₂
     (fun R => R.PieceIsThirtyThree Finset.univ Finset.univ)
     (fun entry : UpState M × Finset M.Atom => M.PieceIsThirtyThree entry.1.remaining entry.2)
@@ -139,7 +143,6 @@ theorem section15MaintrDnCoreStep_selective_actual_thirtyThree_count :
   simp only [toyUpCount, List.filter_map, List.length_map, Function.comp_def, section15MaintrDnOriginalEntry,
     section15MaintrDnOriginalState, M.toyReverse_pieceIsThirtyThree allC] at source ⊢
   convert source using 1
-  congr 1
 
 /-- A paired DN control event yields an actual original emitted
 thirty-three output to which original-reader goodness can be applied. -/

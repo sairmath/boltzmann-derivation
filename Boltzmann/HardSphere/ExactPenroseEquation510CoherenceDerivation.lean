@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
 
 /-!
 # Ambient coherence and the derived equation-(5.10) covariance laws
@@ -19,6 +21,8 @@ reduces to an ambient value at one common configuration, where the ambient
 clauses apply.  The ambient clauses themselves remain the named open
 boundary; nothing here asserts an inhabitant.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

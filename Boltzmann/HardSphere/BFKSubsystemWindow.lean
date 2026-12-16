@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKSubsystemWindowExtraction
-import Boltzmann.HardSphere.BFKCollisionBound
+module
+
+public import Boltzmann.HardSphere.BFKSubsystemWindowExtraction
+public import Boltzmann.HardSphere.BFKCollisionBound
 
 /-!
 # The genuine BFK bound for an isolated particle subset in a time window
@@ -17,6 +19,8 @@ are not ported, because the only consumer on the Theorem 1 path is the
 E-dynamics certificate specialization in
 `Boltzmann.HardSphere.Section15QuantitativeBFKWindow`, which uses this kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

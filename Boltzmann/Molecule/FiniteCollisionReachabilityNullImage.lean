@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
-import Mathlib.Logic.Relation
-import Mathlib.Logic.Function.Iterate
+module
+
+public import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
+public import Mathlib.Logic.Relation
+public import Mathlib.Logic.Function.Iterate
 
 /-!
 # Finite genuine C-collision reachability preserves outer-null sets
@@ -23,6 +25,8 @@ The conclusion covers arbitrary FINITE sequences, not infinite collision
 accumulation. No selected prescribed flow is assumed or proved to have such
 a collision-word representation; that is a separate dynamical obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

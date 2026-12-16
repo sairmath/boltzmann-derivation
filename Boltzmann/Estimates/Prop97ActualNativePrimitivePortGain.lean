@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97ActualNativePrimitivePortWord
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualNativePrimitivePortWord
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 
 /-!
 # Select the actual densest native E layer on the same completed prefix
@@ -17,6 +19,8 @@ The existing completed Choice13 executor supplies both real partial Runs on
 that fiber, with their identical final remainder. The numerical comparison
 keeps the full Gamma, dimension and physical-layer loss.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,13 +79,13 @@ theorem actual_native_primitive_port_choice13_run_program
   intro ctx gain chosen
   by_cases preferOne : gain result.three ≤ gain result.one
   · have same : chosen = result.one := by
-      exact if_pos preferOne
+      exact ite_eq_left preferOne
     rw [same]
     exact ⟨Or.inl rfl, result.oneStart, rfl,
       q97_actual_primitive_port_run_program data d result.one result.oneStart,
       result.oneNormal, (max_eq_left preferOne).symm⟩
   · have same : chosen = result.three := by
-      exact if_neg preferOne
+      exact ite_eq_right preferOne
     rw [same]
     exact ⟨Or.inr rfl, result.threeStart, result.threeEnd.trans result.oneEnd.symm,
       q97_actual_primitive_port_run_program data d result.three result.threeStart,

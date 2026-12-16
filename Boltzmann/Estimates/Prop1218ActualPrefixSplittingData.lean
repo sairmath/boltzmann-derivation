@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1218ActualPrefixPortReader
-import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Estimates.Prop1218ActualPrefixPortReader
+public import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # Read original splitting data along the actual deletion prefix
@@ -12,6 +14,8 @@ readback; actual original link membership proves exact target membership.
 No free target phase assignment, new history, or replacement link relation
 is supplied. This does not yet realize a complete original operation tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
-import Boltzmann.Molecule.Definition75SmallestOAtomStateUpdateTransport
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
+public import Boltzmann.Molecule.Definition75SmallestOAtomStateUpdateTransport
 
 /-!
 # Proposition 7.5: original-source retained state updates
@@ -21,6 +23,8 @@ No statement concerns the removed atom's kernel or identifies a removed
 C-kernel with an O-kernel. No fixed-state kernel, global scheduled product,
 physical indicator recursion or complete identity (7.13)--(7.16) is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

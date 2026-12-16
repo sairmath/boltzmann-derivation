@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Remark513OrbitAverage
+module
+
+public import Boltzmann.Molecule.Remark513OrbitAverage
 
 /-!
 # The complete fixed-carrier labeling orbit in Remark 5.13
@@ -15,6 +17,8 @@ This is deliberately a fixed-carrier theorem.  It does not identify the
 permutation type with a fiber of the global Definition-3.3 quotient, whose
 relation also permits renaming the finite molecule-data carriers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

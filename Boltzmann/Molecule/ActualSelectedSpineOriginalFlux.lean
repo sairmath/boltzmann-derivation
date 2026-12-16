@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSelectedSpineFluxWeight
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineFluxWeight
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # The selected spine product is a product at the actual original atoms
@@ -18,6 +20,8 @@ source-equality or matching assumption. The source corollary uses the OWN
 scheduled regular contact measure. No bond bijection, terminal redesign,
 Gaussian reproof, density deweighting or full mixed-tree claim occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

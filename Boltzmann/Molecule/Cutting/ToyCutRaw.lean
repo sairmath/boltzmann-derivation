@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
 
 /-!
 # The complete incidence carrier of a C-atom cut
@@ -14,6 +16,8 @@ line. Those labels need not have connected fibers after a cut. No path
 well-formedness is asserted for this intermediate representation: the
 actual output line carrier is constructed separately from serial components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.RetainedBottomFlatSourceConsumer
-import Boltzmann.Molecule.ActualBottomCJointNativeSource
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
+module
+
+public import Boltzmann.Molecule.RetainedBottomFlatSourceConsumer
+public import Boltzmann.Molecule.ActualBottomCJointNativeSource
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
 
 /-!
 # Actual bottom-C input through the complete terminal execution
@@ -15,6 +17,8 @@ the complete dependent execution. Original epsilon, event and clocks stay.
 This is the local full-parent normal-C/last/co-singleton scope, not an
 arbitrary mixed operation sequence or full Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83AffectedSegmentPorts
-import Boltzmann.Molecule.Definition812OriginalCutArity
+module
+
+public import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+public import Boltzmann.Molecule.Definition812OriginalCutArity
 
 /-!
 # Raw general-cut incidence on the exact original source ports
@@ -22,6 +24,8 @@ commuting square between these different maps, singular-operator identity,
 or pointwise inherited-O-end agreement with a different canonical simple
 pair convention is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -173,7 +177,7 @@ theorem generalCutRaw_portEdge_untouched (port : M.Port)
   classical
   change generalCutEdgeNaming hpath hacyclic selection
     (generalCutPortTarget hpath hacyclic selection port) = _
-  simp only [generalCutPortTarget, originalPortEncode, dif_neg untouched, generalCutPortBlockTarget]
+  simp only [generalCutPortTarget, originalPortEncode, dite_eq_right untouched, generalCutPortBlockTarget]
 
 /-- Each affected source block is routed to exactly its derived local incidence. -/
 theorem generalCutRaw_portEdge_affected (block : AffectedOriginalPortBlocks hpath selection) :

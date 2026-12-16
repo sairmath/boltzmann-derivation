@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNormalOUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Molecule.ActualNormalOUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # One actual kept O block retains the remaining free clock/cap trace
@@ -19,6 +21,8 @@ can still be infinite through spatial translation. No C855 spatial/event
 or readbackGraph preservation, arbitrary continuation interface, complete
 word estimate, or full (9.77)/P8.18/P6.2 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

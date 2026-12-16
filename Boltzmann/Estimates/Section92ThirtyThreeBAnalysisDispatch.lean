@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # Actual MAINUD lower-carrier provenance for the (9.78) 33B analysis
@@ -13,6 +15,8 @@ This theorem consumes the combinatorial zero-count output; it does not
 produce the count, alter goodness, assert a native source identity, or claim
 the full (9.78) bound. Terminal restriction/readback remains necessary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

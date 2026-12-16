@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1226
-import Boltzmann.Estimates.Prop1213ActualOriginalDensity
+module
+
+public import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1226
+public import Boltzmann.Estimates.Prop1213ActualOriginalDensity
 
 /-!
 # Actual Option 2 weak branch: (12.11) at the original density
@@ -12,6 +14,8 @@ those supplied, with actual history generated from this same tally.
 This is a complete N tally after the actual deletion prefix, not yet a
 combined pre-deletion M operation witness or closure of other branches.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

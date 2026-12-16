@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalRegularError
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalRegularError
 
 /-!
 # Strict physical retained fibers toward equation (5.17)
@@ -24,6 +26,8 @@ assumption.  No independent quotient of discarded representatives, no fiber
 collapse identity, and no replacement of the exact error branch by a signed
 Penrose error class is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

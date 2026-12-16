@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
+module
+
+public import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 
 /-!
 # Combining genuine collision paths on an actual finite line partition
@@ -9,6 +11,8 @@ genuine global finite collision path, even when different components have
 equal collision clocks. No global admissible trajectory or time ordering
 is required by this reachability relation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

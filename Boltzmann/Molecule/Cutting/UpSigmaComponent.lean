@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop123Components
-import Boltzmann.Molecule.Cutting.Prop122Four
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Components
+public import Boltzmann.Molecule.Cutting.Prop122Four
 
 /-!
 # Equation (12.1) and Proposition 12.2(2)–(3) on one component of a
@@ -22,6 +24,8 @@ Combined with the degree-2 exclusion argument of Proposition 12.2(3) and the
 `{4}` count of Proposition 12.2(2), both run inside the component, a cyclic
 component yields a `{33A}` piece cut inside it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,8 +98,8 @@ theorem portForm_inter (M : RawIncidence) {W : Finset M.Atom} (hW : M.SegmentClo
   have hiff := M.segmentIntact_inter_iff hW S (M.portAtom_mem_segmentAtoms p) hp
   unfold portForm
   by_cases h : M.SegmentIntact S (M.portEdge p)
-  · rw [if_pos (hiff.mpr h), if_pos h]
-  · rw [if_neg (fun h' => h (hiff.mp h')), if_neg h]
+  · rw [ite_eq_left (hiff.mpr h), ite_eq_left h]
+  · rw [ite_eq_right (fun h' => h (hiff.mp h')), ite_eq_right h]
 
 theorem degreeIn_inter (M : RawIncidence) {W : Finset M.Atom} (hW : M.SegmentClosed W)
     (S : Finset M.Atom) {a : M.Atom} (ha : a ∈ W) :
@@ -240,7 +244,7 @@ theorem upStep_sigmaTwo_inter (M : RawIncidence) (hpath : M.LinePathWellFormed)
         intro h
         obtain ⟨a, ha⟩ := hA
         exact Finset.disjoint_left.mp hout ha (h ha)
-      simp only [hnotin, false_and, if_false]
+      simp only [hnotin, false_and, ite_false]
       omega
   · have hAeq : A = ∅ := Finset.not_nonempty_iff_eq_empty.mp hA
     subst hAeq
@@ -516,10 +520,10 @@ theorem ToyUpRun.noDegreeTwoIn_of_no33 (M : RawIncidence) (hpath : M.LinePathWel
       rw [toyUpCount_cons] at hno33
       have hhead : ¬ (A ⊆ W ∧ M.PieceIsThirtyThree st.remaining A) := by
         intro h
-        rw [if_pos h] at hno33
+        rw [ite_eq_left h] at hno33
         omega
       have htail : M.toyUpCount (fun S A => A ⊆ W ∧ M.PieceIsThirtyThree S A) steps = 0 := by
-        rw [if_neg hhead] at hno33
+        rw [ite_eq_right hhead] at hno33
         omega
       have hno2' := M.noDegreeTwoIn_step hpath hacyclic hreg htop hbottom h104 hW hstep hinv
         hmono hhead hno2
@@ -548,10 +552,10 @@ theorem ToyUpRun.noDegreeTwoIn_final (M : RawIncidence) (hpath : M.LinePathWellF
       rw [toyUpCount_cons] at hno33
       have hhead : ¬ (A ⊆ W ∧ M.PieceIsThirtyThree st.remaining A) := by
         intro h
-        rw [if_pos h] at hno33
+        rw [ite_eq_left h] at hno33
         omega
       have htail : M.toyUpCount (fun S A => A ⊆ W ∧ M.PieceIsThirtyThree S A) steps = 0 := by
-        rw [if_neg hhead] at hno33
+        rw [ite_eq_right hhead] at hno33
         omega
       exact ih (hstep.upInvariant hinv)
         (M.monoProperty_step hpath hacyclic hreg htop hbottom hstep hinv hmono)
@@ -577,10 +581,10 @@ theorem ToyUpRun.countTwoIn_eq_zero_of_countThirtyThreeIn_eq_zero (M : RawIncide
       rw [toyUpCount_cons] at hno33 ⊢
       have hhead : ¬ (A ⊆ W ∧ M.PieceIsThirtyThree st.remaining A) := by
         intro h
-        rw [if_pos h] at hno33
+        rw [ite_eq_left h] at hno33
         omega
       have htail : M.toyUpCount (fun S A => A ⊆ W ∧ M.PieceIsThirtyThree S A) steps = 0 := by
-        rw [if_neg hhead] at hno33
+        rw [ite_eq_right hhead] at hno33
         omega
       have hnot2 : ¬ (A ⊆ W ∧ M.PieceIsTwo st.remaining A) := by
         rintro ⟨hAW, n, hAeq, hnTwo⟩
@@ -590,7 +594,7 @@ theorem ToyUpRun.countTwoIn_eq_zero_of_countThirtyThreeIn_eq_zero (M : RawIncide
           rw [← M.pieceDegree_singleton hpath hreg, ← hAeq]
           exact hnTwo.1
         exact hno2 n hn hnW hdeg
-      rw [if_neg hnot2, Nat.add_zero]
+      rw [ite_eq_right hnot2, Nat.add_zero]
       exact ih (hstep.upInvariant hinv)
         (M.monoProperty_step hpath hacyclic hreg htop hbottom hstep hinv hmono)
         (M.noDegreeTwoIn_step hpath hacyclic hreg htop hbottom h104 hW hstep hinv hmono hhead
@@ -637,7 +641,7 @@ theorem ToyUpRun.countFourIn_le_one (M : RawIncidence) (hpath : M.LinePathWellFo
             (fun hint => hz (hint hzmem))
           have := hall y hy
           omega
-        rw [if_neg hnot, Nat.add_zero]
+        rw [ite_eq_right hnot, Nat.add_zero]
         refine ih (hstep.upInvariant hinv)
           (M.monoProperty_step hpath hacyclic hreg htop hbottom hstep hinv hmono) ?_
         obtain ⟨w, hwW, hwS⟩ := hmiss
@@ -647,14 +651,14 @@ theorem ToyUpRun.countFourIn_le_one (M : RawIncidence) (hpath : M.LinePathWellFo
   | @cons st st' fin A steps hstep _ ih =>
       rw [toyUpCount_cons]
       by_cases hfour : A ⊆ W ∧ M.PieceIsFour st.remaining A
-      · rw [if_pos hfour]
+      · rw [ite_eq_left hfour]
         obtain ⟨x, hAx, _⟩ := hfour.2
         have hzero := key ‹M.ToyUpRun st' steps fin› (hstep.upInvariant hinv)
           (M.monoProperty_step hpath hacyclic hreg htop hbottom hstep hinv hmono)
           ⟨x, hfour.1 (by rw [hAx]; simp),
             hstep.notMem_remaining_of_mem_cut (by rw [hAx]; simp)⟩
         omega
-      · rw [if_neg hfour, Nat.add_zero]
+      · rw [ite_eq_right hfour, Nat.add_zero]
         exact ih (hstep.upInvariant hinv)
           (M.monoProperty_step hpath hacyclic hreg htop hbottom hstep hinv hmono)
 
@@ -678,8 +682,8 @@ theorem ToyUpRun.one_le_countFourIn (M : RawIncidence) (hpath : M.LinePathWellFo
   | @cons st st' fin A steps hstep _ ih =>
       rw [toyUpCount_cons]
       by_cases hfour : A ⊆ W ∧ M.PieceIsFour st.remaining A
-      · rw [if_pos hfour]; omega
-      · rw [if_neg hfour, Nat.add_zero]
+      · rw [ite_eq_left hfour]; omega
+      · rw [ite_eq_right hfour, Nat.add_zero]
         refine ih (hstep.upInvariant hinv) ?_ hfin
         -- the step does not touch `W`
         intro a ha

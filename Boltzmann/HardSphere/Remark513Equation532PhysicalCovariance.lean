@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Definition33Bridge
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Definition33Bridge
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # Physical-isomorphism covariance of equation (5.32)
@@ -24,6 +26,8 @@ internal line chart with the chart `j |-> j - 1` supplied by normalized
 physical labels.  That separate chart-change statement requires additional
 coordinate symmetry and is not asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

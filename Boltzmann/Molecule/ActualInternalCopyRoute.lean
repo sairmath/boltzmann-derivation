@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualExplorationFrontier
+module
+
+public import Boltzmann.Molecule.ActualExplorationFrontier
 
 /-!
 # An internal omitted simple pair routes to its own fixed copy
@@ -24,6 +26,8 @@ All edge carriers remain the actual complete general-cut carriers. This
 one-cut result does not remove empty components, assume anchor injectivity,
 or claim the tree-wide consume-once C-pair contraction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

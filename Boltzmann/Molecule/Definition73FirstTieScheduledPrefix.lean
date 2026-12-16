@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FirstTieStrictPast
-import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
+module
+
+public import Boltzmann.Molecule.Definition73FirstTieStrictPast
+public import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
 
 /-!
 # The actual first repeated time follows its exact scheduled strict past
@@ -23,6 +25,8 @@ These are finite structural witnesses. No actual measure factorization,
 prefix-kernel transport, strict sector, physical flow, finite-cover formula
 or first-tie nullity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFirstTouch
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFirstTouch
 
 /-!
 # Restoring atoms outside the original region
@@ -14,6 +16,8 @@ The resulting port and degree identities also hold after deleting the same
 additional set from both states. This permits reading an actual pair's
 single-atom refinement without constructing a replacement piece or Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

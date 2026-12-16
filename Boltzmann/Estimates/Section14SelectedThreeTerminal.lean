@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
-import Boltzmann.Estimates.Prop1217ActualTerminalComponentShapes
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
+public import Boltzmann.Estimates.Prop1217ActualTerminalComponentShapes
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # The actual selected Three terminal is produced by its original piece
@@ -11,6 +13,8 @@ which retains that Three shape. This is the head case required to apply
 the Section 14 Three gains to the same recorded tally; no native target
 shape or nonempty-component premise is supplied by the caller.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

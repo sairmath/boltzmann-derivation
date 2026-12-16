@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderActualScatteringTails
-import Boltzmann.HardSphere.AlexanderIntegerVelocitySeparation
-import Boltzmann.HardSphere.AlexanderRealTimeBFK
+module
+
+public import Boltzmann.HardSphere.AlexanderActualScatteringTails
+public import Boltzmann.HardSphere.AlexanderIntegerVelocitySeparation
+public import Boltzmann.HardSphere.AlexanderRealTimeBFK
 
 /-!
 # Almost-everywhere genuine nondegenerate past and future tails
@@ -16,6 +18,8 @@ The actual constructed representative also has these tails. This is a
 conull scattering coverage theorem, NOT the local gluing, openness of an
 invariant full-flow carrier or a closed-null exceptional-set constructor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14TerminalGaussianAllocation
+module
+
+public import Boltzmann.Estimates.Section14TerminalGaussianAllocation
 
 /-!
 # The literal single-root physical input pays the actual terminal Gaussians
@@ -10,6 +12,8 @@ only this gamma is deducted from the other-original-top weight.
 No factor domination or Gaussian allocation premise is supplied.
 Native source composition and native weighted kernel bounds remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1215OptionTwoDecisionCount
-import Boltzmann.Estimates.Prop1215ComponentDeletionCorrespondence
-import Boltzmann.Estimates.Prop1215OptionTwoCurrentComponentGeometry
-import Boltzmann.Estimates.Prop1215OptionTwoFreeRemainder
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoDecisionCount
+public import Boltzmann.Estimates.Prop1215ComponentDeletionCorrespondence
+public import Boltzmann.Estimates.Prop1215OptionTwoCurrentComponentGeometry
+public import Boltzmann.Estimates.Prop1215OptionTwoFreeRemainder
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 
 /-!
 # The exact decrement under each actual component cut
@@ -11,6 +13,8 @@ Both actual remainders have the original surviving component count.
 Removing the selected component therefore subtracts precisely its printed
 free-decision indicator, on the actual partition used by the trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

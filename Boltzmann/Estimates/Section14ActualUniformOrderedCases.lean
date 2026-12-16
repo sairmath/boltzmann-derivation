@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualSelectedOrderedCases
-import Boltzmann.Estimates.Section14SelectedUniformThreshold
+module
+
+public import Boltzmann.Estimates.Section14ActualSelectedOrderedCases
+public import Boltzmann.Estimates.Section14SelectedUniformThreshold
 
 /-!
 # Fixed-L/width threshold for the actual localized physical ordered cases
@@ -11,6 +13,8 @@ that same original ell, and the propagated radius is bounded internally
 using the printed atom/velocity/spatial logarithmic cutoffs. Consumer:
 (14.28)/P6.1. The operator still integrates only the selected native factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

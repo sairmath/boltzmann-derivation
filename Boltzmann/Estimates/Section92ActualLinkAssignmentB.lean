@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
-import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
-import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
+public import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
+public import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
 
 /-!
 # The initial links of a word leaf: goodness links, source links and their weights
@@ -48,6 +50,8 @@ of source links to the nodes of the actual extended prefix.
 No node transfer, no event mass and no choice of links from the
 classification is made here (`Section92ActualLinkDispatchB`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -407,7 +411,7 @@ theorem terminalFactor_le_one (a : LinkAssignmentB output leaf select) (positive
     (small : epsilon ≤ 1)
     (state : Definition73AllEdgeRealAssociatedVariables d (output.word.target leaf.1).incidence) :
     a.terminalFactor state ≤ 1 :=
-  Finset.prod_le_one' fun l _ => linkFactorB_le_one output leaf positive small l state
+  Finset.prod_le_one fun l _ => linkFactorB_le_one output leaf positive small l state
 
 /-- **At the terminal index the weight times the terminal factor is the
 product of the factors of all links.** -/

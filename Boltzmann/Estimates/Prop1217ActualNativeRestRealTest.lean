@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualThreeJointNativeBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThreeJointNativeBound
 
 /-!
 # Measurable real joint tests after the actual native rest
@@ -10,6 +12,8 @@ on every rest fiber, and its absolute value equals the rest integral of
 the absolute value, without a cancellation loss or probability assumption.
 Native support implications remain pointwise at every input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

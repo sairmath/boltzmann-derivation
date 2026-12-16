@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.LocalizedSpatialIncrementDuhamel
-import Boltzmann.Estimates.SpatialIncrementNormTimeMeasurable
-import Boltzmann.Estimates.CollisionLocalizationCoefficient
+module
+
+public import Boltzmann.Estimates.LocalizedSpatialIncrementDuhamel
+public import Boltzmann.Estimates.SpatialIncrementNormTimeMeasurable
+public import Boltzmann.Estimates.CollisionLocalizationCoefficient
 
 /-!
 # Genuine unweighted Bol-norm spatial-increment Volterra comparison
@@ -29,6 +31,8 @@ and all norms may be infinite. No finite evolving norm, desired evolution
 inequality, Gronwall estimate, gradient Bol bound or complete (A.5) is
 assumed or concluded. The zero-target and singleton cases are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

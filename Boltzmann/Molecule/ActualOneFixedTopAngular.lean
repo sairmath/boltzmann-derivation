@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopSource
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSource
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # The normalized angular formula at an original fixed top edge
@@ -24,6 +26,8 @@ Every supplied fixed tuple and possibly infinite measurable ENNReal test
 is retained. There is no source-law premise, ambient-AE restriction,
 integrability hypothesis, estimate, physical-fiber or full P9.2 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -259,7 +263,7 @@ theorem lintegral_retainedFixedTopKernel_normalized_angular
             owners.1 output.2.1) owners.2 output.2.2),
           ((fixed first, second), output.1)))
   have htop : Measurable top := (topSplit hpath).symm.measurable.comp
-    (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id))
+    (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id))
   have hlines : Measurable (fun pair : PhasePoint d × (ℝ × (PhasePoint d × PhasePoint d)) =>
       Function.update (Function.update (top pair.1)
         owners.1 pair.2.2.1) owners.2 pair.2.2.2) := by fun_prop

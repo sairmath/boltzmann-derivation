@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardPrefixFixedPoint
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Molecule.Section14BackwardPrefixFixedPoint
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # The native backward state measure at an actual full contact state
@@ -10,6 +12,8 @@ its Dirac measure, while no extension gives the zero measure. All original
 edge phases and real times are retained, and the mass is proved by actual
 backward recursion before using the existing support theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

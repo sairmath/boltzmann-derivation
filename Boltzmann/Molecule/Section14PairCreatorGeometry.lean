@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DownFixedCreator
-import Boltzmann.Molecule.Cutting.Prop122FourTree
+module
+
+public import Boltzmann.Molecule.Section14DownFixedCreator
+public import Boltzmann.Molecule.Cutting.Prop122FourTree
 
 /-!
 # Geometry at the actual first-pair creators
@@ -9,6 +11,8 @@ The free reference created by a previous cut sees a different surviving
 atom. Regularity alone then excludes seriality with the creator's fixed
 end. This is the precise geometry needed by Definition 9.4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

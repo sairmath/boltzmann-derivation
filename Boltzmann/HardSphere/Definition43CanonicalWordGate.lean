@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition43GraphIsoGate
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
-import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
+module
+
+public import Boltzmann.HardSphere.Definition43GraphIsoGate
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+public import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 
 /-!
 # The original positive gate on the same realized canonical collision word
@@ -22,6 +24,8 @@ condition is essential: a genuine terminal event requires the separate
 inserted edge, and is not discarded here. No oracle soundness, candidate
 existence, measurable selection, source converse or T-flow law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

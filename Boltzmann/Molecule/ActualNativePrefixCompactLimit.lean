@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
-import Boltzmann.Molecule.ActualRootMaskedCompactLimit
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
+public import Boltzmann.Molecule.ActualRootMaskedCompactLimit
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The SAME actual finite native prefix has the original common compact limit
@@ -24,6 +26,8 @@ source, L1, measurability or convergence premise is supplied. This does not
 identify the limit with independently defined ordered native contact kernels or
 prove the full Proposition 8.18 legal-operation endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

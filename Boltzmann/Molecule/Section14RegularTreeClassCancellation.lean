@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RegularTreeClassIntegral
+module
+
+public import Boltzmann.Molecule.Section14RegularTreeClassIntegral
 
 /-!
 # Proposition 14.2: actual regular integral cancellation on original classes
@@ -10,6 +12,8 @@ then descend to the existing original tree quotient. Its fixed-point-free
 involution cancels every finite invariant family of these actual values.
 This is the regular integral class sum, not physical IN identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

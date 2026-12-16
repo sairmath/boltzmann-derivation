@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
-import Boltzmann.HardSphere.AlexanderExceptionalSet
+module
+
+public import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
 
 /-!
 # Literal original laws on an open real-time interval
@@ -24,6 +26,8 @@ These local laws and this single primitive do not yet prove a finite-word
 realization, a cover of ordinary collision states, or Alexander's full
 finite-window open-domain theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -174,7 +178,7 @@ theorem isOpen_originalZeroCollisionRealWindowDomain
   have carrier : originalZeroCollisionRealWindowDomain d N ε a b =
       ⋂ i : Fin N, ⋂ j : Fin N, ⋂ (_distinct : i ≠ j), (bad i j)ᶜ := by
     ext Z
-    simp only [originalZeroCollisionRealWindowDomain, Set.mem_setOf_eq,
+    simp only [originalZeroCollisionRealWindowDomain, Set.mem_ofPred_eq,
       Set.mem_iInter, Set.mem_compl_iff, bad, not_exists, not_le]
     constructor
     · intro separated i j distinct t

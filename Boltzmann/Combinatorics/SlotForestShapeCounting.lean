@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.SlotTreeFinitePathDomain
-import Boltzmann.Combinatorics.PlaneForestCounting
+module
+
+public import Boltzmann.Combinatorics.SlotTreeFinitePathDomain
+public import Boltzmann.Combinatorics.PlaneForestCounting
 
 /-!
 # Finite slot-forest shapes with decorations on every genuine vertex
@@ -10,6 +12,8 @@ genuine vertices across its slot trees. Its node carrier consists of the
 exact root/path pairs. Arbitrary finite decorations on these genuine
 nodes retain a uniform exponential count, by the existing plane encoding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,8 +85,8 @@ abbrev Colored (Color : Type*) (k n : ℕ) :=
 without introducing an n-dependent or layer-dependent base. -/
 theorem colored_card_le (Color : Type*) [Fintype Color] (positive : 0 < k) :
     Nat.card (Colored Color k n) ≤ ((k + 1) ^ (k + 1) * Fintype.card Color) ^ n := by
-  letI : Finite (SlotForestShape k n) := finite positive
-  letI : Fintype (SlotForestShape k n) := Fintype.ofFinite _
+  let : Finite (SlotForestShape k n) := finite positive
+  let : Fintype (SlotForestShape k n) := Fintype.ofFinite _
   have count : Fintype.card (SlotForestShape k n) ≤ (k + 1) ^ ((k + 1) * n) := by
     simpa only [Nat.card_eq_fintype_card] using (card_le (n := n) positive)
   calc

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderSourceComponentGate
-import Boltzmann.HardSphere.AlexanderClosedReductionGraphIso
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
-import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
+module
+
+public import Boltzmann.HardSphere.AlexanderSourceComponentGate
+public import Boltzmann.HardSphere.AlexanderClosedReductionGraphIso
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+public import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
 
 /-!
 # Source truncation gates determined by genuine physical reductions
@@ -22,6 +24,8 @@ Thus the final same-horizon uniqueness has no gap or event-law premise.
 No oracle soundness or reduction existence is inferred.
 Only the particle-line-count reading of equation (4.2) is compared.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

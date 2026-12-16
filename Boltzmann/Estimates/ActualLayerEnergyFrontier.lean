@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
-import Boltzmann.Molecule.Core
+module
+
+public import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+public import Boltzmann.Molecule.Core
 
 /-!
 # Original layer-frontier energy from literal local conservation
@@ -20,6 +22,8 @@ needed. A later bridge must identify the paper's selected layer-cut ends
 with these original frontier bonds; that identification is not assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

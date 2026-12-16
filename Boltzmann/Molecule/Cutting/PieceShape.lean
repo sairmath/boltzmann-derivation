@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Mono
+module
+
+public import Boltzmann.Molecule.Cutting.Mono
 
 /-!
 # The shape of a piece cut off as free
@@ -10,6 +12,8 @@ otherwise becomes a bond or a free end.  Hence the degree of every atom of a
 piece equals the degree it had in the state it was cut from, which is what
 Definition 8.11 measures.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

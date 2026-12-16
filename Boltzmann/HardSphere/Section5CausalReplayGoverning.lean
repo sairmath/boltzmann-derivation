@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualReductionReplayView
-import Boltzmann.Molecule.Section5ActualReductionCollisionGate
+module
+
+public import Boltzmann.HardSphere.Section5ActualReductionReplayView
+public import Boltzmann.Molecule.Section5ActualReductionCollisionGate
 
 /-!
 # A total actual-history governing rule constructed from finite replay
@@ -21,6 +23,8 @@ Footnote-6 layer construction, or a converse relative-prefix classification.
 The outside branch means failure of actual finite replay only; identifying
 that branch with the paper's literal relative reduction remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

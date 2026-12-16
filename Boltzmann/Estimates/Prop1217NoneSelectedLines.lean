@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
 
 /-!
 # Actual selected lines in the absent-lower case
@@ -10,6 +12,8 @@ lower region. Under the printed smallness stopping test these actual
 chosen lines have the printed half-density bound. No exception set,
 capture property or final line count is supplied as a witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

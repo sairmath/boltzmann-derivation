@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
 
 /-!
 # Definition 4.8, equations (4.17)-(4.18), on almost-everywhere realizations
@@ -16,6 +18,8 @@ Not claimed: no realization is constructed, equation (4.9) is not proved,
 and the analytic boundary of (4.17)-(4.18) remains a premise, as in the
 total version.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

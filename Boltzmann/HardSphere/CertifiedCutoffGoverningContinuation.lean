@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CertifiedFreeContinuationPointwiseFlight
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+module
+
+public import Boltzmann.HardSphere.CertifiedFreeContinuationPointwiseFlight
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
 
 /-!
 # An explicit cutoff rule certifies the literal incoming continuation
@@ -25,6 +27,8 @@ a local-admissibility extension, selected oracle, source partition,
 measurability theorem or existence theorem for new initial data.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -47,14 +51,14 @@ theorem cutoffGoverningProperty_of_lt {d N : ℕ} {epsilon : ℝ}
     (before : time < query) (history : AdmissibleHistory d N epsilon time)
     (pair : DistinctParticlePair N) :
     cutoffGoverningProperty Pro query time history pair = Pro time history pair := by
-  simp only [cutoffGoverningProperty, if_pos before]
+  simp only [cutoffGoverningProperty, ite_eq_left before]
 
 theorem cutoffGoverningProperty_of_ge {d N : ℕ} {epsilon : ℝ}
     (Pro : ModifiedGoverningProperty d N epsilon) {query time : ℝ≥0}
     (after : query ≤ time) (history : AdmissibleHistory d N epsilon time)
     (pair : DistinctParticlePair N) :
     cutoffGoverningProperty Pro query time history pair = false := by
-  simp only [cutoffGoverningProperty, if_neg (not_lt_of_ge after)]
+  simp only [cutoffGoverningProperty, ite_eq_right (not_lt_of_ge after)]
 
 private theorem freeFlightAt_of_trajectory_eventuallyEq
     {d N : ℕ} {gamma delta : RawTrajectory d N} {time : ℝ≥0} {particle : Fin N}
@@ -109,7 +113,7 @@ def historyFreeContinuationCutoff
             (history.collisionAtPair_iff_of_lt before epsilon first second normal).mpr collision⟩
       have enabled := modifiedCollisionEnabledAt_iff_of_prefixEquivalent Pro
         admissible certificate.admissible (historyAt time before) pair
-      simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, if_pos before] using
+      simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, ite_eq_left before] using
         pairs.trans ((certificate.collision_iff_enabled time pair).trans enabled.symm)
     · constructor
       · rintro ⟨first, second, normal, _pairEq, collision⟩
@@ -118,7 +122,7 @@ def historyFreeContinuationCutoff
         exact (before impossible).elim
       · rintro ⟨_precollisional, enabled⟩
         have impossible : false = true := by
-          simpa only [cutoffGoverningProperty, if_neg before] using enabled
+          simpa only [cutoffGoverningProperty, ite_eq_right before] using enabled
         exact Bool.false_ne_true impossible |>.elim
   refine {
     dimension_at_least_two := certificate.dimension_at_least_two
@@ -138,7 +142,7 @@ def historyFreeContinuationCutoff
         (distinctParticlePair particle partner different)).mpr enabled
       apply notEnabled
       refine ⟨partner, different, ?_⟩
-      simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, if_pos before] using
+      simpa only [ModifiedCollisionEnabledAt, cutoffGoverningProperty, ite_eq_left before] using
         transported
     have agrees : continuation =ᶠ[𝓝 time] certificate.trajectory := by
       filter_upwards [Iio_mem_nhds before] with earlier earlierBound

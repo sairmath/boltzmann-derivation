@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGap
 
 /-!
 # Matching contact graphs forced by the literal original dynamics
@@ -16,6 +18,8 @@ simultaneous collisions on disjoint pairs remain possible. Every observation
 time, including zero with its incoming value, is included. The existing
 frozen ordinary-lift definitions are not changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

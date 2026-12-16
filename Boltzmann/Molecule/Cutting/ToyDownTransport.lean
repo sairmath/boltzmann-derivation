@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyDownIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDownIncidence
 
 /-!
 # Cut and order transport under actual toy direction reversal
@@ -7,6 +9,8 @@ This is the duality used in Proposition 11.12.  In the no-O setting the cut
 edge forms and all elementary shapes are unchanged; the parent order and
 the forbidden fixed-end side are exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,7 +84,7 @@ theorem toyReverse_portForm (M : RawIncidence) (hC : M.IsCMolecule)
   unfold portForm
   rw [M.toyReverse_segmentIntact]
   change (if _ then _ else if M.atomKind (M.portAtom p) = AtomKind.C then _ else _) = _
-  simp only [hC (M.portAtom p), if_true]
+  simp only [hC (M.portAtom p), ite_true]
 
 theorem toyReverse_degreeIn (M : RawIncidence) (hC : M.IsCMolecule)
     (S : Finset M.Atom) (a : M.Atom) :

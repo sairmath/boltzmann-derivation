@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionLocalInterval
-import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionLocalInterval
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGluing
 
 /-!
 # Genuine free endcaps for the constructed one-collision path
@@ -18,6 +20,8 @@ terminal endcap give laws on an open neighborhood containing `[0,T]`.
 This is only the single-collision constructive primitive. It does not
 assert global existence, finite-word gluing, or an ordinary-state cover.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

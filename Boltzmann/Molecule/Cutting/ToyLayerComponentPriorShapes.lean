@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyRemotePieceShapes
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyLayerComponentOriginalDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRemotePieceShapes
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentOriginalDown
 
 /-!
 # Original component DOWN shapes and counters after prior remote deletions
@@ -12,6 +14,8 @@ form stability preserve Elementary, Four, and ThirtyThree in the actual
 ambient state `univ \ (E ∪ B)`. The counter equalities follow entry by entry
 on that same trace; they do not construct a global chronological execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

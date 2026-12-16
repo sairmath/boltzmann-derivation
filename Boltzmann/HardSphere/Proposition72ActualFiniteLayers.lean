@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
-import Boltzmann.HardSphere.Proposition72CutSequenceAtRoot
-import Boltzmann.HardSphere.Proposition72CodeLayerIndices
-import Boltzmann.Molecule.LayerCutLifespanBridges
+module
+
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+public import Boltzmann.HardSphere.Proposition72CutSequenceAtRoot
+public import Boltzmann.HardSphere.Proposition72CodeLayerIndices
+public import Boltzmann.Molecule.LayerCutLifespanBridges
 
 /-!
 # Actual original cuts in the complete finite layer-code family
@@ -11,6 +13,8 @@ physical index. All finite layer codes share one uniform complete line
 bound P. The actual presentations map into exactly those code-dependent
 canonical carriers; their root and terminal-label readbacks are exact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

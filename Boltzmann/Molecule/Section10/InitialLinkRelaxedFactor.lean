@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The relaxed initial-link factor in Proposition 10.1
@@ -8,6 +10,8 @@ of the locked arXiv:2408.07818v3 paper. Only the distance threshold is
 relaxed. In particular the far value remains `epsilon ^ upsilon`.
 The overlapping equality case retains the established explicit convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

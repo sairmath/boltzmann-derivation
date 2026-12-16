@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutInitialFreeMap
-import Boltzmann.Molecule.Cutting.ToyModelIIUpper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutInitialFreeMap
+public import Boltzmann.Molecule.Cutting.ToyModelIIUpper
 
 /-!
 # The saved upper state after Model II's original lower free cut
@@ -9,6 +11,8 @@ The upper state is the actual saved fixed output, with prototype U rather
 than a new whole-molecule initial state. Its reader and layers retain the
 same original source identities. No lower or upper run is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

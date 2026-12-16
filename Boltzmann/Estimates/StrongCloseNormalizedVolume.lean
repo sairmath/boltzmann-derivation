@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.StrongClosePhasePairVolume
+module
+
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
 
 /-!
 # Exact normalized strongly close phase-pair volume
@@ -18,6 +20,8 @@ inner {33A} estimate, input norm, time-gap support, or complete {44} gain
 is assumed or concluded. The integer normalization uses the existing
 natural d-1 convention; positive dimension makes it agree with real d-1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

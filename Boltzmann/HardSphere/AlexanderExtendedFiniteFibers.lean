@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderBackwardWordExistence
-import Boltzmann.HardSphere.AlexanderExtendedSemigroup
-import Mathlib.Data.Set.Finite.List
+module
+
+public import Boltzmann.HardSphere.AlexanderBackwardWordExistence
+public import Boltzmann.HardSphere.AlexanderExtendedSemigroup
+public import Mathlib.Data.Set.Finite.List
 
 /-!
 # Finite fibers from bounded actual reverse collision words
@@ -16,6 +18,8 @@ target, including its explicit stationary exceptional fallback. This is
 a statement about that exact representative, not a transfer of pointwise
 fiber information across an almost-everywhere equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -82,7 +86,7 @@ theorem finite_fiber_alexanderExtendedInvariantFlow
     change realization.flowMap T Z = W at endpoint
     simpa only [ModifiedDynamicsRegularRealization.flowMap,
       ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using endpoint
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using endpoint
   · apply Or.inr
     let certificate := realization.certificate Z exceptional
     refine ⟨certificate, ?_⟩

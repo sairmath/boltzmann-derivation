@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateRawIncidence
-import Boltzmann.Molecule.LineTraversalSplice
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRawIncidence
+public import Boltzmann.Molecule.LineTraversalSplice
 
 /-!
 # Equation (5.88): compression-bond traversal boundary
@@ -15,6 +17,8 @@ infrastructure.  It does not prove edge- or atom-list nodup, full line-edge
 fiber coverage, `LineEndWellFormed`, `LinePathWellFormed`, layer data, a
 molecule package, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

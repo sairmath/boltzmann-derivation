@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualLiteralOAngularIntegral
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
+module
+
+public import Boltzmann.Molecule.ActualLiteralOAngularIntegral
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
 
 /-!
 # Actual terminal O incoming/output/time in the genuine angular source
@@ -20,6 +22,8 @@ source-to-angular observable identity, not support determining a measure,
 an everywhere-fixed fiber claim or a full native-terminal composition claim.
 Ignored draft; ROOT alone compiles and promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

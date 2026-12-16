@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedDynamics
-import Boltzmann.Molecule.EdgeOrder
+module
+
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Boltzmann.Molecule.EdgeOrder
 
 /-!
 # Exact clusters after deleting all overlap atoms
@@ -18,6 +20,8 @@ the distinction between the two serial branches of an O-atom gives a
 canonical map from deleted clusters to complete molecule components.  For a
 C-molecule this map is an equivalence.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.DisjointUnion
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.DisjointUnion
 
 /-!
 # Complete components of a molecule disjoint union
@@ -14,6 +16,8 @@ This file proves that statement directly at the generated connectivity
 relation and constructs the resulting component equivalence.  It does not
 assert that a disjoint union belongs to any created-molecule target class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -2541,7 +2545,6 @@ def disjointUnionLeftCanonicalRestrictionDataIso
         (RawIncidence.inlLine left.incidence right.incidence line)) =
       FinishLayer.exactCode (left.layers.finishLayer line)
     rw [disjointUnionLayers_finishLayer_inl]
-    rfl
   linkEnds_map link := by
     change (componentRestrictionData
       (disjointUnionData left right bounds_eq)

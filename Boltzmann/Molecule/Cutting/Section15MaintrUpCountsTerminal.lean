@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsCore
-import Boltzmann.Molecule.Section15ClosureOrderConvex
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsCore
+public import Boltzmann.Molecule.Section15ClosureOrderConvex
 
 /-!
 # Actual MAINTRUP final-side shape transport
@@ -11,6 +13,8 @@ executed core. The terminal result is about the actual free-UP/direct-DOWN
 output list. No physical goodness or native empty-end classification is
 asserted by these atom-shape statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

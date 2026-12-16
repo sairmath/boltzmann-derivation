@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderMatchingBoundaryUpdates
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
-import Boltzmann.HardSphere.AlexanderOneCollisionRootNonnegative
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderMatchingBoundaryUpdates
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+public import Boltzmann.HardSphere.AlexanderOneCollisionRootNonnegative
 
 /-!
 # Actual quotient reconstruction from the literal backward anchor
@@ -28,6 +30,8 @@ is the explicit open-domain test needed to form its ordinary candidate.
 It is not an assumed inverse identity, realization certificate or global
 existence premise. No quotient image openness is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,7 +111,7 @@ private theorem candidate_apply_eq_of_pair_eq
   unfold oneCollisionRealCandidate
   rw [time]
   by_cases before : t ≤ oneCollisionTime ε i j W
-  · simp only [if_pos before]
+  · simp only [ite_eq_left before]
     rcases selected with atFirst | atSecond
     · subst k
       change freeTransport t (Z i) = freeTransport t (W i)
@@ -115,7 +119,7 @@ private theorem candidate_apply_eq_of_pair_eq
     · subst k
       change freeTransport t (Z j) = freeTransport t (W j)
       rw [second]
-  · simp only [if_neg before]
+  · simp only [ite_eq_right before]
     unfold oneCollisionRealCandidatePostState
     rw [time, normal]
     rcases selected with atFirst | atSecond
@@ -152,7 +156,7 @@ private theorem pair_reconstruction
     have nonnegative := (oneCollisionTime_nonneg_and_eq_zero_iff ε i j Z hε.le
       separated member.1 member.2.1.le inward).1
     refine ⟨fun h => False.elim (notBoundary h), ?_⟩
-    rw [if_pos incoming.1, if_neg notBoundary]
+    rw [ite_eq_left incoming.1, ite_eq_right notBoundary]
     exact candidate_freeBack hε i j Z member.1 member.2.1 nonnegative
   · let R := reverseConfigurationVelocities Z
     let ω := oneCollisionNormal ε i j R
@@ -172,7 +176,7 @@ private theorem pair_reconstruction
     have rootNonnegative := (oneCollisionTime_nonneg_and_eq_zero_iff ε i j R hε.le
       separated speed discriminant.le inward).1
     have notIncoming : ¬ contactNormalVelocityScalar Z i j < 0 := not_lt_of_ge outgoing.1.le
-    rw [if_neg notIncoming]
+    rw [ite_eq_right notIncoming]
     by_cases zero : oneCollisionTime ε i j R = 0
     · have boundary : 0 < contactNormalVelocityScalar Z i j ∧
           oneCollisionTime ε i j (reverseConfigurationVelocities Z) = 0 := ⟨outgoing.1, zero⟩
@@ -202,7 +206,7 @@ private theorem pair_reconstruction
         exact neg_neg_of_pos coefficient
       have dataU := oneCollision_rawData_of_strictContact_zero hε U i j ω contactU incomingU
       refine ⟨fun _ => contact, ?_⟩
-      rw [if_pos boundary,
+      rw [ite_eq_left boundary,
         oneCollisionInverse_eq_of_strictOutgoingContact hε Z i j hij ω contact coefficient]
       exact candidate_freeBack hε i j U dataU.2.2.1 dataU.2.2.2
         (by rw [dataU.1])
@@ -217,7 +221,7 @@ private theorem pair_reconstruction
       have selected := oneCollisionDomain_precollisional hε i j
         (oneCollisionInverse ε δ i j Z) domain
       refine ⟨fun h => False.elim (notBoundary h), ?_⟩
-      rw [if_neg notBoundary,
+      rw [ite_eq_right notBoundary,
         oneCollisionRealCandidate_eq_outgoing ε i j _ domain.2.2.2]
       exact (oneCollisionBranch_raw_eq_of_strictContact (t := δ) hε _ i j hij
         (oneCollisionNormal ε i j (oneCollisionInverse ε δ i j Z))
@@ -276,9 +280,9 @@ theorem matchingCollisionQuotientAt_backwardAnchor_center
     · obtain ⟨e, contains⟩ := selected
       rw [actual e k contains]
       by_cases he : boundary e
-      · rw [if_pos he]
+      · rw [ite_eq_left he]
         exact (formula.1 e (Finset.mem_filter.mpr ⟨Finset.mem_univ e, he⟩) k contains).symm
-      · rw [if_neg he]
+      · rw [ite_eq_right he]
         apply (formula.2 k ?_).symm
         intro f hf other
         have equal : f = e := M.contains_unique other contains

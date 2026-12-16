@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14FirstCutCollisionKernel
+module
+
+public import Boltzmann.Estimates.Section14FirstCutCollisionKernel
 
 /-!
 # The next actual first-remainder C reverse-source exchange
@@ -12,6 +14,8 @@ genuine reverse-contact draw and signed clock. This supplies the C-letter
 exchange for the continued physical14.28 backward-prefix source; full
 pending propagation and prefix assembly remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

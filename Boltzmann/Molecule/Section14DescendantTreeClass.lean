@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.HardSphere.ExactDefinition320TFinite
+module
+
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
 
 /-!
 # Definition 14.1: the original descendant-tree classes in (14.18)
@@ -11,6 +13,8 @@ decorations retained and the paper's unique fixed-root end condition imposed. Fi
 existing exact T quotient with a sufficiently large integer cutoff.
 No exponential bound or binary-code injectivity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

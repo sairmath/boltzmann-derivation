@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ClockBlockPrefixReconstruction
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ClockBlockPrefixReconstruction
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
 
 /-!
 # The existing regular joint measure reconstructed with its selected clocks
@@ -21,6 +23,8 @@ natural dimensions, empty selected sets and empty atom carriers are allowed.
 This is an exact identity for the constructed regular measure, not an
 unrestricted Delta, physical-indicator or general fixed-end cut assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

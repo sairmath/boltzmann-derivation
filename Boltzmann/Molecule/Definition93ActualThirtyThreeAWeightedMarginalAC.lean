@@ -1,13 +1,15 @@
-import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition93OutgoingOriginalBoundaryDensity
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
-import Boltzmann.Molecule.Definition93IncomingOMixedBoundaryDensity
-import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition93OutgoingOriginalBoundaryDensity
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+public import Boltzmann.Molecule.Definition93IncomingOMixedBoundaryDensity
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBoundaryDensity
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # The entire weighted original whole33A boundary marginal is absolutely continuous
@@ -31,6 +33,8 @@ mass, analytic support, small-epsilon threshold, supplied source law or
 absolute-continuity premise is added. This is not an every-physical-fiber
 law, an ambient-input trace, or an unrestricted physical Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

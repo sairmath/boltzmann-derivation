@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # Exact restriction of actual oriented particle-line traversals
@@ -13,6 +15,8 @@ No target raw incidence, finite renaming, target well-formedness, layer
 membership, or desired edge-fiber exhaustion is assumed or concluded.
 Optional nodup follows from the original literal lists, not from counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.PhysicalCollisionWordGraph
-import Boltzmann.Molecule.PhysicalCollisionWordLayers
-import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordGraph
+public import Boltzmann.Molecule.PhysicalCollisionWordLayers
+public import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 
 /-!
 # Actual word-component particle and recollision counts
@@ -17,6 +19,8 @@ The supplied event clocks only form the unchanged closed-layer molecule.
 This does not assert a physical reduction at a selected collision time,
 strict time-domain membership, or any exact-root (3.20) factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

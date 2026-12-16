@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14NextCutInheritedPins
+module
+
+public import Boltzmann.Estimates.Section14NextCutInheritedPins
 
 /-!
 # Complete standard pending pins for the next actual remainder cut
@@ -12,6 +14,8 @@ state, without requiring the first remainder's original fixed ends to be
 TOP. This is the necessary initial input for the continued physical14.28
 backward-prefix exchange.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

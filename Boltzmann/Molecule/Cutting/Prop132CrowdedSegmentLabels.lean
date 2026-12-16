@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
 
 /-!
 # Proposition 13.2: actual selected and broken maximal-segment labels
@@ -10,6 +12,8 @@ two original lower M2 atoms necessarily meets upper, even in the presence
 of O-atoms. Thus the actual L0 lies in the actual L1 of broken upper-crossing
 segments, and the proved top-port charge gives |L1| <= 2*|L0|.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

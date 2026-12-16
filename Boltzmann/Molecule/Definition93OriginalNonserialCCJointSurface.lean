@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalNonserialCCJointPairSource
-import Boltzmann.Molecule.Definition73NonserialTwoContactSurfaceOrder
+module
+
+public import Boltzmann.Molecule.Definition93OriginalNonserialCCJointPairSource
+public import Boltzmann.Molecule.Definition73NonserialTwoContactSurfaceOrder
 
 /-!
 # The whole original nonserial C/C source on two dependent contact surfaces
@@ -20,6 +22,8 @@ No finite-test, L1, contact, alignment, source-law or measurable-profile
 premise is added. This is not an every-fixed mixed conditional law,
 an angular/output-velocity substitution, or a physical Delta limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

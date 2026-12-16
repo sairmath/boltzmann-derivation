@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # The literal regular-contact state set is presentation independent
@@ -21,6 +23,8 @@ No chronology, positivity, physical dynamics, grazing-nullity or global
 Delta statement is made.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -41,7 +45,7 @@ theorem definition73RegularContactStateSet_eq_of_presentation
       second.definition73RegularContactStateSet epsilon := by
   ext state
   rcases direct_or_simultaneouslySwapped hpath first second with direct | swapped
-  · simp only [definition73RegularContactStateSet, Set.mem_setOf_eq,
+  · simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq,
       incomingPhasePair_eq_of_direct direct state.1,
       outgoingPhasePair_eq_of_direct direct state.1]
   · let incoming := second.incomingPhasePair state.1
@@ -53,7 +57,7 @@ theorem definition73RegularContactStateSet_eq_of_presentation
         incoming.2.1 - incoming.1.1 + state.2 atom • (incoming.2.2 - incoming.1.2) =
           -(incoming.1.1 - incoming.2.1 + state.2 atom • (incoming.1.2 - incoming.2.2)) := by
       module
-    simp only [definition73RegularContactStateSet, Set.mem_setOf_eq]
+    simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq]
     rw [incomingPhasePair_eq_swap_of_simultaneouslySwapped swapped state.1,
       outgoingPhasePair_eq_swap_of_simultaneouslySwapped swapped state.1,
       definition73SerialOutput_branchSwap (M.atomKind atom) epsilon

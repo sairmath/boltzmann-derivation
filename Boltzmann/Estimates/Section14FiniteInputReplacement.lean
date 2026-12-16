@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14ActualClassInputReplacement
-import Boltzmann.Estimates.Section14FiniteApproximationDiameter
-import Boltzmann.Estimates.FreeTransportBolNorm
+module
+
+public import Boltzmann.Estimates.Section14ActualClassInputReplacement
+public import Boltzmann.Estimates.Section14FiniteApproximationDiameter
+public import Boltzmann.Estimates.FreeTransportBolNorm
 
 /-! # Equation (14.13): the full finite leading input replacement, including free transport -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

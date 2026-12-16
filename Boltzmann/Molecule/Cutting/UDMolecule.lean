@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Down
-import Boltzmann.Molecule.Cutting.Prop122DownOne
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.Cutting.TreeCount
+module
+
+public import Boltzmann.Molecule.Cutting.Down
+public import Boltzmann.Molecule.Cutting.Prop122DownOne
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.Cutting.TreeCount
 
 /-!
 # Definition 12.14 and Proposition 12.15: the UD molecule
@@ -363,6 +365,8 @@ chosen lines carrying the initial link of (c).
    `Definition1212Upper` and `Definition1212` in `LayerSelection`, which is
    not in this import closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFirstBackwardPair
-import Boltzmann.Molecule.ActualNormalCBottomAngular
+module
+
+public import Boltzmann.Molecule.ActualFirstBackwardPair
+public import Boltzmann.Molecule.ActualNormalCBottomAngular
 
 /-!
 # Actual chosen first-C top pair at the free bottom anchor
@@ -11,6 +13,8 @@ top reader is used. The complete first-history decoder retains all owner
 updates, spectators, original bottom labels and the unchanged signed time.
 This is a coordinate/measurability producer, not a new source integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

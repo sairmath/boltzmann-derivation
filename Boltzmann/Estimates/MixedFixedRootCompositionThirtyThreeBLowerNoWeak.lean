@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
-import Boltzmann.Estimates.Section92ThirtyThreeBAnalysisDispatch
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
+public import Boltzmann.Estimates.Section92ThirtyThreeBAnalysisDispatch
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
 
 /-!
 # (9.23) on the goodness restriction from no weak degeneracy on the lower carrier
@@ -47,6 +49,8 @@ target.
 producer of it exists in this worktree. Nothing is claimed off the goodness
 restriction. No estimate, no F^err assumption, no signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

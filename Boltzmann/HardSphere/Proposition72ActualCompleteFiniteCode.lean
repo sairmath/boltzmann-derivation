@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ActualFiniteLayers
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualFiniteLayers
 
 /-!
 # Every actual original representative enters the complete finite carrier
@@ -9,6 +11,8 @@ link pair and the terminal literal root labels. Their prescribed sizes
 are proved from the original numerical profile. No realization, decoding,
 interface-square, or target counting conclusion is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

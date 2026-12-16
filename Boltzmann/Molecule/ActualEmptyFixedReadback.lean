@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
-import Boltzmann.Molecule.FixedTopIsoVolume
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
+public import Boltzmann.Molecule.FixedTopIsoVolume
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
 
 /-!
 # Actual empty-cut state and current fixed-top readback
@@ -16,6 +18,8 @@ The current copied boundary is exactly the fixed-top coordinate equivalence
 of the SAME incidence isomorphism, for every supplied original fixed tuple.
 No mass normalization or retained-source identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -162,7 +166,7 @@ private theorem fixedTopSeed_reader {M : RawIncidence} {d : ℕ}
   funext edge
   change (if h : M.IsTopEnd edge.1.1 ∧ edge.1.1 ∈ M.fixedEndEdges then
     fixed ⟨⟨edge.1.1, h.1⟩, h.2⟩ else 0) = fixed edge
-  rw [dif_pos ⟨edge.1.property, edge.property⟩]
+  rw [dite_eq_left ⟨edge.1.property, edge.property⟩]
 
 /-- At every supplied original fixed tuple and every supplied actual free
 raw state, the literal current copied boundary is exactly the fixed-top

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst
 
 /-!
 # Finite-branch measurable paper-root actual-error class-first construction
@@ -21,6 +23,8 @@ keeps truncated-dynamics permutation equivariance; its first-layer sibling
 keeps the exact first-layer index equality.  None of these remaining premises
 is proved in this module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -723,7 +727,7 @@ theorem
           apply Fin.ext
           rfl
         rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-          dif_pos rootCoordinate, Function.comp_apply, sourceIndex_eq,
+          dite_eq_left rootCoordinate, Function.comp_apply, sourceIndex_eq,
           Boltzmann.Statistical.appendConfiguration_castAdd]
       · have nonrootCoordinate :
             retainedIndex.1 - s <
@@ -753,7 +757,7 @@ theorem
           apply Fin.ext
           rfl
         rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-          dif_neg rootCoordinate, Function.comp_apply, sourceIndex_eq,
+          dite_eq_right rootCoordinate, Function.comp_apply, sourceIndex_eq,
           Boltzmann.Statistical.appendConfiguration_natAdd]
         rw [definition538ConfigurationHeadTailMeasurableEquiv_fst_apply]
         rw [← chartIndex_eq, tailChart_apply]

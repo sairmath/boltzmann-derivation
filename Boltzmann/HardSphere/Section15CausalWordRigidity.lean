@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15CausalWordRigiditySuffix
+module
+
+public import Boltzmann.HardSphere.Section15CausalWordRigiditySuffix
 
 /-!
 # Every admitted causal word has the actual finite-history length and output
@@ -21,6 +23,8 @@ There is no associated reduction, globally sound layered oracle, additional
 phase alignment, assumed final count/output, AE strengthening or global
 trajectory existence assertion. This is actual pointwise word rigidity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

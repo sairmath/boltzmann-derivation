@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentPortIncidence
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentPortIncidence
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
 
 /-!
 # Exact outward incidence in a native temporal component free piece
@@ -10,6 +12,8 @@ The proof transports the actual opposite-side port, including its original
 atom and edge identity, in both directions. It is independent of a cutting
 state and requires no fullness, NoTwo, forest, or target relation certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

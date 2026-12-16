@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
 
 /-!
 # Original thin source supplies the actual band's forest and attachment data
@@ -11,6 +13,8 @@ through literal atom/bond readers. Bound the native upper thin-layer
 component count by the original N upper component count. These are source
 inputs for canonicality and the full-upper budget of the actual trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

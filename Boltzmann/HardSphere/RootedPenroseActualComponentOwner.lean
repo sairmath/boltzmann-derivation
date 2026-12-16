@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
 
 /-!
 # Actual Definition-5.14 owners of realized Penrose graph components
@@ -24,6 +26,8 @@ actual trace preimage in the original base. It neither constructs nor
 assumes the separate possible-overlap edge-position/pair adapter, and it
 asserts no operator factorization or Case-2 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -122,7 +126,7 @@ theorem actualGraphComponentOwner_retainedComponent
   unfold actualGraphComponentOwner
   dsimp only
   rw [Equiv.symm_apply_apply]
-  rw [dif_pos (boundary.realization.retainedWithExternalRootsComponentEquivTargetRetainedComponent
+  rw [dite_eq_left (boundary.realization.retainedWithExternalRootsComponentEquivTargetRetainedComponent
     component).2]
   exact congrArg
     (definition514ActualComponentOwner (boundary.retainedOwnerMolecule regular) Hprev)
@@ -167,7 +171,7 @@ theorem actualGraphComponentOwner_eq_none_of_not_retained
         boundary.trace.targetRetainedComponents s_le_N) :
     boundary.actualGraphComponentOwner regular Hprev component = none := by
   classical
-  exact dif_neg notRetained
+  exact dite_eq_right notRetained
 
 /-- Literal endpoint-cluster ownership: decode the SAME retained cluster
 through the restriction and creation trace, not a cardinality equivalence. -/

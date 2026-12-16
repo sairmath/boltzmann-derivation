@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73MappedLineTraversalPhasePath
-import Boltzmann.Molecule.Definition73FullTraversalChoiceIndependence
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+module
+
+public import Boltzmann.Molecule.Definition73MappedLineTraversalPhasePath
+public import Boltzmann.Molecule.Definition73FullTraversalChoiceIndependence
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
 
 /-!
 # The actual prefix line path reads any complete selected source walk
@@ -24,6 +26,8 @@ assumed. Nonintersecting original lines remain in the raw carrier but
 have no nonempty walk of the form quantified here; their synthetic-empty
 reader is a separate result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

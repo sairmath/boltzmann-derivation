@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryMaximalPieces
-import Boltzmann.Molecule.Cutting.ToySortedDiscontinuities
-import Mathlib.Topology.Order.T5
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryMaximalPieces
+public import Boltzmann.Molecule.Cutting.ToySortedDiscontinuities
+public import Mathlib.Topology.Order.T5
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Original maximal pieces at a time with a free-flight neighborhood
@@ -16,6 +18,8 @@ For the concrete sorted trajectory, absence from the complete original
 affine crossing set supplies this local free-flight neighborhood. No
 expected maximal piece or interior point of every piece is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ theorem TrajectoryLinearPiece.toy_approaches_of_times_mem_nhds
     · apply Or.inl
       apply hclosure
       rw [closure_Iio' (show (Set.Iio time).Nonempty from
-        ⟨0, lt_of_le_of_ne (by positivity) (Ne.symm hzero)⟩)]
+        ⟨0, show (0 : ℝ≥0) < time from pos_iff_ne_zero.mpr hzero⟩)]
       exact Set.mem_Iic.mpr le_rfl
   · apply hclosure
     rw [closure_Ioi]

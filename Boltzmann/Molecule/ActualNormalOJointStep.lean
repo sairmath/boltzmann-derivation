@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionCSkeleton
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Molecule.ODeletionCSkeleton
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # Retained mixed-atom allocation across actual original O deletion
@@ -23,6 +25,8 @@ complete joint source/remaining-word law is asserted. In particular, one
 cannot delete a fixed-end normal terminal using a certificate for a full
 original molecule, or replace all surviving classes by independent volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

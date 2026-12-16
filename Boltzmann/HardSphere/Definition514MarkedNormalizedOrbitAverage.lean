@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Boltzmann.Molecule.Remark513OrbitTransport
-import Boltzmann.Molecule.Remark513Normalization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Boltzmann.Molecule.Remark513OrbitTransport
+public import Boltzmann.Molecule.Remark513Normalization
 
 /-!
 # The arbitrary-root marked orbit average in Proposition 5.16
@@ -28,6 +30,8 @@ empty-carrier normalization.  This coherence makes the dependent orbit
 reindexing meaningful.  No raw-weight invariance under the coarse C599
 relation is assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -200,7 +204,7 @@ def definition514QNormalizedLabeling
       intro first second heq
       by_cases hfirst : marked.molecule.1.data.layers.IsRootLine first
       · by_cases hsecond : marked.molecule.1.data.layers.IsRootLine second
-        · simp only [dif_pos hfirst, dif_pos hsecond] at heq
+        · simp only [dite_eq_left hfirst, dite_eq_left hsecond] at heq
           exact marked.molecule.1.labels.injective heq
         · have hrootSet :=
             definition57ExactFAtRoot_rootLabelSet_eq marked.molecule
@@ -220,7 +224,7 @@ def definition514QNormalizedLabeling
               (definition514NonrootLineNormalizationEquiv marked
                 ⟨second, hsecond⟩).1 :=
             (Finset.mem_Icc.mp hsecondMem).1
-          simp only [dif_pos hfirst, dif_neg hsecond] at heq
+          simp only [dite_eq_left hfirst, dite_eq_right hsecond] at heq
           omega
       · by_cases hsecond : marked.molecule.1.data.layers.IsRootLine second
         · have hrootSet :=
@@ -241,9 +245,9 @@ def definition514QNormalizedLabeling
               (definition514NonrootLineNormalizationEquiv marked
                 ⟨first, hfirst⟩).1 :=
             (Finset.mem_Icc.mp hfirstMem).1
-          simp only [dif_neg hfirst, dif_pos hsecond] at heq
+          simp only [dite_eq_right hfirst, dite_eq_left hsecond] at heq
           omega
-        · simp only [dif_neg hfirst, dif_neg hsecond] at heq
+        · simp only [dite_eq_right hfirst, dite_eq_right hsecond] at heq
           have htarget :
               definition514NonrootLineNormalizationEquiv marked
                   ⟨first, hfirst⟩ =

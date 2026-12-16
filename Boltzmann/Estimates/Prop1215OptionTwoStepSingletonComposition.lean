@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualRegionalSingletonComposition
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentStep
+module
+
+public import Boltzmann.Estimates.Prop1215ActualRegionalSingletonComposition
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentStep
 
 /-!
 # Preserve the original lower singleton region through one actual step
@@ -9,6 +11,8 @@ their cost and no-exceptional properties. The remainder's native lower
 labels are read literally, so every original lower atom is still cut in
 a Three/Four singleton on the source carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Proposition1210PhaseForest
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210PhaseForest
 
 /-!
 # Original UP phases on a possibly nonfull source
@@ -7,6 +9,8 @@ Extract the same choice-time descendant set and the actual creating cut
 from a legal UP execution. Initial no-C-top-fixed ends suffice: no full
 source, final count, or supplied phase/fixed-port history is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

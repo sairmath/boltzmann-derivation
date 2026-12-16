@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCapacity
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCapacity
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
 
 /-!
 # Contact weights on the original recorded region prefix
@@ -20,6 +22,8 @@ They neither choose new contacts nor request a capacity certificate from
 the caller. In particular, a legal internal pair can still carry three
 contacts; no individual pair capacity two is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ private theorem p1218_pair_region_card_le
       ⟨Finset.inter_subset_left,
         fun equal => inside (Finset.inter_eq_left.mp equal)⟩
     have smaller := Finset.card_lt_card proper
-    rw [if_neg inside]
+    rw [ite_eq_right inside]
     omega
 
 /-- Pure aggregation of a capacity on this same assignment and step list. -/
@@ -153,9 +157,9 @@ theorem p1218_exceptionContactWeight_le_of_capacity
           rw [Finset.inter_eq_left.mpr actual.2]
           obtain ⟨a, _, equal, _, _⟩ := exception
           rw [equal, Finset.card_singleton]
-        simpa only [if_pos exception, if_pos actual, card, Nat.mul_one] using
+        simpa only [ite_eq_left exception, ite_eq_left actual, card, Nat.mul_one] using
           capacity sa (List.mem_toFinset.mp member)
-      · simp only [if_neg exception]
+      · simp only [ite_eq_right exception]
         exact Nat.zero_le _
     _ = 2 * M.proposition1218StageTwoRegionTwoCount A R := by
       rw [← Finset.mul_sum,

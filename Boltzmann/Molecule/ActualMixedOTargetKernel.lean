@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedOSimplePairChart
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+module
+
+public import Boltzmann.Molecule.ActualMixedOSimplePairChart
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 
 /-!
 # The independently assembled target of the actual mixed O fiber
@@ -17,6 +19,8 @@ For O, the original star/time chart and target gluing consequently push the
 original fiber to this target source. No target-law, support, positivity,
 conditional uniqueness, general cut identity or physical Delta is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -174,7 +178,7 @@ ORIGINAL mixed fixed tuple. All atom clocks and raw edge labels are unchanged. -
 def targetKernel (epsilon : ℝ) : Kernel Fixed Raw :=
   (retainedFixedBottomKernel (targetSchedule) (targetPresentations) epsilon).comap
     (targetFixed) (by
-      apply measurable_pi_lambda
+      apply Measurable.of_eval
       intro edge
       exact (measurable_pi_apply ⟨edge.1.1, edge.2⟩).comp (fixedChart).measurable)
 
@@ -204,7 +208,7 @@ private theorem target_bottomSeed_eq (fixed : Fixed) :
     by_cases member : M.IsBottomEnd edge
     · have targetMember : (Target).IsBottomEnd edge :=
         ((exchange_end_geometry (actualPair) edge).2.2 .bottom).mpr member
-      simp only [definition73BottomSeed, dif_pos member, dif_pos targetMember]
+      simp only [definition73BottomSeed, dite_eq_left member, dite_eq_left targetMember]
       rcases (bottom_shape edge).mp member with atFirst | atSecond
       · subst edge
         exact (chartRead ⟨(topZero), (fixed_shape _).mpr (Or.inl rfl)⟩ _
@@ -214,7 +218,7 @@ private theorem target_bottomSeed_eq (fixed : Fixed) :
           (swap_bottomOne schedule hpath presentations one fixed_shape).symm).trans second.symm
     · have targetNot : ¬ (Target).IsBottomEnd edge := fun h =>
         member (((exchange_end_geometry (actualPair) edge).2.2 .bottom).mp h)
-      simp only [definition73BottomSeed, dif_neg member, dif_neg targetNot]
+      simp only [definition73BottomSeed, dite_eq_right member, dite_eq_right targetNot]
   · rfl
 
 /-- Equality with a separately assembled retained-bottom kernel, at EVERY

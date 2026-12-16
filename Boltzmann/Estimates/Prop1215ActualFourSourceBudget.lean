@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualClosedNumeric
-import Boltzmann.Estimates.Prop1213ActualMiddleNumeric
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+module
+
+public import Boltzmann.Estimates.Prop1213ActualClosedNumeric
+public import Boltzmann.Estimates.Prop1213ActualMiddleNumeric
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
 
 /-!
 # Numerical Four source budget for the same original band
@@ -10,6 +12,8 @@ complement of the band. Its count is one Proposition 12.13 bound. Isolated
 lower components inject into the closed band, giving the other. Both are
 proved on the SAME actual target, view, lower/upper selector and original Y.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

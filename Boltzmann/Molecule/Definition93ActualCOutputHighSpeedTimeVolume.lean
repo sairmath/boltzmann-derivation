@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93AffineAxisTimePowerGain
-import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93AffineAxisTimePowerGain
+public import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Native time-volume gain for the actual C output contact event
@@ -25,6 +27,8 @@ is only in ordinary Lebesgue measure, not in a singular source measure.
 The physical two-atom cutting identity, flux/Q integral and full P9.3
 conclusion remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,7 +104,7 @@ theorem lintegral_volume_C_output_contact_exists_le_power_log
         intro w member
         exact ⟨Set.mem_univ _, Metric.mem_closedBall.mpr
           (by simpa only [dist_zero_right] using member.1)⟩
-      _ ≤ W := Measure.prod_prod_le _ _
+      _ ≤ W := (Measure.prod_prod _ _).le
   have logarithm : Real.log (epsilon⁻¹) = |Real.log epsilon| := by
     rw [Real.log_inv, abs_of_nonpos (Real.log_nonpos he.le heOne)]
   have contact_bound (t : ℝ) (positive : 0 < ‖A t‖) :

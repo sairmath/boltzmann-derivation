@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitPostL1
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitPostL1
 
 /-!
 # Covariance boundary for the physical tail permutation orbit
@@ -21,6 +23,8 @@ signed exact-error auxiliary branch only; no assertion about the actual or
 upper error is made.  This file also does not prove physical transport,
 configuration coherence, integrability, or an infinite-series interchange.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

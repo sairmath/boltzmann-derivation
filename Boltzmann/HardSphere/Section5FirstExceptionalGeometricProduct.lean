@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
-import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalPositiveIntegral
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+public import Boltzmann.HardSphere.Section5GeometricCSourceWeight
 
 /-!
 # The first exceptional source in the original geometric piece product
@@ -11,6 +13,8 @@ the original marked source input and literal forest. The existing nonroot
 coordinate map and one-point product volume then give the SAME whole-Q
 majorant. No geometric measurability or finite-integral premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ private theorem insert_read {d : ℕ}
     insertConfiguration (embedding sequence) localInput z
         (Identity.equivFin (equation588PieceLineToCandidateRaw sequence piece line)) = localInput line.val := by
   change insertConfiguration (embedding sequence) localInput z (embedding sequence line.val) = _
-  rw [insertConfiguration, dif_pos ⟨line.val, rfl⟩]
+  rw [insertConfiguration, dite_eq_left ⟨line.val, rfl⟩]
   exact congrArg localInput
     ((Equiv.ofInjective (embedding sequence) (embedding sequence).injective).symm_apply_apply line.val)
 
@@ -130,9 +134,9 @@ private theorem tensor_read {d : ℕ} (fA : PhasePoint d → ℝ)
   change (∏ line, value line) = _
   rw [← Fintype.prod_subtype_mul_prod_subtype selected value]
   have selectedOne : (∏ line : {line // selected line}, value line.1) = 1 :=
-    Finset.prod_eq_one (fun line _ => if_pos line.2)
+    Finset.prod_eq_one (fun line _ => ite_eq_left line.2)
   rw [selectedOne, one_mul]
-  exact Finset.prod_congr rfl (fun line _ => if_neg line.2)
+  exact Finset.prod_congr rfl (fun line _ => ite_eq_right line.2)
 
 include first in
 private theorem literalInput_insert {d : ℕ} (tau : PositiveLayerWidth) (epsilon : ℝ)

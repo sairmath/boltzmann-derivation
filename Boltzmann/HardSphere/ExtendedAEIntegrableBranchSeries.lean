@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
-import Boltzmann.Molecule.PhysicalPriorityBranchTransferIntegral
-import Boltzmann.Molecule.IntegrableBranchSeries
+module
+
+public import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
+public import Boltzmann.Molecule.PhysicalPriorityBranchTransferIntegral
+public import Boltzmann.Molecule.IntegrableBranchSeries
 
 /-!
 # Actual E-priority branch series: absolute convergence and integral laws
@@ -27,6 +29,8 @@ The raw selected-flow fiber has already been identified almost everywhere
 by a separate exact equivalence; regrouping that raw real fiber into this
 series still requires its own absolute-summability and reindexing proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14GoodPairSeparation
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
-import Boltzmann.Estimates.Section14TerminalThirtyThreeTestGain
+module
+
+public import Boltzmann.Molecule.Section14GoodPairSeparation
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeTestGain
 
 /-!
 # A good actual 33A terminal gives the original input its paper epsilon gain
@@ -11,6 +13,8 @@ then applies with the paper's exact upsilon. The kernel is chosen before
 all tests and boundaries; its joint law and every-input readback remain.
 This consumes terminal goodness, not an assumed analytic estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

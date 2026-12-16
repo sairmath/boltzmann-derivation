@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutIncidence
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutIncidence
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # Associated variables on the actual cut edges
@@ -10,6 +12,8 @@ times remain literal. The support below is the exact image of the supplied
 input support under this map. No product decomposition, measure equivalence,
 or independent choice of the duplicated variables is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

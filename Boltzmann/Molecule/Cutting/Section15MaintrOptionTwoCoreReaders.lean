@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrUpExecution
-import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpExecution
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponent
 
 /-!
 # Actual saved-core readers for both complete Option 2 executors
@@ -10,6 +12,8 @@ The exact recorded main actions update the original-coordinate reader;
 the two proved surviving-set equalities only transport its index. No
 independent carrier, coordinate map, or physics compatibility is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

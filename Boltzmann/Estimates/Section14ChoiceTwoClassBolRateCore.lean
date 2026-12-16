@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section14TErrorZeroClassRate
-import Boltzmann.Estimates.Section14ExactTGaussianClock
-import Boltzmann.Molecule.Section14GainPackage
-import Boltzmann.HardSphere.ExactDefinition320TFinite
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Basic.Definition16Sequences
+module
+
+public import Boltzmann.Estimates.Section14TErrorZeroClassRate
+public import Boltzmann.Estimates.Section14ExactTGaussianClock
+public import Boltzmann.Molecule.Section14GainPackage
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Basic.Definition16Sequences
 
 /-!
 # The generic package-level (14.28) core (node B5, shared with B6a/B6b)
@@ -47,6 +49,8 @@ obligation of node B5 (to be proved from the sided-spine composition of node B4
 and the single-atom native estimates). No estimate is assumed by any
 declaration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.RealScaleSource
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleSource
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # Original real error-F source with the retained clause-(1a) bounds
@@ -19,6 +21,8 @@ to equal its actual integer cluster count, so taking its ceiling preserves
 the unique saturated component EXACTLY. No modified recurrence or epsilon
 is substituted; the earlier broad committed parse is left intact.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

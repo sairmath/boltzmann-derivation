@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
 
 /-!
 # Exact original integrated-edge chart for the affected vector chains
@@ -13,6 +15,8 @@ nonfixed carrier. No count-based replacement carrier is introduced.
 The chart is only a coordinate statement; it supplies no claim that a
 vector-only chain measure is the complete paper contact/flux/Q operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

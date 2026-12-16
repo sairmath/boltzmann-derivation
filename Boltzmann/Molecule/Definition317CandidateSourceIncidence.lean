@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317CandidateSourceParticles
-import Boltzmann.Molecule.LayerCutSubmoleculeRealization
-import Boltzmann.Molecule.SubmoleculeRealizationComposition
-import Boltzmann.Molecule.ComponentRestrictionSubmoleculeRealization
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceParticles
+public import Boltzmann.Molecule.LayerCutSubmoleculeRealization
+public import Boltzmann.Molecule.SubmoleculeRealizationComposition
+public import Boltzmann.Molecule.ComponentRestrictionSubmoleculeRealization
 
 /-!
 # Original ambient incidence of the source-particle candidate cut
@@ -18,6 +20,8 @@ not yet a relative history witness against the original single-layer source
 piece: its local layers, particle labels and physical history still need
 the corresponding proved transports, rather than an assumed identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

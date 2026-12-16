@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 
 /-!
 The genuine one-atom mixed kernel restores the same complete local state
@@ -6,6 +8,8 @@ from its actual fixed restriction and serial phases, changing only its
 signed clock. This coordinate lemma is consumed by the actual cut-reader
 proof; it is not a supplied source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

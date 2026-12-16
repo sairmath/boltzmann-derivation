@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingContactTubeVolume
-import Boltzmann.HardSphere.AffineTubeLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingContactTubeVolume
+public import Boltzmann.HardSphere.AffineTubeLogCoefficient
 
 /-!
 # A linear-width bound for the original incoming contact tube
@@ -14,6 +16,8 @@ cutoff is assumed. The literal second-contact set and fixed data remain.
 This supplies the incoming C/O branch's inverse-axis slice for the
 native affine-time estimate, not a two-atom cut or source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

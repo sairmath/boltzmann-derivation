@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.IntervalDuhamel
-import Boltzmann.Kinetic.CollisionRealIntegral
+module
+
+public import Boltzmann.Kinetic.IntervalDuhamel
+public import Boltzmann.Kinetic.CollisionRealIntegral
 
 /-!
 # The finite interval solution satisfies the literal signed Duhamel formula
@@ -15,6 +17,8 @@ outside-time finiteness, solution existence or Maxwellian estimate is inferred.
 The inner integral uses the unchanged full-sphere measure and positive kernel,
 followed by the velocity integral and then the elapsed-time integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

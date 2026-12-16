@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
-import Boltzmann.Molecule.Section14RetainedPhaseShift
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14RootBoundaryInput
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.AssociatedIntegralNaturality
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
+public import Boltzmann.Molecule.Section14RetainedPhaseShift
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14RootBoundaryInput
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
 
 /-!
 # A NoTwo violation has zero retained fixed-top Section 14 mass at every root
@@ -31,6 +33,8 @@ every root phase, for every signed density, layer width and positive radius.
 No realizing trajectory, no time injectivity and no regularity premise is
 used; the original molecule, kernel, input and time domain are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -194,7 +198,7 @@ theorem section14TopFixedKernel_inputQ_lintegral_eq_zero_of_not_noTwo {d : ℕ} 
           ((M.section14RootBoundary_timeDomain_iff uniqueRoot connected hasAtom tau state.2).mpr member)
       have value : M.data.section14InputQ tau g state = 0 := by
         unfold MoleculeData.section14InputQ
-        exact if_neg outside
+        exact ite_eq_right outside
       rw [value, abs_zero, ENNReal.ofReal_zero]
   rw [supported, lintegral_indicator measurableE, Measure.restrict_eq_zero.mpr zero,
     lintegral_zero_measure]

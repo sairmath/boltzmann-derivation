@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.CertifiedFirstEventSourceCriterion
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
-import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
-import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
-import Boltzmann.Molecule.Definition73OneCollisionFullReduction
+module
+
+public import Boltzmann.HardSphere.CertifiedFirstEventSourceCriterion
+public import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+public import Boltzmann.HardSphere.Section14ActualOneAtomGeometry
+public import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
+public import Boltzmann.Molecule.Definition73OneCollisionFullReduction
 
 /-!
 # The actual sole-C collision on its original particle subset
@@ -19,6 +21,8 @@ single-C BODY construction. The original subset, physical particle labels,
 incoming event value and ordered C serial output are retained. No BODY,
 operator, kernel or selected-flow equality is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -298,7 +302,7 @@ private theorem actual_collision_tail
       ⟨left, right, otherNormal, rfl, atNext.precollisional⟩
     have contact := sole_pair_precollision first second cover _ pairContact
     rw [read] at contact
-    simp only [if_neg different.symm] at contact
+    simp only [ite_eq_right different.symm] at contact
     exact singleC_serialOutput_noLaterPrecollision certificate.diameter_positive phases incoming radius
       (by exact_mod_cast nextMember.2.le) contact
   refine ⟨noSecond, ?_⟩
@@ -480,13 +484,13 @@ theorem ae_actualSingleC_partialTrajectory_read
   · intro query bounded line
     rw [read query line]
     by_cases before : query ≤ event
-    · rw [if_pos before, trajectoryPrefixEquivalent_iff.mp beforeEvent query before]
+    · rw [ite_eq_left before, trajectoryPrefixEquivalent_iff.mp beforeEvent query before]
       rw [freeContinuation_zero_read]
       change Kinetic.freeTransport (query : ℝ)
         (input (M.lineToSubsetIndexEquiv (Identity.equivFin line))) = _
       rw [inputRead line]
     · have after : event < query := lt_of_not_ge before
-      rw [if_neg before, tail query ⟨after, bounded⟩]
+      rw [ite_eq_right before, tail query ⟨after, bounded⟩]
       have selectedFirst : M.lineToSubsetIndexEquiv (Identity.equivFin line) = firstParticle ↔ line = first :=
         ⟨fun same => Identity.equivFin.injective (M.lineToSubsetIndexEquiv.injective same),
           fun same => congrArg (fun line => M.lineToSubsetIndexEquiv (Identity.equivFin line)) same⟩

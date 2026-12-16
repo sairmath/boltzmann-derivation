@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
 
 /-!
 # The first actual two-mark region for Stage 5's 3COMPUP
@@ -9,6 +11,8 @@ atom has at most one live bottom port under the C-top condition, including
 O-atoms by their regular serial geometry. The resulting connected region
 contains exactly two marks and is closed under current surviving children.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,14 +70,14 @@ theorem p1218_liveChildren_mark_card_le_two
           | bottom => exact False.elim (otherSide h)
         exact noTop p (owner ▸ alive) (owner ▸ kind) side
       exact congrArg Subtype.val (injective equal)
-    simpa only [if_pos three] using (show children.card + 1 ≤ 2 by omega)
+    simpa only [ite_eq_left three] using (show children.card + 1 ≤ 2 by omega)
   · have member (a : ↥children) : f a ∈ M.bottomPortsAt n :=
       (M.mem_bottomPortsAt n (f a)).mpr ⟨(spec a).1, (spec a).2.1⟩
     have count := Fintype.card_le_of_injective
       (fun a : ↥children => (⟨f a, member a⟩ : ↥(M.bottomPortsAt n)))
       (fun _ _ equal => injective (congrArg Subtype.val equal))
     simp only [Fintype.card_coe, M.card_bottomPortsAt bottom n] at count
-    simpa only [if_neg three, Nat.add_zero] using count
+    simpa only [ite_eq_right three, Nat.add_zero] using count
 
 /-- Definition 13.6's first region selection in the actual UP direction.
 Connectivity and child closure both use surviving bonds in the same state,

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
-import Boltzmann.Molecule.Definition92ActualCrossVelocityAEConstraint
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
+public import Boltzmann.Molecule.Definition92ActualCrossVelocityAEConstraint
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # Original small-axis C cross-contact support gives a source gain
@@ -27,6 +29,8 @@ L1, interval or source-law premise is added. The original second-clock witness r
 explicit: reconstructing it and proving the mixed-fixed cutting law (9.26)
 are separate. No physical Delta or full Proposition 9.3 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFarPayment
-import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFarPayment
+public import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 
 /-!
 # A finite measurable splitting by the actual reached far identities
@@ -10,6 +12,8 @@ identities. Exact distance transport identifies it with the existing
 native far set. Every profile cell is measurable, and its finite code
 therefore supplies an actual Definition 8.9 classifier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem q1217_actual_far_profile_cell_measurable (M : LabeledMolecule)
           initialLinkPairDistance (fun ending => (state.1 ending.val).1)
             (initialLinkReplacementBottomEndpoints M lowest candidate edge.val)} := by
     ext state
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, q1217ActualFarProfile,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, q1217ActualFarProfile,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]
@@ -107,6 +111,6 @@ theorem q1217_actual_far_splitting_measurable (M : LabeledMolecule)
     ((Fintype.equivFin _).symm code)
   convert cell using 1
   ext state
-  exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply
+  exact (Fintype.equivFin _).eq_symm_apply.symm
 
 end Boltzmann.HardSphere

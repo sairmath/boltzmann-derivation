@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop97ActualProfileOwnerFamily
-import Boltzmann.Estimates.Prop97ActualNativePrimitivePortGain
-import Boltzmann.Estimates.Prop97ActualUniformChoiceOneGoodCount
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualProfileOwnerFamily
+public import Boltzmann.Estimates.Prop97ActualNativePrimitivePortGain
+public import Boltzmann.Estimates.Prop97ActualUniformChoiceOneGoodCount
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 
 /-!
 # Actual gain of the entire same-profile owner family
@@ -19,6 +21,8 @@ The original physical cell may be smaller than the native output preimage:
 uniform certificates restrict to that same cell without dropping any pair.
 No new profile, tally, refiner or reference state chooses the family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

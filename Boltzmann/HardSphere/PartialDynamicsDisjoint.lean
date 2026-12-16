@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PartialDynamics
+module
+
+public import Boltzmann.HardSphere.PartialDynamics
 
 /-!
 # Disjoint partial dynamics
@@ -9,6 +11,8 @@ composition.  It deliberately stops at flow maps: commutation of the
 corresponding fiber-sum operators additionally requires a justified
 interchange of the two fiber sums and is not inferred here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

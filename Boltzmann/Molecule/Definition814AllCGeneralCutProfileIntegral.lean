@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814AllCCutRawReadback
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition814AllCCutRawReadback
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Original all-C profiles on the actual general-cut output carriers
@@ -18,6 +20,8 @@ derives paired L1 from original L1, without separate output assumptions.
 This is regularized ordinary integration, not native singular composition,
 unrestricted Delta or general Proposition 8.14 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -161,8 +165,8 @@ theorem lintegral_allC_generalCut_profileFlux_ordered (d : ℕ)
       have ordered := lintegral_generalCutAnchoredOutput_profileFlux_ordered
         data wellFormed selection d originalFixed original epsilon profiles measurableProfiles
         (fun input => Q (originalChart.symm input)) (hQ.comp originalChart.symm.measurable)
-      convert ordered using 1 <;> simp only [wholeDensity, inverse, original, parameters]
-      rfl
+      convert ordered using 1
+      simp only [inverse, original]
 
 set_option maxHeartbeats 800000 in
 /-- Paired native-coordinate L1 is DERIVED from original L1 before signed

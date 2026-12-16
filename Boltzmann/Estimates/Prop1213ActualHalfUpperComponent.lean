@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213HalfUpperCrossingLoss
-import Boltzmann.Estimates.Prop1213ActualUpperNumeric
+module
+
+public import Boltzmann.Estimates.Prop1213HalfUpperCrossingLoss
+public import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 
 /-!
 # Actual upper-fiber cost for the corrected half-rho selector
@@ -10,6 +12,8 @@ SAME O-prefix budget. Combine these genuine source bounds with the actual
 half-selector crossing and recollision estimates, keeping its literal
 upper fiber and original full rho throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

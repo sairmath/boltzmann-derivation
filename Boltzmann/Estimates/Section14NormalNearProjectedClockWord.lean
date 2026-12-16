@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NormalNearClockWord
-import Boltzmann.Molecule.ActualProjectedClockDomain
+module
+
+public import Boltzmann.Estimates.Section14NormalNearClockWord
+public import Boltzmann.Molecule.ActualProjectedClockDomain
 
 /-!
 # Normal and near branches consume the same original projected strict clocks
@@ -9,6 +11,8 @@ Three terminals. All original parent constraints, including those involving
 omitted times, stay in the existential projection of the original D.
 Consumer: the original clock budget in14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -118,7 +122,7 @@ private theorem clockMask_volume {data : MoleculeData} {wf : data.WellFormed}
       funext atom
       change (Function.updateFinset (fun _ => (0 : ℝ)) three times)
         (e.symm atom.val) = chart times atom
-      rw [Function.updateFinset, dif_pos (retained_member e two atom)]
+      rw [Function.updateFinset, dite_eq_left (retained_member e two atom)]
       obtain ⟨i, equality⟩ := (retainedEquiv e two).surjective atom
       subst atom
       rw [MeasurableEquiv.piCongrLeft_apply_apply]

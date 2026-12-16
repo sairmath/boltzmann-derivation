@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Atom-bearing complete components have no empty spectators
@@ -17,6 +19,8 @@ physical history, new restriction constructor or source measure is used.
 Components not selected by the singleton restriction are not discarded from
 the original molecule. In particular isolated empty edges remain allowed there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

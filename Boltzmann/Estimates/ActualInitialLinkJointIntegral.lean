@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualOriginalLinkEndpoints
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+module
+
+public import Boltzmann.Estimates.ActualOriginalLinkEndpoints
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
 
 /-!
 # The retained original link in the SAME native component joint integral
@@ -10,6 +12,8 @@ is used directly for that test. No event factorization, finite mass,
 component distinctness, earlier order or quantitative gain is assumed.
 This scratch consumer is uncompiled until ROOT records a strict receipt.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,10 +81,10 @@ theorem normalized_actualSource_originalLink_joint_test_le
   have measurableRead : Measurable read := by
     dsimp only [read, restriction,
       ComponentRestrictionRealization.pullbackAllEdgeRealAssociatedState]
-    exact measurable_pi_lambda _ fun c =>
-      (measurable_pi_lambda _ fun e =>
+    exact Measurable.of_eval fun c =>
+      (Measurable.of_eval fun e =>
         (measurable_pi_apply ((restriction c).edgeEquiv.symm e).1).comp measurable_fst).prodMk
-      (measurable_pi_lambda _ fun atom =>
+      (Measurable.of_eval fun atom =>
         (measurable_pi_apply ((restriction c).atomEquiv.symm atom).1).comp measurable_snd)
   have positionMeasurable (b : data.incidence.BottomEnd) :
       Measurable (fun states : (∀ c : data.incidence.MoleculeComponent,

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RadialContactKernel
-import Boltzmann.Molecule.Definition73RadialContactDilation
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactKernel
+public import Boltzmann.Molecule.Definition73RadialContactDilation
 
 /-!
 # Definition 7.3: exact incoming surface-contact/time dilation
@@ -20,6 +22,8 @@ real-time Haar dilation; no sphere normalization or finite observable is
 assumed. This identity does not extract a fixed-radius disintegration from
 an aggregate or construct the global associated Delta distribution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

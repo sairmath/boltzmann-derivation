@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FixedTopSpineFlat
-import Boltzmann.Molecule.SmallSoleComponentIso
-import Boltzmann.Molecule.ActualEmptyCutCollapse
-import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopSpineFlat
+public import Boltzmann.Molecule.SmallSoleComponentIso
+public import Boltzmann.Molecule.ActualEmptyCutCollapse
+public import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
 
 /-!
 # One atom per terminal, in the peel order (node B4, F2)
@@ -25,6 +27,8 @@ by induction on the sided spine:
 Only the actual cut tree, its literal terminal enumeration and its literal
 atom partition are used; no fixed-top, step-law or analytic hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -318,11 +322,11 @@ theorem peel_order
         preimage
       rw [decoded] at owner
       rw [owner, terminalEquivFin_inr, Fin.val_natAdd,
-        leaf_index_zero _ _ fixedSmall fixedNoEmpty, List.idxOf_append, if_neg siteNotMem,
+        leaf_index_zero _ _ fixedSmall fixedNoEmpty, List.idxOf_append, ite_eq_right siteNotMem,
         List.idxOf_cons_self, List.length_map, count, Nat.add_zero, Nat.zero_add]
     · obtain ⟨preimage, rfl⟩ := exists_free_decode (wf := wf) site atom different
       rw [terminalOfOriginalAtom_cut_inl, terminalEquivFin_inl, Fin.val_castAdd, index preimage,
-        List.idxOf_append, if_pos (List.mem_map.mpr ⟨preimage, complete preimage, rfl⟩)]
+        List.idxOf_append, ite_eq_left (List.mem_map.mpr ⟨preimage, complete preimage, rfl⟩)]
       exact (idxOf_map_of_injective (free_decode_injective site) atoms preimage).symm
 
 end Peel

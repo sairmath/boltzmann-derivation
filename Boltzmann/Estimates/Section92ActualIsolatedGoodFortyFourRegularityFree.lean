@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
-import Boltzmann.Estimates.Prop1217ActualPairRestrictionBridgeRegularityFree
-import Boltzmann.Estimates.RegularityFreeFortyFourStrongCloseDispatch
-import Boltzmann.Estimates.Section92ActualIsolatedGoodEventMass
+module
+
+public import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
+public import Boltzmann.Estimates.Prop1217ActualPairRestrictionBridgeRegularityFree
+public import Boltzmann.Estimates.RegularityFreeFortyFourStrongCloseDispatch
+public import Boltzmann.Estimates.Section92ActualIsolatedGoodEventMass
 
 /-!
 # The good `{44}` event mass for every weak-good `{44}` (no regularity)
@@ -39,6 +41,8 @@ raw `{33A}` afterfix reading, the bond, a single component) are hypotheses on
 the piece, as in `Section92ActualIsolatedGoodEventMass`; they are not derived
 from `IsGoodFortyFour` here. No whole (9.78) rate or Proposition 9.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,9 +117,9 @@ private theorem slotEdge_of_slotPort {M : RawIncidence} {atom : M.Atom}
     (if side = .bottom then presentation.bottomEdgeAtSlot slot
       else presentation.topEdgeAtSlot slot) = M.portEdge port := by
   by_cases onBottom : side = .bottom
-  · rw [if_pos onBottom] at anchor ⊢
+  · rw [ite_eq_left onBottom] at anchor ⊢
     exact congrArg M.portEdge anchor
-  · rw [if_neg onBottom] at anchor ⊢
+  · rw [ite_eq_right onBottom] at anchor ⊢
     exact congrArg M.portEdge anchor
 
 private theorem oriented_pair_integrable_norm_bound

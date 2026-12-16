@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnTrace
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnTailReader
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoveragePrefix
-import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnTrace
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnTailReader
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoveragePrefix
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessSource
 
 /-!
 # The full selective MAINTRDN tree on one original combined cell
@@ -14,6 +16,8 @@ then the unchanged original terminal sweeps are grafted at its exact saved
 reader. All residual leaves keep their chronological places. No native
 inventory, final output gain or reversed physical profile is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

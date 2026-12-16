@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootAtom
+module
+
+public import Boltzmann.Molecule.Section14RootAtom
 
 /-!
 # Proposition 14.2: the twist with the intrinsic original root
@@ -7,6 +9,8 @@ Use the original unique root line to produce n_rt and the common shape
 class to select the highest outsider. The resulting C/O change depends on
 no additional pointing and respects the original labeled isomorphisms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

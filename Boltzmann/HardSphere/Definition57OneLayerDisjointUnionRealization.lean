@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.DisjointUnion
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.DisjointUnion
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # Actual one-layer disjoint-union carriers for equation (5.14)
@@ -21,6 +23,8 @@ not assert that the associated transport, the truncated multiplier, the
 allowed-prime multiplier, or the artificial Penrose operator respects this
 union, and hence does not yet prove the operator identity in equation (5.14).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

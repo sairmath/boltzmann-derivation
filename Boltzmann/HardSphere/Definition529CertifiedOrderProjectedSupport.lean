@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition57CertifiedOverlapSupport
-import Boltzmann.HardSphere.Definition514LabeledAssociatedSupportFactorization
-import Boltzmann.HardSphere.Definition529AllowedPrimeComponentOwnership
+module
+
+public import Boltzmann.HardSphere.Definition57CertifiedOverlapSupport
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedSupportFactorization
+public import Boltzmann.HardSphere.Definition529AllowedPrimeComponentOwnership
 
 /-!
 # The original retained certified order factor as projected support
@@ -19,6 +21,8 @@ component truncated partial trajectories.  No local-flow compatibility,
 paper overlap-time identification, or complete equation-(5.59) factorization
 is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

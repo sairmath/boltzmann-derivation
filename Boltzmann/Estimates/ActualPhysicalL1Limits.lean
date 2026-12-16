@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualPhysicalL1Continuity
+module
+
+public import Boltzmann.Estimates.ActualPhysicalL1Continuity
 
 /-!
 # Literal integral limits of the actual physical solution slices
@@ -24,6 +26,8 @@ equation. Each base time is fixed separately; no common all-times phase
 exceptional set, physical Lipschitz claim, lattice cover, dimension bound,
 gradient assumption or restarted solution is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

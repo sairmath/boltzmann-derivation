@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFixedTopCExternalPositionEventGain
-import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCExternalPositionEventGain
+public import Boltzmann.Estimates.ActualOneFixedTopLayerBound
 
 /-!
 # Original C external-position weights on the actual fixed-TOP0 source
@@ -24,6 +26,8 @@ fixed speed, finite mass, input L1, source law or ambient-AE premise is
 supplied. This C-only weighted external estimate is not an O result,
 own-norm/profile theorem, physical operation identity or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

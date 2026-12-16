@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
-import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
-import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
+module
+
+public import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+public import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
+public import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
 
 /-!
 # Sequence-interface compatibility from supported incoming labels
@@ -26,6 +28,8 @@ not. No first-piece incoming or H0 label obligation is introduced.
 These are exact input bridges, not coarse source-class independence,
 a full global molecule isomorphism, reverse coverage, enumeration, or (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

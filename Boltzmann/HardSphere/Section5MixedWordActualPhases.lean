@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MixedEventWord
-import Boltzmann.HardSphere.Section5MixedWordOriginalFrontier
-import Boltzmann.HardSphere.Section5MixedWordGapPhases
+module
+
+public import Boltzmann.HardSphere.Section5MixedEventWord
+public import Boltzmann.HardSphere.Section5MixedWordOriginalFrontier
+public import Boltzmann.HardSphere.Section5MixedWordGapPhases
 
 /-!
 # Actual original phases on the merged C/O word
@@ -10,6 +12,8 @@ prefix. Its proved C update and O identity give locality on the exact
 physical word. Consequently the literal gap assignment has both original
 incoming and outgoing event readers without any phase-alignment premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

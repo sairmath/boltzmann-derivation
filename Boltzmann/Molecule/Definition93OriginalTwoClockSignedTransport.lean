@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoClockResidualChart
-import Boltzmann.Molecule.Definition93OriginalTwoClockResidualMeasure
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.Topology.Algebra.Support
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoClockResidualChart
+public import Boltzmann.Molecule.Definition93OriginalTwoClockResidualMeasure
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.Algebra.Support
 
 /-!
 # Compact tests and signed transport in the original two-clock chart
@@ -21,6 +23,8 @@ totalized Bochner integral; the separate L1 theorem supplies its genuine
 integrability when the transformed product is integrable. No singular
 zero-fiber evaluation, contact source law, or complete gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

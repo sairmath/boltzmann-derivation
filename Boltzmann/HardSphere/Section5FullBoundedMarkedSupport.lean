@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedExtension
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
-import Boltzmann.HardSphere.Equation588FullPiecesLayerCutRecovery
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedExtension
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+public import Boltzmann.HardSphere.Equation588FullPiecesLayerCutRecovery
 
 /-!
 # Support of the existing full-bounded marked Penrose weights
@@ -21,6 +23,8 @@ Identifying that family with the physical recurrence, assembling its iterated
 weights, and descending the resulting sum to the original exact-F root fiber
 are separate obligations. No such identification is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

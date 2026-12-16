@@ -1,7 +1,9 @@
-import Mathlib.Data.NNReal.Basic
-import Mathlib.Algebra.Group.Equiv.Basic
-import Mathlib.Algebra.Group.Commute.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Data.NNReal.Basic
+public import Mathlib.Algebra.Group.Equiv.Basic
+public import Mathlib.Algebra.Group.Commute.Basic
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Algebraic real-time extension of a nonnegative-time permutation semigroup
@@ -11,6 +13,8 @@ permutations. No physical inverse, trajectory existence, measurability or
 measure preservation is assumed or concluded here. Such properties must
 be proved separately for any intended hard-sphere application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

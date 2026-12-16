@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalFreeFlightComparison
-import Boltzmann.HardSphere.AlexanderOriginalBranchChronology
-import Boltzmann.HardSphere.AlexanderOneCollisionSeparation
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalFreeFlightComparison
+public import Boltzmann.HardSphere.AlexanderOriginalBranchChronology
+public import Boltzmann.HardSphere.AlexanderOneCollisionSeparation
 
 /-!
 # Recognizing a one-collision chronology along an actual original trajectory
@@ -10,6 +12,8 @@ contact exclusion and the proved minimal-actual-event comparison theorem.
 The collision value is incoming, and the closed horizon endpoint is kept.
 No freely continued comparison path is certified as a global original.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

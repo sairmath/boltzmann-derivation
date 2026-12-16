@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
-import Boltzmann.HardSphere.Definition514AssociatedOverlapIncidenceTransport
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
+public import Boltzmann.HardSphere.Definition514AssociatedOverlapIncidenceTransport
 
 /-!
 # Literal same-clock overlap order on the actual Definition-5.14 components
@@ -15,6 +17,8 @@ No pre-collision times, partial dynamics, certified `Unit` order, or Penrose
 operators are identified here.  In particular, this is the unconditional
 incidence-and-clock logical splitting, not a physical equation-(5.59) claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualBandPLAscent
-import Boltzmann.Estimates.Prop1213ActualThinRangeCount
-import Boltzmann.Estimates.Prop1213ActualEta
+module
+
+public import Boltzmann.Estimates.Prop1213ActualBandPLAscent
+public import Boltzmann.Estimates.Prop1213ActualThinRangeCount
+public import Boltzmann.Estimates.Prop1213ActualEta
 
 /-!
 # Original Y-complement numerical count on the same actual target
@@ -9,6 +11,8 @@ Use the actual band ascent, actual upper-slice count and original eta
 minimum/stopping argument. All five printed terms are bounded on the SAME
 target and selector, with no assumed PL, eta, or final component estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

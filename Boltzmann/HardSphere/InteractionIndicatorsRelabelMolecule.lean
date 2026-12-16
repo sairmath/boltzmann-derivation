@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.InteractionIndicators
-import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
-import Boltzmann.HardSphere.PenroseOperatorBridge
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
+public import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
+public import Boltzmann.HardSphere.PenroseOperatorBridge
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Relabeling a one-layer C-molecule by an ambient permutation
@@ -17,6 +19,8 @@ trajectory covariance of relabeled molecules.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

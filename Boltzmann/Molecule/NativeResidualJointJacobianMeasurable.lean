@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.NativeTerminalPositionJointInverse
-import Mathlib.Analysis.Calculus.FDeriv.Equiv
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Mathlib.Topology.Instances.Matrix
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionJointInverse
+public import Mathlib.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The actual residual Jacobian on the joint separated domain
@@ -20,6 +22,8 @@ assumed. This is a parameter-measurability prerequisite, not a density,
 physical fixed-fiber or source identity. The zero extension makes no claim
 about the actual derivative outside the separated domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,10 +154,10 @@ theorem measurable_abs_det_nativeResidualMap_on_separatedDomain
     measurableSet_separatedDomain epsilon gamma delta refF refG
   let J := fun z : Parameters refF refG × Velocity d =>
     ENNReal.ofReal |(fderiv ℝ (f z.1) z.2).det|
-  have onDomainEq : A.restrict (A.indicator J) = fun z : A => J z.1 := by
+  have onDomainEq : A.domRestrict (A.indicator J) = fun z : A => J z.1 := by
     funext z
     exact Set.indicator_of_mem z.2 J
-  have offDomainEq : Aᶜ.restrict (A.indicator J) = fun _ : ↥(Aᶜ) => (0 : ℝ≥0∞) := by
+  have offDomainEq : Aᶜ.domRestrict (A.indicator J) = fun _ : ↥(Aᶜ) => (0 : ℝ≥0∞) := by
     funext z
     exact Set.indicator_of_notMem z.2 J
   apply measurable_of_restrict_of_restrict_compl measurableA

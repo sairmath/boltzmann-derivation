@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
 
 /-!
 # Exact conditional integration and atom-output history coordinates
@@ -21,6 +23,8 @@ identity is specialized to a fixed bottom fiber, and no volume preservation,
 singular measure identity, chronological restriction, physical realization,
 or global Delta product is asserted here. No schedule is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -103,7 +107,7 @@ def definition73ConditionalHistoryMeasurableEquiv
         funext atom
         simp }
   measurable_toFun := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro atom
     exact (((measurable_pi_apply (definition73TopSlotsEquivIntegrationEdge
         hpath presentations (atom, 0))).comp measurable_fst).prodMk
@@ -112,14 +116,14 @@ def definition73ConditionalHistoryMeasurableEquiv
       ((measurable_pi_apply atom).comp measurable_snd)
   measurable_invFun := by
     apply Measurable.prodMk
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro edge
       dsimp only
       by_cases hslot :
           ((definition73TopSlotsEquivIntegrationEdge hpath presentations).symm edge).2 = 0
-      · simp only [if_pos hslot]
+      · simp only [ite_eq_left hslot]
         fun_prop
-      · simp only [if_neg hslot]
+      · simp only [ite_eq_right hslot]
         fun_prop
     · fun_prop
 

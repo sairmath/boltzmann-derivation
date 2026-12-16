@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
-import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
+module
+
+public import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
+public import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 
 /-!
 # Conditional atom-free obstruction in a fixed Definition-3.20 root fiber
@@ -38,6 +40,8 @@ supply occurring and crossing lines and the four representative clauses; and
 equation (3.17), printed page 34, restricts the regular-`F` sum to the literal
 condition `r(M) = H`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

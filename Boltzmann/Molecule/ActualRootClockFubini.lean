@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualRootedDescendantPartition
-import Boltzmann.Molecule.ActualRootClockDomain
-import Mathlib.MeasureTheory.Integral.Marginal
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
+public import Boltzmann.Molecule.ActualRootClockDomain
+public import Mathlib.MeasureTheory.Integral.Marginal
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 /-!
 # Actual root-coordinate clock Fubini
@@ -21,6 +23,8 @@ No binary branching, integrability, precomputed volume, source kernel,
 projected-volume estimate or final descendant-factor formula is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ theorem measurableSet_descendantClockDomain
     MeasurableSet (descendantClockDomain M root a b) := by
   have openDomain : IsOpen (descendantClockDomain M root a b) := by
     unfold descendantClockDomain
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isOpen_iInter_of_finite fun atom => ?_).inter ?_
     · exact (isOpen_lt continuous_const (continuous_apply atom)).inter
         (isOpen_lt (continuous_apply atom) continuous_const)

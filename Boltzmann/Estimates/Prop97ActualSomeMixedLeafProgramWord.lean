@@ -1,17 +1,19 @@
-import Boltzmann.Estimates.Prop97ActualLeafReplacementWord
-import Boltzmann.Estimates.Prop97ActualHalfSomeWeakCellWord
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafReplacementWord
+public import Boltzmann.Estimates.Prop97ActualHalfSomeWeakCellWord
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
 
 /-!
 # The actual SOME mixed leaf-program Word
@@ -23,6 +25,8 @@ keeps the original classifier, prefix and clocks. Local readers identify
 this actual leaf with the same existing replacement/weak program leaf;
 they perform no second execution, tally choice or classifier refinement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,7 +154,7 @@ private theorem mixed_weak_tree
   let old := actualSomeMixedLeafProgramOldLeaf input word originalD weak replacements leaf
   change (if weak old = true then leafWeakWitnessProgram input word originalD replacements old
     else leafReplacementProgram word replacements old) = leafWeakWitnessProgram input word originalD replacements old
-  exact if_pos selected
+  exact ite_eq_left selected
 
 /-- The corresponding published weak leaf reads this identical local
 program. This is a branch cast, not another execution or Word choice. -/
@@ -257,7 +261,7 @@ private theorem mixed_cutting_tree
   let old := actualSomeMixedLeafProgramOldLeaf input word originalD weak replacements leaf
   change (if weak old = true then leafWeakWitnessProgram input word originalD replacements old
     else leafReplacementProgram word replacements old) = leafReplacementProgram word replacements old
-  exact if_neg selected
+  exact ite_eq_right selected
 
 /-- The corresponding published cutting leaf reads this identical local
 program. This is a branch cast, not another execution or Word choice. -/
@@ -376,7 +380,7 @@ theorem actual_some_mixed_cutting_program_isCuttingSequence
       Option (word.target old.1).incidence.proposition1217Tally)
     (old : Leaf word) (selected : weak old ≠ true) :
     (q97ActualSomeMixedLeafProgram input word originalD weak replacements old).IsCuttingSequence := by
-  rw [q97ActualSomeMixedLeafProgram, if_neg selected]
+  rw [q97ActualSomeMixedLeafProgram, ite_eq_right selected]
   cases replaced : replacements old with
   | none =>
       simpa only [leafReplacementProgram, replaced] using old.2.forcedProgram_isCuttingSequence
@@ -402,7 +406,7 @@ theorem actual_some_mixed_weak_program_eq
         ((word.trace old.1).target_isFull input.full)
         (q1218_actual_prefix_splittingData (word.trace old.1)
           (q97ActualFreeSparseSourceData source.molecule.data originalD)) tally := by
-  simp only [q97ActualSomeMixedLeafProgram, if_pos selected, leafWeakWitnessProgram, replaced]
+  simp only [q97ActualSomeMixedLeafProgram, ite_eq_left selected, leafWeakWitnessProgram, replaced]
 
 /-- Genuine old legality and whole-start executions imply legal cutting
 and once-gain payment for the single mixed Word, including empty atoms. -/

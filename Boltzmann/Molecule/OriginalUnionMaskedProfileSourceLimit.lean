@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalUnionRegularSourceLimit
-import Boltzmann.Molecule.ActualUnionProductProfile
+module
+
+public import Boltzmann.Molecule.OriginalUnionRegularSourceLimit
+public import Boltzmann.Molecule.ActualUnionProductProfile
 
 /-!
 # Original union-masked local profiles converge to the regular joint source
@@ -25,6 +27,8 @@ The nonfull target is the actual joint pushforward, not an independently
 conditioned fixed-end fiber. No full mixed-fixed operator claim is made.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

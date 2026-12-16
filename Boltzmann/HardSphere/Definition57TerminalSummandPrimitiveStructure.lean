@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57TerminalPrecedes
-import Boltzmann.HardSphere.Definition57TerminalPrimitiveStructure
+module
+
+public import Boltzmann.HardSphere.Definition57TerminalPrecedes
+public import Boltzmann.HardSphere.Definition57TerminalPrimitiveStructure
 
 /-!
 # Primitive structure of literal terminal summands
@@ -10,6 +12,8 @@ then assembles the small top-level package.  Every raw map is the literal
 coproduct injection.  No recursive target or source-deletion coherence is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,6 @@ theorem definition57TerminalDisjointUnionClusterPrimitiveLayerEndLaws_inl
           (RawIncidence.inlLine left.incidence right.incidence line.1)) =
       FinishLayer.exactCode (left.layers.finishLayer line.1)
     rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-    rfl
   bottomEnd_edge_map _ := rfl
   topEnd_edge_map _ := rfl
 
@@ -140,7 +143,6 @@ theorem definition57TerminalDisjointUnionClusterPrimitiveLinkOrderRootLaws_inl
       left.layers.IsRootLine line.1
     unfold LayerData.IsRootLine
     rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-    rfl
 
 /-- Complete nested primitive package for a left terminal summand cluster. -/
 def definition57TerminalDisjointUnionClusterPrimitiveStructureEquiv_inl

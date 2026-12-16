@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ProfileFiniteFlightFragment
-import Boltzmann.HardSphere.ProfileCollisionPhasePropagation
-import Boltzmann.HardSphere.ProfileInitialCollisionFlight
-import Boltzmann.HardSphere.ProfileCollisionWallReflection
-import Mathlib.Data.Set.Card
+module
+
+public import Boltzmann.HardSphere.ProfileFiniteFlightFragment
+public import Boltzmann.HardSphere.ProfileCollisionPhasePropagation
+public import Boltzmann.HardSphere.ProfileInitialCollisionFlight
+public import Boltzmann.HardSphere.ProfileCollisionWallReflection
+public import Mathlib.Data.Set.Card
 
 /-!
 # Joint actual finite-profile reflection and flight data
@@ -30,6 +32,8 @@ gradient, missing-event premise, two-sided fixed-profile germ or BFK
 collision bound is an input. The external subcollection-bound and its
 initial-boundary convention remain separate from this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

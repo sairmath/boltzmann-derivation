@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluationTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluationTopology
 
 /-!
 # The actual whole-domain finite-time partial shift
@@ -14,6 +16,8 @@ All source points have literal original witnesses, including those
 outside the global invariant carrier. The stationary-complement global
 representative is not used as their physical evaluation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -53,7 +57,7 @@ theorem alexanderFiniteWindowShift_source
       alexanderOrdinaryFiniteWindowDomain d N hε T := by
   simp only [alexanderFiniteWindowShift, OpenPartialHomeomorph.symm_source,
     OpenPartialHomeomorph.lift_openEmbedding_target, IsOpenEmbedding.toOpenPartialHomeomorph_target,
-    Subtype.range_coe_subtype, setOf_mem_eq]
+    Subtype.range_coe_subtype, Set.ofPred_mem_eq]
 
 /-- The target is precisely the full actual finite-time image, not
 the entire quotient or an assumed invariant finite-window carrier. -/

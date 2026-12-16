@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OriginalTwoTopOUniformLogGain
+module
+
+public import Boltzmann.Estimates.OriginalTwoTopOUniformLogGain
 
 /-!
 # Finite bounded original two-top O uniform logarithmic gain
@@ -21,6 +23,8 @@ No supplied L1, endpoint-speed, contact or source-law premise, fixed-flag
 retagging, physical Delta identification or full Proposition 9.3 closure
 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

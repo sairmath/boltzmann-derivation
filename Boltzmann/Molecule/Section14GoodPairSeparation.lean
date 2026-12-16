@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Definition 9.4's good 33A witness supplies the native separation event
@@ -8,6 +10,8 @@ listed in the same order as the good-piece witness. Degree three makes
 each atom's fixed port unique, so the exact same separation clause holds
 for the factory ports, with the paper's unchanged thresholds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

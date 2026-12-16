@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
-import Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
+public import Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold
 
 /-!
 # Maxwellian and endpoint-forest log-range magnitude endpoint
@@ -49,6 +51,8 @@ identified with `H0`.  No signed equation-(5.79) identity, literal printed
 cumulant identity, Proposition 5.18 conclusion, zero-time correlation bound,
 or Theorem-1 conclusion is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

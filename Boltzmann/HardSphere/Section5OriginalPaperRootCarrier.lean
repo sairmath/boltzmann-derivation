@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPaperRootExpansion
-import Boltzmann.HardSphere.Section5PhysicalBaseSourceTransport
+module
+
+public import Boltzmann.HardSphere.Section5ActualPaperRootExpansion
+public import Boltzmann.HardSphere.Section5PhysicalBaseSourceTransport
 
 /-!
 # Exact intrinsic carrier of the original fixed-root expansion
@@ -8,6 +10,8 @@ Transport to the chosen normalized base is proved by actual creation chains.
 Consequently the original trace image is exactly the free-ended part of the
 existing fixed-[s] created carrier. No extra end decorations enter the sum.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

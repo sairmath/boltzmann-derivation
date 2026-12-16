@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTopCore
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.LayerCutEdgeForms
-import Boltzmann.Molecule.Section15RootPadding
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopCore
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.LayerCutEdgeForms
+public import Boltzmann.Molecule.Section15RootPadding
 
 /-!
 # Section 15 trees: incidence matches with the top molecule `N₂`
@@ -39,6 +41,8 @@ Particle lines and initial links are not compared anywhere.
 Nonclaims: no provenance, readback or class is constructed here, and nothing
 about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -276,7 +280,7 @@ theorem layerIncidentEdgeForm_top (edge : data.LayerIncidentEdge data.layers.bou
       if data.incidence.ToyCutCrosses (TopMolecule.topAtoms data) edge.1 then .nonemptyEnd .free
       else data.incidence.edgeForm edge.1 := by
   by_cases hcross : data.incidence.ToyCutCrosses (TopMolecule.topAtoms data) edge.1
-  · rw [if_pos hcross]
+  · rw [ite_eq_left hcross]
     obtain ⟨⟨p, hpe, hpA⟩, ⟨q, hqe, hqA⟩⟩ := hcross
     have hpq : p ≠ q := by
       rintro rfl
@@ -295,7 +299,7 @@ theorem layerIncidentEdgeForm_top (edge : data.LayerIncidentEdge data.layers.bou
           rw [hcard] at hpMem
           exact absurd hpMem (Finset.notMem_empty _)
     exact data.layerIncidentEdgeForm_crossing _ edge ⟨hbond, ⟨p, hpMem, hpA⟩, ⟨q, hqMem, hqA⟩⟩
-  · rw [if_neg hcross]
+  · rw [ite_eq_right hcross]
     have hall : ∀ port ∈ data.incidence.portsOfEdge edge.1,
         data.incidence.portAtom port ∈ TopMolecule.topAtoms data := by
       intro port hport

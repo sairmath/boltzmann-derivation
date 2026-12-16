@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalNonserialCCJointSurface
-import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
-import Boltzmann.Molecule.NativePartnerEquatorSurface
+module
+
+public import Boltzmann.Molecule.Definition93OriginalNonserialCCJointSurface
+public import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
+public import Boltzmann.Molecule.NativePartnerEquatorSurface
 
 /-!
 # The original nonserial C/C whole source in first-partner equator coordinates
@@ -22,6 +24,8 @@ This whole-source identity is not a disintegration at every physical
 fixed boundary, and does not establish the Case 3 Jacobian estimate,
 full P9.3/P9.7, Section 6, or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

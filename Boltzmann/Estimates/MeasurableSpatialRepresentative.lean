@@ -1,8 +1,10 @@
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
-import Boltzmann.Estimates.LipschitzBallAverage
+module
+
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
+public import Boltzmann.Estimates.LipschitzBallAverage
 
 /-!
 # Jointly measurable spatial Lipschitz representatives
@@ -27,6 +29,8 @@ parameter continuity, original pointwise equality, or propagated ordinary
 Bol norm is assumed. The parameter-space generality alone does not assert
 that any new time-dependent representative solves the original equation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,11 +70,11 @@ theorem exists_measurable_spatialLipschitz_representative
     if hv : v ∈ N then fun _ ↦ 0 else Classical.choose (hexists v hv)
   have hRlip (v : Ω) : LipschitzWith K (R v) := by
     by_cases hv : v ∈ N
-    · simpa only [R, dif_pos hv] using (LipschitzWith.const (0 : ℝ)).weaken (show 0 ≤ K from bot_le)
-    · simpa only [R, dif_neg hv] using (Classical.choose_spec (hexists v hv)).1
+    · simpa only [R, dite_eq_left hv] using (LipschitzWith.const (0 : ℝ)).weaken (show 0 ≤ K from bot_le)
+    · simpa only [R, dite_eq_right hv] using (Classical.choose_spec (hexists v hv)).1
   have hReq (v : Ω) (hv : v ∉ N) :
       R v =ᵐ[volume] (fun x : Boltzmann.Position d ↦ F (x, v)) := by
-    simpa only [R, dif_neg hv] using (Classical.choose_spec (hexists v hv)).2
+    simpa only [R, dite_eq_right hv] using (Classical.choose_spec (hexists v hv)).2
   have hRsection (x : Boltzmann.Position d) : Measurable (fun v : Ω ↦ R v x) := by
     let a : ℕ → Ω → ℝ := fun n ↦ Nᶜ.indicator (fun v ↦
       ⨍ y in Metric.closedBall x (((n : ℝ) + 1)⁻¹), F (y, v) ∂volume)
@@ -88,7 +92,7 @@ theorem exists_measurable_spatialLipschitz_representative
     have hlim (v : Ω) : Tendsto (fun n : ℕ ↦ a n v) atTop (𝓝 (R v x)) := by
       by_cases hv : v ∈ N
       · have hv' : v ∉ Nᶜ := by simpa only [mem_compl_iff, not_not] using hv
-        simpa only [a, indicator_of_notMem hv', R, dif_pos hv]
+        simpa only [a, indicator_of_notMem hv', R, dite_eq_left hv]
           using (tendsto_const_nhds : Tendsto (fun _ : ℕ ↦ (0 : ℝ)) atTop (𝓝 0))
       · have havg := tendsto_setAverage_closedBall_of_ae_eq (hRlip v) (hReq v hv).symm x
         simpa only [a, indicator_of_mem (show v ∈ Nᶜ from hv)] using havg
@@ -108,7 +112,7 @@ theorem exists_measurable_spatialLipschitz_representative
       (μ := (volume : Measure (Boltzmann.Position d))) (ν := ν)).quasiMeasurePreserving.ae hproduct
   refine ⟨G, hG, hGF, hRlip, N, hNmeas, hNnull, ?_⟩
   intro v hv x
-  simp only [G, R, dif_pos hv]
+  simp only [G, R, dite_eq_left hv]
 
 end
 

@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionPlus
-import Boltzmann.Molecule.ActualMixedParameterReader
-import Boltzmann.Molecule.ActualTerminalCutClass
-import Boltzmann.Molecule.ActualSmallTerminalThree
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.ActualOperationGraft
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionPlus
+public import Boltzmann.Molecule.ActualMixedParameterReader
+public import Boltzmann.Molecule.ActualTerminalCutClass
+public import Boltzmann.Molecule.ActualSmallTerminalThree
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.ActualOperationGraft
 
 /-!
 # Equation (9.66) on a co-spine: interface
@@ -39,6 +41,8 @@ are propositions to be proved and are not assumed anywhere.
 Not claimed here: any word-level statement, any estimate, fixed-root
 (Stage B) sources, `{33B}` leaves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -414,7 +418,7 @@ theorem selectedTerminalEquiv_apply (spine : CoSpine tree) (index : Fin (selecte
 
 /-! ## The selected angular variables `dΩ_{N{3}}` -/
 
-private instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
+instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
   unfold angularMeasure
   infer_instance
 
@@ -539,7 +543,7 @@ private theorem measurableEq_prepend (next : CoSpine tree) (d : ℕ)
       ((ℝ × (Velocity d × Velocity d)) × Parameters next d) ×
         ((ℝ × (Velocity d × Velocity d)) × Parameters next d) => point.1.2))
     measurable_snd.snd
-  simpa only [Set.diagonal, Prod.ext_iff, Set.setOf_and] using head.inter tail
+  simpa only [Set.diagonal, Prod.ext_iff, Set.ofPred_and] using head.inter tail
 
 /-- Equality of complete parameter tuples is a measurable event. -/
 instance measurableEqParameters (spine : CoSpine tree) (d : ℕ) :
@@ -696,7 +700,7 @@ theorem measurableSet_readbackGraph (spine : CoSpine tree) (choices : Choices sp
       {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
         ∀ atom : data.incidence.Atom, state ∈
           (presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter

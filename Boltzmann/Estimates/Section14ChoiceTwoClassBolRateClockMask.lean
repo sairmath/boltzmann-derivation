@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.Section14TerminalWitnessReadback
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.Section14TerminalWitnessReadback
 
 /-!
 # The projected clock test of a single-atom cut tree (node B5)
@@ -23,6 +25,8 @@ set of retained clock vectors indexed by the original atoms (`clockMask`):
 The constructions are those of `Section14NormalNearProjectedClockWord`
 (private there), made generic in the atom type and the set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,7 +136,7 @@ theorem clockMask_volume (e : I ≃ A) (two : Finset I)
       congr 1
       funext atom
       change (Function.updateFinset base three times) (e.symm atom.val) = chart times atom
-      rw [Function.updateFinset, dif_pos (retained_member e two atom)]
+      rw [Function.updateFinset, dite_eq_left (retained_member e two atom)]
       obtain ⟨i, equality⟩ := (retainedEquiv e two).surjective atom
       subst atom
       rw [MeasurableEquiv.piCongrLeft_apply_apply]

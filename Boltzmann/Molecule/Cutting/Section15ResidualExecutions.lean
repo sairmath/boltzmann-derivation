@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ResidualMacros
-import Boltzmann.Molecule.Cutting.Section15TransExecution
-import Boltzmann.Molecule.Cutting.Section15TransUpActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ResidualMacros
+public import Boltzmann.Molecule.Cutting.Section15TransExecution
+public import Boltzmann.Molecule.Cutting.Section15TransUpActual
 
 /-!
 # Completed TRANS and Option 1 retain no residual molecule components
@@ -13,6 +15,8 @@ an empty native molecule-component carrier. This conclusion is on the
 actual constructed execution, including its residual values, not a list
 obtained by deleting atomless pieces. No physical goodness is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

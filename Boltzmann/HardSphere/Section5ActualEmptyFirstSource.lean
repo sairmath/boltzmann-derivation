@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualEmptyMarkedClass
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualEmptyMarkedClass
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # The actual empty first-layer PAPER source
@@ -13,6 +15,8 @@ sum statement needed for startup: the full source sum is at least one.
 No uniqueness of the complete source carrier or nonempty-root startup
 estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -35,10 +39,10 @@ private theorem no_lines {caps : Definition57Parameters} {ell : ℕ}
   have range := line.val.isLt
   omega
 
-private instance no_edges (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] :
+instance no_edges (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] :
     IsEmpty M.data.incidence.Edge := ⟨fun edge => isEmptyElim (M.data.incidence.lineOfEdge edge)⟩
 
-private instance no_atoms (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] :
+instance no_atoms (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] :
     IsEmpty M.data.incidence.Atom := by
   refine ⟨fun atom => ?_⟩
   have positive : 0 < (M.data.incidence.topPortsAt atom).card := by
@@ -47,7 +51,7 @@ private instance no_atoms (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] 
   obtain ⟨port, _⟩ := Finset.card_pos.mp positive
   exact isEmptyElim (M.data.incidence.portEdge port)
 
-private instance no_links (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] :
+instance no_links (M : LabeledMolecule) [IsEmpty M.data.incidence.Line] :
     IsEmpty M.data.incidence.Link := by
   refine ⟨fun link => ?_⟩
   induction M.data.links.linkEnds link using Sym2.inductionOn with
@@ -177,7 +181,7 @@ private theorem first_piece (choice : SourceChoice (normalizedSections parameter
     ((sequence (ell := firstLayer parameters active) (normalizedSections parameters) choice).pieces piece).1 =
       ((normalizedSections parameters 1 ∅).choose choice.1.1.1).1 := by
   change (if lower : piece.1 ≤ 0 then _ else _) = _
-  rw [dif_neg (by have bounds := Finset.mem_Icc.mp piece.2; omega)]
+  rw [dite_eq_right (by have bounds := Finset.mem_Icc.mp piece.2; omega)]
 
 private theorem first_piece_no_lines (choice : SourceChoice (normalizedSections parameters) 1 ∅)
     (piece : PositiveCumulantLayerIndex 1) :

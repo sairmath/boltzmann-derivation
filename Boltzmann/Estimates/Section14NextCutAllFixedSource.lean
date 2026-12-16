@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NextCutFixedReadbackGeometry
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Estimates.Section14NextCutFixedReadbackGeometry
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Independently constructed ALL-fixed source of the actual next remainder
@@ -11,6 +13,8 @@ constructed before any copied tuple or test, and integrates only its own
 unfixed native line volume. EACH fixed tuple is read in its own contact
 source. This is the next native source needed by physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,21 +81,21 @@ private theorem phaseChart_apply (injective : Function.Injective (fun edge : Def
     exact congrArg top val
   · rfl
 
-private instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance other_sigmaFinite :
+instance other_sigmaFinite :
     SigmaFinite (volume : Measure (OtherPhase (d := d) M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixed_sigmaFinite :
+instance fixed_sigmaFinite :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance line_sigmaFinite :
+instance line_sigmaFinite :
     SigmaFinite (volume : Measure (Definition73LinePhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -234,7 +238,7 @@ private def fixedReader (state : Definition73AllEdgeRealAssociatedVariables d (M
     Definition73FixedPhaseConfiguration d (MoleculeData.incidence (nextR data wf schedule last nextSchedule nextLast)) := fun edge => state.1 edge.val
 
 private theorem measurable_fixedReader : Measurable (fixedReader (d := d) data wf schedule last nextSchedule nextLast) :=
-  measurable_pi_lambda _ fun edge => (measurable_pi_apply edge.val).comp measurable_fst
+  Measurable.of_eval fun edge => (measurable_pi_apply edge.val).comp measurable_fst
 
 private theorem ae_native_backward_readback
     (presentations : (firstR data wf schedule last).incidence.Definition73AtomBranchPresentationFamily)
@@ -269,7 +273,7 @@ theorem next_all_fixed_source_readback
         ∀ atom : (MoleculeData.incidence (nextR data wf schedule last nextSchedule nextLast)).Atom, state ∈ ((terminalFixedPresentations (firstR data wf schedule last) (firstRWf data wf schedule last) nextSchedule nextLast presentations) atom).definition73RegularContactStateSet epsilon)} := by
     have hc : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d (MoleculeData.incidence (nextR data wf schedule last nextSchedule nextLast)) |
         ∀ atom : (MoleculeData.incidence (nextR data wf schedule last nextSchedule nextLast)).Atom, state ∈ ((terminalFixedPresentations (firstR data wf schedule last) (firstRWf data wf schedule last) nextSchedule nextLast presentations) atom).definition73RegularContactStateSet epsilon} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter fun atom =>
         ((terminalFixedPresentations (firstR data wf schedule last) (firstRWf data wf schedule last) nextSchedule nextLast presentations) atom).measurableSet_definition73RegularContactStateSet epsilon
     have hr : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d (MoleculeData.incidence (nextR data wf schedule last nextSchedule nextLast)) |

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
-import Boltzmann.Molecule.Cutting.ToyCutStateShapes
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutStateShapes
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
 
 /-!
 # Uniform goodness on the actual outputs of a cut
@@ -10,6 +12,8 @@ atom maps. Nested refinement then reads the original state with exactly the
 same removed atoms. Goodness is inherited on the literal image of the original
 support; no independent output support or new goodness premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -129,7 +133,7 @@ private theorem free_uniform (data : MoleculeData) (hdata : data.WellFormed)
     have hform : ∀ e : R.Edge, F.edgeForm e = R.edgeForm e := by
       intro e
       change _ = if M.SegmentIntact Finset.univ _ then _ else _
-      rw [if_pos (M.segmentIntact_univ _)]
+      rw [ite_eq_left (M.segmentIntact_univ _)]
     have ht := RawIncidence.toyReline_allThirtyThreeGood
       (M := R) (N := F) (Equiv.refl _) (Equiv.refl _) (Function.Embedding.refl _)
       (M.toyRefinementPiece_isCMolecule hC Finset.univ A) (M.toyFreePiece_isCMolecule hC A)

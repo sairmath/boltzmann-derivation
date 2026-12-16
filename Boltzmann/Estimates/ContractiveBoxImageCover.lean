@@ -1,9 +1,11 @@
-import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.MeasureTheory.Integral.Pi
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.Algebra.Order.Floor.Ring
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.MeasureTheory.Integral.Pi
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.Algebra.Order.Floor.Ring
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # Quantitative unit-box cover of a Euclidean contraction image
@@ -21,6 +23,8 @@ lower bound. Zero-dimensional products are included throughout; no positive
 dimension, injectivity, or surjectivity premise is used.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 

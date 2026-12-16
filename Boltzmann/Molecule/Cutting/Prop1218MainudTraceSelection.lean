@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusClassification
 
 /-!
 # Geometry of the choices already recorded in MAINUD's outer trace
@@ -8,6 +10,8 @@ then read its particular lowest anchor using the original candidate rule.
 These consumers produce the initial MONO conditions for that recorded
 focus, without selecting a replacement cleanup, anchor or execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem p1218_mainud_chosen_anchor_geometry
     have strict := (Relation.reflTransGen_iff_eq_or_transGen.mp chain).resolve_left
       (fun equal => different (Finset.mem_singleton.mpr equal))
     have available : (M.proposition1218MainudCandidates origin current).Nonempty := ⟨a, candidate⟩
-    rw [if_pos available] at lowest
+    rw [ite_eq_left available] at lowest
     exact lowest.2 a candidate (p1218_precedes_of_liveDown strict)
   have full : ∀ a ∈ M.proposition1218MainudFocus current n \ {n},
       M.degreeIn current.state a = 4 ∧

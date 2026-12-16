@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualForestSubquadraticProduct
+module
+
+public import Boltzmann.Estimates.ActualForestSubquadraticProduct
 
 /-!
 # Original forest 4/3 bound without charging isolated empty ends
@@ -12,6 +14,8 @@ assembly without charging synthetic empty copies once per layer. Empty
 edges are not removed from the molecule or assigned new physical values.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ private theorem trimmed_at_incident {d : ℕ} (M : RawIncidence)
     (incident : M.EdgeAtAtomOnSide atom side edge) :
     trimmed M velocity edge = velocity edge := by
   obtain ⟨port, _, _, atEdge⟩ := (M.edgeAtAtomOnSide_iff atom side edge).mp incident
-  apply if_neg
+  apply ite_eq_right
   intro empty
   have member := (M.mem_portsOfEdge edge port).mpr atEdge
   rw [M.portsOfEdge_eq_empty_of_emptyEnd path.emptyEndArity empty] at member
@@ -50,15 +54,15 @@ private theorem trimmed_end_sum {d : ℕ} (M : RawIncidence)
   intro edge member
   by_cases incident : ∃ atom, M.EdgeAtAtomOnSide atom side edge
   · obtain ⟨atom, atSide⟩ := incident
-    rw [if_pos ⟨atom, atSide⟩, trimmed_at_incident M path velocity atSide]
+    rw [ite_eq_left ⟨atom, atSide⟩, trimmed_at_incident M path velocity atSide]
   · have empty : M.edgeForm edge = .emptyEnd := by
       rcases ((M.isEndOnSide_iff side edge).mp member).2 with empty | ⟨port, atEdge, atSide⟩
       · exact empty
       · exact False.elim (incident ⟨M.portAtom port,
           (M.edgeAtAtomOnSide_iff _ side edge).mpr
             ⟨port, rfl, atSide, (M.mem_portsOfEdge edge port).mp atEdge⟩⟩)
-    rw [if_neg incident]
-    simp only [trimmed, empty, if_true, norm_zero,
+    rw [ite_eq_right incident]
+    simp only [trimmed, empty, ite_true, norm_zero,
       Real.zero_rpow (by norm_num : (4 / 3 : ℝ) ≠ 0)]
 
 /-- The actual forest estimate charges only incident ORIGINAL ends, on

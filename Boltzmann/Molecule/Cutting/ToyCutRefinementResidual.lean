@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # Two residual restrictions on their original identities
@@ -10,6 +12,8 @@ inverses for atoms and ports. An outer fixed boundary stays fixed even
 when the inner relative segment is intact. No path certificate for the
 raw prototype, particle-line equivalence, or link decomposition is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -155,23 +159,23 @@ private theorem residual_edgeForm (hC : M.IsCMolecule) (e : (nested M S S').Edge
     have hform : (R M S).edgeForm f = M.edgeForm g := by
       change (if M.SegmentIntact S g then (M.toyFreePiece S).edgeForm f
         else .nonemptyEnd .fixed) = _
-      rw [if_pos hS, M.toyFreePiece_edgeForm]
-      exact if_pos hS
+      rw [ite_eq_left hS, M.toyFreePiece_edgeForm]
+      exact ite_eq_left hS
     by_cases hI : (R M S).SegmentIntact (T M S S') f
     · have hS' := hrel.mp hI
-      rw [if_pos hS', if_pos hS', if_pos hI, if_pos hI]
+      rw [ite_eq_left hS', ite_eq_left hS', ite_eq_left hI, ite_eq_left hI]
       exact hform.symm
     · have hS' := mt hrel.mpr hI
-      rw [if_neg hS', if_neg hI]
+      rw [ite_eq_right hS', ite_eq_right hI]
   · have hS' : ¬M.SegmentIntact S' g := fun h => hS (h.mono hsub)
     have hform : (R M S).edgeForm f = .nonemptyEnd .fixed := by
       change (if M.SegmentIntact S g then (M.toyFreePiece S).edgeForm f
         else .nonemptyEnd .fixed) = _
-      exact if_neg hS
+      exact ite_eq_right hS
     by_cases hI : (R M S).SegmentIntact (T M S S') f
-    · rw [if_neg hS', if_pos hI, if_pos hI]
+    · rw [ite_eq_right hS', ite_eq_left hI, ite_eq_left hI]
       exact hform.symm
-    · rw [if_neg hS', if_neg hI]
+    · rw [ite_eq_right hS', ite_eq_right hI]
 
 /-- The nested and direct fixed residuals have the same primitive readers
 under their actual maps; old fixed boundaries cannot become free again. -/

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5MarkedActualAllowedProduct
-import Boltzmann.HardSphere.Section5RetainedCanonicalBase
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
-import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualAllowedProduct
+public import Boltzmann.HardSphere.Section5RetainedCanonicalBase
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
+public import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
 
 /-!
 # Marked component terminals on the actual canonical source split
@@ -12,6 +14,8 @@ normal form identify each original marked component's terminal with the
 physical C-base used by its actual AL-prime multiplier. No arbitrary stored
 reconstruction or legacy dynamics realization is introduced.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

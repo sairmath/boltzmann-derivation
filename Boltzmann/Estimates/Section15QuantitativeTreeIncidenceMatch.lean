@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.Recollision
-import Boltzmann.Molecule.Classification
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.Recollision
+public import Boltzmann.Molecule.Classification
 
 /-!
 # Section 15 trees: incidence matches
@@ -25,6 +27,8 @@ atom set.
 Nonclaims: no particular match is constructed here, and nothing about
 Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

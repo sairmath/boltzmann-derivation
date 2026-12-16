@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftSourceEmbedding
-import Boltzmann.Molecule.Section14GraftPortGeometry
+module
+
+public import Boltzmann.Molecule.Section14GraftSourceEmbedding
+public import Boltzmann.Molecule.Section14GraftPortGeometry
 
 /-! # Proposition 14.4: exact inherited port fibers away from the entering edge -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

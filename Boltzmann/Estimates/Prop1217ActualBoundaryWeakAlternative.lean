@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualBandWeakCount
-import Boltzmann.Estimates.Prop1215ActualBoundaryYInvariant
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBandWeakCount
+public import Boltzmann.Estimates.Prop1215ActualBoundaryYInvariant
 
 /-!
 # Original weak counts and the remaining alternative on actual boundary traces
@@ -11,6 +13,8 @@ original V under the same physical data. Failure of the original weak
 branch then yields exactly the alternative needed by the actual tail,
 without assuming a native count or a native remaining alternative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

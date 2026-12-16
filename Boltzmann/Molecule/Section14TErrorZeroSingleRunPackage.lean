@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14GainPackage
-import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyedError
-import Boltzmann.Molecule.Section14TErrorZeroDownCounts
-import Boltzmann.Molecule.Section14FixedTopRegularizedPeel
+module
+
+public import Boltzmann.Molecule.Section14GainPackage
+public import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyedError
+public import Boltzmann.Molecule.Section14TErrorZeroDownCounts
+public import Boltzmann.Molecule.Section14FixedTopRegularizedPeel
 
 /-!
 # The single-run gain package of a `rho > 0` single-root molecule (node B6b)
@@ -36,6 +38,8 @@ enters as the explicit argument `peelOfShape` (every `{2}`, `{3}` or `{33A}`
 step of the regularized molecule is a peel step), pending B4's general lemma.
 No estimate is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

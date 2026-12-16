@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalReduction
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.AssociatedReductionResidualContact
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalReduction
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
 
 /-!
 # Genuine component histories of actual one-layer body reductions
@@ -14,6 +16,8 @@ then construct each genuine local reduction and identify its original
 closed history with the retained particles of the actual ambient path.
 There is no local reduction, regularity or history-agreement premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

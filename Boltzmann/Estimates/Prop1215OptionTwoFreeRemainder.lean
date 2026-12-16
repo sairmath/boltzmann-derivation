@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoComponentIsolation
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoComponentIsolation
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
 
 /-!
 # The actual remainder after cutting one lower component as free
@@ -11,6 +13,8 @@ components by their proved maximal-segment isolation. Construct the exact
 fixed output and its literal remaining partition; transport the lower
 forest, fullness, direction and upper UP guard to that actual output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

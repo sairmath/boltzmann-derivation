@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
-import Boltzmann.HardSphere.Section5MarkedActualCorrelationProductStep
-import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
-import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
-import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
+public import Boltzmann.HardSphere.Section5MarkedActualCorrelationProductStep
+public import Boltzmann.HardSphere.Section5ActualMarginalFiniteCoordinates
+public import Boltzmann.HardSphere.Section5NativeRootIntegralPhysical
+public import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
 
 /-!
 # The original regular correlation orbit consumes the previous marked expansion
@@ -19,6 +21,8 @@ through the same complete signed operator; it is never defined as a new
 difference.  No output integrability, component identity or orbit identity
 is an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -130,12 +134,13 @@ private theorem ae_originalIntegral_eq_ownerIntegral
   let chart : Configuration d (owner split small).1.data.incidence.lineCount ≃ᵐ
       Configuration d (retainedCanonicalOneLayer split).molecule.data.incidence.lineCount :=
     { toEquiv := iso.dataIso.configurationEquiv d
-      measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-      measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _) }
+      measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+      measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _) }
   have preserving : MeasurePreserving chart := by
     convert volume_measurePreserving_piCongrLeft
       (fun _ : Fin (retainedCanonicalOneLayer split).molecule.data.incidence.lineCount => PhasePoint d)
-      iso.dataIso.lineFinEquiv.symm using 1 <;> rfl
+      iso.dataIso.lineFinEquiv.symm using 1
+    rfl
   let correlation := actualSignedCorrelation epsilon
     (actualTruncatedInitialSector hd positive caps parameters.Gamma tau.1 L f0)
   have inputs : (fun initial => correlation (owner split small).1.data.incidence.lineCount (chart.symm initial)) =ᵐ[volume]
@@ -294,9 +299,9 @@ theorem ae_actualRegularCorrelationClassTerm_markedExpansion
           (orbitRoots two cls anchor full permutation) hd positive tau caps L f0 finite fA factorL1 cumulant
           (fun H _ => previousL1 H) _ (residualL1 _) (expansion present full permutation))
       filter_upwards [each] with head law
-      rw [actualRegularCorrelationClassTerm, dif_pos present, dif_pos full,
-        actualRegularClassMarkedProducts, dif_pos present, dif_pos full,
-        actualRegularClassPropagatedResidual, dif_pos present, dif_pos full]
+      rw [actualRegularCorrelationClassTerm, dite_eq_left present, dite_eq_left full,
+        actualRegularClassMarkedProducts, dite_eq_left present, dite_eq_left full,
+        actualRegularClassPropagatedResidual, dite_eq_left present, dite_eq_left full]
       rw [← mul_add, ← Finset.sum_add_distrib]
       apply congrArg (fun value : ℝ => definition48InverseFactorialReal
         (definition537Definition511FParticleCount cls - s) * value)
@@ -305,12 +310,12 @@ theorem ae_actualRegularCorrelationClassTerm_markedExpansion
       exact law permutation
     · filter_upwards [] with head
       have notFull : ¬ (Classical.choice present).representative.1.data.IsFull := full
-      rw [actualRegularCorrelationClassTerm, dif_pos present, dif_neg notFull,
-        actualRegularClassMarkedProducts, dif_pos present, dif_neg notFull,
-        actualRegularClassPropagatedResidual, dif_pos present, dif_neg notFull, zero_add]
+      rw [actualRegularCorrelationClassTerm, dite_eq_left present, dite_eq_right notFull,
+        actualRegularClassMarkedProducts, dite_eq_left present, dite_eq_right notFull,
+        actualRegularClassPropagatedResidual, dite_eq_left present, dite_eq_right notFull, zero_add]
   · filter_upwards [] with head
     simp only [actualRegularCorrelationClassTerm, actualRegularClassMarkedProducts,
-      actualRegularClassPropagatedResidual, dif_neg present, zero_add]
+      actualRegularClassPropagatedResidual, dite_eq_right present, zero_add]
 
 private theorem orbitOwner_labelSet (anchor : RegularAnchor cls)
     (full : anchor.representative.1.data.IsFull)
@@ -332,8 +337,7 @@ private def anchorMarksEquiv (anchor : RegularAnchor cls)
     ((Section5ErrorMarkedPermutationAverage.marksEquiv anchor.representative.1.labels
       (anchor.representative.1.relabelByNonrootPermutation permutation).labels).trans
       (Equiv.subtypeEquivRight (fun _ => by
-        rw [Finset.mem_powerset, orbitOwner_labelSet two cls anchor full permutation]
-        exact Iff.rfl)))
+        rw [Finset.mem_powerset, orbitOwner_labelSet two cls anchor full permutation])))
 
 /-- One fixed previous-label subset of the original anchor, transported through
 every original permutation to its actual owner. The component integrals and
@@ -367,7 +371,7 @@ theorem actualRegularClassMarkedProducts_eq_markedOrbitSum
   · let anchor := Classical.choice present
     by_cases full : anchor.representative.1.data.IsFull
     · have fullChoice : (Classical.choice present).representative.1.data.IsFull := full
-      simp only [actualRegularClassMarkedProducts, dif_pos present, dif_pos fullChoice]
+      simp only [actualRegularClassMarkedProducts, dite_eq_left present, dite_eq_left fullChoice]
       simp only [actualRegularAnchorMarkedOrbitProducts, ← Finset.mul_sum]
       apply congrArg (fun value : ℝ =>
         definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) * value)
@@ -376,8 +380,8 @@ theorem actualRegularClassMarkedProducts_eq_markedOrbitSum
       intro permutation _
       exact (Equiv.sum_comp (anchorMarksEquiv two cls anchor full permutation) _).symm
     · have notFullChoice : ¬ (Classical.choice present).representative.1.data.IsFull := full
-      simp only [actualRegularClassMarkedProducts, dif_pos present, dif_neg notFullChoice]
-  · simp only [actualRegularClassMarkedProducts, dif_neg present]
+      simp only [actualRegularClassMarkedProducts, dite_eq_left present, dite_eq_right notFullChoice]
+  · simp only [actualRegularClassMarkedProducts, dite_eq_right present]
 
 end ClassOrbit
 

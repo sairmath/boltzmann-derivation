@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5StructuralPieceReplay
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.FullIncidenceReconstructionWithLinks
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
-import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+module
+
+public import Boltzmann.HardSphere.Section5StructuralPieceReplay
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.FullIncidenceReconstructionWithLinks
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
+public import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
 
 /-!
 # The complete original cut for full exceptional-terminal sources
@@ -18,6 +20,8 @@ same structural splice used by an actual error terminal, without requiring
 terminal regularity or terminal root descent. Its consumer is the forward
 geometric support proof needed for the original Chapter-5 error bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -309,7 +313,7 @@ private theorem equation588CandidateLayerCut_finishLayer
         change (sequence.pieces piece).1.data.layers.finishLayer sourceLine = .rootSentinel at root
         rw [sourceFinish] at root
         cases root
-      rw [if_neg notCrossing]
+      rw [ite_eq_right notCrossing]
       change some last.1 = some piece.1
       rcases equation588Piece_singleLayerAt sequence piece with ⟨lowest, highest⟩
       have lower := AtomLayer.lower_le last
@@ -319,7 +323,7 @@ private theorem equation588CandidateLayerCut_finishLayer
   | rootSentinel =>
       have crossing := (equation588PieceLineToCandidateRaw_crosses_iff_isRoot
         sequence piece sourceLine).mpr sourceFinish
-      rw [if_pos crossing]
+      rw [ite_eq_left crossing]
       rfl
 
 private theorem candidate_full

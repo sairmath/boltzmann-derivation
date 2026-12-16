@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5ActualLayerComposition
-import Boltzmann.HardSphere.Section5AllOReplayReduction
+module
+
+public import Boltzmann.Molecule.Section5ActualLayerComposition
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
 
 /-!
 # Actual mixed sources and the native C-target composition
@@ -8,6 +10,8 @@ The deletion is the genuine supplied AllO sequence. Its transported regular
 state constructs the target reduction; physical particles and absolute
 clocks are retained. The final identity uses the selected target C flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

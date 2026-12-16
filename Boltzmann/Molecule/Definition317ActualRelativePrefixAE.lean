@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition317ActualRelativePrefix
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+module
+
+public import Boltzmann.Molecule.Definition317ActualRelativePrefix
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.Definition317ActualRelativePrefix

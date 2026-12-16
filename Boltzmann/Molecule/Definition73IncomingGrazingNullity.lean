@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Boltzmann.HardSphere.CollisionMeasure
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Boltzmann.HardSphere.CollisionMeasure
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Ordinary input nullity of affine grazing contact
@@ -27,6 +29,8 @@ This is an ordinary INPUT phase-volume statement, not a pullback through
 a singular contact fiber, an assertion about physical histories, a
 prescribed-flow theorem or the identification of the full paper Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -142,11 +146,11 @@ theorem volume_definition73IncomingGrazingDiscriminant_zero
     apply Filter.Eventually.of_forall
     intro firstVelocity
     change (volume : Measure (Velocity d)) {secondVelocity | firstVelocity = secondVelocity} = 0
-    simpa only [Set.setOf_eq_eq_singleton'] using
+    simpa only [Set.ofPred_eq_eq_singleton'] using
       (measure_singleton firstVelocity : (volume : Measure (Velocity d)) {firstVelocity} = 0)
   have differentAE : ∀ᵐ velocities : Velocity d × Velocity d,
       velocities.1 ≠ velocities.2 := by
-    simpa only [Set.mem_setOf_eq] using measure_eq_zero_iff_ae_notMem.mp diagonalNull
+    simpa only [Set.mem_ofPred_eq] using measure_eq_zero_iff_ae_notMem.mp diagonalNull
   have productNull :
       ((volume : Measure (Velocity d × Velocity d)).prod
         (volume : Measure (Position d × Position d))) bad = 0 := by

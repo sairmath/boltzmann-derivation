@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTallies
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTallies
 
 /-!
 # Actual ThirtyThreeB lower no-weak certificates on produced profile cells
@@ -15,6 +17,8 @@ exact readers. No count, no-weak, separation or successful-output hypothesis
 is added. This source certificate precedes the final word occurrence and
 physical restriction transport; it does not assert an arbitrary Output export.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

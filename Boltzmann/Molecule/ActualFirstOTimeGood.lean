@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTwoOCutPrefix
-import Boltzmann.Molecule.ActualNormalOThreeCount
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+module
+
+public import Boltzmann.Molecule.ActualTwoOCutPrefix
+public import Boltzmann.Molecule.ActualNormalOThreeCount
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
 
 /-!
 # The first actual O remainder is good in its chosen clock-window subcase
@@ -12,6 +14,8 @@ and native three-count producer supply every geometric witness internally.
 No claim is made that this subcase exhausts or contains the full source event,
 or that the remaining records are terminal elementary components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

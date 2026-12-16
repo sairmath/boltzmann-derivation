@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FreeFlight
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.HardSphere.FreeFlight
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # The exact virtual time-zero phase of a free-flight particle
@@ -26,6 +28,8 @@ need not be the actual path value at zero unless zero belongs to the
 carrier. No trajectory existence, collision, one-sided limit, admissibility,
 or molecular associated-variable identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

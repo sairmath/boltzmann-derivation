@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AllOLiteralAE
+module
+
+public import Boltzmann.Molecule.Definition73AllOLiteralAE
 
 /-!
 # Observed literal regular integrals under actual all-O deletion
@@ -14,6 +16,8 @@ an arbitrary deleted-clock observable is not claimed to descend.
 Regular-only scope: no unrestricted Delta, fixed-end cutting, physical
 acceptance or full numbered closure. See docs/ALL_O_OBSERVED_INPUT_C539.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

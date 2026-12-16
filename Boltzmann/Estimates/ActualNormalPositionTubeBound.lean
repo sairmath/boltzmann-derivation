@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
-import Boltzmann.Estimates.LinearVelocitySliceCoefficients
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
+public import Boltzmann.Estimates.LinearVelocitySliceCoefficients
 
 /-!
 # Original C first-top-position tubes on the actual retained source
@@ -32,6 +34,8 @@ factor give actual unscaled source L1 and the signed K.toReal bound.
 No assumed source identity, measurability of a slice integral, L1 premise,
 ambient-AE transfer, O first-top gain, or full Proposition 9.2 is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -270,18 +274,18 @@ theorem retainedFixedBottom_bound_of_original_normal_position_support
           _ ≤ R + R := add_le_add speed₁ speed₂
           _ = 2 * R := (two_mul R).symm
       have member : v₂ ∈ region time omega := ⟨speed₂, tube⟩
-      rw [show box time omega v₂ = C by simp only [box, if_pos ht, if_pos member]]
+      rw [show box time omega v₂ = C by simp only [box, ite_eq_left ht, ite_eq_left member]]
       exact (mul_le_mul' (ENNReal.ofReal_le_ofReal flux)
         (ENNReal.ofReal_le_ofReal (bound (input time omega v₂)))).trans_eq (mul_comm _ _)
   have velocity_integral (time : ℝ) (omega : HardSphere.CollisionNormal d) :
       (∫⁻ v₂ : Velocity d, box time omega v₂ ∂volume) =
         if time ∈ Set.Icc a b then C * volume (region time omega) else 0 := by
     by_cases ht : time ∈ Set.Icc a b
-    · simp only [box, if_pos ht]
+    · simp only [box, ite_eq_left ht]
       simpa only [Set.indicator_apply] using
         lintegral_indicator_const (μ := (volume : Measure (Velocity d)))
           (region_measurable time omega) C
-    · simp only [box, if_neg ht, lintegral_zero]
+    · simp only [box, ite_eq_right ht, lintegral_zero]
   have box_integral :
       (∫⁻ time : ℝ, ∫⁻ omega : HardSphere.CollisionNormal d, ∫⁻ v₂ : Velocity d,
         box time omega v₂ ∂volume ∂HardSphere.collisionSphereMeasure d ∂volume) =
@@ -292,8 +296,8 @@ theorem retainedFixedBottom_bound_of_original_normal_position_support
         apply lintegral_congr
         intro time
         by_cases ht : time ∈ Set.Icc a b
-        · simp only [if_pos ht, f]
-        · simp only [if_neg ht, lintegral_zero]
+        · simp only [ite_eq_left ht, f]
+        · simp only [ite_eq_right ht, lintegral_zero]
       _ = _ := by
         simpa only [Set.indicator_apply] using
           lintegral_indicator (μ := (volume : Measure ℝ)) measurableSet_Icc f

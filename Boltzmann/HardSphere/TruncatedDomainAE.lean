@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # Definitions 4.6 and 4.8 on almost-everywhere realizations
@@ -33,6 +35,8 @@ Not claimed: no realization is constructed, Proposition 4.5 and 4.7 are not
 proved, and the remaining Section-4.3 theorems, which currently consume the
 total records, are not yet re-derived on the repaired records.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

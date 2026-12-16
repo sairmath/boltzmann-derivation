@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NonfullStrongPair
-import Boltzmann.Molecule.Cutting.Section15PrimitiveSequence
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonfullStrongPair
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveSequence
 
 /-!
 # Primitive remainder from original one-sided endpoint compatibility
@@ -13,6 +15,8 @@ not implied by arbitrary nonfull input or by the local strong-pair test.
 The continuation reuses the exact saved fixed output and existing UP replay;
 all actual outputs and the terminal native-empty residual are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

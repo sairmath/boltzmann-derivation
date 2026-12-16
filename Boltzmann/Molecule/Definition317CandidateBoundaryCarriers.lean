@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedCandidateTerminalPieces
-import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
+module
+
+public import Boltzmann.Molecule.CompletedCandidateTerminalPieces
+public import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
 
 /-!
 # Actual original boundary carriers of every genuine geometric candidate
@@ -16,6 +18,8 @@ be the original edge selected by the arbitrary submolecule embedding.
 Global carriers outside the history, atom identities, clipped layers and
 geometric whole/piece witness transfer are not identified by this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem bottomPiece_closedHistory_carrier_eq (line : candidate.data.incidence.Li
   apply maximalTrajectoryLinearPiece_closedHistory_carrier_eq
   · intro time bounded
     funext particle
-    simp only [historyFreeContinuation, dif_pos bounded, restrictTrajectory]
+    simp only [historyFreeContinuation, dite_eq_left bounded, restrictTrajectory]
   · rw [lines.segmentPiece_particle, actual_particle whole named,
       candidate.reduction.moleculeWellFormed.lineEndWellFormed.lineOfEdge_bottomEndOf,
       whole.moleculeWellFormed.lineEndWellFormed.lineOfEdge_bottomEndOf]
@@ -101,7 +105,7 @@ theorem exists_actual_terminal_edge
   · apply maximalTrajectoryLinearPiece_closedHistory_carrier_eq
     · intro time before
       funext particle
-      simp only [historyFreeContinuation, dif_pos before, restrictTrajectory]
+      simp only [historyFreeContinuation, dite_eq_left before, restrictTrajectory]
     · rw [lines.segmentPiece_particle, actual_particle whole named, owner,
         candidate.reduction.moleculeWellFormed.lineEndWellFormed.lineOfEdge_topEndOf]
     · exact (le_rfl : query ≤ query)

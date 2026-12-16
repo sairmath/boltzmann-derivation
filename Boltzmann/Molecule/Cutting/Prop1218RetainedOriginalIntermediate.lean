@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
-import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourOriginalBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
+public import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourOriginalBounds
 
 /-!
 # The intermediate comparison in original equation (13.23)
@@ -10,6 +12,8 @@ The same original source estimates imply the intermediate comparison.
 The threshold 840 is already part of the original power-constant entry;
 no constant, molecule, cutting sequence or final count is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitivePairObstruction
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitivePairObstruction
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # Section 15: an actual removed intermediate atom of a nonprimitive pair
@@ -16,6 +18,8 @@ same actual associated reduction. It makes no almost-everywhere to
 arbitrary-trajectory inference. Turning the removed atom into an earlier
 output, and refining the pair with actual output readers, are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

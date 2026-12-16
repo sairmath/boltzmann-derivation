@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyDown
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDown
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # The actual finite incidence carrier of a free toy piece
@@ -11,6 +13,8 @@ free end. The finite identity maps below enumerate these actual subsets in
 the order of their original identities; they are not obtained from an
 unrelated equality of cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalPieceGateCompatibility
-import Boltzmann.HardSphere.Section5GeometricHistoryFromGateCompatibility
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceGateCompatibility
+public import Boltzmann.HardSphere.Section5GeometricHistoryFromGateCompatibility
 
 /-!
 # The selected whole geometric history on actual original piece supports
@@ -13,6 +15,8 @@ whole endpoint. No whole geometric support, target history agreement or
 local witness is assumed. Transport of the complete original mixed
 reduction onto this selected path remains a separate support consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

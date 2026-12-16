@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
-import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
-import Boltzmann.HardSphere.EuclideanPairWallDerivative
+module
+
+public import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
+public import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
+public import Boltzmann.HardSphere.EuclideanPairWallDerivative
 
 /-!
 # Genuine Euclidean wall reflections at actual profile events
@@ -26,6 +28,8 @@ included. No separation-persistence premise is needed for this eventwise
 result. No arbitrary orientation equality, two-sided fixed-profile germ,
 billiard assumption record, BFK input or collision-count bound is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

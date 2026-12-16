@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
 
 /-!
 # Actual O-atom edge pairs and joined-pair indices under restriction
@@ -15,6 +17,8 @@ embedding of the genuine multiplicity-free equation-(5.10) indices. No
 surjectivity assertion, independent pair presentation, reconstruction
 comparison, or physical factor equality is added here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

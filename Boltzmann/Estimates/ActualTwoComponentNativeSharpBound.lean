@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
-import Boltzmann.Estimates.ActualSameSideComponentJointNorm
-import Boltzmann.Estimates.ActualMixedComponentSharpNorm
+module
+
+public import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
+public import Boltzmann.Estimates.ActualSameSideComponentJointNorm
+public import Boltzmann.Estimates.ActualMixedComponentSharpNorm
 
 /-!
 # Intrinsic original two-fixed component joint source and sharp bound
@@ -27,6 +29,8 @@ Positive dimension/radius are retained at the common joint-law consumer.
 No conditional uniqueness, arbitrary ambient-AE trace, physical Delta,
 arbitrary Borel-test extension or whole Proposition9.1/Section6 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
 
 /-!
 # Native original source with the sole free bottom phase exposed
@@ -16,6 +18,8 @@ No source law, fiber integrability, artificial contact support, atom-kind,
 clock reversal, normalization or cut-output hypothesis is introduced.
 Other fixed-top and O mixed-fixed orientations remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

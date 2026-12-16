@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RootedPenroseCreationClusterCounts
-import Boltzmann.HardSphere.ODeletionExactClusterRecollision
-import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCreationClusterCounts
+public import Boltzmann.HardSphere.ODeletionExactClusterRecollision
+public import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 
 /-!
 # Recollision counts along a Penrose creation trace
@@ -11,6 +13,8 @@ identifies the initial cluster with its complete component in the base
 C-molecule.  It proves the recollision-number half of the Lemma-5.5
 component bounds for every exact target cluster.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

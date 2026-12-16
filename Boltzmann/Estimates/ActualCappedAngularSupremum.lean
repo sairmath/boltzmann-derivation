@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualWordBoxUniformBound
-import Boltzmann.Molecule.ActualTerminalNamedAngularSource
+module
+
+public import Boltzmann.Estimates.ActualWordBoxUniformBound
+public import Boltzmann.Molecule.ActualTerminalNamedAngularSource
 
 /-!
 # Actual capped remainder: finite time/partner supremum and normal integral
@@ -14,6 +16,8 @@ This is a coarse finite majorant, not the sharp good/bad gain (9.78).
 It neither removes the original cap/sector nor supplies physical sequence
 coverage, summability over spatial centers, full P6.2 or Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

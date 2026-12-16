@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
 
 /-!
 # Localized original pieces as actual regularized cut-input tests
@@ -10,6 +12,8 @@ measure comparison proves that its integral is unchanged at every supplied
 root phase. The full original observable, including its strict D, remains
 inside recovery; no replacement clock domain is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -23,7 +27,7 @@ private theorem measurable_phase_region {M : RawIncidence} {d : ℕ}
     (centers : M.Edge → Position d) (radius speed : ℝ) :
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       ∀ edge, ‖(state.1 edge).1 - centers edge‖ ≤ radius ∧ ‖(state.1 edge).2‖ ≤ speed} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   have position : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d M =>

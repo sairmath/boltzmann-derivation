@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreePortForms
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
-import Boltzmann.Molecule.Definition83GeneralCutLayers
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreePortForms
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
+public import Boltzmann.Molecule.Definition83GeneralCutLayers
 
 /-!
 # Complete marked free edge carriers
@@ -12,6 +14,8 @@ union. The resulting edge equivalence includes every empty edge, and
 commutes with the already fixed atom and port decoders. It asserts no link
 or particle-line map and does not identify the toy tally with a general tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

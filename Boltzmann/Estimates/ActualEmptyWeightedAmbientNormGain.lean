@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
-import Boltzmann.Estimates.ActualEmptyWeightedLogGain
+module
+
+public import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
+public import Boltzmann.Estimates.ActualEmptyWeightedLogGain
 
 /-!
 # The weighted empty-end source gains with its own sharp ambient norm
@@ -21,6 +23,8 @@ natural-power inverse epsilon factor and real-power gain stay separate.
 No supplied B, finite source, input L1, ambient-AE trace, arbitrary
 measurable extension, physical-fiber or full Proposition9.2 claim is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

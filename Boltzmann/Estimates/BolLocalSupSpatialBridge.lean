@@ -1,9 +1,11 @@
-import Boltzmann.Kinetic.BolLocalizationGeometry
-import Boltzmann.Statistical.TheoremOneInitialRegularity
-import Mathlib.Analysis.Normed.Module.RCLike.Real
-import Mathlib.MeasureTheory.Function.EssSup
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import Boltzmann.Kinetic.BolLocalizationGeometry
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
+public import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.Topology.Semicontinuity.Basic
 
 /-!
 # The exact local supremum with only spatial regularity
@@ -21,6 +23,8 @@ its spatial differentiability and finite real-representation inverse.
 No velocity regularity or evolved spatial regularity is assumed or proved.
 No solution predicate, target or (A.5) propagation claim changes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
-import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
+public import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
 
 /-!
 # The final Section 9.2 assembly on the Outputs without O-born empty ends
@@ -45,6 +47,8 @@ with deficits (`Section92ActualNinePointTwoDeficitAssembly`) for those Outputs o
 None of the named inputs (`CappedLeafSumDeficitInputNB`, the (9.54) counts) is proved here, and
 no Proposition 9.7 Output is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

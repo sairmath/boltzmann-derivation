@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section6ActualTruncationSection15Source
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationSection15Source
 
 /-!
 # Section 15 class coverage: the Chapter 15 inputs of a whole class
@@ -36,6 +38,8 @@ Nonclaims: the clause is not asserted for unattained classes, and the PLUS of
 an unattained class is not claimed to vanish.  No class rate, class output or
 bound of a PLUS is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

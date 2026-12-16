@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536SourceSplit
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536SourceSplit
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # Fixed-tail integration of the physical equation-(5.36) source
@@ -22,6 +24,8 @@ nor a `tsum` can acquire its fallback value.  The final fixed-`n` equality
 keeps the ambient coefficient `1 / n!` literally unchanged and introduces no
 epsilon power, molecule factorial, orbit factor, or equation-(5.32) majorant.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

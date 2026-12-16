@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132ActualPairCharge
-import Boltzmann.Molecule.Cutting.Prop132OneConnectionCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ActualPairCharge
+public import Boltzmann.Molecule.Cutting.Prop132OneConnectionCount
 
 /-!
 # Source-labelled chargeable segments at an actual upper step
@@ -10,6 +12,8 @@ are literal original incidences and current intactness tests. Actual
 phase geometry and pair selection pay every new loss of these labels
 with capacity two at a Four or 33A step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,9 +130,9 @@ theorem p132_actual_phase_chargeable_loss_bound
         M.proposition132BrokenAtCut source sa.1 sa.2 ∩ M.proposition132ChargeableLabels source sa.1 ⊆
           M.proposition132BrokenAtCut source sa.1 sa.2)).trans (state ▸ bound)
     rcases good with four | pair
-    · rw [if_pos four]
+    · rw [ite_eq_left four]
       omega
-    · rw [if_pos pair]
+    · rw [ite_eq_left pair]
       omega
   · have empty : M.proposition132BrokenAtCut source sa.1 sa.2 ∩
         M.proposition132ChargeableLabels source sa.1 = ∅ := by

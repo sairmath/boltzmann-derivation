@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
-import Boltzmann.HardSphere.Proposition512Equation533DensityTransportNaturality
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceCanonicalBoundedConstructors
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceFiniteSummability
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+public import Boltzmann.HardSphere.Proposition512Equation533DensityTransportNaturality
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceCanonicalBoundedConstructors
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceFiniteSummability
 
 /-!
 # High-level finite-summability constructors for Proposition 5.12
@@ -19,6 +21,8 @@ only the former uniform upper-class summability premise is absent.  The
 existing `proposition512_physicalRecurrence` theorem remains the endpoint, so
 no duplicate Proposition-5.12 conclusion is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

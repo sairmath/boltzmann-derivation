@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonHeight
-import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonHeight
+public import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
 
 /-!
 # Heights of the explicit original polygon pairs
@@ -9,6 +11,8 @@ original labels. Their angle identities retain the second label's actual
 modular wrap. The resulting height and velocity difference are evaluated
 on the existing affine crossing, without a physical rank assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,7 +62,7 @@ theorem toyPolygonPair_second_angle (m : ℕ) (group : Fin 4)
         (Real.pi / (2 * m + 2)) -
       ((group.val : ℝ) - 3 / 2) * (Real.pi / (2 * m + 2)) = _
   by_cases hwrap : rawSecond < 2 * m + 2
-  · rw [if_pos hwrap, Nat.mod_eq_of_lt hwrap]
+  · rw [ite_eq_left hwrap, Nat.mod_eq_of_lt hwrap]
     have hcoeff : 2 * (rawSecond : ℝ) - 1 / 2 - ((group.val : ℝ) - 3 / 2) =
         -(2 * (m : ℝ) + 1 - atom.val) + 2 * (2 * m + 2) := by linarith
     rw [← sub_mul, hcoeff, add_mul]
@@ -66,7 +70,7 @@ theorem toyPolygonPair_second_angle (m : ℕ) (group : Fin 4)
         2 * Real.pi := by rw [mul_assoc, hscale]
     rw [hturn]
   · have heq : rawSecond = 2 * m + 2 := by omega
-    rw [if_neg hwrap, heq, Nat.mod_self, Nat.cast_zero]
+    rw [ite_eq_right hwrap, heq, Nat.mod_self, Nat.cast_zero]
     have hreal' : 2 * (2 * (m : ℝ) + 2) =
         2 * (m : ℝ) + group.val + atom.val + 2 := by
       exact_mod_cast (show 2 * (2 * m + 2) = 2 * m + group.val + atom.val + 2 by omega)

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStep
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStep
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseCleanup
 
 /-!
 # Section 13.5, Stage 3: replay upper degree-two cleanup
@@ -15,6 +17,8 @@ of every original maximal ov-segment incident to a surviving lower atom.
 No lower fixed-end condition or post-SELECT canonical partition is needed.
 This theorem replays a supplied trace; terminal trace production is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

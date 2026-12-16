@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514Equation559FromDefinition57
-import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514Equation559FromDefinition57
+public import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
 
 /-!
 # The equation-(5.59) certificate from Definition 5.7(2b)
@@ -38,6 +40,8 @@ constructed operator family, are separate obligations.
 Not claimed: no Penrose family is constructed, (5.12), (5.13) and (5.15) are
 not proved, and neither (5.61) nor Proposition 5.16 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

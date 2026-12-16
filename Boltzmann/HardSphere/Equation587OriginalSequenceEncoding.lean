@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalSequenceSections
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalSequenceSections
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
 
 /-!
 # Encode every actual regular sequence in the original recursive carrier
@@ -10,6 +12,8 @@ recursive choice is the original piece class with its actual previous
 root subset, and the leaf is the supplied complete realizing forest.
 The resulting realized sequence is literally the input sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -28,11 +32,10 @@ private theorem realizesFirst_iff_leaf {parameters : Proposition325Parameters} (
   | 0, _, _, piece, _ => False.elim (by have bounds := Finset.mem_Icc.mp piece.2; omega)
   | 1, _, tree, piece, first => by
       have outside : ¬ piece.1 ≤ 0 := by omega
-      simp only [RealizesFirst, leafForest, pieceAt, dif_neg outside]
-      rfl
+      simp only [RealizesFirst, leafForest, pieceAt, dite_eq_right outside]
   | layer + 2, _, tree, piece, first => by
       have lower : piece.1 ≤ layer + 1 := by omega
-      simp only [RealizesFirst, leafForest, pieceAt, dif_pos lower]
+      simp only [RealizesFirst, leafForest, pieceAt, dite_eq_left lower]
       exact realizesFirst_iff_leaf selectors tree.2
         ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩ first
 
@@ -98,9 +101,9 @@ private theorem prefix_exists (layer : ℕ) (bounded : layer ≤ ell.1) (roots :
       refine ⟨⟨upper, child⟩, ?_, ?_, childForest⟩
       · intro index
         by_cases lower : index.1 ≤ layer
-        · simp only [rootsAt, dif_pos lower]
+        · simp only [rootsAt, dite_eq_left lower]
           exact childRoots ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩
-        · simp only [rootsAt, dif_neg lower]
+        · simp only [rootsAt, dite_eq_right lower]
           apply congrArg source.roots
           apply Subtype.ext
           have bounds := Finset.mem_Icc.mp index.2
@@ -108,9 +111,9 @@ private theorem prefix_exists (layer : ℕ) (bounded : layer ≤ ell.1) (roots :
           omega
       · intro piece
         by_cases lower : piece.1 ≤ layer
-        · simp only [pieceAt, dif_pos lower]
+        · simp only [pieceAt, dite_eq_left lower]
           exact childPieces ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
-        · simp only [pieceAt, dif_neg lower]
+        · simp only [pieceAt, dite_eq_right lower]
           exact chosenM.trans (congrArg (fun index => (source.pieces index).1) (by
             apply Subtype.ext
             have bounds := Finset.mem_Icc.mp piece.2

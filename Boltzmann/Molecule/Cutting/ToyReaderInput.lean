@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathInitialInput
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathInitialInput
 
 /-!
 # The original literal input on supplied original reader coordinates
@@ -13,6 +15,8 @@ and positive initial density make this same original input positive. This
 is a pointwise original Q statement, not a statement about a collision
 integral, prescribed flow, or positive-measure contribution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.MildSolution
-import Mathlib.Topology.MetricSpace.Lipschitz
+module
+
+public import Boltzmann.Kinetic.MildSolution
+public import Mathlib.Topology.MetricSpace.Lipschitz
 
 /-!
 # Joint time-position continuity from characteristic continuity
@@ -21,6 +23,8 @@ Both endpoints, T=0, L=0 and arbitrary dimension are allowed. A sign
 premise on T is unnecessary: a negative T gives the empty domain. No claim
 is made outside the closed interval or about derivatives or ordinary norms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

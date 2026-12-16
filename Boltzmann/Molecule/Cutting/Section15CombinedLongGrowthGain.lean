@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCounts
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceExclusions
-import Boltzmann.Molecule.Cutting.Section15RepairedANativeCounts
-import Boltzmann.Molecule.Cutting.Section15RepairedANativeClassification
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCounts
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceExclusions
+public import Boltzmann.Molecule.Cutting.Section15RepairedANativeCounts
+public import Boltzmann.Molecule.Cutting.Section15RepairedANativeClassification
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
 
 /-!
 # The actual long-growth branch gives original native good/bad gain
@@ -19,6 +21,8 @@ assert the unrestricted proposition, the other final cases, the finite
 subcase budget, or the exact-root bridge. Every actual component of this
 same output inventory is classified Good, Normal or independently Bad.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

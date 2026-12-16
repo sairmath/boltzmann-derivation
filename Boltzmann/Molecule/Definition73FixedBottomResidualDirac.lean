@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedBottomGlobalJacobian
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomGlobalJacobian
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # Independent strict fixed-bottom residual-Dirac pullback
@@ -27,6 +29,8 @@ This does not yet identify physical indicators, grazing or time endpoints,
 arbitrary fixed ends, or the full associated Delta of the paper.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -51,7 +55,7 @@ def definition73FixedBottomResidualDiracMeasure
     definition73FixedBottomPrintedStrictStratum hpath presentations bottom →
       (M.Atom → Definition73LocalPhaseTimeOutput d))
     (((Measure.dirac (fun _ : M.Atom ↦ (0, epsilon))).comap
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom))).withDensity
       (fun outputs ↦
         (definition73FixedBottomRadialJacobianProduct
@@ -71,7 +75,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_actualJacobian_pullback
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom →
           (M.Atom → Definition73LocalPhaseTimeOutput d))
         (((Measure.dirac (fun _ : M.Atom ↦ (0, epsilon))).comap
-          ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+          ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
             (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom))).withDensity
           (fun outputs ↦
             (ENNReal.ofReal |(fderiv ℝ
@@ -97,14 +101,14 @@ private theorem fixedBottomResidual_comap_dirac
     (hresidual : definition73FixedBottomPrintedResidual
       hpath presentations epsilon bottom outputs = fun _ : M.Atom ↦ (0, epsilon)) :
     (Measure.dirac (fun _ : M.Atom ↦ (0, epsilon))).comap
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) =
       Measure.dirac (⟨outputs, hstrict⟩ :
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom) := by
   have he := measurableEmbedding_definition73FixedBottomPrintedResidual
     schedule hpath presentations epsilon bottom
   have hm : Measure.map
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom))
       (Measure.dirac (⟨outputs, hstrict⟩ :
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom)) =
@@ -140,7 +144,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_dirac_of_residual
   rw [definition73FixedBottomResidualDiracMeasure,
     fixedBottomResidual_comap_dirac schedule hpath presentations epsilon bottom
       outputs hstrict hresidual,
-    dirac_withDensity, Measure.map_smul,
+    dirac_withDensity, Measure.map_smul _ measurable_subtype_coe.aemeasurable,
     Measure.map_dirac' measurable_subtype_coe]
   change ((definition73FixedBottomRadialJacobianProduct hpath presentations bottom outputs)⁻¹ *
       definition73FixedBottomPrintedFluxProduct hpath presentations epsilon bottom outputs) •
@@ -161,16 +165,16 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_zero_of_no_residual
   have he := measurableEmbedding_definition73FixedBottomPrintedResidual
     schedule hpath presentations epsilon bottom
   have hnot : (fun _ : M.Atom ↦ (0, epsilon)) ∉ Set.range
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) := by
     rintro ⟨outputs, heq⟩
     exact habsent ⟨outputs.1, outputs.2, heq⟩
   have hz : (Measure.dirac (fun _ : M.Atom ↦ (0, epsilon))).comap
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) = 0 := by
     apply Measure.measure_univ_eq_zero.mp
     rw [he.comap_apply, Set.image_univ]
-    exact (dirac_eq_zero_iff_not_mem he.measurableSet_range).mpr hnot
+    exact (dirac_eq_zero_iff_notMem he.measurableSet_range).mpr hnot
   simp [definition73FixedBottomResidualDiracMeasure, hz]
 
 end

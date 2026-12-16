@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssembledInitialLinkCoverage
-import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
-import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
+module
+
+public import Boltzmann.HardSphere.Definition514AssembledInitialLinkCoverage
+public import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
 
 /-!
 # Actual marked reassembly when the original links are covered
@@ -21,6 +23,8 @@ There is no ell != 1 restriction here, but the original coverage premise
 must not be dropped at ell = 1. The class-varying weighted equation (5.61)
 and physical operator factorization remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

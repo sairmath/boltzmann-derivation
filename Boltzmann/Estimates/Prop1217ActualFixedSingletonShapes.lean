@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeFreeSingletonShapes
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
 
 /-!
 # Produce singleton shapes in the actual later fixed branch
@@ -10,6 +12,8 @@ transport original Two/Three/Four shapes into that state. Actual
 regularity supplies the O condition. No endpoint convention is replaced,
 no new tally is chosen, and no target shape is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

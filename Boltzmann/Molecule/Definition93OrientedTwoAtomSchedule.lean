@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # The original oriented two-atom carrier forces its exact schedule
@@ -15,6 +17,8 @@ no-empty assumption, fixed-end shape nor a source measure is substituted
 for the actual parent order. Both exact atomAt readbacks are included for
 the two-step actual backward recursion. No cut/source identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

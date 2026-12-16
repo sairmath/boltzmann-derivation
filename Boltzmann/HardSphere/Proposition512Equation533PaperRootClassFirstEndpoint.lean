@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceCoherentFiniteSummabilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceCoherentFiniteSummabilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
 
 /-!
 # Equation (5.33) at one paper root from class-first data only
@@ -37,6 +39,8 @@ Proposition 5.12 is not closed by this module.  The displayed conclusion is
 the conditional equation-(5.33) pair at a single paper root, exactly as in the
 endpoint it delegates to.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

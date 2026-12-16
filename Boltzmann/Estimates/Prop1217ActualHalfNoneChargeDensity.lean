@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
-import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainOriginalFactorGain
+public import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
 
 /-!
 # Actual half-none near, far and unary source charge density
@@ -14,6 +16,8 @@ near-charged tally and its SAME refined sparse branch can therefore
 consume it without choosing a second tally or identifying old and NEW
 bad counts. No density conclusion is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

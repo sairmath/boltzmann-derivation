@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Early-layer readback for arbitrary relative geometric prefix events
@@ -10,6 +12,8 @@ layer. Exact inherited layers and the corrected query endpoint also give
 equality in the final layer. Its time window remains the original partial
 window; the arbitrary event bijection need not fix ambient atom identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ private theorem clipped_band_index
     (j < last ↔ k < last) ∧ (k < last → j = k) := by
   have early (before : k < last) : j = k := by
     have clipped : min last k = k := Nat.min_eq_right before.le
-    rw [clipped, if_pos before] at candidate
+    rw [clipped, ite_eq_left before] at candidate
     apply strict_band_index positive actual
     constructor
     · nlinarith [candidate.1]
@@ -57,7 +61,7 @@ private theorem clipped_band_index
   intro before
   by_contra denied
   have clipped : min last k = last := Nat.min_eq_left (by omega)
-  rw [clipped, if_neg (lt_irrefl last)] at candidate
+  rw [clipped, ite_eq_right (lt_irrefl last)] at candidate
   have bound : (j : ℝ) ≤ (last : ℝ) - 1 := by
     have cast : (j : ℝ) + 1 ≤ (last : ℝ) := by exact_mod_cast (show j + 1 ≤ last by omega)
     linarith

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSelectedSpineTerminalMap
-import Boltzmann.Estimates.ActualSelectedVelocityImage
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineTerminalMap
+public import Boltzmann.Estimates.ActualSelectedVelocityImage
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # One actual selected-spine velocity image from original input bounds
@@ -19,6 +21,8 @@ Unselected elementary-or-empty coverage remains an explicit hypothesis.
 No angular parameter/F identification, Y-support assumption, fixed-normal
 AE transfer, arbitrary C selection or full P9.9 completion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

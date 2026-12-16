@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Mathlib.Data.Nat.Choose.Basic
 
 /-!
 # The factorial coefficient in equation (5.37)
@@ -17,6 +19,8 @@ This is only the scalar coefficient calculation.  No subset reindexing,
 operator identity, interchange of sums and integrals, or recurrence theorem
 is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

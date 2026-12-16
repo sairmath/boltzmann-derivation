@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedStateCoordinates
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedStateCoordinates
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
 
 /-!
 # Original full associated coordinates over the actual component parts
@@ -21,6 +23,8 @@ including negative values, every empty end and every empty part remain
 included. No contact, dynamics, time-domain, schedule, measure-preservation
 or integral claim is made, and no endpoint is retagged free.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

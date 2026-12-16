@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualNumericSource
-import Boltzmann.Estimates.Prop1215OriginalSelectionDenseCleanup
-import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
+module
+
+public import Boltzmann.Estimates.Prop1213ActualNumericSource
+public import Boltzmann.Estimates.Prop1215OriginalSelectionDenseCleanup
+public import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
 
 /-!
 # The same actual original cleanup has its numerical Four budget
@@ -11,6 +13,8 @@ Original physical source laws and the actual deletion cost also give
 Q.fourCount <= 20 C5^-1 rhoThird on the SAME run and partition.
 No Opt1Geometry or final numerical or Reduction 2 premise is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

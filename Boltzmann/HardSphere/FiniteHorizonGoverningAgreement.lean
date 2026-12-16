@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+module
+
+public import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
 
 /-!
 # Finite-horizon uniqueness needs governing agreement only strictly before the query
@@ -24,6 +26,8 @@ and no rule agreement at the query or later is assumed. No selected oracle,
 candidate trajectory existence, measurable source partition, global
 agreement of the ORIGINAL rules, or AE conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

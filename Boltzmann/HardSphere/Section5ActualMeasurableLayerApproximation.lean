@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant
-import Boltzmann.HardSphere.Section5ActualFactorAECongruence
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCoherentCumulant
+public import Boltzmann.HardSphere.Section5ActualFactorAECongruence
 
 /-!
 # A measurable approximation from the actual constructed layer factors
@@ -10,6 +12,8 @@ factor already constructed by the actual residual iteration. At zero the
 value is exactly the original density. The actual coherent cumulants and
 residual family are preserved, including the zero-particle sector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,7 +79,7 @@ private theorem approximation_zero :
     actualMeasurableLayerApproximation parameters hd two f0 finite 0 =
       fun point => (f0 point).toReal := by
   change (if (0 : ℝ≥0) = 0 then (fun point => (f0 point).toReal) else _) = _
-  rw [if_pos rfl]
+  rw [ite_eq_left rfl]
 
 private theorem approximation_grid (ell : ℕ) (bounded : ell ≤ parameters.L) :
     actualMeasurableLayerApproximation parameters hd two f0 finite
@@ -92,7 +96,7 @@ private theorem approximation_grid (ell : ℕ) (bounded : ell ≤ parameters.L) 
     change (if ((ell : ℝ≥0) * parameters.tau.1) = 0 then _ else
       if active : Nat.floor (((ell : ℝ≥0) * parameters.tau.1) / parameters.tau.1) ≤ parameters.L then
         representative parameters hd two f0 finite _ active else _) =ᵐ[volume] _
-    rw [if_neg nonzero, grid_index, dif_pos bounded]
+    rw [ite_eq_right nonzero, grid_index, dite_eq_left bounded]
     exact (state_spec parameters hd two f0 finite ell bounded).1.aestronglyMeasurable.ae_eq_mk.symm
 
 private theorem tensor_factor_congr (N : ℕ) (factor other : PhasePoint d → ℝ)
@@ -189,7 +193,7 @@ private theorem state_succ (n : ℕ) (bounded : n + 1 ≤ parameters.L) :
           (state parameters hd two f0 finite n).1
           (state parameters hd two f0 finite n).2)
     else state parameters hd two f0 finite n) = _
-  rw [dif_pos bounded]
+  rw [dite_eq_left bounded]
 
 /-- The same constructed state satisfies the original next-layer formulas
 when their input factor is replaced by its measurable representative at the

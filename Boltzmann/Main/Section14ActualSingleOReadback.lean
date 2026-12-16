@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualSingleOPairCoordinates
-import Boltzmann.Main.Section14ActualSingleOPaperRow
-import Boltzmann.Kinetic.Mass
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleOPairCoordinates
+public import Boltzmann.Main.Section14ActualSingleOPaperRow
+public import Boltzmann.Kinetic.Mass
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The original actual single-O orbit row equals its native paper row
@@ -19,6 +21,8 @@ operator law reaches phase volume only through the Orbit predecessor's
 root/nonroot MP and Fubini argument. No prescribed fiber is substituted in
 an ambient AE statement, and no operator, kernel or row equality is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

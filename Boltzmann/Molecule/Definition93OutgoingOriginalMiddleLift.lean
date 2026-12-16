@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingActualFreeFixedEnd
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingActualFreeFixedEnd
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Literal original intermediate state from the actual free F state
@@ -22,6 +24,8 @@ almost-everywhere alignment or positivity premise is introduced. This is
 only a pointwise intermediate-state bridge, not a cut reconstruction,
 measure identity, gain estimate or physical Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,7 +68,7 @@ theorem measurable_originalMiddleLift
   have other : Measurable
       (fun state : Definition73AllEdgeRealAssociatedVariables d N =>
         fun _ : ComplementBottomEdge M => state.1 (freePresentation.bottomEdgeAtSlot 1)) :=
-    measurable_pi_lambda _ (fun _ => second)
+    Measurable.of_eval (fun _ => second)
   have seed : Measurable
       (fun state : Definition73AllEdgeRealAssociatedVariables d N =>
         definition73BottomSeed ((bottomSplit d M).symm

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeFinalInitialGate
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeFinalInitialGate
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Actual mixed-input location of the residual initial-atom gate alternative
@@ -11,6 +13,8 @@ descendants, and its original local layer is the candidate's final layer.
 The strict domain is derived from the actual original physical theorem,
 and the layer count uses the author-corrected unique positive band.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

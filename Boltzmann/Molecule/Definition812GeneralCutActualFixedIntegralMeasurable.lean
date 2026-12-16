@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Joint measurability of the actual dependent fixed-output integral
@@ -21,6 +23,8 @@ identity, AE assertion, geometry, positive radius or dimension is assumed.
 This proves the measurability needed for subsequent native-boundary
 integration; it does not itself identify any original mixed-fixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem measurable_lintegral_actual_fixed_output_original_test
   let top := fun (input : Input) (edge : FixedTopEdge Fixed) =>
     parameters input ⟨edge.1.1, edge.2⟩
   have topMeasurable : Measurable top := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     have coordinate : Measurable
         (fun fixed : Definition73FixedPhaseConfiguration d Fixed =>

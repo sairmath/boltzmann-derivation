@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.CutSingle
-import Boltzmann.Molecule.Cutting.Definition128
-import Boltzmann.Molecule.Cutting.PLAscentBase
-import Boltzmann.Molecule.Cutting.Regular
+module
+
+public import Boltzmann.Molecule.Cutting.CutSingle
+public import Boltzmann.Molecule.Cutting.Definition128
+public import Boltzmann.Molecule.Cutting.PLAscentBase
+public import Boltzmann.Molecule.Cutting.Regular
 
 /-!
 # The legality condition of Definition 12.8(1) as a predicate on a refinement
@@ -190,6 +192,8 @@ negative, so the `remark105...` fields keep exactly the status they had.  Every
 theorem below is either about the new predicate or about one of the two
 explicit finite witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option maxHeartbeats 4000000

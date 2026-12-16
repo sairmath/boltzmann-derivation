@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CausalReplayAETransport
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayAETransport
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Signed and nonnegative replay transport for the constructed Alexander flows
@@ -21,6 +23,8 @@ multipliers are still independent obligations. This is not full (5.15),
 P3.25 or chapter closure, and asserts no all-query output AE set or finiteness
 of arbitrary ENNReal-valued sums.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,12 +73,12 @@ private theorem flowMap_eq {data : MoleculeData} {d : ℕ} {epsilon : ℝ}
     change (if outside : initial ∉ regular.exceptional then
       (regular.certificate initial outside).trajectory query else initial) =
       regular.extendTrajectory (fun state _ => state) initial query
-    simp only [dif_neg notOutside, ModifiedDynamicsRegularRealization.extendTrajectory,
-      dif_pos bad]
+    simp only [dite_eq_right notOutside, ModifiedDynamicsRegularRealization.extendTrajectory,
+      dite_eq_left bad]
   · change (if outside : initial ∉ regular.exceptional then
       (regular.certificate initial outside).trajectory query else initial) =
       regular.extendTrajectory (fun state _ => state) initial query
-    rw [dif_pos bad, regular.extendTrajectory_eq_certificate _ bad]
+    rw [dite_eq_left bad, regular.extendTrajectory_eq_certificate _ bad]
 
 /-- Existing constructed replay flows have covariant raw sums on ONE
 fixed-query output AE set before ALL real and ENNReal densities. Both signed

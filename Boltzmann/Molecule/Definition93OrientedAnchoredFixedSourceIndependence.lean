@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
 
 /-!
 # The actual anchored G source ignores the original fixed F bottom
@@ -19,6 +21,8 @@ no normalization, finite-mass, contact, positivity or dimension premise.
 This is independence of an unused boundary coordinate, not a mixed-fixed
 source construction or the full cutting identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputData
-import Boltzmann.Molecule.Cutting.ToyCutRawForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputData
+public import Boltzmann.Molecule.Cutting.ToyCutRawForms
 
 /-!
 # Original free-piece identities inside the actual free output
@@ -10,6 +12,8 @@ component restriction name. This edge map is an embedding: the actual free
 output additionally retains original empty edges. No line equivalence or
 cardinality-based replacement is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

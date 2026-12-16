@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
 
 /-!
 # Literal O external-position event on the actual fixed-TOP0 source
@@ -33,6 +35,8 @@ L1, ambient-AE trace or numerical coefficient premise is added. No excluded
 BOTTOM0 estimate, own-norm endpoint, other alternative, full Proposition9.2
 or Section6 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

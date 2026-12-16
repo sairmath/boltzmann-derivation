@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
-import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+module
+
+public import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
+public import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 
 /-!
 # The SAME canonical E word has the genuine all-pair open-gap gate
@@ -16,6 +18,8 @@ This is pointwise coverage of a supplied finite E certificate, not
 existence, an arbitrary-word converse, cap bounds or the physical error.
 The query retains its incoming value; time zero and empty words remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

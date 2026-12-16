@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualJointWholeProfileConsumer
-import Boltzmann.Molecule.ActualOrderedComplementZero
+module
+
+public import Boltzmann.Molecule.ActualJointWholeProfileConsumer
+public import Boltzmann.Molecule.ActualOrderedComplementZero
 
 /-!
 # Actual earlier native polar prefixes preserve the next source coordinate
@@ -16,6 +18,8 @@ literal terminal rank. This is a pointwise prefix result for the next finite
 Pi marginal, not a contact limit, an independence certificate or a claim
 that an arbitrary list is a legal paper operation sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceComponentCounts
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceComponentCounts
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
 
 /-!
 # Actual inner traces supply the same original and materialized UD sources
@@ -13,6 +15,8 @@ literal fixed-materialization Reduction 2. The original source Reduction 2
 is retained as an upstream input. No legacy bulk reachability or native
 Reduction 2/count certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

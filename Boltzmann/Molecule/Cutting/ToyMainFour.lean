@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Degree-four upper events in model I
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, printed pages 104--107. Markers retain
 the actual removed upper atoms. Their uniqueness uses the original upper
 tree, the lowest-choice invariant, and the impossibility of removing an atom twice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

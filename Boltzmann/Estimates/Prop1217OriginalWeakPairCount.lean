@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217OriginalWeakPairCharge
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalWeakPairCharge
 
 /-!
 # Original weak-pair counting on the same actual tally
@@ -13,6 +15,8 @@ the full original weak count by twice this same tally's good count.
 The original D's faithfulness to this actual tree remains explicit. This
 conditional counting lemma does not close that source-history obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,7 +45,7 @@ theorem q1217_original_weak_pair_count_le_good
         pair = {a, b} ∧ M.definition1216WeaklyDegeneratePair D a b ∧
         (step pair).2 = {b} ∧ a ∉ (step pair).1 ∧
         M.pieceDegree (step pair).1 {b} b = 3 ∧ M.IsGoodPiece (step pair).1 (step pair).2 D := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness pair member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness pair member)
   have injective : Set.InjOn step (pairs : Set (Finset M.Atom)) := by
     intro pair member other inOther equal
     obtain ⟨_, a, b, pairEq, weak, single, removed, degree, _⟩ := facts pair member

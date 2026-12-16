@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFiniteLocalDiffeomorphism
-import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowOpenness
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteLocalDiffeomorphism
+public import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowOpenness
 
 /-!
 # Physical local diffeomorphisms within the full finite-window domain
@@ -16,6 +18,8 @@ its actual target, the real closed observation window and the unchanged
 quotient topology, atlas and measure. All source and regularity interfaces
 are constructed from original membership; none is a replacement premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

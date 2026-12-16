@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
-import Boltzmann.HardSphere.PhysicalRetainedSourceEdgeReader
-import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
-import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
+public import Boltzmann.HardSphere.PhysicalRetainedSourceEdgeReader
+public import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
+public import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
 
 /-!
 # Literal source-deleted edges in the sparse physical owner base
@@ -25,6 +27,8 @@ the on-line law alone does not determine serial raw-edge identity. The
 existing full physical link remains explicit; this file constructs neither
 a local equation-(5.29) boundary nor local dynamics or an operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-!
 # The actual singleton-selected velocity coordinates preserve volume
@@ -12,6 +14,8 @@ Consequently the same measurable Y pulls back with exactly the same volume.
 The dimension may be zero; no extra terminal or angular coordinates occur.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

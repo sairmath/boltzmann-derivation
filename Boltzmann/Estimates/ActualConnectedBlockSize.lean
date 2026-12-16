@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.Definition57ExactCollisionAtomsBound
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.DisjointUnionComponents
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.Definition57ExactCollisionAtomsBound
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Local atom size from the original clauses (1a) and (1c)
@@ -26,6 +28,8 @@ identified with atoms or removed from the source's component carrier.
 The last theorem only converts this explicit LOCAL numerical cap to an
 arbitrary real-power scale, as required by the existing factorial consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Crude actual-source bound on the original serial two-top O orientation
@@ -33,6 +35,8 @@ Finiteness of the native coefficient gives raw source L1 before the signed
 bound. No time gap, small scale, regularity, source law, source L1 or
 compatibility premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -230,7 +234,7 @@ theorem lintegral_retainedFixedTopKernel_normalized_O_serial_angular
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=
@@ -455,7 +459,7 @@ theorem integrable_and_abs_normalizedIntegral_le_original_layer
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

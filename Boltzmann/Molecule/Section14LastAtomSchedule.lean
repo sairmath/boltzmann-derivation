@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TwistJointMeasure
+module
+
+public import Boltzmann.Molecule.Section14TwistJointMeasure
 
 /-!
 # Proposition 14.2: place the selected parentless atom last
@@ -9,6 +11,8 @@ is still a strict order. Its finite linear extension supplies an existing
 Definition 7.3 schedule whose last atom is the selected one. This changes
 no carrier or incidence and assumes no schedule-independence identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

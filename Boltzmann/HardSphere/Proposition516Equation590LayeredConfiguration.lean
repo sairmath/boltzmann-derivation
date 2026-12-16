@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition516Equation589NonrootMeasure
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation589NonrootMeasure
 
 /-!
 # Layerwise product-volume coordinates for equation (5.90)
@@ -15,6 +17,8 @@ probability measures.  Thus it applies to the genuine Lebesgue volume on
 phase space.  No input-density factorization, flow identity, epsilon power,
 or full equation (5.90) is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72FullLayerGraphDecoding
+module
+
+public import Boltzmann.HardSphere.Proposition72FullLayerGraphDecoding
 
 /-!
 # Complete primitive carriers when every atom belongs to the selected layer
@@ -9,6 +11,8 @@ the already constructed temporal one-layer cuts. The original edge forms
 are read from that actual input molecule, so using this file on a cut reads
 the cut's true end forms rather than the uncut molecule's crossing bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

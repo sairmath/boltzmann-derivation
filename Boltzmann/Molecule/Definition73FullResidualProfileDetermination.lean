@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRegularRadonCharacterization
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularRadonCharacterization
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
 
 /-!
 # The actual positive residual profile determines its full measure
@@ -23,6 +25,8 @@ permits restriction to the original open D and nonnegative measurable
 weights; it does not interchange an ordinary profile limit with a sharp
 domain indicator, fixed-root conditioning or bottom integration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

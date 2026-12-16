@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.AEPairedGaussian
-import Boltzmann.Estimates.GaussianCollisionMajorant
-import Boltzmann.Kinetic.CollisionJointMeasurable
+module
+
+public import Boltzmann.Estimates.AEPairedGaussian
+public import Boltzmann.Estimates.GaussianCollisionMajorant
+public import Boltzmann.Kinetic.CollisionJointMeasurable
 
 /-!
 # Actual collision estimates from the essential Maxwellian bound
@@ -17,6 +19,8 @@ independent spatial coordinates are identified. The finite Gaussian majorant
 depends only on velocity and the supplied parameters, not on position or the
 density. These are phase-AE estimates, not time-integrability conclusions.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

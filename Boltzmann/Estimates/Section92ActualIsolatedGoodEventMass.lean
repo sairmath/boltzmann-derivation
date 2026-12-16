@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualFullCompositeWeakEventGain
-import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
-import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
+module
+
+public import Boltzmann.Estimates.ActualFullCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
+public import Boltzmann.Estimates.Prop1217ActualWholePairStrongCloseGain
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
 
 /-!
 # Isolated good `{4}` and good `{44}` event masses on the canonical kernel
@@ -76,6 +78,8 @@ are not done here. The `recoveredStepKernel` wrapper of `KeptStep.isolated`
 is not restated. No `NoThirtyThreeB`, `{33A}`, empty-end or kept-`{3}` bound,
 whole (9.78) rate or Proposition 9.7 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -183,7 +187,7 @@ theorem measurableSet_boxEvent {M : RawIncidence} (layers : LayerData M)
   show MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M | ∀ edge : M.Edge,
     ‖(state.1 edge).1 - centers edge‖ ≤ |Real.log epsilon| ^ Cx ∧
       ‖(state.1 edge).2‖ ≤ |Real.log epsilon| ^ Cv}
-  rw [← Set.iInter_setOf]
+  rw [← Set.iInter_ofPred]
   refine MeasurableSet.iInter fun edge => ?_
   refine MeasurableSet.inter ?_ ?_
   · show MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |

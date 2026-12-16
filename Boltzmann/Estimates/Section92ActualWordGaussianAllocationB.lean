@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Estimates.Section14TerminalGaussianAllocation
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Estimates.Section14TerminalGaussianAllocation
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The original Gaussian budget on the actual word's extended co-spine
@@ -23,6 +25,8 @@ is a separate later producer). This is the Gaussian readback input for the
 correlated original J of the coSpineB (9.75): it asserts no integral
 bound, no allocation of positive all-end energies, and no word rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

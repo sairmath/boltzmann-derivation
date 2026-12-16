@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
 
 /-!
 # Section 13.5, Stage 2: the upper layer after the lower free cut
@@ -11,6 +13,8 @@ the previously proved prohibition on a lower-to-upper ov-parent.
 
 No execution or gain for the separate lower 3COMPDN branch is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

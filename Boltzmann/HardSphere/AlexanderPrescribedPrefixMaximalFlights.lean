@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixEventGaps
-import Boltzmann.HardSphere.AlexanderInitialMaximalFlight
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixEventGaps
+public import Boltzmann.HardSphere.AlexanderInitialMaximalFlight
 
 /-!
 # Actual maximal physical flights for a complete prescribed-prefix line
@@ -21,6 +23,8 @@ positive-diameter fields. These local containing-piece theorems do not yet
 assert a bijection with the full CLOSED-horizon piece carrier, whose outgoing
 terminal germs remain a separate endpoint issue.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

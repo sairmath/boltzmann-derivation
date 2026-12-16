@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstCut
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstCut
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
 
 /-!
 # Local MONO after the actual first Stage 5 cut
@@ -9,6 +11,8 @@ be an ov-parent of the lowest marked anchor. Its degree-three bottom-port
 geometry sends every extra top boundary back into that same live focus.
 The two fixed-end conditions are proved in the actual whole remainder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

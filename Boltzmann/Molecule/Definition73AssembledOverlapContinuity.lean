@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledCollision
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCollision
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
 
 /-!
 # Actual assembled velocity continuity at a regular O-atom
@@ -24,6 +26,8 @@ alignment is assumed. This continuity statement alone does not assert
 the physical overlap geometry, any maximal-ov-segment correspondence,
 an associated reduction, a physical indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

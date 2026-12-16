@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSelectedReadback
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSelectedReadback
 
 /-!
 # Co-spine composition with `{33B}` leaves
@@ -35,6 +37,8 @@ them except as the named per-leaf obligation `LawfulB`. No estimate and no
 signed statement.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -51,7 +55,7 @@ noncomputable section
 local notation "Out" data:max wf:max selection:max side:max =>
   generalCutOutputData data wf selection side
 
-private instance sFinite_actualSourceB (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSourceB (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

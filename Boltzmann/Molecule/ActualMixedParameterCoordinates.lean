@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedParameterReader
-import Boltzmann.Molecule.ActualTerminalNamedAngularSource
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterReader
+public import Boltzmann.Molecule.ActualTerminalNamedAngularSource
 
 /-!
 # Actual original-atom coordinates for mixed selected parameters
@@ -11,6 +13,8 @@ decoder, and terminal naming uses the existing selectedAtomTerminalEquiv.
 The parameter projection records the SAME named clock and partner, and
 the SAME C normal vector (zero for O). No source or support law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

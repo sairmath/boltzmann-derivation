@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFullExternalPositionLogGain
-import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
+module
+
+public import Boltzmann.Estimates.ActualFullExternalPositionLogGain
+public import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
 
 /-!
 # Original full-source weighted external-position gain
@@ -28,6 +30,8 @@ This is the regular-source full external-position weighted case only;
 no weighted pair-position, retained-fixed, unrestricted Delta, complete
 Proposition 9.2/9.7 or Section 6 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

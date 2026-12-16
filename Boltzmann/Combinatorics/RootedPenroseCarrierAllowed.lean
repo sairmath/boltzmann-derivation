@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierForbidden
-import Boltzmann.Combinatorics.RootedPenroseCarrierDiscarded
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierForbidden
+public import Boltzmann.Combinatorics.RootedPenroseCarrierDiscarded
 
 /-!
 # Exact AL and AL-prime carriers under ordered carrier renaming
@@ -15,6 +17,8 @@ Identifying independently chosen selectionForestRegime witnesses remains
 separate. Full-carrier renaming does not delete an earlier root component
 and does not establish a physical indicator, multiplier or operator law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

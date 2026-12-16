@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssembledResidualSelection
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.Definition514AssembledResidualSelection
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # Actual retained-line recovery through canonical restriction names
@@ -15,6 +17,8 @@ This is a line-carrier recovery, not a complete molecule isomorphism.
 Atoms, edges, ports, initial links and their primitive data still require
 their own genuine transport; no such transport is inferred from labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
-import Boltzmann.Estimates.Section14SpatialBallBolBound
-import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
+public import Boltzmann.Estimates.Section14SpatialBallBolBound
+public import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
 
 /-!
 # Section 14: the actual localized tree integral in the Bol norm
@@ -14,6 +16,8 @@ ordinary supremum over all velocities and the corrected sqrt(d) cells.
 This does not assert the missing physical prescribed-trajectory identity
 or supply the later decomposition of unrestricted input data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem section14_originalTree_retained_weighted_bound
       exact zero_le
     · have member := wholeDomain state nonzero
       dsimp only [target]
-      rw [if_pos member, mul_one]
+      rw [ite_eq_left member, mul_one]
       calc
         _ ≤ weight * (ENNReal.ofReal amplitude * ENNReal.ofReal (Real.exp (-(Boltzmann.layerBeta L beta previous) *
             ∑ edge ∈ (B).data.incidence.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2))) :=

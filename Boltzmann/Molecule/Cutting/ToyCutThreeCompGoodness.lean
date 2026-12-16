@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Actual three-component goodness from one original support
@@ -15,6 +17,8 @@ remainder retains the original atom layers and the literal composed reader.
 The result is pointwise Definition 9.4 equivalence on the same original
 support, with no assumption about goodness of later outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,14 +93,14 @@ theorem ToyThreeCompRun.toyCut_outputs_goodThirtyThree {M : RawIncidence}
         rw [hremaining] at ih'
         simp only [List.map_cons, List.filter_cons, hempty, ne_eq, not_true_eq_false, decide_false,
           Bool.false_eq_true, ↓reduceIte]
-        rw [toyCutMainActionsReaders, if_pos hop]
+        rw [toyCutMainActionsReaders, ite_eq_left hop]
         exact ih' data hdata stateMap reader hReader hLayer
       · have hop : op.atoms ≠ ∅ := fun h => hempty (hatoms.symm.trans h)
         have hentries : op.entries st.up = [(st.up, A)] := by
-          simp only [ToyMainAction.entries, hrefinement, if_neg hempty,
+          simp only [ToyMainAction.entries, hrefinement, ite_eq_right hempty,
             toyRefinementEntries]
         change List.Forall₂ _ _ (op.entries st.up) at hlocal
-        simp only [if_neg hop, hentries] at hlocal
+        simp only [ite_eq_right hop, hentries] at hlocal
         rw [step.remaining_eq, ← hatoms] at ih'
         let B := M.toyCutStateSelection st.up.remaining stateMap op.atoms
         have hlater := ih' (data.toyCutOutput hdata B false)
@@ -109,7 +113,7 @@ theorem ToyThreeCompRun.toyCut_outputs_goodThirtyThree {M : RawIncidence}
             hLayer op.atoms)
         simp only [List.map_cons, List.filter_cons, hempty, ne_eq, not_false_eq_true, decide_true,
           ↓reduceIte]
-        rw [toyCutMainActionsReaders, if_neg hop]
+        rw [toyCutMainActionsReaders, ite_eq_right hop]
         exact List.rel_append hlocal hlater
 
 end

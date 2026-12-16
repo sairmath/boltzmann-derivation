@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.HardSphere.CanonicalCollisionWordFixedGridAE
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.HardSphere.CanonicalCollisionWordFixedGridAE
 
 /-!
 # Actual original-trajectory reductions on one fixed grid almost everywhere
@@ -23,6 +25,8 @@ constructor is used. No strict time-domain, noGrid, contact-matching,
 oracle identification, all-width or all-time collision exclusion, flow
 measurability, first-band repair or numbered-result closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

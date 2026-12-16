@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
+module
+
+public import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
 
 /-!
 # Exact actual O rest law at each strict native output
@@ -10,6 +12,8 @@ then gives precisely the native O insertion's coupled past/future integral.
 No spectator, earlier output or later coordinate is integrated away by an
 independence assumption. This equality is pointwise at every strict output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

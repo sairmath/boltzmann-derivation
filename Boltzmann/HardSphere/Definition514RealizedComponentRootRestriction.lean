@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
 
 /-!
 # Literal ambient-root restriction for the actual independent components
@@ -11,6 +13,8 @@ carrier `[1]`. This file constructs that exact coordinate family from one
 ambient configuration. It does not assume unrelated component coordinates
 or identify an operator with a product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

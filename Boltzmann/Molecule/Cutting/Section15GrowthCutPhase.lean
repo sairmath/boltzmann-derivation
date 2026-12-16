@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15GrowthActivation
-import Boltzmann.Molecule.Cutting.Section15TransCentralActual
+module
+
+public import Boltzmann.Molecule.Section15GrowthActivation
+public import Boltzmann.Molecule.Cutting.Section15TransCentralActual
 
 /-!
 # Literal ordered growth cuts in Proposition 15.1, case (1)
@@ -16,6 +18,8 @@ the initial tree. No {33A}, physical goodness, subcase bound, or complete
 Proposition 15.1 conclusion is assumed or asserted here. In particular the
 general Proposition-15.1 input is not silently declared full.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

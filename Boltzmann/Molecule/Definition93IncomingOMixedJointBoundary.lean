@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.Definition73ScheduledOriginalOSerialReadback
-import Boltzmann.Molecule.Definition73BackwardRawTopReadback
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.Definition73ScheduledOriginalOSerialReadback
+public import Boltzmann.Molecule.Definition73BackwardRawTopReadback
 
 /-!
 # Original incoming mixed-O boundary and native backward joint source
@@ -23,6 +25,8 @@ dimension/radius are precisely those of the existing backward assembly.
 This is a genuine arbitrary-joint-test identity, not a pointwise mixed
 fixed-fiber formula or unrestricted physical Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

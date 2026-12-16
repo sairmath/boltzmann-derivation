@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section5ActualOrderedRootNormalization
-import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
-import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
-import Boltzmann.HardSphere.Section5MarkedActualRootIntegralOrdered
-import Boltzmann.HardSphere.Section5MarkedActualInputProduct
-import Boltzmann.HardSphere.Definition514RetainedClassEligibility
-import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
+module
+
+public import Boltzmann.HardSphere.Section5ActualOrderedRootNormalization
+public import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
+public import Boltzmann.HardSphere.Section5ActualPairRegimeIdentification
+public import Boltzmann.HardSphere.Section5MarkedActualRootIntegralOrdered
+public import Boltzmann.HardSphere.Section5MarkedActualInputProduct
+public import Boltzmann.HardSphere.Definition514RetainedClassEligibility
+public import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 
 /-!
 # Actual split presentation of a retained marked scalar
@@ -21,6 +23,8 @@ retained component to this presentation on the ORIGINAL component's root
 measure. This is the presentation/readback step for the nonconstant class
 scalar; no orbit has been collapsed and no class descent is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -327,7 +331,7 @@ theorem input_readback (d : ℕ) (fA : PhasePoint d → ℝ)
     by_cases member : marked.molecule.1.labels line ∈ marked.previousLabels
     · have targetMember : presentation.markedNone.molecule.1.labels (lineEquiv line) ∈
           presentation.markedNone.previousLabels := membership.mpr member
-      exact (if_pos member).trans (if_pos targetMember).symm
+      exact (ite_eq_left member).trans (ite_eq_left targetMember).symm
     · have targetAbsent : presentation.markedNone.molecule.1.labels (lineEquiv line) ∉
           presentation.markedNone.previousLabels := fun targetMember => member (membership.mp targetMember)
       have pointReader : (presentation.noneIso.dataIso.configurationEquiv d initial) line.val =
@@ -336,7 +340,7 @@ theorem input_readback (d : ℕ) (fA : PhasePoint d → ℝ)
           initial (lineEquiv line).val
         exact congrArg (fun sourceLine => initial (lineEquiv sourceLine).val)
           (Identity.equivFin.symm_apply_apply line)
-      exact (if_neg member).trans ((congrArg fA pointReader).trans (if_neg targetAbsent).symm)
+      exact (ite_eq_right member).trans ((congrArg fA pointReader).trans (ite_eq_right targetAbsent).symm)
   unfold definition514MarkedEquation542Input
   rw [← product]
   unfold pullbackCumulant

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Main.ZeroTimeCorrelationBoundary
-import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Main.ZeroTimeCorrelationBoundary
+public import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Proposition 3.25 layer-zero cumulant expansion boundary
@@ -55,6 +57,8 @@ real aggregate is embedded by `ENNReal.ofReal`, which may clip a negative
 value.  This clipping is harmless only under the conditional almost-everywhere
 bridge that identifies it with the nonnegative initial series.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

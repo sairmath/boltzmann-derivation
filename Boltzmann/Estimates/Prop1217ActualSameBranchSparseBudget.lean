@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeCount
-import Boltzmann.Estimates.Prop1217ActualFreeUnarySingleGainBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeCount
+public import Boltzmann.Estimates.Prop1217ActualFreeUnarySingleGainBudget
 
 /-!
 # Sparse budgets for one already selected final branch
@@ -15,6 +17,8 @@ called inside the already selected completed uniform exception tree.
 The actual half-band gain factor also pays the retained original unaries
 on that SAME Sound output, through the existing one-factor producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

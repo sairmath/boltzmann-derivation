@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Incidence
+module
+
+public import Boltzmann.Molecule.Incidence
 
 /-!
 # Particle-line ends and seriality
@@ -12,6 +14,8 @@ No connectivity or ordering of the other owned edges is asserted here. In
 particular, this file does not yet claim that an `edgesOfLine` fiber forms the
 oriented path required by the full molecule definition.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

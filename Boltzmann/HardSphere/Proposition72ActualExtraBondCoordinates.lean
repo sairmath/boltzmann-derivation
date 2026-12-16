@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72ActualShapePortCoordinates
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualShapePortCoordinates
 
 /-!
 # Every actual extra bond in the counted shape's own port coordinates
@@ -9,6 +11,8 @@ Each entry records BOTH original side ports in genuine-node/local-slot
 coordinates. Inverse coordinate readback returns the same original bond
 from both endpoints, preserving parallel bonds and their distinct indices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

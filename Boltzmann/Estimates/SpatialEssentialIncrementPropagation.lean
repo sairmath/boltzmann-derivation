@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.SpatialEssentialIncrementVolterra
+module
+
+public import Boltzmann.Estimates.SpatialEssentialIncrementVolterra
 
 /-!
 # Propagation of the original all-velocity spatial-essential increment
@@ -27,6 +29,8 @@ spatial event for all velocities or shifts, establish velocity regularity,
 or identify this quantity with the ordinary Bol norm. The target time is
 in the literal closed physical interval, including zero and T = 0.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

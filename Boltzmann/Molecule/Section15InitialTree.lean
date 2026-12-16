@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RankPreservingGrowth
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.Section15RankPreservingGrowth
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # The actual initial transversal tree in Proposition 15.1
@@ -10,6 +12,8 @@ and has original integer rank zero. The recorded one-bond growth then
 constructs A1, with no supplied terminal set or rank-zero hypothesis.
 This is the initial graph construction, not the good/bad cutting result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

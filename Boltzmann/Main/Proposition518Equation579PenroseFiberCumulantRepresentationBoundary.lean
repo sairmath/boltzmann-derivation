@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
-import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries
+public import Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary
 
 /-!
 # Raw Penrose-fiber boundary for the equation-(5.79) cumulant representation
@@ -68,6 +70,8 @@ rate, or Theorem 1.  In particular, it introduces no hidden empty-target
 normalization and makes no all-forest identification.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Main
 
 open Boltzmann.Combinatorics Boltzmann.Estimates Boltzmann.Kinetic
@@ -124,7 +128,7 @@ theorem equation579H0FilteredPenroseFiberGraphSum_eq_ambientSeriesSum
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, if_true]
+  · simp only [hretained, ite_true]
     rw [sum_penroseFiber_factorization
       (equation579UnorderedPenrosePossibleEdges H1)
       ((equation579UnorderedPenroseSpecification H1).selected F.1)

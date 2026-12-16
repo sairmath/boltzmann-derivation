@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Connections
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Molecule.Connections
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # Section 12.4: layer selection (Definition 12.12 and Proposition 12.13)
@@ -209,6 +211,8 @@ predicate `Proposition1213Bounds`.
   also sums `R_l'` only over `l' >= 1`, while `layerSelectionRho` sums it over
   every physical layer of `LayerBounds`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -460,11 +464,11 @@ theorem layerSelectionZetaZero_lt {bounds : LayerBounds} (gamma : ℕ)
     (layerSelectionZetaZero gamma layerBelow zetaU).Lt zetaU := by
   unfold layerSelectionZetaZero
   by_cases hzero : zetaU.index = 0
-  · rw [if_pos hzero]
+  · rw [ite_eq_left hzero]
     show layerBelow.1 < zetaU.layer.1 ∨
       (layerBelow.1 = zetaU.layer.1 ∧ gamma + 1 < zetaU.index)
     omega
-  · rw [if_neg hzero]
+  · rw [ite_eq_right hzero]
     show zetaU.layer.1 < zetaU.layer.1 ∨
       (zetaU.layer.1 = zetaU.layer.1 ∧ zetaU.index - 1 < zetaU.index)
     omega
@@ -480,11 +484,11 @@ theorem layerSelection_le_zetaZero_of_lt {bounds : LayerBounds} {gamma : ℕ}
       (xi.layer.1 = zetaU.layer.1 ∧ xi.index < zetaU.index) := hlt
   unfold layerSelectionZetaZero
   by_cases hzero : zetaU.index = 0
-  · rw [if_pos hzero]
+  · rw [ite_eq_left hzero]
     show xi.layer.1 < layerBelow.1 ∨
       (xi.layer.1 = layerBelow.1 ∧ xi.index ≤ gamma + 1)
     omega
-  · rw [if_neg hzero]
+  · rw [ite_eq_right hzero]
     show xi.layer.1 < zetaU.layer.1 ∨
       (xi.layer.1 = zetaU.layer.1 ∧ xi.index ≤ zetaU.index - 1)
     omega

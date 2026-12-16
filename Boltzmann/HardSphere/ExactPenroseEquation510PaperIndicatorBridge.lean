@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
 
 /-!
 # Conditional bridge to the literal equation-(5.10) indicator
@@ -20,6 +22,8 @@ Because an overlap-time realization itself contains all joined-pair
 interaction witnesses, this is a support-relative product, not a total
 paper-side indicator on arbitrary `(M,z0)` data outside the pair support.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

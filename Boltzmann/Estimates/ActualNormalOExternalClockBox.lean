@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualNormalOUnitKernel
-import Boltzmann.Molecule.ActualNormalOExternalClock
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualNormalOUnitKernel
+public import Boltzmann.Molecule.ActualNormalOExternalClock
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # Actual normal-O time gain inside the retained boxed word
@@ -17,6 +19,8 @@ is added. The external original clock is that of the specified actual
 free atom, not a supplied replacement time. Goodness/cutting-order
 classification and the other gain branches remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

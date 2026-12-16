@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvNotions
+module
+
+public import Boltzmann.Molecule.Cutting.OvNotions
 
 /-!
 # Definition 8.2: regular molecules
@@ -29,6 +31,8 @@ serial pair; the part used by the algorithms, that the two non-fixed edges of
 a degree-3 O-atom are serial, is proved as
 `serialPair_of_degree_eq_three_oAtom`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.CollisionOperator
-import Boltzmann.HardSphere.CollisionMeasure
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Kinetic.CollisionOperator
+public import Boltzmann.HardSphere.CollisionMeasure
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # The collision-map change of variables on the velocity pair
@@ -28,6 +30,8 @@ This is one fixed normal.  Combining the two changes of variables and
 integrating over the normal is still to come, and no gain/loss equality is
 stated here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Labeling
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Labeling
 
 /-!
 # Molecule structure isomorphisms
@@ -16,6 +18,8 @@ molecule structure and forgets only non-root labels.  In particular, the
 present file neither quotients `MoleculeData` by carrier isomorphism nor uses
 carrier isomorphism as the paper's equivalence class `[M]` in Definition 3.20.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftParentIncidence
+module
+
+public import Boltzmann.Molecule.Section14GraftParentIncidence
 
 /-! # Proposition 14.4: every actual graft atom descends from the new root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -32,7 +36,7 @@ private theorem branch_root_bond (branch : Section14TreeBranchClass)
     Section14GraftBranch.edgeForm branch (Section14GraftBranch.rootEdge branch) = .bond := by
   cases branch with
   | none => exact atom.val.elim0
-  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [Section14GraftBranch.edgeForm, if_true]
+  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [Section14GraftBranch.edgeForm, ite_true]
 
 private theorem parentPath_map {first last : (Section14GraftBranch.source (branches slot)).Atom}
     (path : Relation.ReflTransGen (Section14GraftBranch.source (branches slot)).Parent first last) :

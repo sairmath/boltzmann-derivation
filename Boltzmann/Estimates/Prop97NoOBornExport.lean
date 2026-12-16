@@ -1,8 +1,11 @@
-import Boltzmann.Estimates.Prop97NoOBornExportLargeRoot
-import Boltzmann.Estimates.Prop97NoOBornExportGainDominant
-import Boltzmann.Estimates.Prop97NoOBornExportRecSmall
-import Boltzmann.Estimates.Prop97NoOBornExportCaseA
-import Boltzmann.Estimates.Prop97NoOBornExportCaseB
+module
+
+public import Boltzmann.Estimates.Prop97NoOBornExportLargeRoot
+public import Boltzmann.Estimates.Prop97NoOBornExportGainDominant
+public import Boltzmann.Estimates.Prop97NoOBornExportRecSmall
+public import Boltzmann.Estimates.Prop97NoOBornExportCaseA
+public import Boltzmann.Estimates.Prop97NoOBornExportCaseB
+import all Boltzmann.Estimates.Prop97C12ReductionOneExport
 
 /-!
 # Proposition 9.7 with the lower no-weak export and no O-born empty end
@@ -32,6 +35,8 @@ changed: each twin has the proof of its original, with the twins of the
 branch producers in place of the producers.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -40,7 +45,6 @@ namespace Boltzmann.HardSphere.Proposition97Qualified.NoOBorn
 open Classical Boltzmann.Molecule Boltzmann.Molecule.RawIncidence
 open Boltzmann.HardSphere.Proposition97ErrorFinale Boltzmann.HardSphere.Proposition97LargeRoot
 
-open private exportScaleData from Boltzmann.Estimates.Prop97C12ReductionOneExport
 
 noncomputable section
 

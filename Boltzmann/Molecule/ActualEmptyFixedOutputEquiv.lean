@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
-import Boltzmann.Molecule.Definition814TerminalFixedLine
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
-import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
-import Boltzmann.Molecule.ActualNormalCNativeState
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
+public import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
+public import Boltzmann.Molecule.ActualNormalCNativeState
 
 /-!
 # Geometry of the actual fixed output of an empty cut
@@ -18,6 +20,8 @@ The original-rank output schedule and the existing ordered presentations
 are retained.  This file supplies geometric input for backward-prefix
 restriction; it does not assert a kernel or measure transport identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

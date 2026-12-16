@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 
 /-!
 # Original attachments pay the retained forest's full-component budget
@@ -11,6 +13,8 @@ counted ambient component meets that original fiber. Distinct ambient
 components cannot meet the same upper component. This is an actual
 injection, without a supplied terminal-component count or no-splitting axiom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

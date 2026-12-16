@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutThreeCompGoodness
-import Boltzmann.Molecule.Cutting.ToyCutThreeCompShapes
-import Boltzmann.Molecule.Cutting.ToyGoodnessModelII
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutThreeCompGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutThreeCompShapes
+public import Boltzmann.Molecule.Cutting.ToyGoodnessModelII
 
 /-!
 # Good actual 3COMPUP outputs from a saved current molecule
@@ -16,6 +18,8 @@ Only after its pointwise shape and Definition 9.4 correspondence is proved
 do we identify the actual good count with the original thirty-three count.
 No initial-state restriction or target-goodness assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

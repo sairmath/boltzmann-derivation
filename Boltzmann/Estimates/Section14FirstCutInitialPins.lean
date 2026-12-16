@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutOverlapKernel
-import Boltzmann.Molecule.Definition814TerminalFreeStepBottomReadback
+module
+
+public import Boltzmann.Estimates.Section14FirstCutOverlapKernel
+public import Boltzmann.Molecule.Definition814TerminalFreeStepBottomReadback
 
 /-!
 # Standard copied first-cut inputs initialize the pending O pins
@@ -10,6 +12,8 @@ its actual class anchor. Every true fixed bottom reads that step's SAME
 original line phase. This initializes the backward-prefix pending O pins
 before any test or source law. No contact or slice-AE premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

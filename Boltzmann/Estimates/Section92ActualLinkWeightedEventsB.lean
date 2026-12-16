@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkAssignmentB
-import Boltzmann.Estimates.Section92ActualEventDispatchB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkAssignmentB
+public import Boltzmann.Estimates.Section92ActualEventDispatchB
 
 /-!
 # Weighted event transfers of the extended fold and the initial-link splits
@@ -47,6 +49,8 @@ uniformly in the weight (`PrefixNodeUniformTransferB`: every measurable weight
 No link is assigned to a node here and no classification is read beyond the
 block of the node; no rate is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

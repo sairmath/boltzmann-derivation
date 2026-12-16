@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualCExternalClockBox
+module
+
+public import Boltzmann.Estimates.ActualCExternalClockBox
 
 /-!
 # One actual FIRST/LAST C gain retaining a finite clock family
@@ -15,6 +17,8 @@ is supplied. Empty and repeated families and arbitrary real exponents are
 allowed. This is one collisionKeep constructor, not a physical goodCount,
 whole-word product or terminal finiteness theorem. UNCOMPILED scratch draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

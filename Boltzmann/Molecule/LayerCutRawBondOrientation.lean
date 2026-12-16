@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
 
 /-!
 # Actual bond orientation of the named temporal-layer incidence
@@ -12,6 +14,8 @@ The supplied link count remains arbitrary. No target line path, end
 certificate, parent acyclicity, layer assignment, initial-link endpoint
 data, or complete target molecule well-formedness is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

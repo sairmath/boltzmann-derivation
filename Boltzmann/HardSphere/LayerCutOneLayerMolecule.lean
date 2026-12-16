@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.LayerCutLabeledMolecule
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.LayerCutLabeledMolecule
 
 /-!
 # Actual temporal cuts inhabit the original one-layer source domain
@@ -11,6 +13,8 @@ This is only the exact one-layer domain: no F qualification, cluster
 regularity, forest, progressing condition or reverse equation (5.88)
 preimage is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

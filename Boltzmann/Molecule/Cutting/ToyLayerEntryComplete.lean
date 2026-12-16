@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycle
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycle
 
 /-!
 # Actual entry-route extraction and the paired-bond count
@@ -13,6 +15,8 @@ Deriving this explicit upper-incidence coverage from the full source family
 is a separate obligation: an original root crossing may have no upper atom.
 The count and its crossing-line carrier are not changed to remove that case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

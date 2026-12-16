@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # A numerical layer-route diagnostic family: actual incidence carrier
@@ -12,6 +14,8 @@ port and line names below are explicit arithmetic positions in their actual
 finite identity carriers. This file constructs incidence data; it does not
 claim F-membership or physical phase-space goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -360,8 +364,8 @@ theorem bad_serial (n : ℕ) {j : ℕ} (hj : j < 2) :
       ⟨⟨5 * n + 1 + (j + 2), by dsimp [raw]; omega⟩⟩
       ⟨⟨5 * n + 1 + j, by dsimp [raw]; omega⟩⟩ := by
   refine ⟨?_, ?_, ?_⟩
-  · simpa only [if_neg (by omega : ¬ j + 2 < 2)] using bad_at n (by omega : j + 2 < 4)
-  · simpa only [if_pos hj] using bad_at n (by omega : j < 4)
+  · simpa only [ite_eq_right (by omega : ¬ j + 2 < 2)] using bad_at n (by omega : j + 2 < 4)
+  · simpa only [ite_eq_left hj] using bad_at n (by omega : j < 4)
   · simp only [raw]
     split_ifs <;> simp_all <;> omega
 

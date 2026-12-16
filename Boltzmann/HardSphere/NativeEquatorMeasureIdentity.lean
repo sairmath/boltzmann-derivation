@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativePuncturedEquatorMeasure
+module
+
+public import Boltzmann.HardSphere.NativePuncturedEquatorMeasure
 
 /-!
 # Full native equator incidence equality and arbitrary paired tests
@@ -23,6 +25,8 @@ not establish the physical prescribed-boundary substitution, the
 Case 3 Jacobian estimate, or unrestricted Delta.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -45,11 +49,11 @@ theorem incidenceMeasure_eq_rightIncidenceMeasure
     (isClosed_eq continuous_snd continuous_const).isOpen_compl.measurableSet
   have leftAE : ∀ᵐ p ∂incidenceMeasure n0, p ∈ U := by
     rw [ae_iff]
-    simpa only [U, Set.mem_setOf_eq, not_not] using
+    simpa only [U, Set.mem_ofPred_eq, not_not] using
       incidenceMeasure_zero_velocity hd n0
   have rightAE : ∀ᵐ p ∂rightIncidenceMeasure n0, p ∈ U := by
     rw [ae_iff]
-    simpa only [U, Set.mem_setOf_eq, not_not] using
+    simpa only [U, Set.mem_ofPred_eq, not_not] using
       rightIncidenceMeasure_zeroVelocity n0
   have restricted := congrArg
     (fun mu : Measure U => mu.map (Subtype.val : U → X))

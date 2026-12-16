@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalClosedNondegenerateCell
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+module
+
+public import Boltzmann.Molecule.OriginalClosedNondegenerateCell
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
 
 /-!
 # Common-profile limits with the literal non-strict gaps of (9.23)
@@ -20,6 +22,8 @@ star/time--ALL-fixed volume and common real scale remain. No source L1,
 boundary-nullity, finite-source or every-prescribed-fixed-fiber premise
 is added. This is not an arbitrary Borel profile convergence assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

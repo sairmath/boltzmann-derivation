@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
-import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
+module
+
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+public import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
 
 /-!
 # Original full-source history coordinates in the geometric piece product
@@ -10,6 +12,8 @@ retain its literal boundary labels and each original nonroot line. The
 pointwise prefix calculation uses the existing full-coordinate piece-fiber
 readback; no geometric integral is exchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,7 +70,7 @@ private theorem insert_on {d : ℕ} (piece : PositiveCumulantLayerIndex ell.1)
     insert choice piece localInput z (raw choice piece line).val = localInput line.val := by
   change insertConfiguration (embedding choice piece) localInput z
     (embedding choice piece line.val) = localInput line.val
-  rw [insertConfiguration, dif_pos ⟨line.val, rfl⟩]
+  rw [insertConfiguration, dite_eq_left ⟨line.val, rfl⟩]
   exact congrArg localInput
     ((Equiv.ofInjective (embedding choice piece) (embedding choice piece).injective).symm_apply_apply line.val)
 
@@ -222,7 +226,7 @@ private theorem historyRead_insert (n : ℕ) (bounded : n ≤ ell.1)
   | succ n ih =>
       apply Prod.ext
       · funext line
-        exact dif_neg (nonroot_absent_later choice (pieceIndex n bounded) later ordered line)
+        exact dite_eq_right (nonroot_absent_later choice (pieceIndex n bounded) later ordered line)
       · exact ih ((Nat.le_succ n).trans bounded) (Nat.lt_trans (Nat.lt_succ_self n) ordered)
 
 private theorem rootRead_insert (n : ℕ) (bounded : n + 1 ≤ ell.1)
@@ -257,14 +261,14 @@ private theorem futureFactor_insert (n : ℕ) (bounded : n + 1 ≤ ell.1)
   apply Finset.prod_congr rfl
   intro later _
   by_cases after : n + 1 < later.1
-  · rw [if_pos after, if_pos after]
+  · rw [ite_eq_left after, ite_eq_left after]
     apply Finset.prod_congr rfl
     intro line _
     have unchanged : insert choice (pieceIndex n bounded) localInput z (raw choice later line.1).val =
         z (raw choice later line.1).val :=
-      dif_neg (future_birth_absent choice (pieceIndex n bounded) later after line.1 line.2)
+      dite_eq_right (future_birth_absent choice (pieceIndex n bounded) later after line.1 line.2)
     rw [unchanged]
-  · rw [if_neg after, if_neg after]
+  · rw [ite_eq_right after, ite_eq_right after]
 
 private theorem futureFactor_step (n : ℕ) (bounded : n + 1 ≤ ell.1)
     (z : Configuration d (whole choice).incidence.lineCount) :
@@ -278,11 +282,11 @@ private theorem futureFactor_step (n : ℕ) (bounded : n + 1 ≤ ell.1)
     · subst piece
       simp only [pieceIndex, Nat.lt_succ_self, lt_self_iff_false, ↓reduceIte, mul_one]
     · have different : piece.1 ≠ n + 1 := fun eq => same (Subtype.ext eq)
-      rw [if_neg same, one_mul]
+      rw [ite_eq_right same, one_mul]
       have conditions : n < piece.1 ↔ n + 1 < piece.1 := by omega
       by_cases active : n < piece.1
-      · rw [if_pos active, if_pos (conditions.mp active)]
-      · rw [if_neg active, if_neg (fun after => active (conditions.mpr after))]
+      · rw [ite_eq_left active, ite_eq_left (conditions.mp active)]
+      · rw [ite_eq_right active, ite_eq_right (fun after => active (conditions.mpr after))]
   unfold futureFactor
   rw [Finset.prod_congr rfl (fun piece _ => each piece), Finset.prod_mul_distrib]
   simp only [Finset.prod_ite_eq', Finset.mem_univ, ↓reduceIte]
@@ -295,7 +299,7 @@ private theorem epsilonPrefix_zero : epsilonPrefix (d := d) choice epsilon 0 = 1
   apply Finset.prod_eq_one
   intro piece _
   have positivePiece := (Finset.mem_Icc.mp piece.2).1
-  exact if_neg (by omega)
+  exact ite_eq_right (by omega)
 
 private theorem epsilonPrefix_step (n : ℕ) (bounded : n + 1 ≤ ell.1) :
     epsilonPrefix (d := d) choice epsilon (n + 1) =
@@ -310,11 +314,11 @@ private theorem epsilonPrefix_step (n : ℕ) (bounded : n + 1 ≤ ell.1) :
     · subst piece
       simp only [pieceIndex, le_refl, Nat.not_succ_le_self, ↓reduceIte, mul_one]
     · have different : piece.1 ≠ n + 1 := fun eq => same (Subtype.ext eq)
-      rw [if_neg same, one_mul]
+      rw [ite_eq_right same, one_mul]
       have conditions : piece.1 ≤ n + 1 ↔ piece.1 ≤ n := by omega
       by_cases active : piece.1 ≤ n + 1
-      · rw [if_pos active, if_pos (conditions.mp active)]
-      · rw [if_neg active, if_neg (fun before => active (conditions.mpr before))]
+      · rw [ite_eq_left active, ite_eq_left (conditions.mp active)]
+      · rw [ite_eq_right active, ite_eq_right (fun before => active (conditions.mpr before))]
   unfold epsilonPrefix
   rw [Finset.prod_congr rfl (fun piece _ => each piece), Finset.prod_mul_distrib]
   simp only [Finset.prod_ite_eq', Finset.mem_univ, ↓reduceIte]
@@ -369,7 +373,7 @@ private theorem literalInput_read
       ∏ piece : PositiveCumulantLayerIndex ell.1, birthFactor choice tau fA piece z := by
     apply Finset.prod_congr rfl
     intro piece _
-    exact if_pos (by have lower := (Finset.mem_Icc.mp piece.2).1; omega)
+    exact ite_eq_left (by have lower := (Finset.mem_Icc.mp piece.2).1; omega)
   have boundaryRead (edge : initialForest.Edge) :
       forestBoundary choice boundary
         (initialForest.linkEquivOfRealizes ((structural choice).pieces first).1
@@ -444,9 +448,9 @@ private theorem birthFactor_insert (n : ℕ) (bounded : n + 1 ≤ ell.1)
   change (∏ line, value line) = _
   rw [← Fintype.prod_subtype_mul_prod_subtype selected value]
   have selectedOne : (∏ line : {line // selected line}, value line.1) = 1 :=
-    Finset.prod_eq_one (fun line _ => if_pos line.2)
+    Finset.prod_eq_one (fun line _ => ite_eq_left line.2)
   rw [selectedOne, one_mul]
-  exact Finset.prod_congr rfl (fun line _ => if_neg line.2)
+  exact Finset.prod_congr rfl (fun line _ => ite_eq_right line.2)
 
 private theorem native_scale (piece : PositiveCumulantLayerIndex ell.1) (left right : ℝ)
     (density : Configuration d ((source choice).pieces piece).1.data.incidence.lineCount → ℝ)
@@ -588,13 +592,13 @@ theorem fullSource_geometricHistory_eq_operatorProduct
   have futureOne : futureFactor choice tau fA ell.1 z = 1 := by
     apply Finset.prod_eq_one
     intro piece _
-    exact if_neg (not_lt.mpr (Finset.mem_Icc.mp piece.2).2)
+    exact ite_eq_right (not_lt.mpr (Finset.mem_Icc.mp piece.2).2)
   have epsilonRead : epsilonPrefix (d := d) choice epsilon ell.1 =
       ∏ piece : PositiveCumulantLayerIndex ell.1,
         associatedIntegralEpsilonFactor d ((source choice).pieces piece).1.data epsilon := by
     apply Finset.prod_congr rfl
     intro piece _
-    exact if_pos (Finset.mem_Icc.mp piece.2).2
+    exact ite_eq_left (Finset.mem_Icc.mp piece.2).2
   have productRead : operatorPrefix choice full hd positive tau fA boundary ell.1 le_rfl =
       Section5GeometricOperatorProduct.operatorProduct (structural choice)
         (section5FullSourcePieceDeletion (structural choice) full)

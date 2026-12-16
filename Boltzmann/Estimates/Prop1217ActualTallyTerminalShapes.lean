@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTerminalComponentShapes
-import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTerminalComponentShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
 
 /-!
 # Every complete terminal component of the same actual tally tree
@@ -11,6 +13,8 @@ original tally; no independently chosen terminal molecule or target shape
 is assumed. Native analytic composition and physical test support remain
 separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

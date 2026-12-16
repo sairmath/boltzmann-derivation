@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutExactLines
+module
+
+public import Boltzmann.Molecule.LayerCutExactLines
 
 /-!
 # Complete component and cluster quotients of the actual temporal cut
@@ -10,6 +12,8 @@ and deleted-cluster carriers, including atom-free lines.  Both line-owner
 maps and the cluster-to-component owner map commute literally with these
 equivalences.  No representative qualification or graph hypothesis is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

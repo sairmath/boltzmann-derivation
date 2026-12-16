@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixErrorPartition
-import Boltzmann.Molecule.Cutting.Section15BadPrefixActual
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixErrorPartition
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixActual
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
 
 /-!
 # From the genuine Definition 4.6 error set to a bad actual history
@@ -27,6 +29,8 @@ Definition 4.6 context or an unconditional source theorem. The local
 single-history witness results do not assume that global oracle. None of
 the proofs uses the obstruction to eliminate False.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

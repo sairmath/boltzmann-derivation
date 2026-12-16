@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
+module
+
+public import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
 
 /-!
 # Equation (5.32) covariance for chart-conjugated Penrose operators
@@ -15,6 +17,8 @@ finite-coordinate symmetry.  It then proves pointwise covariance of the
 charted signed integrand.  All analytic hypotheses needed to pass to the
 integral remain explicit below.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14RegularizedMixedLocalization
-import Boltzmann.Estimates.Section14RetainedVelocityTails
+module
+
+public import Boltzmann.Estimates.Section14RegularizedMixedLocalization
+public import Boltzmann.Estimates.Section14RetainedVelocityTails
 
 /-!
 # Removing the velocity cutoff on the actual regularized mixed source
@@ -10,6 +12,8 @@ inside each actual density. The Gaussian compensation uses ONLY original
 bottom energy, and the cutoff checks ALL original edges after recovery.
 No new source law or restriction of ambient AE statements is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -33,7 +37,7 @@ private theorem cutoff_measurable {N : RawIncidence} {d : ℕ}
       ENNReal.ofReal (Real.exp ((gamma / 2) * ∑ edge ∈ N.bottomEndEdges, ‖(state.1 edge).2‖ ^ 2)) * Q state else 0) := by
   have region : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d N |
       ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
   apply Measurable.ite region _ measurable_const
   apply Measurable.mul _ measurableQ

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # The complete free output of a whole selection
@@ -16,6 +18,8 @@ and their exact epsilon factors. It does not yet identify the intermediate
 whole cut with the original pre-cut CURRENT data. That remaining raw-cut
 isomorphism must be constructed separately for the final head source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

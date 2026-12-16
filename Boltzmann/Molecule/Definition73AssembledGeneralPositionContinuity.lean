@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
 
 /-!
 # Actual assembled position continuity for regular C/O data
@@ -25,6 +27,8 @@ premise. This position statement does not claim collision/overlap geometry,
 full admissibility, maximal-piece equivalence, an associated reduction,
 a prescribed-flow indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -143,8 +147,8 @@ theorem continuous_position_definition73PhasePath_of_allRegular
       apply glued.congr
       intro query
       by_cases before_event : query ≤ state.2 atom
-      · simp only [definition73PhasePath, id_eq, if_pos before_event]
-      · simp only [definition73PhasePath, id_eq, if_neg before_event]
+      · simp only [definition73PhasePath, id_eq, ite_eq_left before_event]
+      · simp only [definition73PhasePath, id_eq, ite_eq_right before_event]
   | @step incoming bond top child parent serial parentVia rest ih =>
       have join := position_join_of_allRegular_serial hpath (presentations child)
         epsilon state (hregular child) serial
@@ -163,8 +167,8 @@ theorem continuous_position_definition73PhasePath_of_allRegular
       apply glued.congr
       intro query
       by_cases before_event : query ≤ state.2 child
-      · simp only [definition73PhasePath, id_eq, if_pos before_event]
-      · simp only [definition73PhasePath, id_eq, if_neg before_event]
+      · simp only [definition73PhasePath, id_eq, ite_eq_left before_event]
+      · simp only [definition73PhasePath, id_eq, ite_eq_right before_event]
 
 end LineTraversal
 
@@ -187,12 +191,12 @@ theorem continuous_position_definition73AssembledTrajectory_of_allRegular
     (hpath.definition73AssembledTrajectory labels state.1 state.2 query (labels line)).1)
   simp_rw [hpath.definition73AssembledTrajectory_line]
   by_cases empty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [definition73LinePhasePath, dif_pos empty, Kinetic.freeTransport]
+  · simp only [definition73LinePhasePath, dite_eq_left empty, Kinetic.freeTransport]
     fun_prop
   · have continuous_walk :=
       (hpath.definition73CertifiedLineTraversal line empty).2.1.continuous_position_definition73PhasePath_of_allRegular
         hpath presentations epsilon state hregular horder
-    simp only [definition73LinePhasePath, dif_neg empty]
+    simp only [definition73LinePhasePath, dite_eq_right empty]
     exact continuous_walk.comp NNReal.continuous_coe
 
 end LinePathWellFormed

@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Section14ActualSeriesSmallTime
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
-import Boltzmann.Kinetic.IntervalClassicalTimeShift
-import Boltzmann.Kinetic.StandingBound
+module
+
+public import Boltzmann.Estimates.Section14ActualSeriesSmallTime
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
+public import Boltzmann.Kinetic.IntervalClassicalTimeShift
+public import Boltzmann.Kinetic.StandingBound
 
 /-! # Actual Section 14 tree series on a layer of the same solution representative -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

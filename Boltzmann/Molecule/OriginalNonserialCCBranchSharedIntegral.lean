@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCBranchBoundaryMajorant
-import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCBranchBoundaryMajorant
+public import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
 
 /-!
 # Original raw-branch shared-velocity integral gain
@@ -16,6 +18,8 @@ Otherwise the existing dimension-only native weighted gain applies.
 Neither Q nor the boundary test need be measurable or finite here.
 The original scalar fluxes, windows and outer source integrals remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Joint integrability of physical actual-error paper-root majorants
@@ -20,6 +22,8 @@ measurability of each nonnegative summand.  No signed marginal, cancellation,
 or exchange of an integral with a series is used to manufacture that input.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -31,7 +35,7 @@ set_option maxRecDepth 10000
 
 noncomputable section
 
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+private noncomputable instance moleculeNonrootVolume_sigmaFinite_local
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by
@@ -42,7 +46,7 @@ private noncomputable instance moleculeNonrootVolume_sigmaFinite
     (fun _ : NonrootLine moleculeData.layers ↦
       (volume : Measure (Boltzmann.PhasePoint d)))
 
-private noncomputable instance configurationVolume_sigmaFinite
+noncomputable instance configurationVolume_sigmaFinite
     {d k : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d k)) := by
   change SigmaFinite (Measure.pi
@@ -244,7 +248,7 @@ theorem
         (assembly.paperRootMajorants M support k
           (assembly.realizedSupport M support k)).supportedMajorant := by
     rw [definition536Equation517PhysicalActualErrorPaperRootZeroExtendedMajorant,
-      dif_pos (assembly.realizedSupport M support k)]
+      dite_eq_left (assembly.realizedSupport M support k)]
   have result :=
     definition538PhysicalActualErrorPaperRootZeroExtendedMajorant_joint_integrable_of_aestronglyMeasurable
       zeroBoundary M support root k

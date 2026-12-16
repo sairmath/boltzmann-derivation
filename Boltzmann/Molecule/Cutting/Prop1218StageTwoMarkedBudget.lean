@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvInsert
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOldMarkedComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOldMarksSurvival
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvInsert
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOldMarkedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOldMarksSurvival
 
 /-!
 # The marked-component estimate on the original region cycle
@@ -16,6 +18,8 @@ This gives (13.11) on the original J/D data. The natural statement uses
 addition, and the paper difference uses signed integer subtraction.
 The existing restricted marked-carrier convention is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

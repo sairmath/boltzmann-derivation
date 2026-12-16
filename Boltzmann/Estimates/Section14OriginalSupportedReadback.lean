@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NormalOriginalClockInput
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.Section14NormalOriginalClockInput
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # The supported original input is the same test on the physical root source
@@ -13,6 +15,8 @@ Consumer: the physical-source connection required by14.28/P6.1/Theorem1.
 This is a source-side test identity, not an identification of the original
 source with a composed terminal kernel word or a mixed33A payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,10 +89,10 @@ theorem original_supported_input_readback
     have contacts := terminal_contacts tree d original p epsilon state regular
     unfold supportedInput
     by_cases velocities : ∀ edge : data.incidence.Edge, ‖(state.1 edge).2‖ ≤ speed
-    · rw [if_pos ⟨velocities, contacts⟩]
-      exact (if_pos velocities).symm
-    · rw [if_neg (fun event => velocities event.1)]
-      exact (if_neg velocities).symm
+    · rw [ite_eq_left ⟨velocities, contacts⟩]
+      exact (ite_eq_left velocities).symm
+    · rw [ite_eq_right (fun event => velocities event.1)]
+      exact (ite_eq_right velocities).symm
   exact ⟨same, lintegral_congr_ae same⟩
 
 end

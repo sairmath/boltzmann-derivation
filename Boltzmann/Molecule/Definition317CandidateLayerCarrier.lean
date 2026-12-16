@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAllLineCut
-import Boltzmann.Molecule.Definition317CandidateAllLineLayers
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAllLineCut
+public import Boltzmann.Molecule.Definition317CandidateAllLineLayers
 
 /-!
 # Exact original particle support of a candidate layer
@@ -14,6 +16,8 @@ atom in this candidate layer. Only these spectators may be removed when
 forming the local candidate. Original occurring empty lines are retained;
 no candidate/ambient lifespan equality or atom-identity claim is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

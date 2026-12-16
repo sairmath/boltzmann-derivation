@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualBottomPositionTubeBound
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Estimates.ActualBottomPositionTubeBound
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The literal O second-output position retains the bottom tube bound
@@ -25,6 +27,8 @@ No arbitrary-state top/bottom equality, ambient-AE restriction, source
 identity or L1 premise is assumed. The forbidden O first-output position,
 other fixed orientations, unrestricted Delta and whole P9.2 are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

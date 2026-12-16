@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierSelection
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierSelection
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
 
 /-!
 # Actual selection-range forests under ordered carrier renaming
@@ -24,6 +26,8 @@ physical multiplier/operator identity. The statements concern the existing
 definitions for every natural capacity, without a source-algorithm claim
 at capacity zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

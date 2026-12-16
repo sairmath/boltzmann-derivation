@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
 
 /-!
 # Original full-component cost of the supplied actual fixed DOWN execution
@@ -8,6 +10,8 @@ selected carrier. Apply the native DOWN potential to the supplied counted
 execution, then the literal original full-component injection. No new
 execution is generated and no numerical output budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

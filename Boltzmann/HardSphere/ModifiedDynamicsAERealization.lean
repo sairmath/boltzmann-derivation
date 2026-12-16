@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Certified modified dynamics only outside an initial null set
@@ -16,6 +18,8 @@ No fallback is certified. Measurability, null images, fiber transport,
 semigroup laws and integral identities are NOT part of this interface.
 The legacy total realization is neither changed nor declared equivalent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,7 +93,7 @@ theorem flowMapWithFallback_apply_of_not_mem
     (time : ℝ≥0) (initial : Configuration d N) (outside : initial ∉ realization.exceptional) :
     realization.flowMapWithFallback fallback time initial =
       (realization.certificate initial outside).trajectory time := by
-  simp only [flowMapWithFallback, dif_pos outside]
+  simp only [flowMapWithFallback, dite_eq_left outside]
 
 /-- ONE initial AE set works before ALL times and ALL fallback choices.
 No time-indexed exceptional-set union is used. -/
@@ -119,7 +123,7 @@ theorem flowMap_zero (realization : ModifiedDynamicsAERealization epsilon Pro)
   · exact (realization.flowMapWithFallback_apply_of_not_mem
       (fun _ state => state) 0 initial outside).trans
         (realization.certificate initial outside).initial
-  · simp only [flowMap, flowMapWithFallback, dif_neg outside]
+  · simp only [flowMap, flowMapWithFallback, dite_eq_right outside]
 
 /-- Source AE uniqueness identifies the selected map with EVERY supplied
 certificate, uniformly before all nonnegative queries. -/

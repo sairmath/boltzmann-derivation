@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section92Eq954PortChargeB
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+module
+
+public import Boltzmann.Estimates.Section92Eq954PortChargeB
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
 
 /-!
 # The `3|M| − |E*|` monovariant of (9.54) on a leaf
@@ -38,6 +40,8 @@ deletions kept.
   followed by such a cut molecule,
   `#{2,33} + (#atoms(source) − #atoms(target)) ≤ ρ + #ee(target) + #{4,44}`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -169,22 +173,22 @@ theorem elementary_charge_bound (htop : M.AtomsHaveTwoTopPorts)
     2 * X.atoms.card + 2 * posShape X ≤ charge X + 2 * negShape X := by
   unfold posShape negShape
   by_cases hpos : X.IsTwo ∨ X.IsThirtyThree
-  · rw [if_pos hpos]
+  · rw [ite_eq_left hpos]
     rcases hpos with two | thirtyThree
     · have := charge_ge_of_isTwo htop hbottom two
       omega
     · have := charge_ge_of_isThirtyThree htop hbottom thirtyThree
       omega
-  · rw [if_neg hpos]
+  · rw [ite_eq_right hpos]
     rcases hX with two | three | four | thirtyThree | fortyFour
     · exact absurd (Or.inl two) hpos
     · have := charge_ge_of_isThree htop hbottom three
       omega
-    · rw [if_pos (Or.inl four)]
+    · rw [ite_eq_left (Or.inl four)]
       have := charge_ge_of_isFour four
       omega
     · exact absurd (Or.inr thirtyThree) hpos
-    · rw [if_pos (Or.inr fortyFour)]
+    · rw [ite_eq_left (Or.inr fortyFour)]
       have := charge_ge_of_isFortyFour htop hbottom fortyFour
       omega
 

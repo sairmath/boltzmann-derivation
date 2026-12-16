@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812CutStarCoordinates
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73PrintedVectorResidual
+module
+
+public import Boltzmann.Molecule.Definition812CutStarCoordinates
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73PrintedVectorResidual
 
 /-!
 # Actual cut presentations and regular contact conditions
@@ -16,6 +18,8 @@ the general O-segment surgery of Definition 8.3(2). No physical acceptance,
 unrestricted Delta or full Proposition 8.14 closure is asserted.
 See docs/CUT_CONTACT_CORRESPONDENCE_C541.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -119,7 +123,7 @@ theorem toyCut_mem_regularContactStateSet_iff {atom : M.Atom} {d : ℕ}
       state ∈ presentation.definition73RegularContactStateSet epsilon := by
   have phases := M.toyCutAtomBranchPresentation_phasePairs selection presentation state
   simp only [Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, phases.1, phases.2, M.toyCutAssociatedVariables_time]
+    Set.mem_ofPred_eq, phases.1, phases.2, M.toyCutAssociatedVariables_time]
 
 /-- Independent genuine cut presentations give the SAME original local
 contact condition. The target path certificate is constructed, not assumed. -/

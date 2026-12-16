@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeJointKernel
-import Boltzmann.Estimates.Definition93OutgoingOMixedCBoundedEitherGain
-import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeJointKernel
+public import Boltzmann.Estimates.Definition93OutgoingOMixedCBoundedEitherGain
+public import Boltzmann.Estimates.Definition93OutgoingOMixedOBoundedEitherGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
 
 /-!
 # Every-boundary outgoing mixed C/O gains for the same actual source kernel
@@ -17,6 +19,8 @@ identification of changed sources. Original fixed flags, all raw phases,
 signed clocks, D and the literal paper alternatives remain unchanged.
 General ancestor and recursive fixed-tail compatibility is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

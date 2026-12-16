@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72RealTruncationWeightedSum
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationWeightedSum
 
 /-!
 # Original real truncation counts applied to associated-integral norms
@@ -14,6 +16,8 @@ the integral sum. A coherent physical integral family and its per-class
 geometric bounds are still explicit inputs: this is not Proposition 6.3,
 its physical realization, or the equation-(3.20) error identity.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

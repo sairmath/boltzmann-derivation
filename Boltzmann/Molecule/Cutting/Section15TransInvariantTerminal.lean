@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
-import Boltzmann.Molecule.Section15ComponentNormalization
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
+public import Boltzmann.Molecule.Section15ComponentNormalization
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
 
 /-!
 # Terminal TRANS component marks on the original surviving carrier
@@ -12,6 +14,8 @@ smaller region `S ∩ A⁺`. We prove precisely this original-carrier mark.
 Actual free-cut degree transport and complete sweep-output bookkeeping
 remain separate interfaces; this module does not label them completed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

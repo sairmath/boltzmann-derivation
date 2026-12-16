@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FullRegularTimeEventMeasure
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularTimeEventMeasure
 
 /-!
 # Exact endpoint replacement for the actual regular associated measure
@@ -25,6 +27,8 @@ time-nullity, a finite-total-mass assumption or Proposition 7.5. No physical
 indicator, grazing elimination, input-sign comparison, epsilon prefactor,
 new operator or test-density hypothesis is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

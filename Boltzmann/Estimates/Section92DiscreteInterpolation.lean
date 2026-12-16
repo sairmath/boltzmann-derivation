@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # The discrete interpolation from (9.51) to (9.82)
@@ -12,6 +14,8 @@ The half-good power reserved for logarithmic absorption is not spent here.
 This is the numerical consumer of the proved P9.7 count inequality. It
 asserts no source integral, logarithmic absorption or uniform time rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Regular
+module
+
+public import Boltzmann.Molecule.Cutting.Regular
 
 /-!
 # The ordered atoms of an ov-segment
@@ -22,6 +24,8 @@ Uniqueness of each of these atoms is proved from
 `LinePathWellFormed.eq_atom_of_edgeAtAtomOnSide`, so no arbitrary choice enters
 the order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

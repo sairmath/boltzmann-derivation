@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Proposition1210
-import Boltzmann.Molecule.Cutting.ToyRelativeSelection
-import Boltzmann.Molecule.Cutting.MultigraphCycle
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210
+public import Boltzmann.Molecule.Cutting.ToyRelativeSelection
+public import Boltzmann.Molecule.Cutting.MultigraphCycle
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Original UP phase carrier for Proposition 12.10
@@ -13,6 +15,8 @@ choice step.  Its run-indexed constructor is proved from legal UP steps; no
 phase record is added as a hypothesis to Proposition 12.10.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

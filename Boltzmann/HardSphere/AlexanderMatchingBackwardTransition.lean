@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingCenteredComparison
-import Boltzmann.HardSphere.AlexanderMatchingFixedBackwardReconstruction
-import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCenteredComparison
+public import Boltzmann.HardSphere.AlexanderMatchingFixedBackwardReconstruction
+public import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
 
 /-!
 # Actual smooth chart transitions to a larger matching radius
@@ -25,6 +27,8 @@ fallbacks only on a proved neighborhood inside the actual chart domains.
 No root ordering, nonsimultaneity, global physical extension or supplied
 inverse identity is used. Simultaneous disjoint internal roots survive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

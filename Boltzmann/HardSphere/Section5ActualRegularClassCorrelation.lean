@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CoherentCorrelationSeries
-import Boltzmann.HardSphere.Section5CoherentNormalizedSector
-import Boltzmann.HardSphere.Section5NormalizedEmptyAnchorClasses
-import Boltzmann.HardSphere.Section5ActualGrandCanonicalSeries
+module
+
+public import Boltzmann.HardSphere.Section5CoherentCorrelationSeries
+public import Boltzmann.HardSphere.Section5CoherentNormalizedSector
+public import Boltzmann.HardSphere.Section5NormalizedEmptyAnchorClasses
+public import Boltzmann.HardSphere.Section5ActualGrandCanonicalSeries
 
 /-!
 # Original normalized regular class series is its complete correlation orbit
@@ -11,6 +13,8 @@ series convergence. Its remaining terms are the complete coherent permutation
 sum. Each original factorial row is the original correlation integral, so the
 whole nonconstant orbit remains with its printed inverse nonroot factorial.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -108,15 +112,15 @@ theorem ae_actualRegularClassSeries_eq_correlation
           fullRegularRetainedComplementTerm (s_le_N := Nat.le_add_right s (q + k)) two hd positive tau
             (regularAnchorFullSectorClass cls le_rfl anchor full permutation (q + k) (Nat.le_add_right q k))
             (actualPreviousLayerDensity hd positive caps parameters.Gamma tau.1 L f0 (s + (q + k))) (actualTailAppend head tail)
-      rw [actualRegularCorrelationClassTerm, dif_pos present, dif_pos full]
+      rw [actualRegularCorrelationClassTerm, dite_eq_left present, dite_eq_left full]
       apply original_shifted_finite_series q _ rows _ _ _ converges
       · intro n small
-        exact dif_neg (by omega : ¬ definition537Definition511FParticleCount cls - s ≤ n)
+        exact dite_eq_right (by omega : ¬ definition537Definition511FParticleCount cls - s ≤ n)
       · intro k
         have law := normalizedFullRegularSectorTerm_coherent cls le_rfl anchor two hd positive tau k
           (actualPreviousLayerDensity hd positive caps parameters.Gamma tau.1 L f0 (s + (q + k))) head
         dsimp only at law
-        rw [dif_pos full] at law
+        rw [dite_eq_left full] at law
         rw [law]
         simp only [Finset.mul_sum]
         apply Finset.sum_congr rfl
@@ -125,17 +129,17 @@ theorem ae_actualRegularClassSeries_eq_correlation
         ring
       · exact each
     · filter_upwards [] with head
-      rw [actualRegularCorrelationClassTerm, dif_pos present, dif_neg full]
+      rw [actualRegularCorrelationClassTerm, dite_eq_left present, dite_eq_right full]
       have zeroTerm (n : ℕ) : normalizedFullRegularSectorTerm (fits := Nat.le_add_right s n) two hd positive tau cls
           (actualPreviousLayerDensity hd positive caps parameters.Gamma tau.1 L f0 (s + n)) head = 0 := by
         by_cases size : q ≤ n
         · obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le size
-          exact (normalizedFullRegularSectorTerm_coherent cls le_rfl anchor two hd positive tau k _ head).trans (dif_neg full)
-        · exact dif_neg size
+          exact (normalizedFullRegularSectorTerm_coherent cls le_rfl anchor two hd positive tau k _ head).trans (dite_eq_right full)
+        · exact dite_eq_right size
       simp_rw [zeroTerm]
       simp only [tsum_zero, mul_zero]
   · filter_upwards [] with head
-    rw [actualRegularCorrelationClassTerm, dif_neg present]
+    rw [actualRegularCorrelationClassTerm, dite_eq_right present]
     simp_rw [normalizedFullRegularSectorTerm_zero_of_no_anchor cls present two hd positive tau]
     simp only [tsum_zero, mul_zero]
 

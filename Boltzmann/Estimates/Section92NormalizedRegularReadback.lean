@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92OriginalPlusNormalization
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Estimates.Section6InitialGainSourceSize
-import Boltzmann.Molecule.Section10.InitialLinkFamilyLogBound
+module
+
+public import Boltzmann.Estimates.Section92OriginalPlusNormalization
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
+public import Boltzmann.Molecule.Section10.InitialLinkFamilyLogBound
 
 /-!
 # Actual normalized regular qualification, rho and relaxed-link readback
@@ -14,6 +16,8 @@ configuration, with its original far value and collision epsilon. The
 actual fParameters source caps pay the fixed candidate count, and the
 triangle threshold is fixed by dimension and L before the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

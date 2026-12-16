@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalCellPartition
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalCellPartition
 
 /-!
 # The same finite partition on the original integrated carrier
@@ -10,6 +12,8 @@ and exact support image identity, without changing molecule identities,
 atom times, or the original function. This does not apply equation (3.20)
 or replace its exact-root error input by an arbitrary function.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

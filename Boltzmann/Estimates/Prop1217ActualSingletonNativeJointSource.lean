@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSingletonConditionalSource
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSingletonConditionalSource
 
 /-!
 # Exact actual original joint source through any singleton native terminal
@@ -15,6 +17,8 @@ fullness, extreme scheduling, a fixed-side alignment nor a source identity.
 The remaining kernel is the actual original past/full-future source, not
 an independent canonical fixed-tail law. Empty other terminals remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

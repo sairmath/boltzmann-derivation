@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOrderedDistributionRealization
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition818RegularIntegralSplitting
+module
+
+public import Boltzmann.Molecule.ActualOrderedDistributionRealization
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition818RegularIntegralSplitting
 
 /-!
 # Actual literal Q_M and Q_M 1_P in the ordered joint distribution
@@ -20,6 +22,8 @@ splitting without Q L1, compactness or indicator-profile convergence. This
 is a local regular-source distributional consumer, not physical prescribed
 acceptance, every-fixed classical kernels or arbitrary complete sequences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

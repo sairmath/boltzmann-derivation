@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
-import Boltzmann.Estimates.Prop1217ActualHalfSelectedBottom
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+public import Boltzmann.Estimates.Prop1217ActualHalfSelectedBottom
 
 /-!
 # Actual support lines have intact native bottom segments at entry
@@ -11,6 +13,8 @@ This supplies the native segment entry condition for support lines too,
 without replacing the original selected set or assuming a linked selected
 line. Original/native endpoint and effective-link transport remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

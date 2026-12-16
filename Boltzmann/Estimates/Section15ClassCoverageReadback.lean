@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15ClassCoveragePositive
-import Boltzmann.Estimates.Section15ClassCoverageFirstLayer
-import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
+module
+
+public import Boltzmann.Estimates.Section15ClassCoveragePositive
+public import Boltzmann.Estimates.Section15ClassCoverageFirstLayer
+public import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
 
 /-!
 # Section 15 class coverage: the (3.20) readback over supplied classes
@@ -38,6 +40,8 @@ factorials, the residual mass and the physical width are FRONT's.
 Nonclaims: no bound of a whole-class PLUS or of a residual mass is proved, so
 (6.5) is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -197,7 +201,7 @@ theorem exists_pos_actualErrorCorrelation_le_fullLayerSuppliedClassPLUSSum_fixed
       dsimp only at first
       dsimp only [actualFullTruncationSuppliedClassPLUSLayerMass, suppliedClasses,
         actualFullTruncationPreviousResidualLayerMass]
-      rw [if_pos initial, add_zero, sameLayer]
+      rw [ite_eq_left initial, add_zero, sameLayer]
       simpa only [rootScale, bad, initial, zero_add] using first
     · let previous : PositiveCumulantLayerIndex parameters.L :=
         ⟨prior.1, Finset.mem_Icc.mpr ⟨by omega, by omega⟩⟩
@@ -212,7 +216,7 @@ theorem exists_pos_actualErrorCorrelation_le_fullLayerSuppliedClassPLUSSum_fixed
       rw [sameLayer] at actual
       dsimp only [actualFullTruncationSuppliedClassPLUSLayerMass, suppliedClasses,
         actualFullTruncationPreviousResidualLayerMass]
-      rw [if_neg initial]
+      rw [ite_eq_right initial]
       -- FRONT's private layer index of the residual mass is `⟨prior + 1, _⟩`, as
       -- `priorNextLayer parameters prior` is; the two agree definitionally.
       dsimp only [rootScale, bad, previous] at actual ⊢

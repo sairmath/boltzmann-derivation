@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Proposition 7.5: the complete conditional head/tail output carrier
@@ -21,6 +23,8 @@ exact carrier identities for either original C/O kind, not a singular
 measure/ordinary-volume identification, time restriction, or global Delta
 or physical-indicator conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

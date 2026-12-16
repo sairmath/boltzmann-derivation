@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CanonicalPositiveBandLiteralLabels
+module
+
+public import Boltzmann.HardSphere.CanonicalPositiveBandLiteralLabels
 
 /-!
 # Exact piece descriptors of the existing canonical positive-band reduction
@@ -24,6 +26,8 @@ unchanged; no zero-time construction, noGrid, terminal noncollision, supplied
 descriptor alignment, local oracle acceptance, or operator closure is
 asserted or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

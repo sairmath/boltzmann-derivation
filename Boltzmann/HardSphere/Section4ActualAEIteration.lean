@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualAEErrorIntegral
-import Boltzmann.HardSphere.TruncatedCorrelation
+module
+
+public import Boltzmann.HardSphere.Section4ActualAEErrorIntegral
+public import Boltzmann.HardSphere.TruncatedCorrelation
 
 /-!
 # Actual ordered sector iteration in (4.13)--(4.16)
@@ -16,6 +18,8 @@ later E factors. A finite telescope then proves (4.13), without a semantic
 oracle, supplied comparison or integrable error-restriction premise.
 The user-confirmed interpretation of (4.2) is particle count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeCountSymmetry
-import Boltzmann.Estimates.Section6InitialGainPackedRecovery
-import Boltzmann.Molecule.Section15ExactTruncationRawBounds
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountSymmetry
+public import Boltzmann.Estimates.Section6InitialGainPackedRecovery
+public import Boltzmann.Molecule.Section15ExactTruncationRawBounds
 
 /-!
 # Section 15 count, step S1: the complete physical code without top clause B
@@ -28,6 +30,8 @@ reused unchanged.
 Nonclaims: no count is proved here, nothing about Proposition 6.3 or
 equation (3.20) is asserted, and FRONT's positive-layer carrier is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,12 +114,12 @@ theorem layer_lines_le (layer : AtomLayer source.molecule.data.layers.bounds) :
   by_cases equal : layer.1 = parameters.ell
   · have layerEq : layer = source.molecule.data.layers.bounds.top :=
       Subtype.ext (equal.trans clauses.highest.symm)
-    rw [MoleculeData.Definition320Parameters.section15TruncationLayerLineBound, if_pos equal,
+    rw [MoleculeData.Definition320Parameters.section15TruncationLayerLineBound, ite_eq_left equal,
       layerEq]
     exact clauses.top.2.2.1
   · have earlier : layer.1 < parameters.ell := lt_of_le_of_ne
       ((AtomLayer.le_upper layer).trans_eq clauses.highest) equal
-    rw [MoleculeData.Definition320Parameters.section15TruncationLayerLineBound, if_neg equal]
+    rw [MoleculeData.Definition320Parameters.section15TruncationLayerLineBound, ite_eq_right equal]
     exact MoleculeData.card_linesOccurringAt_le_particleCap_mul_clusterCap_sq parameters
       source.molecule.data source.molecule.wellFormed layer (clauses.lowerA layer earlier)
       (clauses.lowerB layer earlier)
@@ -127,7 +131,7 @@ theorem layer_atoms_le (layer : AtomLayer source.molecule.data.layers.bounds) :
   by_cases equal : layer.1 = parameters.ell
   · have layerEq : layer = source.molecule.data.layers.bounds.top :=
       Subtype.ext (equal.trans clauses.highest.symm)
-    rw [MoleculeData.Definition320Parameters.section15TruncationLayerAtomBound, if_pos equal,
+    rw [MoleculeData.Definition320Parameters.section15TruncationLayerAtomBound, ite_eq_left equal,
       layerEq]
     have raw := source.molecule.data.section15ExactLayer_atom_count_le_lines_add_rank
       source.molecule.wellFormed source.molecule.data.layers.bounds.top
@@ -136,7 +140,7 @@ theorem layer_atoms_le (layer : AtomLayer source.molecule.data.layers.bounds) :
     omega
   · have earlier : layer.1 < parameters.ell := lt_of_le_of_ne
       ((AtomLayer.le_upper layer).trans_eq clauses.highest) equal
-    rw [MoleculeData.Definition320Parameters.section15TruncationLayerAtomBound, if_neg equal,
+    rw [MoleculeData.Definition320Parameters.section15TruncationLayerAtomBound, ite_eq_right equal,
       source.molecule.data.card_atomsAt_eq_card_layerCAtom_add_card_layerOAtom]
     exact Nat.add_le_add
       (source.molecule.card_layerCAtom_le_particleCap_mul_clusterCap_sq_mul_succ_recollisionCap

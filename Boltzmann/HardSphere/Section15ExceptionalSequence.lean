@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+module
+
+public import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
 
 /-!
 # Structural sequences for the exceptional terminal splice
@@ -12,6 +14,8 @@ sequence is unchanged and forgets to this carrier on identical piece data.
 This file constructs only structural input and genuine adjacent interfaces;
 it does not assert the final truncation representative or physical support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

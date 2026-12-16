@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
+module
+
+public import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
 
 /-!
 # The relabelings under which the Penrose order is invariant
@@ -28,6 +30,8 @@ of one branch that does not need it.  The condition is stated separately, so a
 caller who wants the Penrose transport can require it and a caller who does not
 is unaffected.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
-import Boltzmann.HardSphere.Remark513Equation532ChartedCovariance
-import Boltzmann.HardSphere.Remark513Equation532Definition511
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
+public import Boltzmann.HardSphere.Remark513Equation532ChartedCovariance
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
 
 /-!
 # Chart-correct physical equation (5.32) on regular Definition-5.11 classes
@@ -28,6 +30,8 @@ operator to its normalized retained marginal, and the post-`L1` endpoint is
 identified directly with the orbit term defined here.  No equality with the
 older un-conjugated physical term is asserted or required.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -102,7 +106,7 @@ theorem
         epsilon tau density (integrableFamily M normalized) z := by
   classical
   unfold definition57ExactFEquation532PhysicalChartedSignedRawTerm
-  rw [dif_pos normalized]
+  rw [dite_eq_left normalized]
 
 /-- On a non-normalized exact representative, the raw term is zero. -/
 theorem definition57ExactFEquation532PhysicalChartedSignedRawTerm_eq_zero
@@ -120,7 +124,7 @@ theorem definition57ExactFEquation532PhysicalChartedSignedRawTerm_eq_zero
         penrose epsilon tau density integrableFamily M z = 0 := by
   classical
   unfold definition57ExactFEquation532PhysicalChartedSignedRawTerm
-  rw [dif_neg notNormalized]
+  rw [dite_eq_right notNormalized]
 
 /-! ## Physical invariance -/
 

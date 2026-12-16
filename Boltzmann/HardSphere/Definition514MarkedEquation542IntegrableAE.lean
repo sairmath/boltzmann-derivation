@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # The equation-(5.42) integrability premise at almost every root configuration
@@ -21,6 +23,8 @@ full configuration, by `Integrable.ae_integrable_nonroot_of_assemble`.  The
 pointwise premises imply the almost-everywhere ones trivially.  Joint
 integrability of the (5.42) integrand itself is not derived here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

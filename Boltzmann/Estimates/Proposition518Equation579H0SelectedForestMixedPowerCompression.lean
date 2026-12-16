@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
 
 /-!
 # Weighted selected-forest compression around equation (5.79)
@@ -35,6 +37,8 @@ This module does not provide epsilon-dependent values for `a` or `q`, scalar
 small-epsilon absorption, an epsilon rate, the coverage or local-mass source
 premises, full equation (5.82), Proposition 5.18, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

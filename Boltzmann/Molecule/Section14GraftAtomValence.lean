@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftRawIncidence
+module
+
+public import Boltzmann.Molecule.Section14GraftRawIncidence
 
 /-! # Proposition 14.4: exact atom valences of the original root graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

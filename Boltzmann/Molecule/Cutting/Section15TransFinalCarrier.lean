@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroMap
-import Boltzmann.Molecule.Cutting.Section15Select2MacroGraph
-import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
-import Boltzmann.Molecule.Cutting.Section15TransInvariantTerminal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroMap
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroGraph
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantTerminal
 
 /-!
 # Terminal component marks on the actual free/fixed carrier
@@ -11,6 +13,8 @@ atom and port with its original identity. This transports the genuine
 terminal component marks, with degrees in the original current state,
 to the actual macro or remainder on which UP/DOWN is run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

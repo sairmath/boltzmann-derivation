@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
 
 /-!
 # Physical layers along the actual canonical free-build prefix
@@ -14,6 +16,8 @@ Consumer: the HUB primitive child's physical time domain in (9.78). No
 clock support, integral, numerical rate or arbitrary remainder invariant
 is assumed or constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupportedFactorization
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupportedFactorization
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance
 
 /-!
 # Full-product majorant integrability for physical actual-error sources
@@ -25,6 +27,8 @@ measurability nor majorant integrability, does not infer realized paper-root
 support or a full complementary flow, and performs no sum over tail counts,
 classes, subsets, or placements.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

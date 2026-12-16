@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
-import Boltzmann.Molecule.Definition73AllODeletionPrescribedCandidate
-import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
-import Boltzmann.Molecule.PrescribedReductionIsoTransport
+module
+
+public import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
+public import Boltzmann.Molecule.Definition73AllODeletionPrescribedCandidate
+public import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
+public import Boltzmann.Molecule.PrescribedReductionIsoTransport
 
 /-!
 # The actual all-O candidate on the original particle carrier
@@ -30,6 +32,8 @@ is interpreted only through the actual shifted state. The conclusion is
 about incoming-history free continuation, not the original unrestricted
 future, and does not resolve the zero-layer first band or governing oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,9 +111,9 @@ theorem definition73LocalClockHistoryFreeContinuation_eq :
     deletion labels presentations tau state hregular hD
   funext time particle
   by_cases before : time ≤ query
-  · simpa only [historyFreeContinuation, restrictTrajectory, dif_pos before] using
+  · simpa only [historyFreeContinuation, restrictTrajectory, dite_eq_left before] using
       congrFun (congrFun assembly time) particle
-  · simpa only [historyFreeContinuation, restrictTrajectory, dif_neg before] using
+  · simpa only [historyFreeContinuation, restrictTrajectory, dite_eq_right before] using
       congrArg (fun phase => Kinetic.freeTransport ((time : ℝ) - (query : ℝ)) phase)
         (congrFun (congrFun assembly query) particle)
 

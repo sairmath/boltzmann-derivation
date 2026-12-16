@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutRegularSequence
-import Boltzmann.Molecule.LayerCutAtomPortRecovery
-import Boltzmann.HardSphere.Equation588CandidateRawIncidence
+module
+
+public import Boltzmann.HardSphere.LayerCutRegularSequence
+public import Boltzmann.Molecule.LayerCutAtomPortRecovery
+public import Boltzmann.HardSphere.Equation588CandidateRawIncidence
 
 /-!
 # Actual cut-sequence tagged atoms and ports recover the original carriers
@@ -15,6 +17,8 @@ isomorphism, edge recovery, gluing inverse or quotient descent is assumed.
 Source: Definitions 3.1 and 3.18, printed pages 25--27 and 31, and the
 literal layer merge (5.87)--(5.88), pages 57--58, of the locked paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

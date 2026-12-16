@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FirstLayerLeadingClasses
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerLeadingClasses
 
 /-!
 # Restoring the original layer of an actual leading representative
@@ -9,6 +11,8 @@ remain literal. Full well-formedness and actual leading T membership are
 proved, and normalization returns the original first-layer class. This
 supplies surjectivity of the class reindexing needed in (14.2)-(14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -147,11 +151,11 @@ private theorem code_at_one (M : LabeledMolecule)
       rw [form]
       intro impossible
       cases impossible
-    rw [if_neg notRoot]
+    rw [ite_eq_right notRoot]
     exact congrArg some (layer_value M lower upper layer)
   | rootSentinel =>
     have root : M.data.layers.IsRootLine line := form
-    rw [if_pos root]
+    rw [ite_eq_left root]
     rfl
 
 /-- Restore the original layer and normalize again: the original

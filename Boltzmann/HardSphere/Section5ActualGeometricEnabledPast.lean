@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeEnabledPast
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEnabledPast
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Actual mixed-history classification of arbitrary relative enabled atoms
@@ -12,6 +14,8 @@ atom with a proper descendant gives the reverse physical collision
 implication for its named pair at a precollisional contact. The residual
 initial-atom alternative is retained; no unrestricted reverse is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

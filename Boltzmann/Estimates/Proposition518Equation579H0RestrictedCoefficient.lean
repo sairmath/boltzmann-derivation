@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction
 
 /-!
 # An `H0`-restricted equation-(5.79) coefficient boundary
@@ -46,6 +48,8 @@ from an aggregate identity; identify the certified concrete range with all
 paper forests; or prove an individual cumulant, full signed equation (5.79),
 estimate (5.71), Proposition 5.18, the zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopCSecondBottomExternalPositionBound
-import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopCSecondBottomExternalPositionBound
+public import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original C second-bottom external-position logarithmic gains
@@ -22,6 +24,8 @@ Both results derive source L1 before the signed bound on the SAME original
 Q and fixed-top source. No supplied source law, fixed-speed or integrability
 premise, center measurability, O estimate, full union or P9.2 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

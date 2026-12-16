@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14TreeRootCarriers
+module
+
+public import Boltzmann.Molecule.Section14TreeRootCarriers
 
 /-! # Proposition 14.4: disjoint original root/children edge partition -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

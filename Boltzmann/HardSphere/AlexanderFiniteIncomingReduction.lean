@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderWordSelfParse
-import Boltzmann.HardSphere.AlexanderIncomingContinuationCertificate
-import Boltzmann.HardSphere.AlexanderPrescribedObservationView
-import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
+module
+
+public import Boltzmann.HardSphere.AlexanderWordSelfParse
+public import Boltzmann.HardSphere.AlexanderIncomingContinuationCertificate
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationView
+public import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
 
 /-!
 # Constructed C-reductions for arbitrary finite incoming physical histories
@@ -19,6 +21,8 @@ truncated certificates even the finite-carrier input is derived internally.
 This does not assert first-band zero-layer soundness, arbitrary layer/link
 uniqueness, or equality with the printed governing rule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

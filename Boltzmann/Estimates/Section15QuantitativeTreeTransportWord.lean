@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTransportPrefix
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootCounts
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTransportPrefix
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootCounts
 
 /-!
 # Section 15 tree, file 11: relayering a legal word from `M°^{+j}` to `M°`
@@ -24,6 +26,8 @@ incidence, links, labels, presentations, `τ` and `f^A` are those of `M°`.
 
 Nonclaims: no ledger, leaf-count or constant comparison is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem carrier_dominates :
   · rw [finishLayer_eq_top_of_chosen (selection.chosenTopLines (removal source)) member]
     exact AtomLayer.le_upper layer
   · have same : (carrier source selection).molecule.data.layers.finishLayer line =
-        (removal source).molecule.data.layers.finishLayer line := if_neg member
+        (removal source).molecule.data.layers.finishLayer line := ite_eq_right member
     rw [same] at contains
     exact contains
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingEventInsertion
-import Boltzmann.HardSphere.AlexanderPrescribedAtomInsertion
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingEventInsertion
+public import Boltzmann.HardSphere.AlexanderPrescribedAtomInsertion
 
 /-!
 # Chronological physical events of the actual prescribed atom prefix
@@ -18,6 +20,8 @@ This chronological lemma does not yet construct maximal trajectory pieces
 or observation-compatible layers. It uses actual collision witnesses for
 the supplied dimension and diameter, not a weakened physical certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

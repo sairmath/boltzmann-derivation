@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14CurrentFixedPortWitness
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Molecule.Section14CurrentFixedPortWitness
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Original fixed witnesses for the actual surviving output
@@ -12,6 +14,8 @@ support, even when an O serial pair reverses its fixed orientation. The
 witness is chosen before the dimension, contact presentations and state.
 This supplies the port variables needed by the Section 14 local gains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

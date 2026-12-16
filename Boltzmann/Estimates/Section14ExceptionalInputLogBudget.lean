@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14SubleadingInputGain
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Boltzmann.Estimates.Section14SubleadingInputGain
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Point 3: selected original inputs pay the exceptional-end logarithms
@@ -11,6 +13,8 @@ selected end in half of its actual preceding-layer remainder gain. The
 root contributes one remaining logarithmic factor, including when V is
 empty. This is the numerical budget needed by the subleading cut estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

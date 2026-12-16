@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualFullSourceSignedResidualJointReadback
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
-import Boltzmann.HardSphere.Section14ActualSingleOOrbit
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceSignedResidualJointReadback
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+public import Boltzmann.HardSphere.Section14ActualSingleOOrbit
 
 /-!
 # The signed residual of the original full-F class orbit
@@ -16,6 +18,8 @@ absolute mass is bounded by the existing residual orbit joint mass. This
 is the signed class consumer for the leading residual majorant; no leading
 qualification or rate budget is assumed or concluded here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -217,7 +221,7 @@ private theorem allMarked_tensor_input
       apply marked.molecule.1.labels.injective
       exact definition514MarkedLineOfPreviousLabel_label marked (names line)
     rw [reader]
-  simp only [definition514MarkedEquation542Input, member, if_pos, Finset.prod_const_one,
+  simp only [definition514MarkedEquation542Input, member, ite_eq_left, Finset.prod_const_one,
     one_mul, tensorFamily, definition514MarkedLabelConfigurationOfFull]
   exact product.symm
 

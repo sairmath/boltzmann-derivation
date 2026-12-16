@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixGraph
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixGraph
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 
 /-!
 # The first bad literal collision-word prefix
@@ -15,6 +17,8 @@ The input says that the original whole word violates a component cap.
 This file does not infer that input from Definition 4.6 error membership,
 nor construct a prescribed molecule reduction of the selected prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

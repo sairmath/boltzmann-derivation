@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToySortedGhost
-import Boltzmann.Molecule.Cutting.ToySortedContinuity
-import Boltzmann.Molecule.Cutting.ToyRodNonoverlap
-import Boltzmann.HardSphere.Trajectory
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedGhost
+public import Boltzmann.Molecule.Cutting.ToySortedContinuity
+public import Boltzmann.Molecule.Cutting.ToyRodNonoverlap
+public import Boltzmann.HardSphere.Trajectory
 
 /-!
 # The sorted affine path in the original trajectory type
@@ -13,6 +15,8 @@ same physical rank. Position continuity and original non-overlap are proved
 for this concrete raw trajectory. Admissibility and a molecule reduction
 are not part of these results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.OSurgery
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.OSurgery
 
 /-!
 # The error tree class in paper Definition 3.20(3)
@@ -20,6 +22,8 @@ labeling along the creation certificate's line equivalence.  This condition
 preserves every particle-line label, not only the root label retained by the
 Definition 3.3 quotient.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

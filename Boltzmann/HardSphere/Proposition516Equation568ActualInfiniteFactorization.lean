@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition516Equation568InfiniteSumReordering
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation568InfiniteSumReordering
 
 /-!
 # Conditional allocation-count factorization template for (5.67)--(5.68)
@@ -12,6 +14,8 @@ decomposition, identify that decomposition with allocations and component
 classes, prove covariance of its summand, or establish the required
 class-series absolute summability.  Thus it is not equation (5.68) or (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

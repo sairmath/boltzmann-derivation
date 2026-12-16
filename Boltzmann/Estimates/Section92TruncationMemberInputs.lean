@@ -1,5 +1,8 @@
-import Boltzmann.Estimates.Section92TruncationMemberPerLeaf
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberPerLeaf
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
+import all Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized
 
 /-!
 # The per-leaf (9.81) sector input for every source with the facts, and for `F^trc.err`
@@ -55,13 +58,13 @@ separation, no O-born empty end and the (9.54) counts) are unchanged and are not
 produced here for truncation sources.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.Estimates.Section92TruncationMemberInputs
 
-open private exists_log_good_payment
-  from Boltzmann.Estimates.Section92ActualNinePointTwoClosureSymmetrized
 
 noncomputable section
 

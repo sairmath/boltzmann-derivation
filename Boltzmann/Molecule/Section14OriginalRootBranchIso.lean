@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeBranchIncidence
-import Boltzmann.Molecule.Section14ChildIsoOriginalEdgeForms
+module
+
+public import Boltzmann.Molecule.Section14TreeBranchIncidence
+public import Boltzmann.Molecule.Section14ChildIsoOriginalEdgeForms
 
 /-! # Proposition 14.4: the original branch incidence isomorphism data -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

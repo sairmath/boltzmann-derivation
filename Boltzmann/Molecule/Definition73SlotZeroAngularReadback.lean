@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
-import Boltzmann.HardSphere.CollisionNormalReversal
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+public import Boltzmann.HardSphere.CollisionNormalReversal
 
 /-!
 # Exact original slot-zero readback in native angular coordinates
@@ -21,6 +23,8 @@ There is no reversal of the clock or velocities, no fixed-flag retagging,
 and no contact, source, almost-everywhere or alignment premise. No new
 surface measure identity or whole-molecule reconstruction is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

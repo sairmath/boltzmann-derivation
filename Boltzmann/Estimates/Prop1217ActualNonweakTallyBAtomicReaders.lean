@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyBAtomicEdges
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStageContact
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyBAtomicEdges
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStageContact
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # SAME original contact phase and clock readers on the two actual B atoms
@@ -18,6 +20,8 @@ scheduled joint source. No canonical target/source map, physical endpoint
 layer, internal-link Sym2 identification or integrated-input law follows
 from the coordinate chart asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -138,10 +142,10 @@ theorem measurable_read {d : ℕ} (carrier : q164ActualBAtomicCarrier source wf)
   let r := ComponentRestrictionConstruction.canonicalComponentRestrictionRealization wf
     {source.incidence.moleculeComponentOfEdge carrier.bond}
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     exact (measurable_pi_apply (r.edgeEquiv.symm edge).val).comp measurable_fst
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     exact (measurable_pi_apply (r.atomEquiv.symm atom).val).comp measurable_snd
 

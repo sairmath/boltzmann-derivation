@@ -1,6 +1,9 @@
-import Boltzmann.Estimates.Section92TruncationMemberFacts
-import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
-import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberFacts
+public import Boltzmann.Estimates.Section92ActualLinkEmptyMatchingB
+public import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+import all Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 
 /-!
 # The four readings of the source facts in the per-leaf (9.81) engine
@@ -37,6 +40,8 @@ reading is restated here on `PerLeafSourceFacts`
 No per-leaf, leaf-sum or rate statement is proved here.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -45,7 +50,6 @@ namespace Boltzmann.Estimates.Section92TruncationMemberFacts
 open Classical MeasureTheory Boltzmann.Molecule Boltzmann.HardSphere Boltzmann.Kinetic
 open scoped ENNReal BigOperators
 
-open private radius_le_log_power from Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 
 noncomputable section
 

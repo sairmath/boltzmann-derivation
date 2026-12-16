@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordLayers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordLayers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Exact strict-domain criterion for the chosen collision-word layers
@@ -15,6 +17,8 @@ or a conclusion of finite regularity. No layer is shifted and no boundary
 event is silently deleted. The statement does not repair the separate
 first-band history interface or construct an associated reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

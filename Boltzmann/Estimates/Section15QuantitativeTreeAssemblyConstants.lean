@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeAssemblyStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialBranch
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeBranch
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeAssemblyStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialBranch
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeBranch
 
 /-!
 # Section 15 tree, file 12: the joint constants of the assembly
@@ -26,6 +28,8 @@ The DOWN producer is moved to them by monotonicity: its ledger lower bound
 
 Nonclaims: the two premises are not proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92InitialLinkCandidateData
-import Boltzmann.Molecule.InitialGainRepresentative
+module
+
+public import Boltzmann.Estimates.Section92InitialLinkCandidateData
+public import Boltzmann.Molecule.InitialGainRepresentative
 
 /-!
 # Regular exact-F eligibility of the original 10.1 candidate source
@@ -10,6 +12,8 @@ Hence all exact regular-F clauses, including gain-or-link bottom descent,
 are preserved. This is static eligibility, not a transfer of collision
 measures to a different epsilon or a whole-Q integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -79,7 +83,7 @@ theorem exactIsFRepresentative
     else ∃ previous : AtomLayer original.molecule.data.layers.bounds,
       original.molecule.data.Definition320ClauseDAbove layer previous)
   by_cases bottom : layer = original.molecule.data.layers.bounds.bottom
-  · rw [if_pos bottom] at originalDescent ⊢
+  · rw [ite_eq_left bottom] at originalDescent ⊢
     unfold InitialGainSet.Definition320ClauseDBottom at originalDescent ⊢
     intro line crossing
     rcases originalDescent line crossing with another | connected | supported
@@ -89,7 +93,7 @@ theorem exactIsFRepresentative
         (lineHasInitialSupport_iff_original original lowest forest candidate other).mpr hasSupport, path⟩)
     · exact Or.inr (Or.inr
         ((lineHasInitialSupport_iff_original original lowest forest candidate line).mpr supported))
-  · rw [if_neg bottom] at originalDescent ⊢
+  · rw [ite_eq_right bottom] at originalDescent ⊢
     exact originalDescent
 
 /-- The upper link degree is proved on the same qualified candidate source. -/

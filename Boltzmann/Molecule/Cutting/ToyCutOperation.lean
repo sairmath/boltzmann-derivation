@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMolecule
-import Boltzmann.Molecule.Cutting.ToyCutOutputData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMolecule
+public import Boltzmann.Molecule.Cutting.ToyCutOutputData
 
 /-!
 # Standalone outputs and residual-only composition of actual cuts
@@ -15,6 +17,8 @@ output has the existing restriction's exact internal-link carrier. A pair
 joining different outputs is not claimed to belong to either internal
 carrier or to disappear from the original global data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

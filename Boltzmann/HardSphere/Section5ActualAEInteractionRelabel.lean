@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEMoleculeRelabel
-import Boltzmann.HardSphere.Section5ActualAEComposedRelabel
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEMoleculeRelabel
+public import Boltzmann.HardSphere.Section5ActualAEComposedRelabel
 
 /-!
 # The actual edge-interaction event under physical relabeling
@@ -10,6 +12,8 @@ The existential event uses genuine actual EdgeContext witnesses and keeps
 its false value when either component event is absent. Independent witness
 choices are compared by the already proved reduction-piece uniqueness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

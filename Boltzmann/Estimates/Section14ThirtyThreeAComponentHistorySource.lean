@@ -1,19 +1,21 @@
-import Boltzmann.Estimates.Section14OrientedCutRetainedTopSource
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Section14BackwardStateFixedPoint
-import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
-import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
-import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Estimates.Section14OrientedCutRetainedTopSource
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Section14BackwardStateFixedPoint
+public import Boltzmann.Estimates.Prop1217ActualNativeFreePairShapes
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
+public import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+public import Boltzmann.Molecule.Definition73BackwardPrefixRestriction
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # The actual 33A head supplies its own atom-component history law
@@ -32,6 +34,8 @@ consumers below recover the complete raw source and native spectator volume
 without deleting any original coordinate. External remainder source composition
 and whole physical estimates remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -219,7 +223,7 @@ private theorem measurable_terminalDecode {M : RawIncidence} {d : ℕ}
     (p : M.Definition73AtomBranchPresentationFamily) (count : ℕ) (terminal : count = M.atomCount) :
     Measurable (terminalDecode (d := d) schedule path p count terminal) :=
   (definition73AtomOutputHistoryMeasurableEquiv path p).symm.measurable.comp
-    (measurable_fst.prodMk (measurable_pi_lambda _ fun atom =>
+    (measurable_fst.prodMk (Measurable.of_eval fun atom =>
       (measurable_pi_apply (Fin.cast terminal.symm (schedule.indexOf atom))).comp measurable_snd))
 
 private theorem prefix_decode {M : RawIncidence} {d : ℕ}
@@ -371,9 +375,9 @@ private theorem component_backward_source {source target : MoleculeData} {d : �
   have hr := measurable_historyRestrict (d := d) (lines R)
     R.sourceWellFormed.linePathWellFormed R.targetWellFormed.linePathWellFormed source.incidence.atomCount
   have hpull : Measurable (R.pullbackAllEdgeRealAssociatedState (d := d)) :=
-    (measurable_pi_lambda _ fun edge =>
+    (Measurable.of_eval fun edge =>
       (measurable_pi_apply (R.edgeEquiv.symm edge).val).comp measurable_fst).prodMk
-    (measurable_pi_lambda _ fun atom =>
+    (Measurable.of_eval fun atom =>
       (measurable_pi_apply (R.atomEquiv.symm atom).val).comp measurable_snd)
   calc
     _ = (backwardPrefixKernel schedule R.sourceWellFormed.linePathWellFormed p epsilon
@@ -456,7 +460,7 @@ private theorem measurable_terminalEncode {M : RawIncidence} {d : ℕ}
     Measurable (terminalEncode (d := d) schedule path p count terminal) := by
   let chart := RegularJointBackwardAssembly.terminalStateMeasurableEquiv (d := d) schedule path p
   exact (measurable_fst.comp chart.symm.measurable).prodMk
-    (measurable_pi_lambda _ fun index =>
+    (Measurable.of_eval fun index =>
       ((measurable_pi_apply (Fin.cast terminal index)).comp measurable_snd).comp chart.symm.measurable)
 
 private theorem prefix_encode {M : RawIncidence} {d : ℕ}
@@ -896,8 +900,8 @@ private theorem coreRawRestore_congr_omitted {source target : MoleculeData} {d :
         R.sourceWellFormed.linePathWellFormed.lineEnds d).symm
       funext line
       by_cases present : line ∈ Set.range (lines R)
-      · simp only [BackwardSpectatorReconstruction.lineExtend, dif_pos present]
-      · simp only [BackwardSpectatorReconstruction.lineExtend, dif_neg present]
+      · simp only [BackwardSpectatorReconstruction.lineExtend, dite_eq_left present]
+      · simp only [BackwardSpectatorReconstruction.lineExtend, dite_eq_right present]
         exact same line present
     · rfl
   exact congrArg (RegularJointBackwardAssembly.terminalStateMeasurableEquiv schedule
@@ -1478,7 +1482,7 @@ private theorem component_full_native_integral {source target : MoleculeData} {d
         (fun line omitted => (coreTopSplit_omitted R top spectator line omitted).trans
           (coreTopSplit_omitted R 0 spectator line omitted).symm) state)
 
-private instance omittedPhase_sigmaFinite {source target : MoleculeData} {d : ℕ}
+instance omittedPhase_sigmaFinite {source target : MoleculeData} {d : ℕ}
     {components : Finset source.incidence.MoleculeComponent}
     (R : ComponentRestrictionRealization source target components) :
     SigmaFinite (volume : Measure (OmittedLine R → PhasePoint d)) := by
@@ -1682,7 +1686,7 @@ private theorem wholeAllFixedKernel_ae_readback {source target : MoleculeData} {
       ∀ atom : source.incidence.Atom, state ∈ (p atom).definition73RegularContactStateSet epsilon := by
   have hcontact : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d source.incidence |
       ∀ atom : source.incidence.Atom, state ∈ (p atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom => (p atom).measurableSet_definition73RegularContactStateSet epsilon
   have hset : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d source.incidence |
       definition73RestrictFixedPhase d source.incidence state.1 = fixed ∧
@@ -1813,7 +1817,7 @@ private theorem coreFixedFromTop_top {source target : MoleculeData} {d : ℕ}
     (fun edge : FixedTopEdge target.incidence =>
       coreFixedFromTop R fixed ⟨edge.1.1, edge.2⟩) = coreFixedInput R fixed := by
   funext edge
-  simp only [coreFixedFromTop, dif_pos edge.val.property]
+  simp only [coreFixedFromTop, dite_eq_left edge.val.property]
 
 /-- The actual FREE33A constructs its literal core geometry before analytics.
 In its actual F-bottom/G-top branch, the SAME bounded native core kernel

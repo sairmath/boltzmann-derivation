@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedTerminalEdgeAncestry
+module
+
+public import Boltzmann.HardSphere.Section5RetainedTerminalEdgeAncestry
 
 /-!
 # The retained terminal's forest read from its own O atoms
@@ -8,6 +10,8 @@ deletion. The original selected edges are recovered exactly, with both raw
 edge identities preserved. The bottom-port construction is reused from the
 existing component-restriction pair theorem.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

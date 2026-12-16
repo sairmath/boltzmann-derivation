@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
 
 /-!
 # Actual free fixed-end singleton for the outgoing original orientation
@@ -19,6 +21,8 @@ Arbitrary original C/O kinds and empty spectators are retained. Neither
 two-atom exhaustion, a bond hypothesis, fullness nor no-empty is needed.
 This is an exact carrier theorem, not a source or measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

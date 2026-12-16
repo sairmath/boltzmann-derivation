@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFourTwoBound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFourTwoBound
 
 /-!
 # Original Stage 6 pair lower bounds from its actual source budgets
@@ -11,6 +13,8 @@ source margin gives rho/35. No additional source comparison, stronger
 constant or selection rule is assumed. General Proposition 13.13 remains
 outside this source-specific result. Physical goodness is evaluated later.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

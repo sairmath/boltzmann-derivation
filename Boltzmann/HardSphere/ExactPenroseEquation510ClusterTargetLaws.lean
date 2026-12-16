@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterTargetEquivalences
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterTargetEquivalences
 
 /-!
 # Link, precedence, and root-line laws of the canonical reconstruction
@@ -12,6 +14,8 @@ component propagates along every parent chain.
 
 Everything here is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

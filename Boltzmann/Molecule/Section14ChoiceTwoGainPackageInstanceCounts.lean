@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop122
-import Boltzmann.Molecule.Cutting.SigmaCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop122
+public import Boltzmann.Molecule.Cutting.SigmaCount
 
 /-!
 # Identity (12.1) along any recorded elementary cutting (node B5p)
@@ -33,6 +35,8 @@ step from the literal shape of each recorded piece and the increment
 
 No estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem section14_sigmaCount_sdiff_of_shape (path : M.LinePathWellFormed) (acycl
       subst m
       rw [singletonDegree n single] at degree'
       omega
-    rw [if_neg notFour, if_pos ⟨n, single, two⟩, if_neg (notPairOfSingleton n single),
+    rw [ite_eq_right notFour, ite_eq_left ⟨n, single, two⟩, ite_eq_right (notPairOfSingleton n single),
       singletonStep n single, degree]
     push_cast
     ring
@@ -91,7 +95,7 @@ theorem section14_sigmaCount_sdiff_of_shape (path : M.LinePathWellFormed) (acycl
       have degree' := two.1
       rw [singletonDegree n single] at degree'
       omega
-    rw [if_neg notFour, if_neg notTwo, if_neg (notPairOfSingleton n single), singletonStep n single, degree]
+    rw [ite_eq_right notFour, ite_eq_right notTwo, ite_eq_right (notPairOfSingleton n single), singletonStep n single, degree]
     push_cast
     ring
   · have degree : M.degreeIn S n = 4 := (singletonDegree n single).symm.trans four
@@ -102,7 +106,7 @@ theorem section14_sigmaCount_sdiff_of_shape (path : M.LinePathWellFormed) (acycl
       have degree' := two.1
       rw [singletonDegree n single] at degree'
       omega
-    rw [if_pos ⟨n, single, four⟩, if_neg notTwo, if_neg (notPairOfSingleton n single),
+    rw [ite_eq_left ⟨n, single, four⟩, ite_eq_right notTwo, ite_eq_right (notPairOfSingleton n single),
       singletonStep n single, degree]
     push_cast
     ring
@@ -129,7 +133,7 @@ theorem section14_sigmaCount_sdiff_of_shape (path : M.LinePathWellFormed) (acycl
       ext x
       simp only [Finset.mem_sdiff, Finset.mem_erase, Finset.mem_insert, Finset.mem_singleton]
       tauto
-    rw [if_neg notFour, if_neg notTwo, if_pos ⟨thirtyThree, m, n, different, pairEq, twoAt⟩, sdiff,
+    rw [ite_eq_right notFour, ite_eq_right notTwo, ite_eq_left ⟨thirtyThree, m, n, different, pairEq, twoAt⟩, sdiff,
       M.sigmaCount_erase_erase path acyclic regular noTwo aliveM aliveN degreeM degreeN]
     ring
 
@@ -231,14 +235,14 @@ theorem section14_nonThree_card_sum_le (steps : List (Finset M.Atom × Finset M.
           have notPair : ¬ M.PieceIsThirtyThreeA sa.1 sa.2 := fun pair => by
             have two' := M.card_eq_two_of_pieceIsThirtyThree pair.1
             omega
-          rw [if_pos two, if_neg notPair]
+          rw [ite_eq_left two, ite_eq_right notPair]
           omega
         · exact absurd three' three
         · have card := M.card_eq_two_of_pieceIsThirtyThree pair.1
           have notTwo : ¬ M.PieceIsTwo sa.1 sa.2 := fun two => by
             have one := M.card_eq_one_of_pieceIsTwo two
             omega
-          rw [if_neg notTwo, if_pos pair]
+          rw [ite_eq_right notTwo, ite_eq_left pair]
           omega
 
 end Boltzmann.Molecule.RawIncidence

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
 
 /-!
 # Original 33A classification for actual later free-output pieces
@@ -8,6 +10,8 @@ Keep the actual free branch and its literal atom decoder. Transport its
 original 33B piece from arising from a native 33A piece when physical
 Stage 4 tallies are composed, so the lower-carrier location can be tracked.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
-import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
-import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
+public import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
 
 /-!
 # Corrected-good positions on the actual assembled sparse word
@@ -13,6 +15,8 @@ then keeps every native corrected-good position at the same original index.
 The final fixed remainder remains after this prefix.  No Four/EMPTY ledger
 or whole-word (9.51) estimate is supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -236,9 +240,9 @@ private theorem leafWitness_exists (parameters : MoleculeData.Definition320Param
     dsimp only [sparseProgram, profileTree, sparseCell, leafFreeRestriction, leafFreeData,
       Free, Variables] at cuts ⊢
     by_cases nonempty : (Finset.univ : Finset (word.target old.1).incidence.Atom) ≠ ∅
-    · simp only [if_pos nonempty] at cuts ⊢
+    · simp only [ite_eq_left nonempty] at cuts ⊢
       exact cuts
-    · simp only [if_neg nonempty] at cuts ⊢
+    · simp only [ite_eq_right nonempty] at cuts ⊢
       exact cuts
 
 private def chooseLeafWitness (parameters : MoleculeData.Definition320Parameters)
@@ -600,10 +604,10 @@ theorem actual_word_free_sparse_good_reflection
     · dsimp only [N, wf, phases, old, leafPhaseWordBranchEquiv] at cuts ⊢
       by_cases nonempty : (Finset.univ : Finset (word.target old.1).incidence.Atom) ≠ ∅
       · dsimp only [phases, old, leafPhaseWordBranchEquiv] at nonempty
-        simp only [if_pos nonempty] at cuts ⊢
+        simp only [ite_eq_left nonempty] at cuts ⊢
         exact cuts
       · dsimp only [phases, old, leafPhaseWordBranchEquiv] at nonempty
-        simp only [if_neg nonempty] at cuts ⊢
+        simp only [ite_eq_right nonempty] at cuts ⊢
         exact cuts
     · obtain ⟨index, refined, profile, same, subset, filled⟩ := (witnesses old).decoded native
       refine ⟨index, refined, profile, same, subset, ?_⟩

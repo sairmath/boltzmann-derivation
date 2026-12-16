@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217NonePLAscent
-import Boltzmann.Estimates.Prop1213ActualThinRangeCount
-import Boltzmann.Estimates.Prop1213OriginalHalfLower
-import Boltzmann.Estimates.Prop1213OriginalHalfYGeometry
+module
+
+public import Boltzmann.Estimates.Prop1217NonePLAscent
+public import Boltzmann.Estimates.Prop1213ActualThinRangeCount
+public import Boltzmann.Estimates.Prop1213OriginalHalfLower
+public import Boltzmann.Estimates.Prop1213OriginalHalfYGeometry
 
 /-!
 # Actual outside components for the corrected original upper selector
@@ -11,6 +13,8 @@ initial thin range and Y is empty. At a positive boundary, the actual
 none-interval ascent and component partition give the four original
 costs. Both cases keep the actual refinement and boundary line set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

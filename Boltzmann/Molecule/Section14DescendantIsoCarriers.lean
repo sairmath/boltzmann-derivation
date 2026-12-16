@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+module
+
+public import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
 
 /-! # Proposition 14.4: original isomorphisms restrict to the exact descendant carriers -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

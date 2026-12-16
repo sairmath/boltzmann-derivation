@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedCoordinateIntegral
-import Boltzmann.HardSphere.Remark513Equation532Integral
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedCoordinateIntegral
+public import Boltzmann.HardSphere.Remark513Equation532Integral
 
 /-!
 # Normalized finite coordinates for a physical retained representative
@@ -15,6 +17,8 @@ The result is independent of any Penrose or flow identity.  It is a carrier
 bridge for a fixed raw retained representative and an explicit finite chart;
 no quotient-dependent representative is selected.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

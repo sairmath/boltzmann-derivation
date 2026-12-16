@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualCapAgreement
-import Boltzmann.HardSphere.TruncatedDomain
+module
+
+public import Boltzmann.HardSphere.Section4ActualCapAgreement
+public import Boltzmann.HardSphere.TruncatedDomain
 
 /-!
 # The original equation-(4.5) partition witness gives actual finite E/T agreement
@@ -19,6 +21,8 @@ an arbitrary error function for the truncated domain. The old all-history
 semantic oracle is not constructed, and no AE statement is specialized
 to arbitrary trajectories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

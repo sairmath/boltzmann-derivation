@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionLayerCutAssemblyHistory
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+module
+
+public import Boltzmann.Molecule.AllODeletionLayerCutAssemblyHistory
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
 
 /-!
 # Common actual closed history of the two C targets of a mixed layer
@@ -12,6 +14,8 @@ closed history for the two concrete C targets. No common-history or
 target-regularity premise is added; the original regular state and strict
 domain supply both. The original width and all empty lines are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133UpperCutFixedPorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133UpperCutFixedPorts
 
 /-!
 # No degree-two atoms on original connection-free lower components
@@ -8,6 +10,8 @@ old degree-three atom becoming two would supply an original M1 in its
 component; an old degree-four atom becoming two would itself be original
 M2. Both contradict the source component selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

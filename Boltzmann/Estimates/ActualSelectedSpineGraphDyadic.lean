@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineGraphAllEnd
-import Boltzmann.Estimates.ActualEndDyadicGaussian
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineGraphAllEnd
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
 
 /-!
 # Original-source dyadic localization retaining the actual readback graph
@@ -17,6 +19,8 @@ native kernels are unchanged. The full countable sum is an upper-bound
 enlargement, not equality with a finite logarithmic cap. No new trace
 linearity package, normal reader, T/Y domain bound or mixed-C scope is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ private def localized {d : ℕ} (M : RawIncidence) (gamma : ℝ)
 
 private theorem measurable_dyadicDomain {d : ℕ} (M : RawIncidence)
     (n : ↥M.endEdges → ℕ) : MeasurableSet (dyadicDomain (d := d) M n) := by
-  simp only [dyadicDomain, setOf_forall]
+  simp only [dyadicDomain, ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.EndpointDecorationReduction
-import Boltzmann.Molecule.Definition317GeometricPrescription
+module
+
+public import Boltzmann.Molecule.EndpointDecorationReduction
+public import Boltzmann.Molecule.Definition317GeometricPrescription
 
 /-!
 # Geometric prefixes retain their truth under end redecoration
@@ -10,6 +12,8 @@ restoring them requires the actual retained-edge equivalence. Both relative
 witnesses are constructed on the same physical history and all particle
 lines. This is not a molecule-data isomorphism or a source-class quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,10 +115,10 @@ private def restoreRelative {ambient candidate : MoleculeData}
     change AtomSubmoleculeInducedEdgeForm ambient completed edge.1
       (if (r.edgeEquiv edge).1 ∈ inheritedMarks r then .nonemptyEnd .fixed else _)
     by_cases fixed : ambient.incidence.edgeForm edge.1 = .nonemptyEnd .fixed
-    · rw [if_pos ((mem_inheritedMarks r edge).mpr fixed)]
+    · rw [ite_eq_left ((mem_inheritedMarks r edge).mpr fixed)]
       rw [← fixed]
       exact .inheritedEnd (by rw [fixed]; intro h; cases h) edge.2
-    · rw [if_neg (fun member => fixed ((mem_inheritedMarks r edge).mp member))]
+    · rw [ite_eq_right (fun member => fixed ((mem_inheritedMarks r edge).mp member))]
       apply (congrArg (AtomSubmoleculeInducedEdgeForm ambient completed edge.1) same).mpr
       cases original with
       | internalBond h => exact .internalBond h

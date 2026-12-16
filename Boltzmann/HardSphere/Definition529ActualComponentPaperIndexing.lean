@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
-import Boltzmann.HardSphere.Definition529ActualComponentCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
+public import Boltzmann.HardSphere.Definition529ActualComponentCarrierBoundary
 
 /-!
 # Genuine paper O-atom indexing for actual component restrictions
@@ -19,6 +21,8 @@ The source-atom reader also identifies the existing raw O-atom family map.
 No overlap time is chosen, and no order-choice independence or comparison
 with the certified whole-trajectory order factor is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

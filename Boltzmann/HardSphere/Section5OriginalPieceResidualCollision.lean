@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalPieceResidualPhysicalGate
-import Boltzmann.HardSphere.Section5WholeResidualLocalContact
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceResidualPhysicalGate
+public import Boltzmann.HardSphere.Section5WholeResidualLocalContact
 
 /-!
 # Whole residual contacts are actual collisions on original piece supports
@@ -12,6 +14,8 @@ Thus the former residual witness-transfer obligation is discharged on
 actual original piece supports. This does not yet identify the selected
 whole geometric support or prove the reverse support/glue direction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Main.Section14ActualSingleCRegularExtension
-import Boltzmann.Main.Section14ActualPaperRowIntegrability
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
-import Boltzmann.Molecule.Section14PhysicalPrefactor
-import Boltzmann.Kinetic.Mass
+module
+
+public import Boltzmann.Main.Section14ActualSingleCRegularExtension
+public import Boltzmann.Main.Section14ActualPaperRowIntegrability
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
+public import Boltzmann.Kinetic.Mass
 
 /-!
 # Signed root-set pairing for the original actual single-C paper row
@@ -18,6 +20,8 @@ The one-C regular-extension theorem supplies the actual strict contact and
 the genuine forward C root output. No fixed source slice, inverse physical
 flow, Gaussian bound or conditional row-equality premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -103,8 +107,8 @@ private def configurationChart {source target : MoleculeData}
     (iso : MoleculeDataIso source target) (d : ℕ) :
     Configuration d target.incidence.lineCount ≃ᵐ Configuration d source.incidence.lineCount where
   toEquiv := iso.configurationEquiv d
-  measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-  measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
+  measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+  measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
 
 private theorem signed_retained_root_test {d : ℕ} (data : MoleculeData)
     (schedule : data.incidence.Definition73AtomLinearization)
@@ -171,11 +175,11 @@ private theorem signed_retained_root_test {d : ℕ} (data : MoleculeData)
       Measure.integral_compProd testL1
     _ = _ := integral_congr_ae (Filter.Eventually.of_forall fun fixed => by
       by_cases member : Kinetic.freeTransport clock (fixed fixedRoot) ∈ s
-      · rw [if_pos member]
+      · rw [ite_eq_left member]
         apply integral_congr_ae
         exact Filter.Eventually.of_forall fun state =>
           Set.indicator_of_mem (show (fixed, state) ∈ pairs from member) _
-      · rw [if_neg member]
+      · rw [ite_eq_right member]
         calc
           _ = ∫ _state, (0 : ℝ)
               ∂retainedFixedTopKernel schedule path presentations epsilon fixed :=
@@ -249,9 +253,9 @@ private theorem indicator_apply_eq_ite {α : Type*} (s : Set α) (weight : α �
     (membership : point ∈ s ↔ event) (weightRead : weight point = value) :
     s.indicator weight point = if event then value else 0 := by
   by_cases active : event
-  · rw [Set.indicator_of_mem (membership.mpr active), if_pos active]
+  · rw [Set.indicator_of_mem (membership.mpr active), ite_eq_left active]
     exact weightRead
-  · rw [Set.indicator_of_notMem (fun member => active (membership.mp member)), if_neg active]
+  · rw [Set.indicator_of_notMem (fun member => active (membership.mp member)), ite_eq_right active]
 
 private theorem original_joint_root_pairing {d : ℕ}
     (schedule : (boundary M supported atom).data.incidence.Definition73AtomLinearization)
@@ -292,7 +296,7 @@ private theorem original_joint_root_pairing {d : ℕ}
       · have member : state ∈ states := ⟨inside, rootMember⟩
         rw [Set.indicator_of_mem rootMember, Set.indicator_of_mem member]
         unfold MoleculeData.section14InputQ
-        rw [if_pos inside]
+        rw [ite_eq_left inside]
         rfl
       · have outside : state ∉ states := fun member => rootMember member.2
         rw [Set.indicator_of_notMem rootMember, Set.indicator_of_notMem outside]
@@ -300,7 +304,7 @@ private theorem original_joint_root_pairing {d : ℕ}
       rw [Set.indicator_of_notMem outside]
       by_cases rootMember : state ∈ rootTest
       · rw [Set.indicator_of_mem rootMember]
-        simp only [MoleculeData.section14InputQ, if_neg inside]
+        simp only [MoleculeData.section14InputQ, ite_eq_right inside]
       · rw [Set.indicator_of_notMem rootMember]
   have law := schedule.definition73ScheduledRegularJointMeasure_restrict_map_bottom
     B.wellFormed.linePathWellFormed B.section14CanonicalPresentations epsilon states hstates
@@ -346,8 +350,8 @@ private theorem original_joint_root_pairing {d : ℕ}
       fun (initial : Configuration d (nativeData M two supported permutation).incidence.lineCount) => by
         by_cases active : actualSingleCNativeStrictContact M two supported permutation atom epsilon tau initial ∧
           actualSingleCNativeObservedRoot M two supported permutation atom epsilon tau initial ∈ s
-        · simp only [if_pos active]
-        · simp only [if_neg active])
+        · simp only [ite_eq_left active]
+        · simp only [ite_eq_right active])
 
 include atom in
 private theorem singleC_sign (one : M.1.data.incidence.atomCount = 1) :
@@ -398,7 +402,7 @@ theorem actualFNativePaperRow_singleC_setIntegral
         marginal (fun _ => Kinetic.freeTransport (-clock) phase) := by
     funext phase
     unfold actualFNativePaperRow
-    rw [dif_pos supported, dif_pos (show Nonempty M.1.data.incidence.Atom from ⟨atom.1⟩)]
+    rw [dite_eq_left supported, dite_eq_left (show Nonempty M.1.data.incidence.Atom from ⟨atom.1⟩)]
     dsimp only
     change ((-1 : ℝ) ^ M.1.data.incidence.overlapAtoms.card *
       definition73AssociatedEpsilonFactor d B.data.incidence epsilon) *

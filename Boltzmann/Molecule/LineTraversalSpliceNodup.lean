@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineTraversalSplice
+module
+
+public import Boltzmann.Molecule.LineTraversalSplice
 
 /-!
 # Nodup criteria for exact line-traversal splicing
@@ -13,6 +15,8 @@ All domain-specific proofs of those exclusions and disjointness facts remain
 the responsibility of the caller.  This module does not establish edge-fiber
 coverage, endpoint selectors, `LineEndWellFormed`, or `LinePathWellFormed`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

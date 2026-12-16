@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalSourceClassFinite
-import Boltzmann.HardSphere.Section5TopologicalSourceClassOperator
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalSourceClassFinite
+public import Boltzmann.HardSphere.Section5TopologicalSourceClassOperator
 
 /-!
 # The complete body source-class sum and its original raw fibers
@@ -12,6 +14,8 @@ actual cluster product. Any section of the existing quotient gives the same
 readback. This does not evaluate the Penrose sum as a truncated evolution
 or perform the later root-label averaging.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

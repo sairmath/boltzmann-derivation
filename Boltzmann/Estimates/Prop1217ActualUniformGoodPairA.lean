@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUniformGoodThree
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformGoodThree
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Uniform original pair-A witnesses on actual components
@@ -9,6 +11,8 @@ give Definition 9.4(3b) on the entire restriction.  The layer alternative
 reads the supplied original layer field; its agreement with the actual
 layer data is explicit and does not change that field.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

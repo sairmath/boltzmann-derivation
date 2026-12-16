@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
-import Mathlib.Data.List.Induction
-import Mathlib.Data.List.TakeDrop
-import Mathlib.Data.Nat.Init
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
+public import Mathlib.Data.List.Induction
+public import Mathlib.Data.List.TakeDrop
+public import Mathlib.Data.Nat.Init
 
 /-!
 # Definition 7.3: actual full-schedule independence of unprocessed seeds
@@ -28,6 +30,8 @@ Markov or normalization assumption. It applies to one fixed schedule and
 presentation family. No fixed-state compatibility, schedule independence,
 global associated Delta measure or Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

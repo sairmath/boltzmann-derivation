@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionConstructedLayerCutComparison
-import Boltzmann.Molecule.AllODeletionSourceIsoTransport
+module
+
+public import Boltzmann.Molecule.AllODeletionConstructedLayerCutComparison
+public import Boltzmann.Molecule.AllODeletionSourceIsoTransport
 
 /-!
 # The constructed cut/deletion comparison on an original source piece
@@ -10,6 +12,8 @@ constructed physical comparison then composes with the actual terminal
 isomorphism. Both original line and original link maps commute exactly.
 The zero-step chain keeps the source isomorphism, as required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

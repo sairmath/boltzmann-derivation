@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-!
 # A measurable family of normal reflections
@@ -20,6 +22,8 @@ perpendicular subspaces. These are not ambient measures restricted to
 hyperplanes. No collision-source identity or conditional measure law is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorTailPlacementCoverage
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1ClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorTailPlacementCoverage
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1ClassFirst
 
 /-!
 # Identity-canonical full-tail L1 gives actual-error subset covariance
@@ -25,6 +27,8 @@ honest representatives, and none of its properties are used here; all source
 covariance comes from the explicit retained-operator conjugacy and its
 root-fixed coordinate transport.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

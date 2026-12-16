@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutThreeCompShapes
-import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
-import Boltzmann.Molecule.Cutting.ToyModelIIEmptyTerminal
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutThreeCompShapes
+public import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyModelIIEmptyTerminal
 
 /-!
 # The supplied Model II upper run on its saved fixed molecule
@@ -11,6 +13,8 @@ carries each supplied 3COMPUP record to the corresponding real output.
 Original elementarity and the component-potential estimate are reused for
 that same trace, including arbitrary empty-survivor terminal phases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

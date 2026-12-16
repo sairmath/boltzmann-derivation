@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ActualThreeAngularNormal
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14ActualThreeAngularNormal
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual original q receives the normal Three angular estimate
@@ -12,6 +14,8 @@ then gives the SAME original q at every inherited tuple. Consumer: the
 normal Three factors after original P9.8 absorption in (14.28)/P6.1.
 No whole-source law or final Gaussian allocation is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -207,7 +211,7 @@ theorem exists_terminal_three_original_angular_normal
   let weight := angular_weight (M := target.incidence) (d := d) (schedule.atomAt (Fin.cast one.symm (0 : Fin 1))) side presentations
   let rhs := angular_rhs (M := target.incidence) (d := d) (schedule.atomAt (Fin.cast one.symm (0 : Fin 1))) side presentations gamma B
   with_reducible obtain ⟨test, measurableTest, weightedTest, supported, readback⟩ :=
-    (angular_original_test tree d fixed inputs terminal tau q measurableQ weight rhs (by simpa only [weight, rhs, angular_weight, angular_rhs, schedule, Fin.cast, Fin.val_zero] using weighted)
+    (angular_original_test tree d fixed inputs terminal tau q measurableQ weight rhs (by cases side <;> simpa only [weight, rhs, angular_weight, angular_rhs, schedule, Fin.cast, Fin.val_zero] using weighted)
       (fun state => by
         dsimp only [rhs, angular_rhs]
         exact mul_nonneg nonnegativeB (Real.exp_nonneg _)) support)

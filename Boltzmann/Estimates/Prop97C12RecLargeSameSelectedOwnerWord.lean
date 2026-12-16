@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileProgram
-import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileProgram
+public import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
 
 /-!
 # One selected Case B packet, one owner program, one original Word
@@ -14,6 +16,8 @@ support, and its original output retains the literal optional complement.
 The small-bottom alternative is retained.  No TwoGood or final Output budget
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -429,13 +433,7 @@ theorem c12_recLarge_same_selected_owner_word_of_forests
     have supportRead : support = reader '' (goodnessContext input frame old).restriction := by
       simp only [support, originalBase, reader, goodnessContext, stageMap, Set.image_image,
         Function.comp_def, MeasurableEquiv.apply_symm_apply]
-      change (fun a => reader (trace.stateTransport
-          ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full) a))) ''
-          (input.support ∩ originalCell input frame old) =
-        reader '' ((fun a => trace.stateTransport
-          ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full) a)) ''
-          (input.support ∩ originalCell input frame old))
-      exact (Set.image_image reader _ _).symm
+      rfl
     have imageRead : reader '' (goodnessContext input assembled leaf).restriction =
         (native.run initial).restriction := by
       let baseRestriction : Set (Definition73AllEdgeRealAssociatedVariables d N.data.incidence) :=

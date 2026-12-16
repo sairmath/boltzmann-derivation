@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop123Components
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.Cutting.Prop123Components
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # The (PL) argument below the top layer: `#full(M<ℓ) + #ee ≤ s − κ`
@@ -74,6 +76,8 @@ This is not (15.5) and not Proposition 6.3.  It does not construct the cut of
 `#{4} ≤ #full components` of Proposition 12.2 for `M<ℓ`; the `{4}` count of
 DOWN is not mentioned.  No root line is removed from `M`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

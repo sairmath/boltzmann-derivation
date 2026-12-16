@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Section14TreeClassInputBound
-import Boltzmann.Molecule.Section14OriginalTreeClassSum
-import Boltzmann.Molecule.Section14OriginalTreeExponentialCount
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Boltzmann.Estimates.Section14TreeClassInputBound
+public import Boltzmann.Molecule.Section14OriginalTreeClassSum
+public import Boltzmann.Molecule.Section14OriginalTreeExponentialCount
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-! # Proposition 14.4: absolute convergence of the actual original tree-class series -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

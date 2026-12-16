@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualEndDyadicSupremum
-import Boltzmann.Molecule.ActualTerminalEmptyBudget
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+module
+
+public import Boltzmann.Estimates.ActualEndDyadicSupremum
+public import Boltzmann.Molecule.ActualTerminalEmptyBudget
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
 
 /-!
 # Pay the original end Gaussian on the actual prefix and co-spine
@@ -20,6 +22,8 @@ all sources, prefixes, trees, counts and physical times. This is the end
 payment in (9.80)--(9.81), not a proof of the remaining canonical J estimate,
 the actual joint logarithmic budget, or the full-word integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -163,7 +167,7 @@ private theorem product_radius_payment (M : RawIncidence) (gamma : ℝ) (d : ℕ
         ENNReal.ofReal (((2 : ℝ) ^ indices edge) ^ d)) *
           ENNReal.ofReal (Real.exp (-(gamma / 32) * ((2 : ℝ) ^ indices edge) ^ 2)) := by ring
       _ ≤ _ := mul_le_mul_left term _
-  have combined := Finset.prod_le_prod' (s := Finset.univ) (fun edge _ => paid edge)
+  have combined := Finset.prod_le_prod (s := Finset.univ) (fun edge _ => paid edge)
   simpa only [Finset.prod_mul_distrib, Finset.prod_const, Finset.card_univ,
     Fintype.card_coe] using combined
 

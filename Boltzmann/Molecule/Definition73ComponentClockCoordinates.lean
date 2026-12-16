@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Independent clocks on actual complete molecule components
@@ -20,6 +22,8 @@ nullity or physical-indicator statement is asserted. In particular, this
 coordinate construction does not separate event times within one complete
 component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,10 +60,10 @@ def definition73BottomComponentClockMeasurableEquiv
           (Kinetic.freeTransport (origins (M.moleculeComponentOfEdge edge.1))
             (bottom edge)) = _
         rw [← Kinetic.freeTransport_add, neg_add_cancel, Kinetic.freeTransport_zero] }
-  measurable_toFun := measurable_pi_lambda _ fun edge ↦
+  measurable_toFun := Measurable.of_eval fun edge ↦
     (Kinetic.measurable_freeTransport (-origins (M.moleculeComponentOfEdge edge.1))).comp
       (measurable_pi_apply edge)
-  measurable_invFun := measurable_pi_lambda _ fun edge ↦
+  measurable_invFun := Measurable.of_eval fun edge ↦
     (Kinetic.measurable_freeTransport (origins (M.moleculeComponentOfEdge edge.1))).comp
       (measurable_pi_apply edge)
 
@@ -211,7 +215,7 @@ theorem definition73RegularContactStateSet_componentClock_iff
     rfl
   have hcompare : changed ∈ presentation.definition73RegularContactStateSet epsilon ↔
       uniform ∈ presentation.definition73RegularContactStateSet epsilon := by
-    simp only [definition73RegularContactStateSet, Set.mem_setOf_eq, hincoming, houtgoing]
+    simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq, hincoming, houtgoing]
     rfl
   exact hcompare.trans
     (presentation.definition73RegularContactStateSet_clockOrigin_iff epsilon origin state)

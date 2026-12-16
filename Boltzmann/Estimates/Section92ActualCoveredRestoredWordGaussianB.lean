@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeGraphB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeGraphB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual restored extended word's weighted Covered Gaussian
@@ -20,6 +22,8 @@ state, including empty components. The weighted PrefixJoint consumer uses
 this pointwise bound in the canonical primitive (9.78); no integral or rate
 is asserted, and no `NoThirtyThreeB` is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -219,8 +223,8 @@ theorem restored_coveredWeightedPlusPayload_nonzero_readbackB
       original) ∈
       wordReadbackGraphB output leaf select noTwo choices orientations input.presentations := by
     by_contra outside
-    exact nonzero (if_neg outside)
-  rw [if_pos inGraph] at nonzero
+    exact nonzero (ite_eq_right outside)
+  rw [ite_eq_left inGraph] at nonzero
   have supported : chart.symm original ∈ input.support := by
     by_contra outside
     have notPreimage : original ∉ chart.symm ⁻¹' input.support := outside

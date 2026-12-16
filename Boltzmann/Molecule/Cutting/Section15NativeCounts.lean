@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NativeClassification
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeClassification
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Good and bad counts on qualified native component identities
@@ -14,6 +16,8 @@ general multicomponent leaves require actual component restrictions first.
 Good and bad use independent subtype predicates and may overlap. A use in
 an actual cut sequence additionally supplies its free-before-fixed tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

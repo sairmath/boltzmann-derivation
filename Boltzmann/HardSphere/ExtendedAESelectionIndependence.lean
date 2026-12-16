@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAERealization
-import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAERealization
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
 
 /-!
 # Selection independence of guarded E-realizations and their raw sums
@@ -18,6 +20,8 @@ as an equality of literal series. No convergence is claimed for such
 arbitrary densities. The E-consumer derives both null-image hypotheses
 from the corrected inputs, not from an assumed operator integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

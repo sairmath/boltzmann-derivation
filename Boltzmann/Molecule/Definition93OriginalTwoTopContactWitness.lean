@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopRawReadback
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopRawReadback
 
 /-!
 # One original contact witness from the actual two-top inner fiber
@@ -23,6 +25,8 @@ with measurable singletons. No measurable contact selection, weak
 collision-indicator identity, original-domain invariance under reversal
 or analytic gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

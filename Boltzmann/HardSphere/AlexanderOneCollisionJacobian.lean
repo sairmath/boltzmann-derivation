@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.AlexanderCollisionTimeDifferential
-import Boltzmann.HardSphere.AlexanderSaltationDeterminant
-import Boltzmann.HardSphere.AlexanderBlockDeterminant
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.AlexanderCollisionTimeDifferential
+public import Boltzmann.HardSphere.AlexanderSaltationDeterminant
+public import Boltzmann.HardSphere.AlexanderBlockDeterminant
 
 /-!
 # The actual one-collision Jacobian
@@ -13,6 +15,8 @@ its diagonal. The lower-left curvature block is unrestricted. In
 particular, the contact time and collision normal are differentiated;
 they are not treated as fixed parameters.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

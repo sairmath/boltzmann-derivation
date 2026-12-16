@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.RealTruncationGaussianSource
-import Boltzmann.Estimates.ActualRhoGammaGaussianClock
+module
+
+public import Boltzmann.Estimates.RealTruncationGaussianSource
+public import Boltzmann.Estimates.ActualRhoGammaGaussianClock
 
 /-!
 # Reuse the original Gaussian/clock proof on the exceptional truncation source
@@ -15,6 +17,8 @@ The existing Gaussian construction, original-rho charging and clock proof
 are reused unchanged. The same B still precedes all velocities, dimension,
 logarithmic comparisons and omitted clocks. No analytic bound is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.LayerTraversalIntervals
-import Boltzmann.Molecule.Cutting.CutRegular
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.LayerTraversalIntervals
+public import Boltzmann.Molecule.Cutting.CutRegular
 
 /-!
 # Event times on an actual particle line
@@ -11,6 +13,8 @@ This is the time-order input for Proposition 10.4(2). It does not assume
 global event-time injectivity or exclude simultaneous events on disjoint
 lines. All atom and segment identities remain the original ones.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

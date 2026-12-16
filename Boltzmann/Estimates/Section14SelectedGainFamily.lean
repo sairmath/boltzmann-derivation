@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ReferenceNearCommonGain
-import Boltzmann.Estimates.Section14ReferenceFarCommonGain
-import Boltzmann.Estimates.Section14DistinctGainTerminals
+module
+
+public import Boltzmann.Estimates.Section14ReferenceNearCommonGain
+public import Boltzmann.Estimates.Section14ReferenceFarCommonGain
+public import Boltzmann.Estimates.Section14DistinctGainTerminals
 
 /-!
 # One actual distinct near/far terminal family with genuine native gains
@@ -16,6 +18,8 @@ upsilon gain with one common logarithmic power at every actual boundary.
 Consumer: the reserved gain terminals and their product in (14.28)/P6.1.
 No whole-source composition or integral-product estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -152,7 +156,7 @@ theorem exists_distinct_reference_gain_family
   intro i
   by_cases near : branch i = 0
   · have chosen_eq : chosen i = terminalOfOriginalAtom tree (refs i).creator := by
-      simp only [chosen, if_pos near]
+      simp only [chosen, ite_eq_left near]
     rw [chosen_eq]
     obtain ⟨_one, _port, p, _owner, _fixedPort, _fixedShape, _bottom, _top, factory⟩ := nearFactory i
     obtain ⟨K, sfinite, joint, readback, gain⟩ := factory d dimension epsilon positive
@@ -161,10 +165,10 @@ theorem exists_distinct_reference_gain_family
     apply gain tau smallLog small Cx Cv centers q measurableQ bounded support contacts _ fixed inputs
     intro state nonzero
     have event := cases state nonzero
-    simpa only [nearFarCases, near, Fin.isValue, ↓reduceIte, Set.mem_setOf_eq] using event
+    simpa only [nearFarCases, near, Fin.isValue, ↓reduceIte, Set.mem_ofPred_eq] using event
   · have far : branch i = 1 := by omega
     have chosen_eq : chosen i = terminalOfOriginalAtom tree (pairs i).firstAtom := by
-      simp only [chosen, if_neg near]
+      simp only [chosen, ite_eq_right near]
     rw [chosen_eq]
     let terminal := terminalOfOriginalAtom tree (pairs i).firstAtom
     let p := terminalPresentations tree original terminal

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Section 15 trees: classification and counts on one leaf
@@ -25,6 +27,8 @@ Nonclaims: no component is shown to be good here, no word or cut is built,
 and nothing about Proposition 9.7, 15.1 or 6.3 is asserted.  `{33B}` and
 `{44}` components are classified only through an explicit goodness proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
-import Boltzmann.Molecule.ActualOneFixedOPresentation
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
+public import Boltzmann.Molecule.ActualOneFixedOPresentation
 
 /-!
 # The complete local root volume of an actual one-fixed O terminal
@@ -19,6 +21,8 @@ Unselected terminals, clocks and the rest of a global test are not integrated
 out here. In particular normality is not used to discard the same-tag case.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,12 +85,12 @@ private theorem starRootTag_tagStar (tag : LocalRootTag tree terminal) :
   | inl untouched => simp only [tagStar, starRootTag, Equiv.symm_apply_apply, blockRootTag]
   | inr edgeClass =>
       simp only [tagStar, starRootTag, Equiv.symm_apply_apply, blockRootTag,
-        dif_pos edgeClass.property]
+        dite_eq_left edgeClass.property]
 
 private theorem starRootTag_copy (copy : NonOwnerBondAt tree terminal) :
     starRootTag tree terminal (nativeStar tree terminal copy) = none := by
   simp only [starRootTag, nativeStar, Equiv.symm_apply_apply, blockRootTag,
-    dif_neg copy.1.property]
+    dite_eq_right copy.1.property]
 
 private theorem exists_starRootTag
     (shape : (terminalData tree terminal).incidence.PieceIsThree Finset.univ Finset.univ)
@@ -101,7 +105,7 @@ private theorem exists_starRootTag
     simp only [starRootTag, Equiv.symm_apply_apply, blockRootTag]
   · refine ⟨.inr edgeClass, ?_⟩
     rw [← equal]
-    simp only [starRootTag, Equiv.symm_apply_apply, blockRootTag, dif_pos edgeClass.property]
+    simp only [starRootTag, Equiv.symm_apply_apply, blockRootTag, dite_eq_left edgeClass.property]
 
 private theorem reader_at_tag
     (star : Definition73StarEdge (terminalData tree terminal).incidence)
@@ -121,12 +125,12 @@ private theorem reader_at_tag
       rcases entry with ⟨edgeClass, bond⟩
       by_cases owned : classOwner tree edgeClass = terminal
       · have equal : Sum.inr (⟨edgeClass, owned⟩ : OwnedClass tree terminal) = tag := by
-          simpa only [starRootTag, Equiv.symm_apply_apply, blockRootTag, dif_pos owned,
+          simpa only [starRootTag, Equiv.symm_apply_apply, blockRootTag, dite_eq_left owned,
             Option.some.injEq] using tagged
         subst tag
         rw [terminalPhaseEquiv_bond]
         exact classRootReader_owned tree terminal d earlier input.2 ⟨edgeClass, owned⟩ bond
-      · simp only [starRootTag, Equiv.symm_apply_apply, blockRootTag, dif_neg owned,
+      · simp only [starRootTag, Equiv.symm_apply_apply, blockRootTag, dite_eq_right owned,
           reduceCtorEq] at tagged
 
 private theorem star_ne_fixed
@@ -180,10 +184,10 @@ private theorem complementary_geometry
     have equal := ((fixedShape _).mp fixed).trans anchor
     cases hside : side with
     | bottom =>
-        simp only [hside, if_true] at equal
+        simp only [hside, ite_true] at equal
         exact (by decide : (1 : Fin 2) ≠ 0) (p.bottomEdgeAtSlot_injective path equal)
     | top =>
-        simp only [hside, reduceCtorEq, if_false] at equal
+        simp only [hside, reduceCtorEq, ite_false] at equal
         exact cross 1 0 equal
   have topStar : p.topEdgeAtSlot 1 ∈ (terminalData tree terminal).incidence.starEdges := by
     by_contra notStar
@@ -192,10 +196,10 @@ private theorem complementary_geometry
     have equal := ((fixedShape _).mp fixed).trans anchor
     cases hside : side with
     | bottom =>
-        simp only [hside, if_true] at equal
+        simp only [hside, ite_true] at equal
         exact cross 0 1 equal.symm
     | top =>
-        simp only [hside, reduceCtorEq, if_false] at equal
+        simp only [hside, reduceCtorEq, ite_false] at equal
         exact (by decide : (1 : Fin 2) ≠ 0) (p.topEdgeAtSlot_injective path equal)
   let bottom : Definition73StarEdge (terminalData tree terminal).incidence := ⟨_, bottomStar⟩
   let top : Definition73StarEdge (terminalData tree terminal).incidence := ⟨_, topStar⟩
@@ -204,20 +208,20 @@ private theorem complementary_geometry
     have slots := (congrArg Subtype.val equal).trans mate
     cases hside : side with
     | bottom =>
-        simp only [hside, if_true] at slots
+        simp only [hside, ite_true] at slots
         exact cross 1 0 slots
     | top =>
-        simp only [hside, reduceCtorEq, if_false] at slots
+        simp only [hside, reduceCtorEq, ite_false] at slots
         exact (by decide : (1 : Fin 2) ≠ 0) (p.bottomEdgeAtSlot_injective path slots)
   have topDifferent : top ≠ nativeStar tree terminal copy := by
     intro equal
     have slots := (congrArg Subtype.val equal).trans mate
     cases hside : side with
     | bottom =>
-        simp only [hside, if_true] at slots
+        simp only [hside, ite_true] at slots
         exact (by decide : (1 : Fin 2) ≠ 0) (p.topEdgeAtSlot_injective path slots)
     | top =>
-        simp only [hside, reduceCtorEq, if_false] at slots
+        simp only [hside, reduceCtorEq, ite_false] at slots
         exact cross 0 1 slots.symm
   have edgeCases (edge : (terminalData tree terminal).incidence.Edge) :
       edge = p.bottomEdgeAtSlot 0 ∨ edge = p.bottomEdgeAtSlot 1 ∨
@@ -242,23 +246,23 @@ private theorem complementary_geometry
   · cases hside : side with
     | bottom =>
         have equal : star.val = (nativeFixed tree terminal copy).val :=
-          bottomZero.trans (by simpa only [hside, if_true] using anchor.symm)
+          bottomZero.trans (by simpa only [hside, ite_true] using anchor.symm)
         exact False.elim (star_ne_fixed tree terminal star _ equal)
     | top =>
         exact Or.inl (Subtype.ext (bottomZero.trans
-          (by simpa only [hside, reduceCtorEq, if_false] using mate.symm)))
+          (by simpa only [hside, reduceCtorEq, ite_false] using mate.symm)))
   · exact Or.inr (Or.inl (Subtype.ext bottomOne))
   · cases hside : side with
     | bottom =>
         exact Or.inl (Subtype.ext (topZero.trans
-          (by simpa only [hside, if_true] using mate.symm)))
+          (by simpa only [hside, ite_true] using mate.symm)))
     | top =>
         have equal : star.val = (nativeFixed tree terminal copy).val :=
-          topZero.trans (by simpa only [hside, reduceCtorEq, if_false] using anchor.symm)
+          topZero.trans (by simpa only [hside, reduceCtorEq, ite_false] using anchor.symm)
         exact False.elim (star_ne_fixed tree terminal star _ equal)
   · exact Or.inr (Or.inr (Subtype.ext topOne))
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -287,18 +291,18 @@ private def twoTagEquiv (first second : LocalRootTag tree terminal) (different :
   invFun tag := if tag = first then 0 else 1
   left_inv value := by
     fin_cases value
-    · exact if_pos rfl
+    · exact ite_eq_left rfl
     · change (if second = first then (0 : Fin 2) else 1) = 1
-      exact if_neg (Ne.symm different)
+      exact ite_eq_right (Ne.symm different)
   right_inv tag := by
     rcases exhausts tag with equal | equal
     · subst tag
       change ![first, second] (if first = first then (0 : Fin 2) else 1) = first
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       rfl
     · subst tag
       change ![first, second] (if second = first then (0 : Fin 2) else 1) = second
-      rw [if_neg (Ne.symm different)]
+      rw [ite_eq_right (Ne.symm different)]
       rfl
 
 private theorem twoPhase_preserving (first second : LocalRootTag tree terminal)
@@ -327,12 +331,12 @@ private theorem twoPhase_preserving (first second : LocalRootTag tree terminal)
         (β := fun _ : LocalRootTag tree terminal => PhasePoint d) labels (pair.symm input) 0
       rw [labelZero] at atZero
       change _ = input.1 at atZero
-      simpa only [Function.comp_apply, if_true] using atZero
+      simpa only [Function.comp_apply, ite_true] using atZero
     · have atOne := MeasurableEquiv.piCongrLeft_apply_apply
         (β := fun _ : LocalRootTag tree terminal => PhasePoint d) labels (pair.symm input) 1
       rw [labelOne] at atOne
       change _ = input.2 at atOne
-      simpa only [Function.comp_apply, if_neg (Ne.symm different)] using atOne
+      simpa only [Function.comp_apply, ite_eq_right (Ne.symm different)] using atOne
   change MeasurePreserving ((localRootInput tree terminal d) ∘
     (MeasurableEquiv.piCongrLeft (fun _ : LocalRootTag tree terminal => PhasePoint d) labels) ∘
     pair.symm) _ _ at result

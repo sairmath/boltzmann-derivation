@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualAllOBody
-import Boltzmann.HardSphere.Section14ActualAllOOperator
+module
+
+public import Boltzmann.HardSphere.Section14ActualAllOBody
+public import Boltzmann.HardSphere.Section14ActualAllOOperator
 
 /-!
 # The remaining actual all-O physical factors
@@ -14,6 +16,8 @@ They are read inside the actual signed native operator at its inverse
 physical input; identifying those events with the retained contact
 kernel is the remaining all-O marginal step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

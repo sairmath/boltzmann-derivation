@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKTrajectoryNormalization
+module
+
+public import Boltzmann.HardSphere.BFKTrajectoryNormalization
 
 /-!
 # Appending a genuine hard-sphere collision
@@ -11,6 +13,8 @@ existence statement is a premise. In a first-event construction, the separate
 first-contact certificate supplies absence of earlier contacts on the new
 flight; this algebraic physical-path certificate does not assert that property.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

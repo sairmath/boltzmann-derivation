@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualBandPLAscent
+module
+
+public import Boltzmann.Estimates.Prop1213ActualBandPLAscent
 
 /-!
 # Actual PL ascent for the genuine absent-lower interval
@@ -8,6 +10,8 @@ the canonical ascent interval starting at the actual bottom layer with
 thin cut zero, including its entire zero fiber. The same actual deletion
 trace pays this ascent and its restriction to the original none-Y complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

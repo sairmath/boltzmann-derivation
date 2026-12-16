@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNativeJointSource
-import Boltzmann.Molecule.Definition814GeneralCutSourceComponentJoint
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNativeJointSource
+public import Boltzmann.Molecule.Definition814GeneralCutSourceComponentJoint
 
 /-!
 # The actual Choice1 rest through its true free and fixed contact words
@@ -21,6 +23,8 @@ transported-bottom correlations, or prove an epsilon-normalized budget.
 Bounds on normal or 33A terminal kernels can be consumed only after their
 true ancestor composition with this correlated law has been proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

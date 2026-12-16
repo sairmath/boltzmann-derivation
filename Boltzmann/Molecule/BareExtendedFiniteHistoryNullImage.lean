@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapWordNullImage
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapWordNullImage
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Fixed-query null images of all bare finite E histories
@@ -22,6 +24,8 @@ histories, while bad states remain in the original null input set under
 identity. No arbitrary-fallback null-image claim or common output-null
 set over all times is made. No integral law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -124,7 +128,7 @@ theorem volume_extendedAEFlowMap_image_eq_zero
   · apply Or.inr
     have fallback : input.extendedAERealization.flowMap query initial = initial := by
       simp only [ModifiedDynamicsAERealization.flowMap,
-        ModifiedDynamicsAERealization.flowMapWithFallback, extendedAERealization, dif_neg outside]
+        ModifiedDynamicsAERealization.flowMapWithFallback, extendedAERealization, dite_eq_right outside]
     rw [fallback]
     exact initialIn
 

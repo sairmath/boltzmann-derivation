@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Estimates.TwoParticle
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Estimates.TwoParticle
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Representation-neutral page-62 Step-5 logarithmic threshold
@@ -44,6 +46,8 @@ aggregate inequality.  Its five lexical imports are the direct owners of the
 common Step-5 budget, common context, layer projections, Euclidean ball
 constant, and exact terminal-cap bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

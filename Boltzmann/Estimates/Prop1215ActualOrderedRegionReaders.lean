@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
 
 /-!
 # Literal original regions on the actual ordered free band
@@ -9,6 +11,8 @@ V is exactly the preimage of original V, using the genuine convex component
 and attachment equivalence. Keep the original up/down zones, outside,
 isolated, Y and middle identities without an Opt1Geometry assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

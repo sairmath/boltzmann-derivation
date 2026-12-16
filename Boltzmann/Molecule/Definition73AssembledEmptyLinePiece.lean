@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # The actual global maximal piece of an assembled empty line
@@ -23,6 +25,8 @@ admissibility, or additional affine-phase premise is used. This supplies
 the empty-line part of a future maximal-piece construction, not a
 complete topological reduction or physical-indicator equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

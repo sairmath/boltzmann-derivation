@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteOrdered
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSiteOrdered
 
 /-!
 # A two-atom collision leaf with one fixed top and one fixed bottom
@@ -27,6 +29,8 @@ For the actual cut of a FULL parent whose fixed output carries such data:
 Nonclaims: no measure, law or estimate; no statement for leaves with an
 oscillator atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

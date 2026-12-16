@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97ActualCutStagedLegality
-import Boltzmann.Estimates.Prop97WordRealization
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97ActualCutStagedLegality
+public import Boltzmann.Estimates.Prop97WordRealization
 
 /-!
 # Assemble actual leaf phases on the same original word
@@ -14,6 +16,8 @@ The leaf count is the actual dependent sum. This assembly supplies no
 goodness, gain estimate, source-measure bound or successful case budget.
 Its phases are produced by the actual free sparse refinement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

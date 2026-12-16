@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.CollisionMeasure
-import Boltzmann.Molecule.Incidence
-import Mathlib.LinearAlgebra.Pi
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+module
+
+public import Boltzmann.HardSphere.CollisionMeasure
+public import Boltzmann.Molecule.Incidence
+public import Mathlib.LinearAlgebra.Pi
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-!
 # The homogeneous space of compatible selected velocity assignments
@@ -27,6 +29,8 @@ carriers are retained. No unselected O laws, normals at other atoms,
 contact/source constraints, actual route construction, source membership,
 energy domination, contraction or Proposition9.9 cover are claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

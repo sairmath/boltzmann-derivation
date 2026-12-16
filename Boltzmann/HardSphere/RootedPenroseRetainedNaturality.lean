@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+module
+
+public import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 
 /-!
 # Physical naturality of the retained-component partition
@@ -15,6 +17,8 @@ This file proves naturality of the component partition only.  Lifting the
 result to complete-component restriction molecules requires a separate
 restriction-isomorphism construction.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

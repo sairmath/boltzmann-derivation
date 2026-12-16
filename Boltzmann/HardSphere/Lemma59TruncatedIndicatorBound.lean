@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.InteractionIndicators
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
 
 /-!
 # Lemma 5.9 for C-molecules: the truncated indicator is at most `1_M`
@@ -27,6 +29,8 @@ equation-(3.8) event below is stated on the Definition-5.3 ambient carrier,
 not identified with `moleculeReductionIndicator` on the molecule's own
 configuration carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

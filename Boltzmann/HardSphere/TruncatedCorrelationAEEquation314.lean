@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation417
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation417
 
 /-!
 # Equation (3.14) from equation (4.13) on the almost-everywhere records
@@ -21,6 +23,8 @@ real-series form of (4.17) with the nonnegative extended-real form of
 `TruncatedCorrelationAEEquation417.lean` is proved from the positive/signed
 compatibility and tail measurability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

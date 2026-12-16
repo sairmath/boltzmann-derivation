@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalUniqueness
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalBackwardUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalUniqueness
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalBackwardUniqueness
 
 /-!
 # Literal local comparison from a common interior state
@@ -14,6 +16,8 @@ not existence of an extension, a reverse path or a smooth coordinate map.
 No matching, nonsimultaneity, finite event carrier, local realization
 certificate or separate uniqueness premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

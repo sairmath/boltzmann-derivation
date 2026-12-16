@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # Fixed-root fiber reduction to fixed-size and fixed-rho sub-fibers
@@ -16,6 +18,8 @@ constant and unrestricted natural-cap quantifiers are unchanged.
 No equivalence with the paper's real-scale family, small-epsilon
 convention, or Proposition 7.2 is asserted or inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

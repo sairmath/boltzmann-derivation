@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Literal normalization in the original one-fixed-bottom angular formula
@@ -9,6 +11,8 @@ give four original edges and three stars, not assumed cardinalities.
 The associated epsilon factor then cancels exactly the existing unnormalized
 surface measure's radius power. No collision/surface law is redefined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

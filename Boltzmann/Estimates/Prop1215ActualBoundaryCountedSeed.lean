@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryBondSurvival
-import Boltzmann.Estimates.Prop1215ActualPartitionOrder
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryBondSurvival
+public import Boltzmann.Estimates.Prop1215ActualPartitionOrder
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 
 /-!
 # Original counted components supply lower seeds after actual boundary traces
@@ -12,6 +14,8 @@ the original one, contradicting its two original boundary bonds. Upper
 retention and exact forms then carry that same endpoint through the same
 cleanup. No reachability, surviving-seed or component-count input is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

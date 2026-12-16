@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedTopLiveLineChart
-import Boltzmann.Molecule.Definition73TerminalSurfaceTopReadback
+module
+
+public import Boltzmann.Molecule.Definition73RetainedTopLiveLineChart
+public import Boltzmann.Molecule.Definition73TerminalSurfaceTopReadback
 
 /-!
 # Every retained surface parameter keeps the supplied original fixed tuple
@@ -20,6 +22,8 @@ Dimension and radius are arbitrary; neither positivity nor atom kind is
 needed for these coordinate/readback assertions. Empty fixed, remaining
 and spectator carriers, and a zero-length preceding history, are uniform.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

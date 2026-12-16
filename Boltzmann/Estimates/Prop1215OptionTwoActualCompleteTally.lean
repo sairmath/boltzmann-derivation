@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualInnerTally
-import Boltzmann.Estimates.Prop1215OptionTwoActualOuterTally
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualInnerTally
+public import Boltzmann.Estimates.Prop1215OptionTwoActualOuterTally
 
 /-!
 # One original complete tally for the actual Option 2 execution
@@ -9,6 +11,8 @@ actual complementary outer UP/DOWN. Their literal free-first composition
 is a single complete original tally. Four is charged to original G and
 the three original source component budgets; no native tally is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

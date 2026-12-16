@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCollisionMomentum
-import Boltzmann.Molecule.Cutting.ToyLayerChainMomentum
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCollisionMomentum
+public import Boltzmann.Molecule.Cutting.ToyLayerChainMomentum
 
 /-!
 # Local collision limits of the explicit chain reader
@@ -15,6 +17,8 @@ These exclusions concern this reader, not every reader of the chain. They
 do not imply that the separate input Q vanishes, that the chain has no
 physical realization, or that the complete source Delta_n is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

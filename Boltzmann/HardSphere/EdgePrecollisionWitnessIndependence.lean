@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ReductionWitnessComparison
+module
+
+public import Boltzmann.HardSphere.ReductionWitnessComparison
 
 /-!
 # Exact edge-contact time sets do not depend on reduction witnesses
@@ -13,6 +15,8 @@ This compares witnesses at a fixed time; it does not assert uniqueness of
 contact times or independence of an arbitrary choice from their time set.
 No strict incoming condition or first-contact condition is inserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

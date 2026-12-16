@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14CausalEnvelopeProduct
-import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
+module
+
+public import Boltzmann.Estimates.Section14CausalEnvelopeProduct
+public import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
 
 /-!
 # Physical Choice 2 has the SAME causal envelope product and original count
@@ -12,6 +14,8 @@ used. The resulting envelope product dominates the original q, retains all
 earlier events under later reassembly and keeps every genuine native gain.
 Consumer: ordered integration for (14.28)/P6.1 and Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

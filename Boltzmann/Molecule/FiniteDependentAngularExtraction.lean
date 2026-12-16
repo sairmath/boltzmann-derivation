@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
+module
+
+public import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
 
 /-!
 # Independent angular integration through the actual finite update recursion
@@ -20,6 +22,8 @@ This analytic bridge is intended for selected normal components separated
 by unselected native updates. It does not identify arbitrary terminal
 contact kernels with the original source or prove full (9.66) by itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

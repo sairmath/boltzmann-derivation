@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.ExactConnectionAlternative
-import Boltzmann.Molecule.Cutting.ToyLayerSourcePredicates
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.Molecule.Section10.ExactConnectionAlternative
+public import Boltzmann.Molecule.Cutting.ToyLayerSourcePredicates
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # Closed-prefix connection counts with the actual initial-link remainder
@@ -13,6 +15,8 @@ the latter and gives the exact closed-prefix count, including the regular
 top. The error class is used only strictly below its top. No fictitious
 successor layer or common empty-support assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

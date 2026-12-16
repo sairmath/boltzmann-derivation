@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14RegularizedDensityIdentity
-import Boltzmann.Estimates.Section14OriginalInputBol
-import Boltzmann.Estimates.CoordinateQuotientBolControl
+module
+
+public import Boltzmann.Estimates.Section14RegularizedDensityIdentity
+public import Boltzmann.Estimates.Section14OriginalInputBol
+public import Boltzmann.Estimates.CoordinateQuotientBolControl
 
 /-!
 # Reuse the actual regularized localization pairing
@@ -11,6 +13,8 @@ Every density is the existing native Point 4 density; the complete test
 and original epsilon factor stay inside it. This is only the passage
 from proved input majorants to the same actual operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
-import Boltzmann.Estimates.Prop1217OptionTwoActualOriginalPhysicalSource
+module
+
+public import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
+public import Boltzmann.Estimates.Prop1217OptionTwoActualOriginalPhysicalSource
 
 /-!
 # Generate the original selected source and its actual weak-branch equation
@@ -13,6 +15,8 @@ Option 2 tally with the original physical readers and (12.11). No target
 molecule, selector, lower forest, final tally or history oracle is an input.
 The absent-lower and remaining-alternative branches remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualInnerSingletonTally
-import Boltzmann.Estimates.Prop1215OptionTwoActualOuterTally
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualInnerSingletonTally
+public import Boltzmann.Estimates.Prop1215OptionTwoActualOuterTally
 
 /-!
 # Complete original Option 2 tally including the original V singletons
@@ -10,6 +12,8 @@ its proven native singleton property transports through that replay, and
 no atom of V occurs on the complementary fixed carrier. The resulting
 single complete original tally retains original cost and no exceptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

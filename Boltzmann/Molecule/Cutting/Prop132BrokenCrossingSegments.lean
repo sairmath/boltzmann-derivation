@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 
 /-!
 # Proposition 13.2: L1 is exactly the broken original crossing family
@@ -8,6 +10,8 @@ intact upper-crossing labels which are non-intact in the actual remainder.
 This identifies the L1 used for the previous two-per-cut bound with the
 paper's broken family, without an assumed label/operation correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

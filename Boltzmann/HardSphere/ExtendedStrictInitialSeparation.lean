@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedSeparationFinite
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparationFinite
 
 /-!
 # Actual E-domain preservation from strictly separated initial particles
@@ -23,6 +25,8 @@ No assertion says that arbitrary non-strict separation at an arbitrary
 starting time is preserved. No AE argument, ordinary-flow equality, BFK
 bound, new trajectory, or strengthened Alexander field occurs here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

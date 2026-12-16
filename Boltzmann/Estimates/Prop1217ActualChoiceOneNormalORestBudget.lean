@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneRestEliminationOrder
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.ActualNormalOUnitKernel
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneRestEliminationOrder
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.ActualNormalOUnitKernel
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
 
 /-!
 # Genuine normal-O source elimination with a retained head weight
@@ -26,6 +28,8 @@ Three fixed child. It does not produce a co-singleton elimination order
 from an arbitrary normal free-cut list, identify a cut order with the
 original atom schedule, or prove a complete normal-tail budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,7 +55,7 @@ private theorem measurable_clock_cap_unit (data : MoleculeData) (d : ℕ)
       measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       data.incidence | ∀ edge, ‖(state.1 edge).2‖ ≤ L}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le
       (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
 

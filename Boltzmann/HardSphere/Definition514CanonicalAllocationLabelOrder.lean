@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514OrderPreservingIndependentRHSRealization
-import Boltzmann.HardSphere.Definition514IndependentClassChoiceRealization
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
-import Boltzmann.HardSphere.PenroseOperatorBridge
+module
+
+public import Boltzmann.HardSphere.Definition514OrderPreservingIndependentRHSRealization
+public import Boltzmann.HardSphere.Definition514IndependentClassChoiceRealization
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+public import Boltzmann.HardSphere.PenroseOperatorBridge
 
 /-!
 # Literal label order in a canonical independent allocation
@@ -25,6 +27,8 @@ the displayed discarded root, so its comparison theorem does not assert
 fixed-root relabeling or the separate root-renaming operator covariance
 mentioned after (5.69).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
 
 /-!
 # Exact original bottom phases on every actual prefix line
@@ -24,6 +26,8 @@ an empty selected atom set and all original line identities are retained.
 There is no volume, initial-link weight, shortened layer, history oracle,
 prescribed-dynamics or physical-indicator claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

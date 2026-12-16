@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14GeneralTreeSteps
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeSteps
 
 /-!
 # Section 14: the pinned-line angular identity of the actual backward prefix
@@ -25,6 +27,8 @@ realization makes that anchor independent of the pinned phase).
 
 No conditional law, physical trajectory or estimate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -53,14 +57,14 @@ theorem generalTreeSlot_of_first (count : ℕ) (index : Fin M.atomCount) {pins :
     (first : (actualBottomOwnerPair schedule presentations index).1 ∈ pins) :
     generalTreeSlot schedule presentations count index pins = 0 := by
   unfold generalTreeSlot
-  rw [if_pos first]
+  rw [ite_eq_left first]
 
 theorem generalTreeSlot_of_second (count : ℕ) (index : Fin M.atomCount) {pins : Finset M.Line}
     (first : (actualBottomOwnerPair schedule presentations index).1 ∉ pins)
     (second : (actualBottomOwnerPair schedule presentations index).2 ∈ pins) :
     generalTreeSlot schedule presentations count index pins = 1 := by
   unfold generalTreeSlot
-  rw [if_neg first, if_pos second]
+  rw [ite_eq_right first, ite_eq_left second]
 
 theorem generalTreeSlot_of_joined (count : ℕ) (index : Fin M.atomCount) {pins : Finset M.Line}
     (first : (actualBottomOwnerPair schedule presentations index).1 ∉ pins)
@@ -69,7 +73,7 @@ theorem generalTreeSlot_of_joined (count : ℕ) (index : Fin M.atomCount) {pins 
       prefixRep schedule presentations count (actualBottomOwnerPair schedule presentations index).1) :
     generalTreeSlot schedule presentations count index pins = 0 := by
   unfold generalTreeSlot
-  rw [if_neg first, if_neg second, if_pos joined]
+  rw [ite_eq_right first, ite_eq_right second, ite_eq_left joined]
 
 theorem generalTreeSlot_of_not_joined (count : ℕ) (index : Fin M.atomCount) {pins : Finset M.Line}
     (first : (actualBottomOwnerPair schedule presentations index).1 ∉ pins)
@@ -78,14 +82,14 @@ theorem generalTreeSlot_of_not_joined (count : ℕ) (index : Fin M.atomCount) {p
       prefixRep schedule presentations count (actualBottomOwnerPair schedule presentations index).1) :
     generalTreeSlot schedule presentations count index pins = 1 := by
   unfold generalTreeSlot
-  rw [if_neg first, if_neg second, if_neg joined]
+  rw [ite_eq_right first, ite_eq_right second, ite_eq_right joined]
 
 theorem generalTreeAnchor_of_slot_zero (count : ℕ) (index : Fin M.atomCount) {pins : Finset M.Line}
     (slot : generalTreeSlot schedule presentations count index pins = 0) :
     generalTreeAnchor schedule presentations count index pins = (actualBottomOwnerPair schedule presentations index).1 ∧
       generalTreeOther schedule presentations count index pins = (actualBottomOwnerPair schedule presentations index).2 := by
   unfold generalTreeAnchor generalTreeOther
-  rw [if_pos slot, if_pos slot]
+  rw [ite_eq_left slot, ite_eq_left slot]
   exact ⟨rfl, rfl⟩
 
 theorem generalTreeAnchor_of_slot_one (count : ℕ) (index : Fin M.atomCount) {pins : Finset M.Line}
@@ -96,7 +100,7 @@ theorem generalTreeAnchor_of_slot_one (count : ℕ) (index : Fin M.atomCount) {p
     rw [slot]
     decide
   unfold generalTreeAnchor generalTreeOther
-  rw [if_neg ne, if_neg ne]
+  rw [ite_eq_right ne, ite_eq_right ne]
   exact ⟨rfl, rfl⟩
 
 theorem generalTree_free_facts (count : ℕ) (lt : count < M.atomCount)
@@ -507,7 +511,7 @@ theorem generalTree_identity_free_step (hd : 0 < d) {epsilon : ℝ} (he : 0 < ep
         generalTreeAssemble o (pairAbove last) (draw last).2.1.1 (draw last).2.2
           (generalTreeRealize schedule path presentations epsilon count (Nat.le_of_succ_le bound) pins'
             (below last base) earlier) := by
-    rw [generalTreeRealize_succ, if_pos pinned]
+    rw [generalTreeRealize_succ, ite_eq_left pinned]
     simp only [Fin.snoc_castSucc, Fin.snoc_last]
     rfl
   have hrealizeAll : Measurable (fun input : Lines × (Fin (count + 1) → Param) =>
@@ -545,7 +549,7 @@ private theorem pi_snoc' {X : Type*} [MeasurableSpace X] (mu : Measure X) [Sigma
   rw [pi_snoc mu count hF]
   have hjoint : Measurable (Function.uncurry (fun (last : X) (earlier : Fin count → X) => F (Fin.snoc earlier last))) := by
     change Measurable (fun pair : X × (Fin count → X) => F (Fin.snoc pair.2 pair.1))
-    exact hF.comp (measurable_pi_lambda _ fun index => by
+    exact hF.comp (Measurable.of_eval fun index => by
       refine Fin.lastCases ?_ (fun earlier => ?_) index
       · simp only [Fin.snoc_last]
         exact measurable_fst
@@ -745,7 +749,7 @@ theorem generalTree_identity_contact_step (hd : 0 < d) {epsilon : ℝ} (he : 0 <
           (generalTreeContactOutput kind slot epsilon (A earlier) last).1
           (generalTreeContactFlux (A earlier) last)
           (R earlier (generalTreeContactSecond epsilon (generalTreeSignedClock kind last.1) (A earlier) last)) := by
-    rw [generalTreeRealize_succ, if_neg unpinned]
+    rw [generalTreeRealize_succ, ite_eq_right unpinned]
     simp only [Fin.snoc_castSucc, Fin.snoc_last]
     rfl
   have hsum : Measurable (fun parameters : Fin (count + 1) → Param =>

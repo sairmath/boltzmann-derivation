@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.CutSequenceInvariants
-import Boltzmann.Molecule.Cutting.StrongDegeneracy
-import Boltzmann.Molecule.Cutting.OvOrder
-import Boltzmann.Molecule.Cutting.CutDirection
+module
+
+public import Boltzmann.Molecule.Cutting.CutSequenceInvariants
+public import Boltzmann.Molecule.Cutting.StrongDegeneracy
+public import Boltzmann.Molecule.Cutting.OvOrder
+public import Boltzmann.Molecule.Cutting.CutDirection
 
 /-!
 # Lemma 12.6: non-primitive `{33A}` molecules are good after one splitting
@@ -35,6 +37,8 @@ contradicts the `{33A}` shape).  In Cases A and B the near sub-case
 `|t_n − t_{n′}| ≤ ε^υ` makes the `{3}` molecule good by Definition 9.4(3a)(i),
 and the far sub-case makes `{n, n′}` good by Definition 9.4(3b).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -314,7 +318,7 @@ theorem CutComponent.portForm_remainder_eq_fixed_of_seesAtom (M : RawIncidence)
     (C.remainder A).portForm p = .nonemptyEnd .fixed := by
   rw [(C.remainder A).portForm_of_dead (Or.inr ⟨b, hb, M.mem_segmentAtoms_of_seesAtom hsees⟩)]
   unfold CutComponent.brokenForm
-  rw [if_pos hC]
+  rw [ite_eq_left hC]
 
 /-! ## Lemma 12.6 -/
 

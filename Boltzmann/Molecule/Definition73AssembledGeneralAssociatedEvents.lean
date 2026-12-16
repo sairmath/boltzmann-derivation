@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
-import Boltzmann.Molecule.Definition73AssembledOverlap
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
+public import Boltzmann.Molecule.Definition73AssembledOverlap
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
 
 /-!
 # Actual associated events for complete regular C/O data
@@ -32,6 +34,8 @@ This is not a maximal-ov-segment/piece equivalence, a full associated
 reduction, prescribed governing dynamics, a physical-indicator identity,
 the printed minus input-weight bridge or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

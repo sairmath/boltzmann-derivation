@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUpForestDegree
-import Boltzmann.Molecule.Cutting.Prop1215ThreeC
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUpForestDegree
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeC
 
 /-!
 # First UP cuts on retained nonfixed bottom segments of a forest
@@ -9,6 +11,8 @@ serial pairs, and actual phase history handles C-atoms inside the focus.
 The original UP shape theorem therefore excludes Two without a supplied
 first-cut shape certificate. Segment nonfixedness is a local source fact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

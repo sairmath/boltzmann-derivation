@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CanonicalDeletionPaperTransport
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalDeletionPaperTransport
 
 /-!
 # Actual chronological creation realizes the original complete source weight
@@ -7,6 +9,8 @@ The original input conull set works before arbitrary complete deletions.
 In particular it works for the already chosen physical source boundary.
 The original sign, selected interactions, and AL(F) are all retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -44,7 +48,7 @@ theorem ae_actualCreation_paperWeight_eq_one
   let mapped := original.canonicalDeletionMap created.oneLayer created.trace.allODeletedCMolecule deletion
     bounds injective created.trace.target_labelSet_eq_full hd positive Lambda Gamma tau.1 initial
   have existsTimes := Nonempty.intro mapped
-  rw [paperWeight, dif_pos existsTimes]
+  rw [paperWeight, dite_eq_left existsTimes]
   let selected := Classical.choice existsTimes
   let back := selected.canonicalDeletionMap created.oneLayer deletion created.trace.allODeletedCMolecule
     bounds injective created.trace.target_labelSet_eq_full hd positive Lambda Gamma tau.1 initial
@@ -95,7 +99,7 @@ theorem ae_actualCreation_physicalSourceWeight_eq_forestWeight
       parameters.Lambda parameters.Gamma tau initial = 1 := by
     apply Finset.prod_eq_one
     intro index _
-    exact if_pos ⟨witnesses index⟩
+    exact ite_eq_left ⟨witnesses index⟩
   have selected : (∏ overlap ∈ forest.1, definition57PropositionIndicator
       (PossibleOverlapInteraction original hd positive parameters.Lambda parameters.Gamma tau.1 overlap initial)) = 1 := by
     apply Finset.prod_eq_one

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualNormalizedComplementIntegral
-import Boltzmann.HardSphere.Section5ActualInitialTailL1
+module
+
+public import Boltzmann.HardSphere.Section5ActualNormalizedComplementIntegral
+public import Boltzmann.HardSphere.Section5ActualInitialTailL1
 
 /-!
 # Original previous-sector input in the normalized complementary integral
@@ -8,6 +10,8 @@ The existing normalized block map is exactly the original one-based chart,
 with only its proved particle-count equality inserted. Apply the actual
 conditional mass law to the original previous-layer density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerLiteralComplementDirections
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerLiteralComplementDirections
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
 
 /-!
 # Complete the same selected literal complement
@@ -15,6 +17,8 @@ a legal tail after the literal original prefix, with unchanged restriction.
 The Four charge retains both original source terms. Numeric absorption,
 J1 gain and assembly of the final whole word remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Exact logarithmic coefficient for the normal-position tube bound
@@ -22,6 +24,8 @@ real tau; the epsilon gain and the complete logarithmic exponent remain
 explicit. There is no source, test, L1 premise, or threshold-absorption
 claim in this purely numeric statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

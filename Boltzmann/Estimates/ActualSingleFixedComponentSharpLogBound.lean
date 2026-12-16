@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
-import Boltzmann.Estimates.ActualOneFixedTopLayerBound
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
+public import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual whole-{3} component: native sharp-input logarithmic bound
@@ -36,6 +38,8 @@ compact sharp-input event-free estimate, not an arbitrary measurable
 trace theorem, conditional uniqueness, a physical Delta identification,
 an angular-formula restatement or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -195,7 +199,7 @@ theorem exists_actual_joint_kernel_and_sharp_log_bound
     sourceBound tau hsmall Cx Cv centers sharpQ measurableSharp B nonnegativeB
       ambientFacts.2 sharpSupport fixed
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   exact Filter.Eventually.of_forall fun fixed => by
     simpa only [Real.norm_eq_abs] using (pointwise fixed).2

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
+module
+
+public import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
 
 /-!
 # Relabeling the equation-(5.25) physical base
@@ -25,6 +27,8 @@ This does not complete the created predicate: the selection forest is still not
 transported, and the split transport needs its source representative and its
 retained/discarded restriction realization on top of that.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

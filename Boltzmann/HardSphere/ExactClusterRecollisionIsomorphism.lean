@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
-import Boltzmann.Molecule.ExactClusterIsomorphism
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
+public import Boltzmann.Molecule.ExactClusterIsomorphism
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Exact-cluster recollision transport under carrier isomorphism
@@ -18,6 +20,8 @@ corollaries specialize it to `PhysicalLabeledMoleculeIso`; preservation of
 physical labels is stronger than needed for recollision transport but is
 the relation used by the corrected Section-5 carriers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceThreeTally
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceThreeTally
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

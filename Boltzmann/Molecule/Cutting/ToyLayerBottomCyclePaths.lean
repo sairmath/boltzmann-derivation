@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
-import Boltzmann.Molecule.Cutting.ToyLayerPaths
-import Boltzmann.Molecule.LayerTraversalIntervals
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+public import Boltzmann.Molecule.Cutting.ToyLayerPaths
+public import Boltzmann.Molecule.LayerTraversalIntervals
 
 /-!
 # Actual line bonds across a prefix boundary
@@ -9,6 +11,8 @@ The existing complete oriented traversal and layer monotonicity expose a
 literal boundary bond. Edge-subgraph paths below retain each original edge
 and its original particle-line owner.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

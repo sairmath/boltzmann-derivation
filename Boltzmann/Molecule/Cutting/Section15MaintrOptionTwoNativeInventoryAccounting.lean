@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryDnTree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryDnTree
 
 /-!
 # Position-preserving Option 2 native leaf accounting
@@ -7,6 +9,8 @@ Actual emitted readers retain their order as a sublist of true native
 leaves. Grouping the residuals is used only for a counting permutation,
 never for chronological witnesses or choosing readers by molecule data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputGoodHistory
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputGoodHistory
 
 /-!
 # Physical GoodFour witnesses pass to the same original free replay
@@ -10,6 +12,8 @@ the physical phase inequality or inherited link. Complete piece forms,
 literal history and the convex physical reader preserve these witnesses
 under the original D. No new splitting data or execution is selected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

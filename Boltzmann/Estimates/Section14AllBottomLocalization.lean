@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalInputBol
-import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+module
+
+public import Boltzmann.Estimates.Section14OriginalInputBol
+public import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
 
 /-!
 # Point 2: localization at every original bottom input
@@ -11,6 +13,8 @@ coefficient sum is exactly the product of the original input Bol norms.
 The measurable majorants keep the full original time domain and velocity
 cutoff. No estimate of the output or of an operation subcase is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,11 +93,11 @@ theorem section14_all_bottom_input_localization {d : ℕ} (data : MoleculeData)
       (measurableSet_definition73RealAssociatedTimeDomain data.layers tau).preimage measurable_snd
     have velocity : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
         ∀ edge, ‖(state.1 edge).2‖ ≤ speed} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
     have spatial : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
         ∀ edge : data.incidence.BottomEnd, ‖(phase state edge).1 - latticePosition (cells edge)‖ ≤ Real.sqrt (d : ℝ)} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       apply MeasurableSet.iInter
       intro edge
       apply measurableSet_le _ measurable_const
@@ -112,7 +116,7 @@ theorem section14_all_bottom_input_localization {d : ℕ} (data : MoleculeData)
     · intro state nonzero
       have member : state ∈ region cells := by
         by_contra outside
-        exact nonzero (if_neg outside)
+        exact nonzero (ite_eq_right outside)
       refine ⟨member.1, member.2.1, fun edge => ?_⟩
       have shift : (state.1 edge.1).1 - latticePosition (cells edge) =
           ((phase state edge).1 - latticePosition (cells edge)) - origin • (state.1 edge.1).2 := by
@@ -123,7 +127,7 @@ theorem section14_all_bottom_input_localization {d : ℕ} (data : MoleculeData)
         (by rw [norm_smul, Real.norm_eq_abs]; exact mul_le_mul_of_nonneg_left (member.2.1 edge.1) (abs_nonneg origin)))
   · intro state
     by_cases cutoff : ∀ edge, ‖(state.1 edge).2‖ ≤ speed
-    · rw [if_pos cutoff]
+    · rw [ite_eq_left cutoff]
       by_cases zero : Q state = 0
       · rw [zero]
         exact zero_le
@@ -136,11 +140,11 @@ theorem section14_all_bottom_input_localization {d : ℕ} (data : MoleculeData)
         calc
           _ ≤ ∏ edge, ENNReal.ofReal (Real.exp (-(beta edge) * ‖(phase state edge).2‖ ^ 2)) *
               bolLocalSup (beta edge) (h edge) (cells edge) :=
-            Finset.prod_le_prod' (fun edge _ => Estimates.le_gaussian_mul_bolLocalSup (h edge) (cells edge) (inside edge))
+            Finset.prod_le_prod (fun edge _ => Estimates.le_gaussian_mul_bolLocalSup (h edge) (cells edge) (inside edge))
           _ = _ := by rw [Finset.prod_mul_distrib, mul_comm]
-      exact (input state).trans (bound.trans_eq (congrArg (fun value => A cells * value) (if_pos member).symm)) |>.trans
-        (ENNReal.le_tsum cells)
-    · rw [if_neg cutoff]
+      exact (input state).trans (bound.trans_eq (congrArg (fun value => A cells * value) (ite_eq_left member).symm)) |>.trans
+        (ENNReal.le_tsum (f := fun c => A c * q c state) cells)
+    · rw [ite_eq_right cutoff]
       exact zero_le
 
 end

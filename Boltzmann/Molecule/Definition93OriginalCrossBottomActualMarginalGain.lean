@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeDensityGain
-import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundaryDensity
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeDensityGain
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundaryDensity
 
 /-!
 # Original cross-bottom marginal domination from actual support
@@ -19,6 +21,8 @@ No source law, density bound, absolute continuity, finite B, transformed
 support, or every-prescribed physical conditional-fiber law is assumed.
 This is not full Proposition 9.3 or an unrestricted Delta conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

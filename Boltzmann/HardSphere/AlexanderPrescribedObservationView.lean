@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedObservationReduction
-import Boltzmann.HardSphere.TruncatedDynamics
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationReduction
+public import Boltzmann.HardSphere.TruncatedDynamics
 
 /-!
 # Exact physical labels on the constructed observation view
@@ -9,6 +11,8 @@ so its existing normalized labeling is already a genuine bijection. Actual
 member-edge realization proves agreement with the canonical oriented
 segment representative in the unchanged Definition 4.3 interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

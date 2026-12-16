@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
-import Boltzmann.HardSphere.ExtendedCollisionJointTimeVolume
-import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
-import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionJointEncoding
+public import Boltzmann.HardSphere.ExtendedCollisionJointTimeVolume
+public import Boltzmann.HardSphere.ExtendedCollisionCountMeasurable
+public import Boltzmann.HardSphere.ExtendedCollisionEventAEMeasurable
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Product-null actual E collisions at the observation endpoint
@@ -20,6 +22,8 @@ counts agree for the product measure on observation time and initial state.
 No initial-state null set is asserted to exclude collisions at every time.
 The observation time zero is included throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ private theorem exists_actualEventTime_eq_of_collision
   obtain ⟨index, atTime⟩ := regular.exists_strictPastCollisionTime_iff.mpr ⟨collision, before⟩
   refine ⟨index.val, ?_⟩
   rw [input.extendedActualCollisionEvent_of_not_mem horizon index.val initial outside regular,
-    dif_pos index.isLt]
+    dite_eq_left index.isLt]
   change (regular.strictPastCollisionTime index : ℝ) = (time : ℝ)
   exact congrArg (fun value : ℝ≥0 => (value : ℝ)) atTime
 
@@ -197,7 +201,7 @@ theorem ae_prod_extendedClosedCollisionCount_eq_strictPast
     change time < queryInitial.1
     apply lt_of_le_of_ne ht.2
     intro equal
-    subst time
+    obtain rfl := NNReal.coe_injective equal
     exact atQuery ht.1
   · exact fun ht => ht.1
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514SummableFlowFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514SummableFlowFactorization
 
 /-!
 # Ambient indicator-input factorization from local summability
@@ -18,6 +20,8 @@ well-definedness, and trajectory-level reduction factorization remain
 explicit.  Nothing here derives those hypotheses or proves equation (5.59),
 equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

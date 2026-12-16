@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15QuantitativeDownRun
-import Boltzmann.Molecule.ActualSplittingOperationTree
-import Boltzmann.Estimates.Section15QuantitativeTreeClassified
+module
+
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeDownRun
+public import Boltzmann.Molecule.ActualSplittingOperationTree
+public import Boltzmann.Estimates.Section15QuantitativeTreeClassified
 
 /-!
 # Section 15 trees: DOWN on `M<ℓ` as a legacy cutting sequence
@@ -33,6 +35,8 @@ precede DOWN are not constructed here, no word is assembled, no good molecule
 is produced and nothing about (15.5) or Proposition 6.3 is asserted.
 `NoTwoOvSegments` and fullness remain explicit hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,6 +154,7 @@ theorem run_ofCuts_steps (M : RawIncidence) (V : Type) :
               (CutComponent.remainderOf M (M.proposition1217Remaining start steps)), restriction⟩
   | [], start, _, _, _, _, prefix_, restriction => by
       refine ⟨trivial, ?_⟩
+      rw [List.map_nil]
       simp [OperationTree.branchOfCuts, OperationTree.Branch.run, stepPieces,
         proposition1217Remaining]
   | sa :: rest, start, hsub, hne, hchain, hhead, prefix_, restriction => by

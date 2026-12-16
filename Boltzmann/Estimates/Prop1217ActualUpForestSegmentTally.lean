@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualUpFirstSegmentShape
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUpFirstSegmentShape
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # A complete UP tally with its proved first-segment shapes
@@ -9,6 +11,8 @@ Retain the exact recorded execution, its original Four component budget,
 and the absence of 33B/44. Every first cut on an intact nonfixed bottom
 segment has Three/Four/33A shape by the actual source forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

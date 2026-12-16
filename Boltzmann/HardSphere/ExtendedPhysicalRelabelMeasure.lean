@@ -1,6 +1,8 @@
-import Boltzmann.Statistical.ConfigurationAppend
-import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.Statistical.ConfigurationAppend
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Physical relabeling and outer-null images
@@ -17,6 +19,8 @@ definitionally `N`. Positivity is derived from the unchanged Alexander
 context. The E map has its existing identity fallback; no assertion about
 arbitrary bad-state fallback images is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
+module
+
+public import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
 
 /-!
 # Fixed-particle-number inclusion-exclusion for equations (5.76)--(5.77)
@@ -31,6 +33,8 @@ represent any individual cumulant.  It also does not prove an all-forest
 formula, the full equation (5.79), equations (5.81) or (5.82), Proposition
 5.18, or any quantitative convergence rate.
 -/
+
+@[expose] public section
 
 
 namespace Boltzmann.Main
@@ -84,7 +88,7 @@ private theorem sum_paperLabelSubset_neg_one_pow_mul_prod
       apply Finset.prod_congr rfl
       intro label _
       simp only [aNat]
-      rw [dif_pos ((Finset.mem_powerset.mp H.2) label.2)]
+      rw [dite_eq_left ((Finset.mem_powerset.mp H.2) label.2)]
     _ = ∑ H ∈ (paperParticleLabelSet s).powerset,
           (-1 : ℝ) ^ H.card * ∏ label ∈ H, aNat label := by
       rw [← Finset.sum_subtype
@@ -269,7 +273,7 @@ private theorem paperLabelProduct_one_sub_tailCoverage_eq_strictIndicator
   by_cases hstrict : ∀ label : PaperParticleLabel s, ∀ tailLabel : Fin n,
       epsilon < dist (Boltzmann.position (z label))
         (Boltzmann.position (zTail tailLabel))
-  · rw [if_pos hstrict]
+  · rw [ite_eq_left hstrict]
     apply Finset.prod_eq_one
     intro label _
     have hnotCovered : ¬ ∃ tailLabel : Equation580TailLabel s n,
@@ -280,7 +284,7 @@ private theorem paperLabelProduct_one_sub_tailCoverage_eq_strictIndicator
       exact (not_le_of_gt
         (hstrict label (equation580TailLabelEquivFin s n tailLabel))) hclose
     simp [equation579TailCoversPaperLabel, hnotCovered]
-  · rw [if_neg hstrict]
+  · rw [ite_eq_right hstrict]
     simp only [not_forall] at hstrict
     obtain ⟨label, hlabel⟩ := hstrict
     obtain ⟨tailLabel, hclose⟩ := hlabel
@@ -336,7 +340,7 @@ private theorem retainedTailCoverageIndicator_le_one
     retainedTailCoverageIndicator retained tail epsilon ≤ 1 := by
   classical
   unfold retainedTailCoverageIndicator
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro p _
     split_ifs <;> simp
   · intro p _
@@ -490,7 +494,7 @@ private theorem equation579FixedNH1BooleanCoefficient_eq_zero_of_headOverlap
       have hexternal : equation579PaperExternalIndicator H1 z epsilon = 0 := by
         unfold equation579PaperExternalIndicator
           retainedPairwiseNonoverlapIndicator
-        rw [if_neg hnotRetained, zero_mul]
+        rw [ite_eq_right hnotRetained, zero_mul]
       simp [equation579FixedNH1BooleanCoefficient, hexternal]
     · have hnotCross : ¬ ∀ (p : Equation580RetainedLabel H1)
           (q : PaperComplementLabel s H1.1),
@@ -505,7 +509,7 @@ private theorem equation579FixedNH1BooleanCoefficient_eq_zero_of_headOverlap
           equation579PaperRetainedComplementNonoverlapIndicator
             H1 z epsilon = 0 := by
         unfold equation579PaperRetainedComplementNonoverlapIndicator
-        rw [if_neg hnotCross]
+        rw [ite_eq_right hnotCross]
       simp [equation579FixedNH1BooleanCoefficient,
         equation579PaperExternalIndicator, hcross]
   · by_cases hsecond : second.1 ∈ H1.1
@@ -527,7 +531,7 @@ private theorem equation579FixedNH1BooleanCoefficient_eq_zero_of_headOverlap
           equation579PaperRetainedComplementNonoverlapIndicator
             H1 z epsilon = 0 := by
         unfold equation579PaperRetainedComplementNonoverlapIndicator
-        rw [if_neg hnotCross]
+        rw [ite_eq_right hnotCross]
       simp [equation579FixedNH1BooleanCoefficient,
         equation579PaperExternalIndicator, hcross]
     · let firstComplement : PaperComplementLabel s H1.1 :=
@@ -595,13 +599,13 @@ private theorem equation579FixedNH1BooleanSum_eq_strictFullHeadIndicator
     by_cases htail : ∀ label : PaperParticleLabel s, ∀ tailLabel : Fin n,
         epsilon < dist (Boltzmann.position (z label))
           (Boltzmann.position (zTail tailLabel))
-    · rw [if_pos ⟨hhead, htail⟩]
-      simpa only [equation579FixedNH1BooleanCoefficient, if_pos htail]
+    · rw [ite_eq_left ⟨hhead, htail⟩]
+      simpa only [equation579FixedNH1BooleanCoefficient, ite_eq_left htail]
         using hcore
-    · rw [if_neg (fun hall ↦ htail hall.2)]
-      simpa only [equation579FixedNH1BooleanCoefficient, if_neg htail]
+    · rw [ite_eq_right (fun hall ↦ htail hall.2)]
+      simpa only [equation579FixedNH1BooleanCoefficient, ite_eq_right htail]
         using hcore
-  · rw [if_neg (fun hall ↦ hhead hall.1)]
+  · rw [ite_eq_right (fun hall ↦ hhead hall.1)]
     have hnotClosed : ¬ ∀ first second : PaperParticleLabel s,
         first ≠ second → epsilon ≤ dist (Boltzmann.position (z first))
           (Boltzmann.position (z second)) := by
@@ -784,8 +788,8 @@ private theorem equation579FixedNH1TailIntegralSum_eq_strictFullHeadIntegral
             ∀ tailLabel : Fin n,
               epsilon < dist (Boltzmann.position (z label))
                 (Boltzmann.position (zTail tailLabel))
-        · rw [if_pos htail, if_pos ⟨hhead, htail⟩]
-        · rw [if_neg htail, if_neg (fun hall ↦ htail hall.2)]
+        · rw [ite_eq_left htail, ite_eq_left ⟨hhead, htail⟩]
+        · rw [ite_eq_right htail, ite_eq_right (fun hall ↦ htail hall.2)]
   · have hnotClosed : ¬ ∀ first second : PaperParticleLabel s,
         first ≠ second → epsilon ≤ dist (Boltzmann.position (z first))
           (Boltzmann.position (z second)) := by
@@ -805,7 +809,7 @@ private theorem equation579FixedNH1TailIntegralSum_eq_strictFullHeadIntegral
     symm
     apply integral_eq_zero_of_ae
     filter_upwards with zTail
-    rw [if_neg (fun hall ↦ hhead hall.1), zero_mul]
+    rw [ite_eq_right (fun hall ↦ hhead hall.1), zero_mul]
     rfl
 
 private theorem paperPairwiseNonoverlap_iff_configurationNonoverlap

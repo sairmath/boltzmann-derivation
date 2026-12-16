@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTopCNativeGeometry
-import Boltzmann.Molecule.ActualTopCSourceAngular
-import Boltzmann.Molecule.ActualFreeChildClassPreservation
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+module
+
+public import Boltzmann.Molecule.ActualTopCNativeGeometry
+public import Boltzmann.Molecule.ActualTopCSourceAngular
+public import Boltzmann.Molecule.ActualFreeChildClassPreservation
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 
 /-!
 # Actual copied top anchor on the own free regular source
@@ -13,6 +15,8 @@ actual free-child class theorem connects that boundary to the actual copied
 class anchor. Only regular contact of the SAME free source turns this finite
 class relation into a phase equality. No weighted or ambient AE is transferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -316,7 +320,7 @@ private theorem first_copy_geometry
     exact (((Fixed).mem_topPortsAt atom p.topFirst).mp p.topFirst_mem).2
   have notBelow : ¬ copy.val.val < (bondEdgesHighToLow segment).length := by
     intro below
-    have impossible := facts.2.trans (if_pos below)
+    have impossible := facts.2.trans (ite_eq_left below)
     rw [side] at impossible
     cases impossible
   have finalIndex : copy.val = Fin.last (bondEdgesHighToLow segment).length := by

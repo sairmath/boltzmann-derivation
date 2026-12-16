@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SecondForwardNativeProfileAngular
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Boltzmann.HardSphere.NativeClockGapIncidence
+module
+
+public import Boltzmann.Molecule.Definition73SecondForwardNativeProfileAngular
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Boltzmann.HardSphere.NativeClockGapIncidence
 
 /-!
 # The complete second-forward profile in native incidence coordinates
@@ -19,6 +21,8 @@ complete measurable test using actual native perpendicular transport.
 Infinite lower integrals are allowed. No source, residual-zero, coarea,
 finite-profile, or prescribed-boundary conditional premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

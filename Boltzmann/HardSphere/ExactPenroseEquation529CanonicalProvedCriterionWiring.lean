@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalNormalFormCriterionWiring
-import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
+module
+
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalNormalFormCriterionWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
 
 /-!
 # Canonical and endpoint-local docking from proved O-deletion confluence
@@ -29,6 +31,8 @@ implications therefore do not provide a nonvacuous fixed-N paper realization.
 The endpoint-local and bounded docking-witness constructors do not make that
 universal ambient-label assumption; they retain their chosen deletions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
-import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+public import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
 
 /-!
 # Actual chronological collision branches in physical coordinates
@@ -18,6 +20,8 @@ are excluded, matching the existing incoming convention. This covers
 actual certified reduction endpoints only, not arbitrary selected-flow
 trajectories or a disjoint chronological partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

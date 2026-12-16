@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
+module
+
+public import Boltzmann.Estimates.Prop1217ActualConditionalHistoryContact
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
 
 /-!
 # Exact actual future mass at a genuine complete suffix history
@@ -13,6 +15,8 @@ This supplies the forward half of exact intermediate-source mass, before
 comparing the correlated complement to a native fixed continuation. It
 does not normalize failed-contact fibers or infer measure laws from support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,8 +70,8 @@ theorem q1217_actual_suffix_native_fixed_point
   induction remaining with
   | zero =>
       intro bound history _contact
-      rw [growingHistorySuffixKernel_zero, definition73GrowingHistoryTruncation_self,
-        id_eq, Kernel.id_apply]
+      rw [growingHistorySuffixKernel_zero, definition73GrowingHistoryTruncation_self, id_eq]
+      erw [Kernel.id_apply]
   | succ remaining ih =>
       intro bound history contact
       let index : Fin M.atomCount := ⟨start + remaining, by omega⟩
@@ -80,8 +84,9 @@ theorem q1217_actual_suffix_native_fixed_point
       have pastContact :=
         ((prefixContactSet_append_iff schedule hpath p epsilon index past output).mp contact).1
       rw [definition73GrowingHistoryTruncation_append (Nat.le_add_right start remaining),
-        growingHistorySuffixKernel_succ, Kernel.comp_apply, ih (by omega) past pastContact,
-        Measure.dirac_bind (Kernel.measurable _)]
+        growingHistorySuffixKernel_succ]
+      erw [Kernel.comp_apply]
+      rw [ih (by omega) past pastContact, Measure.dirac_bind (Kernel.measurable _)]
       exact append_fixed_point schedule hpath p epsilon index past output contact
 
 end

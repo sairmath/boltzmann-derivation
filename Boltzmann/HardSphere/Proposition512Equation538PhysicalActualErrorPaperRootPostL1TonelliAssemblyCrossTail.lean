@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsumMajorant
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsumMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Cross-tail `L1` constructor for the Tonelli paper-root assembly
@@ -40,6 +42,8 @@ consequence of the removed field, while the majorant-term one is not, so the
 replacement is not a weakening in the logical sense.  Nothing here supplies
 any measurability; that obligation is the recorded frontier.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

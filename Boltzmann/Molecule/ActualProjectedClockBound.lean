@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualRootedDescendantPartition
-import Boltzmann.Molecule.RootClockMoment
-import Boltzmann.Molecule.ProjectedClockFactorialBound
-import Boltzmann.Molecule.ActualProjectedRootClockVolume
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
+public import Boltzmann.Molecule.RootClockMoment
+public import Boltzmann.Molecule.ProjectedClockFactorialBound
+public import Boltzmann.Molecule.ActualProjectedRootClockVolume
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # The actual projected descendant clock bound
@@ -25,6 +27,8 @@ by a nonempty zero-dimensional domain. No volume law, integrability, tree
 encoding, forest decomposition or source-kernel premise is supplied.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -155,7 +159,7 @@ theorem volume_projectedRootDomain_le_descendant_factorial_quotient
         _ ≤ ∏ child ∈ children,
             ENNReal.ofReal ((upper - a) ^ kept child / denominator child *
               ((size child).factorial : ℝ) / ((kept child).factorial : ℝ)) := by
-          apply Finset.prod_le_prod'
+          apply Finset.prod_le_prod
           intro child member
           exact ih _ (childSmaller child member) child rfl a upper interval
         _ = ENNReal.ofReal

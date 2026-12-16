@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Estimates.Prop1217ActualWholePairFreePortIsolated
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Cutting.Good
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -45,7 +49,7 @@ theorem q1217_actual_marked_pair_aux_fixed_ports
         else M.piecePortForm S {G} q := by
     by_cases isLast : q = last
     · subst q
-      rw [if_pos rfl]
+      rw [ite_eq_left rfl]
       have inside : N.SegmentIntact {G} (N.portEdge last) := by
         change M.SegmentIntact {G} (M.portEdge last)
         exact isolated
@@ -54,7 +58,7 @@ theorem q1217_actual_marked_pair_aux_fixed_ports
         Finset.mem_insert_of_mem (Finset.mem_singleton_self _)
       change (if M.portEdge last ∈ marks then EdgeForm.nonemptyEnd .fixed
         else M.edgeForm (M.portEdge last)) = .nonemptyEnd .fixed
-      rw [if_pos lastMarked]
+      rw [ite_eq_left lastMarked]
     · have notMarked : M.portEdge q ∉ marks := by
         intro member
         change M.portEdge q ∈ ({M.portEdge first, M.portEdge last} : Finset M.Edge) at member
@@ -70,8 +74,8 @@ theorem q1217_actual_marked_pair_aux_fixed_ports
       have formEqual : N.edgeForm (N.portEdge q) = M.edgeForm (M.portEdge q) := by
         change (if M.portEdge q ∈ marks then EdgeForm.nonemptyEnd .fixed
           else M.edgeForm (M.portEdge q)) = M.edgeForm (M.portEdge q)
-        rw [if_neg notMarked]
-      rw [if_neg isLast]
+        rw [ite_eq_right notMarked]
+      rw [ite_eq_right isLast]
       unfold RawIncidence.piecePortForm RawIncidence.portForm
       rw [formEqual]
       rfl
@@ -86,20 +90,20 @@ theorem q1217_actual_marked_pair_aux_fixed_ports
       apply Or.inr
       apply (M.mem_fixedPiecePortsAt S {G} G q).mpr
       refine ⟨atG, ?_⟩
-      rw [auxForm q atG, if_neg isLast] at fixed
+      rw [auxForm q atG, ite_eq_right isLast] at fixed
       exact fixed
   · intro member
     apply (N.mem_fixedPiecePortsAt S {G} G q).mpr
     rcases Finset.mem_insert.mp member with isLast | member
     · have atG : M.portAtom q = G := (congrArg M.portAtom isLast).trans lastOwner
       refine ⟨atG, ?_⟩
-      rw [auxForm q atG, if_pos isLast]
+      rw [auxForm q atG, ite_eq_left isLast]
     · obtain ⟨atG, fixed⟩ := (M.mem_fixedPiecePortsAt S {G} G q).mp member
       refine ⟨atG, ?_⟩
       rw [auxForm q atG]
       by_cases isLast : q = last
-      · rw [if_pos isLast]
-      · rw [if_neg isLast]
+      · rw [ite_eq_left isLast]
+      · rw [ite_eq_right isLast]
         exact fixed
 
 /-- The real raw afterfix condition produces the marked aux Two shape,

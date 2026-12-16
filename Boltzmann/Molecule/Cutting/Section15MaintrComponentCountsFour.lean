@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsFree
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCounts
-import Boltzmann.Molecule.Cutting.Section15TransCentralActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsFree
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCounts
+public import Boltzmann.Molecule.Cutting.Section15TransCentralActual
 
 /-!
 # Section 15: actual componentwise DOWN four-output budget
@@ -13,6 +15,8 @@ disjoint marks, so summation gives the printed `rho(A) + |extraMarks|`
 budget for Option 2(2). Extra marks are not identified with physical Y1;
 this is an actual-output shape count, not native good/bad classification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

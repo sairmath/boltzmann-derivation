@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ThreeOriginalAngularNormal
+module
+
+public import Boltzmann.Estimates.Section14ThreeOriginalAngularNormal
 
 /-!
 # Original nonnegative normal Three integration with retained Gaussian
@@ -16,6 +18,8 @@ This is a local terminal consumer for (9.66)/(9.78). The full legal-word
 terminal provenance, original Gaussian allocation and joint delayed
 integration still need to be supplied by their actual producers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

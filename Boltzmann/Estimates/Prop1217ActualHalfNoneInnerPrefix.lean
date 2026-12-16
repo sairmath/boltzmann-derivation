@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfYForest
-import Boltzmann.Estimates.Prop1217ActualNoneCompleteLinks
-import Boltzmann.Estimates.Prop1217ActualBottomSegmentSweep
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfYForest
+public import Boltzmann.Estimates.Prop1217ActualNoneCompleteLinks
+public import Boltzmann.Estimates.Prop1217ActualBottomSegmentSweep
 
 /-!
 # The corrected original selector drives the same actual none inner cut
@@ -11,6 +13,8 @@ Execute the existing outside-UP and upper-only degree-two algorithm in
 one actual run. All initially intact nonempty native bottom segments,
 including upper-anchored ones, survive that SAME trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

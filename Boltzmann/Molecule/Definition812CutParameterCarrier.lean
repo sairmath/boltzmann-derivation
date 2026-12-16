@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812CutOutputVolume
+module
+
+public import Boltzmann.Molecule.Definition812CutOutputVolume
 
 /-!
 # Actual outer-dependent cut parameters and ordered ordinary integrals
@@ -16,6 +18,8 @@ coordinate chart. This is not singular contact-operator composition.
 No fullness, physical acceptance, unrestricted Delta or full Proposition
 8.14 closure is asserted. See docs/CUT_ORDERED_INTEGRATION_C542.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,9 +63,9 @@ theorem toyCutFreeFixedEdge_original_mem
   rw [data.incidence.toyCutRaw_edgeForm, (decode edge.val).property] at form
   by_cases cross : data.incidence.ToyCutCrosses selection
       (data.incidence.toyCutEdgeEquiv selection (decode edge.val).val).val.1
-  · simp only [if_pos cross, ite_true, EdgeForm.nonemptyEnd.injEq,
+  · simp only [ite_eq_left cross, ite_true, EdgeForm.nonemptyEnd.injEq,
       reduceCtorEq] at form
-  · rw [if_neg cross] at form
+  · rw [ite_eq_right cross] at form
     exact (data.incidence.mem_fixedEndEdges _).mpr form
 
 /-- An actual fixed parameter of the remainder which was originally

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
 
 /-!
 # Measurable actual good counts and cutting gains
@@ -8,6 +10,8 @@ fixed actual tally. Its original gain is then a measurable real function
 on the unchanged physical phase and clock carrier. These facts support
 finite measurable choices among actual complete cutting sequences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

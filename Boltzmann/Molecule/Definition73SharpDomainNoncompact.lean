@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SharpDomainMonotoneIntegral
+module
+
+public import Boltzmann.Molecule.Definition73SharpDomainMonotoneIntegral
 
 /-!
 # Noncompact nonnegative tests in the original sharp-domain cut estimate
@@ -23,6 +25,8 @@ arbitrary fixed-end singular composition, general O-segment surgery,
 discontinuous physical-test equivalence or unrestricted Delta. The source
 and output epsilon factors are unchanged. See docs/NONCOMPACT_SHARP_DOMAIN_C547.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,10 +81,10 @@ theorem lintegral_definition73WholeRealDomain_le_liminf_canonical
     apply mul_le_mul_left
     apply ENNReal.ofReal_le_ofReal
     by_cases member : input.2 ∈ definition73RealAssociatedTimeDomain layers tau
-    · simp only [Set.indicator, Set.mem_preimage, member, if_true]
+    · simp only [Set.indicator, Set.mem_preimage, member, ite_true]
       exact mul_le_of_le_one_left (nonnegativeQ input)
         (definition73RealAssociatedCompactCutoff_mem_Icc n input).2
-    · simp only [Set.indicator, Set.mem_preimage, member, if_false, le_refl]
+    · simp only [Set.indicator, Set.mem_preimage, member, ite_false, le_refl]
 
 end
 end Boltzmann.Molecule

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualRestrictionLink
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRestrictionLink
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Actual cut-output links and layers for Definition 9.4
@@ -10,6 +12,8 @@ are retained in this output, so the SAME raw link is internal and supplies
 the actual output link.  New affected copies acquire no invented links.
 The atom-layer reader likewise follows the actual component restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

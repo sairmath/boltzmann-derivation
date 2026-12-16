@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14DescendantTreeClass
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeClass
 
 /-! # Proposition 14.4: incidence reconstruction gives the original equivalence
 
@@ -7,6 +9,8 @@ line. The only physical layer is one and the only root sentinel is on that
 line. Thus an exact incidence isomorphism extends to all original layer,
 link and root-label data. No weaker replacement quotient is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,9 +44,9 @@ private theorem finish_code {k : ℕ} {P : LabeledMolecule}
     FinishLayer.exactCode (P.data.layers.finishLayer line) =
       if line = P.section14RootLine tree.uniqueRoot then none else some 1 := by
   by_cases root : line = P.section14RootLine tree.uniqueRoot
-  · rw [if_pos root, (isRoot_iff tree line).mpr root]
+  · rw [ite_eq_left root, (isRoot_iff tree line).mpr root]
     rfl
-  · rw [if_neg root]
+  · rw [ite_eq_right root]
     cases form : P.data.layers.finishLayer line with
     | rootSentinel => exact False.elim (root ((isRoot_iff tree line).mp form))
     | physical layer => exact congrArg some (physical_layer_one tree layer)

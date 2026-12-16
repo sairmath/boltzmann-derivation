@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
 
 /-!
 # Every actual degree-two cleanup segment
@@ -9,6 +11,8 @@ The projected UP trace preserves the original ordered states and cuts.
 Once the selected region and all degree-two atoms are gone, its remaining
 carrier is exactly the complement of the existing marked closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderInvariantQuotientGDelta
-import Boltzmann.HardSphere.AlexanderQuotientRealTimeVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientGDelta
+public import Boltzmann.HardSphere.AlexanderQuotientRealTimeVolume
 
 /-!
 # Borel measurability of the same actual quotient flow
@@ -17,6 +19,8 @@ measure preservation. The earlier explicitly completed result remains
 valid. Borel measurability does not certify physical laws on the stationary
 null complement or continuity across that complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,7 +40,7 @@ theorem measurable_alexanderCollisionQuotientRealTimeFlow
   letI : BorelSpace (AlexanderCollisionQuotient d N ε hε) := borelSpace_alexanderCollisionQuotient hε
   apply measurable_of_restrict_of_restrict_compl
     (measurableSet_alexanderOriginalInvariantQuotientCarrier hε)
-  · exact (continuousOn_alexanderCollisionQuotientRealTimeFlow hε t).restrict.measurable
+  · exact (continuousOn_alexanderCollisionQuotientRealTimeFlow hε t).domRestrict.measurable
   · change Measurable (fun q : ((alexanderOriginalInvariantQuotientCarrier d N hε)ᶜ :
       Set (AlexanderCollisionQuotient d N ε hε)) =>
       alexanderCollisionQuotientRealTimeFlow hε t q.1)

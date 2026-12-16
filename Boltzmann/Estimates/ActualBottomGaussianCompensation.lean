@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualBottomLocalizationWeights
-import Boltzmann.Estimates.BolToL1
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Estimates.ActualBottomLocalizationWeights
+public import Boltzmann.Estimates.BolToL1
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # The actual literal input absorbs compensation inside one bottom cell
@@ -15,6 +17,8 @@ This is pointwise and allows zero or infinite cell weights. No coefficient
 is divided out. No P6.1, norm finiteness, spatial cover, global input
 decomposition, regular-source AE assertion, or tail estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,7 +41,7 @@ private theorem admissible_initialLink_le_one
     (z : Configuration d data.incidence.lineCount) : initialLinks.value z ≤ 1 := by
   rcases initialLinks.satisfies z with ⟨contribution, allowed, valueEq⟩
   rw [valueEq]
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro link _member
     exact ((allowed link).pos positive).le
   · intro link _member
@@ -153,7 +157,7 @@ theorem literal_bottomWeight_compensation_le_bottomLocalizationCoefficient
         factor edge * ENNReal.ofReal (Real.exp (2 * gamma * ‖(bottom edge).2‖ ^ 2)) := by
       rw [exponentialProduct, Finset.prod_mul_distrib]
     _ ≤ ∏ edge : data.incidence.BottomEnd, weight edge :=
-      Finset.prod_le_prod' (fun edge _ => headBound edge)
+      Finset.prod_le_prod (fun edge _ => headBound edge)
     _ = bottomLocalizationCoefficient ctx data lowest alpha := rfl
 
 /-- The SAME literal Q_M times its original-bottom inverse Gaussian is
@@ -187,11 +191,11 @@ theorem literal_input_compensation_le_bottomLocalizationCoefficient
     have bound := literal_bottomWeight_compensation_le_bottomLocalizationCoefficient
       ctx data wf lowest labels initialLinks alpha
       (definition73BottomEndPhaseRestriction zEdges) gamma comparison inside
-    simpa only [associatedInputQMLiteralEquation78, if_pos inTime, energyEq,
+    simpa only [associatedInputQMLiteralEquation78, ite_eq_left inTime, energyEq,
       definition73LiteralEquation78BottomWeight,
       definition73NormalizedBottomEndConfiguration, definition73BottomEndPhaseRestriction,
       associatedInputQMLiteralEquation78Phase, Boltzmann.position, Boltzmann.velocity] using bound
-  · simp only [associatedInputQMLiteralEquation78, if_neg inTime,
+  · simp only [associatedInputQMLiteralEquation78, ite_eq_right inTime,
       ENNReal.ofReal_zero, zero_mul]
     exact bot_le
 

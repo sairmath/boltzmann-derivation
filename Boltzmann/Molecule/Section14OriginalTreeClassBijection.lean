@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14TreeRootSplitIso
-import Boltzmann.Molecule.Section14GraftChildClassRecovery
-import Boltzmann.Molecule.Section14OriginalTreeClassReconstruction
+module
+
+public import Boltzmann.Molecule.Section14TreeRootSplitIso
+public import Boltzmann.Molecule.Section14GraftChildClassRecovery
+public import Boltzmann.Molecule.Section14OriginalTreeClassReconstruction
 
 /-! # Proposition 14.4: the original tree quotient is in bijection with its root and two child classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

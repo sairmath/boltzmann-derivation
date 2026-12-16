@@ -1,20 +1,22 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSerialLaw
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
-import Boltzmann.Molecule.Definition93OpposedCCActualNativeDensityGain
-import Boltzmann.Estimates.OpposedCCNativeLogCoefficient
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeDensityGain
-import Boltzmann.Estimates.OriginalCrossBottomNativeLogCoefficient
-import Boltzmann.Estimates.OriginalCrossTopNativeLogDensity
-import Boltzmann.Molecule.OriginalNonserialCCPointwiseDensityBound
-import Boltzmann.Molecule.NativeOrderedDensityWindowBound
-import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSerialLaw
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialGeometry
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBGlobal
+public import Boltzmann.Molecule.Definition93OpposedCCActualNativeDensityGain
+public import Boltzmann.Estimates.OpposedCCNativeLogCoefficient
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeDensityGain
+public import Boltzmann.Estimates.OriginalCrossBottomNativeLogCoefficient
+public import Boltzmann.Estimates.OriginalCrossTopNativeLogDensity
+public import Boltzmann.Molecule.OriginalNonserialCCPointwiseDensityBound
+public import Boltzmann.Molecule.NativeOrderedDensityWindowBound
+public import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 
 /-!
 # Proposition 9.3(2): the mass of a `{33B}` two-sided leaf kernel on its support
@@ -53,6 +55,8 @@ The only smallness hypotheses are the explicit epsilon threshold (fixed from the
 dimension, the layer width and the canonical reference normal, before the cutoff
 exponent and the test) and the leaf's own `TwoSidedLeaf.Small`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

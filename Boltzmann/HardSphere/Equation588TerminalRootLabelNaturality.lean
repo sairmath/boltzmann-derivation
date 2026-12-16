@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewiseRootLabels
-import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseRootLabels
+public import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
 
 /-!
 # Existing global root recovery with only terminal-piece label preservation
@@ -11,6 +13,8 @@ existing full terminal-root equivalence and piece-line naming laws reduce
 the global label statement to its actual terminal root. No preservation of
 intermediate root labels or non-root labels is imposed or counted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
 
 /-!
 # Unique physical identifications of C-reductions of one history
@@ -15,6 +17,8 @@ embeddings of this physical C-core into an ambient molecule are unique.
 These distinctions matter for the existential geometric Definition-3.17
 subset test. Existence of the individual reductions remains explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

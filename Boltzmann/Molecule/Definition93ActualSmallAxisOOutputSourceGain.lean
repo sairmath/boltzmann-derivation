@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
-import Boltzmann.Molecule.Definition92ActualIncomingVelocityAEConstraint
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
-import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
+module
+
+public import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
+public import Boltzmann.Molecule.Definition92ActualIncomingVelocityAEConstraint
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+public import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
 
 /-!
 # The original small-axis O second-output branch gives a genuine source gain
@@ -27,6 +29,8 @@ is made. The original second-clock/contact witness remains explicit;
 constructing it and proving the mixed-fixed cut (9.26), physical indicator
 correspondence and full Proposition 9.3 are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

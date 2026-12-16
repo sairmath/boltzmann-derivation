@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
-import Boltzmann.Molecule.Definition73FixedEventTimeNullity
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+public import Boltzmann.Molecule.Definition73FixedEventTimeNullity
 
 /-!
 # Time-event measure on the actual original regular associated carrier
@@ -19,6 +21,8 @@ Fullness, all bottom ends, all real times and diameters, natural dimensions
 and possible infinite event measures are retained. No epsilon factor or
 total-order restriction is inserted into the measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeCanonicalCoordinates
-import Boltzmann.Molecule.Section14TreeTimeInputTransport
+module
+
+public import Boltzmann.Molecule.Section14TreeCanonicalCoordinates
+public import Boltzmann.Molecule.Section14TreeTimeInputTransport
 
 /-! # Proposition 14.4: original canonical normalized tree integrals respect original representatives -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

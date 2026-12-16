@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransDn
-import Boltzmann.Molecule.Cutting.ToyDownTransport
-import Boltzmann.Molecule.Section15Transversal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransDn
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
+public import Boltzmann.Molecule.Section15Transversal
 
 /-!
 # Source-set specialization and the dual central TRANSUP loop
@@ -15,6 +17,8 @@ These are the central prefixes (steps 1--3), not the complete algorithms:
 the terminal UP/DOWN sweeps, physical degree invariants, elementary output
 proofs and Proposition 15.6 counts are still required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

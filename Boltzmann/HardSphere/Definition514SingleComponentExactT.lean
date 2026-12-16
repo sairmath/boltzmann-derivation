@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
 
 /-!
 # Exact T qualification of the single components in Definition 5.14
@@ -15,6 +17,8 @@ This is an explicit label-normalization bridge.  It does not identify the
 result with the legacy Definition-3.20 `T` predicate, factor any operator or
 integral, or prove Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

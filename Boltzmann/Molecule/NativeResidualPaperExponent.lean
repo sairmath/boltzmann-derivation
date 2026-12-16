@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.HardSphere.NativeResidualSmallScaleIntegral
+module
+
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.HardSphere.NativeResidualSmallScaleIntegral
 
 /-!
 # Actual residual substitution at the original paper exponent
@@ -19,6 +21,8 @@ two hemisphere restrictions and literal epsilon^upsilon separation are
 unchanged. No source law, physical fixed-boundary identification or
 prescribed residual-fiber assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

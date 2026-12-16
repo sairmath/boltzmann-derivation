@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualNoneUpperBudget
-import Boltzmann.Estimates.Prop1217ActualPrefixedForestLinks
-import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNoneUpperBudget
+public import Boltzmann.Estimates.Prop1217ActualPrefixedForestLinks
+public import Boltzmann.Estimates.Prop1218ActualFreeReductionOne
 
 /-!
 # Original none source produces one complete linked forest cutting
@@ -11,6 +13,8 @@ tail's Four count; the prefix is paid by original outside components.
 Reduction 1 is transported from the SAME original physical D. Retained
 and already-cut linked partners share this complete tally and its history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

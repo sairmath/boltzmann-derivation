@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.Cutting.CutComponent
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

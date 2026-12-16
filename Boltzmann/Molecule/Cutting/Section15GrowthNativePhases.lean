@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthNativeCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativeCore
 
 /-!
 # Literal native trees for every original growth phase
@@ -9,6 +11,8 @@ existing phase result. Only proved original-survivor equalities are used
 for transport. In particular cleanup does not recut the whole carrier or
 substitute a free surrogate molecule. Every saved final fixed leaf remains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

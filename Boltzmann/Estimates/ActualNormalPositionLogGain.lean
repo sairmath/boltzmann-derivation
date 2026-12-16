@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualNormalPositionTubeBound
-import Boltzmann.Estimates.NormalPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualNormalPositionTubeBound
+public import Boltzmann.Estimates.NormalPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original C first-output position support and logarithmic gain
@@ -16,6 +18,8 @@ assumed. The finite coefficient is fixed by d and tau; the explicit
 small-epsilon threshold adds one logarithmic power only. No wholeP9.2,
 other fixed orientation, O first-output gain or unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

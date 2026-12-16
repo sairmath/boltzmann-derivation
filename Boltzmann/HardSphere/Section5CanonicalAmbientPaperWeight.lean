@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalAmbientEvents
-import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalAmbientEvents
+public import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
 
 /-!
 # The original chronological paper weight is independent of ambient size
@@ -9,6 +11,8 @@ configuration conull set precedes all matching target configurations.
 Native-coordinate equality is obtained by Fubini, never by evaluating a
 full-space almost-everywhere assertion on a prescribed zero section.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

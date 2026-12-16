@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OThreePortPositionGain
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14OThreePortPositionGain
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # Actual O Three gain for the causal near envelope
@@ -10,6 +12,8 @@ of later variables, unlike an arbitrary coupled original q. The same actual
 kernel is chosen before the event, its ports, analytical box and boundary.
 Consumer: reverse integration of Section 14 reserved near events in (14.28).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

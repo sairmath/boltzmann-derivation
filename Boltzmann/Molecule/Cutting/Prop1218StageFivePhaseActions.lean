@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseComplete
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseComplete
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
 
 /-!
 # The actual upper sweep supplies direction-independent region actions
@@ -9,6 +11,8 @@ the actual negative pair test and piece shapes. It imposes no choice order
 or boundary orientation. The highest-first upper trace supplies those same
 facts directly, while its own invariant proves the terminal no-C-top.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

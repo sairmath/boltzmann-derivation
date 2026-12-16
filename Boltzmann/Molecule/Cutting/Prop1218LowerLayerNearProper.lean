@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 
 /-!
 # Lower single-loss geometry while the upper layer is still present
@@ -9,6 +11,8 @@ invariant records the proper reference and at most one four-to-three loss
 per actual lower component; it contains no Run, output or numerical goal.
 An actual lower singleton cut constructs it without discarding the upper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -114,7 +118,7 @@ theorem p1218_lowerLayer_proper_single_nearProper
       have law := p1218_boundary_degree_law path acyclic regular noTwo hbond
         proper.1 noReverse inside (Finset.singleton_nonempty n) connected alive
       change M.degreeIn (U.state \ {n}) q + (if q ∈ Q then 1 else 0) = M.degreeIn U.state q at law
-      rw [if_pos boundary, four] at law
+      rw [ite_eq_left boundary, four] at law
       exact Or.inr ⟨four, by omega⟩
     · exact Or.inl (unchanged alive boundary)
   · intro q r same qChanged rChanged

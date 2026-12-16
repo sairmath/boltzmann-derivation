@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
 
 /-!
 # Definition 13.1(1)--(2): original-threshold preprocessing and cleanup
@@ -8,6 +10,8 @@ cleanup on the same terminal state. The original runs concatenate at their
 proved common state; cleanup contributes no Four. The final partition is
 canonical and its full-upper count is no larger than the source count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

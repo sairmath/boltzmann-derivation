@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
-import Boltzmann.Molecule.ActualNativeBottomRootPair
-import Boltzmann.Molecule.ActualTerminalPresentationLift
-import Boltzmann.Molecule.Definition73RegularStateFixedPoint
+module
+
+public import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
+public import Boltzmann.Molecule.ActualNativeBottomRootPair
+public import Boltzmann.Molecule.ActualTerminalPresentationLift
+public import Boltzmann.Molecule.Definition73RegularStateFixedPoint
 
 /-!
 # The actual complementary zero row decodes the native O update
@@ -25,6 +27,8 @@ The distinct-coordinate residual chart supplies a zero row to this decoder;
 its scalar-one transport and earlier-terminal preservation are separate.
 No singular measure is inferred from this pointwise identity. Used by the actual complementary-row ordered elimination consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,8 +154,8 @@ theorem exists_actual_complement_zero_row_decoder
     have equal := (_fixedCarrier _).mp isFixed
     rw [fixedSlot] at equal
     cases side with
-    | bottom => exact differentBottom (by simpa only [if_true] using equal)
-    | top => exact differentSides 1 0 (by simpa only [reduceCtorEq, if_false] using equal)
+    | bottom => exact differentBottom (by simpa only [ite_true] using equal)
+    | top => exact differentSides 1 0 (by simpa only [reduceCtorEq, ite_false] using equal)
   have secondMember : p.topEdgeAtSlot 1 ∈ (terminalData tree terminal).incidence.starEdges := by
     by_contra absent
     have isFixed := ((terminalData tree terminal).incidence.not_mem_starEdges_iff_mem_fixedEndEdges
@@ -159,8 +163,8 @@ theorem exists_actual_complement_zero_row_decoder
     have equal := (_fixedCarrier _).mp isFixed
     rw [fixedSlot] at equal
     cases side with
-    | bottom => exact differentSides 0 1 (by simpa only [if_true] using equal.symm)
-    | top => exact differentTop (by simpa only [reduceCtorEq, if_false] using equal)
+    | bottom => exact differentSides 0 1 (by simpa only [ite_true] using equal.symm)
+    | top => exact differentTop (by simpa only [reduceCtorEq, ite_false] using equal)
   let first : Definition73StarEdge (terminalData tree terminal).incidence :=
     ⟨p.bottomEdgeAtSlot 1, firstMember⟩
   let second : Definition73StarEdge (terminalData tree terminal).incidence :=
@@ -170,15 +174,15 @@ theorem exists_actual_complement_zero_row_decoder
     have label := congrArg Subtype.val equal
     rw [starSlot] at label
     cases side with
-    | bottom => exact differentSides 1 0 (by simpa only [if_true] using label)
-    | top => exact differentBottom (by simpa only [reduceCtorEq, if_false] using label)
+    | bottom => exact differentSides 1 0 (by simpa only [ite_true] using label)
+    | top => exact differentBottom (by simpa only [reduceCtorEq, ite_false] using label)
   have secondDifferent : second ≠ nativeStar tree terminal copy := by
     intro equal
     have label := congrArg Subtype.val equal
     rw [starSlot] at label
     cases side with
-    | bottom => exact differentTop (by simpa only [if_true] using label)
-    | top => exact differentSides 0 1 (by simpa only [reduceCtorEq, if_false] using label.symm)
+    | bottom => exact differentTop (by simpa only [ite_true] using label)
+    | top => exact differentSides 0 1 (by simpa only [reduceCtorEq, ite_false] using label.symm)
   have firstSlot : first.val =
       branchBottomEdge (terminalPresentations tree lifted terminal) (atom, true) := by
     change (terminalData tree terminal).incidence.portEdge p.bottomSecond =
@@ -207,22 +211,22 @@ theorem exists_actual_complement_zero_row_decoder
     change native.1 (p.bottomEdgeAtSlot 0) = _
     cases side with
     | bottom =>
-        simp only [if_true] at fixedSlot
+        simp only [ite_true] at fixedSlot
         rw [← fixedSlot]
         exact fixed_state_root tree terminal copy d fixed roots times
     | top =>
-        simp only [reduceCtorEq, if_false] at starSlot
+        simp only [reduceCtorEq, ite_false] at starSlot
         rw [← starSlot]
         exact star_state_root tree terminal copy d fixed roots times
   have outgoing : (p.outgoingPhasePair native.1).1 = roots.2 copy.1.val := by
     change native.1 (p.topEdgeAtSlot 0) = _
     cases side with
     | bottom =>
-        simp only [if_true] at starSlot
+        simp only [ite_true] at starSlot
         rw [← starSlot]
         exact star_state_root tree terminal copy d fixed roots times
     | top =>
-        simp only [reduceCtorEq, if_false] at fixedSlot
+        simp only [reduceCtorEq, ite_false] at fixedSlot
         rw [← fixedSlot]
         exact fixed_state_root tree terminal copy d fixed roots times
   refine ⟨rowEq, incoming, outgoing, ?_⟩

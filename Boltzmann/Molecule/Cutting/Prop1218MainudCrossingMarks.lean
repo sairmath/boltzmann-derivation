@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudCompletePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudCompletePotential
 
 /-!
 # Actual surviving marks along an original UD crossing segment
@@ -9,6 +11,8 @@ has exactly one newly fixed port: its original degree is four and its
 actual current degree is three. Two original UD crossings cannot share any
 such survivor, by its unique fixed port and original segment uniqueness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Definitions 3.22--3.23 for the geometric prescribed dynamics
@@ -30,6 +32,8 @@ one initial conull set is supplied separately by the geometric dynamics
 construction, whose trajectory is identified pointwise below, not by a
 comparison with another replay.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,7 +138,7 @@ theorem summable_abs_geometricSupportedFiber {data : MoleculeData}
   convert summable using 1
   funext initial
   by_cases member : initial.1 ∈ geometricReductionSupport deleted labels hd positive tau <;>
-    simp only [indicator_apply, member, if_true, if_false, abs_zero]
+    simp only [indicator_apply, member, ite_true, ite_false, abs_zero]
 
 /-- The unsigned operator in (3.10) is the raw preimage sum AFTER the
 original mixed indicator. These bars do not take the absolute value of f. -/

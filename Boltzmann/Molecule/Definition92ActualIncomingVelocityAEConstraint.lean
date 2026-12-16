@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
+module
+
+public import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
 
 /-!
 # Actual source-AE incoming proximity gives the same finite-radius source bound
@@ -18,6 +20,8 @@ No ambient-AE assertion is restricted to a singular source, and no gained
 velocity bound, time witness, physical indicator or cutting law is proved
 by this transport lemma. The source-AE premise must be derived separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

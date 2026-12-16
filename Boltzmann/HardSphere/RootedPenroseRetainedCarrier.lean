@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseCreationClassification
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCreationClassification
 
 /-!
 # Retained root-component carriers in Proposition 5.10
@@ -25,6 +27,8 @@ and label identifications for any later retained-molecule construction; it
 is deliberately not claimed to be sufficient for a full incidence-level
 molecule isomorphism.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

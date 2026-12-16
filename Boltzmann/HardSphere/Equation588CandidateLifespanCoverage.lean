@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 
 /-!
 # Complete lifespan coverage for the equation-(5.88) candidate
@@ -15,6 +17,8 @@ The result supplies only the bounds and all-line lifespan part of the future
 representative proof.  It does not prove any Definition 3.20 clause or
 equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
-import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
+module
+
+public import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+public import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 
 /-!
 # Actual cut-code counts are the original atom and recollision profile
@@ -11,6 +13,8 @@ not silently substituted by whole-molecule counts. Existing literal cut
 carriers and original rank transport give both exact identities. Canonical
 line coordinates have precisely the complete original occurring-line count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

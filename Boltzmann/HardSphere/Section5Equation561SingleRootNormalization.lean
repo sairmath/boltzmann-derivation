@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation561SingleOrbitOrder
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+module
+
+public import Boltzmann.HardSphere.Section5Equation561SingleOrbitOrder
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
 
 /-!
 # Positive-root normalization of the actual single-component orbit
@@ -13,6 +15,8 @@ satisfies the original fixed-root order-preserving (5.15) hypothesis.
 The root-moving covariance needed to identify normalized component
 composition with the physical disconnected-union law is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -125,7 +129,7 @@ private theorem actualSingleRootLabel
   exact (iso.moleculeIso.rootLabel_map root.1 root.2.1).trans
     (reconstructed.discardedRootEquiv_label root).symm
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 3000000 in
 /-- Every label in the actual unnormalized single restriction is at least
 its actual discarded root label, including after the ambient orbit action. -/
 theorem section5Equation561SingleOrbit_root_le_label
@@ -222,7 +226,7 @@ def section5Equation561NormalizedSingleOrbitDataIso
   intro permutation root
   exact section5Equation561SingleOrbitDataIso realization permutation root
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 3000000 in
 private theorem normalizeActualSingleFromOrder
     {rhs : Definition514Equation561IndependentRHS parameters ell Q}
     (realization : Definition514Equation561IndependentRHSRealization rhs) :

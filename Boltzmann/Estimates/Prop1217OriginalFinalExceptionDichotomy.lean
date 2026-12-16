@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217OriginalLargeExceptionAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalLargeExceptionAbsorption
 
 /-!
 # The internal C11 split retains the original final-exception gain
@@ -12,6 +14,8 @@ These are scalar consumers of the original density and root readings.
 They construct no physical estimate, cutting, final family or cell.
 The original C12 large/small classification is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

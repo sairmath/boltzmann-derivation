@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
 
 /-!
 # The actual outer marked-quotient class-choice decoder
@@ -20,6 +22,8 @@ This gives a genuine quotient lift from the original outer marked class.
 It does not assert an inverse, injectivity, an allocation equivalence or
 the weighted identity (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,8 +82,8 @@ theorem definition514Equation561ForwardClassChoice_eq_of_markedIso
     have classes :
         canonicalSingleClassByRootLabel source ⟨label, sourceSingle⟩ =
           canonicalSingleClassByRootLabel target ⟨label, targetSingle⟩ := by
-      simpa only [canonicalSingleClassAtRootLabel, dif_pos sourceSingle,
-        dif_pos targetSingle, Option.some.injEq] using
+      simpa only [canonicalSingleClassAtRootLabel, dite_eq_left sourceSingle,
+        dite_eq_left targetSingle, Option.some.injEq] using
         (iso.canonicalSingleClassAtRootLabel_natural label).symm
     exact classes
 

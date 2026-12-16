@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualCollisionContactSelector
+module
+
+public import Boltzmann.Molecule.ActualCollisionContactSelector
 
 /-!
 # The actual collision pair is strictly outgoing at its selected contact
@@ -24,6 +26,8 @@ pair, a whole frontier, or a selected physical trajectory. No separation,
 outgoing-endpoint regularity of other pairs, or branch classification is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

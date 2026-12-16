@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionRestrictedVolume
-import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.ActualCollisionRestrictedVolume
+public import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
 
 /-!
 # Genuine two-line collision branches preserve restricted all-line volume
@@ -20,6 +22,8 @@ These are actual local branch maps and volume formulas. A finite-word
 composition, chronological branch partition and coverage by a selected
 physical trajectory remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,9 +120,9 @@ theorem definition73ActualTwoLineCollisionMap_injOn
   apply Prod.ext
   · apply definition73ActualCollisionMap_injOn he
     · simpa only [definition73TwoLinePhaseMeasurableEquiv_apply,
-        definition73ActualTwoLineCollisionDomain, Set.mem_setOf_eq] using initialMem
+        definition73ActualTwoLineCollisionDomain, Set.mem_ofPred_eq] using initialMem
     · simpa only [definition73TwoLinePhaseMeasurableEquiv_apply,
-        definition73ActualTwoLineCollisionDomain, Set.mem_setOf_eq] using otherMem
+        definition73ActualTwoLineCollisionDomain, Set.mem_ofPred_eq] using otherMem
     · exact congrArg Prod.fst chartEqual
   · have complementEqual := congrArg Prod.snd chartEqual
     exact complementEqual
@@ -167,12 +171,12 @@ theorem measurePreserving_definition73ActualTwoLineCollisionMap_restrict
     ext phases
     simp only [Set.mem_preimage, Set.mem_prod, Set.mem_univ, and_true,
       chart, domain, definition73TwoLinePhaseMeasurableEquiv_apply,
-      definition73ActualTwoLineCollisionDomain, Set.mem_setOf_eq]
+      definition73ActualTwoLineCollisionDomain, Set.mem_ofPred_eq]
   have targetSet : chart ⁻¹' (target ×ˢ Set.univ) =
       {phases | definition73PhasePairTimeReversal (phases first, phases second) ∈ domain} := by
     ext phases
     simp only [Set.mem_preimage, Set.mem_prod, Set.mem_univ, and_true,
-      chart, definition73TwoLinePhaseMeasurableEquiv_apply, target, Set.mem_setOf_eq]
+      chart, definition73TwoLinePhaseMeasurableEquiv_apply, target, Set.mem_ofPred_eq]
   rw [sourceSet] at incoming
   rw [targetSet] at outgoing
   have composed := (outgoing.symm chart).comp (active.comp incoming)

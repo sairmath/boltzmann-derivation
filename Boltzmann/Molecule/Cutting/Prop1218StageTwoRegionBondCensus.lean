@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.PostCutAdjacency
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.PostCutAdjacency
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Current bond counts inside a selected region
@@ -20,6 +22,8 @@ It uses post-cut connectivity in the same whole state, without replacing
 it by ambient connectivity. These are local counting inputs, not a native
 detached-incidence identification or the final gain of Proposition 13.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,9 +143,9 @@ theorem p1218_regionBonds_erase_card_le
     apply Finset.sum_le_sum
     intro q _
     by_cases nonempty : (M.newlyFixedPortsAt T (T.erase m) q).Nonempty
-    · simp only [if_pos nonempty]
+    · simp only [ite_eq_left nonempty]
       exact Finset.card_pos.mpr nonempty
-    · simp only [if_neg nonempty, Nat.zero_le]
+    · simp only [ite_eq_right nonempty, Nat.zero_le]
   have partition : lost.card + next.card = old.card :=
     Finset.card_sdiff_add_card_eq_card nextSubset
   change old.card ≤ next.card + _

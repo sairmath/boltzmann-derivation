@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Input-specific naturality of prescribed-flow fibers
@@ -18,6 +20,8 @@ trajectory uniqueness, reduction-support covariance, or integral statement
 is asserted. These are the raw fibers of (3.4), at the duration in (3.10),
 not yet the full associated integrals (3.11)--(3.12).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule.MoleculeDataIso
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFiniteChronologyWord
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionEndcaps
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteChronologyWord
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionEndcaps
 
 /-!
 # Constructed primitive chronology solutions with genuine free endpoint germs
@@ -21,6 +23,8 @@ No arbitrary empty word is declared physically realizable. Finite-word
 concatenation, matching simultaneous blocks, and global existence are not
 asserted by this primitive construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

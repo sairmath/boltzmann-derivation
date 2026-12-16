@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.NativePerpendicularProfile
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularProfile
 
 /-!
 # Passive parameters in the actual native perpendicular profile
@@ -17,6 +19,8 @@ reference fiber. No measurable-family, finite-profile, source-law or
 conditional-measure premise is added. Dimension zero is handled by its
 empty normal domain, without choosing a nonexistent reference normal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem measurable_parameterized_nativePerpendicularProfile
     exact integrated
   · have hd0 : d = 0 := Nat.eq_zero_of_not_pos hd
     subst d
-    letI : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
+    let : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
       have zeroVector : (omega : Velocity 0) = 0 := Subsingleton.elim _ _
       exact zero_ne_one (by
         simpa only [zeroVector, norm_zero] using CollisionNormal.norm_coe omega)⟩

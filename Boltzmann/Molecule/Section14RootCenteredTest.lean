@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootPhaseShift
+module
+
+public import Boltzmann.Molecule.Section14RootPhaseShift
 
 /-!
 # Compact tests for the actual single-root localization
@@ -9,6 +11,8 @@ root bump. Compact support follows from a compact image of the supports
 of Q and the bump. The exact shifted-fiber identity retains all original
 phases and signed clocks. This is the test used before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

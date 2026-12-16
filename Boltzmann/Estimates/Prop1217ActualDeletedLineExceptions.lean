@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualPrefixExactCounts
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPrefixExactCounts
 
 /-!
 # Literal deleted-line exceptions of an actual O-prefix
@@ -11,6 +13,8 @@ contain a deleted atom. This supplies the deletion part of the partner
 exception inventory; it is not the full connection-exception bound of
 Proposition 12.9(8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

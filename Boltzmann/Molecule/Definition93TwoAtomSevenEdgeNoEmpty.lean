@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # No omitted empty coordinates in the printed two-atom seven-edge case
@@ -13,6 +15,8 @@ premise used by the oriented native top-pair chart; it does not infer
 seven edges from an atom-only component predicate, or prove a 33A
 orientation or source identity. No fixed-end or all-C assumption is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

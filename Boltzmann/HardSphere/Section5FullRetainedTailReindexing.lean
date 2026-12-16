@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
+module
+
+public import Boltzmann.HardSphere.Section5FullSubsetTailCovariance
 
 /-!
 # Reindex the complete actual full marginal sums by original tail fibers
@@ -9,6 +11,8 @@ supported exactly on that image. Finite original carriers justify the two
 sigma sums. This changes summation coordinates only, without interchanging
 an integral and a series.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -55,13 +59,13 @@ theorem tsum_fullRegular_eq_tailSigma
       intro retained nonzero
       have full : retainedClassIsFull retained.1 := by
         by_contra missing
-        exact nonzero (dif_neg missing)
+        exact nonzero (dite_eq_right missing)
       exact ⟨⟨retained.1, retained.2, full⟩, rfl⟩)
     calc
       _ = ∑' retained, value (forget retained) := by
         apply tsum_congr
         intro retained
-        simp only [value, forget, dif_pos retained.2.2]
+        simp only [value, forget, dite_eq_left retained.2.2]
       _ = _ := identity
   rw [extension, ← e.symm.tsum_eq value]
   have sumAll : Summable (fun indexed => value (e.symm indexed)) := Summable.of_finite
@@ -99,13 +103,13 @@ theorem tsum_fullError_eq_tailSigma
       intro retained nonzero
       have full : retainedClassIsFull retained.1 := by
         by_contra missing
-        exact nonzero (dif_neg missing)
+        exact nonzero (dite_eq_right missing)
       exact ⟨⟨retained.1, retained.2, full⟩, rfl⟩)
     calc
       _ = ∑' retained, value (forget retained) := by
         apply tsum_congr
         intro retained
-        simp only [value, forget, dif_pos retained.2.2]
+        simp only [value, forget, dite_eq_left retained.2.2]
       _ = _ := identity
   rw [extension, ← e.symm.tsum_eq value]
   have sumAll : Summable (fun indexed => value (e.symm indexed)) := Summable.of_finite
@@ -138,8 +142,8 @@ theorem fullRegular_marginalSum_eq_subsetSum :
   apply tsum_congr
   intro placement
   by_cases full : retainedClassIsFull placement.1.1.1
-  · simp only [fullRegularPlacementTerm, dif_pos full]
-  · simp only [fullRegularPlacementTerm, dif_neg full, integral_zero]
+  · simp only [fullRegularPlacementTerm, dite_eq_left full]
+  · simp only [fullRegularPlacementTerm, dite_eq_right full, integral_zero]
 
 /-- The complete full error marginal majorant has exactly the original
 Definition-5.11 subset and honest placement coordinates. -/
@@ -158,8 +162,8 @@ theorem fullError_marginalSum_eq_subsetSum :
   apply tsum_congr
   intro placement
   by_cases full : retainedClassIsFull placement.1.1.1
-  · simp only [fullErrorPlacementTerm, dif_pos full]
-  · simp only [fullErrorPlacementTerm, dif_neg full, integral_zero]
+  · simp only [fullErrorPlacementTerm, dite_eq_left full]
+  · simp only [fullErrorPlacementTerm, dite_eq_right full, integral_zero]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

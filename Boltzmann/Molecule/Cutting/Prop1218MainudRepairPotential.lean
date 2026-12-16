@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudSinglePotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudSinglePotential
 
 /-!
 # Actual lower repair steps decrease the original potential by their 33 count
@@ -8,6 +10,8 @@ loss geometry gives the actual next invariant and boundary degrees. Each
 macro removes exactly two original degree-three atoms, and its literal
 elementary list has exactly one 33 piece. No replacement Run is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -121,7 +125,7 @@ theorem p1218_mainud_repair_step_potential
           state.proper.1 noReverse inside (Finset.insert_nonempty _ _) connected alive
         change M.degreeIn (S \ {a, b, c}) q +
           (if q ∈ M.proposition1218StageTwoOvBoundary S S {a, b, c} then 1 else 0) = M.degreeIn S q at law
-        rw [if_pos hq] at law
+        rw [ite_eq_left hq] at law
         have before := p1218_lower_nearProper_degrees state q (Finset.mem_sdiff.mp alive).1
         have after := p1218_lower_nearProper_degrees next q alive
         omega

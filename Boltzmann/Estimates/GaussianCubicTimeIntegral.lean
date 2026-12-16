@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+module
+
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 
 /-!
 # Retained quadratic and cubic time moments of the collision kernel
@@ -14,6 +16,8 @@ any density's weight schedule. The literal cubic integrand is proved
 continuous and integrable before comparison. Both retained time factors
 survive, including the zero-time endpoint; no inverse-time pole is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

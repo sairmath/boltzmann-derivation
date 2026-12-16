@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MarkedActualOperatorComposition
-import Boltzmann.HardSphere.Section5CanonicalDeletedBounds
-import Boltzmann.HardSphere.Section5ActualAEProductPresentation
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualOperatorComposition
+public import Boltzmann.HardSphere.Section5CanonicalDeletedBounds
+public import Boltzmann.HardSphere.Section5ActualAEProductPresentation
 
 /-!
 # The original mixed update and its actual marked components
@@ -10,6 +12,8 @@ identify each marked block of the whole update. Existing geometric-history
 comparisons are used only on actual BODY support. This supplies the flow
 comparison needed to connect the proved local operator composition to E_H.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

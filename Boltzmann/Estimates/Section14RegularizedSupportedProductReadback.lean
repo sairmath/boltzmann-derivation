@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14UniformSupportedTerminalInput
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Estimates.Section14RootSegmentGaussianReadback
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Section14UniformSupportedTerminalInput
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Estimates.Section14RootSegmentGaussianReadback
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual Point4 terminal product keeps the original supported factor
@@ -12,6 +14,8 @@ by the original speed product. Point4 copying preserves both quantities.
 Consumer: the original uniform B and Gaussian allocation on the actual
 regularized terminal word in14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -57,7 +61,7 @@ private theorem product_eq_amplitude {source : MoleculeData} {wf : source.WellFo
           (terminalPresentations tree p terminal) weight (terminalState tree d fixed input terminal) := by
     apply Finset.prod_congr rfl
     intro terminal _
-    exact if_pos ⟨terminal_time_domain tree d tau input domain terminal, contacts terminal⟩
+    exact ite_eq_left ⟨terminal_time_domain tree d tau input domain terminal, contacts terminal⟩
   rw [masks, Section14NormalizedTerminalAmplitude.terminal_amplitude_product
     tree d p epsilon weight fixed input contacts,
     Section14TerminalGaussianAllocation.terminal_endGaussian_product
@@ -98,7 +102,7 @@ theorem supported_terminal_product_stateCopy
     exact domain.2 parent child (raw_parent_original root parent child relation)
   rw [product_eq_amplitude tree d (presentations root original) tau epsilon weight
     (stateCopy root state) nativeDomain (stateCopy_regularContact root original epsilon state contact)]
-  rw [Section14SupportedTerminalAmplitude.factor, if_pos ⟨domain, contact⟩]
+  rw [Section14SupportedTerminalAmplitude.factor, ite_eq_left ⟨domain, contact⟩]
   have retained := Section14RootSegmentGaussianReadback.signed_end_and_speed_product_stateCopy
     root wf.linePathWellFormed wf.parentAcyclic original d state
   unfold Section14NormalizedTerminalAmplitude.amplitude
@@ -224,7 +228,7 @@ theorem section14_exactT_regularized_supported_input_uniform
         (terminalPresentations before original terminal) tau epsilon terminalWeight
         (originalRead before d terminal state)) = _
     rw [product_eq_amplitude before d original tau epsilon terminalWeight state domain contact]
-    exact (if_pos ⟨domain, contact⟩).symm
+    exact (ite_eq_left ⟨domain, contact⟩).symm
   have actualProduct := supported_terminal_product_stateCopy data wf root member.2.2.1
     (member.1.trans member.2.1.symm) tree d original tau epsilon terminalWeight state domain contact
   rw [originalProduct, ← actualProduct] at given

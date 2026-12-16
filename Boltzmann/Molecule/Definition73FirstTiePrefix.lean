@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllLineAtomPrefixRestrictedInjectivityReduction
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixRestrictedInjectivityReduction
 
 /-!
 # An actual original-bounds prefix before the first repeated atom time
@@ -25,6 +27,8 @@ The first repeated time is not converted into a nonnegative history
 terminal here. No shortened Footnote 6 certificate, governing oracle,
 source-global time injectivity, tie-nullity or measure identity follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

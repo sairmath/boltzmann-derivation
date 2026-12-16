@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompTerminal
-import Boltzmann.Molecule.Cutting.ToyGoodnessModelIIAll
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompTerminal
+public import Boltzmann.Molecule.Cutting.ToyGoodnessModelIIAll
 
 /-!
 # Model II for every supplied empty-survivor execution
@@ -11,6 +13,8 @@ only those empty observations proves the result for the original supplied
 list. Lower DOWN still precedes upper 3COMPUP on their distinct actual
 carriers; no replacement execution or additional source premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,16 +81,16 @@ theorem toyModelIIOutputs_each_atom_once_of_remaining_empty (M : RawIncidence)
       (upper.map fun e => (e.1.up, e.2)) = if atom ∈ U then 1 else 0 := by
     have h := hupper.atom_count M (Finset.empty_subset _) atom
     by_cases hu : atom ∈ U <;>
-      simpa only [hupperFin, Finset.notMem_empty, if_false, Nat.add_zero,
-        toyThreeCompInitial, hu, if_true] using h
+      simpa only [hupperFin, Finset.notMem_empty, ite_false, Nat.add_zero,
+        toyThreeCompInitial, hu, ite_true] using h
   rw [M.toyModelIIOutputs_atom_count_split,
     M.toyModelII_lower_output_atom_count D hlower hlowerFin, hupperCount]
   have hmem : atom ∈ U ∪ D := hcover.symm ▸ Finset.mem_univ atom
   rcases Finset.mem_union.mp hmem with hu | hd
   · have hd : atom ∉ D := fun hd => Finset.disjoint_left.mp hdisjoint hu hd
-    simp only [hu, hd, if_true, if_false, Nat.zero_add]
+    simp only [hu, hd, ite_true, ite_false, Nat.zero_add]
   · have hu : atom ∉ U := fun hu => Finset.disjoint_left.mp hdisjoint hu hd
-    simp only [hu, hd, if_true, if_false, Nat.add_zero]
+    simp only [hu, hd, ite_true, ite_false, Nat.add_zero]
 
 /-- **Proposition 11.19 and equation (11.9), every empty-survivor run.**
 Both actual phase traces are supplied by the caller. The literal ordered

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # One common measurable full-volume domain for actual E-word branches
@@ -19,6 +21,8 @@ branch disjointness or integral formula is assumed. Removing the null
 difference from the original good domain in transport fibers still
 requires a forward null-image theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,7 +104,7 @@ theorem exists_measurable_extendedAE_commonGoodDomain
     {initial | ¬ (initial ∉ input.exceptional ∧ law initial)}
   have badNull : volume bad = 0 := by
     apply measure_eq_zero_iff_ae_notMem.mpr
-    simpa only [bad, Set.mem_setOf_eq, not_not] using goodAE
+    simpa only [bad, Set.mem_ofPred_eq, not_not] using goodAE
   let good : Set (Configuration d M.lineCount) := (toMeasurable volume bad)ᶜ
   have goodProperty : ∀ initial ∈ good, initial ∉ input.exceptional ∧ law initial := by
     intro initial inside

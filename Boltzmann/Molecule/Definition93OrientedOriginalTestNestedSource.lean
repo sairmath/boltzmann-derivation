@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualNestedCutSource
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualNestedCutSource
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # The unchanged original test in the actual nested cut sources
@@ -21,6 +23,8 @@ identity, normalization, independent-boundary sampling or full (9.26)
 claim is made. The explicit no-empty geometry is unchanged from the
 oriented source theorem, not weakened or inferred from a test restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

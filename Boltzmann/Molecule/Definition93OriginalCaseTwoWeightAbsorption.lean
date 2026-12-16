@@ -1,5 +1,7 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Literal Case 2 scalar weight absorption
@@ -21,6 +23,8 @@ source identity, or physical integral estimate is asserted here.
 All powers are real; the clock difference remains inside an absolute
 value, and d = 2 is included without changing the velocity exponent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

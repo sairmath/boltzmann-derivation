@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualTailOrbitAverage
-import Boltzmann.Molecule.Remark513OrbitTransport
+module
+
+public import Boltzmann.HardSphere.Section5ActualTailOrbitAverage
+public import Boltzmann.Molecule.Remark513OrbitTransport
 
 /-!
 # Complete normalized placement orbits across containing sectors
@@ -10,6 +12,8 @@ the original root-preserving molecule isomorphism. The existing exact orbit
 transport therefore matches all nonroot permutations by physical isomorphisms,
 without asserting constancy of the raw Penrose summands.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

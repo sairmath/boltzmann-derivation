@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SerialTwoContactSurface
+module
+
+public import Boltzmann.Molecule.Definition73SerialTwoContactSurface
 
 /-!
 # Native top-order integration for two dependent serial C contacts
@@ -17,6 +19,8 @@ and its proved s-finiteness. No independent-second-contact, source-law,
 finite-test, or measurable-profile premise is introduced. The theorem
 does not yet identify this local law with a whole molecule's raw source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

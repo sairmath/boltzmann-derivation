@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
-import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
+module
+
+public import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
+public import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
 
 /-!
 # The regular branch of the ambient label action
@@ -26,6 +28,8 @@ to either branch unchanged.
 Not claimed here: the regular pointwise covariance of the source tail term, and
 therefore the regular aggregate covariance boundary.  Those remain untouched.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

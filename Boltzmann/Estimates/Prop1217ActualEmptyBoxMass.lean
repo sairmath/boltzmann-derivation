@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualPairEmptySameQ
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPairEmptySameQ
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Original normalized phase-box mass of an actual empty component
@@ -18,6 +20,8 @@ normalized mass retains the full inverse epsilon power and the two
 ordinary closed-ball volumes. This is a mass interface for the outer
 norm majorant, not an own-norm estimate, joint-L1 result or gain bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,7 +94,7 @@ theorem normalized_actualSource_phase_box_mass
       Metric.closedBall (0 : Velocity d) velocityRadius
   have seedMeasurable : Measurable seed :=
     measurable_definition73BottomSeed.comp
-      (measurable_pi_lambda _ (fun _ => measurable_id))
+      (Measurable.of_eval (fun _ => measurable_id))
   have sourceMap : actualSource data wf d epsilon =
       (volume : Measure (PhasePoint d)).map seed := by
     change (canonicalSchedule wf).definition73ScheduledRegularJointMeasure

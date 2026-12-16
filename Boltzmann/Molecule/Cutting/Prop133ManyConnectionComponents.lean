@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
-import Boltzmann.Molecule.Cutting.Prop133LowerConnected
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
+public import Boltzmann.Molecule.Cutting.Prop133LowerConnected
 
 /-!
 # Proposition 13.3: many lower components containing original connections
@@ -10,6 +12,8 @@ the connection cardinality. Reduction 2 supplies the full-component
 cost and actual full-lower connecting condition, so one generated original
 2CONNUP proves (12.26) for the same physical D.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

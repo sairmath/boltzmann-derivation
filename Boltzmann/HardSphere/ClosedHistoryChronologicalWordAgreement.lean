@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+module
+
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
 
 /-!
 # Exact chronological event indices of equal closed histories
@@ -21,6 +23,8 @@ query-time collision is allowed but is not part of this strict word.
 This does not identify terminal outgoing germs or closed event graphs,
 construct a reduction, select measurable codes, or prove a source converse.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

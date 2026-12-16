@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5TopologicalInteractions
-import Boltzmann.Molecule.IndependentRegularStateEdgeVelocities
-import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Proposition104NoTwoOvSegments
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
+public import Boltzmann.Molecule.IndependentRegularStateEdgeVelocities
+public import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Proposition104NoTwoOvSegments
 
 /-!
 # Actual AE edge-contact time rigidity
@@ -14,6 +16,8 @@ so independent-bottom genericity separates their edge velocities.
 The contact-time consequences retain the original non-strict incoming
 condition, closed window and complete edge-piece carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

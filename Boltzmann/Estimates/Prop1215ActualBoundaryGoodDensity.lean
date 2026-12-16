@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryGoodBondSurvival
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryGoodBondSurvival
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
 
 /-!
 # Original S3 density in good connections of the same cleanup
@@ -11,6 +13,8 @@ alternative makes these very connections good. Their same finite image has
 exactly original S3's cardinality and inherits its original rhoThird bound.
 Actual boundary traces and thin order replace the old Opt1Geometry premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

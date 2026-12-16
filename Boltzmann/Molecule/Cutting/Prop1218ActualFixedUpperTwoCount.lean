@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
 
 /-!
 # Exact original upper-M2 cardinality on the actual retained molecule
@@ -10,6 +12,8 @@ intact original visibility becomes native visibility. Together with the
 existing reflection theorem this identifies the actual original source
 family in both directions, with no loss in its cardinality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

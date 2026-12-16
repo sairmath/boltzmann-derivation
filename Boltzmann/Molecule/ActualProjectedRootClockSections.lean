@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualRootedDescendantPartition
-import Boltzmann.Molecule.ActualRootClockDomain
-import Mathlib.Data.Finset.Pi
-import Mathlib.Topology.Homeomorph.Lemmas
+module
+
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
+public import Boltzmann.Molecule.ActualRootClockDomain
+public import Mathlib.Data.Finset.Pi
+public import Mathlib.Topology.Homeomorph.Lemmas
 
 /-!
 # Actual projected root-clock sections
@@ -23,6 +25,8 @@ No image is identified with a marginal, and no projected-volume estimate
 or root integration formula is asserted in this file.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

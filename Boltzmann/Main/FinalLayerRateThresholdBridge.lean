@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
-import Boltzmann.Main.FinalLayerRateBridge
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
+public import Boltzmann.Main.FinalLayerRateBridge
 
 /-!
 # Bounded-width and fixed common thresholds for the selected-final-time error
@@ -31,6 +33,8 @@ uniform over time, or establish Theorem 1 with its allowed threshold
 dependencies.  Its conclusion concerns only the generated evolution at the
 selected final time of each supplied compatible context.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

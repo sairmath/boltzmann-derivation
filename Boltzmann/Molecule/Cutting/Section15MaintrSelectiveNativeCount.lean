@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountEntry
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountPositions
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountEntry
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountPositions
 
 /-!
 # Selected local block candidates inject into actual native Good positions
@@ -15,6 +17,8 @@ are explicit structural inputs. The concrete MAINTR repair must construct
 these and its local candidate proofs elsewhere. No global gain, candidate
 injection, or original proposition closure is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredLineClocks
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredLineClocks
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Original mixed histories fix all clocks on earlier-anchored candidate lines
@@ -10,6 +12,8 @@ atom's candidate clock equals that SAME original atom's reader clock,
 including final-layer atoms on the anchored line. This uses ordered actual
 traversal transport and exact physical events, not a clock-alignment input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

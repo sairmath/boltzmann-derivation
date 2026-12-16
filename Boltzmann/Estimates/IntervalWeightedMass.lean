@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.SpatialWeightedMass
-import Boltzmann.Estimates.SpatialMassWeight
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+module
+
+public import Boltzmann.Estimates.SpatialWeightedMass
+public import Boltzmann.Estimates.SpatialMassWeight
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
 
 /-!
 # Finite spatially weighted mass on the literal solution interval
@@ -15,6 +17,8 @@ No unweighted mass finiteness, initial normalization, Volterra inequality,
 or propagation statement is assumed or proved here. Values of the density
 outside the supplied solution interval are not constrained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

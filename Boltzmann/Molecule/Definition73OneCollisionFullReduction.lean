@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FreeEndRetagMolecule
-import Boltzmann.Molecule.OneCollisionReductionFixedBottom
+module
+
+public import Boltzmann.Molecule.Definition73FreeEndRetagMolecule
+public import Boltzmann.Molecule.OneCollisionReductionFixedBottom
 
 /-!
 # A genuine full single-collision molecule and associated reduction
@@ -22,6 +24,8 @@ integration carriers are different. No prescribed governing flow, matching
 initial label theorem, physical-indicator equivalence or Proposition 7.5
 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

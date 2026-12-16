@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseConstruction
+module
+
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseConstruction
 
 /-!
 # Initial forests with the author's isolated-vertex gain
@@ -10,6 +12,8 @@ The original no-isolated forest embeds without changing any edge. The
 equation-(5.79) constructor retains precisely the selected `L2` edges on
 `H1 ∪ p(L2)`; its isolated vertices are exactly `H1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -189,7 +193,7 @@ private theorem targetRank_read {s : ℕ} (H1 : PaperLabelSubset s) (F : Penrose
   classical
   have existsVertex : ∃ source : Equation579UnorderedPenroseVertex H1,
       source.1 = (targetVertex H1 F edge vertex incident).1 := ⟨vertex, rfl⟩
-  rw [targetRank, dif_pos existsVertex]
+  rw [targetRank, dite_eq_left existsVertex]
   exact congrArg _ (Subtype.ext (Classical.choose_spec existsVertex))
 
 private theorem selectedPairs_forest {s : ℕ} (H1 : PaperLabelSubset s)

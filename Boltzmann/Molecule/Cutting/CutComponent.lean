@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.CutEffect
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.CutEffect
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # Components of a molecule under repeated cutting
@@ -34,6 +36,8 @@ The two existing readings of Definition 8.3, `portForm` for the remainder of
 the whole molecule and `piecePortForm` for a piece cut off that remainder, are
 recovered as special cases below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -331,7 +335,7 @@ theorem remainderOf_portForm (M : RawIncidence) (hpath : M.LinePathWellFormed)
     | emptyEnd => exact absurd hform (M.edgeForm_portEdge_ne_emptyEnd hpath p)
   · rw [(remainderOf M S).portForm_of_dead hint]
     unfold RawIncidence.portForm brokenForm
-    simp only [hint, if_false]
+    simp only [hint, ite_false]
 
 /-- **`piecePortForm` is the component reading of a piece of the remainder of
 the whole molecule.**  Regularity excludes an original fixed end on a
@@ -377,7 +381,7 @@ theorem piece_remainderOf_portForm (M : RawIncidence) (hpath : M.LinePathWellFor
         | emptyEnd => exact absurd hform (M.edgeForm_portEdge_ne_emptyEnd hpath p)
   · rw [M.piecePortForm_of_broken hint, ((remainderOf M S).piece A).portForm_of_dead hint]
     unfold RawIncidence.portForm brokenForm
-    simp only [hint, if_false]
+    simp only [hint, ite_false]
 
 end CutComponent
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # The actual LAST-C kept kernel on the original clock/cap unit test
@@ -17,6 +19,8 @@ and the signed child clock are recovered pointwise. The bound keeps the
 single child epsilon factor, unnormalized sphere mass, one velocity-ball
 volume and exactly one original layer width. It is not an all-word gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem stepKernel_original_clock_cap_unit_bound
         measurable_snd
     · change MeasurableSet {original : Definition73AllEdgeRealAssociatedVariables d
         source.incidence | ∀ edge, ‖(original.1 edge).2‖ ≤ L}
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter fun edge => measurableSet_le
         (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
   let R := fun child : Definition73AllEdgeRealAssociatedVariables d (B) =>

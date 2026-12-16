@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeClassification
 
 /-!
 # A source-derived Option 1 native tree and original weighted gain
@@ -16,6 +18,8 @@ keeps the full/native-connected/NoTwo and actual transversal requirements
 explicit; it does not construct a finite cell budget, obtain the global
 transversal/rank alternatives, or close unrestricted Proposition 15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

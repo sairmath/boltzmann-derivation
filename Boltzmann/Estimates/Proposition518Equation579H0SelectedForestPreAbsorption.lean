@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
 
 /-!
 # The local selected-forest branch before scalar absorption
@@ -58,6 +60,8 @@ complete displayed equation (5.82), a cumulant representation,
 Proposition 5.18, the missing `B0` estimate, a zero-time bound, or Theorem 1.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Combinatorics Boltzmann.Molecule Boltzmann.Statistical
@@ -111,7 +115,7 @@ private theorem
           data H0 H0 (fun _ h ↦ h) H1 zH0 =
         (tensor * coverage).toReal := by
     unfold equation579H0LocalAmbientSeriesRealCoefficient tensor coverage
-    simp only [hH1, dif_pos]
+    simp only [hH1, dite_eq_left]
   rw [hcoefficient,
     ENNReal.ofReal_toReal (ENNReal.mul_ne_top htensor hcoverageTop)]
   simpa only [tensor, coverage, mul_comm] using
@@ -139,7 +143,7 @@ theorem
             data.initialOneParticleDensity).toReal := by
   classical
   unfold equation579H0LocalAmbientSeriesRealCoefficient
-  simp only [hH1, dif_pos]
+  simp only [hH1, dite_eq_left]
   rw [ENNReal.toReal_mul, ENNReal.toReal_prod]
   congr 1
   apply Finset.prod_congr rfl
@@ -385,7 +389,7 @@ theorem equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, dif_pos, if_pos]
+  · simp only [hretained, dite_eq_left, ite_eq_left]
     apply
       lintegral_ofReal_equation579H0LocalAmbientSeriesRealCoefficient_mul_selectedClose_le
         data hd H0 H1 F hretained hrho

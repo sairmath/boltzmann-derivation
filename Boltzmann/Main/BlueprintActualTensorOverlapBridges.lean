@@ -1,8 +1,10 @@
-import Boltzmann.Main.BlueprintTheoremOneContract
-import Boltzmann.Main.TheoremOneMassNormalization
-import Boltzmann.Estimates.PageSixtyTwo
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+module
+
+public import Boltzmann.Main.BlueprintTheoremOneContract
+public import Boltzmann.Main.TheoremOneMassNormalization
+public import Boltzmann.Estimates.PageSixtyTwo
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
 
 /-!
 # Actual terminal tensor and excluded-overlap endpoints for I4
@@ -17,6 +19,8 @@ The third field, `cumulantsFrom63`, is not constructed here. The final actual
 record constructor is the single consumer of these two endpoints; the native
 Proposition 6.1 producer and the actual cumulant estimate remain distinct.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

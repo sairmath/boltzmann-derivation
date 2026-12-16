@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftBranchCarriers
+module
+
+public import Boltzmann.Molecule.Section14GraftBranchCarriers
 
 /-! # Proposition 14.4: original branch endpoints and port uniqueness -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem bond_top_port (branch : Section14TreeBranchClass) (edge : Edge branch)
             treeClass.out.1.wellFormed.nonemptyEndsHaveOnePort .top fixed).mp top
         exact ⟨port, (treeClass.out.1.data.incidence.mem_portsOfEdge _ port).mp member, side⟩
       · have original : treeClass.out.1.data.incidence.edgeForm edge = .bond := by
-          simpa only [edgeForm, if_neg incoming] using bond
+          simpa only [edgeForm, ite_eq_right incoming] using bond
         exact ⟨treeClass.out.1.wellFormed.bondOrientation.portOnSide ⟨edge, original⟩ .top,
           treeClass.out.1.wellFormed.bondOrientation.portEdge_portOnSide ⟨edge, original⟩ .top,
           treeClass.out.1.wellFormed.bondOrientation.portSide_portOnSide ⟨edge, original⟩ .top⟩
@@ -102,7 +106,7 @@ theorem bond_bottom_port (branch : Section14TreeBranchClass) (edge : Edge branch
   | some branch =>
       obtain ⟨n, treeClass⟩ := branch
       have original : treeClass.out.1.data.incidence.edgeForm edge = .bond := by
-        simpa only [edgeForm, if_neg notIncoming] using bond
+        simpa only [edgeForm, ite_eq_right notIncoming] using bond
       exact ⟨treeClass.out.1.wellFormed.bondOrientation.portOnSide ⟨edge, original⟩ .bottom,
         treeClass.out.1.wellFormed.bondOrientation.portEdge_portOnSide ⟨edge, original⟩ .bottom,
         treeClass.out.1.wellFormed.bondOrientation.portSide_portOnSide ⟨edge, original⟩ .bottom⟩
@@ -118,7 +122,7 @@ theorem nonempty_port_unique (branch : Section14TreeBranchClass) (edge : Edge br
   | some branch =>
       obtain ⟨n, treeClass⟩ := branch
       have original : treeClass.out.1.data.incidence.edgeForm edge = .nonemptyEnd status := by
-        simpa only [edgeForm, if_neg notIncoming] using form
+        simpa only [edgeForm, ite_eq_right notIncoming] using form
       change ∃! port : treeClass.out.1.data.incidence.Port, treeClass.out.1.data.incidence.portEdge port = edge
       simpa only [RawIncidence.mem_portsOfEdge] using
         (Finset.card_eq_one_iff_existsUnique.mp

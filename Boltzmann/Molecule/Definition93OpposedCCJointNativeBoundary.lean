@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SerialOutputNativeBoundary
-import Boltzmann.Molecule.Definition93OpposedCCJointSurface
+module
+
+public import Boltzmann.Molecule.Definition73SerialOutputNativeBoundary
+public import Boltzmann.Molecule.Definition93OpposedCCJointSurface
 
 /-!
 # Original opposed C/C joint source in actual native boundary coordinates
@@ -20,6 +22,8 @@ diagonal is removed only under original native time volume. This whole
 joint law is not an identity at every prescribed boundary, an unrestricted
 physical Delta interpretation, or the full Proposition 9.3 estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

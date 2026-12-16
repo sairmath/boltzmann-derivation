@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PenroseOperatorBridge
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.HardSphere.PenroseOperatorBridge
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Carrier-exact naturality of equation (5.29)
@@ -24,6 +26,8 @@ acts on the normalized carrier of every `Definition57OneLayerMolecule`.
 Constructing the three component families and their covariance laws from
 the retained construction remains a separate geometric and dynamical task.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

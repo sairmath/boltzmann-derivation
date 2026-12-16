@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.CanonicalCReductionIncidence
-import Boltzmann.Molecule.FullIncidenceReconstructionWithLinks
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+module
+
+public import Boltzmann.Molecule.CanonicalCReductionIncidence
+public import Boltzmann.Molecule.FullIncidenceReconstructionWithLinks
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 
 /-!
 # Incidence comparison of actual C reductions with original links
@@ -20,6 +22,8 @@ raw incidence and physical clock/particle compatibility; original layer,
 root and link-endpoint compatibility must be established separately before
 claiming a molecule-data isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

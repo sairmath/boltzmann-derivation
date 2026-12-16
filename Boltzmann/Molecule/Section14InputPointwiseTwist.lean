@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardFixedTopPointwise
-import Boltzmann.Molecule.Section14InputFixedTopTwist
+module
+
+public import Boltzmann.Molecule.Section14BackwardFixedTopPointwise
+public import Boltzmann.Molecule.Section14InputFixedTopTwist
 
 /-!
 # Proposition 14.2: the literal signed input at every fixed top
@@ -15,6 +17,8 @@ These are the existing regular retained kernels. Physical prescribed-flow
 identification and descent of actual integral values to the original
 molecule classes remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
+module
+
+public import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
 
 /-!
 # Edge arities for a canonical raw O-deletion target
@@ -8,6 +10,8 @@ well-formedness.  It assumes only a source `LinePathWellFormed` certificate
 and the exact raw surgery package.  In particular, it does not assume target
 well-formedness.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

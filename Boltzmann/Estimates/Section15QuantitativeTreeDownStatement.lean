@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeDownProducer
-import Boltzmann.Estimates.Section15QuantitativeTreeAssembly
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeDownProducer
+public import Boltzmann.Estimates.Section15QuantitativeTreeAssembly
 
 /-!
 # Section 15 trees: the DOWN branch statement and the class statement
@@ -25,6 +27,8 @@ of `Section15ClassStatement` itself: the literal qualifications, the root cap,
 Nonclaims: GAIN's caps statement is a premise, not proved here; nothing about
 the Section 9.2 rate, Proposition 6.3 or equation (3.20) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

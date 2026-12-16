@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenrose
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenrose
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Literal ordered-carrier renaming for rooted Penrose data
@@ -24,6 +26,8 @@ This is only the early generic renaming spine. It does not prove distance,
 parent-choice, selection, forbidden/AL-prime, or physical multiplier/operator
 naturality, and it does not define a physical algorithm by pullback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

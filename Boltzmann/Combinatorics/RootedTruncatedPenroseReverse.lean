@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseFiber
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseFiber
 
 /-!
 # Reverse fibers of the rooted and truncated Penrose map
@@ -9,6 +11,8 @@ the previously operated components and the breadth-first choices through
 the stopping component, while clause (6) prevents an outside cluster from
 being discovered before the last retained cluster.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 
@@ -147,7 +151,7 @@ theorem case2Potential_step
       data.rootComponentVertices F boundary.r0
   · by_cases hsecond : second ∈
         data.rootComponentVertices F boundary.r0
-    · simp only [case2Potential, if_pos hfirst, if_pos hsecond]
+    · simp only [case2Potential, ite_eq_left hfirst, ite_eq_left hsecond]
       by_contra hnotLe
       have hgap : data.rootDistance F boundary.r0 first + 2 ≤
           data.rootDistance F boundary.r0 second := by omega
@@ -174,7 +178,7 @@ theorem case2Potential_step
         data.rootDistance F boundary.r0 second,
         first, hfirstThrough, second, hsecondThrough,
         hfirstLayer, hsecondLayer, Or.inl hgap, hconnects⟩
-    · simp only [case2Potential, if_pos hfirst, if_neg hsecond]
+    · simp only [case2Potential, ite_eq_left hfirst, ite_eq_right hsecond]
       by_contra hnotLe
       have hlower : data.rootDistance F boundary.r0 first <
           boundary.q0 - 1 := by omega
@@ -205,7 +209,7 @@ theorem case2Potential_step
               hlower, hfirstLayer⟩)⟩
   · by_cases hsecond : second ∈
         data.rootComponentVertices F boundary.r0
-    · simp only [case2Potential, if_neg hfirst, if_pos hsecond]
+    · simp only [case2Potential, ite_eq_right hfirst, ite_eq_left hsecond]
       have hheight := data.rootDistance_le_q0_of_mem_case2
         boundary hsecond
       omega
@@ -410,7 +414,7 @@ theorem previousComponentPotential_step_case2
   · have hsecond : second ∈ data.rootComponentVertices F root :=
       data.previousRootComponent_closed_under_edge_case2
         E G boundary hGE hdisjoint hroot hfirst edge.2 hconnects
-    simp only [previousComponentPotential, if_pos hfirst, if_pos hsecond]
+    simp only [previousComponentPotential, ite_eq_left hfirst, ite_eq_left hsecond]
     by_contra hnotLe
     have hgap : data.rootDistance F root first + 2 ≤
         data.rootDistance F root second := by omega

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Actual descendant energy cancels to the original bottom boundary
@@ -25,6 +27,8 @@ in(9.87) follows from the elementary norm inequality alone. Such a finite
 constant can be retained in the later exponential estimate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

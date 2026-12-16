@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeKernelGain
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeKernelGain
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Opposed O/C and O/O native kernels with every-boundary gains
@@ -16,6 +18,8 @@ threshold, complete p+3 exponent and literal paper alternatives.
 No pointwise identification with a separately chosen incoming kernel,
 restriction of an outer null set, or arbitrary ancestor/tail law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

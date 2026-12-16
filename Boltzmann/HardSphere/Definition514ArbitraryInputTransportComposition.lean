@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
-import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorIntegral
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+public import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorIntegral
 
 /-!
 # Two genuine component transports on arbitrary ambient inputs
@@ -22,6 +24,8 @@ nor claims an ambient associated/Penrose operator factorization. The stronger
 legacy universal-summability assumption is not confused with injectivity on
 the indicator support. No two operators are commuted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

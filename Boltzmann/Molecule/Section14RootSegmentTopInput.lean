@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentTopVolume
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentTopVolume
 
 /-!
 # The precise top input for the native root-segment backward comparison
@@ -9,6 +11,8 @@ other top variables follow the actual volume-preserving complementary
 chart. This identifies the exact inputs of the two independently defined
 backward kernels, without assuming equality of those kernels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

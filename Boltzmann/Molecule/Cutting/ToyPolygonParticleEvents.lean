@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonCollisionOccurrences
-import Boltzmann.Molecule.Cutting.ToyPolygonAdmissible
-import Boltzmann.Molecule.Cutting.ToySortedParticleFreeFlight
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonCollisionOccurrences
+public import Boltzmann.Molecule.Cutting.ToyPolygonAdmissible
+public import Boltzmann.Molecule.Cutting.ToySortedParticleFreeFlight
 
 /-!
 # Exact native polygon events of each original physical rank
@@ -14,6 +16,8 @@ particle's free-flight law, even when other particles collide there.
 All event indices, actual pair times and particle labels are unchanged.
 The bound is chosen before the dimension, direction and sphere diameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

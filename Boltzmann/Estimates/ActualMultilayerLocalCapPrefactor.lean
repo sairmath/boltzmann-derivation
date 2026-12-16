@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualLayerLocalCapPrefactor
-import Boltzmann.Estimates.ActualPointwiseLayerClockProduct
-import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
+module
+
+public import Boltzmann.Estimates.ActualLayerLocalCapPrefactor
+public import Boltzmann.Estimates.ActualPointwiseLayerClockProduct
+public import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
 
 /-!
 # One multilayer prefactor from the original local cluster caps
@@ -27,6 +29,8 @@ Gaussian/logarithmic absorption and the entire printed Proposition9.8
 remain separate consumers.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,7 +106,7 @@ theorem exists_multilayer_local_cap_prefactor
     (localLaw layer).2.1
   refine ⟨removed, ∏ layer : AtomLayer data.layers.bounds, coefficient layer,
     Finset.sum_le_sum (fun layer _ => (localLaw layer).1),
-    Finset.one_le_prod (fun layer _ => coefficientOne layer), ?_, ?_⟩
+    Finset.one_le_prod₀ (fun layer _ => coefficientOne layer), ?_, ?_⟩
   · intro d velocity V vNonnegative speedBound localEnergy oCopy
     let incoming (atom : data.incidence.Atom) : ℝ :=
       1 + ‖velocity ((presentations atom).bottomEdgeAtSlot 0) -
@@ -151,7 +155,7 @@ theorem exists_multilayer_local_cap_prefactor
       _ ≤ ∏ layer : AtomLayer data.layers.bounds,
           ((1 + 2 * V) ^ (removed layer).card * coefficient layer *
             Real.exp (c * (1 + 8 * (rho : ℝ)) * boundary layer)) :=
-        Finset.prod_le_prod (fun layer _ => Finset.prod_nonneg fun atom _ => by
+        Finset.prod_le_prod₀ (fun layer _ => Finset.prod_nonneg fun atom _ => by
           dsimp only [incoming]
           positivity) (fun layer _ => perLayer layer)
       _ = (1 + 2 * V) ^ (∑ layer : AtomLayer data.layers.bounds, (removed layer).card) *

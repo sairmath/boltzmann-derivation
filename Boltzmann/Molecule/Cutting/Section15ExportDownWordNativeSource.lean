@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15WordNativeSource
-import Boltzmann.Molecule.Cutting.Section15ExportDownSelection
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBPrimitive
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBLongGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WordNativeSource
+public import Boltzmann.Molecule.Cutting.Section15ExportDownSelection
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBPrimitive
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBLongGrowth
 
 /-!
 # Section 15 DOWN exports: Proposition 15.1 on the word component with the (9.23) gaps
@@ -21,6 +23,8 @@ the actual E-word component, the native tree of Proposition 15.1 has the full
 Nonclaims: nothing about the class molecule, a word or Proposition 6.3 is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

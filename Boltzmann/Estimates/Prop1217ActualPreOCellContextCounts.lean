@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualPreOSparseFarSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPreOSparseFarSplitting
 
 /-!
 # Actual Definition9.4 counts on each original-domain support cell
@@ -11,6 +13,8 @@ and its count bound. No larger substitute support or separately chosen
 cutting is used. Nonemptiness is explicit; empty cells stay in the full
 partition and have the separately proved zero original integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

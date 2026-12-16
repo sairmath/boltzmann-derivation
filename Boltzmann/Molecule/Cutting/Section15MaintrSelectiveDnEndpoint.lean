@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreActual
 
 /-!
 # The exact original saved endpoint for selective MAINTRDN
@@ -10,6 +12,8 @@ refinement leaves the same original fixed molecule and composed reader.
 The record equality and endpoint identity retain literal ordered cuts,
 not merely their atom union or final cardinality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,7 @@ theorem section15MaintrSelectiveDn_outer_records
   | @cons S T V op steps step tail ih =>
     have nonempty := step.atoms_nonempty.ne_empty
     simp only [List.map_cons, section15MaintrDnOriginalActions, M.section15UnreverseAction_atoms,
-      List.filter_cons, decide_eq_true nonempty, if_true, section15GrowthOriginalRecords]
+      List.filter_cons, decide_eq_true nonempty, ite_true, section15GrowthOriginalRecords]
     congr 1
     simpa only [step.remaining_eq, section15MaintrDnOriginalActions,
       M.section15UnreverseAction_atoms] using ih

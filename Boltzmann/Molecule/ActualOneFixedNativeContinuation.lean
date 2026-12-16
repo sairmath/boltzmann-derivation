@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalNativeOContinuation
-import Boltzmann.Molecule.ActualTerminalNativeContinuationReadback
+module
+
+public import Boltzmann.Molecule.ActualTerminalNativeOContinuation
+public import Boltzmann.Molecule.ActualTerminalNativeContinuationReadback
 
 /-!
 # Actual one-fixed O vector sampling with the complete continuation
@@ -16,6 +18,8 @@ contact operator application. It does not assert a radial/contact law, a
 profile limit, or the full (9.66). The same-tag branch is not discarded.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

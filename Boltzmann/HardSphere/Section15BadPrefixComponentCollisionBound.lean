@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15ActualComponentCollisionBound
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
-import Boltzmann.Molecule.Cutting.Section15BadPrefixAfterEvent
+module
+
+public import Boltzmann.HardSphere.Section15ActualComponentCollisionBound
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixAfterEvent
 
 /-!
 # The actual G bound for a genuine original-history prefix component
@@ -18,6 +20,8 @@ event. It requires no grid reduction, free continuation, prescribed
 indicator, or almost-everywhere specialization. In particular it does not
 assert physical realizability for every term of the enlarged (3.20) sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

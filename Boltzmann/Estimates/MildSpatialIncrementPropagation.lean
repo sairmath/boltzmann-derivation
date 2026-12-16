@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
-import Boltzmann.Estimates.SpatialIncrementNormPreliminary
-import Boltzmann.Estimates.FreeTransportBolNorm
-import Boltzmann.Estimates.ENNHalfSingularConversion
+module
+
+public import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
+public import Boltzmann.Estimates.SpatialIncrementNormPreliminary
+public import Boltzmann.Estimates.FreeTransportBolNorm
+public import Boltzmann.Estimates.ENNHalfSingularConversion
 
 /-!
 # Actual ordinary small-shift propagation for a specified mild density
@@ -25,6 +27,8 @@ norm bound. No evolving increment norm, time integrability, desired Volterra
 inequality, derivative continuity, Gaussian reserve or new density is assumed.
 This is an increment estimate only, not a gradient or complete (A.5) claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

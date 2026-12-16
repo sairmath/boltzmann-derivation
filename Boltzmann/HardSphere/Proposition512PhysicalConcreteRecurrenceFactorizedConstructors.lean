@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceDynamicsConstructors
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactFlowNaturality
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceDynamicsConstructors
 
 /-!
 # Factorized equation-(5.29) constructors for Proposition 5.12
@@ -16,6 +18,8 @@ assembly is constructed here; all such data remain explicit.  The regular
 Definition-5.11 chart descent is supplied downstream by equation (5.15) and
 finite-coordinate density covariance.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

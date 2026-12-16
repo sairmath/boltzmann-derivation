@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RegularCUnionRealization
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluingComponents
+module
+
+public import Boltzmann.HardSphere.Section5RegularCUnionRealization
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluingComponents
 
 /-!
 # Recover the marked summands of an arbitrary printed pair
@@ -9,6 +11,8 @@ summand with the components owning external physical labels.
 Transporting that criterion along a physical isomorphism identifies the
 actual trace restrictions. No prior realized-pair premise is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

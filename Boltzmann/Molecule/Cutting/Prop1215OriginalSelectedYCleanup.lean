@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedYCleanup
-import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
-import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedYCleanup
+public import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
+public import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
 
 /-!
 # The original selected Y supplies its own upper attachments
@@ -11,6 +13,8 @@ physical crossing geometry and original line order supply uniqueness.
 The same actual band prefix and cleanup retain every original-N count.
 Neither forestY nor either upper attachment clause is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

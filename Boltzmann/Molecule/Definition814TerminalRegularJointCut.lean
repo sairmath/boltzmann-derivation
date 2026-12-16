@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
 
 /-!
 # Actual regular-source joint law after a terminal all-C cut
@@ -14,6 +16,8 @@ ends; the actual selection is one terminal atom and all original atoms are
 C. No fullness, finite-mass, support or cut-measure premise is introduced.
 This does not identify unrestricted Delta or general Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

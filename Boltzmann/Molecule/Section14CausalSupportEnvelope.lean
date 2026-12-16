@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The causal support factor for unselected Section 14 terminals
@@ -9,6 +11,8 @@ is unchanged by every later-terminal substitution. Its consumer is the
 normal-terminal reverse integration needed alongside the selected gains
 in (14.28)/P6.1. No source factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ private theorem measurableSet_box (d : ℕ) (terminal : TerminalComponent tree) 
   · exact (measurableSet_definition73RealAssociatedTimeDomain _ _).preimage measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d (terminalData tree terminal).incidence |
       ∀ edge, ‖(state.1 edge).1 - centers edge‖ ≤ radius ∧ ‖(state.1 edge).2‖ ≤ speed}
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro edge
     have position : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d
@@ -87,7 +91,7 @@ theorem le_envelope (d : ℕ) (terminal : TerminalComponent tree) (tau : Positiv
     |q state| ≤ envelope tree d terminal tau centers radius speed state := by
   by_cases nonzero : q state ≠ 0
   · have member : originalRead tree d terminal state ∈ box tree d terminal tau centers radius speed := support state nonzero
-    rw [envelope, if_pos member]
+    rw [envelope, ite_eq_left member]
     exact bound state
   · have zero : q state = 0 := not_not.mp nonzero
     rw [zero, abs_zero]

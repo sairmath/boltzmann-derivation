@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Boltzmann.Molecule.Definition73ScheduledOriginalOSerialReadback
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Boltzmann.Molecule.Definition73ScheduledOriginalOSerialReadback
 
 /-!
 # The original mixed fixed carrier of a sole O atom
@@ -25,6 +27,8 @@ allowed. This is a genuine joint identity, not a physical Delta assertion,
 an every-mixed-fixed conditional uniqueness theorem, or a normalization
 or evaluation estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

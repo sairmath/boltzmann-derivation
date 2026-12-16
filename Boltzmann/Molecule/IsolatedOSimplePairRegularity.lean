@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.IsolatedOSimplePairOrientation
+module
+
+public import Boltzmann.Molecule.IsolatedOSimplePairOrientation
 
 /-!
 # Line paths and regularity after exchanging one O simple pair
@@ -16,6 +18,8 @@ or target well-formedness premise is added. Layer/link data and measures are
 not constructed here; these are the precise raw structural conclusions.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

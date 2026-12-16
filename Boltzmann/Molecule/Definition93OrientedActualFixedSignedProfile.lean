@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopEvaluation
-import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopEvaluation
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSourcePair
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # The actual anchored G signed profile: integrability, bound and nonzero support
@@ -27,6 +29,8 @@ no-empty premise is needed for this result (the separate pair-seed witness
 retains its own no-empty hypothesis). This is not an identification of
 every original mixed-fixed fiber, physical Delta or weak contact indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

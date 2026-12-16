@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MarkedActualInputProduct
-import Boltzmann.HardSphere.Section5RetainedNativeContraction
-import Boltzmann.HardSphere.Section5ActualCorrelationMarkedInput
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualInputProduct
+public import Boltzmann.HardSphere.Section5RetainedNativeContraction
+public import Boltzmann.HardSphere.Section5ActualCorrelationMarkedInput
 
 /-!
 # The original retained operator in marked native coordinates
@@ -11,6 +13,8 @@ then gives the actual marked component product on native output measure.
 The original retained contraction supplies joint L1 for the next nonroot
 integral; no exceptional fixed complementary slice is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -38,13 +42,14 @@ variable {d : ℕ}
 private def nativeChart : Configuration d (whole split small).molecule.data.incidence.lineCount ≃ᵐ
     Configuration d (original split).molecule.data.incidence.lineCount where
   toEquiv := (rootedIso split small roots).dataIso.configurationEquiv d
-  measurable_toFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
-  measurable_invFun := measurable_pi_lambda _ (fun _ => measurable_pi_apply _)
+  measurable_toFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
+  measurable_invFun := Measurable.of_eval (fun _ => measurable_pi_apply _)
 
 private theorem nativeChart_preserving : MeasurePreserving (nativeChart (d := d) split small roots) := by
   let iso := (rootedIso split small roots).dataIso
   convert volume_measurePreserving_piCongrLeft
-    (fun _ : Fin (original split).molecule.data.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1 <;> rfl
+    (fun _ : Fin (original split).molecule.data.incidence.lineCount => PhasePoint d) iso.lineFinEquiv.symm using 1
+  rfl
 
 private theorem nativeChart_read (initial : Definition51FullConfiguration d N) :
     nativeChart split small roots

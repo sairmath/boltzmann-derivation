@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Absorbing the original exceptional-tail loss
@@ -10,6 +12,8 @@ epsilon loss while retaining the actual atom cutoff `m + 1 ≥ Lambda ell`.
 The layer width is fixed before the epsilon threshold; no smallness of
 the width is inferred from the parameter structure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIncidence
-import Boltzmann.Molecule.Cutting.ToyPathCandidateAtomEvents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIncidence
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateAtomEvents
 
 /-!
 # Complete original line traversals and their actual velocity events
@@ -11,6 +13,8 @@ lines. The actual collision correspondence and exact participation identity
 then classify every velocity event of each original particle in the window.
 No count-selected incidence or maximal-piece correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

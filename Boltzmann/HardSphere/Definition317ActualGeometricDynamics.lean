@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.HardSphere.AlexanderWellDefinedness
-import Boltzmann.HardSphere.AdmissibleHistoryReindex
-import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
+public import Boltzmann.HardSphere.AdmissibleHistoryReindex
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
 
 /-!
 # Constructed dynamics for the geometric Definition-3.17 property
@@ -19,6 +21,8 @@ lowest-layer-one and time-blind-replay acceptance are not hypotheses.
 The local atom layers are read by the geometric relative certificate.
 No equality with the old replay is claimed or needed for this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

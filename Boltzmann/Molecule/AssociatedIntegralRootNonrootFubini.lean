@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Fubini for the root/non-root split of a molecule configuration
@@ -19,6 +21,8 @@ This file makes the root/non-root split `splitMoleculeConfiguration` a
 measure-preserving measurable equivalence and proves that almost-everywhere
 statement for an arbitrary integrable function of the full configuration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,8 +82,7 @@ theorem measurePreserving_moleculeConfigurationSplitMeasurableEquiv :
         (volume : Measure (MoleculeNonrootConfiguration d data))) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : data.incidence.Line ↦ Boltzmann.PhasePoint d)
-      (fun _ ↦ (volume : Measure (Boltzmann.PhasePoint d))) data.layers.IsRootLine using 1 <;>
-      rfl
+      (fun _ ↦ (volume : Measure (Boltzmann.PhasePoint d))) data.layers.IsRootLine using 1
   exact hcongr.trans hsplit
 
 /-- **Fubini for the associated integral.**  An integrable function of the

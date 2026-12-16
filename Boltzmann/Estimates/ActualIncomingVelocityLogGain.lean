@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original incoming-pair velocity logarithmic gain
@@ -32,6 +34,8 @@ transfer, unrestricted Delta or complete Proposition 9.2 is asserted.
 An epsilon-dependent tau requires a separate uniform bound before the
 threshold can be made epsilon-independent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

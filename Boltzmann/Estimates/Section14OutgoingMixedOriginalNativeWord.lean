@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OutgoingMixedNativeTail
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeJointKernel
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Estimates.Section14OutgoingMixedNativeTail
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedNativeJointKernel
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # The original outgoing mixed source on its actual native cut word
@@ -12,6 +14,8 @@ from both complete outputs. The only AE readback used belongs to this
 particular free fiber; no independent copied parameter is sampled.
 Consumer: mixed33A SAME-Q integration in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

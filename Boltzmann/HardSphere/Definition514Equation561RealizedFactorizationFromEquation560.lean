@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightFactorization
-import Boltzmann.HardSphere.Definition514Equation561OrbitConstantCompatibility
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
-import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightFactorization
+public import Boltzmann.HardSphere.Definition514Equation561OrbitConstantCompatibility
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+public import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
 
 /-!
 # Equations (5.59)-(5.61) from component factorization and data covariance
@@ -29,6 +31,8 @@ instances of (5.15), which are stronger than the printed order-preserving
 statement. This file does not prove them for the actual Penrose operator;
 its product and orbit conclusions must retain that qualification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,8 +120,8 @@ def Definition514Equation561PermutationRobustExactFComponentReconstruction.singl
         (some (reconstruction.discardedRootEquiv root))) where
   dataIso := (reconstruction.singleIso root).dataIso
   previous_mem_map := fun _ => by
-    simp [definition514Equation561RealizedMarkedComponent,
-      definition514CanonicalSingleEmptyMarkedComponent]
+    simp only [definition514Equation561RealizedMarkedComponent, Subtype.coe_eta,
+      definition514CanonicalSingleEmptyMarkedComponent, Finset.notMem_empty]
 
 /-- The discarded evaluation points correspond: the single component is read
 at `z_r`, where `r` is the ambient label of its root. -/

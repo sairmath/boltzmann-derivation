@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
-import Boltzmann.Molecule.Definition73ScheduledFrontierInput
+module
+
+public import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
+public import Boltzmann.Molecule.Definition73ScheduledFrontierInput
 
 /-!
 # Recover mixed incidence from the same chronological branch data
@@ -9,6 +11,8 @@ slots. The existing frontier theorem recovers every incoming edge from the
 same schedule and physical branch owners, including empty particle lines.
 This is finite incidence reconstruction, with no dynamical premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

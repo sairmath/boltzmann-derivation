@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14ClusterNativeCEmbedding
-import Boltzmann.Molecule.Section14ExactClusterSourceEmbedding
-import Boltzmann.Molecule.ActualSkeletonRawRankBound
-import Boltzmann.Molecule.Section14TreeParticleCount
+module
+
+public import Boltzmann.Molecule.Section14ClusterNativeCEmbedding
+public import Boltzmann.Molecule.Section14ExactClusterSourceEmbedding
+public import Boltzmann.Molecule.ActualSkeletonRawRankBound
+public import Boltzmann.Molecule.Section14TreeParticleCount
 
 /-!
 # Original exact cluster rank survives in the actual Choice 2 free output
@@ -12,6 +14,8 @@ physical NoTwo and vertex injectivity prove the edge map injective.
 The existing multigraph rank embedding theorem and C-skeleton/raw rank
 comparison give the required original-to-native recollision lower bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

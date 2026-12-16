@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualGlobalThinAssembly
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.Cutting.Prop1213Bounds
+module
+
+public import Boltzmann.Estimates.ActualGlobalThinAssembly
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.Cutting.Prop1213Bounds
 
 /-!
 # Actual zero thin fibers retain whole physical-layer components
@@ -11,6 +13,8 @@ original physical-layer bond. Thus the original zero fiber is bond-closed
 and its induced atom components inject into the physical-layer components.
 No zero-fiber component-count hypothesis is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

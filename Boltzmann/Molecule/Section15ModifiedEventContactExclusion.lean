@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15SelectedTimeOtherPairNullity
-import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+module
+
+public import Boltzmann.Molecule.Section15SelectedTimeOtherPairNullity
+public import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
 
 /-!
 # Every finite actual modified event avoids every other radius contact AE
@@ -18,6 +20,8 @@ trajectory selection, all-time exceptional-set union, molecular source
 or newly assumed Alexander conclusion is used. This does not construct
 a certificate, and makes no assertion on exceptional initial states.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

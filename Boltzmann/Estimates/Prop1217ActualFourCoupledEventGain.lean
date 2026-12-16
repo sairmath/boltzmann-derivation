@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableGain
-import Boltzmann.Estimates.Prop1217ActualThreeCoupledNormalBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentFourMeasurableGain
+public import Boltzmann.Estimates.Prop1217ActualThreeCoupledNormalBound
 
 /-!
 # Actual Four three-way gain for complete coupled original/native tests
@@ -16,6 +18,8 @@ Native event witnesses and physical support are still parameters here;
 no identification of the correlated complement with the canonical fixed
 tail, or completed global estimate, is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

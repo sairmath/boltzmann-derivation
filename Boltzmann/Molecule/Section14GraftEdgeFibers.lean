@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftRootTraversal
+module
+
+public import Boltzmann.Molecule.Section14GraftRootTraversal
 
 /-! # Proposition 14.4: exact original particle-edge fibers in the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,14 +68,14 @@ theorem edgesOfLine_eq (line : (Section14GraftBranch.source (branches slot)).Lin
   rw [RawIncidence.mem_edgesOfLine, edge_owner_cases]
   simp only [Finset.mem_union, Finset.mem_image, RawIncidence.mem_edgesOfLine]
   by_cases root : line = Section14GraftBranch.sourceLineEquiv (branches slot) (Section14GraftBranch.rootLine (branches slot))
-  · simp only [root, if_pos, Finset.mem_singleton, and_true]
+  · simp only [root, ite_eq_left, Finset.mem_singleton, and_true]
     apply or_congr ?_ Iff.rfl
     constructor
     · rintro ⟨original, equal, owner⟩
       exact ⟨original, owner, equal.symm⟩
     · rintro ⟨original, owner, equal⟩
       exact ⟨original, equal.symm, owner⟩
-  · simp only [root, if_false, Finset.notMem_empty, and_false, or_false]
+  · simp only [root, ite_false, Finset.notMem_empty, and_false, or_false]
     constructor
     · rintro ⟨original, equal, owner⟩
       exact ⟨original, owner, equal.symm⟩
@@ -92,7 +96,7 @@ theorem mapWalk_covers {incoming top : (Section14GraftBranch.source (branches sl
     (notRoot : line ≠ Section14GraftBranch.sourceLineEquiv (branches slot) (Section14GraftBranch.rootLine (branches slot))) :
     (mapWalk branches kind slot walk).edges.toFinset =
       (incidence branches kind).edgesOfLine (oldLine branches kind slot line) := by
-  rw [mapWalk_edges, mapped_edge_finset, cover, edgesOfLine_eq, if_neg notRoot, Finset.union_empty]
+  rw [mapWalk_edges, mapped_edge_finset, cover, edgesOfLine_eq, ite_eq_right notRoot, Finset.union_empty]
 
 /-- The extended root-particle traversal covers precisely the full graft
 fiber, including the newly appended top edge. -/
@@ -106,7 +110,7 @@ theorem appendRootWalk_covers {incoming top : (Section14GraftBranch.source (bran
       (incidence branches kind).edgesOfLine
         (oldLine branches kind slot
           (Section14GraftBranch.sourceLineEquiv (branches slot) (Section14GraftBranch.rootLine (branches slot)))) := by
-  rw [appendRootWalk_edges, List.toFinset_append, mapped_edge_finset, cover, edgesOfLine_eq, if_pos rfl]
+  rw [appendRootWalk_edges, List.toFinset_append, mapped_edge_finset, cover, edgesOfLine_eq, ite_eq_left rfl]
   rfl
 
 end

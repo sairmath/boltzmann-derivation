@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
-import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
-import Boltzmann.HardSphere.Section5ActualRootMarginalCoordinates
+module
+
+public import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
+public import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
+public import Boltzmann.HardSphere.Section5ActualRootMarginalCoordinates
 
 /-!
 # The actual finite coherent tensor input on the original particle labels
@@ -10,6 +12,8 @@ coherent cumulant on H and one-particle factors on its complement. Its
 permutation invariance reindexes this same sum, including the empty set.
 No expansion of the actual previous correlation is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -133,7 +137,7 @@ private theorem actualTensorTerm_integrable {d N : ℕ}
         (volume : Measure ({label : Definition46ParticleLabel N // ¬ selected label} → PhasePoint d))) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Definition46ParticleLabel N => PhasePoint d)
-      (fun _ => (volume : Measure (PhasePoint d))) selected using 1 <;> rfl
+      (fun _ => (volume : Measure (PhasePoint d))) selected using 1
   have joint := (splitMP.integrable_comp_emb split.measurableEmbedding).mpr (priorL1.mul_prod tensorL1)
   refine joint.congr (Filter.Eventually.of_forall fun initial => ?_)
   change prior (split initial).1 * tensor (split initial).2 = _
@@ -145,11 +149,11 @@ private theorem actualTensorTerm_integrable {d N : ℕ}
     change (∏ label, factor label) = _
     rw [← Fintype.prod_subtype_mul_prod_subtype selected factor]
     have selectedOne : (∏ label : {label : Definition46ParticleLabel N // selected label}, factor label.val) = 1 :=
-      Finset.prod_eq_one (fun label _ => if_pos label.property)
+      Finset.prod_eq_one (fun label _ => ite_eq_left label.property)
     rw [selectedOne, one_mul]
     apply Finset.prod_congr rfl
     intro label _
-    exact if_neg label.property
+    exact ite_eq_right label.property
   · rfl
 
 /-- Input L1 follows from the actual disjoint marked/complement coordinate

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingFreeContinuation
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingFreeContinuation
 
 /-!
 # Admissibility of the actual incoming free continuation
@@ -8,6 +10,8 @@ The finite strict incoming carrier, with the earlier cut inserted, is an
 explicit break set. This avoids assuming that an arbitrary discrete set
 stays discrete after inserting a possible accumulation point.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

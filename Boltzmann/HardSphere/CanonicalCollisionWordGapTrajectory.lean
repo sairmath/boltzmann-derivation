@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
-import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
-import Boltzmann.HardSphere.CanonicalCollisionWordParticleEvents
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
-import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
+public import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
+public import Boltzmann.HardSphere.CanonicalCollisionWordParticleEvents
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
+public import Boltzmann.HardSphere.CertifiedCutoffGoverningContinuation
 
 /-!
 # The actual incoming continuation on every original word gap
@@ -26,6 +28,8 @@ phase alignment, noGrid, noncollision at the original query, global
 collision-free interval, assembled-trajectory identity, maximal-piece
 bijection, layer or topological reduction is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -127,7 +131,7 @@ theorem historyFreeContinuation_eq_freeTransport_gapPhase
       particle time noPrior
     have phase : certificate.strictPastCollisionWordGapPhase regular ⟨particle, gap⟩ =
         initial particle := by
-      simp only [strictPastCollisionWordGapPhase, dif_pos zeroGap]
+      simp only [strictPastCollisionWordGapPhase, dite_eq_left zeroGap]
     rw [phase]
     exact reader
   · let previous : Fin (physicalCollisionWordTouchCount word particle) :=
@@ -156,7 +160,7 @@ theorem historyFreeContinuation_eq_freeTransport_gapPhase
     have phase : certificate.strictPastCollisionWordGapPhase regular ⟨particle, gap⟩ =
         certificate.strictPastOutgoingLinePhases (M := physicalCollisionWordRawIncidence regular.strictPastCollisionOrderedPairs) regular.strictPastCollisionWordLineLabeling
           regular previousIndex (physicalCollisionWordLineEquivIdentity word particle) := by
-      simp only [strictPastCollisionWordGapPhase, dif_neg zeroGap]
+      simp only [strictPastCollisionWordGapPhase, dite_eq_right zeroGap]
       rfl
     have actualLimit : Tendsto (fun atTime => certificate.trajectory atTime particle)
         (𝓝[Ioi start] start)

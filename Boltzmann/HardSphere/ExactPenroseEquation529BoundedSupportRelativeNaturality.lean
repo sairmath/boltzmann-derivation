@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedCommonDynamics
-import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalSplitRetainedPresentation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedCommonDynamics
+public import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalSplitRetainedPresentation
 
 /-!
 # Support-relative bounded naturality of equation (5.29)
@@ -22,6 +24,8 @@ does not prove that the physical split image is stable under every bounded
 relabeling, does not totalize outside that image, and makes no static
 exact-`F` coverage claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

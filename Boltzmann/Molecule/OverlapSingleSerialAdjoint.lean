@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OverlapJointAdjoint
+module
+
+public import Boltzmann.Molecule.Definition73OverlapJointAdjoint
 
 /-!
 # One serial-pair exchange in the actual O regular joint fiber
@@ -22,6 +24,8 @@ the unchanged regular kernel. It is not a normalization of every radial
 fiber, arbitrary finite-profile symmetry, fixed-end disintegration, or an
 identification of the unrestricted paper Delta or general operation law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

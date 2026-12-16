@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialBranchAssembly
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialDistinctLayerShortGain
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialBranchAssembly
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialDistinctLayerShortGain
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Original serial two-top signed bounds for the paper's two cases
@@ -27,6 +29,8 @@ the signed integral estimate. No L1, contact, source-law or AE premise is
 introduced, and no uniform logarithmic, unrestricted Delta or complete
 Proposition 9.3 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

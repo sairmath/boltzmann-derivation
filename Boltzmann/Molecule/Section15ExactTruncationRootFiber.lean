@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
-import Boltzmann.Molecule.Remark513Normalization
+module
+
+public import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
+public import Boltzmann.Molecule.Remark513Normalization
 
 /-!
 # Corrected truncation classes on the literal equation-(3.20) root fiber
@@ -18,6 +20,8 @@ therefore transports constructively to this fiber. Finiteness itself and
 the physical inequality (3.20) are separate obligations, not inputs hidden
 inside a claimed proof of that inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

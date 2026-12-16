@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15FinalCellPartition
-import Boltzmann.Molecule.CumulantFormula
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalCellPartition
+public import Boltzmann.Molecule.CumulantFormula
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Original logarithmic budget for the explicit profile family
@@ -12,6 +14,8 @@ The logarithmic-domain conditions are explicit, and follow from the
 original parameter record's positive terminal particle cap. No rank
 bound, native gain, or complete algorithm-subcase bound is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

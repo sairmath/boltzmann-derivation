@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor
 
 /-!
 # Weighted selected-edge majorant for the `H0`-filtered equation-(5.79) sum
@@ -47,6 +49,8 @@ almost-everywhere boundary convention is not strengthened to a pointwise
 statement, and no measurability, integrability, or sum-integral interchange
 is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -186,7 +190,7 @@ theorem
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     exact mul_le_mul_of_nonneg_left
       (hz H1 (Finset.mem_univ H1) F (Finset.mem_univ F))
       (by

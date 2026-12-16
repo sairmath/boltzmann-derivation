@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Original two-update readers without an all-bottom fixed-end assumption
@@ -19,6 +21,8 @@ original-test support transport in the new mixed-fixed O orientation.
 These algebraic readers require neither contact equations nor a measure,
 O-serial equality, positive radius or integrability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

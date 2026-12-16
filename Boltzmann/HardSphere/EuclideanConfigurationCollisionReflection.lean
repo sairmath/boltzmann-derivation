@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The actual full configuration collision in Euclidean coordinates
@@ -26,6 +28,8 @@ This is a deterministic algebraic bridge. No billiard trajectory record,
 selected-constraint collision bound, BFK input, profile bound or G0
 conclusion is assumed or constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

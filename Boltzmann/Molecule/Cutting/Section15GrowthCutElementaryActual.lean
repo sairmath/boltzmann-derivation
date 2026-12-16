@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutElementary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutElementary
 
 /-!
 # Complete output types for the Section 15 growth and initial phases
@@ -10,6 +12,8 @@ incidence maps, including all cuts after the activation partner was removed.
 Fullness remains an explicit working-carrier hypothesis. Elementary shape
 is not identified with physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,7 +60,8 @@ theorem section15GrowthCut_output_three
       (M.section15GrowthCutPhase m S added).1 := by
   induction added generalizing S data with
   | nil =>
-      simp only [section15GrowthCutPhase, List.map_nil, toyCutMainActions]
+      simp only [section15GrowthCutPhase]
+      rw [List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | cons n rest ih =>
       let op := M.section15GrowthCutAction m n S
@@ -88,7 +93,7 @@ theorem section15GrowthCut_output_three
         (M.toyCutMainActions allC S data wf stateMap
           (op :: (M.section15GrowthCutPhase m (S \ op.atoms) rest).1.map Prod.snd)).outputs
         ((S, op) :: (M.section15GrowthCutPhase m (S \ op.atoms) rest).1)
-      rw [toyCutMainActions, dif_neg nonempty]
+      rw [toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append head later
 
 /-- The named actual executor retains the same positionwise three-types. -/

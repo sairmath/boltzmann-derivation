@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

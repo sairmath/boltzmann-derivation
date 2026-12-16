@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
-import Boltzmann.Molecule.Definition73AssembledCompletedBeforeHistory
-import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
-import Boltzmann.Molecule.AllLineAtomPrefixClassification
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsReduction
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
+public import Boltzmann.Molecule.Definition73AssembledCompletedBeforeHistory
+public import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
+public import Boltzmann.Molecule.AllLineAtomPrefixClassification
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsReduction
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
 
 /-!
 # Actual relative prefix geometry retaining original end statuses
@@ -18,6 +20,8 @@ is proved inactive from the same original atoms' strict time windows and
 the query's upper endpoint. The original clock shift applies to phases and times.
 No fullness or consumed-free-end assumption is imposed on the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -140,7 +144,6 @@ private theorem exists_singleReduction {d : ℕ} {data : MoleculeData}
         (((auxiliary.layers.bounds.ellLo : ℝ) - 1) * (query.1 : ℝ))).symm state).2 =
       wf.linePathWellFormed.definition73AssembledTrajectory labels state.1 state.2 := by
     rw [zero, zeroClock]
-    rfl
   refine ⟨r.trajectoryCast same, ?_, ?_⟩
   · intro atom
     rw [AssociatedTopologicalReduction.trajectoryCast_events_eventTime]
@@ -166,11 +169,11 @@ private theorem clipped_time {data : MoleculeData} (atom : data.incidence.Atom)
       Icc (((min ell k - 1 : ℕ) : ℝ≥0) * tau) (((min ell k : ℕ) : ℝ≥0) * tau)
     else Icc (((ell - 1 : ℕ) : ℝ≥0) * tau) query)
   by_cases early : min ell k < ell
-  · rw [if_pos early]
+  · rw [ite_eq_left early]
     have unclipped : min ell k = k := by omega
     rw [unclipped, prev]
     exact window
-  · rw [if_neg early]
+  · rw [ite_eq_right early]
     have lowerIndex : ell - 1 ≤ k - 1 := by omega
     have lower : (((ell - 1 : ℕ) : ℝ≥0) * tau) ≤ (((k - 1 : ℕ) : ℝ≥0) * tau) :=
       mul_le_mul_of_nonneg_right (by exact_mod_cast lowerIndex) (show 0 ≤ tau from bot_le)

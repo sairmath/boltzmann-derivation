@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderPrescribedEdgePiece
-import Boltzmann.HardSphere.AlexanderIncomingCollisionBarrier
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedEdgePiece
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionBarrier
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # Injectivity of the genuine named-edge physical map
@@ -16,6 +18,8 @@ cardinality equality. Source LinePathWellFormed and ParentAcyclic remain
 explicitly consumed. No surjectivity onto the closed-horizon carrier, or
 comparison with the printed layered governing rule, is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

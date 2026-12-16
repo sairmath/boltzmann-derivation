@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderScatteringTimeShift
-import Boltzmann.HardSphere.AlexanderScatteringQuotientRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringTimeShift
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientRealization
 
 /-!
 # Invariance of the same scattering domain under all real times
@@ -11,6 +13,8 @@ scattering domain for every real shift. Neither integer-time invariance
 nor membership in a larger invariant carrier substitutes for this result.
 The domain still permits disjoint simultaneous matching collisions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

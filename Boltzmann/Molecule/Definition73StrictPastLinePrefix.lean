@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
-import Boltzmann.Molecule.Definition73LineTraversalPrefixReaders
-import Boltzmann.Molecule.Definition73FullTraversalChoiceIndependence
+module
+
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+public import Boltzmann.Molecule.Definition73LineTraversalPrefixReaders
+public import Boltzmann.Molecule.Definition73FullTraversalChoiceIndependence
 
 /-!
 # An actual strict-past line prefix and its complete real path
@@ -24,6 +26,8 @@ regularity, injective event-time map, nonnegative clock or target alignment
 is assumed. This is the nonempty selected-line branch only; no line/layer
 clamping, full target molecule, history oracle or prescribed law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

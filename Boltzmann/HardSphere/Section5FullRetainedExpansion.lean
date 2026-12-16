@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
-import Boltzmann.HardSphere.Section5FullErrorRetainedMajorant
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
+public import Boltzmann.HardSphere.Section5FullErrorRetainedMajorant
 
 /-!
 # Complete full retained domains in the actual Chapter-5 expansion
@@ -10,6 +12,8 @@ original actual error. Its absolute error is bounded by the own unsigned
 operators summed over every full printed error retained class. Neither
 outer domain is restricted by membership in an actual creation image.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

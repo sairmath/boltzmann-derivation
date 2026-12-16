@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514IntegrandFactorization
-import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedFlowFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514IntegrandFactorization
+public import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedFlowFactorization
 
 /-!
 # Labeled associated-transport factorization for Definition 5.14
@@ -17,6 +19,8 @@ is an equality of Penrose operator compositions on arbitrary inputs, and
 equation (5.60) also integrates the resulting expressions.  Neither equation
 nor Proposition 5.16 is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
-import Boltzmann.HardSphere.RootedPenroseEquation528ComponentSupports
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
+public import Boltzmann.HardSphere.RootedPenroseEquation528ComponentSupports
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
 
 /-!
 # Actual original retained and discarded geometric products
@@ -11,6 +13,8 @@ signed source operator separates into two genuine geometric fiber sums.
 The entire original paper/AL weight remains at the original input; moving
 its retained factors across the discarded operator is a subsequent step.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

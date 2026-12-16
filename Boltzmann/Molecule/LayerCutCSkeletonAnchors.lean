@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutOvConnectivity
-import Boltzmann.Molecule.LayerCutExactCAtoms
-import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
+module
+
+public import Boltzmann.Molecule.LayerCutOvConnectivity
+public import Boltzmann.Molecule.LayerCutExactCAtoms
+public import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
 
 /-!
 # Actual ordered C-skeleton anchors in a temporal cut
@@ -15,6 +17,8 @@ Source: Definitions 3.1, 3.5--3.13 and 3.18, printed pages 25--31, and
 the merge around (5.88), pages 57--58, of locked arXiv:2408.07818v3.
 No target skeleton correspondence or representative qualification is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

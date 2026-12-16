@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualLinkUniformInputsB
-import Boltzmann.Estimates.Section92ActualLinkTerminalFourB
-import Boltzmann.Estimates.Section92ActualLinkWeightedSectorB
-import Boltzmann.Estimates.Section92ActualTerminalFourCertificateB
-import Boltzmann.Estimates.Section92Eq954InputsB
-import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkUniformInputsB
+public import Boltzmann.Estimates.Section92ActualLinkTerminalFourB
+public import Boltzmann.Estimates.Section92ActualLinkWeightedSectorB
+public import Boltzmann.Estimates.Section92ActualTerminalFourCertificateB
+public import Boltzmann.Estimates.Section92Eq954InputsB
+public import Boltzmann.Estimates.Section92ActualOriginalPlusLogTubeRadius
 
 /-!
 # The link route of Section 9.2 assembled: the per-leaf sector input and Theorem 1
@@ -55,6 +57,8 @@ premise that is false in general. The live route is the deficit ledger
 (`Section92ActualLinkDeficitInputB`, `Section92ActualNinePointTwoDeficitBridge`),
 which reuses the threshold lemmas of this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

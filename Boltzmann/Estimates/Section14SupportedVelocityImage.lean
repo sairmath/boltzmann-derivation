@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedVelocityImage
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+module
+
+public import Boltzmann.Estimates.ActualSelectedVelocityImage
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
 
 /-!
 # P9.9 on the same supported Section 14 tally input
@@ -12,6 +14,8 @@ terminal velocity bounds. Original end radii, exact logarithmic loss and
 empty components remain. Only the selected collision normals are fixed.
 Consumer: the actual localized qCase estimate in (14.28), P6.1/Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

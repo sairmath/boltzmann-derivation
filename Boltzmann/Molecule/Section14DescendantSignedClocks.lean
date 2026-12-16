@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14DescendantNativeCoordinates
-import Boltzmann.Molecule.Section14SignedAngularClocks
+module
+
+public import Boltzmann.Molecule.Section14DescendantNativeCoordinates
+public import Boltzmann.Molecule.Section14SignedAngularClocks
 
 /-! # Proposition 14.4: original whole signed clocks in the actual independent child -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

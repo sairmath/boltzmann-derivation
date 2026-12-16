@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedForwardEventData
-import Boltzmann.HardSphere.Definition514LabeledAssociatedReverseReduction
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedForwardEventData
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedReverseReduction
 
 /-!
 # Exact pointwise Definition 5.14 associated-support factorization
@@ -15,6 +17,8 @@ This is a pointwise reduction-support equivalence, not the product of
 indicators in equation (5.59), the integral identity (5.60), or Proposition
 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

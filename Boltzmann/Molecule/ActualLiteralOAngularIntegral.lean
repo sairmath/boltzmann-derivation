@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualThreeOJointExtraction
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.ActualTerminalLiteralIntegral
-import Boltzmann.Molecule.Definition73IntermediateRegularSource
+module
+
+public import Boltzmann.Molecule.ActualThreeOJointExtraction
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.ActualTerminalLiteralIntegral
+public import Boltzmann.Molecule.Definition73IntermediateRegularSource
 
 /-!
 # Literal Q_M 1_P with one actual terminal O atom in angular coordinates
@@ -25,6 +27,8 @@ the remaining past/suffix operator by every native terminal operator or
 assert physical prescribed acceptance or full Proposition 8.18.
 Ignored draft; ROOT alone compiles and promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

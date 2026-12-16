@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.RealScaleTruncationSource
-import Boltzmann.Estimates.ActualLayerRecollisionBudget
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleTruncationSource
+public import Boltzmann.Estimates.ActualLayerRecollisionBudget
 
 /-!
 # Gaussian-feedback inputs from the original exceptional truncation top
@@ -11,6 +13,8 @@ The printed top cap 2 Gamma therefore supplies every top cluster cap.
 Lower-layer source caps remain unchanged. No top root/previous clause,
 regular-F membership or analytic estimate is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

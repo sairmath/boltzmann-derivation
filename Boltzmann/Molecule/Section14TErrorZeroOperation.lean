@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TErrorGeometry
-import Boltzmann.Molecule.Section14RegularizedGoodTree
+module
+
+public import Boltzmann.Molecule.Section14TErrorGeometry
+public import Boltzmann.Molecule.Section14RegularizedGoodTree
 
 /-!
 # The zero-source-rho error case of Section 14.3 Point 5
@@ -8,6 +10,8 @@ A genuine exact TError creation over rho-zero T has rho one, as proved
 from its actual carriers. Apply the existing complete physical DOWN tree
 on that very error molecule and obtain (14.30) in both subcases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

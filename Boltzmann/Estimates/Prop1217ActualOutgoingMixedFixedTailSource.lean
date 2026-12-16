@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedFixedTailBoundary
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedFixedTailBoundary
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Native source for the actual outgoing mixed O fixed tail
@@ -13,6 +15,8 @@ fixed/state joint law is proved using presentation invariance, without
 changing fixed flags. This prepares the actual same-free anchored source
 composition; it does not itself assert that composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

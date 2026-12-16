@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMacroGoodness
-import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMacroGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Goodness of each actual macro output on one original support
@@ -12,6 +14,8 @@ original refinement entry. The proof transports atom layers and all port
 coordinates from the current source state; it introduces no new goodness
 premise and never replaces the shared source support by a product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+module
+
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestDynamics
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
 
 /-!
 # The actual first-layer BODY event after initial-link attachment
@@ -10,6 +12,8 @@ initial links.  Its actual particle set, finite line chart, trajectory,
 reduction segments and event clocks are retained.  These are the BODY
 and ordered-contact readers used by the corrected first PAPER step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Section14FirstPairWitness
-import Boltzmann.Molecule.Section14NativeContactCases
-import Boltzmann.Molecule.Section14GoodCountRestriction
-import Boltzmann.Molecule.Section14ClusterGoodTree
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Molecule.Section14FixedTopPeelCertificate
+module
+
+public import Boltzmann.Molecule.Section14FirstPairWitness
+public import Boltzmann.Molecule.Section14NativeContactCases
+public import Boltzmann.Molecule.Section14GoodCountRestriction
+public import Boltzmann.Molecule.Section14ClusterGoodTree
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Molecule.Section14FixedTopPeelCertificate
 
 /-!
 # The generic Section 14.3 gain package (shared by nodes B5 and B6b)
@@ -52,6 +54,8 @@ Terminal shapes and order of the cut spine of the tally are derived in
 `Boltzmann.Estimates.Section14GainPackageTerminals` (the spine lives in
 `Estimates`). No estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

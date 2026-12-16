@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSingleRootPrefix
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Estimates.ActualSingleRootPrefix
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # The actual zero-index thin boundary and single-root exceptions
@@ -17,6 +19,8 @@ total-budget or additional domain-correspondence hypothesis is imposed.
 The right-hand side is the SAME actual trace length; the multi-layer
 original sum-R budget and a global thin assignment remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

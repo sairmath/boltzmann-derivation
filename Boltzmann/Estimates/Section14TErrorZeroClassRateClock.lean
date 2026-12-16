@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
-import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
-import Boltzmann.Molecule.Definition73ODeletionParentOrder
-import Boltzmann.HardSphere.Section14TErrorCounting
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+public import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
+public import Boltzmann.Molecule.Definition73ODeletionParentOrder
+public import Boltzmann.HardSphere.Section14TErrorCounting
 
 /-!
 # The Proposition 9.8 clock prefactor of a `T^err` representative (node B6b)
@@ -34,6 +36,8 @@ O-deletion `M → S` of its generation:
 
 `section14_error_clock_prefactor` is the result for every `T^err` generation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -501,20 +505,20 @@ theorem card_omittedTransport_add (omitted : Finset source.incidence.Atom) :
       · rw [Equiv.symm_apply_apply]
   rw [erased]
   by_cases site : deletion.site.atom ∈ omitted
-  · rw [if_pos site]
+  · rw [ite_eq_left site]
     exact Finset.card_erase_add_one site
-  · rw [if_neg site, Finset.erase_eq_of_notMem site, Nat.add_zero]
+  · rw [ite_eq_right site, Finset.erase_eq_of_notMem site, Nat.add_zero]
 
 /-- The deleted atom contributes a coordinate exactly when its clock is retained. -/
 theorem card_siteCoordinate (omitted : Finset source.incidence.Atom) :
     Fintype.card (SiteCoordinate deletion omitted) = if deletion.site.atom ∈ omitted then 0 else 1 := by
   by_cases site : deletion.site.atom ∈ omitted
-  · rw [if_pos site, Fintype.card_eq_zero_iff]
+  · rw [ite_eq_left site, Fintype.card_eq_zero_iff]
     refine ⟨fun coordinate => ?_⟩
     have retained := source_not_omitted coordinate.1
     rw [coordinate.2] at retained
     exact retained site
-  · rw [if_neg site, Fintype.card_eq_one_iff]
+  · rw [ite_eq_right site, Fintype.card_eq_one_iff]
     have member : deletion.site.atom ∈ (Finset.univ : Finset source.incidence.Atom) \ omitted := by
       simp only [Finset.mem_sdiff, Finset.mem_univ, true_and]
       exact site
@@ -624,7 +628,7 @@ theorem section14_error_clock_prefactor {p : MoleculeData.Definition320TParamete
         ring
       rw [powers]
       by_cases site : deletion.site.atom ∈ omitted
-      · rw [if_pos site] at cardAdd cardSite
+      · rw [ite_eq_left site] at cardAdd cardSite
         rw [cardSite, pow_zero, mul_one]
         have difference : (omitted.card : ℝ) - (omittedS.card : ℝ) = 1 := by
           rw [← cardAdd]; push_cast; ring
@@ -642,7 +646,7 @@ theorem section14_error_clock_prefactor {p : MoleculeData.Definition320TParamete
           _ ≤ (1 + 2 * speed) * sourceSide * (E * Z * scale ^ (K + 1)) :=
             mul_le_mul_of_nonneg_left ZOne (mul_nonneg speedNonneg' sourceNonneg)
           _ = _ := by ring
-      · rw [if_neg site] at cardAdd cardSite
+      · rw [ite_eq_right site] at cardAdd cardSite
         rw [cardSite, pow_one]
         have difference : (omitted.card : ℝ) - (omittedS.card : ℝ) = 0 := by
           rw [← cardAdd]; push_cast; ring

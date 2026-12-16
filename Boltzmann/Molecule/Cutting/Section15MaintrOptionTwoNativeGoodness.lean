@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoDnReaders
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessSource
-import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoDnReaders
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessSource
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessSource
 
 /-!
 # Actual per-position B goodness on both complete Option 2 reader lists
@@ -19,6 +21,8 @@ not classify separate native components or claim the full Proposition
 15.10 count bound; original fullness, NoTwo, connectedness and normalized
 transversal attachment hypotheses are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

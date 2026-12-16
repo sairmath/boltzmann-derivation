@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
-import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
-import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+public import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # The common normalized-profile limit on the ORIGINAL union residual slice
@@ -39,6 +41,8 @@ printed-flux pairing, prove mixed-fixed operator composition, or assert
 unrestricted Delta or physical Q closure.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -60,7 +64,7 @@ variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFor
 local notation "R" => M.Atom → Definition73LocalPhaseTimeOutput d
 local notation "C" => UnionResidual hpath presentations first second d
 
-private instance unionResidual_isAddHaar :
+instance unionResidual_isAddHaar :
     Measure.IsAddHaarMeasure (volume : Measure C) := by
   let V := UnionComplementVectorCoordinates.ComplementVectorCoordinate
     hpath presentations first second
@@ -148,14 +152,14 @@ private theorem integrable_inverse_slice
         q (coordinates.symm (insertConsumedZero hpath presentations first second complement))
       else 0) ≠ 0 at nonzero
     by_cases member : insertConsumedZero hpath presentations first second complement ∈ coordinates.target
-    · rw [if_pos member] at nonzero
+    · rw [ite_eq_left member] at nonzero
       refine ⟨coordinates.symm (insertConsumedZero hpath presentations first second complement),
         subset_tsupport q (mul_ne_zero_iff.mp nonzero).2, ?_⟩
       change projectResidual hpath presentations first second
         (coordinates (coordinates.symm
           (insertConsumedZero hpath presentations first second complement))) = complement
       rw [coordinates.right_inv member, projectResidual_insertConsumedZero]
-    · exact False.elim (nonzero (by rw [if_neg member]))
+    · exact False.elim (nonzero (by rw [ite_eq_right member]))
   have onCompact : IntegrableOn slice compactSet (volume : Measure C) :=
     IntegrableOn.of_bound compactImage.measure_lt_top sliceMeasurable.aestronglyMeasurable
       bound (Filter.Eventually.of_forall fun complement =>
@@ -350,14 +354,14 @@ theorem integrable_and_tendsto_joint_unionResidual
     have scaledAgreement :
         (fun complement : C => profile (scale • complement)) =ᵐ[volume]
           (fun complement => representative (scale • complement)) :=
-      (Measure.quasiMeasurePreserving_smul (volume : Measure C) positive.ne').ae_eq
+      (Measure.quasiMeasurePreserving_smul (volume : Measure C) positive.ne').ae_eq_comp
         profileIntegrable.aestronglyMeasurable.ae_eq_mk
     have liftedAgreement :
         (fun input : B × C => profile (scale • input.2))
           =ᵐ[(volume : Measure B).prod (volume : Measure C)]
         (fun input => representative (scale • input.2)) :=
       (Measure.quasiMeasurePreserving_snd
-        (μ := (volume : Measure B)) (ν := (volume : Measure C))).ae_eq scaledAgreement
+        (μ := (volume : Measure B)) (ν := (volume : Measure C))).ae_eq_comp scaledAgreement
     let representativeIntegrand := fun input : B × C =>
       (scale ^ Module.finrank ℝ C * representative (scale • input.2)) *
         sliceTest input.1 input.2

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
 
 /-!
 # Independent reduced prefixes with selected overlap clocks deferred
@@ -22,6 +24,8 @@ with two consumed branches contributes one deferred clock, not two. All real
 radii, natural dimensions and bounded prefix lengths, including zero, remain.
 No physical restriction, classwise composition or fixed-end Delta is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,13 +78,13 @@ theorem reducedLocalKernel_of_mem (selected : Finset (Fin M.atomCount))
     reducedLocalKernel (d := d) schedule hpath presentations selected index epsilon =
       Kernel.deterministic (referenceOutput schedule hpath presentations index)
         (measurable_referenceOutput schedule hpath presentations index) := by
-  simp only [reducedLocalKernel, if_pos member]
+  simp only [reducedLocalKernel, ite_eq_left member]
 
 theorem reducedLocalKernel_of_not_mem (selected : Finset (Fin M.atomCount))
     (index : Fin M.atomCount) (epsilon : ℝ) (absent : index ∉ selected) :
     reducedLocalKernel (d := d) schedule hpath presentations selected index epsilon =
       schedule.definition73GrowingHistoryLocalKernel hpath presentations index epsilon := by
-  simp only [reducedLocalKernel, if_neg absent]
+  simp only [reducedLocalKernel, ite_eq_right absent]
 
 theorem isSFiniteKernel_reducedLocalKernel (selected : Finset (Fin M.atomCount))
     (index : Fin M.atomCount) (epsilon : ℝ) :
@@ -112,13 +116,13 @@ theorem reducedStepKernel_of_mem (selected : Finset (Fin M.atomCount))
         (fun earlier => definition73GrowingHistoryAppend index.val
           (earlier, referenceOutput schedule hpath presentations index earlier))
         (measurable_referenceAppend schedule hpath presentations index) := by
-  simp only [reducedStepKernel, if_pos member]
+  simp only [reducedStepKernel, ite_eq_left member]
 
 theorem reducedStepKernel_of_not_mem (selected : Finset (Fin M.atomCount))
     (index : Fin M.atomCount) (epsilon : ℝ) (absent : index ∉ selected) :
     reducedStepKernel (d := d) schedule hpath presentations selected index epsilon =
       schedule.definition73GrowingHistoryStepKernel hpath presentations index epsilon := by
-  simp only [reducedStepKernel, if_neg absent]
+  simp only [reducedStepKernel, ite_eq_right absent]
 
 theorem isSFiniteKernel_reducedStepKernel (selected : Finset (Fin M.atomCount))
     (index : Fin M.atomCount) (epsilon : ℝ) :

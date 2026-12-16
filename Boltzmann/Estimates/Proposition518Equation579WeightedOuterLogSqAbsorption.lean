@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 
 /-!
 # Weighted outer logarithmic-square absorption
@@ -24,6 +26,8 @@ a decaying rate only when a caller supplies that extra fact.  It contains no
 interchange, and constructs no coefficient, forest, molecule, complete
 equation (5.82), Proposition 5.18, or uniform combinatorial exponent.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

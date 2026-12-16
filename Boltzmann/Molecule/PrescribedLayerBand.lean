@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedTransport
+module
+
+public import Boltzmann.Molecule.AssociatedTransport
 
 /-!
 # The author-corrected layer count in Definition 3.17
@@ -9,6 +11,8 @@ belongs to layer k. The separate zero-time convention has index zero.
 The event windows themselves remain closed; this half-open partition only
 determines their number and the start of the final window.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

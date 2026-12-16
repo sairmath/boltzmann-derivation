@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Track B, gate B2.4c: isomorphism invariance of the Definition 7.1 quantities
@@ -24,6 +26,8 @@ Consequently the fixed-size, fixed-`rho` sub-fibers of gate B2.4b are a
 genuine partition of the fixed-root fiber, and `|M|` and `rho` are functions
 on classes.  No counting bound is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

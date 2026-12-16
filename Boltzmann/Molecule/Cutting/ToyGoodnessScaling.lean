@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # A quantitative obstruction to `{33B}` goodness under velocity scaling
@@ -16,6 +18,8 @@ reader nor identifies any input function's support. In particular it does
 not exclude general regular states or make a claim about a whole molecule's
 physical realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

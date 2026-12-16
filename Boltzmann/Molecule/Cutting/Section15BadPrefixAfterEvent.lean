@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixActual
 
 /-!
 # A genuine noncollision endpoint immediately after an original event
@@ -17,6 +19,8 @@ The new query is generally nongrid: no molecule reduction at the original
 fixed layer width, or repair of the positive/zero first-band interface,
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

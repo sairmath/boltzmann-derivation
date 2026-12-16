@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RecordedFreeReference
+module
+
+public import Boltzmann.Molecule.Section14RecordedFreeReference
 
 /-!
 # Free-reference creators in the literal original replay
@@ -8,6 +10,8 @@ run fields certify the same chronological remaining sets. Locate the
 first fixing cut in that list and reuse the established creator geometry.
 This supplies original references for the actual Choice 2 replay blocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

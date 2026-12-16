@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation570CumulantFamilyConstructor
+module
+
+public import Boltzmann.Main.Proposition518Equation570CumulantFamilyConstructor
 
 /-!
 # Equation-(5.70) cumulant dependency override
@@ -50,6 +52,8 @@ printed equation (5.81), complete equation (5.82), Proposition 5.18, rate, or
 Theorem 1.  It exposes no separate equation-(3.17) transport theorem; the
 public nonzero-time equality records the underlying positive-time fact.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 
@@ -237,7 +241,7 @@ theorem proposition325DependenciesWithEquation570Cumulant_emptyCumulant_of
   intro ell z
   by_cases ht : parameters.layerTime ell.1 = 0
   · simp only [proposition325DependenciesWithEquation570Cumulant,
-      ht, if_true]
+      ht, ite_true]
     rw [equation570CumulantFamilyOfCorrelation_empty, hempty]
   · rw [proposition325DependenciesWithEquation570Cumulant_ne_zero
       data target ∅ (parameters.layerTime ell.1) ht z]

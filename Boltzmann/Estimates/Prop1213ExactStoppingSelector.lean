@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualSelectorExistence
+module
+
+public import Boltzmann.Estimates.Prop1213ActualSelectorExistence
 
 /-!
 # Preserve the exact original stopping reason in the lower selector
@@ -9,6 +11,8 @@ maximal threshold construction supplies the same original zetaD and both
 is equivalent to one of the two printed tests, rather than merely following
 from them. This extra output is needed by the absent-lower proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

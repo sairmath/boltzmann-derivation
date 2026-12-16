@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
-import Boltzmann.Molecule.ActualGroupedRootPrefix
-import Boltzmann.Molecule.OriginalMaskedRadialFactor
+module
+
+public import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
+public import Boltzmann.Molecule.ActualGroupedRootPrefix
+public import Boltzmann.Molecule.OriginalMaskedRadialFactor
 
 /-!
 # Original radial and printed-flux factors at every native ROOT input
@@ -19,6 +21,8 @@ Both original Bool vector factors, all other original factors, the fixed
 tuple, full signed clocks, epsilon, and Q remain in the exact C2055
 remainder. This is not a contact-source or profile-limit identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

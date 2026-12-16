@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132FocusCutHistory
-import Boltzmann.Molecule.Cutting.Prop132FocusStepGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132FocusCutHistory
+public import Boltzmann.Molecule.Cutting.Prop132FocusStepGeometry
 
 /-!
 # Crossing degree on every step of the same original upper phase
@@ -9,6 +11,8 @@ range handles that first step. For later steps, replayed local geometry
 and actual deletion history discharge every input of the source forest
 argument. No selected-degree premise or per-output certificate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

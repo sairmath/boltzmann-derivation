@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
 
 /-!
 # Literal actual events of the collision-word incidence construction
@@ -17,6 +19,8 @@ governing rule, layer assignment, line-path certificate, original closed
 reduction, global maximal-piece bijection or event-code measurability
 is supplied or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

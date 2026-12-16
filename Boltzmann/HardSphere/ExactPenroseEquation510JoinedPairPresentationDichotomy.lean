@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
 
 /-!
 # Presentation dichotomy for transported joined pairs
@@ -12,6 +14,8 @@ is its swap.
 
 The result is independent of any docking or presentation-alignment input.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

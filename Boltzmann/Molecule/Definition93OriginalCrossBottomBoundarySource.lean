@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
-import Boltzmann.Molecule.Definition93CrossBottomIncidenceBoundaryPosition
-import Boltzmann.Molecule.Definition93CrossBottomBoundaryClockOrder
-import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceSource
+module
+
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceProfileMeasurable
+public import Boltzmann.Molecule.Definition93CrossBottomIncidenceBoundaryPosition
+public import Boltzmann.Molecule.Definition93CrossBottomBoundaryClockOrder
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceSource
 
 /-!
 # Original cross-bottom source with native fixed phases outside the clocks
@@ -18,6 +20,8 @@ Equal clocks are discarded only under ordinary real time volume.
 This is a whole-source identity, not a physical every-fixed conditional
 or unrestricted Delta identification. Original fixed readers are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

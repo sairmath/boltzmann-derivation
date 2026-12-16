@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentLines
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentLines
 
 /-!
 # Literal top boundaries of the root-segment regularization
@@ -8,6 +10,8 @@ top end and one free bottom end. In particular there is no new free top
 integration variable. These boundary facts feed the native complementary
 top-volume comparison for Section 14.3, Point 4.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

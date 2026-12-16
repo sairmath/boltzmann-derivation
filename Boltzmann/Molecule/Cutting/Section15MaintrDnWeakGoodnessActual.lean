@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodness
-import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodness
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Actual original-coordinate MAINTRDN local B-output goodness
@@ -16,6 +18,8 @@ all remaining thirty-three refinements lie in the unmarked original base.
 Initial reader identities remain explicit here; the later source wrapper
 constructs them from the actual original preprocessing/componentwise prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -145,7 +149,7 @@ theorem section15MaintrDnCoreStep_actual_weak_goodThirtyThreeB
       inside disjoint
     have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ (M.section15UnreverseAction op)
       inside disjoint
-    rw [if_neg nonempty] at paired shapes
+    rw [ite_eq_right nonempty] at paired shapes
     rw [← forgotten] at shapes
     have shapePairs := List.forall₂_map_left_iff.mp shapes
     apply paired_good paired (shapePairs.imp (fun _ _ h => h.2.2))

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93AffineAxisTimeIntegral
+module
+
+public import Boltzmann.Molecule.Definition93AffineAxisTimeIntegral
 
 /-!
 # Exact epsilon gain from native affine-axis time integration
@@ -12,6 +14,8 @@ part, finite logarithmic shell cost and original signed interval tail.
 No finite coefficient assumptions, change of variables, supplied residence
 law or deletion of zero-axis times is used. This is not a source cut law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

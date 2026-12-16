@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5TopologicalComponentNoCross
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalComponentNoCross
 
 /-!
 # Actual ambient body support implies the component flow factorization
@@ -10,6 +12,8 @@ already proved actual component-flow comparison gives the full physical
 flow factorization on the entire original closed interval. The reverse
 BODY gluing and complete ambient raw-operator formula remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

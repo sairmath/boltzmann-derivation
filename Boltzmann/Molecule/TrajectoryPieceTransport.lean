@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Transport of maximal linear pieces along a trajectory conjugation
@@ -13,6 +15,8 @@ reductions.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

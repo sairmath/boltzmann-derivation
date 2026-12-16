@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Definition93OrientedFirstReversePairReadback
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition93OrientedFirstReversePairReadback
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomSource
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
 
 /-!
 # Literal raw-state readback on the two actual oriented cut outputs
@@ -27,6 +29,8 @@ actual two-bottom shapes; no empty component is silently deleted. There is
 no C/O restriction, radius, positivity, almost-everywhere or measure premise.
 No mixed-fixed source identity or full (9.26) is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

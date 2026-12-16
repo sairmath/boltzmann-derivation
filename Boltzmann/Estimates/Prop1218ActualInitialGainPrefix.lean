@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialGainWeight
-import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
+module
+
+public import Boltzmann.Molecule.InitialGainWeight
+public import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
 
 /-!
 # Original isolated gain identities on the actual O-deletion prefix
@@ -8,6 +10,8 @@ Carry exactly the selected source bottom ends by the already proved actual
 bottom-end equivalence. No target isolate set is recomputed. These marks
 are the source for the unary branch of the actual Proposition 12.17 cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

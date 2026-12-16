@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutEdgeForms
-import Boltzmann.Molecule.LayerEdgePortFibers
+module
+
+public import Boltzmann.Molecule.LayerCutEdgeForms
+public import Boltzmann.Molecule.LayerEdgePortFibers
 
 /-!
 # Exact arity of the actual temporal-layer edge carrier
@@ -14,6 +16,8 @@ of an actual retained bond preserve their unique original incidence.
 No target molecule, target well-formedness, assumed form/count bridge, or
 aggregate count identity occurs in these proofs.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definition 3.1, pages 25--27; Definitions 3.18--3.20, pages 31--32;
@@ -111,10 +115,12 @@ theorem layerCutPortFiber_card (data : MoleculeData)
       | .emptyEnd => 0 := by
   cases edge with
   | inl retained =>
-      rw [Fintype.card_congr (data.layerCutPortFiberEquivRetained layer retained)]
-      simpa only [layerCutEdgeForm_inl, formPortCount] using
-        retainedFiber_card_of_spec data h layer retained.1 _
-          (data.layerIncidentEdgeForm_spec layer retained)
+      rw [Fintype.card_congr (data.layerCutPortFiberEquivRetained layer retained),
+        layerCutEdgeForm_inl]
+      have count := retainedFiber_card_of_spec data h layer retained.1 _
+        (data.layerIncidentEdgeForm_spec layer retained)
+      revert count
+      cases data.layerIncidentEdgeForm layer retained <;> simp [formPortCount]
   | inr empty =>
       change Fintype.card {port : data.LayerPort layer //
         data.layerPortCutEdge layer port = Sum.inr empty} = 0

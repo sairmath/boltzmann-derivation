@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
-import Boltzmann.Estimates.Prop1217ActualSomeLowerOriginalPhysical
+module
+
+public import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
+public import Boltzmann.Estimates.Prop1217ActualSomeLowerOriginalPhysical
 
 /-!
 # Generated original physical source with the entire some-lower equation
@@ -13,6 +15,8 @@ any weak-case or native remaining-alternative premise. Original current
 physical Reduction 1 and the some-lower case remain explicit; this is not
 closure of the absent-lower case or of every original operation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

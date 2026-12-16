@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.RefinedLayers
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Molecule.Cutting.RefinedLayers
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Forest paths for the full ov-boundary
@@ -17,6 +19,8 @@ layer.  Passing to its simple graph is only a proved consequence of that
 source premise.  No forest assumption on the whole UD state, no all-C
 assumption, and no detached-incidence identification is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,7 @@ theorem p1218_forest_disjoint_reachable_eq {V : Type*} {G H : SimpleGraph V}
     intro x y adjacent
     exact (SimpleGraph.deleteEdges_adj.mp adjacent).1
   have same := congrArg Subtype.val
-    (forest.path_unique ⟨p.mapLe subset, hp.mapLe subset⟩ ⟨q.mapLe kept, hq.mapLe kept⟩)
+    ((forest.subsingleton_path _ _).elim ⟨p.mapLe subset, hp.mapLe subset⟩ ⟨q.mapLe kept, hq.mapLe kept⟩)
   have sameEdges := congrArg SimpleGraph.Walk.edges same
   simp only [SimpleGraph.Walk.edges_mapLe_eq_edges] at sameEdges
   cases p with
@@ -152,7 +156,7 @@ theorem p1218_incidence_no_cycle_at_label {V I : Type*}
           have tailNotNil := SimpleGraph.Walk.not_nil_of_isCycle_cons cyclic
           have lastAdjacent := tail.adj_penultimate tailNotNil
           have avoids : Sum.inr i ∉ tail.dropLast.support := by
-            apply ((SimpleGraph.Walk.concat_isPath_iff lastAdjacent).mp ?_).2
+            apply ((SimpleGraph.Walk.isPath_concat lastAdjacent).mp ?_).2
             simpa only [SimpleGraph.Walk.concat_dropLast] using tailPath
           cases last : tail.penultimate with
           | inr j =>

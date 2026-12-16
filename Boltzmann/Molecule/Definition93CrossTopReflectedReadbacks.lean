@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopJointPairSource
-import Boltzmann.Molecule.Definition93TwoContactJointReversal
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopJointPairSource
+public import Boltzmann.Molecule.Definition93TwoContactJointReversal
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
 
 /-!
 # Literal original fixed phases and signed clocks after two-contact reversal
@@ -22,6 +24,8 @@ by C1402, not contact/support or source-law assumptions. Proposed phase
 pairs and signed clocks are arbitrary, including dimension zero. No
 radius, collision kind, kernel-AE, physical fiber or gain claim is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,9 +138,9 @@ theorem terminalPairDecoder_reflected_readbacks
     funext atom
     rcases exhaustive atom with atF | atG
     · subst atom
-      simpa only [reflectedTimes, if_pos rfl] using firstTime
+      simpa only [reflectedTimes, ite_eq_left rfl] using firstTime
     · subst atom
-      simpa only [reflectedTimes, if_neg different.symm] using secondTime
+      simpa only [reflectedTimes, ite_eq_right different.symm] using secondTime
   have chartRead : chart (definition73RestrictFixedPhase d data.incidence state.1) =
       boundary := by
     change (state.1 ((presentations F).topEdgeAtSlot 0),

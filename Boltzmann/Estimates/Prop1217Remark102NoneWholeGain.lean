@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217Remark102NoneOriginalGain
-import Boltzmann.Estimates.Prop1217Remark102FreeOriginalLinks
-import Boltzmann.Estimates.Prop1213ActualHalfNoneOuterBudget
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayGoodB
+module
+
+public import Boltzmann.Estimates.Prop1217Remark102NoneOriginalGain
+public import Boltzmann.Estimates.Prop1217Remark102FreeOriginalLinks
+public import Boltzmann.Estimates.Prop1213ActualHalfNoneOuterBudget
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayGoodB
 
 /-!
 # Original none-branch gain on one actual complete whole tally
@@ -13,6 +15,8 @@ Remark 10.2 good pieces, with source-derived total Four cost. Recover the
 original C4 and C11 bounds on that same whole tally, with actual history,
 original phases and original D.initialLink. No integral construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

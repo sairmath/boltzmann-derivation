@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualEmptyLinkTerminal
-import Boltzmann.Estimates.ActualEmptyNativeBoxWeight
+module
+
+public import Boltzmann.Estimates.ActualEmptyLinkTerminal
+public import Boltzmann.Estimates.ActualEmptyNativeBoxWeight
 
 /-!
 # Integrating one literal original empty-link endpoint on its native source
@@ -12,6 +14,8 @@ own epsilon normalization is used. No earlier order, finite continuation,
 event factorization or independent gain for every good empty is claimed.
 Verification evidence and scope are recorded in the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

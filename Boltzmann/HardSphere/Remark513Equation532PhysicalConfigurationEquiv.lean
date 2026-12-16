@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532PhysicalChartCriterion
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalChartCriterion
 
 /-!
 # Configuration transport in physical normalized charts
@@ -16,6 +18,8 @@ with the internal equation-(5.15) coordinate equivalence is still equivalent
 to the explicit compatibility criterion; no such equality is asserted
 unconditionally.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

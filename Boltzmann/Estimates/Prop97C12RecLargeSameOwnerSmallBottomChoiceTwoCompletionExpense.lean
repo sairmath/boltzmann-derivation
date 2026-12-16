@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerLiteralComplementTail
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerLiteralComplementTail
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

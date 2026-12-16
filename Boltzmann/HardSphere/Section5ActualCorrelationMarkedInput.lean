@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualCorrelationExpansion
-import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
-import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5ActualCorrelationExpansion
+public import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
+public import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
 
 /-!
 # Original actual correlation input expanded into all marked subsets
@@ -12,6 +14,8 @@ retained, together with the previous-layer residual Err from (5.40). Actual null
 no operator, root-integral, summability or next-layer recurrence oracle is
 assumed. The previous-layer expansion itself is not constructed here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

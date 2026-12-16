@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Exact original root clauses for the layer-route diagnostic family
@@ -8,6 +10,8 @@ These are the existing Definition 3.20 clauses on the original atom, edge,
 and line carriers. They add neither an atom to a through-root line nor a
 geometric phase-space certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,13 +98,13 @@ theorem regular_lower_mem (n : ℕ) {i : ℕ} (hi : i < n) :
     (⟨⟨i, by dsimp [raw]; omega⟩⟩ : (raw n).Atom) ∈ (layers n).atomsAt bounds.bottom := by
   rw [LayerData.mem_atomsAt]
   dsimp only [layers]
-  rw [if_pos (.inl hi)]
+  rw [ite_eq_left (.inl hi)]
 
 theorem regular_upper_mem (n : ℕ) {i : ℕ} (hi : i < n) :
     (⟨⟨n + i, by dsimp [raw]; omega⟩⟩ : (raw n).Atom) ∈ (layers n).atomsAt bounds.top := by
   rw [LayerData.mem_atomsAt]
   dsimp only [layers]
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
 
 theorem bad_mem (n : ℕ) :
     (⟨⟨2 * n, by dsimp [raw]; omega⟩⟩ : (raw n).Atom) ∈ (layers n).atomsAt bounds.bottom := by

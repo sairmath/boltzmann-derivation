@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidatePairCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidatePairCount
 
 /-!
 # A deficit in all original cross bonds of the native candidate
@@ -14,6 +16,8 @@ actual successive maxima with these bottom and top layers.
 This file asserts a finite incidence bound. It neither changes the printed
 constant or carrier nor asserts nonzero physical operator contribution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

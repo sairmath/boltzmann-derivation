@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySelectedState
+module
+
+public import Boltzmann.Molecule.Cutting.ToySelectedState
 
 /-!
 # Exact atom sets of accumulated original components
@@ -7,6 +9,8 @@ The existing selected component carrier respects empty families, insertion,
 and union. Each equality follows from membership of an original atom's
 actual component class. No cardinality identifies any atom set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

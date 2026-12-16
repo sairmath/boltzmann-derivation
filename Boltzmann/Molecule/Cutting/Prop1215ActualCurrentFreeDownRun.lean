@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeDownRun
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedRunReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeDownRun
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedRunReplay
 
 /-!
 # A current-state actual free DOWN block replays on the original molecule
@@ -11,6 +13,8 @@ S minus A, its Four count is unchanged, and all elementary pieces retain
 their Two/Three/Four/33A classification. The cost is the actual current
 carrier component count, for later charging to the Option 1 source groups.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

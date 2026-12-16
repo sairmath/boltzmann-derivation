@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeInitialLinePrefix
-import Boltzmann.Molecule.Section5ActualReductionCollisionGate
+module
+
+public import Boltzmann.Molecule.Definition317RelativeInitialLinePrefix
+public import Boltzmann.Molecule.Section5ActualReductionCollisionGate
 
 /-!
 # Actual strict-past readback of descendants required by a relative gate
@@ -12,6 +14,8 @@ descendant closure extends this to every proper descendant.
 The only remaining alternative is an original atom with NO proper
 descendants that is already in the actual past. That case is not discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

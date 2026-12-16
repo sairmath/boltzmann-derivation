@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssociatedRegularDomainFactorization
-import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedRegularDomainFactorization
+public import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
 
 /-!
 # Exact regular-extension bottom events on actual Definition-5.14 parts
@@ -20,6 +22,8 @@ fullness, diameter positivity, total chronological order or schedule agreement
 is assumed. This is a regular-extension identity, not a physical molecule
 indicator identity or a closure of Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

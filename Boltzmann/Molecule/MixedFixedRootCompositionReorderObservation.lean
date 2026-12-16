@@ -1,12 +1,14 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
-import Boltzmann.Molecule.ActualKeptCFreeReadback
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
-import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
-import Boltzmann.Molecule.ActualCFluxJointSource
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
+public import Boltzmann.Molecule.ActualKeptCFreeReadback
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
+public import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
+public import Boltzmann.Molecule.ActualCFluxJointSource
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # The (9.66) reordering, file 4: free readback and the observation induction
@@ -50,6 +52,8 @@ for every presentation family.
 Nonclaims: no kernel is reordered and no mass identity is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -88,7 +92,7 @@ theorem ae_recoveredStepKernel_freeReader (data : MoleculeData) (wf : data.WellF
   have empty : (Prod.mk state) ⁻¹' ((recoverOriginalCutPair data wf selection d) ⁻¹'
       {output | ¬ freeReader data wf selection d output = state}) = ∅ := by
     ext fixed
-    simp only [Set.mem_preimage, Set.mem_setOf_eq, Set.mem_empty_iff_false,
+    simp only [Set.mem_preimage, Set.mem_ofPred_eq, Set.mem_empty_iff_false,
       freeReader_recover_of_full data wf selection d full, not_true_eq_false]
   rw [empty, measure_empty]
 

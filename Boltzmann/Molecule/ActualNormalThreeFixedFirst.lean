@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalThreeIncomingPair
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeIncomingPair
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
 
 /-!
 # The actual fixed-first normal-O strand is the old-anchor strand
@@ -17,6 +19,8 @@ by C2202 and the genuine family lift, not a phase/source alignment oracle.
 No family is reselected, no top/bottom reversal is used, and no measure or
 remaining native-word identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

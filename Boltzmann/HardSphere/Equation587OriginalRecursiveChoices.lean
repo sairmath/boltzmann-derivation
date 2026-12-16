@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalClassSections
-import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalClassSections
+public import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 
 /-!
 # Finite dependent original source choices and their actual nested weight
@@ -14,6 +16,8 @@ the genuine mixed marked operator and nonroot integral. Independence of the
 representative section, construction of the glued map on these choices,
 and its actual weighted fiber total are separate unproved obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

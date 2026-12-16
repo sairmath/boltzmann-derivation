@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualThinComponentOwner
-import Boltzmann.Estimates.ActualCutTotalRankBudget
-import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
-import Boltzmann.Estimates.ActualRefinedComponentBound
+module
+
+public import Boltzmann.Molecule.ActualThinComponentOwner
+public import Boltzmann.Estimates.ActualCutTotalRankBudget
+public import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
+public import Boltzmann.Estimates.ActualRefinedComponentBound
 
 /-!
 # Actual regular-source thin layers on the same constructed refinement
@@ -26,6 +28,8 @@ actual target; atom-fiber component counts do not count them as atoms.
 The original zero-layer component count, multi-layer assembly, exception
 counts, error-top scope and full P12.9/Chapter12 closure remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

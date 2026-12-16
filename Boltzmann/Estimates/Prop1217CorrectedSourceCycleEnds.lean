@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualThinBandCycleEnds
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.ActualOffLayerAuxiliary
-import Boltzmann.Molecule.InitialGainRepresentative
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThinBandCycleEnds
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.ActualOffLayerAuxiliary
+public import Boltzmann.Molecule.InitialGainRepresentative
 
 /-!
 # The corrected source produces the actual cycle endpoint input
@@ -13,6 +15,8 @@ and at every other layer the exact graph is isomorphic. The existing
 thin-band output then supplies CycleEnds for the actual Lemma 12.6 use.
 Neither target forests nor target cycle endpoints are new premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

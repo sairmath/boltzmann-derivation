@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
-import Boltzmann.Estimates.ActualBlockClockPrefactor
+module
+
+public import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
+public import Boltzmann.Estimates.ActualBlockClockPrefactor
 
 /-!
 # The constructed feedback partition retains its raw clock witness
@@ -23,6 +25,8 @@ recombine removed clocks, derive the per-piece scalar bounds from
 Definition3.20, or claim the entire printed Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -215,7 +219,7 @@ theorem exists_feedback_raw_clock_witness
     have removedBound : (∏ atom ∈ removed, factor atom) ≤ (1 + 2 * V) ^ removed.card := by
       calc
         _ ≤ ∏ _atom ∈ removed, (1 + 2 * V) := by
-          apply Finset.prod_le_prod (fun atom _ => factorNonnegative atom)
+          apply Finset.prod_le_prod₀ (fun atom _ => factorNonnegative atom)
           intro atom _member
           have pair : ‖velocity ((presentations atom).bottomEdgeAtSlot 0) -
               velocity ((presentations atom).bottomEdgeAtSlot 1)‖ ≤ 2 * V := by

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound
-import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound
+public import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
 
 /-!
 # Actual fixed-top second serial-position source bound
@@ -25,6 +27,8 @@ fixed-speed, finite-source or input-L1 premise is added. No excluded O
 serial gain, own-norm bound, pair union, unrestricted Delta or full
 Proposition9.2/Section6 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

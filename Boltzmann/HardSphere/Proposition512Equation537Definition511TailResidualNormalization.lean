@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
 
 /-!
 # Residual physical-label normalization after equation (5.37)
@@ -28,6 +30,8 @@ faithfulness, exact `tsum` reindexing and a constant-orbit sum collapse are
 proved.  No concrete equation-(5.36) operator covariance, tail-subset
 transport, integral interchange, or Proposition-5.12 recurrence is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

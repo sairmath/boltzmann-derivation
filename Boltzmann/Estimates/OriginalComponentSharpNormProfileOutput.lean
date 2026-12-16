@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OriginalComponentAllSerialCasesSignedOutput
-import Boltzmann.Molecule.Definition73OriginalTwoAtomSharpBoundaryProfileLimit
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Estimates.OriginalComponentAllSerialCasesSignedOutput
+public import Boltzmann.Molecule.Definition73OriginalTwoAtomSharpBoundaryProfileLimit
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Case-free original component sharp-profile output with its own input norm
@@ -30,6 +32,8 @@ a singular source; no source, density, nullity, L1 or profile law is an
 input. No arbitrary measurable-input profile limit, prescribed physical
 fiber equality, unrestricted Delta or full P9.3 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

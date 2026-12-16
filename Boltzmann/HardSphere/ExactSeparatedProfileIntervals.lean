@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SeparatedProfileRightNeighborhood
-import Boltzmann.HardSphere.SeparatedProfileFirstTime
+module
+
+public import Boltzmann.HardSphere.SeparatedProfileRightNeighborhood
+public import Boltzmann.HardSphere.SeparatedProfileFirstTime
 
 /-!
 # Exact half-open and final actual profile cells
@@ -16,6 +18,8 @@ and incoming collisions at lower endpoints are retained.
 These interval identities do not assert collision-freeness of cuts,
 subcollection billiard existence, or any bound on boundary reflections.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

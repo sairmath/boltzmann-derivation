@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
 
 /-!
 # An actual native ALL-fixed joint kernel for a whole-{3} component
@@ -26,6 +28,8 @@ this common endpoint because the top joint law needs them. This theorem
 does not identify conditional kernels uniquely at every fixed tuple,
 assert a physical Delta formula, or add an angular or norm estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

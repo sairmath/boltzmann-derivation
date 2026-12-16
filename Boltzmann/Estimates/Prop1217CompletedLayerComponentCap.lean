@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
-import Boltzmann.Estimates.ActualCompletedLayerCaps
-import Boltzmann.Molecule.ActualLayerThinFiberTransport
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.ActualThinComponentOwner
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
+public import Boltzmann.Estimates.ActualCompletedLayerCaps
+public import Boltzmann.Molecule.ActualLayerThinFiberTransport
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.ActualThinComponentOwner
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LinePath
-import Mathlib.Data.Fintype.Quotient
+module
+
+public import Boltzmann.Molecule.LinePath
+public import Mathlib.Data.Fintype.Quotient
 
 /-!
 # Actual serial-component line carriers
@@ -15,6 +17,8 @@ Atoms, ports, edges, sides and forms remain literal. In particular an actual
 empty edge remains its own component. This file does not yet assert that
 arbitrary input raw incidence, or every cut, has a line-path certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

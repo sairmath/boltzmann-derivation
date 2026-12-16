@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordBranch
 
 /-!
 # Exact finite collision reachability and actual branch words
@@ -18,6 +20,8 @@ selected physical-flow coverage, measurability or volume premise is used.
 All original lines and their complementary coordinates are unchanged
 except for the actual pair updates already specified by each branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

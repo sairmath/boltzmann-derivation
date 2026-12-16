@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionTargetAtomValence
-import Boltzmann.Molecule.ODeletionTargetLinePathWellFormed
-import Boltzmann.Molecule.ODeletionTargetStructuralWellFormed
+module
+
+public import Boltzmann.Molecule.ODeletionTargetAtomValence
+public import Boltzmann.Molecule.ODeletionTargetLinePathWellFormed
+public import Boltzmann.Molecule.ODeletionTargetStructuralWellFormed
 
 /-!
 # Canonical O-deletion at an admissible site
@@ -14,6 +16,8 @@ Consequently every splice-admissible O-deletion site of a well-formed source
 has a canonical completed deletion.  This discharges the site-indexed
 existence criterion without any target-side premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

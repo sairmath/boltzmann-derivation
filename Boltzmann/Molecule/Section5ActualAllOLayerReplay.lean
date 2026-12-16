@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5ActualAllOComposition
+module
+
+public import Boltzmann.Molecule.Section5ActualAllOComposition
 
 /-!
 # Actual native AllO layers on the original mixed trajectory
@@ -8,6 +10,8 @@ constructed from the original mixed reduction over one original initial
 conull set. The native target layers are then read on that same original
 trajectory through the genuine particle-count cast.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

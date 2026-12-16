@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.PaperSolution
-import Mathlib.Analysis.Calculus.Gradient.Basic
+module
+
+public import Boltzmann.Kinetic.PaperSolution
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Interval-local differential solution interface for Theorem 1
@@ -29,6 +31,8 @@ added to the predicate. The final chain-rule bridge exposes its joint
 derivative hypothesis explicitly; the existence of separate partial
 derivatives alone is not silently used as a chain-rule hypothesis.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

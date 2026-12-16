@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.GeneralProjectedWordAtomIncidence
-import Boltzmann.Molecule.FiniteTouchOrderNaturality
-import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordAtomIncidence
+public import Boltzmann.Molecule.FiniteTouchOrderNaturality
+public import Boltzmann.Molecule.PhysicalCollisionWordGapTimeCells
 
 /-!
 # Exact side-sensitive atom--edge incidence of general projected words
@@ -22,6 +24,8 @@ component projection, not an identification of the source O-owner with a
 BASE restriction. This packet does not yet construct the port equivalence
 or a full layered ComponentRestriction realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

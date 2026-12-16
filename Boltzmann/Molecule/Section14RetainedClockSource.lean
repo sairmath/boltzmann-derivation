@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RawClockSource
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Section14RawClockSource
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # The every-fixed-root clock change used in (14.2)
@@ -11,6 +13,8 @@ complementary line identities, including empty lines, remain present. This
 is the measure change required to use the first-layer normalization in
 Section 14; no new conditional measure is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

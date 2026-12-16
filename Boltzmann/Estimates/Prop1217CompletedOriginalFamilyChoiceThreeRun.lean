@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
-import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
-import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
-import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
+public import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
+public import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
+public import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
 
 /-!
 # One original Choice3 Run for the completed primitive pair family
@@ -13,6 +15,8 @@ using the actual SELECT family and terminal proofs. The final Run pays the
 whole original family in the original singleton physical context, with the
 unchanged Gamma loss and at most one Four per selected original component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -130,7 +134,7 @@ theorem q1217_completed_original_family_choice_three_run
     have hA : carrier c ∈ G := Finset.mem_image.mpr ⟨c, hc, rfl⟩
     have same : Classical.choose (owner (carrier c) hA) = c :=
       injective (Classical.choose_spec (owner (carrier c) hA)).2
-    simp only [Q, dif_pos hA, same]
+    simp only [Q, dite_eq_left hA, same]
   let f := fun A : Finset source.Atom => (Q A).fourCount
   let g := fun A : Finset source.Atom => ctx.goodCount ((Q A).steps.map piece)
   obtain ⟨R, rStart, rEnd, rFour, rCuts, rRaw, rNormal, rCredit⟩ :=

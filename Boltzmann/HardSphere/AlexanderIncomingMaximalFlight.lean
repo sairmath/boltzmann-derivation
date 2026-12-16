@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMaximalPieceCoverage
-import Boltzmann.HardSphere.AlexanderIncomingParticleFlight
+module
+
+public import Boltzmann.HardSphere.AlexanderMaximalPieceCoverage
+public import Boltzmann.HardSphere.AlexanderIncomingParticleFlight
 
 /-!
 # Genuine global maximal pieces containing actual incoming flights
@@ -15,6 +17,8 @@ including the initial zero-time case. These are physical carrier lemmas;
 they do not identify the complete closed-horizon piece carrier with a
 strict incoming-prefix edge carrier at a terminal collision.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

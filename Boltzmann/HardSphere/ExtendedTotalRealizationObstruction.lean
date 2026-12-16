@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # An obstruction to universally certified E-realizations
@@ -25,6 +27,8 @@ is changed. This disproves that implementation totality requirement, NOT
 the paper's almost-everywhere existence assertion. It supplies no claim
 against existence or uniqueness away from exceptional configurations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem not_nonempty_extendedDynamicsCertificate_grazingInitial :
   have first : extendedTotalRealizationGrazingInitial 0 = ((0 : Position 2), (0 : Velocity 2)) := by
     simp [extendedTotalRealizationGrazingInitial]
   have second : extendedTotalRealizationGrazingInitial 1 = (unit, (0 : Velocity 2)) := by
-    simp only [extendedTotalRealizationGrazingInitial, if_neg distinct.symm, unit]
+    simp only [extendedTotalRealizationGrazingInitial, ite_eq_right distinct.symm, unit]
   have pre : PrecollisionalAtNormal 1
       (extendedTotalRealizationGrazingInitial 0)
       (extendedTotalRealizationGrazingInitial 1) (-unit) := by

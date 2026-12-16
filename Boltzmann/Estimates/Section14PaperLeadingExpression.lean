@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14FullLayerInput
-import Boltzmann.Estimates.Section14FiniteApproximationDiameter
+module
+
+public import Boltzmann.Molecule.Section14FullLayerInput
+public import Boltzmann.Estimates.Section14FiniteApproximationDiameter
 
 /-!
 # The actual Q_M expression of the finite descendant-tree sum
@@ -11,6 +13,8 @@ estimated in (14.27), including its explicit free term, with the displayed
 descendant-tree expression in (14.6). The physical IN equality and removal
 of the non-descendant part of the physical leading family remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

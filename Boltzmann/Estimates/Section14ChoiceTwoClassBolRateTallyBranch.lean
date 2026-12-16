@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateBranchGeneric
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateFarPair
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNear
-import Boltzmann.Molecule.Section14GainPackage
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateBranchGeneric
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateFarPair
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNear
+public import Boltzmann.Molecule.Section14GainPackage
 
 /-!
 # The gain terminals of a branch of a tally spine (node B5, generic)
@@ -20,6 +22,8 @@ the tally sided spine:
 the package), every gain terminal is a `{3}` leaf, and the far steps are a `{3}`
 leaf followed by a `{2}` leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -189,13 +193,13 @@ theorem tallyGainTerminal_of_near (i : I) (near : branch i = 0) :
     tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i =
       terminalOfOriginalAtom (Tr) (tallyNearCreator wf noEmpty fixedTop regular pkg nearS i) := by
   unfold tallyGainTerminal tallyGainAtom
-  rw [if_pos near]
+  rw [ite_eq_left near]
 
 theorem tallyGainTerminal_of_far (i : I) (far : branch i ≠ 0) :
     tallyGainTerminal wf noEmpty fixedTop regular pkg leaves nearS branch i =
       terminalOfOriginalAtom (Tr) (tallyFarFirst wf noEmpty fixedTop regular pkg leaves i) := by
   unfold tallyGainTerminal tallyGainAtom
-  rw [if_neg far]
+  rw [ite_eq_right far]
 
 /-- Every gain terminal is a `{3}` leaf. -/
 theorem tallyGainTerminal_threeLeaf (i : I) :

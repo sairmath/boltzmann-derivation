@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGreedy
-import Boltzmann.Molecule.Cutting.ToyComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGreedy
+public import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # Lemma 11.8: local properness and a single degree loss
@@ -11,6 +13,8 @@ degree-four-to-three change each. This is the local condition produced by
 cutting a connected subset of a forest, rather than a conclusion about the
 eventual greedy execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

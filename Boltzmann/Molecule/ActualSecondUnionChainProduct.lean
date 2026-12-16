@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSecondUnionAllocation
+module
+
+public import Boltzmann.Molecule.ActualSecondUnionAllocation
 
 /-!
 # Actual second-cut root partition of the enhanced union free source
@@ -24,6 +26,8 @@ carrier fibers, the untouched star blocks, signed integrals and radial /
 printed-flux composition remain separate. No RHS measure is defined as
 a pushforward of the source, and no source law is an input hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,7 +85,7 @@ theorem fixedRootClass_firstAffected (edgeClass : FixedRootClass data wf first c
 
 variable (d : ℕ)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -122,7 +126,7 @@ theorem rootJoin_nonempty
     rootJoin data wf first child d pair (Subtype.val edgeClass) = pair.1 edgeClass := by
   change (if h : (secondFreeBonds data wf first child (Subtype.val edgeClass)).Nonempty
     then pair.1 ⟨Subtype.val edgeClass, h⟩ else pair.2 ⟨Subtype.val edgeClass, h⟩) = _
-  rw [dif_pos edgeClass.property]
+  rw [dite_eq_left edgeClass.property]
 
 theorem rootJoin_empty
     (pair : (FreeRootClass data wf first child → PhasePoint d) ×
@@ -131,14 +135,14 @@ theorem rootJoin_empty
     rootJoin data wf first child d pair (Subtype.val edgeClass) = pair.2 edgeClass := by
   change (if h : (secondFreeBonds data wf first child (Subtype.val edgeClass)).Nonempty
     then pair.1 ⟨Subtype.val edgeClass, h⟩ else pair.2 ⟨Subtype.val edgeClass, h⟩) = _
-  rw [dif_neg edgeClass.property]
+  rw [dite_eq_right edgeClass.property]
 
-private instance freeRootVolume_sigmaFinite :
+instance freeRootVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FreeRootClass data wf first child → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixedRootVolume_sigmaFinite :
+instance fixedRootVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FixedRootClass data wf first child → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217EffectivePartnerCharges
-import Boltzmann.Estimates.Prop1217OriginalHalfInitialSupport
-import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
+module
+
+public import Boltzmann.Estimates.Prop1217EffectivePartnerCharges
+public import Boltzmann.Estimates.Prop1217OriginalHalfInitialSupport
+public import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 
 /-!
 # Actual injective endpoint charges for retained initial-link alternatives
@@ -13,6 +15,8 @@ the actual initial-link-within alternatives and derive the exceptional
 partner bound from this injectivity and the replacement's OWN pair degree.
 The size of the initial-link exception set still needs Proposition 12.9.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ theorem q1217_half_retained_connected_eq (lowest : M.data.layers.bounds.ellLo = 
     exact False.elim (q1217_original_first_selected_no_lower M R lowest sel.layerOne first
       sel.thinIndex p selected joined.first_intersects)
   · by_contra different
-    rw [q1217HalfNoneRetained, if_neg first] at pRetained
+    rw [q1217HalfNoneRetained, ite_eq_right first] at pRetained
     obtain ⟨selected, excluded⟩ := Finset.mem_sdiff.mp pRetained
     apply excluded
     apply Finset.mem_filter.mpr

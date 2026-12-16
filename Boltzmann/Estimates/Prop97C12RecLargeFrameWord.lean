@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97WordRealization
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97WordRealization
 
 /-!
 # The recollision-large frame word (cc, P12.11)
@@ -19,6 +21,8 @@ by definition.
 
 Nonclaims: no cut, program, classification, count or estimate is produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
-import Boltzmann.Main.Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
+public import Boltzmann.Main.Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold
 
 /-!
 # Fixed-scale selected-forest bounds before absorption
@@ -42,6 +44,8 @@ integrability and no sum-integral interchange is asserted.  This module does
 not prove full equation (5.79), printed equation (5.81), complete equation
 (5.82), Proposition 5.18, a zero-time estimate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

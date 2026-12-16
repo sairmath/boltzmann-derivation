@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpShapes
-import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpShapes
+public import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
 
 /-!
 # Original UP counts on the same actual encoded outputs
@@ -16,6 +18,8 @@ with one native complete component. No new run, numerical gain, or goodness
 assumption is introduced; the source NoTwo and no-top-fixed-end hypotheses
 remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

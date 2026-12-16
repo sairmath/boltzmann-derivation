@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
-import Boltzmann.Molecule.Definition73IntermediateAnchorKernel
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixRetention
+public import Boltzmann.Molecule.Definition73IntermediateAnchorKernel
 
 /-!
 # Direct every-input readback of intermediate and anchored regular fibers
@@ -23,6 +25,8 @@ derived anchor marginal is actual fiber mass times Dirac, with zero and
 infinite mass unchanged. No positivity, normalization, physical acceptance,
 arbitrary fixed-end conditioning or global cut identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+module
+
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 
 /-!
 # The original mixed-fixed O output is bounded by the sharp test's own norm
@@ -24,6 +26,8 @@ component is discarded, and no full-molecule reduction, independent
 conditional uniqueness, physical Delta identification, source-finiteness,
 support, trace or profile-convergence premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

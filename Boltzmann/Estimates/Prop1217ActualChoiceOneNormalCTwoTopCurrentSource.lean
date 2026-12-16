@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalPairCurrentSource
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalOTwoCurrentBudget
-import Boltzmann.Molecule.ActualTopCFreeBottom
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalPairCurrentSource
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalOTwoCurrentBudget
+public import Boltzmann.Molecule.ActualTopCFreeBottom
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # CURRENT top C-Two through its genuine first reverse fiber
@@ -18,6 +20,8 @@ same independently constructed free source and the actual backward-first
 kernel. No current-source identity, reader success or native own-volume
 substitution is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -801,8 +805,7 @@ private theorem top_two_measurable_liveIntegral
       ∫⁻ history, Q (ActualTopCSourceSuffix.restore source wf site schedule first presentations
         pair.2 history) ∂future pair) :=
     htest.lintegral_kernel_prod_right' (κ := future)
-  simpa only [future, freePrefix, backward, Kernel.comap_apply] using
-    (inner.lintegral_kernel_prod_right' (κ := backward))
+  exact inner.lintegral_kernel_prod_right' (κ := backward)
 
 private theorem top_two_lintegral_actualFreePrefix {d : ℕ}
     (schedule : (M).Definition73AtomLinearization)
@@ -904,7 +907,7 @@ private def topTwoBackwardFirst
       ((topTwoBottomLift source wf site full kind shape d).measurable.comp
         ((measurable_definition73BottomEndPhaseRestriction (d := d) («M» := (Free))).comp measurable_fst))
 
-private instance topTwoBackwardFirst_sFinite
+instance topTwoBackwardFirst_sFinite
     (full : source.IsFull) (kind : (M).atomKind site = .C)
     (shape : (Fixed).PieceIsTwo Finset.univ Finset.univ) (d : ℕ)
     (schedule : (M).Definition73AtomLinearization)
@@ -938,7 +941,7 @@ private theorem top_two_measurable_rawRestore
   (measurable_restoreRaw source wf site schedule first presentations).comp
     (measurable_snd.prodMk measurable_fst)
 
-private instance topTwoRestoredKernel_sFinite
+instance topTwoRestoredKernel_sFinite
     (full : source.IsFull) (kind : (M).atomKind site = .C)
     (shape : (Fixed).PieceIsTwo Finset.univ Finset.univ) (d : ℕ)
     (schedule : (M).Definition73AtomLinearization)
@@ -1118,7 +1121,7 @@ private theorem top_two_restore_reader_of_diagonal
       (restoreRaw_retainedOutput source wf site schedule first presentations earlier raw atom)
 
 
-set_option maxHeartbeats 800000 in
+set_option maxHeartbeats 1600000 in
 private theorem top_two_source_joint
     (full : source.IsFull) (kind : (M).atomKind site = .C)
     (shape : (Fixed).PieceIsTwo Finset.univ Finset.univ)
@@ -1256,16 +1259,15 @@ private theorem top_two_backward_first_unit
   change (∫⁻ _history, (1 : ℝ≥0∞) ∂backwardPrefixSuccessor schedule wf.linePathWellFormed
     presentations index epsilon previous live) ≤ 1
   rw [paired]
-  simp only [previous, backwardPrefixKernel_zero, backwardPrefixZero, Kernel.deterministic_apply,
-    lintegral_dirac]
+  simp only [previous, backwardPrefixKernel_zero, backwardPrefixZero, lintegral_one, measure_univ]
   rw [actualReverseLiveKernel_of_C schedule wf.linePathWellFormed presentations index epsilon
     (by rw [siteRead]; exact kind), reverseCollisionLiveLineKernel_apply]
   have hUpdate : Measurable (fun output : ℝ × (PhasePoint d × PhasePoint d) =>
       (output.1, Function.update (Function.update live
         (actualBottomOwnerPair schedule presentations index).1 output.2.1)
         (actualBottomOwnerPair schedule presentations index).2 output.2.2)) := by fun_prop
-  rw [lintegral_map measurable_const hUpdate]
-  exact top_two_reverse_contact_unit epsilon _
+  rw [Measure.map_apply hUpdate MeasurableSet.univ, Set.preimage_univ]
+  simpa only [lintegral_one] using top_two_reverse_contact_unit epsilon _
 
 private theorem top_two_restored_unit
     (full : source.IsFull) (kind : (M).atomKind site = .C)
@@ -1321,7 +1323,7 @@ private theorem top_two_measurable_clock_cap_unit (data : MoleculeData) (d : ℕ
       measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       data.incidence | ∀ edge, ‖(state.1 edge).2‖ ≤ L}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le
       (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
 

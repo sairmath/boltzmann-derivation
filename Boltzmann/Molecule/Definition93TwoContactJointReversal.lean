@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
-import Boltzmann.Molecule.ActualCollisionForwardNullImage
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+public import Boltzmann.Molecule.ActualCollisionForwardNullImage
 
 /-!
 # Complete two-contact reversal for the reflected cross-bottom configuration
@@ -19,6 +21,8 @@ has been exposed by Tonelli. No ambient almost-everywhere identity is
 restricted to a prescribed shared phase. Original graph/presentation/raw
 decoder and fixed-boundary transport remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

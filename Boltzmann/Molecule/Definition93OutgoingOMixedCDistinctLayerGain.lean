@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
-import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
-import Boltzmann.Molecule.Definition93ActualDistinctLayerCOutputSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+public import Boltzmann.Molecule.Definition93ActualDistinctLayerCOutputSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Original mixed-fixed C-output slice gain for distinct original layers
@@ -30,6 +32,8 @@ window or ambient-AE premise is added. Global fixed-volume L1, every
 physical mixed fiber, unrestricted Delta and full Proposition 9.3 are not
 claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

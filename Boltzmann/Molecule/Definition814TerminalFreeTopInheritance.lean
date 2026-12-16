@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814AllCSegmentSingleton
-import Boltzmann.Molecule.Definition83GeneralCutComponents
+module
+
+public import Boltzmann.Molecule.Definition814AllCSegmentSingleton
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
 
 /-!
 # Inherited top ends of an actual terminal free output
@@ -14,6 +16,8 @@ There is no all-C, fullness, fixed-end, probability or measure premise.
 It supplies actual output-carrier completeness for later native top
 coordinate transport; it does not itself identify singular measures.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

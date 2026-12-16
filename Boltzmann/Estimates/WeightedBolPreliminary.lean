@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.WeightedLatticeLocalization
-import Boltzmann.Kinetic.StandingBound
+module
+
+public import Boltzmann.Estimates.WeightedLatticeLocalization
+public import Boltzmann.Kinetic.StandingBound
 
 /-!
 # Finite auxiliary Bol lattice sums from actual pointwise Gaussian caps
@@ -17,6 +19,8 @@ its finite constant may depend on the positive localization scale.
 This is preliminary boundedness, not the uniform-as-scale-vanishes
 evolution estimate required before recovering the ordinary norm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCounts
-import Boltzmann.Molecule.Cutting.ToyComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCounts
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
 
 /-!
 # Original base-component budget after actual MAINTR preprocessing
@@ -11,6 +13,8 @@ number. This uses the actual selected union and current source carrier.
 The stronger intermediate `1000` bound leaves the original `10^5`
 relaxation intact and supplies room when combining the connection losses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

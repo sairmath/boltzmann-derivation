@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ClockedTopConfigurationDomination
-import Boltzmann.Molecule.Definition73ActualReductionCoordinateUniqueness
+module
+
+public import Boltzmann.Molecule.Definition73ClockedTopConfigurationDomination
+public import Boltzmann.Molecule.Definition73ActualReductionCoordinateUniqueness
 
 /-!
 # Every actual reduction avoids clocked top-configuration null sets
@@ -28,6 +30,8 @@ is asserted. No measurable choice of reduction or aggregate-to-pointwise
 mass normalization is used. This is not a physical endpoint reader,
 prescribed-dynamics identity, input-sign bridge or Proposition 7.5 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ theorem ae_definition73RawBottomBoundaryKernel_clockedTop_preimage_null
     fun particle ↦ Kinetic.freeTransport time
       (state.1 (hpath.lineEnds.topEndOf (labels.symm particle)).1)
   have readerMeasurable : Measurable reader := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro particle
     exact (Kinetic.measurePreserving_freeTransport (d := d) time).measurable.comp
       ((measurable_pi_apply (hpath.lineEnds.topEndOf (labels.symm particle)).1).comp

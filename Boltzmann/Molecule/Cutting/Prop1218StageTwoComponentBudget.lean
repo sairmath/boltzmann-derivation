@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleSurvival
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleEntry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleSurvival
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleEntry
 
 /-!
 # Actual component balance after the original region and single-component cuts
@@ -17,6 +19,8 @@ All components use surviving ordinary bonds and the actual lower carrier.
 The good closure retains its existing restricted marked-seed convention.
 No component bijection, count balance or potential inequality is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -223,7 +227,7 @@ theorem p1218_cycleRemoteCharge_component_budget
       currentForest currentNoReverse bL bNonempty bConnected
       (p1218_stageTwoOvBoundary_subset S L B hq)
     change M.degreeIn P q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-    rw [if_pos hq] at law
+    rw [ite_eq_left hq] at law
     omega
   have boundarySurvival (q : M.Atom) (hq : q ∈ Q) : q ∈ T ↔ q ∈ F := by
     have survives := p1218_singleComponentsTrace_survives_iff hpath hno pU dtrace

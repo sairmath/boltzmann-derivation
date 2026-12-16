@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderQuotientCountability
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientCountability
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Canonical measurable structure and volume on the actual collision quotient
@@ -21,6 +23,8 @@ This module does not assert invariant-carrier conullness, completed-measure
 preservation or local flow-volume preservation. Those further facts must
 be proved for this actual measure, not assumed as a packaging certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

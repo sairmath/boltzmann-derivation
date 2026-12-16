@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianDerivativeBound
-import Boltzmann.Estimates.PhysicalFrozenGainLossIterates
-import Boltzmann.Estimates.IntervalSpatialDerivativeMeasurable
-import Boltzmann.Estimates.PhysicalGaussianInvariantTime
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianDerivativeBound
+public import Boltzmann.Estimates.PhysicalFrozenGainLossIterates
+public import Boltzmann.Estimates.IntervalSpatialDerivativeMeasurable
+public import Boltzmann.Estimates.PhysicalGaussianInvariantTime
 
 /-!
 # Genuine Gaussian spatial derivatives of every actual frozen iterate
@@ -26,6 +28,8 @@ of the existing representative, ordinary Bol norm, Cauchy convergence, or
 limit equation is used or claimed. The original positive kernel and full
 sphere remain in the physical step, and no new reserve is spent per index.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

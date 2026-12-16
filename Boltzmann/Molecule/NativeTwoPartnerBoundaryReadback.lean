@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
 
 /-!
 # Exact boundary readback in successive partner-output coordinates
@@ -20,6 +22,8 @@ These all-point polynomial identities hold even before imposing the
 equator orthogonality conditions. They do not infer a conditional law,
 Jacobian estimate or unrestricted Delta from a coordinate readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalRootBranchIso
+module
+
+public import Boltzmann.Molecule.Section14OriginalRootBranchIso
 
 /-! # Proposition 14.4: the actual child produces its original branch isomorphism -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
 
 /-!
 # Exact one-layer F-membership from an actual C-atom bond forest
@@ -15,6 +17,8 @@ Positive layer, single-layer bounds, actual component root coverage, the
 whole-atom bond forest, and the literal scalar caps remain explicit inputs.
 No replacement certificate or physical realization is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

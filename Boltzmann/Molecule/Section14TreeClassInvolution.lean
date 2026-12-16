@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14IntrinsicTwist
+module
+
+public import Boltzmann.Molecule.Section14IntrinsicTwist
 
 /-!
 # Definition 14.1 and Proposition 14.2: the non-descendant tree involution
@@ -14,6 +16,8 @@ port marking is added to the quotient. This proves the combinatorial class
 operation and its sign reversal; the realization as the leading subset of
 T and the physical integral identity/class-sum remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

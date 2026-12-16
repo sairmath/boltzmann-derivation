@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.GainBranches
-import Boltzmann.Molecule.Cutting.Splitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.GainBranches
+public import Boltzmann.Molecule.Cutting.Splitting
 
 /-!
 # Lemma 12.6: non-primitive pairs cut as `{33A}` molecules
@@ -251,6 +253,8 @@ statements about printed objects kept for the record only:
   where the bound is a real number and the reduction an assumption, not a
   cardinality of a finite set of molecules.  Nothing here counts molecules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -505,9 +509,9 @@ theorem l126_part_zero_iff (M : RawIncidence) {d : ℕ} (n n' : M.Atom)
   unfold Splitting.Part lemma126CaseOne
   rw [M.l126_subCase_eq n n']
   by_cases hc : D.epsUpsilon ≤ |D.t n - D.t n'|
-  · rw [if_pos hc]
+  · rw [ite_eq_left hc]
     exact ⟨fun _ => hc, fun _ => rfl⟩
-  · rw [if_neg hc]
+  · rw [ite_eq_right hc]
     refine ⟨fun h => ?_, fun h => absurd h hc⟩
     have h2 : (1 : Fin 2) = 0 := h
     exact absurd h2 (by decide)
@@ -524,7 +528,7 @@ theorem l126_caseTwo_of_part_one (M : RawIncidence) {d : ℕ} (n n' : M.Atom)
   unfold lemma126CaseTwo
   rw [M.l126_subCase_eq n n'] at h
   by_cases hc : D.epsUpsilon ≤ |D.t n - D.t n'|
-  · rw [if_pos hc] at h
+  · rw [ite_eq_left hc] at h
     have h2 : (0 : Fin 2) = 1 := h
     exact absurd h2 (by decide)
   · exact le_of_lt (not_le.mp hc)
@@ -549,7 +553,7 @@ theorem l126_timeSplitting_covers (M : RawIncidence) {d : ℕ} (n n' : M.Atom)
       ⟨(M.l126TimeSplitting (d := d) n n').part_unique D hj hzero, hc⟩⟩
   · have hone : (M.l126TimeSplitting n n').Part (1 : Fin 2) D := by
       unfold Splitting.Part
-      rw [M.l126_subCase_eq n n', if_neg hc]
+      rw [M.l126_subCase_eq n n', ite_eq_right hc]
     exact ⟨j, hj, Or.inr
       ⟨(M.l126TimeSplitting (d := d) n n').part_unique D hj hone,
         M.l126_caseTwo_of_part_one n n' D hone⟩⟩

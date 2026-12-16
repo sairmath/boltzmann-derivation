@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualReverseBranchEnergy
+module
+
+public import Boltzmann.Estimates.ActualReverseBranchEnergy
 
 /-!
 # Exact energy balance on all original ends
@@ -14,6 +16,8 @@ This turns a top-end Gaussian bound into the original bottom-end one
 without assigning top velocities from bottom data pointwise.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

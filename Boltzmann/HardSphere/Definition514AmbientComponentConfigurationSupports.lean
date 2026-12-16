@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
-import Boltzmann.HardSphere.ExactPenroseEquation529
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+public import Boltzmann.HardSphere.ExactPenroseEquation529
 
 /-!
 # Actual ambient component supports for Definition 5.14
@@ -15,6 +17,8 @@ There is no flow/reduction locality, operator factorization, (5.59), or
 Proposition 5.16 assertion. An empty residual is still a component slot:
 multiplication on its empty configuration need not be the identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

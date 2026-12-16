@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Literal single-root predicates under binary disjoint union
@@ -15,6 +17,8 @@ its own summand; otherwise an absent label could mark the other summand.
 No exact-F certificate, target classification, nonempty line carrier, or
 component-order alignment is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -171,7 +175,6 @@ theorem definition514LabeledDisjointUnion_singleRoot_inl_iff
       (RawIncidence.inlLine left.data.incidence right.data.incidence line) ↔ _
     unfold LayerData.IsRootLine
     rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
-    rfl
   · intro line
     constructor
     · intro equal

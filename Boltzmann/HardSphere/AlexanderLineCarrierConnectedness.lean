@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMaximalPieceCoverage
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Boltzmann.HardSphere.AlexanderMaximalPieceCoverage
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # Connectedness of finite actual piece-closure covers
@@ -17,6 +19,8 @@ closure gluing. It is only a topological helper: the physical collision and
 noncollision laws must still discharge that gluing premise. In particular,
 local closed-window admissibility alone is not asserted to suffice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ theorem TopologicalReduction.lineParticle_injective_of_closure_gluing
     intro t ht
     obtain ⟨edge, owner, member⟩ := reduction.exists_edge_at_particle_time p t ht.2
     refine mem_iUnion.mpr ⟨edge, ?_⟩
-    simp only [carrier, owner, if_true]
+    simp only [carrier, owner, ite_true]
     exact subset_closure member
   have localGlue : ∀ first second t, t ∈ reductionTimeWindow data τ →
       t ∈ carrier first → t ∈ carrier second →
@@ -102,12 +106,12 @@ theorem TopologicalReduction.lineParticle_injective_of_closure_gluing
     intro first second t ht hf hs
     have firstOwner : reduction.lineParticle (data.incidence.lineOfEdge first) = p := by
       by_contra different
-      simp only [carrier, different, if_false, mem_empty_iff_false] at hf
+      simp only [carrier, different, ite_false, mem_empty_iff_false] at hf
     have secondOwner : reduction.lineParticle (data.incidence.lineOfEdge second) = p := by
       by_contra different
-      simp only [carrier, different, if_false, mem_empty_iff_false] at hs
-    simp only [carrier, firstOwner, if_true] at hf
-    simp only [carrier, secondOwner, if_true] at hs
+      simp only [carrier, different, ite_false, mem_empty_iff_false] at hs
+    simp only [carrier, firstOwner, ite_true] at hf
+    simp only [carrier, secondOwner, ite_true] at hs
     exact glue first second t ht (firstOwner.trans secondOwner.symm) hf hs
   let first := (reduction.moleculeWellFormed.lineEndWellFormed.bottomEndOf firstLine).1
   let second := (reduction.moleculeWellFormed.lineEndWellFormed.bottomEndOf secondLine).1
@@ -124,12 +128,12 @@ theorem TopologicalReduction.lineParticle_injective_of_closure_gluing
     obtain ⟨t, touches, within⟩ :=
       (reduction.segmentPieceEquiv (data.incidence.maximalOvSegmentOf first)).1.closureMeetsHorizon
     refine ⟨t, within, ?_⟩
-    simpa only [carrier, firstParticle, if_true] using touches
+    simpa only [carrier, firstParticle, ite_true] using touches
   have secondMeets : (reductionTimeWindow data τ ∩ carrier second).Nonempty := by
     obtain ⟨t, touches, within⟩ :=
       (reduction.segmentPieceEquiv (data.incidence.maximalOvSegmentOf second)).1.closureMeetsHorizon
     refine ⟨t, within, ?_⟩
-    simpa only [carrier, secondParticle, if_true] using touches
+    simpa only [carrier, secondParticle, ite_true] using touches
   have equal := alexander_finiteClosedCover_owner_eq (reductionTimeWindow data τ)
     isPreconnected_Icc carrier closed cover data.incidence.lineOfEdge localGlue
       first second firstMeets secondMeets

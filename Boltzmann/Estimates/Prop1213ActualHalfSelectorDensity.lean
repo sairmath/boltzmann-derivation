@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 
 /-!
 # Construct the complete corrected selector with original-source density
@@ -8,6 +10,8 @@ The constant comparison therefore precedes and is independent of the
 actual choices. Original source hypotheses construct the upper and lower
 choices, and their positive rhoThird retains the SAME pre-O full rho.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

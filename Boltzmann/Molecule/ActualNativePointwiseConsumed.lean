@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedNativeRootTransport
+module
+
+public import Boltzmann.Molecule.ActualNestedNativeRootTransport
 
 /-!
 # Pointwise consumed equations of the actual native root reader
@@ -18,6 +20,8 @@ This removes the consumed-equations premise at the native reader. It
 does not assert a contact-fiber disintegration, a mixed-fixed kernel
 join, a TOP/BOTTOM identification, or Proposition 8.14 itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

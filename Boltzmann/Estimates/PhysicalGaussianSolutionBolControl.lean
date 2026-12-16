@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianClassicalSolution
-import Boltzmann.Estimates.MildGaussianBolNormBound
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianClassicalSolution
+public import Boltzmann.Estimates.MildGaussianBolNormBound
 
 /-!
 # Ordinary Bol control of the same actual Gaussian solution
@@ -24,6 +26,8 @@ No density, derivative or horizon is chosen again. No Gaussian reserve,
 derivative continuity, old/new solution identification, gradient Bol norm
 or global-existence claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

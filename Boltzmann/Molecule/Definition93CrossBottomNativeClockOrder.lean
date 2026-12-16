@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Clock order in the complete original cross-bottom native profile
@@ -21,6 +23,8 @@ remain their original measures. This pure Tonelli identity is valid at
 every fixed real radius, including the totalized nonpositive cases; it
 does not assert a physical interpretation for those radii.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

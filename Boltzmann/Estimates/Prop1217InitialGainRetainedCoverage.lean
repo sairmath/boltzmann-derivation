@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129InitialGainClauseEight
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+module
+
+public import Boltzmann.Estimates.Prop129InitialGainClauseEight
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
 
 /-!
 # Actual retained-line coverage by original link-or-gain support
@@ -9,6 +11,8 @@ thresholds. A none boundary already selects initial-link lines; they remain
 valid support. At a positive boundary use the corrected source's actual
 mixed Clause 8 producer, not the old link-only Exact F predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -115,12 +119,12 @@ theorem q1217_initialGain_missing_subset_single (source : InitialGainMolecule)
     rcases larger with initial | cycle | ⟨second, different, crosses, joined⟩
     · exact unsupported (Finset.mem_filter.mpr ⟨retained,
         link_within_is_supported source target trace _ line initial⟩)
-    · rw [q1217HalfNoneRetained, if_neg first] at retained
+    · rw [q1217HalfNoneRetained, ite_eq_right first] at retained
       apply (Finset.mem_sdiff.mp retained).2
       apply Finset.mem_filter.mpr
       refine ⟨selected, Or.inl ?_⟩
       rwa [region]
-    · rw [q1217HalfNoneRetained, if_neg first] at retained
+    · rw [q1217HalfNoneRetained, ite_eq_right first] at retained
       apply (Finset.mem_sdiff.mp retained).2
       apply Finset.mem_filter.mpr
       refine ⟨selected, Or.inr ⟨second, ?_, different, ?_⟩⟩

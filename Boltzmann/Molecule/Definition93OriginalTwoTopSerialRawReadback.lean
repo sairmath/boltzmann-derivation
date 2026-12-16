@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualPairSource
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualPairSource
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
 
 /-!
 # Original raw coordinates of the serial-bond two-fixed-top decoder
@@ -21,6 +23,8 @@ pointwise. No atom kind, radius, positive dimension, contact, support,
 integrability, almost-everywhere or source identity premise is added.
 No global time reversal, fixed-flag change or analytic gain is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

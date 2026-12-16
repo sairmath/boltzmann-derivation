@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalSemigroup
-import Mathlib.Analysis.Calculus.FDeriv.Comp
-import Mathlib.LinearAlgebra.Determinant
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalSemigroup
+public import Mathlib.Analysis.Calculus.FDeriv.Comp
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Composing genuine original-flow derivatives on the invariant source
@@ -12,6 +14,8 @@ the geometric local derivatives: those must still be proved on complete
 chronology cells. It neither promotes within-domain equality to ambient
 equality nor assumes measurability or preservation of volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

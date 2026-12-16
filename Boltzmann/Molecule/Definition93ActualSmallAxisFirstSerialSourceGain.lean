@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
-import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityAEConstraint
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93ActualSmallAxisVelocitySupport
+public import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityAEConstraint
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # The original small-axis C first-output branch gives a source gain
@@ -26,6 +28,8 @@ Reconstruction of the explicit original second-clock witness and the native
 mixed-fixed cutting identity (9.26) remain separate. No complete P9.3 or
 physical Delta conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

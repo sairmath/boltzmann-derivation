@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588PiecewiseRawCarriers
-import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseRawCarriers
+public import Boltzmann.HardSphere.Equation588PiecewiseRawLineEquiv
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Complete candidate initial-link pairs under compatible actual piece maps
@@ -23,6 +25,8 @@ the displayed forward interface square. No label law, kernel, forest, H0
 equality, or target candidate isomorphism is assumed. Full molecule and
 source-class conclusions are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

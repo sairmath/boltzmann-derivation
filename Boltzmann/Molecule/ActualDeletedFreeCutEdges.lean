@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
-import Boltzmann.Molecule.Definition812GeneralCutStarEmptyPreservation
+module
+
+public import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
+public import Boltzmann.Molecule.Definition812GeneralCutStarEmptyPreservation
 
 /-!
 # The complete empty-edge part of actual cutting after original O deletion
@@ -16,6 +18,8 @@ transport and paired singular-source equality remain separate.  In particular
 this file does not delete a fixed-ended normal terminal or identify an
 ordinary phase/clock volume with a scheduled contact source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
-import Mathlib.Data.Fin.Embedding
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
+public import Mathlib.Data.Fin.Embedding
 
 /-!
 # Exact finite selected-clock restoration on the actual growing history
@@ -18,6 +20,8 @@ Empty selections, full selections, empty original ends and dimension zero
 are included. No clock law, product independence, physical acceptance,
 kernel mass or source-measure equality is asserted by this coordinate algebra.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,12 +48,12 @@ theorem measurable_restoreClocks_joint (selection : Finset (Fin count)) :
       restoreClocks selection point.1 point.2) := by
   unfold restoreClocks
   apply Measurable.prodMk (measurable_fst.comp measurable_snd)
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro position
   by_cases selected : position ∈ selection
-  · simp only [dif_pos selected]
+  · simp only [dite_eq_left selected]
     fun_prop
-  · simp only [dif_neg selected]
+  · simp only [dite_eq_right selected]
     fun_prop
 
 theorem measurable_restoreClocks (selection : Finset (Fin count))
@@ -69,13 +73,13 @@ theorem restoreClocks_phasePair (selection : Finset (Fin count)) (clocks : selec
 theorem restoreClocks_selected (selection : Finset (Fin count)) (clocks : selection → ℝ)
     (history : Definition73GrowingHistoryPrefix d M count) (position : selection) :
     ((restoreClocks selection clocks history).2 position.val).2 = clocks position := by
-  simp only [restoreClocks, dif_pos position.property]
+  simp only [restoreClocks, dite_eq_left position.property]
 
 theorem restoreClocks_unselected (selection : Finset (Fin count)) (clocks : selection → ℝ)
     (history : Definition73GrowingHistoryPrefix d M count) (position : Fin count)
     (unselected : position ∉ selection) :
     (restoreClocks selection clocks history).2 position = history.2 position := by
-  simp only [restoreClocks, dif_neg unselected]
+  simp only [restoreClocks, dite_eq_right unselected]
 
 theorem restoreClocks_phaseProjection (selection : Finset (Fin count))
     (clocks : selection → ℝ) (history : Definition73GrowingHistoryPrefix d M count) :
@@ -99,7 +103,7 @@ theorem restoreClocks_univ (clocks : ↥(Finset.univ : Finset (Fin count)) → �
   apply Prod.ext
   · rfl
   · funext position
-    simp only [restoreClocks, dif_pos (Finset.mem_univ position)]
+    simp only [restoreClocks, dite_eq_left (Finset.mem_univ position)]
 
 /-- The precise old selected indices in the next growing-history carrier. -/
 def selectedSucc (selection : Finset (Fin count)) : Finset (Fin (count + 1)) :=
@@ -142,7 +146,7 @@ def succClocks (selection : Finset (Fin count)) (clocks : selection → ℝ) :
 
 theorem measurable_succClocks (selection : Finset (Fin count)) :
     Measurable (succClocks selection) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro position
   exact measurable_pi_apply ((selectedSuccEquiv selection).symm position)
 
@@ -163,16 +167,16 @@ theorem restoreClocks_append (selection : Finset (Fin count)) (clocks : selectio
   · funext position
     refine Fin.lastCases ?_ (fun earlier => ?_) position
     · simp only [restoreClocks, definition73GrowingHistoryAppend, Fin.snoc_last,
-        dif_neg (not_mem_selectedSucc_last selection)]
+        dite_eq_right (not_mem_selectedSucc_last selection)]
     · simp only [restoreClocks, definition73GrowingHistoryAppend, Fin.snoc_castSucc]
       apply Prod.ext
       · rfl
       · by_cases selected : earlier ∈ selection
         · have hselected := (mem_selectedSucc_castSucc selection earlier).2 selected
-          rw [dif_pos hselected, dif_pos selected]
+          rw [dite_eq_left hselected, dite_eq_left selected]
           exact succClocks_apply selection clocks ⟨earlier, selected⟩
-        · rw [dif_neg (fun h => selected ((mem_selectedSucc_castSucc selection earlier).1 h)),
-            dif_neg selected]
+        · rw [dite_eq_right (fun h => selected ((mem_selectedSucc_castSucc selection earlier).1 h)),
+            dite_eq_right selected]
 
 /-- Extend a selected clock tuple by an explicit real at the inserted
 original index; an existing value at that same index is deliberately replaced. -/
@@ -184,13 +188,13 @@ def insertClocks (selection : Finset (Fin count)) (index : Fin count)
 theorem measurable_insertClocks (selection : Finset (Fin count)) (index : Fin count) :
     Measurable (fun point : (selection → ℝ) × ℝ =>
       insertClocks selection index point.1 point.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro position
   unfold insertClocks
   by_cases same : position.val = index
-  · simp only [dif_pos same]
+  · simp only [dite_eq_left same]
     fun_prop
-  · simp only [dif_neg same]
+  · simp only [dite_eq_right same]
     fun_prop
 
 theorem insertClocks_at (selection : Finset (Fin count)) (index : Fin count)
@@ -204,7 +208,7 @@ theorem insertClocks_old (selection : Finset (Fin count)) (index : Fin count)
     (different : position.val ≠ index) :
     insertClocks selection index clocks time
         ⟨position.val, Finset.mem_insert_of_mem position.property⟩ = clocks position := by
-  simp only [insertClocks, dif_neg different]
+  simp only [insertClocks, dite_eq_right different]
 
 /-- Finite insertion is exactly the existing single-clock replacement
 after old restoration, retaining the full original history and all phases. -/
@@ -223,12 +227,12 @@ theorem restoreClocks_insert (selection : Finset (Fin count)) (index : Fin count
         simp [restoreClocks, insertClocks, pastClockReplace]
       · by_cases selected : position ∈ selection
         · have inserted : position ∈ insert index selection := Finset.mem_insert_of_mem selected
-          simp only [restoreClocks, dif_pos inserted, insertClocks, dif_neg same,
-            pastClockReplace, if_neg same, dif_pos selected]
+          simp only [restoreClocks, dite_eq_left inserted, insertClocks, dite_eq_right same,
+            pastClockReplace, ite_eq_right same, dite_eq_left selected]
         · have unselected : position ∉ insert index selection := by
             simpa only [Finset.mem_insert, not_or] using And.intro same selected
-          simp only [restoreClocks, dif_neg unselected, pastClockReplace, if_neg same,
-            dif_neg selected]
+          simp only [restoreClocks, dite_eq_right unselected, pastClockReplace, ite_eq_right same,
+            dite_eq_right selected]
 
 /-- Exact finite-induction append square: old selected clocks plus the
 new last clock, on literal Fin indices, with the SAME ordered output pair. -/

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.IntervalCarriers
-import Boltzmann.Molecule.Cutting.ToyComponentCount
-import Boltzmann.Molecule.Cutting.ToyLayerPaths
+module
+
+public import Boltzmann.Molecule.Section10.IntervalCarriers
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
+public import Boltzmann.Molecule.Cutting.ToyLayerPaths
 
 /-!
 # Remark 10.5: unions of actual interval components
@@ -11,6 +13,8 @@ induced bond-component quotient. Its line convexity follows from interval
 convexity and path closure of component unions. No component-connectivity or
 line-convexity conclusion is added to molecule membership.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

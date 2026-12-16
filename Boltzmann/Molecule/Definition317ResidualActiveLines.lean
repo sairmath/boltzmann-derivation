@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317GeometricGateNormalForm
-import Boltzmann.Molecule.Section5LayerCutActualPast
+module
+
+public import Boltzmann.Molecule.Definition317GeometricGateNormalForm
+public import Boltzmann.Molecule.Section5LayerCutActualPast
 
 /-!
 # Every residual physical pair belongs to the actual current layer
@@ -15,6 +17,8 @@ put both particles of every initial-past residual in the SAME current
 layer. No repeated-pair identity, global prefix equality, geometric source
 restriction or residual exclusion is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

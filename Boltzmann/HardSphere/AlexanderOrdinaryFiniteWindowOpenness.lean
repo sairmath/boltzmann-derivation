@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
-import Boltzmann.HardSphere.AlexanderOriginalFiniteIntervalTransition
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
+public import Boltzmann.HardSphere.AlexanderOriginalFiniteIntervalTransition
 
 /-!
 # Openness of the entire literal ordinary finite-window existence domain
@@ -17,6 +19,8 @@ or nonsimultaneous sufficient subdomain. The local gluing helper accepts
 internal interval-transition witnesses; the final openness theorem
 constructs both from the given original and assumes no such certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -61,7 +65,7 @@ theorem OriginalIntervalTransition.mem_ordinaryFiniteWindowDomain_of_target_sour
   have overlap := original.eqOn_inter_of_eq_at other hε cut cut' phase
   have glued := originalOnOpenInterval_glue_of_overlap original other cut cut' overlap
   refine ⟨originalRealPathGlue Γ Δ 0, a, v, start.1, final.2, glued, z, ?_, represents⟩
-  rw [originalRealPathGlue, if_pos le_rfl]
+  rw [originalRealPathGlue, ite_eq_left le_rfl]
   exact atCut
 
 /-- The full unchanged two-sided original existence domain is open in

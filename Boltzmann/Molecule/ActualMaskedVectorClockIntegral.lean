@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualVectorSourceProfileFactors
-import Boltzmann.Molecule.ActualVectorClockGluing
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+module
+
+public import Boltzmann.Molecule.ActualVectorSourceProfileFactors
+public import Boltzmann.Molecule.ActualVectorClockGluing
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
 
 /-!
 # Actual masked-profile integral on the vector-copy and signed-clock source
@@ -23,6 +25,8 @@ epsilon are retained. This is not a full radial/contact source identity,
 a singular-profile limit, or the unrestricted physical operator law.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
 
 /-!
 # Goodness from actual outgoing velocity pairs
@@ -15,6 +17,8 @@ only the finite original time pairs and same-atom top-port pairs. This is
 an open set of readers, with no assertion of collision compatibility or
 existence of physical support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -120,7 +124,7 @@ theorem toy_exists_open_good_neighborhood_of_top_velocity (M : RawIncidence)
             dist (z.1 (M.portEdge p)).2 (z.1 (M.portEdge q)).2)}
   have hopen : IsOpen U := by
     dsimp only [U]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     apply IsOpen.inter
     · repeat' (apply isOpen_iInter_of_finite; intro)
       apply isOpen_lt continuous_const

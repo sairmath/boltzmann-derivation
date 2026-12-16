@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTopAssemblyReadback
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTopAssemblyReadback
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # The first reverse input after the actual last-line update
@@ -21,6 +23,8 @@ and no C/O kind, positivity, source identity or native cut law is assumed.
 The reversed G order would require a separately ordered statement; no
 unproved pair permutation is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

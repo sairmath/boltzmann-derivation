@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutAnchors
-import Boltzmann.Molecule.Definition812GeneralCutPhaseVolume
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutAnchors
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseVolume
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Actual whole-cut phase readers on original bond diagonals
@@ -20,6 +22,8 @@ whole singular-operator identity. In particular, the singleton-lowest-C
 incoming anchor is not silently identified with an external bottom edge;
 the literal paper prescription still needs its original-factor bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

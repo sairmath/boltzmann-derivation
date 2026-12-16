@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate
-import Boltzmann.Main.Proposition518Equation579H0SelectedForestPreAbsorptionThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate
+public import Boltzmann.Main.Proposition518Equation579H0SelectedForestPreAbsorptionThreshold
 
 /-!
 # Fixed-scale selected-forest epsilon rate before final equation (5.82)
@@ -36,6 +38,8 @@ is called an epsilon-power rate rather than a decay estimate.  The theorem
 does not prove printed equation (5.81), complete equation (5.82), Proposition
 5.18, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

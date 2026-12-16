@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.SlotForestShapeCounting
+module
+
+public import Boltzmann.Combinatorics.SlotForestShapeCounting
 
 /-!
 # Count complete decorated shapes together with both ends of every extra bond
@@ -9,6 +11,8 @@ own shape. The word carrier has exactly (k*n)^(2*R) elements. Combining it
 with the complete decorated shape preserves the original two-endpoint cost.
 This is a finite ambient code count; molecule reconstruction is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,8 +43,8 @@ dependent carrier has exactly the product cardinality. -/
 theorem withExtraBonds_card (Color : Type*) [Fintype Color] (positive : 0 < k) (R : ℕ) :
     Nat.card (WithExtraBonds Color k n R) =
       Nat.card (Colored Color k n) * (k * n) ^ (2 * R) := by
-  letI : Finite (SlotForestShape k n) := finite positive
-  letI : Fintype (SlotForestShape k n) := Fintype.ofFinite _
+  let : Finite (SlotForestShape k n) := finite positive
+  let : Fintype (SlotForestShape k n) := Fintype.ofFinite _
   rw [Nat.card_sigma]
   simp only [extraBondWords_card, Finset.sum_const, Finset.card_univ, smul_eq_mul]
   rw [Nat.card_eq_fintype_card]

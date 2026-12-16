@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213PhysicalOwnerConnection
+module
+
+public import Boltzmann.Estimates.Prop1213PhysicalOwnerConnection
 
 /-!
 # Literal complete owners of bond-closed physical subsets
@@ -8,6 +10,8 @@ atom. The owner is independent of that atom or line. For a bond-closed
 physical subset the map is injective, and a crossing root of its complete
 owner is attained by a real atom in that same subset component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

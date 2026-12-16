@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualNativeRegularGraphAggregate
-import Boltzmann.HardSphere.Section5ActualRegularClassRootSymmetry
+module
+
+public import Boltzmann.HardSphere.Section5ActualNativeRegularGraphAggregate
+public import Boltzmann.HardSphere.Section5ActualRegularClassRootSymmetry
 
 /-!
 # Native regular class marginals at the original particle count
@@ -9,6 +11,8 @@ sector are kept. The existing tail-placement equivalence and factorial
 normalization preserve that count. Genuine input integrability supplies
 all tail-section integrability; no output L1 assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -53,17 +57,17 @@ private theorem native_marginal_sum_eq_subset_sum
   apply tsum_congr
   intro cls
   by_cases counted : definition537Definition511FParticleCount cls = s + n
-  · rw [if_pos counted]
+  · rw [ite_eq_left counted]
     apply tsum_congr
     intro subset
     unfold fullRegularSubsetTailIntegral
     apply tsum_congr
     intro placement
     by_cases full : retainedClassIsFull placement.1.1.1
-    · rw [dif_pos full, placement_count cls subset placement, if_pos counted]
-      simp only [fullRegularPlacementTerm, dif_pos full]
-    · simp only [dif_neg full, fullRegularPlacementTerm, integral_zero]
-  · rw [if_neg counted]
+    · rw [dite_eq_left full, placement_count cls subset placement, ite_eq_left counted]
+      simp only [fullRegularPlacementTerm, dite_eq_left full]
+    · simp only [dite_eq_right full, fullRegularPlacementTerm, integral_zero]
+  · rw [ite_eq_right counted]
     have zero (subset : Definition537PhysicalRegularAdmissibleTailSubset n cls)
         (placement : Definition537PhysicalRegularTailPlacementFiber subset) :
         (if full : retainedClassIsFull placement.1.1.1 then
@@ -73,8 +77,8 @@ private theorem native_marginal_sum_eq_subset_sum
                 ⟨placement.1.1.1, placement.1.1.2, full⟩ density (actualTailAppend head tail)
           else 0 else 0) = 0 := by
       by_cases full : retainedClassIsFull placement.1.1.1
-      · rw [dif_pos full, placement_count cls subset placement, if_neg counted]
-      · exact dif_neg full
+      · rw [dite_eq_left full, placement_count cls subset placement, ite_eq_right counted]
+      · exact dite_eq_right full
     simp_rw [zero, tsum_zero]
 
 private theorem ae_nativeMarginal_symmetric
@@ -137,10 +141,10 @@ private theorem ae_nativeMarginal_eq_normalized
     · have size : definition537Definition511FParticleCount cls - s ≤ n := by omega
       filter_upwards [ae_fullRegularSubset_factorial_normalized (s_le_N := fits)
         two hd positive tau cls size] with head normalized
-      rw [if_pos counted, if_pos counted]
-      simpa only [normalizedFullRegularSectorTerm, dif_pos size] using normalized density symmetric
+      rw [ite_eq_left counted, ite_eq_left counted]
+      simpa only [normalizedFullRegularSectorTerm, dite_eq_left size] using normalized density symmetric
     · exact Filter.Eventually.of_forall fun _ => by
-        rw [if_neg counted, if_neg counted, mul_zero]
+        rw [ite_eq_right counted, ite_eq_right counted, mul_zero]
   filter_upwards [slices, ae_all_iff.mpr perClass] with head slice normalized
   have exchange : nativeMarginal (ell := ell) (fits := fits) two hd positive tau density head =
       ∑' retained : FullRegularRetainedClass (N := s + n) (ell := ell) (s := s) (parameters := parameters),
@@ -156,15 +160,15 @@ private theorem ae_nativeMarginal_eq_normalized
             fullRegularRetainedComplementTerm (s_le_N := fits) two hd positive tau retained density
               (actualTailAppend head tail) else 0) := by
       by_cases counted : definition537PhysicalRetainedParticleCount retained.1 = s + n
-      · simpa only [if_pos counted] using slice retained
-      · simpa only [if_neg counted] using
+      · simpa only [ite_eq_left counted] using slice retained
+      · simpa only [ite_eq_right counted] using
           (show Integrable (fun _ : Configuration d n => (0 : ℝ)) from integrable_zero _ _ _)
     rw [integral_finsetSum Finset.univ (fun retained _ => every retained)]
     apply Finset.sum_congr rfl
     intro retained _
     by_cases counted : definition537PhysicalRetainedParticleCount retained.1 = s + n
-    · simp only [if_pos counted]
-    · simp only [if_neg counted, integral_zero]
+    · simp only [ite_eq_left counted]
+    · simp only [ite_eq_right counted, integral_zero]
   rw [exchange, native_marginal_sum_eq_subset_sum two hd positive tau]
   simp only [tsum_fintype, Finset.mul_sum]
   apply Finset.sum_congr rfl

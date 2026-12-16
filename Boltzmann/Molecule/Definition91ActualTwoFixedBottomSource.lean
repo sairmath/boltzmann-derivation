@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+public import Mathlib.Data.List.OfFn
 
 /-!
 # The actual one-atom, fixed-bottom source is its original local fiber
@@ -23,6 +25,8 @@ need the singleton hypothesis. All dimensions, real epsilon and C/O kinds
 are retained. No weak-contact/grazing AE transfer, physical indicator,
 independent copied-boundary law or general native cut composition is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Survivor-directed opposed {33A} dispatch after marking
@@ -21,6 +23,8 @@ isolated directly, without any regularity theorem. The conclusion does
 not assert both slot restrictions, nor exclude a serial mark at the
 removed atom. No source, analytic gain, or physical operator is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

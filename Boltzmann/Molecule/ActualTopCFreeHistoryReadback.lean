@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTopCFreeRawSource
+module
+
+public import Boltzmann.Molecule.ActualTopCFreeRawSource
 
 /-!
 # Exact history coordinates of the actual first-C restoration
@@ -11,6 +13,8 @@ These pointwise coordinate identities require no contact support, phase
 alignment, bottom geometry, positivity or source equality. The actual
 cut-free bottom correspondence remains a separate geometric obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

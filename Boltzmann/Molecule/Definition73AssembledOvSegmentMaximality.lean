@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73AssembledOvSegmentLinearPiece
-import Boltzmann.Molecule.TrajectoryPieceIntervalMaximality
-import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
-import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledOvSegmentLinearPiece
+public import Boltzmann.Molecule.TrajectoryPieceIntervalMaximality
+public import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
+public import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
 
 /-!
 # Genuine maximality of the actual general ov-segment pieces
@@ -34,6 +36,8 @@ no global C-only law, phase-alignment premise, assumed maximality, piece
 bijection, associated reduction, prescribed dynamics or Proposition 7.5
 claim. Arbitrary grazing O-data are not substituted for regular data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

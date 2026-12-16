@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryRaw
-import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
-import Boltzmann.HardSphere.Section5FullErrorSourceGeometricProduct
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryRaw
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
+public import Boltzmann.HardSphere.Section5FullErrorSourceGeometricProduct
 
 /-!
 # The actual exceptional history uses the existing volume coordinates
@@ -9,6 +11,8 @@ Only the terminal-versus-prefix enumeration is added. The corrected
 regular prefix uses its proven piecesToHistory chart; the whole uses the
 existing structural nonroot chart and original terminal-root equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

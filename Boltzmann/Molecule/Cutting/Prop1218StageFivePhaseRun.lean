@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseMono
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseMono
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseRun
 
 /-!
 # Finite fixed-focus upper sweep in the original whole-state Run
@@ -10,6 +12,8 @@ cut that pair; otherwise cut the singleton. The local geometry proves
 all shapes and each next invariant. Cardinal descent produces the finite
 trace and Run, with no assumed selector, termination or output counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

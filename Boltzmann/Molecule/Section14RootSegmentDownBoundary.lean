@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.Cutting.Down
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.Cutting.Down
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # Point 5: actual regularization gives the initial DOWN boundary
@@ -12,6 +14,8 @@ C-bottom fixed end, and every actual atom has degree three or four.
 These are produced input conditions for the Section 14.3 cutting proof,
 not assumed degree data for its terminal pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

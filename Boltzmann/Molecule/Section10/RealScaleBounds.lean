@@ -1,6 +1,8 @@
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Algebra.Order.Floor.Ring
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Algebra.Order.Floor.Ring
+public import Mathlib.Tactic
 
 /-!
 # Literal real equation-(1.32) scales and auxiliary upper caps
@@ -11,6 +13,8 @@ ceilings below are taken only after evaluating those real scales. They
 are auxiliary upper bounds for integer cardinalities, not a replacement
 of the real sequence or of an existing membership definition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

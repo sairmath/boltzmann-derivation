@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeClose
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformShapeClose
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
 
 /-!
 # Uniform actual near counts retain the SAME permitted shapes
@@ -9,6 +11,8 @@ physical state and OWN candidate. Carry its proved two/three/four/pair-A
 shapes together with the original Four budget and near-count estimate;
 no independent tally is selected to obtain the shape contract.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

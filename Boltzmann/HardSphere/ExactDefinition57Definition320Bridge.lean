@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PenroseClasses
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.HardSphere.PenroseClasses
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Exact bridge from Definition 5.7 to Definition 3.20
@@ -28,6 +30,8 @@ requires `noInitialLinks` explicitly; it is not silently inferred from the
 Definition-5.7 predicate.  The bottom initial-link forest then follows
 formally.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

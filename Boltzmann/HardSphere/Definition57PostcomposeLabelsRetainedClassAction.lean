@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalSubsetNormalizationCertificate
+module
+
+public import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalSubsetNormalizationCertificate
 
 /-!
 # The ambient label action on retained classes
@@ -34,6 +36,8 @@ class carries the normalized tail subset, does not address the Definition-5.11
 image of a normalized class, and does not touch the aggregate covariance
 hypothesis `subset_eq_normalized`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

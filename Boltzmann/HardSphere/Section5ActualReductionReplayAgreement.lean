@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
-import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
-import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
+module
+
+public import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
+public import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
+public import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
 
 /-!
 # Incoming replay agreement from the actual labeled source reduction
@@ -18,6 +20,8 @@ future extension, target reduction or support-indicator equality is inferred.
 The labeled support remains a refinement of bare associated support; this
 does not identify the original Footnote-6 prescription or prove full (5.15).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

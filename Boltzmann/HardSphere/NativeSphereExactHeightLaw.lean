@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeSphereSlopeCoordinates
-import Boltzmann.HardSphere.NativeSphereHeightSubstitution
+module
+
+public import Boltzmann.HardSphere.NativeSphereSlopeCoordinates
+public import Boltzmann.HardSphere.NativeSphereHeightSubstitution
 
 /-!
 # Exact native sphere height law
@@ -19,6 +21,8 @@ This is a whole-sphere measure identity, not evaluation of an almost-
 everywhere conditional identity at a prescribed height, nor a physical
 collision-source or Dirac-as-function identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

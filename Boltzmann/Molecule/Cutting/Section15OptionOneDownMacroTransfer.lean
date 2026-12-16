@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodMacroRead
-import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyPieces
-import Boltzmann.Molecule.Cutting.Section15OptionOneDownWeakSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodMacroRead
+public import Boltzmann.Molecule.Cutting.Section15OptionOneChronologyPieces
+public import Boltzmann.Molecule.Cutting.Section15OptionOneDownWeakSource
 
 /-!
 # DOWN weak-three transport on the same actual free macro
@@ -12,6 +14,8 @@ same DOWN prefix. Earlier macro ports are obtained from its proved positive
 DOWN degrees. The image support belongs to the WHOLE initial working macro,
 so it retains both current and prior atoms; it is not a current-output image.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

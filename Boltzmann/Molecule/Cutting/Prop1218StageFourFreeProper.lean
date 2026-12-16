@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 
 /-!
 # Lower ov-properness on the actual Stage 4 free complement
@@ -11,6 +13,8 @@ short ov-path in the lower layer gives the same short original path.
 Degrees are unchanged and the actual lower forest was proved separately,
 so the source lower ov-proper condition passes to the new carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

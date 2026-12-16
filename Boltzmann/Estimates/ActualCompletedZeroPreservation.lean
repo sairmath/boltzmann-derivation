@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualZeroComponentPrefix
-import Boltzmann.Molecule.ActualOffLayerClusterRank
-import Boltzmann.Estimates.ActualFiniteLayerRefinement
+module
+
+public import Boltzmann.Molecule.ActualZeroComponentPrefix
+public import Boltzmann.Molecule.ActualOffLayerClusterRank
+public import Boltzmann.Estimates.ActualFiniteLayerRefinement
 
 /-!
 # The same zero-component fiber through completed multi-layer refinement
@@ -22,6 +24,8 @@ not a new global thin-index construction or the full P12.9 conclusion.
 The completed predicate retains each block's terminal separation; the
 weaker zero-fiber invariant itself needs only its actual refining steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

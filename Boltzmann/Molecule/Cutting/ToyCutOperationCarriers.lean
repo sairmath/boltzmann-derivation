@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperation
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperation
 
 /-! # Original carriers in residual-only consecutive cuts
 
@@ -6,6 +8,8 @@ The second output is decoded through the first fixed remainder, rather than
 identified with an unrelated carrier of the same size. Its atoms are exactly
 the original atoms outside the first cut and on the indicated second side.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

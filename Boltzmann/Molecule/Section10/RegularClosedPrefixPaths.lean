@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCyclePaths
-import Boltzmann.Molecule.Section10.IntervalCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCyclePaths
+public import Boltzmann.Molecule.Section10.IntervalCarriers
 
 /-!
 # Literal closed bottom prefixes and their retained line bonds
@@ -8,6 +10,8 @@ Source: Proposition 10.4(9), printed pages 97--98. The upper layer is
 included, including the physical top layer. All paths retain original
 bond identities; they do not replace a repeated vertex by a cycle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

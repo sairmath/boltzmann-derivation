@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
-import Boltzmann.Molecule.Cutting.ToySortedParticleFreeFlight
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+public import Boltzmann.Molecule.Cutting.ToySortedParticleFreeFlight
 
 /-!
 # Actual particle regularity of the complete separated trajectory
@@ -12,6 +14,8 @@ and the literal constant translation. Other particles may collide in the
 same time set. No reduction, event schedule, or endpoint avoidance is an
 assumption of these regularity results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

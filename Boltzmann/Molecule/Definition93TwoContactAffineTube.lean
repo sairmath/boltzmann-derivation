@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93TwoContactTimeSeparation
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Boltzmann.Molecule.Definition93TwoContactTimeSeparation
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The affine velocity tube forced by two original contacts
@@ -18,6 +20,8 @@ line for `v₁ - vⱼ`. These are pointwise statements, not an exterior-norm
 assertion, a volume estimate, a source decomposition, or Proposition 9.3.
 Both original contact hypotheses are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

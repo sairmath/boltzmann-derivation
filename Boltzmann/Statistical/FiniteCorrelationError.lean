@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Finite, literal equation-(1.18) error bounds
@@ -10,6 +12,8 @@ not hypotheses allowing an infinite error to pass through `toReal`.
 
 Source: Definition 1.3 and Theorem 1, locked paper pages 5--7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

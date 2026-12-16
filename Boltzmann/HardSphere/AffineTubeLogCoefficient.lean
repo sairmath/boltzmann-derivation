@@ -1,6 +1,8 @@
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # A native velocity-ball and affine-tube logarithmic coefficient bound
@@ -19,6 +21,8 @@ neither canceled nor assumed finite. No dyadic or real exponent is rounded.
 This is only the numerical specialization of a native volume bound; it
 does not assert a two-atom source identity or Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestrictionConstruction
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionConstruction
 
 /-!
 # Line-path well-formedness of canonical component restrictions
@@ -9,6 +11,8 @@ selection is essential: it retains every port of a retained edge and every
 edge and atom of a retained particle line.  Empty one-edge lines are retained
 by the line and edge carriers and remain in the empty-line branch.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

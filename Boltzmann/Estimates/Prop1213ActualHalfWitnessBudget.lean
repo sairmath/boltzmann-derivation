@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 
 /-!
 # The actual sparse-witness budget is bounded by original full rho
@@ -8,6 +10,8 @@ rho. The source-derived inequalities rhoThird <= rhoSecond <= rhoPrime
 therefore bound the sparse-witness slot budget by this same rho. Exact
 transport through the actual O-prefix retains the pre-deletion quantity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

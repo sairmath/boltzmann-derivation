@@ -30,8 +30,8 @@ Lean 4 extension, after the library has been built.
 |---|---|
 | Git | clone the repository |
 | [`elan`](https://lean-lang.org/lean4/doc/quickstart.html) | installs and selects the pinned Lean toolchain |
-| Lean | **v4.32.1**, fixed by [`lean-toolchain`](lean-toolchain) |
-| mathlib | **v4.32.1**, fixed by [`lakefile.toml`](lakefile.toml) and [`lake-manifest.json`](lake-manifest.json) |
+| Lean | **v4.35.0**, fixed by [`lean-toolchain`](lean-toolchain) |
+| mathlib | **v4.35.0**, fixed by [`lakefile.toml`](lakefile.toml) and [`lake-manifest.json`](lake-manifest.json) |
 | Python 3 | the repository gate and documentation checks |
 
 The proof of Theorem 1 uses 7,474 modules (about 1.67 million lines); the
@@ -71,19 +71,19 @@ $$
 where $f_s$ is the rescaled $s$-particle correlation function and $D_s$ is the
 non-overlap set. The formal statement and its proof:
 
-- [Boltzmann.Main.TheoremOneClassicalExplicitRateStatement](Boltzmann/Main/TheoremOneClassicalStatement.lean#L76) — the
+- [Boltzmann.Main.TheoremOneClassicalExplicitRateStatement](Boltzmann/Main/TheoremOneClassicalStatement.lean#L80) — the
   statement for $d \ge 2$ at the rate `paperTheta d` of (1.34), through
-  [Boltzmann.Main.TheoremOneClassicalConclusionAtRate](Boltzmann/Main/TheoremOneClassicalStatement.lean#L58);
-- [Boltzmann.Main.theoremOneClassicalExplicitRate](Boltzmann/Main/TheoremOneClassicalHolds.lean#L47) — its proof;
-- [Boltzmann.Main.theoremOneClassicalRelative](Boltzmann/Main/TheoremOneClassicalHolds.lean#L52) — the printed
+  [Boltzmann.Main.TheoremOneClassicalConclusionAtRate](Boltzmann/Main/TheoremOneClassicalStatement.lean#L62);
+- [Boltzmann.Main.theoremOneClassicalExplicitRate](Boltzmann/Main/TheoremOneClassicalHolds.lean#L51) — its proof;
+- [Boltzmann.Main.theoremOneClassicalRelative](Boltzmann/Main/TheoremOneClassicalHolds.lean#L56) — the printed
   form, with some positive rate depending only on the dimension;
-- [Boltzmann.Main.theoremOneClassicalWithGlobalRegularity](Boltzmann/Main/TheoremOneClassicalHolds.lean#L57) — the
+- [Boltzmann.Main.theoremOneClassicalWithGlobalRegularity](Boltzmann/Main/TheoremOneClassicalHolds.lean#L61) — the
   printed form together with the existence of the hard-sphere flow.
 
 The threshold $\varepsilon_0$ comes before the initial datum, the solution,
 the diameter, the flow, the particle numbers and the time. The statement
 quantifies over every flow that satisfies Proposition 1.2 of the paper;
-[Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput](Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L87)
+[Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput](Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L91)
 constructs one.
 
 ## Read the blueprint

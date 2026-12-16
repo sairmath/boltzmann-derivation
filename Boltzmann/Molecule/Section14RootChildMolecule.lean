@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeRootCarriers
-import Boltzmann.Molecule.Section14DescendantCrossingBond
+module
+
+public import Boltzmann.Molecule.Section14TreeRootCarriers
+public import Boltzmann.Molecule.Section14DescendantCrossingBond
 
 /-! # Proposition 14.4: the actual child representative and its original cut edge -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,8 +104,8 @@ theorem rootChildMolecule_edgeForm (edge : RetainedSubmoleculeEdge M.data (M.dat
       | other => other) = _
   rw [original_root_end tree slot child occupied]
   change (if Section14DescendantSubmolecule.edgeEquiv M.data M.wellFormed child edge ∈
-      ({Section14DescendantSubmolecule.edgeEquiv M.data M.wellFormed child
-        (enteringRetained tree slot child occupied)} :
+      ({(Section14DescendantSubmolecule.edgeEquiv M.data M.wellFormed child
+        (enteringRetained tree slot child occupied))} :
         Finset (Section14DescendantSubmolecule.molecule M.data M.wellFormed child).incidence.Edge)
       then EdgeForm.nonemptyEnd .fixed else
       match (Section14DescendantSubmolecule.molecule M.data M.wellFormed child).incidence.edgeForm
@@ -112,8 +116,8 @@ theorem rootChildMolecule_edgeForm (edge : RetainedSubmoleculeEdge M.data (M.dat
     ⟨congrArg Subtype.val, fun equal => Subtype.ext equal⟩
   simp only [Finset.mem_singleton, Equiv.apply_eq_iff_eq, same]
   by_cases root : edge.1 = enteringEdge tree slot
-  · simp only [if_pos root]
-  · simp only [if_neg root]
+  · simp only [ite_eq_left root]
+  · simp only [ite_eq_right root]
     have unchanged := tree.descendant_edgeForm_of_ne_entering (R) child (enteringEdge tree slot)
       (enteringVia tree slot child occupied) edge root
     change (match (Section14DescendantSubmolecule.molecule M.data M.wellFormed child).incidence.edgeForm

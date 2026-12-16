@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MixedWordClosedHistory
-import Boltzmann.Molecule.Definition73AssembledFreeTail
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordClosedHistory
+public import Boltzmann.Molecule.Definition73AssembledFreeTail
 
 /-!
 # The actual mixed and original C assemblies have the same continuation
@@ -9,6 +11,8 @@ identify both explicitly assembled paths globally. All events lie strictly
 inside the original width. The future comparison concerns these assemblies,
 not an unproved continuation of the original governing dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -79,7 +83,7 @@ theorem originalWordLocalAssembly_eq_originalCAssembly
   · change mixed query = original query
     rw [mixedFree, originalFree]
     funext particle
-    simp only [historyFreeContinuation, dif_neg bounded, restrictTrajectory]
+    simp only [historyFreeContinuation, dite_eq_right bounded, restrictTrajectory]
     exact congrArg (Kinetic.freeTransport ((query : ℝ) - (tau : ℝ)))
       (congrFun (closed tau le_rfl) particle)
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularMarkedProductsSymmetry
-import Boltzmann.HardSphere.Section5ActualEquation561ClassSum
-import Boltzmann.HardSphere.Section5ActualRawCumulantRootNormalization
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularMarkedProductsSymmetry
+public import Boltzmann.HardSphere.Section5ActualEquation561ClassSum
+public import Boltzmann.HardSphere.Section5ActualRawCumulantRootNormalization
 
 /-!
 # Canonical AE symmetry of the actual next raw cumulant
@@ -10,6 +12,8 @@ class products. Strong induction removes its proper-subset terms. Each
 lower-order comparison uses the genuine increasing-root normalization,
 and its conull set is pulled to all roots by the actual restriction map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -209,10 +213,10 @@ private theorem ae_lowerSum_symmetric {s : ℕ}
         if subsetNames names H = allRoots s then 0 else productTerm (ell := ell) two hd positive tau fA cumulant (subsetNames names H) z := by
     by_cases full : H = allRoots s
     · exact Filter.Eventually.of_forall fun _ => by
-        rw [if_pos full, if_pos ((subsetNames_all_iff names H).mpr full)]
+        rw [ite_eq_left full, ite_eq_left ((subsetNames_all_iff names H).mpr full)]
     · have targetProper := fun same => full ((subsetNames_all_iff names H).mp same)
       filter_upwards [ae_proper_product_read (ell := ell) two hd positive tau fA cumulant lower names H full] with z same
-      rw [if_neg full, if_neg targetProper]
+      rw [ite_eq_right full, ite_eq_right targetProper]
       exact same
   filter_upwards [ae_all_iff.mpr each] with z terms
   calc

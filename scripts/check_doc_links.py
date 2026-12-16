@@ -26,13 +26,14 @@ HEADING = re.compile(r"^\s{0,3}#{1,6}\s+(.+?)\s*#*\s*$")
 DECLARATION_LABEL = re.compile(r"Boltzmann(?:\.[A-Za-z_][A-Za-z0-9_']*)+")
 DECLARATION = re.compile(
     r"^\s*(?:@\[[^\]]*\]\s*)*"
-    r"(?:(?:private|protected|noncomputable)\s+)*"
+    r"(?:(?:public|private|protected|noncomputable|meta)\s+)*"
     r"(?:theorem|lemma|def|abbrev|structure|class|inductive|opaque)\s+"
     r"([A-Za-z_][A-Za-z0-9_'.]*)\b"
 )
 NAMESPACE = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)\s*$")
 SECTION = re.compile(
-    r"^\s*(?:noncomputable\s+)?section(?:\s+[A-Za-z_][A-Za-z0-9_']*)?\s*$"
+    r"^\s*(?:@\[[^\]]*\]\s*)*(?:public\s+)?(?:noncomputable\s+)?section"
+    r"(?:\s+[A-Za-z_][A-Za-z0-9_']*)?\s*$"
 )
 END = re.compile(r"^\s*end(?:\s+[A-Za-z_][A-Za-z0-9_'.]*)?\s*$")
 

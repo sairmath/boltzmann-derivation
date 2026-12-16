@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
-import Boltzmann.HardSphere.AlexanderPrescribedAtomUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedCollisionWord
+public import Boltzmann.HardSphere.AlexanderPrescribedAtomUniqueness
 
 /-!
 # Literal event-to-atom parsing of prescribed collision words
@@ -16,6 +18,8 @@ is the atom bound obtained. This combinatorial construction does not assert
 that a layered topological reduction exists or that the current prefix
 oracle has the same semantics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

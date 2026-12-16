@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
 
 /-!
 # Independently recomputed physical AL-prime indices and original owner fibers
@@ -15,6 +17,8 @@ raw edges. The existing full physical split link remains explicit. This
 does not construct a local retained boundary, identify the deletion map
 with a serial creation trace, or prove an operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

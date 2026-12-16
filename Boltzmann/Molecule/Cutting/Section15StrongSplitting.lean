@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15StrongTests
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongTests
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
 
 /-!
 # Exact strong-degeneracy indicator splitting of the same input
@@ -13,6 +15,8 @@ The original integrated carrier is retained using its existing full-input
 reader equivalence. No physical realization or good-output conclusion is
 included as a field or assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem section15StrongCell_measurableSet (orientation : M.BondOrientationWellFo
   have cell : M.section15StrongCell orientation d epsilon profile =
       ⋂ test, {z | M.section15StrongProfile orientation d epsilon z test = profile test} := by
     ext z
-    simp only [section15StrongCell, Set.mem_setOf_eq, Set.mem_iInter, funext_iff]
+    simp only [section15StrongCell, Set.mem_ofPred_eq, Set.mem_iInter, funext_iff]
   rw [cell]
   apply MeasurableSet.iInter
   intro test

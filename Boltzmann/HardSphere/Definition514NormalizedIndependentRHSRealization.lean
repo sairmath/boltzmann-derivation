@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
-import Boltzmann.HardSphere.Remark513Definition511Average
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
+public import Boltzmann.HardSphere.Remark513Definition511Average
 
 /-!
 # Normalized representatives of the same independent equation-(5.61) RHS
@@ -24,6 +26,8 @@ Penrose orbit average under normalization. No pointwise product law,
 integrability, class-sum identity, or Proposition-5.16 conclusion is assumed
 or established here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

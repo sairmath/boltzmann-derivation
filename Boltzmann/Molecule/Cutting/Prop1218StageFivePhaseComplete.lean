@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseRun
 
 /-!
 # Complete the actual first upper cut by its fixed-focus sweep
@@ -7,6 +9,8 @@ The first cut and every subsequent choice belong to one literal trace and
 one original Run. Exhaustion restores global no-C-top, and all actual
 pieces are Two, Three or 33A, with exact counts on that same list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

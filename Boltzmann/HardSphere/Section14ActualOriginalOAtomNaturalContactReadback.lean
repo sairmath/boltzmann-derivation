@@ -1,14 +1,16 @@
-import Boltzmann.HardSphere.Section14ActualOriginalBodySupportedCandidateReadback
-import Boltzmann.HardSphere.Section5CreationTraceOriginalIncidence
-import Boltzmann.HardSphere.Section5CreationTraceOriginalPairs
-import Boltzmann.HardSphere.Section5OriginalSourceFlowBridge
-import Boltzmann.HardSphere.Section5TracePaperClusterSupport
-import Boltzmann.HardSphere.Section5CanonicalContactIdentity
-import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
-import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
-import Boltzmann.Molecule.AssociatedReductionOverlapPair
-import Boltzmann.Molecule.Section5ActualPieceTimeCell
+module
+
+public import Boltzmann.HardSphere.Section14ActualOriginalBodySupportedCandidateReadback
+public import Boltzmann.HardSphere.Section5CreationTraceOriginalIncidence
+public import Boltzmann.HardSphere.Section5CreationTraceOriginalPairs
+public import Boltzmann.HardSphere.Section5OriginalSourceFlowBridge
+public import Boltzmann.HardSphere.Section5TracePaperClusterSupport
+public import Boltzmann.HardSphere.Section5CanonicalContactIdentity
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+public import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
+public import Boltzmann.Molecule.AssociatedReductionOverlapPair
+public import Boltzmann.Molecule.Section5ActualPieceTimeCell
 
 /-!
 # Original O atoms read their natural contacts on weak BODY support
@@ -28,6 +30,8 @@ component pair. This proves only the natural `EdgePrecollisionAt` event;
 it asserts neither the old O interaction nor acceptance of its truncation
 guard. The consumer is the ALprime extra-contact exclusion of old O clocks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -574,7 +578,7 @@ theorem ae_originalRegular_BODY_oldO_naturalContact
       M.molecule.wellFormed.linePathWellFormed presentations epsilon)
   have distinctAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' measurableDomain, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       linearization.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         M.molecule.wellFormed.linePathWellFormed presentations (by omega : 0 < d)
         positive M.molecule.data.layers tau
@@ -599,7 +603,7 @@ theorem ae_originalRegular_BODY_oldO_naturalContact
     intro index
     have nonzero := Finset.prod_ne_zero_iff.mp active index (Finset.mem_univ index)
     by_contra absent
-    exact nonzero (if_neg absent)
+    exact nonzero (ite_eq_right absent)
   let witnesses := fun index => Classical.choice (componentEvents index)
   refine ⟨witnesses, ?_⟩
   intro atom

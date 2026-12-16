@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
 
 /-!
 # Section 11: exact chronological cut partition for 3COMPUP
@@ -7,6 +9,8 @@ The proof follows the actual remaining-set effect of each source transition.
 In particular, disjointness is established between list positions, and the
 complete-cut conclusion covers precisely the original atom carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
-import Boltzmann.Molecule.Section14SubleadingInputExpansion
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+public import Boltzmann.Molecule.Section14SubleadingInputExpansion
 
 /-!
 # The original subleading inputs on the actual regularized source
@@ -10,6 +12,8 @@ subsets and bound its absolute integral by those same mixed inputs on the
 regularized molecule. This prepares the actual Section 14.3 cut estimates;
 no new source, new bottom subset or new time domain is substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

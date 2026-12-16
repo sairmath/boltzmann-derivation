@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOrderedNativeElimination
-import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
+module
+
+public import Boltzmann.Molecule.ActualOrderedNativeElimination
+public import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
 
 /-!
 # The actual copied anchor is an earlier spectator at joint zero
@@ -22,6 +24,8 @@ source application, not a restriction of ambient volume to a zero slice.
 All terminal components and unselected root tags remain in the carriers.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ theorem spectatorRetraction_outgoing
       (outgoing i) =
         ⟨incoming (Classical.choose selected),
           incoming_not_selected tree parts incoming outgoing different ownIncoming ownOutgoing
-            (Classical.choose selected)⟩ from dif_pos selected).trans
+            (Classical.choose selected)⟩ from dite_eq_left selected).trans
     (Subtype.ext (congrArg incoming
       ((outgoing_injective tree parts outgoing ownOutgoing) (Classical.choose_spec selected))))
 
@@ -89,7 +93,7 @@ theorem spectatorRetraction_spectator
     (ownOutgoing : ∀ i, rootCoordinateOwner tree (outgoing i) = i.val)
     (coordinate : {other : RootCoordinate tree // other ∉ Set.range outgoing}) :
     spectatorRetraction tree parts incoming outgoing different ownIncoming ownOutgoing
-      coordinate.val = coordinate := dif_neg coordinate.property
+      coordinate.val = coordinate := dite_eq_right coordinate.property
 
 /-- Replacing an outgoing by its incoming preserves its actual terminal
 owner. In particular an earlier outgoing cannot turn into a later anchor. -/
@@ -138,7 +142,7 @@ theorem residualOffset_outgoing
     residualOffset tree parts outgoing d (outgoing i) residual = residual i :=
   let selected : outgoing i ∈ Set.range outgoing := ⟨i, rfl⟩
   (show residualOffset tree parts outgoing d (outgoing i) residual =
-      residual (Classical.choose selected) from dif_pos selected).trans
+      residual (Classical.choose selected) from dite_eq_left selected).trans
     (congrArg residual ((outgoing_injective tree parts outgoing _ownOutgoing)
       (Classical.choose_spec selected)))
 
@@ -148,8 +152,8 @@ theorem residualOffset_zero
     (outgoing : {terminal : TerminalComponent tree // terminal ∈ parts} → RootCoordinate tree) (d : ℕ) (coordinate : RootCoordinate tree) :
     residualOffset tree parts outgoing d coordinate 0 = 0 :=
   Classical.byCases
-    (fun selected : coordinate ∈ Set.range outgoing => dif_pos selected)
-    (fun selected : coordinate ∉ Set.range outgoing => dif_neg selected)
+    (fun selected : coordinate ∈ Set.range outgoing => dite_eq_left selected)
+    (fun selected : coordinate ∉ Set.range outgoing => dite_eq_right selected)
 
 /-- The full positive-scale source uses this arbitrary-residual readback.
 No ambient integral is replaced by its zero slice. The explicit offset may
@@ -188,7 +192,7 @@ theorem jointResidual_readback
           (fun (offset : PhasePoint d)
             (tag : {other : RootCoordinate tree // other ∉ Set.range outgoing}) =>
               offset + spectators tag)
-          (show residualOffset tree parts outgoing d coordinate residual = 0 from dif_neg selected)
+          (show residualOffset tree parts outgoing d coordinate residual = 0 from dite_eq_right selected)
           (spectatorRetraction_spectator tree parts incoming outgoing different
             ownIncoming ownOutgoing ⟨coordinate, selected⟩)).trans (zero_add _)).symm)
 

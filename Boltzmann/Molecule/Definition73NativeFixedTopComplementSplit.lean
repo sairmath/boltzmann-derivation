@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # One native complementary top coordinate at every literal fixed-top tuple
@@ -21,6 +23,8 @@ EXISTING retained kernel. No actual singular source marginal is replaced
 by product volume. No terminal C surface formula, mixed fixed-bottom
 disintegration, unrestricted Delta, or global Proposition 8.14 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,11 +138,11 @@ theorem assembleComplement_readback (hpath : M.LinePathWellFormed) (first : M.Li
   rw [complementSplit_apply] at inverse
   exact inverse
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance remainingVolume_sigmaFinite (hpath : M.LinePathWellFormed) (first : M.Line) :
+instance remainingVolume_sigmaFinite (hpath : M.LinePathWellFormed) (first : M.Line) :
     SigmaFinite (volume : Measure (RemainingTopPhase d hpath first)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -274,16 +278,16 @@ theorem assembleTop_apply (hpath : M.LinePathWellFormed) (first : M.Line)
         fixed ⟨hpath.lineEnds.topEndOf line, hfixed⟩
       else if same : line = first then phase else remaining ⟨line, hfixed, same⟩ := by
   by_cases hfixed : (hpath.lineEnds.topEndOf line).1 ∈ M.fixedEndEdges
-  · rw [dif_pos hfixed]
+  · rw [dite_eq_left hfixed]
     have read := assembleTop_fixed hpath first hfirst fixed phase remaining
       ⟨hpath.lineEnds.topEndOf line, hfixed⟩
     simpa only [hpath.lineEnds.lineOfEdge_topEndOf] using read
-  · rw [dif_neg hfixed]
+  · rw [dite_eq_right hfixed]
     by_cases same : line = first
     · subst line
-      rw [dif_pos rfl]
+      rw [dite_eq_left rfl]
       exact assembleTop_first hpath first hfirst fixed phase remaining
-    · rw [dif_neg same]
+    · rw [dite_eq_right same]
       exact assembleTop_remaining hpath first hfirst fixed phase remaining
         ⟨line, hfixed, same⟩
 

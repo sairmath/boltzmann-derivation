@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
-import Boltzmann.Molecule.Definition73FixedBottomFluxRatio
-import Mathlib.Topology.Algebra.Support
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+public import Boltzmann.Molecule.Definition73FixedBottomFluxRatio
+public import Mathlib.Topology.Algebra.Support
 
 /-!
 # Actual compact tests in literal residual coordinates
@@ -29,6 +31,8 @@ analytic prerequisite, not a removal of the strict-support cutoff, a singular
 nullity argument, an approximate-identity limit, or the full paper Delta
 identity. No measure or flux normalization is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,8 +70,8 @@ private theorem inverseTest_continuous_compactSupport
     by_cases member : residual ∈ coordinates.target
     · refine ⟨coordinates.symm residual, subset_tsupport q ?_, coordinates.right_inv member⟩
       intro zero
-      exact nonzero (by simp only [test, if_pos member, zero, mul_zero])
-    · exact False.elim (nonzero (by simp only [test, if_neg member]))
+      exact nonzero (by simp only [test, ite_eq_left member, zero, mul_zero])
+    · exact False.elim (nonzero (by simp only [test, ite_eq_right member]))
   have topologicalSupport : tsupport test ⊆ coordinates '' tsupport q :=
     closure_minimal supportImage compactImage.isClosed
   have supportTarget : tsupport test ⊆ coordinates.target := by
@@ -80,7 +84,7 @@ private theorem inverseTest_continuous_compactSupport
     have composed := weighted.comp coordinates.continuousOn_invFun coordinates.mapsTo_symm
     apply composed.congr
     intro residual member
-    simp only [test, if_pos member, Function.comp_apply]
+    simp only [test, ite_eq_left member, Function.comp_apply]
     rfl
   have continuousTest : Continuous test :=
     continuous_of_tsupport fun _ hresidual =>

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthNativePositions
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativePositions
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
 
 /-!
 # Exact actual native A-position and Bad counts for the growth execution
@@ -11,6 +13,8 @@ The A-position count is a SHAPE count and is deliberately not renamed Good.
 All conclusions retain full original carrier, original native connectedness
 and structural NoTwo. No generic final score or tree is supplied as an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem section15GrowthQualifiedNative_exists_long
   have notFull : A ≠ Finset.univ := fun same => outside (same.symm ▸ Finset.mem_univ m)
   obtain ⟨chosen, length⟩ := chain.exists_executionPlan wf.atomsHaveTwoTopPorts
     wf.atomsHaveTwoBottomPorts rfl w
-  rw [if_neg notFull] at length
+  rw [ite_eq_right notFull] at length
   have counts := data.section15GrowthQualifiedNative_exact_counts wf allC full noTwo
     chosen growth w activation d native
   refine ⟨m, activation, chosen, ?_, counts.2⟩

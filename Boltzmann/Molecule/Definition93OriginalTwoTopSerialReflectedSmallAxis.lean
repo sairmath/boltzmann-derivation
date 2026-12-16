@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalLayerSmallAxisVelocityGain
 
 /-!
 # Original-domain small-axis estimate for the reflected FIRST C output
@@ -23,6 +25,8 @@ coefficient 3+T and real exponent 1-2*upsilon. It is a pointwise first-
 serial relative-velocity bound, NOT a transverse-cylinder restriction
 or a source/AE identity, volume estimate, O reversal or full P9.3 gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

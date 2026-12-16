@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerRoots
-import Boltzmann.Molecule.ExactDefinition320SizeBound
-import Boltzmann.Molecule.LayerOccurrenceInterfaces
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerRoots
+public import Boltzmann.Molecule.ExactDefinition320SizeBound
+public import Boltzmann.Molecule.LayerOccurrenceInterfaces
 
 /-!
 # Complete temporal components of the selected upper interval
@@ -18,6 +20,8 @@ actual root-owner injection bounds all interval components. When the
 endpoints are adjacent, an explicit identity-on-lines equivalence recovers
 the existing `ExactLayerComponent` quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

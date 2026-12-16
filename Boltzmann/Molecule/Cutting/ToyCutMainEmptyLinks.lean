@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
-import Boltzmann.Molecule.Cutting.ToyCutExecutionEmptyLinks
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionEmptyLinks
 
 /-!
 # Empty-edge and link exclusion along actual macro-first execution
@@ -10,6 +12,8 @@ of empty edges or links survives every emitted output and the final remainder.
 Empty actions retain the current molecule. No conclusion is inferred from an
 atom count, and these invariants do not assert the shapes or counts of outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,7 @@ theorem toyCutMainActions_emptyEndEdges (M : RawIncidence) (hC : M.IsCMolecule)
         have hfold : rest.foldl (fun T op => T \ op.atoms) S =
             (op :: rest).foldl (fun T op => T \ op.atoms) S := by
           simp only [List.foldl_cons, hempty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hempty]
+        rw [toyCutMainActions, dite_eq_left hempty]
         have hfields := result_cast_fields M hfold
           (congrArg M.ToyCutMainResult hfold.symm)
           (M.toyCutMainActions hC S data hdata stateMap rest)
@@ -74,7 +78,7 @@ theorem toyCutMainActions_emptyEndEdges (M : RawIncidence) (hC : M.IsCMolecule)
           (data.toyCutMacroExecution hdata A innerCuts).2
           (data.toyCutMacroExecution_wellFormed hdata A innerCuts).2
           (M.toyCutStateTransition S stateMap hC hdata op.atoms) rest hfixed
-        rw [toyCutMainActions, dif_neg hempty]
+        rw [toyCutMainActions, dite_eq_right hempty]
         refine ⟨?_, ih.2⟩
         intro output member
         rcases List.mem_append.mp member with member | member
@@ -104,7 +108,7 @@ theorem toyCutMainActions_linkCount (M : RawIncidence) (hC : M.IsCMolecule)
         have hfold : rest.foldl (fun T op => T \ op.atoms) S =
             (op :: rest).foldl (fun T op => T \ op.atoms) S := by
           simp only [List.foldl_cons, hempty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hempty]
+        rw [toyCutMainActions, dite_eq_left hempty]
         have hfields := result_cast_fields M hfold
           (congrArg M.ToyCutMainResult hfold.symm)
           (M.toyCutMainActions hC S data hdata stateMap rest)
@@ -129,7 +133,7 @@ theorem toyCutMainActions_linkCount (M : RawIncidence) (hC : M.IsCMolecule)
           (data.toyCutMacroExecution hdata A innerCuts).2
           (data.toyCutMacroExecution_wellFormed hdata A innerCuts).2
           (M.toyCutStateTransition S stateMap hC hdata op.atoms) rest hfixed
-        rw [toyCutMainActions, dif_neg hempty]
+        rw [toyCutMainActions, dite_eq_right hempty]
         refine ⟨?_, ih.2⟩
         intro output member
         rcases List.mem_append.mp member with member | member

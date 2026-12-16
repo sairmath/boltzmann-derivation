@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing
 
 /-!
 # Finiteness of the realized regular fixed-tail index
@@ -21,6 +23,8 @@ follow at once: countability of its carrier, and summability of the integrated
 norms.  The remaining field is termwise integrability, which finiteness does
 not give.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

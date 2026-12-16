@@ -1,8 +1,10 @@
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Distinct original velocities of the even polygon
@@ -13,6 +15,8 @@ branch by evenness of N. Positivity of the original tangent scale then
 proves injectivity of the displayed polygon velocities. No sine inequality,
 relabeling, collision schedule or physical realization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

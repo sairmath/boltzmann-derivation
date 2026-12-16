@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1213YForest
-import Boltzmann.Molecule.Cutting.Prop1215ThreeC
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213YForest
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeC
 
 /-!
 # The actual Y retains its selected middle components
@@ -10,6 +12,8 @@ exactly the original selected component. Consequently each Y component
 meets at most one of the original crossing lines. These are source
 properties proved from the definition, not additional geometry inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

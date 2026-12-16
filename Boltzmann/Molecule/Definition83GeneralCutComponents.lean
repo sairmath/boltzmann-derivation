@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition83GeneralCutSelection
-import Boltzmann.Molecule.Definition83GeneralCutData
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutSelection
+public import Boltzmann.Molecule.Definition83GeneralCutData
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Complete-component allocation of the actual general cut
@@ -19,6 +21,8 @@ Cross-side initial links remain in the whole generalCutData, so these
 results do NOT assert a linked disjoint-union isomorphism or any SAME-Q,
 prescribed-variable, singular-operator, or integral correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

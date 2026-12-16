@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeShapes
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneFour
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeShapes
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneFour
 
 /-!
 # Original Run from the same actual standalone SELECT tally
@@ -10,6 +12,8 @@ outside the selected part. State differences commute with this mapping,
 and the proved later shape/Four correspondence preserves every step and
 the exact Four count. No original execution is assumed or reselected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

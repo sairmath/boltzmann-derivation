@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB
-import Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB
+module
+
+public import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB
+public import Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB
 
 /-!
 # The ledger route at incoming-witness choices: the deficit input for admissible outputs
@@ -45,6 +47,8 @@ restricted to the output cores satisfying a per-output predicate `Admissible`
 `MatchedEmptyTerminalWTargetB` is not proved here, and no consumer of the
 restricted witness input is given here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

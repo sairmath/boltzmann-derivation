@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5ExactComponentStateCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5ExactComponentStateCoordinates
 
 /-!
 # Complete canonical component interactions and original possible overlaps
@@ -12,6 +14,8 @@ Actual existential interaction is invariant under the proved slot swap.
 Consequently the original possible-overlap events detect exactly all
 component-edge interactions, with no new edge carrier or completeness input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootedRigidity
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Section14RootedRigidity
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # Proposition 14.2: unique original line and port transport
@@ -10,6 +12,8 @@ port uniqueness, it fixes every port. Hence changing the chosen original
 root-label isomorphism cannot change ordered branch transport. No rigidity
 or equality of carrier maps is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

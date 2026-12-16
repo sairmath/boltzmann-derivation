@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
 
 /-!
 # Initial-link alternatives with the same tally's actual history
@@ -8,6 +10,8 @@ The free-end and non-serial conditions follow from the intact segment;
 the earlier port and chronological relation come from the SAME tally.
 No close-distance premise or fabricated history is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

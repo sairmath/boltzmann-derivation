@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Forest preservation under vertex extension and exact edge transport
@@ -16,6 +18,8 @@ Loops, parallel edge identities, and every source edge are retained. No
 simplicity or target-forest assumption is made.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -25,7 +29,7 @@ noncomputable section
 
 variable {Vertex Edge : Type*} [Fintype Vertex] [Fintype Edge]
 
-private def forestEdgeChild
+def forestEdgeChild
     (graph : FiniteUndirectedMultigraph Vertex Edge)
     (hforest : graph.IsForest) (edge : Edge) : Vertex :=
   Classical.choose (hforest.2 (Sum.inl edge))
@@ -37,7 +41,7 @@ private theorem rootedForestMap_forestEdgeChild
       Sum.inl edge :=
   Classical.choose_spec (hforest.2 (Sum.inl edge))
 
-private theorem forestEdgeChild_ne_representative
+theorem forestEdgeChild_ne_representative
     (graph : FiniteUndirectedMultigraph Vertex Edge)
     (hforest : graph.IsForest) (edge : Edge) :
     forestEdgeChild graph hforest edge ≠
@@ -48,7 +52,7 @@ private theorem forestEdgeChild_ne_representative
   rw [graph.rootedForestMap_of_representative _ hroot] at hmap
   cases hmap
 
-private def forestEdgeParent
+def forestEdgeParent
     (graph : FiniteUndirectedMultigraph Vertex Edge)
     (hforest : graph.IsForest) (edge : Edge) : Vertex :=
   (graph.edgeDescent (forestEdgeChild graph hforest edge)
@@ -114,7 +118,7 @@ private theorem extendRankAlongEmbedding_apply
     extendRankAlongEmbedding embedding rank (embedding source) = rank source := by
   let hexists : ∃ source', embedding source' = embedding source :=
     ⟨source, rfl⟩
-  rw [extendRankAlongEmbedding, dif_pos hexists]
+  rw [extendRankAlongEmbedding, dite_eq_left hexists]
   apply congrArg rank
   exact embedding.injective (Classical.choose_spec hexists)
 

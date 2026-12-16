@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section4OriginalAETruncatedDomain
-import Boltzmann.HardSphere.AlexanderExtendedSignedIntegral
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section4OriginalAETruncatedDomain
+public import Boltzmann.HardSphere.AlexanderExtendedSignedIntegral
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Equation (4.11) on the actual original partition domain
@@ -20,6 +22,8 @@ error is a separate consequence of the two actual L1 transport theorems.
 This uses the particle-cap interpretation already explicit in the
 original-domain comparison; it does not identify particle and atom counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,12 +51,12 @@ private theorem toAE_flowMap {d N : ℕ} {epsilon : ℝ}
   · change (if outside : initial ∉ realization.exceptional then
       (realization.certificate initial outside).trajectory query else initial) =
         realization.extendTrajectory (fun state _ => state) initial query
-    simp only [dif_neg (not_not.mpr bad),
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos bad]
+    simp only [dite_eq_right (not_not.mpr bad),
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left bad]
   · change (if outside : initial ∉ realization.exceptional then
       (realization.certificate initial outside).trajectory query else initial) =
         realization.extendTrajectory (fun state _ => state) initial query
-    rw [dif_pos bad, realization.extendTrajectory_eq_certificate _ bad]
+    rw [dite_eq_left bad, realization.extendTrajectory_eq_certificate _ bad]
 
 private def actualExtended {d N : ℕ} {epsilon : ℝ}
     (hd : 2 ≤ d) (positive : 0 < epsilon) :=

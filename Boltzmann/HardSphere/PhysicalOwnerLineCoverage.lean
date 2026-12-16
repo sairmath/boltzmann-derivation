@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerRootLabels
-import Boltzmann.HardSphere.Definition529ActualComponentCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerRootLabels
+public import Boltzmann.HardSphere.Definition529ActualComponentCarrierBoundary
 
 /-!
 # Full physical particle coverage of an actual retained owner
@@ -22,6 +24,8 @@ identifies serial source edges, assumes an inverse source-deleted-edge
 map, constructs local associated dynamics, or asserts semantic
 restriction closure or a complete local equation-(5.29) boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

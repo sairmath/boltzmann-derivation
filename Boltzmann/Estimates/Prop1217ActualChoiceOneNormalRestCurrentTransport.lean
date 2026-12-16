@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalORestBudget
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalORestBudget
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Retain the original Choice1 head through a genuine current free cut
@@ -24,6 +26,8 @@ This is one necessary current-source recursion step. It does not transport
 an entire shortened tally, produce a C-Two or co-pair 33A source law, or
 claim a normalized budget for the whole normal continuation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -192,14 +196,14 @@ private theorem retained_head_reader_of_regular
       let currentEmpty := (freeCutEmptyOriginalEquiv data wf S).symm
         (freeCutEmptyOriginalEquiv data wf A headEmpty)
       change (freeReader data wf S d state).1 (retained_edge data wf A S inside edge) = _
-      rw [retained_edge, dif_pos empty]
+      rw [retained_edge, dite_eq_left empty]
       have first := actual_free_empty_phase data wf S state currentEmpty
       have second := actual_free_empty_phase data wf A state headEmpty
       rw [(freeCutEmptyOriginalEquiv data wf S).apply_symm_apply] at first
       exact first.trans second.symm
     · let port := incident_port data wf A edge empty
       change (freeReader data wf S d state).1 (retained_edge data wf A S inside edge) = _
-      rw [retained_edge, dif_neg empty]
+      rw [retained_edge, dite_eq_right empty]
       have first := actual_free_port_phase data wf S state currentDiagonal
         (retained_port data wf A S inside port)
       rw [retained_port_decode] at first

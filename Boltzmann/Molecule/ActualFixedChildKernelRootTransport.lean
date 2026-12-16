@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildKernels
-import Boltzmann.Molecule.ActualNewChildFamilySigned
+module
+
+public import Boltzmann.Molecule.ActualFixedChildKernels
+public import Boltzmann.Molecule.ActualNewChildFamilySigned
 
 /-!
 # Actual fixed-child kernels: signed and L1 native-root transport
@@ -10,6 +12,8 @@ the independently defined free/fixed laws give arbitrary signed and lower
 integral transport and genuine Integrable equivalences. The full fixed
 fiber is not assumed Markov. Joint original-profile L1 is a later consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,14 +47,14 @@ local notation "NF" => FreeFamilyPhases data wf selection false childSelection d
 abbrev FreeRoots := UF × Roots
 local notation "RF" => FreeRoots data wf selection childSelection d
 
-private instance freeRootMeasureSpace : MeasureSpace RF :=
+instance freeRootMeasureSpace : MeasureSpace RF :=
   Measure.prod.measureSpace (α := UF) (β := Roots)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

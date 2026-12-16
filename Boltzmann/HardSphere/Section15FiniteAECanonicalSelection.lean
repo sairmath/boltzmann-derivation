@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15FiniteAESelection
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+module
+
+public import Boltzmann.HardSphere.Section15FiniteAESelection
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
 
 /-!
 # Finite AE selection with its exact failure set exposed
@@ -16,6 +18,8 @@ finite-history uniqueness then identifies the selected whole trajectory
 with every supplied finite certificate on that same initial carrier.
 No total legacy realization, measurability or indicator is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,7 +41,7 @@ def section15FiniteAECanonicalSelection
   exceptional := {initial | ¬ ∃ certificate : ModifiedDynamicsCertificate epsilon Pro initial,
     ∀ horizon : ℝ≥0, (collisionTimesUpTo epsilon certificate.trajectory horizon).Finite}
   exceptional_null := measure_eq_zero_iff_ae_notMem.mpr (by
-    simpa only [Set.mem_setOf_eq, not_not] using input)
+    simpa only [Set.mem_ofPred_eq, not_not] using input)
   certificate initial outside := (not_not.mp outside).choose
 
 variable (input : ∀ᵐ initial : Configuration d N ∂volume,

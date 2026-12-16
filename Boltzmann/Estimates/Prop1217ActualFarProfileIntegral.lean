@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
 
 /-!
 # Exact original integral decomposition for the actual far profiles
@@ -9,6 +11,8 @@ and the existing original signed integral theorem gives branch L1 and the
 exact scaled finite sum for this concrete splitting. This is the far-profile
 partition, not yet the full cutting algorithm's piecewise integral bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -29,7 +33,7 @@ theorem q1217_actual_far_part_iff_native (M : LabeledMolecule)
       q1217ActualFreeFarEffectiveEdges M lowest A closed candidate D = (Fintype.equivFin _).symm code := by
   change Fintype.equivFin _ (q1217ActualFarProfile M lowest A candidate D.eps
     ((fun e => (D.x e, D.v e)), D.t)) = code ↔ _
-  rw [(Fintype.equivFin _).apply_eq_iff_eq_symm_apply, q1217_actual_far_profile_eq]
+  rw [← (Fintype.equivFin _).eq_symm_apply, q1217_actual_far_profile_eq]
 
 /-- The actual measurable far-profile classifier supplies the exact
 original signed integral partition, including integrability of all parts. -/

@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Prop1217SourceAfterFixingActualFree
-import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
-import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
+module
+
+public import Boltzmann.Estimates.Prop1217SourceAfterFixingActualFree
+public import Boltzmann.Estimates.Prop1217ActualFreeStrongClassification
+public import Boltzmann.Estimates.Prop1217ActualFreePrimitiveReflection
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

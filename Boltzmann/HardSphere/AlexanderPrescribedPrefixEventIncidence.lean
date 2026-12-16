@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixEvents
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixMolecule
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixEvents
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixMolecule
 
 /-!
 # Exact particle participation at the constructed incoming events
@@ -13,6 +15,8 @@ This is event incidence, not yet temporal-side incidence of maximal free
 flight pieces. Dimension, diameter, the actual trajectory and the strict
 incoming endpoint convention are unchanged throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

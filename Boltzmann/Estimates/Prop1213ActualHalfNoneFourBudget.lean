@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualHalfNoneOutsideCount
-import Boltzmann.Estimates.Prop1213ActualHalfUpperComponent
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfNoneOutsideCount
+public import Boltzmann.Estimates.Prop1213ActualHalfUpperComponent
 
 /-!
 # Pay the actual outside and upper counts using the original hierarchy
@@ -9,6 +11,8 @@ empty, or supplies its literal vStar smallness estimate. The corrected
 half-rho crossing and recollision estimates pay every remaining source
 term. The explicit C6 versus C5 hierarchy then pays their sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

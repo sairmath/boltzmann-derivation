@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedObservationMolecule
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationMolecule
 
 /-!
 # Constructed positive-band prescribed topological reductions
@@ -15,6 +17,8 @@ The positive layer count, duration and literal closed terminal band remain
 explicit. No zero-layer extension, uniqueness of layer/link choices or
 equality with the printed governing rule is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

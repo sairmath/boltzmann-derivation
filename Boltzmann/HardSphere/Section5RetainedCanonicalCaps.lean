@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalBody
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalBody
 
 /-!
 # Static caps of the actual retained all-O terminal molecule
@@ -7,6 +9,8 @@ The old restricted-cluster isomorphism and original complete-component
 line-graph readers transfer the original particle and recollision caps.
 No trajectory or supported input is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

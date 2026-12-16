@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixLinePath
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixLinePath
 
 /-!
 # Exact unordered initial links on the all-particle prefix
@@ -10,6 +12,8 @@ endpoints, including diagonal pairs and newly vacant particles. Injectivity
 is inherited through genuine equivalences, not cardinalities. Layer-start
 compatibility and physical reduction identification are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

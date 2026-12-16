@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryLineTraversalPieces
-import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceFibers
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryLineTraversalPieces
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceFibers
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # An original associated reduction assembled from actual line events
@@ -18,6 +20,8 @@ No output piece equivalence, piece count, or incidence certificate is assumed.
 This generic construction does not assert existence of those physical inputs
 for any particular molecule or resolve a Section 11 counting claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.InitialGainActualComponentBound
+module
+
+public import Boltzmann.Estimates.InitialGainActualComponentBound
 
 /-!
 # Nonnegative consumption of the existing actual initial-gain shares
@@ -15,6 +17,8 @@ terminal marks, replace old geometric goodness by gain goodness, or prove
 the full legal-word allocation. Those original reader/ledger producers
 must supply the actual marked components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -216,7 +220,7 @@ theorem exists_empty_initial_gain_nonnegative_bound
   have member : MemLp q ∞ ambient :=
     memLp_top_of_bound measurable.stronglyMeasurable.aestronglyMeasurable B normBound
   have normEstimate : lpNorm q ∞ ambient ≤ B := by
-    rw [← toReal_eLpNorm member.aestronglyMeasurable, eLpNorm_exponent_top]
+    rw [← toReal_eLpNorm, eLpNorm_exponent_top member.aestronglyMeasurable]
     exact ENNReal.toReal_le_of_le_ofReal nonnegativeB (eLpNormEssSup_le_of_ae_bound normBound)
   have realSupport : ∀ᵐ input ∂ambient,
       q input ≠ 0 → ∀ star : Definition73StarEdge target.incidence,

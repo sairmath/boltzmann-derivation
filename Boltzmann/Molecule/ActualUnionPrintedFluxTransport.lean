@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualUnionResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Printed-flux transport on the ORIGINAL union-complement carrier
@@ -35,6 +37,8 @@ for a later joint/source pairing and common-profile limit. Neither that
 source identity, a limit, mixed-fixed operator composition, nor unrestricted
 Delta/physical Q closure is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,7 +75,7 @@ private theorem radial_integral_and_integrable (epsilon : ℝ)
   let mu : Measure Z := volume
   let subtypeMeasure : Measure stratum :=
     Measure.comap (Subtype.val : stratum → Z) (mu.withDensity jacobian)
-  let forward : stratum → Z := stratum.restrict residual
+  let forward : stratum → Z := stratum.domRestrict residual
   have measurableStratum : MeasurableSet stratum :=
     measurableSet_strictStratum schedule hpath presentations first second bottom
   have measurableResidual : Measurable residual :=
@@ -204,7 +208,7 @@ theorem integral_and_integrable_union_printedFlux
       ((definition73FixedBottomRadialJacobianProduct hpath presentations bottom output)⁻¹ *
         definition73FixedBottomPrintedFluxProduct hpath presentations epsilon bottom output).toReal *
         q output else 0) = density z * q (decoded z)
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have cancelDensity (z : Z) (strict : z ∈ stratum) :
       (jacobian z).toReal * density z = (flux z).toReal := by
     have positiveFinite := definition73FixedBottomRadialJacobianProduct_pos_ne_top
@@ -247,7 +251,7 @@ theorem integral_and_integrable_union_printedFlux
         ((definition73FixedBottomRadialJacobianProduct hpath presentations bottom output)⁻¹ *
           definition73FixedBottomPrintedFluxProduct hpath presentations epsilon bottom output).toReal *
           q output else 0) = 0
-      exact if_neg notFullImage
+      exact ite_eq_right notFullImage
     exact mul_eq_zero_of_right (kernel r) zero
   have transport := radial_integral_and_integrable schedule hpath presentations first second
     epsilon bottom target

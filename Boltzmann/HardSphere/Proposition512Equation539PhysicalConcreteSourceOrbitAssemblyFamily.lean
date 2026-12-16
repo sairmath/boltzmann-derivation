@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance
 
 /-!
 # Uniform concrete source-orbit assembly from source-coherent reindexing
@@ -17,6 +19,8 @@ placement bridges, post-`L1` covariance, or integral--series interchange
 data.  It also does not construct the common reindexing family or the supplied
 physical actual-error Tonelli assembly.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

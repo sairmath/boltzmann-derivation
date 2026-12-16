@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133IsolatedContextShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133IsolatedContextShapes
 
 /-!
 # Literal replay of an isolated run with its untouched context
@@ -7,6 +9,8 @@ The same cut pieces and chronology are retained. Each recorded state adds
 exactly the fixed disjoint complement. Elementary legality, the terminal
 state and Four/33B/44 counters follow from the proved isolated geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

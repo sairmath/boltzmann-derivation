@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoLogRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoLogRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Original-parameter fixed-scale Step-2 threshold
@@ -64,6 +66,8 @@ The six lexical imports are the direct owners of the common logarithmic and
 closure APIs, common context and `layerCount`, positive layer width, and
 Proposition-3.25 parameter fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

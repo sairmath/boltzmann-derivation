@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217NoneUpperSegmentSweep
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
+module
+
+public import Boltzmann.Estimates.Prop1217NoneUpperSegmentSweep
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
 
 /-!
 # The genuine none Option 1 inner prefix
@@ -10,6 +12,8 @@ retains the original Y, all its free ports and degree four. Its remaining
 carrier is a forest without degree-two atoms, with a derived global
 no-top guard. The only Four cost is the actual outside component budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

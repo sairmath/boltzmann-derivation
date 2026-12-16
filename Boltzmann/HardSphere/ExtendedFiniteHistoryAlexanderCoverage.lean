@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
-import Boltzmann.HardSphere.Proposition45
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+module
+
+public import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
+public import Boltzmann.HardSphere.Proposition45
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
 
 /-!
 # Actual selected E-flow branch coverage from the unchanged Alexander input
@@ -25,6 +27,8 @@ selected-flow coverage by genuine branches, not their converse, a
 disjoint partition, measurability of the selected flow, an integral law,
 or the whole Proposition 4.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

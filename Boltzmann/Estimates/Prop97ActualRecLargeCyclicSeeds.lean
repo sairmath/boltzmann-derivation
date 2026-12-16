@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
-import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
-import Boltzmann.Molecule.ActualLayerThinFiberTransport
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeUpperRefinement
+public import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
+public import Boltzmann.Molecule.ActualLayerThinFiberTransport
 
 /-!
 # Genuine cyclic seeds on the SAME recLarge upper-only target
@@ -12,6 +14,8 @@ the exact induced rank identity. Distinct cluster indices may have the same
 complete owner; no spurious injectivity or component-count lower bound is
 asserted. This is the seed family required by the marked-cut execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,10 +56,10 @@ private theorem decoded_cut_cyclic (N : LabeledMolecule)
     · intro member
       have zero : index atom = 0 := (Finset.mem_filter.mp member).2
       by_contra absent
-      have impossible : (1 : ℕ) = 0 := by simpa only [index, if_neg absent] using zero
+      have impossible : (1 : ℕ) = 0 := by simpa only [index, ite_eq_right absent] using zero
       exact Nat.one_ne_zero impossible
     · intro member
-      exact Finset.mem_filter.mpr ⟨Finset.mem_univ _, by simp only [index, if_pos member]⟩
+      exact Finset.mem_filter.mpr ⟨Finset.mem_univ _, by simp only [index, ite_eq_left member]⟩
   have named : namedThinFiber N.data N.wellFormed layer index 0 =
       cutB.image (fun atom => ((N.data.layerCutAtomEquivIdentity layer).symm atom).val) := by
     unfold namedThinFiber

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
-import Boltzmann.Molecule.Definition814TerminalActualAnchorGeometry
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeBackwardKernel
+public import Boltzmann.Molecule.Definition814TerminalActualAnchorGeometry
 
 /-!
 # Pointwise free-step bottoms and actual cut-anchor phases
@@ -15,6 +17,8 @@ is the complete signed step clock. No epsilon, positivity, all-C, fullness,
 source identity or measure hypothesis occurs. These are local coordinates
 for the fixed-chart bridge, not native cut-source composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

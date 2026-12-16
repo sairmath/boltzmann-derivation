@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
-import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
-import Boltzmann.Molecule.OriginalNonserialCCActualSupport
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.HardSphere.NativeScalarFluxWindow
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
+public import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
+public import Boltzmann.Molecule.OriginalNonserialCCActualSupport
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.HardSphere.NativeScalarFluxWindow
 
 /-!
 # The actual original nonserial joint weight has bounded clock support
@@ -21,6 +23,8 @@ valid for every real R, without measurable-test, finite-profile, atom-kind,
 dimension, small-epsilon or transformed-support assumptions. It is a
 pointwise weight estimate, not a source or physical conditional identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

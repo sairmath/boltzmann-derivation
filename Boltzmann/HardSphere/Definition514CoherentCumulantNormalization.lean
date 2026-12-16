@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # The Proposition-5.16 cumulant convention and its coherent refinement
@@ -22,6 +24,8 @@ cross-carrier premise.  No cumulant expansion, equation (5.40), recurrence,
 integrability statement, estimate, Proposition 5.16, or Proposition 3.25 is
 proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -306,9 +310,9 @@ noncomputable def
         definition514LabelCarrierEquiv_source_empty_iff_target_empty equiv
       by_cases hsource : source = ∅
       · have htarget : target = ∅ := hempty.mp hsource
-        simp only [hsource, htarget, if_true]
+        simp only [hsource, htarget, ite_true]
       · have htarget : target ≠ ∅ := fun h ↦ hsource (hempty.mpr h)
-        simp only [hsource, htarget, if_false]
+        simp only [hsource, htarget, ite_false]
         exact cumulant.natural equiv z }
   empty_eq_one := by
     intro z

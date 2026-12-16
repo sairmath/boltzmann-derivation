@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.PLAscentBase
-import Boltzmann.Molecule.Cutting.Prop1215Counting
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.LineTraversalAtomOrder
-import Boltzmann.Molecule.Clusters
+module
+
+public import Boltzmann.Molecule.Cutting.PLAscentBase
+public import Boltzmann.Molecule.Cutting.Prop1215Counting
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.LineTraversalAtomOrder
+public import Boltzmann.Molecule.Clusters
 
 /-!
 # The bond adjacency of the refined molecule
@@ -213,6 +215,8 @@ marked subset of the ambient `M`, are conventions of this development,
 following `RefinedLayers.lean`; the printed text speaks of a molecule `M~_l'`
 in its own right and not of a relation on the atoms of `M`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

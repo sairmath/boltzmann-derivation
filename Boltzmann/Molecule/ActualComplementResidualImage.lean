@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualComplementHistoryCoordinates
-import Boltzmann.Molecule.Definition814CompressedOriginalBondDiagonal
-import Boltzmann.Molecule.CompressedPrefixRightInverse
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+module
+
+public import Boltzmann.Molecule.ActualComplementHistoryCoordinates
+public import Boltzmann.Molecule.Definition814CompressedOriginalBondDiagonal
+public import Boltzmann.Molecule.CompressedPrefixRightInverse
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
 
 /-!
 # The exact complementary strict residual image
@@ -27,6 +29,8 @@ No Jacobian, measure transport, ambient AE restriction, profile limit,
 regular-contact existence, or arbitrary fixed-end source law is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

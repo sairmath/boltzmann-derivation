@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedATrace
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedATrace
 
 /-!
 # Original elementary records control all repaired output shapes
@@ -9,6 +11,8 @@ theorem. The recursive repaired trace keeps the exact Four multiplicity
 and elementary status of every actual emitted leaf. These shape results
 do not identify A-shapes with Good and do not erase the terminal leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

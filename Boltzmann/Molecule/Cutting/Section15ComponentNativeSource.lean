@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15ComponentFinalGrowth
-import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
-import Boltzmann.Molecule.Section15ComponentQualification
-import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ComponentFinalGrowth
+public import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
+public import Boltzmann.Molecule.Section15ComponentQualification
+public import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
 
 /-!
 # Actual native cell gain for one original complete component
@@ -17,6 +19,8 @@ target E-certificate is assumed. The gamma endpoint constructs the original
 graph alternatives and actual tree, rather than taking a gain/case premise.
 This is not yet a top-layer/window restriction or exact-root (3.20) bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

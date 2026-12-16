@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualTerminalOrderedExecution
-import Mathlib.Data.Sum.Basic
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalOrderedExecution
+public import Mathlib.Data.Sum.Basic
 
 /-!
 # Actual child-block transport of terminal update execution
@@ -19,6 +21,8 @@ one-step laws and lintegral_congr. Lists may be empty or repeat terminals;
 Q need not be measurable. No independence, unit mass, source identity,
 positivity, all-C, fullness or physical/singular measure assertion is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

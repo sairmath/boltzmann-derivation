@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierSelection
-import Boltzmann.Combinatorics.RootedPenroseCarrierRegions
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierSelection
+public import Boltzmann.Combinatorics.RootedPenroseCarrierRegions
 
 /-!
 # The actual Case-2 boundary and sixth forbidden clause under renaming
@@ -14,6 +16,8 @@ This is bijective carrier renaming with every root retained, not deletion
 of a component before the first oversized root. The existing capacity
 requirement 2 <= Lambda is preserved without weakening it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

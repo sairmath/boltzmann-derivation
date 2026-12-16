@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalCutAllO
-import Boltzmann.Molecule.Definition317ResidualLocalGeometricGate
-import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
-import Boltzmann.Molecule.Section5LayerCutPhysicalGate
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalCutAllO
+public import Boltzmann.Molecule.Definition317ResidualLocalGeometricGate
+public import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+public import Boltzmann.Molecule.Section5LayerCutPhysicalGate
 
 /-!
 # Actual original-piece residual test for an exceptional-terminal source
@@ -13,6 +15,8 @@ all original initial links remain inside the complete data isomorphism.
 This is the deterministic witness consumed by the existing structural
 supported-piece collision theorem. No terminal regularity is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

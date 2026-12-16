@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalCollisionWordLayers
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordLayers
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Literal positive Footnote-6 layers of a physical collision word
@@ -22,6 +24,8 @@ This is an existence construction for POSITIVE layer counts, not uniqueness
 of layers/links, a trajectory reduction, a governing oracle, or a construction of
 the separate zero-time interface. No strict-domain or AE claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -186,14 +190,14 @@ theorem physicalCollisionWordPrescribedMoleculeData_layer_time (query : ℝ≥0)
       ((physicalCollisionWordPrescribedLayer tau ell time : ℝ≥0) * tau.1)
     else Set.Icc ((((ell - 1 : ℕ) : ℝ≥0) * tau.1)) query)
   by_cases earlier : physicalCollisionWordPrescribedLayer tau ell time < ell
-  · rw [if_pos earlier]
+  · rw [ite_eq_left earlier]
     have unclipped : physicalCollisionWordPrescribedLayer tau ell time =
         physicalCollisionWordClosedLayer tau time := by
       unfold physicalCollisionWordPrescribedLayer at earlier ⊢
       omega
     rw [unclipped]
     exact physicalCollisionWordClosedLayer_window tau time
-  · rw [if_neg earlier]
+  · rw [ite_eq_right earlier]
     have lowerIndex : ell - 1 ≤ physicalCollisionWordClosedLayer tau time - 1 := by
       unfold physicalCollisionWordPrescribedLayer at earlier
       omega

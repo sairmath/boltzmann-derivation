@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalEquation56
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalEquation56
 
 /-!
 # The canonical component-realization predicate
@@ -18,6 +20,8 @@ molecules: its particle partition is the ambient component partition.
 Everything here is proved; choosing this predicate when instantiating the
 component families is the remaining integration step.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

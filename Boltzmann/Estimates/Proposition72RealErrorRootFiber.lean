@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.RealScaleErrorSource
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleErrorSource
 
 /-!
 # The entire original real error-F root fiber is finite
@@ -13,6 +15,8 @@ without a supplied enumeration or a fixed-size/rho restriction.
 This supplies finiteness and complete enumeration, not yet the logarithmic
 Proposition-7.2 cardinality estimate or any geometric integral bound.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

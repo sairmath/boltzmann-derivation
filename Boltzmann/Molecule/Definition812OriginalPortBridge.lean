@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
-import Boltzmann.Molecule.Definition812OrderedPortIndex
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
+public import Boltzmann.Molecule.Definition812OrderedPortIndex
 
 /-!
 # Ordered cut ports are the literal original bond-associated ports
@@ -13,6 +15,8 @@ Inherited-end ports are outside this bond-associated block; they are not
 deleted or identified with these ports. Global output assembly and its
 well-formedness remain separate from this exact source-port bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

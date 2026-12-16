@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
 
 /-!
 # Original layer components cannot disappear under actual materialization
@@ -8,6 +10,8 @@ Its native component paths decode to surviving original paths and hence to
 ambient original paths. The induced quotient map is therefore surjective,
 so native materialization can split components but cannot reduce their count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

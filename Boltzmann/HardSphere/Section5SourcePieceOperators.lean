@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Actual unsigned source-piece operators on the original full configuration
@@ -11,6 +13,8 @@ All full-coordinate raw fibers are finite by the physical backward decoder,
 including the exceptional stationary fallback. No supplied finite-fiber or
 universal-summability field is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,7 @@ private theorem layer_on_line
         (pieceLabels (deleted.deletion.lineEquiv line)) := by
   have occurs := (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   simp only [sourcePieceAllOUpdate, Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line

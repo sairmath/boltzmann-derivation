@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToySortedLeftContinuity
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedLeftContinuity
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
 
 /-!
 # Actual outgoing limits of the sorted raw trajectory
@@ -15,6 +17,8 @@ predicates. Event-time values remain incoming; only the right limits use the
 outgoing order. Simultaneous crossings are allowed, and neither a binary
 collision law nor trajectory admissibility is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

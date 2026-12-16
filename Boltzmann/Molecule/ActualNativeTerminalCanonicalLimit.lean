@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativePrefixCompactLimit
-import Boltzmann.Molecule.ActualNativePrefixTerminalPairing
+module
+
+public import Boltzmann.Molecule.ActualNativePrefixCompactLimit
+public import Boltzmann.Molecule.ActualNativePrefixTerminalPairing
 
 /-!
 # One canonical normalized terminal limit for every actual native prefix
@@ -19,6 +21,8 @@ all signed clocks and the SAME compact nonnegative Q remain in the pairing.
 No source, L1, alignment or convergence premise is added. This is not an
 independent child-limit exchange or a canonical singular-kernel identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

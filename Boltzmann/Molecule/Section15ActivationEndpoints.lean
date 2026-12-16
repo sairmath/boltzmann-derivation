@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section15Transversal
-import Boltzmann.Molecule.Cutting.SegmentCount
-import Boltzmann.Molecule.Cutting.CutSingle
-import Boltzmann.Molecule.Cutting.ToyUp
+module
+
+public import Boltzmann.Molecule.Section15Transversal
+public import Boltzmann.Molecule.Cutting.SegmentCount
+public import Boltzmann.Molecule.Cutting.CutSingle
+public import Boltzmann.Molecule.Cutting.ToyUp
 
 /-!
 # Definition 15.3: distinct attaching bonds and distinct target atoms
@@ -21,6 +23,8 @@ Fullness and transversality are not needed for this local equivalence. This
 file does not assert that every physical or full C molecule satisfies the
 source no-two-ov-segments premise; that source attachment remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

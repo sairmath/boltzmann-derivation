@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 
 /-!
 # Port forms of the second actual free output
@@ -9,6 +11,8 @@ port correspondence. Original intact segments use their actual visibility;
 broken segments retain the actual inherited ends. The second cut acts only
 on the first standalone fixed output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -268,7 +272,7 @@ theorem p1218_stageFour_second_free_port_correspondence
           CutComponent.brokenForm M (corr p).val := by
         rw [form p]
         change M.portForm S (corr p).val = CutComponent.brokenForm M (corr p).val
-        simp only [RawIncidence.portForm, broken, if_false, CutComponent.brokenForm]
+        simp only [RawIncidence.portForm, broken, ite_false, CutComponent.brokenForm]
       obtain ⟨status, endForm⟩ : ∃ status,
           F.incidence.edgeForm (F.incidence.portEdge p) = .nonemptyEnd status := by
         rw [inherited]

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # User-approved equation (7.8) plus input in original real history coordinates
@@ -12,6 +14,8 @@ domain. The frozen literal-minus definitions and proofs remain untouched.
 Only the bottom phase uses x + (ell_1 - 1) tau v. Existing full-real,
 nonnegative-orthant and history charts supply the exact coordinate laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -121,7 +125,7 @@ theorem definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight
       fun h ↦ horthant
         (definition73RealAssociatedTimeDomain_subset_nonnegativeOrthant
           data.layers tau lowestLayerPositive h)
-    rw [definition73RealTimeZeroExtension, Set.indicator_of_notMem hinput, if_neg htime]
+    rw [definition73RealTimeZeroExtension, Set.indicator_of_notMem hinput, ite_eq_right htime]
 
 /-- After the exact inverse full-real and history charts, the approved
 plus input is its supplied-bottom weight times the full real time-domain

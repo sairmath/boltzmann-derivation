@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalIntervalTransitionVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalIntervalTransitionVolume
 
 /-!
 # Genuine value uniqueness across actual interval transition maps
@@ -13,6 +15,8 @@ This is the physical compatibility needed to assemble one finite-time
 shift on the entire full-window domain. No map compatibility premise,
 cardinality argument or global-core membership is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

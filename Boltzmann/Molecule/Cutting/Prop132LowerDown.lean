@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
-import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
+public import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
 
 /-!
 # The final DOWN in original 2CONNUP has zero Four cost
@@ -11,6 +13,8 @@ carrier would retain that bond and its upper endpoint, a contradiction.
 The original general C/O DOWN trace therefore has no full-component
 credit to spend. Its complete elementary replay has zero Four, 33B and 44.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

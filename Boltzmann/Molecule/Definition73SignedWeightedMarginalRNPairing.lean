@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
-import Mathlib.Algebra.Order.Group.MinMax
+module
+
+public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+public import Mathlib.Algebra.Order.Group.MinMax
 
 /-!
 # Exact signed pairing with absolutely continuous weighted marginals
@@ -18,6 +20,8 @@ itself need not be finite or sigma-finite. Absolute continuity is an explicit
 input here: an application must prove it for its actual weighted marginals,
 not merely bound their Radon--Nikodym parts or restrict an ambient AE law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

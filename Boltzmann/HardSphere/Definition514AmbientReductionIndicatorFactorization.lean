@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentIndicatorInputFlowFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentIndicatorInputFlowFactorization
 
 /-!
 # Ambient/component reduction-indicator factorization for Definition 5.14
@@ -21,6 +23,8 @@ well-definedness, and support injectivity remain explicit.  In particular,
 this file does not construct or split `TopologicalReduction` certificates and
 does not prove equation (5.59), equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

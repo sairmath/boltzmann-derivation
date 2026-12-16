@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
+module
+
+public import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
 
 /-!
 # Conditional global port redirection for equation (5.88)
@@ -18,6 +20,8 @@ well-formedness data is claimed.  The hypothesis is not derivable from the
 current equation-(5.87) sequence, because root particle lines may be
 atom-free.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

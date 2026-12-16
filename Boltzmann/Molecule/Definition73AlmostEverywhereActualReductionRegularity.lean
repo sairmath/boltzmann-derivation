@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AlmostEverywhereRegularContactState
-import Boltzmann.Molecule.Definition73ActualReductionRegularOrGrazing
-import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
+module
+
+public import Boltzmann.Molecule.Definition73AlmostEverywhereRegularContactState
+public import Boltzmann.Molecule.Definition73ActualReductionRegularOrGrazing
+public import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
 
 /-!
 # Almost every original bottom makes every actual reduction regular
@@ -26,6 +28,8 @@ exists nor identifies an existing reduction with the molecule-prescribed
 flow, fixes empty-end parameters, identifies the full paper Delta, proves
 the printed input-weight bridge, or concludes Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

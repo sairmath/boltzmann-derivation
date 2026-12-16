@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Collision
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.InnerProductSpace.Orthogonal
+module
+
+public import Boltzmann.HardSphere.Collision
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 
 /-!
 # Actual partner-collision differential on normal tangents
@@ -19,6 +21,8 @@ manifold-chart normal form, or null-set pullback. Mathlib's submersion
 API does not presently provide the finite-dimensional converse from
 surjective differential, and no measure-theoretic conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

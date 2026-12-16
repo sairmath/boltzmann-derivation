@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualTopCFreeBottom
-import Boltzmann.Molecule.ActualTopCCopiedAnchor
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
+module
+
+public import Boltzmann.Molecule.ActualTopCFreeBottom
+public import Boltzmann.Molecule.ActualTopCCopiedAnchor
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
 
 /-!
 # Actual fixed raw state and the genuine retained-top C decoder
@@ -16,6 +18,8 @@ same nativePresentations, copiedTop, topSplit and terminalRawChart.
 No reader/chart/source equality is assumed, and no C input/output identity
 or unweighted AE statement is inferred from a weighted source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

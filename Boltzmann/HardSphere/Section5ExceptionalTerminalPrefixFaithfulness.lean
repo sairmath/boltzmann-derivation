@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
-import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
-import Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
+public import Boltzmann.HardSphere.Section15ExceptionalSequenceSource
+public import Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness
 
 /-!
 # Faithfulness of the original regular prefix at a fixed error terminal
@@ -13,6 +15,8 @@ step; all remaining backward rigidity and initial-forest recovery use the
 existing original-source theorem. No outer error class, permutation or
 inverse-factorial coordinate is identified by this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -57,7 +61,7 @@ private theorem extendedRoots_current {two : 2 ≤ ell.1} {previous : Finset ℕ
     extendedRoots priorSequence roots (equation587CurrentRootIndex piece) =
       priorSequence.roots (equation587CurrentRootIndex (lowerPiece piece before)) := by
   have lower : piece.1 ≤ ell.1 - 1 := by omega
-  simp only [extendedRoots, equation587CurrentRootIndex_value, dif_pos lower]
+  simp only [extendedRoots, equation587CurrentRootIndex_value, dite_eq_left lower]
   rfl
 
 private theorem extendedRoots_previous {two : 2 ≤ ell.1} {previous : Finset ℕ}
@@ -66,7 +70,7 @@ private theorem extendedRoots_previous {two : 2 ≤ ell.1} {previous : Finset �
     extendedRoots priorSequence roots (equation587PreviousRootIndex piece) =
       priorSequence.roots (equation587PreviousRootIndex (lowerPiece piece before)) := by
   have lower : piece.1 - 1 ≤ ell.1 - 1 := Nat.sub_le_sub_right (Finset.mem_Icc.mp piece.2).2 1
-  simp only [extendedRoots, equation587PreviousRootIndex_value, dif_pos lower]
+  simp only [extendedRoots, equation587PreviousRootIndex_value, dite_eq_left lower]
   rfl
 
 private theorem extendedRoots_top {two : 2 ≤ ell.1} {previous : Finset ℕ}
@@ -74,7 +78,7 @@ private theorem extendedRoots_top {two : 2 ≤ ell.1} {previous : Finset ℕ}
     (roots : Finset ℕ) :
     extendedRoots priorSequence roots (section15StructuralTerminalIndex ell.1) = roots := by
   have outside : ¬ ell.1 ≤ ell.1 - 1 := by omega
-  exact dif_neg outside
+  exact dite_eq_right outside
 
 private theorem extendedRoots_beforeTop {two : 2 ≤ ell.1} {previous : Finset ℕ}
     (priorSequence : Equation587ExactRegularRepresentativeSequence parameters (previousLayer two) previous)
@@ -82,7 +86,7 @@ private theorem extendedRoots_beforeTop {two : 2 ≤ ell.1} {previous : Finset �
     extendedRoots priorSequence roots
       (equation587PreviousRootIndex (equation587TerminalPositiveLayer ell)) = previous := by
   change (if lower : ell.1 - 1 ≤ ell.1 - 1 then _ else roots) = previous
-  rw [dif_pos le_rfl]
+  rw [dite_eq_left le_rfl]
   exact priorSequence.terminalRoot_eq
 
 private def extendedLower {two : 2 ≤ ell.1} {previous : Finset ℕ}
@@ -366,7 +370,7 @@ theorem appendErrorTerminalOfSequence_roots
     (appendErrorTerminalOfSequence two terminal member included priorSequence).roots index =
       priorSequence.roots ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩ := by
   change extendedRoots priorSequence H index = _
-  exact dif_pos lower
+  exact dite_eq_left lower
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPrefixFaithfulness

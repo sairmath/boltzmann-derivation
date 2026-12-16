@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualLayerExtraBonds
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # The two-endpoint extra-bond cost on the original real scales
@@ -12,6 +14,8 @@ No simple-graph collapse, one-endpoint cost, or assumed encoding appears.
 The decorated forest encoding and complete molecule reconstruction remain
 separate from this proved extra-bond factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem proposition72LayerExtraBondWords_card_le_log_pow_rho
     _ ≤ ∏ layer : AtomLayer M.data.layers.bounds,
         |Real.log scales.epsilon| ^
           (2 * (scales.sizeExponent + 2) * (M.layerRecollisionNumber layer).toNat) := by
-      apply Finset.prod_le_prod
+      apply Finset.prod_le_prod₀
       · intro layer _; positivity
       · intro layer _
         exact proposition72ExtraBondPortWords_card_le_log_pow

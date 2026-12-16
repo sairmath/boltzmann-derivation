@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Order.Filter.Finite
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Tactic.FunProp
+module
+
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Order.Filter.Finite
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Tactic.FunProp
 
 /-!
 # Strict time comparisons under quadratic intercept perturbations
@@ -19,6 +21,8 @@ No injectivity, distinct-label, event simplicity, sorting or physical
 trajectory conclusion is asserted. In particular, equal original times
 are not constrained by these strict-order conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

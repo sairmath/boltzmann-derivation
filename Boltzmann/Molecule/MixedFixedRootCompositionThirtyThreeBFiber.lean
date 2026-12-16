@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeaf
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeaf
 
 /-!
 # The serial `{33B}` leaf law at every fixed bottom, and its fixed-tuple
@@ -23,6 +25,8 @@ For a serial geometry `g` of a two-atom C–C leaf:
 
 Nonclaims: Case 3 is not treated; no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition75HeadRemovalRegularStateTransport
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
-import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+module
+
+public import Boltzmann.Molecule.Definition75HeadRemovalRegularStateTransport
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+public import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
 
 /-!
 # Actual associated reduction after canonical smallest-atom removal
@@ -35,6 +37,8 @@ the explicitly assembled target trajectory, not an identification with
 governing dynamics, a prescribed-prefix certificate, the physical
 indicator recursion or the full Proposition 7.5 measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

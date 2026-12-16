@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedDomain
-import Boltzmann.HardSphere.Definition43ActualAllComponentBounds
+module
+
+public import Boltzmann.HardSphere.TruncatedDomain
+public import Boltzmann.HardSphere.Definition43ActualAllComponentBounds
 
 /-!
 # The actual component-label partition in Definition 4.6
@@ -15,6 +17,8 @@ existing partition witness. It assumes a nonempty ambient particle set,
 as required by the printed index range k in [1:N]. It makes no choice of
 history-reduction oracle and no claim about collision endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

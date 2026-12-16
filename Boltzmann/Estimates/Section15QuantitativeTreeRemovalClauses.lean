@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayerCut
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayerCut
 
 /-!
 # Section 15 tree, file 9: Definition 3.20(4) for `M°`
@@ -21,6 +23,8 @@ corrected lower clause (1d).
 Nonclaims: the particle-large trigger is not produced here (it comes from
 FRONT's same-E provenance); nothing about Proposition 9.7 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -155,14 +159,14 @@ theorem removal_clauseD {layer : AtomLayer source.molecule.data.layers.bounds}
   unfold InitialGainSet.Definition320ClauseDAt at clause ⊢
   by_cases bottom : layer = source.molecule.data.layers.bounds.bottom
   · have bottom' : layer = (removal source).molecule.data.layers.bounds.bottom := bottom
-    rw [if_pos bottom] at clause
+    rw [ite_eq_left bottom] at clause
     have notBottomTop := notTop
     rw [bottom] at notBottomTop
-    exact cast (if_pos bottom').symm (removal_clauseDBottom source notBottomTop clause)
+    exact cast (ite_eq_left bottom').symm (removal_clauseDBottom source notBottomTop clause)
   · have bottom' : ¬ layer = (removal source).molecule.data.layers.bounds.bottom := bottom
-    rw [if_neg bottom] at clause
+    rw [ite_eq_right bottom] at clause
     obtain ⟨previous, above⟩ := clause
-    exact cast (if_neg bottom').symm ⟨previous, removal_clauseDAbove source notTop above⟩
+    exact cast (ite_eq_right bottom').symm ⟨previous, removal_clauseDAbove source notTop above⟩
 
 /-- A layer below `ℓ = ellHi` is not the top layer. -/
 theorem ne_top_of_lt {ell : ℕ} (highest : source.molecule.data.layers.bounds.ellHi = ell)

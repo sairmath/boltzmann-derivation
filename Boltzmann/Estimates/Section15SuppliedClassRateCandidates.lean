@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section15SuppliedClassRate
-import Boltzmann.Estimates.Section92QualifiedRegularNormalization
-import Boltzmann.Estimates.Section92NormalizedRegularReadback
-import Boltzmann.Estimates.Section15QuantitativeCountFiber
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalCarriers
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRate
+public import Boltzmann.Estimates.Section92QualifiedRegularNormalization
+public import Boltzmann.Estimates.Section92NormalizedRegularReadback
+public import Boltzmann.Estimates.Section15QuantitativeCountFiber
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalCarriers
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # Section 15 supplied class rate: the Proposition 10.1 candidates of a whole class (B6.5c)
@@ -47,6 +49,8 @@ representative (the only two facts that proof reads).
 
 No candidate is bounded; no removal identity, Output, leaf sum or class rate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,12 +136,12 @@ theorem candidateInput_originalPlusQ_eq_relaxed (original : InitialGainMolecule)
     else 0
   by_cases inside : state.2 ∈
       definition73RealAssociatedTimeDomain original.molecule.data.layers input.tau
-  · rw [if_pos inside, if_pos inside]
+  · rw [ite_eq_left inside, ite_eq_left inside]
     unfold Proposition97Qualified.QualifiedSourceInput.bottomWeight
     rw [linkValue]
     unfold InitialGainNormalization.factor bottomDensityProduct
     exact (mul_assoc _ _ _).symm
-  · rw [if_neg inside, if_neg inside, mul_zero]
+  · rw [ite_eq_right inside, ite_eq_right inside, mul_zero]
 
 /-- **The typed candidate decomposition** for any source with `ellLo = 1` and a bottom
 initial-link forest: the original complete PLUS functional (gain scalar once) is at most the sum

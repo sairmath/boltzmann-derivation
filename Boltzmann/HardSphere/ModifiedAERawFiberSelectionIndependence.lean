@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedAEFiniteHistoryUniqueness
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ModifiedAEFiniteHistoryUniqueness
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Actual raw-fiber selection invariance from proved finite-history uniqueness
@@ -26,6 +28,8 @@ use its well-definedness/uniqueness fields. Both inputs have the
 SAME original size reading and SAME context, including its oracle;
 no comparison of different governing rules is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

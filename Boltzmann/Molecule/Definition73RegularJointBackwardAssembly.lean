@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73GrowingPrefixForwardJoint
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
-import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
-import Mathlib.Probability.Kernel.Composition.Lemmas
+module
+
+public import Boltzmann.Molecule.Definition73GrowingPrefixForwardJoint
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+public import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
+public import Mathlib.Probability.Kernel.Composition.Lemmas
 
 /-!
 # Actual regular all-edge/time measure from the terminal backward kernel
@@ -25,6 +27,8 @@ This does not identify an unrestricted product of Delta distributions,
 condition on arbitrary fixed original bottom ends, establish physical
 history acceptance, or close the general source/cut measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -224,7 +228,7 @@ theorem regularJointMeasure_eq_backwardRegularStateKernel_comp
   have same := congrArg Measure.snd
     (regularJointMeasure_top_joint_eq_backwardRegularStateKernel
       schedule hpath presentations hd he)
-  rw [Measure.snd_map_prodMk topMeasurable] at same
+  rw [Measure.snd_map_prodMk topMeasurable measurable_id'] at same
   change Measure.map id
     (schedule.definition73ScheduledRegularJointMeasure presentations epsilon) = _ at same
   rw [Measure.map_id, Measure.snd_compProd] at same

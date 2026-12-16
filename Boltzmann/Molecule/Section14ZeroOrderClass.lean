@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ZeroOrderIsomorphism
-import Boltzmann.Molecule.Section14ZeroOrderRepresentative
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderIsomorphism
+public import Boltzmann.Molecule.Section14ZeroOrderRepresentative
 
 /-!
 # The single original zero-order class in the leading source
@@ -9,6 +11,8 @@ relation. The empty-word representative proves existence; the complete
 original isomorphism proves uniqueness. The inclusion into the source T
 quotient is injective, so the free term has multiplicity one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

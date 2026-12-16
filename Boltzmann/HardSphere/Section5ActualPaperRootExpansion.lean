@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFlatCreatedExpansion
-import Boltzmann.HardSphere.Section5PhysicalRerootedOperator
-import Boltzmann.HardSphere.Section5OriginalPaperRootClassImage
+module
+
+public import Boltzmann.HardSphere.Section5ActualFlatCreatedExpansion
+public import Boltzmann.HardSphere.Section5PhysicalRerootedOperator
+public import Boltzmann.HardSphere.Section5OriginalPaperRootClassImage
 
 /-!
 # Actual dynamics on the exact fixed-root creation image
@@ -10,6 +12,8 @@ The complete operators agree AE under that rerooting, so the original
 truncated dynamics is the sum over this exact image of the existing classes.
 The image restriction is retained explicitly, including its original ends.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

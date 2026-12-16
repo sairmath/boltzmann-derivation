@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualBottomGaussianCompensation
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.ActualBottomGaussianCompensation
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # Actual one-sector literal input in the SAME retained native word
@@ -13,6 +15,8 @@ input is dominated by its SAME summable coefficient times the unit test.
 No global spatial coverage, source-AE transfer, tail deletion, changed
 epsilon normalization, or native local gain is inferred here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,7 +50,7 @@ theorem measurableSet_originalBottomCellSector {d : ℕ}
     (alpha : data.incidence.BottomEnd → (Fin d → ℤ)) :
     MeasurableSet (originalBottomCellSector ctx data lowest alpha) := by
   unfold originalBottomCellSector
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro bottom
   change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
@@ -154,7 +158,7 @@ theorem sector_trace_le_coefficient_mul_unit_trace {d : ℕ}
         full choices theta
       intro obs
       by_cases onGraph : graph obs.2
-      · simp only [if_pos onGraph, unitTest]
+      · simp only [ite_eq_left onGraph, unitTest]
         by_cases inRadius : obs.2 ∈ radiusSector
         · simp only [Set.indicator_of_mem inRadius]
           by_cases member : chart.symm obs.2 ∈ event
@@ -164,20 +168,20 @@ theorem sector_trace_le_coefficient_mul_unit_trace {d : ℕ}
             · have both : chart.symm obs.2 ∈ event ∧ (chart.symm obs.2).2 ∈
                   definition73RealAssociatedTimeDomain data.layers ctx.parameters.tau :=
                 ⟨member, inTime⟩
-              simp only [if_pos both, mul_one]
+              simp only [ite_eq_left both, mul_one]
               exact full_real_input_compensation_le_coefficient ctx data wf full lowest
                 labels initialLinks alpha gamma comparison obs.2 inRadius.2
             · have vanishes : base (chart.symm obs.2) = 0 := by
                 dsimp only [base, chart]
                 rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
-                  if_neg inTime, ENNReal.ofReal_zero]
+                  ite_eq_right inTime, ENNReal.ofReal_zero]
               rw [vanishes, zero_mul]
               exact bot_le
           · rw [Set.indicator_of_notMem member, zero_mul]
             exact bot_le
         · rw [Set.indicator_of_notMem inRadius]
           exact bot_le
-      · simp only [if_neg onGraph]
+      · simp only [ite_eq_right onGraph]
         exact bot_le
     _ = _ := normalizedUnweightedTracePairing_const_mul selection d ctx.parameters.epsilon
       coefficient coefficientFinite full choices theta unitTest

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFreeChildClassPreservation
-import Boltzmann.Molecule.ActualInheritedFreeCreatedPair
-import Boltzmann.Molecule.ActualCreatedCopyTerminalPair
-import Boltzmann.Molecule.ActualUntouchedClassSide
+module
+
+public import Boltzmann.Molecule.ActualFreeChildClassPreservation
+public import Boltzmann.Molecule.ActualInheritedFreeCreatedPair
+public import Boltzmann.Molecule.ActualCreatedCopyTerminalPair
+public import Boltzmann.Molecule.ActualUntouchedClassSide
 
 /-!
 # Every later actual STAR of an original O-class has its own created pair
@@ -19,6 +21,8 @@ edges. No target-bond, regularity, alignment, coverage or source-law premise
 is introduced. This is finite actual-carrier geometry, not a measure or
 contact assertion. Ignored draft; ROOT owns compilation and promotion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

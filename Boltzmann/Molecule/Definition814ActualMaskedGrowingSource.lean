@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
-import Boltzmann.Molecule.Definition814MaskedOverlapLocalDisintegration
-import Boltzmann.Molecule.Definition73GrowingRegularIntegral
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+public import Boltzmann.Molecule.Definition814MaskedOverlapLocalDisintegration
+public import Boltzmann.Molecule.Definition73GrowingRegularIntegral
 
 /-!
 # Actual atom-grouped consumed-copy construction of the regular source
@@ -23,6 +25,8 @@ class-wise reordered free/fixed star operator. Moving dependent radial
 measures between different atoms and mixed fixed-end disintegration remain.
 It does not identify unrestricted Delta or prove Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,8 +56,8 @@ theorem groupedAtomKernel_eq_regular (d : ℕ) (kind : AtomKind) (mask : Finset 
     groupedAtomKernel d kind mask = definition73PhaseTimeRegularContactKernel d kind := by
   by_cases overlap : kind = .O
   · subst kind
-    simp only [groupedAtomKernel, if_true, maskedOverlapKernel_eq_regular]
-  · simp only [groupedAtomKernel, overlap, if_false]
+    simp only [groupedAtomKernel, ite_true, maskedOverlapKernel_eq_regular]
+  · simp only [groupedAtomKernel, overlap, ite_false]
 
 /-- Read the actual two incoming phases from the causal prefix, and use
 the mask of BOTH original serial branches at this SAME scheduled atom. -/

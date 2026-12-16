@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ThreeClockGaussian
-import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
-import Boltzmann.Estimates.Prop1217ActualOThreeMeasurableGain
+module
+
+public import Boltzmann.Estimates.Section14ThreeClockGaussian
+public import Boltzmann.Estimates.Prop1217ActualCThreeMeasurableGain
+public import Boltzmann.Estimates.Prop1217ActualOThreeMeasurableGain
 
 /-!
 # One actual Three source for the clock bound and near-event gain
@@ -11,6 +13,8 @@ component produces that kernel before the clock test or near-event test.
 The original joint law, every-fixed readback, event, threshold, exponent,
 and supported amplitude remain those of the actual C/O Three factories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

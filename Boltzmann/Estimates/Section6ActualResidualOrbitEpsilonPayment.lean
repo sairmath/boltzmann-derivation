@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualResidualOrbitScalar
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+module
+
+public import Boltzmann.Estimates.Section6ActualResidualOrbitScalar
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
 
 /-!
 # Epsilon payment of the actual truncation-residual orbit count
@@ -10,6 +12,8 @@ and recollision cap are fixed before the small-epsilon threshold. The
 particle budget is the actual truncation-top cap `P = 3 * Lambda ell`, not the
 larger regular-class budget `Lambda ell ^ 2 * A ell`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

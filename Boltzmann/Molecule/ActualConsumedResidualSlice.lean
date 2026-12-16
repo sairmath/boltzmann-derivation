@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
+module
+
+public import Boltzmann.Molecule.Definition814ActualMaskedBranchRemainder
 
 /-!
 # The literal complementary residual slice of an actual cut
@@ -20,6 +22,8 @@ These are exact coordinate and own-source support statements. They assert
 neither scalar-one hybrid/history volume transport nor a radial Jacobian,
 profile limit, target contact law, or unrestricted Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -79,7 +83,7 @@ private theorem vectorResidual_insertConsumedZero
 theorem measurable_projectResidual :
     Measurable (projectResidual (d := d) hpath presentations selection) := by
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     rintro ⟨⟨atom, branch⟩, _⟩
     cases branch
     · change Measurable (fun residual : M.Atom → Definition73LocalPhaseTimeOutput d =>
@@ -88,7 +92,7 @@ theorem measurable_projectResidual :
     · change Measurable (fun residual : M.Atom → Definition73LocalPhaseTimeOutput d =>
         (residual atom).1.2)
       fun_prop
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     exact ((measurable_pi_apply atom).snd)
 
@@ -118,7 +122,7 @@ theorem projectResidual_insertConsumedZero
   · funext coordinate
     change vectorResidual (insertConsumedZero hpath presentations selection complement)
       coordinate.1 = complement.1 coordinate
-    rw [vectorResidual_insertConsumedZero, dif_neg coordinate.2]
+    rw [vectorResidual_insertConsumedZero, dite_eq_right coordinate.2]
   · rfl
 
 /-- The image is exactly the literal zero-coordinate slice, with no
@@ -134,7 +138,7 @@ theorem insertConsumedZero_projectResidual_iff
   · intro recovered coordinate member
     have same := congrArg (fun tuple : M.Atom → Definition73LocalPhaseTimeOutput d =>
       vectorResidual tuple coordinate) recovered
-    rw [vectorResidual_insertConsumedZero, dif_pos member] at same
+    rw [vectorResidual_insertConsumedZero, dite_eq_left member] at same
     exact same.symm
   · intro zero
     have readers (coordinate : M.Atom × Bool) :
@@ -143,9 +147,9 @@ theorem insertConsumedZero_projectResidual_iff
             vectorResidual residual coordinate := by
       rw [vectorResidual_insertConsumedZero]
       by_cases member : coordinate ∈ actualConsumedMask hpath presentations selection
-      · rw [dif_pos member]
+      · rw [dite_eq_left member]
         exact (zero coordinate member).symm
-      · rw [dif_neg member]
+      · rw [dite_eq_right member]
         rfl
     funext atom
     exact Prod.ext (Prod.ext (readers (atom, false)) (readers (atom, true))) rfl

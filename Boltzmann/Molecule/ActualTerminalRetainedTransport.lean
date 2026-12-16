@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalRetainedCoordinates
+module
+
+public import Boltzmann.Molecule.ActualTerminalRetainedCoordinates
 
 /-!
 # Scalar-one retained-coordinate transport for the actual whole tree source
@@ -9,6 +11,8 @@ jointly with ALL original fixed phases and unchanged signed clocks, has
 native complementary volume. No fixed-bottom conditional law, support-based
 measure identification or actual terminal native-kernel claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -25,21 +29,21 @@ noncomputable section
 variable {data : MoleculeData} {wf : data.WellFormed} (tree : CutTree data wf)
   (presentations : data.incidence.Definition73AtomBranchPresentationFamily) (d : ℕ)
 
-private instance phaseSigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseSigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance untouchedSigmaFinite :
+instance untouchedSigmaFinite :
     SigmaFinite (volume : Measure (UntouchedStar tree → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance classSigmaFinite :
+instance classSigmaFinite :
     SigmaFinite (volume : Measure (OriginalSplitClass tree → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixedSigmaFinite :
+instance fixedSigmaFinite :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d data.incidence)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

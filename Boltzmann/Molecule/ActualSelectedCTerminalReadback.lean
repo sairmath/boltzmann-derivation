@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualMixedParameterReader
-import Boltzmann.Molecule.SmallSoleComponentIso
-import Boltzmann.Molecule.ActualTopCNativeGeometry
-import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterReader
+public import Boltzmann.Molecule.SmallSoleComponentIso
+public import Boltzmann.Molecule.ActualTopCNativeGeometry
+public import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
 
 /-!
 # Actual selected-C fixed-terminal factory readback
@@ -19,6 +21,8 @@ reflection, including TOP's sign correction. No source law, restoration
 surjectivity, normal-matching assumption, Y theorem or angular AE transfer
 is used. Original free empty components remain untouched.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

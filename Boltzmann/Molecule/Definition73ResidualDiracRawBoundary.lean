@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # Independent residual-Dirac pullback and the actual raw boundary fiber
@@ -23,6 +25,8 @@ and empty atom cases remain. These are regular unwindowed measure identities,
 not physical realization, grazing nullity, chronological or endpoint
 replacement, arbitrary fixed-end integration, or Proposition 7.5 itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

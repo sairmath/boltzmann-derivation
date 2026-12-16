@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section11Support
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.PLExceptions
-import Boltzmann.Molecule.Cutting.ForestUnion
-import Boltzmann.Molecule.Cutting.EntryExit
+module
+
+public import Boltzmann.Molecule.Cutting.Section11Support
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.PLExceptions
+public import Boltzmann.Molecule.Cutting.ForestUnion
+public import Boltzmann.Molecule.Cutting.EntryExit
 
 /-!
 # Proposition 11.24: the four remaining clauses
@@ -169,6 +171,8 @@ and `(C')^l` of (11.20) are separate, while `Definition1123LayerSelection`
 carries a single constant; the negligibility clause therefore names the second
 one explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -391,7 +395,7 @@ theorem p1124_sideAtom_of_mem (M : RawIncidence)
     M.p1124SideAtom hbond A e = hbond.parentAtom e := by
   classical
   unfold p1124SideAtom
-  exact if_pos h
+  exact ite_eq_left h
 
 /-- The named side is the child endpoint otherwise. -/
 theorem p1124_sideAtom_of_not_mem (M : RawIncidence)
@@ -400,7 +404,7 @@ theorem p1124_sideAtom_of_not_mem (M : RawIncidence)
     M.p1124SideAtom hbond A e = hbond.childAtom e := by
   classical
   unfold p1124SideAtom
-  exact if_neg h
+  exact ite_eq_right h
 
 /-- The left side of a joining bond really lies in the left part. -/
 theorem p1124_sideAtom_mem_left (M : RawIncidence)

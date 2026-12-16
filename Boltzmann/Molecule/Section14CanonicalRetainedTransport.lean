@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14CanonicalLastSchedule
-import Boltzmann.Molecule.Section14CanonicalPresentations
-import Boltzmann.Molecule.RetainedTopIsoSource
+module
+
+public import Boltzmann.Molecule.Section14CanonicalLastSchedule
+public import Boltzmann.Molecule.Section14CanonicalPresentations
+public import Boltzmann.Molecule.RetainedTopIsoSource
 
 /-!
 # Proposition 14.2: canonical retained-source representative transport
@@ -11,6 +13,8 @@ isomorphism theorem. The measure and real-integral conclusions use the
 actual original all-edge/time map and fixed-edge map, at every supplied
 fixed phase tuple. No source equality or integral independence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

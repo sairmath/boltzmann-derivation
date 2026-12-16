@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualForestRootedBlocks
-import Boltzmann.Molecule.Cutting.ToyComponents
-import Boltzmann.Molecule.Section14TwistFreeEnds
+module
+
+public import Boltzmann.Molecule.ActualForestRootedBlocks
+public import Boltzmann.Molecule.Cutting.ToyComponents
+public import Boltzmann.Molecule.Section14TwistFreeEnds
 
 /-!
 # Equation (14.7): an actual free top at every descendant-tree atom
@@ -12,6 +14,8 @@ parent bond or the unique fixed root top. The root has no parent, so two
 distinct original top ports cannot both be unavailable. This produces the
 actual free top used by the paper's tree integration coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

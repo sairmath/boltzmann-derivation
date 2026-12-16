@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksCaseThree
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeak
+module
+
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordAlgebra
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksCaseThree
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeakExport
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBLowerNoWeak
 
 /-!
 # Core companions of the `{33B}` per-leaf chain
@@ -78,6 +80,8 @@ and no signed statement. `ThirtyThreeBSeparatedOnCellCore`,
 definitions, not produced here; the bridge from the normalized export to
 `LowerNoWeakExportCore` is not in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

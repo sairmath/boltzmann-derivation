@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
-import Boltzmann.Molecule.ActualMixedNormalFirstGraph
+module
+
+public import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
+public import Boltzmann.Molecule.ActualMixedNormalFirstGraph
 
 /-!
 # The SAME P9.8 Gaussian bound inside the actual parameter graph
@@ -12,6 +14,8 @@ This is the fixed-normal Gaussian majorant needed by the existing Y bound;
 actual terminal-coordinate matching, cutoff production and Y application
 remain separate, not supplied here as assumed measure identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -152,7 +156,7 @@ theorem original_real_scale_mixed_graph_gaussian
       physical state * (if (parameter, state) ∈ graph then weighted state else 0) ≤
         if (parameter, state) ∈ graph then upper state else 0 := by
     by_cases member : (parameter, state) ∈ graph
-    · rw [if_pos member, if_pos member]
+    · rw [ite_eq_left member, ite_eq_left member]
       by_cases vanishes : Q state = 0
       · simp only [weighted, upper, vanishes, zero_mul, mul_zero, le_refl]
       · have bound : physical state *
@@ -166,7 +170,7 @@ theorem original_real_scale_mixed_graph_gaussian
           _ ≤ (ENNReal.ofReal B * ENNReal.ofReal (Real.exp (-gamma * energy state))) *
               Q state := mul_le_mul' bound le_rfl
           _ = upper state := by dsimp only [upper]; ac_rfl
-    · simp only [if_neg member, mul_zero, le_refl]
+    · simp only [ite_eq_right member, mul_zero, le_refl]
   have bound := sourceBound d (by omega) scales.epsilon positive weighted hWeighted
   apply bound.trans
   apply lintegral_mono

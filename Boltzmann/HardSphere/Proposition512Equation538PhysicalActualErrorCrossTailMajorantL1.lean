@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst
 
 /-!
 # Cross-tail L1 closure for the physical actual-error majorant
@@ -15,6 +17,8 @@ class-first route alone do not fill that global family without an additional
 majorant/operator covariance theorem.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -27,7 +31,7 @@ set_option maxRecDepth 10000
 
 noncomputable section
 
-private noncomputable instance crossTailMajorant_moleculeNonrootVolume_sigmaFinite
+noncomputable instance crossTailMajorant_moleculeNonrootVolume_sigmaFinite
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by
@@ -225,7 +229,7 @@ private theorem crossTailMajorant_zeroExtendedMajorant_eq_sectorPhysicalMajorant
     definition536Equation517PhysicalActualErrorPaperRootSectorFamily
       sources unsignedBlocks realizedSupport majorants fullFlow M support k
   rw [definition536Equation517PhysicalActualErrorPaperRootZeroExtendedMajorant,
-    dif_pos supportAtSource]
+    dite_eq_left supportAtSource]
   let retained :=
     definition536Equation517PhysicalActualErrorRetainedRepresentative
       M support.1 support.2 k

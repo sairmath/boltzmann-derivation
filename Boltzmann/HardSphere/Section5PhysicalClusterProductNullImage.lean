@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
-import Boltzmann.HardSphere.Definition53PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
-import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
+public import Boltzmann.HardSphere.Definition53PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+public import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
 
 /-!
 # Forward null images of the actual cluster product on its actual support
@@ -13,6 +15,8 @@ actual product has the forward null-image property on ALL first-factor
 support, including inputs with simultaneous collisions in different clusters.
 No global mixed reduction or input genericity is needed for this conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
-import Boltzmann.Molecule.Definition73ScheduledFixedRawBridge
-import Mathlib.MeasureTheory.MeasurableSpace.Prod
-import Mathlib.MeasureTheory.Measure.Map
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
+public import Boltzmann.Molecule.Definition73ScheduledFixedRawBridge
+public import Mathlib.MeasureTheory.MeasurableSpace.Prod
+public import Mathlib.MeasureTheory.Measure.Map
 
 /-!
 # Definition 7.3: seed independence on the actual fixed-state carrier
@@ -24,6 +26,8 @@ no Markov, finite-mass, chronology, schedule-independence, global associated
 measure, or complete Definition 7.3/Proposition 7.5 conclusion here.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -44,7 +48,7 @@ theorem measurableEmbedding_definition73ForgetFixedPhaseTimeState
   have hfixed : MeasurableSet
       {phases : Definition73AllEdgePhaseConfiguration d M |
         Definition73AgreesWithFixed d M zFixed phases} := by
-    simp only [Definition73AgreesWithFixed, Set.setOf_forall]
+    simp only [Definition73AgreesWithFixed, Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge ↦
       measurableSet_eq_fun (measurable_pi_apply edge.1) measurable_const
   change MeasurableEmbedding

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The actual strict word's literal original-prefix state
@@ -30,6 +32,8 @@ and the strict query cutoff remain. This packet does not yet identify the
 word assembly with a trajectory, construct a prescribed reduction, erase
 initial links, assert RawIncidenceIso or identify the governing oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -242,7 +246,7 @@ theorem definition73OriginalTargetPrefixWordState_regular
     (physicalCollisionWordRawIncidence_isCMolecule Word atom).trans
       (hC ((AtomEquiv) atom).1).symm
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, incoming, outgoing, kind,
+    Set.mem_ofPred_eq, incoming, outgoing, kind,
     definition73OriginalTargetPrefixWordState_atomTime] using sourceRegular
 
 end

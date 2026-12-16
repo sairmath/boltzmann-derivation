@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
-import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
-import Boltzmann.Molecule.Cutting.Lemma127Cycle
+module
+
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+public import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
+public import Boltzmann.Molecule.Cutting.Lemma127Cycle
 
 /-!
 # Lemma 12.7 on an actual complete molecule component
@@ -22,6 +24,8 @@ to that same component and its literal Definition-3.13 recollision number.
 The rank cap remains the output to be supplied by Proposition 12.9(2).
 No global thin-layer assembly, forest count, or chapter closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

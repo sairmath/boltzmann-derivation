@@ -1,5 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+import all Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: the gain-dominant small-root branch
@@ -15,6 +18,8 @@ end. Twins of the private execution and Output and of
 conjunct `∀ β, (output.word.trace β).SplicesNoEmptyEnd` added.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -26,10 +31,6 @@ open Boltzmann.Molecule.RawIncidence.OperationTree.P818
 open Proposition97Qualified
 open scoped BigOperators
 
-open private direct_gain_word direct_gain_word_card direct_gain_word_gain direct_gain_word_readback
-  direct_good_positions_card full_no_top_fixed normal_count_le_rank tally_four_count
-  nineFiftyOne_of_gain_dominance canonical_log_one
-  from Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 
 noncomputable section
 attribute [local instance] Classical.propDecidable Classical.decEq

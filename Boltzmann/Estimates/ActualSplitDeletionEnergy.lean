@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812CutLocalFactors
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition812CutLocalFactors
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Original energy and velocity product on the actual split-line deletion
@@ -15,6 +17,8 @@ All original empty ends remain in the free output. No singular source or
 general O-segment measure identity is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

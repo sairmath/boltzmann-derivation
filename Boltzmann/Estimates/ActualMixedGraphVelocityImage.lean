@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualMixedTerminalReadback
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
-import Boltzmann.Estimates.ActualSelectedVelocityImage
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+module
+
+public import Boltzmann.Molecule.ActualMixedTerminalReadback
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+public import Boltzmann.Estimates.ActualSelectedVelocityImage
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 
 /-!
 # The existing velocity image on the SAME mixed parameter graph
@@ -18,6 +20,8 @@ original end/all-edge velocity cutoffs remain explicit. No Y-support or
 factory-matching premise, source-AE transfer, density cancellation, kernel
 permutation, cutoff producer or arbitrary-tree coverage is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,7 +136,7 @@ theorem exists_parameter_image_of_readbackGraph
       have originalKind : data.incidence.atomKind
           ((selectedAtomTerminalEquiv selection).symm terminal).val = .C :=
         (selectedTerminalAtom_kind selection terminal (atom terminal)).symm.trans kind
-      rw [← parameterEq, projection terminal, if_pos originalKind] at actual
+      rw [← parameterEq, projection terminal, ite_eq_left originalKind] at actual
       exact actual)
     (by
       intro terminal kind

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullFirstPhaseAngularSlice
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original full-source incoming relative-velocity gain
@@ -22,6 +24,8 @@ then gives genuine unscaled-source integrability before the signed bound.
 This is a finite original-source bound, not a logarithmic coefficient-one
 estimate, unrestricted Delta, or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -198,7 +202,7 @@ theorem fullRegularAssociated_bound_of_original_incoming_velocity_support
       have flux : -min (⟪v₁ - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ delta :=
         (negative_flux_le_relative_speed v₁ v₂ omega).trans close
       rw [show box x₁ v₁ time v₂ = C by
-        simp only [box, innerBox, if_pos hx, if_pos hv₁, if_pos ht, if_pos hv₂]]
+        simp only [box, innerBox, ite_eq_left hx, ite_eq_left hv₁, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

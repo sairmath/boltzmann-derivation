@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
-import Boltzmann.Estimates.Prop1217OriginalFirstLayerGeometry
-import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+public import Boltzmann.Estimates.Prop1217OriginalFirstLayerGeometry
+public import Boltzmann.Molecule.Cutting.Prop1213SelectedLineCapture
 
 /-!
 # Retain actual selected lines in both genuine absent-lower branches
@@ -11,6 +13,8 @@ exceptions at the lowest thin layer. The actual smallness stopping rule
 then supplies half-density, and the retained lines meet only the literal
 original Y below the chosen upper layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,11 +40,11 @@ theorem q1217_half_none_retained_count {upper : q1213OriginalHalfUpper M R gamma
     simp only [q1213OriginalHalfLower.rhoThird, absent]
   rw [rho]
   by_cases first : upper.layerOne.val = 1
-  · rw [q1217HalfNoneRetained, if_pos first]
+  · rw [q1217HalfNoneRetained, ite_eq_left first]
     change (upper.lineSet.card : ℝ) / 2 ≤ (upper.lineSet.card : ℝ)
     have nonnegative : (0 : ℝ) ≤ (upper.lineSet.card : ℝ) := Nat.cast_nonneg _
     linarith
-  · rw [q1217HalfNoneRetained, if_neg first]
+  · rw [q1217HalfNoneRetained, ite_eq_right first]
     have small := ((sel.stopping.mp absent).resolve_left first)
     have subset : q1213HalfConnectedLines upper (layerSelectionLowestThin M.data.layers.bounds) ⊆
         upper.lineSet := Finset.filter_subset _ _
@@ -74,12 +78,12 @@ theorem q1217_half_none_retained_captured (lower : M.data.layers.bounds.ellLo = 
       have adjacent := upper.adjacent
       change q1213BoundaryIndex upper.boundary = 0
       omega
-    rw [q1217HalfNoneRetained, if_pos first] at chosen
+    rw [q1217HalfNoneRetained, ite_eq_left first] at chosen
     change p ∈ q1213BoundaryLineSet M R upper.boundary upper.layerOne upper.thinIndex at chosen
     rw [boundary] at chosen
     exact False.elim (q1217_original_first_selected_no_lower M R lower upper.layerOne first
       upper.thinIndex p chosen ⟨a, inMiddle, onLine⟩)
-  · rw [q1217HalfNoneRetained, if_neg first] at chosen
+  · rw [q1217HalfNoneRetained, ite_eq_right first] at chosen
     obtain ⟨selectedLine, absent⟩ := Finset.mem_sdiff.mp chosen
     have noCycle : ¬ M.data.incidence.LineConnectedToCycleWithin M.wellFormed.bondOrientation
         (R.atomsThinIio upper.zetaU) p := by

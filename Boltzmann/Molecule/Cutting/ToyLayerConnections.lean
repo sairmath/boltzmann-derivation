@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelection
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelection
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Section 11.6: actual crossing-line connections and exceptional components
@@ -18,6 +20,8 @@ The interval component coverage and within-line connectivity hypotheses in
 the component bound below are explicit local path obligations. This file does
 not assert that the currently unfinished Proposition 10.4 supplies them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

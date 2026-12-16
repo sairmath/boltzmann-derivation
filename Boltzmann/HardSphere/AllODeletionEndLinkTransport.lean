@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterEdgeOnLine
 
 /-!
 # Actual end and initial-link transport along complete O-deletion
@@ -13,6 +15,8 @@ No carrier is reconstructed from its cardinality and no alternative
 deletion sequence is selected. These chain laws do not assert a component
 restriction/surgery commuting square.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

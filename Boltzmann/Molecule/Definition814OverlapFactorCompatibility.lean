@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # Proposition 8.14: compatibility with the original O-vector factors
@@ -19,6 +21,8 @@ contact distribution or incoming flux with these vector factors, construct
 general-cut output edges, or assert the actual Definition 8.12(3) variable
 assignment. Real event time, real diameter, and dimension are arbitrary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

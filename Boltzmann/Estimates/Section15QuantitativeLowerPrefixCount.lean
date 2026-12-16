@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixQualification
-import Boltzmann.Estimates.Section15QuantitativeCountCode
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixQualification
+public import Boltzmann.Estimates.Section15QuantitativeCountCode
 
 /-!
 # Section 15, Case 1: `ρ(M<ℓ) = ρ′`, `|r(M<ℓ)| = |r(Mℓ−1)|` and `|r(M<ℓ)| = s − κ`
@@ -31,6 +33,8 @@ These are exactly the lines removed by the paper before the two cases
 Nonclaims: the removal itself, its effect on `(15.2)`, Proposition 15.1 and
 `(15.3)` are not constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

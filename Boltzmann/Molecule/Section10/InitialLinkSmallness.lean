@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkRelaxedFactor
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkRelaxedFactor
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # The uniform finite-size condition in the Proposition 10.1 triangle step
@@ -10,6 +12,8 @@ works for every support whose cardinality obeys that logarithmic bound.
 This proves the scalar smallness step and assumes no particular forest,
 molecule count, or replacement-link majorant.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

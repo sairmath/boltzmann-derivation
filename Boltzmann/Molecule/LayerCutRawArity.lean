@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
 
 /-!
 # Actual raw arity for the finitely named temporal-layer incidence
@@ -13,6 +15,8 @@ The supplied initial-link count remains arbitrary. No link endpoints,
 line-end certificate, oriented path, layer assignment, parent acyclicity,
 or complete target molecule well-formedness is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

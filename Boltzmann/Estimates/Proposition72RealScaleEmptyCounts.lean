@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # Count all actual layer empty-edge coordinates within the original rho budget
@@ -10,6 +12,8 @@ alternative counts, has at most 2^(sum s_layer) choices. The original
 Definition 7.1 sum and |log epsilon| >= 2 absorb this into |log epsilon|^rho.
 No atom factor or layer-count constant is introduced, including zero cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem proposition72LayerEmptyCountChoices_card_le_two_pow_rho (M : LabeledMole
   simp only [Fintype.card_fin]
   calc
     _ ≤ ∏ layer : AtomLayer M.data.layers.bounds, 2 ^ M.layerCrossingNumber layer :=
-      Finset.prod_le_prod' (fun layer _ => (M.layerCrossingNumber layer).lt_two_pow_self)
+      Finset.prod_le_prod (fun layer _ => (M.layerCrossingNumber layer).lt_two_pow_self)
     _ = 2 ^ (∑ layer : AtomLayer M.data.layers.bounds, M.layerCrossingNumber layer) := by
       rw [Finset.prod_pow_eq_pow_sum]
     _ ≤ 2 ^ M.definition71Rho := Nat.pow_le_pow_right (by decide) budget

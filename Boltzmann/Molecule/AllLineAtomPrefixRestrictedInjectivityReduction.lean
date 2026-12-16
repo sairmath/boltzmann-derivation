@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsReduction
-import Boltzmann.Molecule.Definition73FirstTieStrictPast
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsReduction
+public import Boltzmann.Molecule.Definition73FirstTieStrictPast
 
 /-!
 # Actual original-bounds prefix reductions with retained-only time injectivity
@@ -30,6 +32,8 @@ prefix construction. It does not infer injectivity from D, construct a
 particular first-tie selection, prove that ties have zero mass, or identify
 the certificate with Footnote 6's shortened prescribed reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

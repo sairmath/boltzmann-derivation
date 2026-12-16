@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.CollisionSpatialIncrement
-import Boltzmann.Main.TheoremOneDecreasingWeight
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
+public import Boltzmann.Main.TheoremOneDecreasingWeight
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # A genuine uniform essential bound for actual spatial translation increments
@@ -22,6 +24,8 @@ prove a Lipschitz modulus, uniqueness, evolved spatial continuity, or an
 ordinary/essential supremum equivalence. The shift is arbitrary, and no
 density measurability or representation regularity is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,7 @@ theorem ae_maxwellianWeight_mul_spatialDensityIncrement_le_of_essSup
     have transported := (MeasureTheory.QuasiMeasurePreserving.prodMap
       (measurePreserving_add_right
         (volume : Measure (Boltzmann.Position d)) h).quasiMeasurePreserving
-      (Measure.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hprod
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hprod
     simpa only [Prod.map, id_eq, maxwellianWeight] using transported
   filter_upwards [hbase, hshift] with z hzbase hzshift
   have hweight : maxwellianWeight b z ≠ 0 :=

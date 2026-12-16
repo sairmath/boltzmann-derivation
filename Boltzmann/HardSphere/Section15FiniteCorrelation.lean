@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15SectorFinalTime
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+module
+
+public import Boltzmann.HardSphere.Section15SectorFinalTime
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
 
 /-!
 # Finite literal correlation tails of the actual signed final-time error
@@ -13,6 +15,8 @@ integrability. Subtraction of the genuine density tails is identified AE,
 not pointwise. Only finite particle sums are asserted here.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -21,7 +25,7 @@ open MeasureTheory
 open scoped NNReal
 noncomputable section
 
-private instance configuration_sigmaFinite (d N : ℕ) :
+instance configuration_sigmaFinite (d N : ℕ) :
     SigmaFinite (volume : Measure (Configuration d N)) := by
   change SigmaFinite (Measure.pi (fun _ : Fin N => (volume : Measure (PhasePoint d))))
   exact Measure.pi.sigmaFinite (fun _ : Fin N => (volume : Measure (PhasePoint d)))

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
-import Boltzmann.Molecule.RootDescentLabels
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+public import Boltzmann.Molecule.RootDescentLabels
 
 /-!
 # Canonical component decomposition for Definition 5.14
@@ -18,6 +20,8 @@ and atom-free lines are retained.  These are carrier statements only: no
 trajectory reduction, operator factorization, or Proposition 5.16 recurrence
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

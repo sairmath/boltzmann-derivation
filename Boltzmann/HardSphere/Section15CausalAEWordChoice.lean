@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section15CausalPhysicalWordBranch
-import Boltzmann.Molecule.PhysicalOpenGapWordChoice
-import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+module
+
+public import Boltzmann.Molecule.Section15CausalPhysicalWordBranch
+public import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+public import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 /-!
 # Countable measurable causal-word source partition and output choice
@@ -17,6 +19,8 @@ countable word enumeration is not a global molecule/root-fiber enumeration
 or a replacement for equation (3.20). Physical flow coverage and rigidity
 are proved separately before applying this measurable choice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

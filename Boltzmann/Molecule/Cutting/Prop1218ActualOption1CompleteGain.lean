@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOption1OriginalNativeEntry
-import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
-import Boltzmann.Molecule.Cutting.Prop1218CleanupGoodGainComposition
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOption1OriginalNativeEntry
+public import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
+public import Boltzmann.Molecule.Cutting.Prop1218CleanupGoodGainComposition
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
 
 /-!
 # Both source branches after the same actual Option 1 cleanup
@@ -15,6 +17,8 @@ alternative and source counts are transported from this very cleanup.
 Append the selected tail to the same zero-Four prefix. All original powers
 and branch thresholds are unchanged; no native D is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

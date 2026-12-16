@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionMassBound
-import Boltzmann.Estimates.ExponentialGaussianMoment
+module
+
+public import Boltzmann.Estimates.CollisionMassBound
+public import Boltzmann.Estimates.ExponentialGaussianMoment
 
 /-!
 # Exponentially velocity-weighted gain bounded by the spatial density
@@ -22,6 +24,8 @@ kernel and unnormalized full-sphere measure, and has an explicit finite
 coefficient. No global mass-finiteness, global velocity moment, pointwise
 Gaussian upgrade, time-integrability, or spatial propagation is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

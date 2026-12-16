@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantNativeCoordinates
-import Boltzmann.Molecule.Section14AngularSurfaceForm
+module
+
+public import Boltzmann.Molecule.Section14DescendantNativeCoordinates
+public import Boltzmann.Molecule.Section14AngularSurfaceForm
 
 /-!
 # Proposition 14.4: actual child angular draw agrees with the original
@@ -8,6 +10,8 @@ The inherited kind and owner data determine the very same anchored slot.
 The full native surface draw, including both outputs, time and flux, then
 agrees pointwise for every background, parameter triple and diameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,9 +90,9 @@ theorem child_anchor_coordinates
     decode (if childFree = childOwners.1 then childOwners.2 else childOwners.1) =
       (if originalFree = originalOwners.1 then originalOwners.2 else originalOwners.1)
   by_cases same : childFree = childOwners.1
-  · simp only [if_pos same, if_pos (condition.mp same)]
+  · simp only [ite_eq_left same, ite_eq_left (condition.mp same)]
     exact ⟨True.intro, second⟩
-  · simp only [if_neg same, if_neg (fun equal => same (condition.mpr equal))]
+  · simp only [ite_eq_right same, ite_eq_right (fun equal => same (condition.mpr equal))]
     exact ⟨True.intro, first⟩
 
 /-- The entire actual angular draw commutes with restriction to the

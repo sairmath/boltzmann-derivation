@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
-import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+public import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
 
 /-!
 # The actual no-down cut anchor is the original endpoint TOP slot
@@ -22,6 +24,8 @@ Paper: Definition 8.3(2a), Definition 8.12(3), Figure 16 and (8.5)--(8.6).
 The no-down branch is the explicit endpoint-completion audited separately;
 there is no assertion of a nonexistent bottom edge inside that segment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

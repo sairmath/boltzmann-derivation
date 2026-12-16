@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalGain
-import Boltzmann.Molecule.Cutting.ToyDownTransport
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalGain
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
 
 /-!
 # General C/O direction reversal for original 2CONNDN
@@ -9,6 +11,8 @@ identity. At a broken O serial pair, the canonical fixed/free placement
 exchanges sides. A proved port involution exchanges precisely those pairs,
 so the actual whole-state degrees are unchanged without an all-C premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,16 +58,16 @@ theorem p132_reverse_port_form_equiv
   have involutive : Function.Involutive swap := by
     intro p
     by_cases h : flip p
-    · simp only [swap, if_pos h, if_pos ((flipPartner p).mpr h), rr p]
-    · simp only [swap, if_neg h]
+    · simp only [swap, ite_eq_left h, ite_eq_left ((flipPartner p).mpr h), rr p]
+    · simp only [swap, ite_eq_right h]
   have owner (p : M.Port) : M.portAtom (swap p) = M.portAtom p := by
     by_cases h : flip p
-    · simpa only [swap, if_pos h] using ownerR p
-    · simp only [swap, if_neg h]
+    · simpa only [swap, ite_eq_left h] using ownerR p
+    · simp only [swap, ite_eq_right h]
   have commute (p : M.Port) : swap (r p) = r (swap p) := by
     by_cases h : flip p
-    · simp only [swap, if_pos h, if_pos ((flipPartner p).mpr h)]
-    · simp only [swap, if_neg h, if_neg (fun hp => h ((flipPartner p).mp hp))]
+    · simp only [swap, ite_eq_left h, ite_eq_left ((flipPartner p).mpr h)]
+    · simp only [swap, ite_eq_right h, ite_eq_right (fun hp => h ((flipPartner p).mp hp))]
   have serialPartner (p q : M.Port) : M.SerialPortsAt p q ↔ r p = q :=
     ⟨fun h => M.serialPartner_unique path acyclic (serial p) h,
       fun equal => equal ▸ serial p⟩
@@ -74,7 +78,7 @@ theorem p132_reverse_port_form_equiv
   have matched (p : M.Port) : M.toyReverse.portForm S (swap p) = M.portForm S p := by
     by_cases intact : M.SegmentIntact S (M.portEdge p)
     · have notFlip : ¬ flip p := fun h => h.2 intact
-      simp only [swap, if_neg notFlip]
+      simp only [swap, ite_eq_right notFlip]
       rw [M.toyReverse.portForm_of_intact ((M.toyReverse_segmentIntact S _).mpr intact),
         M.portForm_of_intact intact]
     · by_cases kind : M.atomKind (M.portAtom p) = .O
@@ -85,18 +89,18 @@ theorem p132_reverse_port_form_equiv
           have different := (serial p).2.1
           cases hp : M.portSide p <;> cases hq : M.portSide (r p) <;>
             simp_all [Molecule.Side.toyReverse]
-        simp only [swap, if_pos h, portForm, M.toyReverse_segmentIntact,
-          if_neg brokenR, if_neg intact]
+        simp only [swap, ite_eq_left h, portForm, M.toyReverse_segmentIntact,
+          ite_eq_right brokenR, ite_eq_right intact]
         change (if M.atomKind (M.portAtom (r p)) = .C then _ else
           if (M.portSide (r p)).toyReverse = .bottom then _ else _) = _
-        rw [ownerR, if_neg notC, if_neg notC, side]
+        rw [ownerR, ite_eq_right notC, ite_eq_right notC, side]
       · have notFlip : ¬ flip p := fun h => kind h.1
         have isC : M.atomKind (M.portAtom p) = .C := by
           cases h : M.atomKind (M.portAtom p) <;> simp_all
-        simp only [swap, if_neg notFlip, portForm, M.toyReverse_segmentIntact,
-          if_neg intact]
+        simp only [swap, ite_eq_right notFlip, portForm, M.toyReverse_segmentIntact,
+          ite_eq_right intact]
         change (if M.atomKind (M.portAtom p) = .C then _ else _) = _
-        simp only [isC, if_true]
+        simp only [isC, ite_true]
   let sigma : M.Port ≃ M.Port := ⟨swap, swap, involutive, involutive⟩
   refine ⟨sigma, involutive, owner, matched, ?_, ?_, serialPreserved⟩
   · intro p kind
@@ -104,8 +108,8 @@ theorem p132_reverse_port_form_equiv
       intro h
       have impossible : AtomKind.C = .O := kind.symm.trans h.1
       cases impossible
-    exact if_neg notFlip
+    exact ite_eq_right notFlip
   · intro p intact
-    exact if_neg (fun h : flip p => h.2 intact)
+    exact ite_eq_right (fun h : flip p => h.2 intact)
 
 end Boltzmann.Molecule.RawIncidence

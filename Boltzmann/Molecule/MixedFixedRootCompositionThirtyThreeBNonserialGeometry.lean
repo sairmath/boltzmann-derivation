@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeaf
-import Boltzmann.Molecule.OriginalNonserialCCFourBranchNativeDensity
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLeaf
+public import Boltzmann.Molecule.OriginalNonserialCCFourBranchNativeDensity
 
 /-!
 # The nonserial `{33B}` leaf: geometry, threshold and separated set
@@ -35,6 +37,8 @@ No kernel, density, source law, fiber law or estimate is stated here. In
 particular the existing identity is NOT asserted for tests charging the
 complement of `Separated`, nor for `epsilon` above `nonserialThreshold d`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -178,7 +182,7 @@ theorem measurableSet_separated (g : NonserialGeometry L lwf) (d : ℕ) (epsilon
         (∃ side, L.incidence.EdgeAtAtomOnSide atom side edge) →
         (∃ side, L.incidence.EdgeAtAtomOnSide atom side edge') →
         epsilon ^ RawIncidence.upsilon d ≤ ‖(state.1 edge).2 - (state.1 edge').2‖} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     refine MeasurableSet.iInter fun atom => MeasurableSet.iInter fun edge =>
       MeasurableSet.iInter fun edge' => ?_
     have difference : Measurable
@@ -195,7 +199,7 @@ edge, clocks kept. -/
 theorem stateShift_mem_separated (g : NonserialGeometry L lwf) {d : ℕ} {epsilon : ℝ}
     (offset : PhasePoint d) (state : Definition73AllEdgeRealAssociatedVariables d L.incidence) :
     stateShift offset state ∈ g.Separated d epsilon ↔ state ∈ g.Separated d epsilon := by
-  simp only [Separated, Set.mem_setOf_eq, stateShift, Prod.snd_add, add_sub_add_right_eq_sub]
+  simp only [Separated, Set.mem_ofPred_eq, stateShift, Prod.snd_add, add_sub_add_right_eq_sub]
 
 end NonserialGeometry
 

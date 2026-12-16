@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14OriginalTreeAngularMajorant
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeAngularMajorant
 
 /-!
 # Section 14: a uniform finite Gaussian constant for actual layers
@@ -8,6 +10,8 @@ is at least 9 beta/20. Its native full-sphere/Gaussian mass is therefore
 bounded by one finite constant depending only on beta and dimension.
 The actual normalized whole-D integral retains its square-root-tau power.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

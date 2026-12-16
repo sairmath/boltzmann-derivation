@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
-import Boltzmann.Molecule.PhysicalCollisionWordNullImage
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
+public import Boltzmann.Molecule.PhysicalCollisionWordNullImage
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Fixed-query null images of arbitrary finite modified histories
@@ -23,6 +25,8 @@ Neither a word-source converse nor T measurability, a governing-dependent
 partition, integral preservation, an E-only open-gap gate, a BFK bound,
 or an arbitrary-fallback null-image assertion is used or obtained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -124,7 +128,7 @@ theorem volume_flowMap_image_eq_zero_of_finiteCollisions
       (fun _ state => state) query initial outside
   · apply Or.inr
     have fallback : realization.flowMap query initial = initial := by
-      simp only [flowMap, flowMapWithFallback, dif_neg outside]
+      simp only [flowMap, flowMapWithFallback, dite_eq_right outside]
     rw [fallback]
     exact initialIn
 

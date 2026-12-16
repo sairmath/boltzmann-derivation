@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedSeparationFreeFlight
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparationFreeFlight
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Separation on an actual nonsingular E free-flight interval
@@ -9,6 +11,8 @@ the incoming left endpoint. All motion, collision gates and outgoing signs
 are derived from the original extended-dynamics certificate. In particular,
 the contact case retains the source's non-strict separation inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

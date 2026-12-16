@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCNativeState
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeState
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # The actual transported top-first C native geometry
@@ -11,6 +13,8 @@ chosen source presentation has precisely two top ends, and the unique
 fixed edge is its first top. No presentation swap, side premise, reader
 identity or source law is introduced. All free empty components remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

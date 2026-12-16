@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
-import Boltzmann.Molecule.AssociatedReductionResidualContact
+module
+
+public import Boltzmann.Molecule.Definition73RegularLayerEndpointAvoidance
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
 
 /-!
 # Actual collision-only reductions satisfy strict layer times almost everywhere
@@ -24,6 +26,8 @@ endpoint result, not O-event regularity, elimination of unrelated time
 ties, construction or uniqueness of prescribed dynamics, a physical
 indicator equivalence, an input-sign comparison, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

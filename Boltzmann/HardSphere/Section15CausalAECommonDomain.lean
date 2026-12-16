@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalWordRigidityAE
-import Boltzmann.HardSphere.Section15CausalPhysicalCoverage
+module
+
+public import Boltzmann.Molecule.Section15CausalWordRigidityAE
+public import Boltzmann.HardSphere.Section15CausalPhysicalCoverage
 
 /-!
 # One common measurable initial domain for the actual causal AE flow
@@ -16,6 +18,8 @@ premise, old Definition-4.3 oracle or new dynamics existence assertion.
 AE certificate existence and finite histories remain the explicit upstream
 inputs; exceptional initial states are not given physical certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem section15_exists_measurable_causalAE_commonGoodDomain
     {initial | ¬ (initial ∉ realization.exceptional ∧ law initial)}
   have badNull : volume bad = 0 := by
     apply measure_eq_zero_iff_ae_notMem.mpr
-    simpa only [bad, Set.mem_setOf_eq, not_not] using goodAE
+    simpa only [bad, Set.mem_ofPred_eq, not_not] using goodAE
   let good : Set (Configuration d M.lineCount) := (toMeasurable volume bad)ᶜ
   have property : ∀ initial ∈ good, initial ∉ realization.exceptional ∧ law initial := by
     intro initial inside

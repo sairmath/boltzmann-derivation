@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.NativeTerminalPositionMap
-import Boltzmann.Molecule.NativeResidualPaperExponent
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Group.MeasurableEquiv
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionMap
+public import Boltzmann.Molecule.NativeResidualPaperExponent
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Group.MeasurableEquiv
 
 /-!
 # The ordinary terminal-position marginal on the native residual branch
@@ -21,6 +23,8 @@ The test is arbitrary ENNReal, including infinite values. This is an
 ordinary native-volume bound, not a physical fixed-boundary conditional
 law or an identification of a singular residual fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

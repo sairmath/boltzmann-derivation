@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
-import Boltzmann.Molecule.Definition73HistoryLinearCoordinates
-import Mathlib.Data.ENNReal.BigOperators
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
+public import Boltzmann.Molecule.Definition73HistoryLinearCoordinates
+public import Mathlib.Data.ENNReal.BigOperators
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 /-!
 # Actual fixed-bottom radial and printed flux products
@@ -22,6 +24,8 @@ that comparison. Empty atom products are one, and every real diameter and
 natural dimension is retained. No schedule, measure, derivative, global
 Delta product, physical realization, or normalization is assumed or defined.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

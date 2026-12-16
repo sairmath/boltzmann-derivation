@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
-import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
+public import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
 
 /-!
 # Physical relabeling of the actual Chapter 5 partial trajectories
@@ -15,6 +17,8 @@ and the original Definition 5.1 subset-label action. It is an initial-volume
 AE result before all observation times, not an inhabitant of the legacy
 pointwise `Definition51PartialDynamicsRelabelCovariance` interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

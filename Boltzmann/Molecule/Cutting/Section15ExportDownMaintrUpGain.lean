@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrUpTrace
-import Boltzmann.Molecule.Cutting.Section15ExportDownNativeCellGain
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveUpGain
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrUpTrace
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNativeCellGain
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveUpGain
 
 /-!
 # Section 15 DOWN exports: the selective MAINTRUP gain with the full (9.23) gaps
@@ -25,6 +27,8 @@ or no molecule component.
 
 Nonclaims: no other branch of Proposition 15.1 is treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

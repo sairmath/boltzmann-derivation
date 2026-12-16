@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeAssemblyConstants
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeAssemblyConstants
 
 /-!
 # Section 15 tree, file 12: the per-class assembly
@@ -30,6 +32,8 @@ FRONT's (3.20) class sum, as described in the statement module.
 Nonclaims: neither premise is proved here; nothing about the Section 9.2
 rate, Proposition 6.3 or equation (3.20) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

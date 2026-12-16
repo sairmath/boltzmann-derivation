@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.HardSphere.Section5SourcePieceOperators
-import Boltzmann.Molecule.RawComposedFiberEquivalence
-import Boltzmann.Molecule.RawFiberPartitionProductTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.HardSphere.Section5SourcePieceOperators
+public import Boltzmann.Molecule.RawComposedFiberEquivalence
+public import Boltzmann.Molecule.RawFiberPartitionProductTransferIntegral
 
 /-!
 # Original source-piece causal stages preserve complete joint input mass
@@ -15,6 +17,8 @@ by the supported geometric-to-causal comparison for Proposition 6.3;
 no unconditional equality of the two governing rules is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -24,7 +28,7 @@ open Section15StructuralEngine Section5SourcePieceOperators Section5SourcePieceS
 open scoped NNReal ENNReal BigOperators
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -278,7 +282,7 @@ theorem sourcePieceAllOUpdate_rawFiber_lintegral
       (labels (equation588PieceLineToCandidateRaw sequence piece original)) = _
     unfold sourcePieceAllOUpdate
     simp only [Equiv.symm_apply_apply]
-    erw [dif_pos occurs]
+    erw [dite_eq_left occurs]
     have read : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
         ⟨equation588PieceLineToCandidateRaw sequence piece original, occurs⟩ = original :=
       (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply original

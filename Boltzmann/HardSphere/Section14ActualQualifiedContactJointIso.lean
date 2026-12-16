@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualRootWholeQJointIso
-import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
+module
+
+public import Boltzmann.HardSphere.Section14ActualRootWholeQJointIso
+public import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
 
 /-!
 # Original qualified-contact mass under the actual representative isomorphism
@@ -17,6 +19,8 @@ transport law is proved for the existing regular joint measure. No event
 mass equality, prescribed trajectory matching, target bound or integrability
 is assumed; the nonnegative mass may be infinite.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

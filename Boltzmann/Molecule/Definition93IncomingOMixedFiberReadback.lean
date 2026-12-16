@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Literal mixed boundary readback inside each constructed backward fiber
@@ -24,6 +26,8 @@ from the existing every-input backward contact theorem; all natural
 dimensions are allowed. This does not identify an independently defined
 physical conditional fiber, provide analytic gain or construct Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

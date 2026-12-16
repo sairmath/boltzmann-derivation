@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputAtomKernel
-import Boltzmann.Molecule.Definition73ForwardKernelTransport
-import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
-import Mathlib.Probability.Kernel.Composition.KernelLemmas
-import Mathlib.Data.List.Induction
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputAtomKernel
+public import Boltzmann.Molecule.Definition73ForwardKernelTransport
+public import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
+public import Mathlib.Probability.Kernel.Composition.KernelLemmas
+public import Mathlib.Data.List.Induction
 
 /-!
 # Actual general-cut component kernels along the same finite atom word
@@ -24,6 +26,8 @@ The empty word and a word entirely on either side are included. This does
 not identify the pre-cut transported-bottom law, impose original fixed-end
 parameters, establish a paper operator identity, or close Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

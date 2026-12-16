@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Definition 7.3 fixed-parameter phase fiber
@@ -14,6 +16,8 @@ No measure on the fixed block is integrated here.  In particular, no ambient
 product-volume or subtype-volume preservation statement is asserted for the
 fixed slice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem measurable_definition73RestrictStarPhase (d : ℕ)
     (M : RawIncidence) :
     Measurable (definition73RestrictStarPhase d M) := by
   unfold definition73RestrictStarPhase
-  exact measurable_pi_lambda _ fun edge ↦ measurable_pi_apply edge.1
+  exact Measurable.of_eval fun edge ↦ measurable_pi_apply edge.1
 
 /-- Restrict an all-edge phase configuration to the complementary literal
 fixed-end carrier. -/
@@ -125,7 +129,7 @@ theorem measurable_definition73RestrictFixedPhase (d : ℕ)
     (M : RawIncidence) :
     Measurable (definition73RestrictFixedPhase d M) := by
   unfold definition73RestrictFixedPhase
-  exact measurable_pi_lambda _ fun edge ↦ measurable_pi_apply edge.1
+  exact Measurable.of_eval fun edge ↦ measurable_pi_apply edge.1
 
 /-- Gluing with a fixed phase block is measurable in the star variables. -/
 theorem measurable_definition73GlueFixedPhase (d : ℕ) (M : RawIncidence)

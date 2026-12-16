@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.Definition317ActualPositiveBandPrefix
-import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.Definition317ActualPositiveBandPrefix
+public import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
 
 /-!
 # Actual reductions supply the corrected geometric relative prefix
@@ -18,6 +20,8 @@ these construction theorems. They do not assert uniqueness of arbitrary
 relative embeddings, the converse gate implication, or equality of the
 geometric and replay dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

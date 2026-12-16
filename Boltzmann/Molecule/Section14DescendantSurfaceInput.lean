@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantSurfaceComplete
+module
+
+public import Boltzmann.Molecule.Section14DescendantSurfaceComplete
 
 /-! # Proposition 14.4: actual descendant input product of the original reconstruction -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

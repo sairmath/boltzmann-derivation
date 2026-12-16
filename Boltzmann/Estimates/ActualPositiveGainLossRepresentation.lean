@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionGainLossCharacteristicContinuity
-import Boltzmann.Estimates.FrozenGainLossFlow
-import Boltzmann.Estimates.SameRepresentativeClassical
+module
+
+public import Boltzmann.Estimates.CollisionGainLossCharacteristicContinuity
+public import Boltzmann.Estimates.FrozenGainLossFlow
+public import Boltzmann.Estimates.SameRepresentativeClassical
 
 /-!
 # Exact positive gain-loss representation of the same actual mild density
@@ -24,6 +26,8 @@ This proves a representation of the existing solution, not existence
 or convergence of a new iteration, or everywhere spatial differentiability.
 All admitted times, including zero and the singleton horizon, remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
 
 /-!
 # Section 14: literal clock and free-velocity readers of angular reconstruction
@@ -8,6 +10,8 @@ angular clock. Each selected original free velocity has the norm of its
 own angular velocity variable; later restoration cannot change it because
 actual earlier free owners are disjoint from current owner writes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

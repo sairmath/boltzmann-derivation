@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootConsumer
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootOrbitSupport
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootSourceSplit
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootConsumer
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootOrbitSupport
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootSourceSplit
 
 /-!
 # Support-aware paper-root actual source-to-orbit bridge
@@ -16,6 +18,8 @@ explicit.
 The target is the actual equation-(5.17) orbit.  It is neither the signed
 Penrose error nor the unsigned equation-(5.32) upper orbit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -335,7 +339,7 @@ theorem rootRescaling_mul_shiftedSourceTerm_eq_targetKTerm
               definition511Class normalizedSubset = _
       rw [← representativeAggregate_eq_normalized, placementSeries]
     rw [shiftedSource_eq_orbitSum,
-      definition539PhysicalPaperRootActualTargetKTerm, dif_pos classSupport]
+      definition539PhysicalPaperRootActualTargetKTerm, dite_eq_left classSupport]
     change
       parameters.epsilon ^ (s * (d - 1)) *
           ((definition48InverseFactorialReal
@@ -753,7 +757,7 @@ private theorem targetKSeries_eq_paperRootActualOrbitFiber
         apply tsum_congr
         intro k
         rw [definition539PhysicalPaperRootActualTargetKTerm,
-          dif_pos classSupport]
+          dite_eq_left classSupport]
       _ = ∑ permutation, ∑' k : ℕ,
           targetPermutationTerm permutation k := by
         rw [Summable.tsum_finsetSum (s := Finset.univ)
@@ -769,7 +773,7 @@ private theorem targetKSeries_eq_paperRootActualOrbitFiber
             z definition511Class k) = (0 : ℕ → ℝ) := by
       funext k
       rw [definition539PhysicalPaperRootActualTargetKTerm,
-        dif_neg classSupport]
+        dite_eq_right classSupport]
       rfl
     calc
       (∑' k : ℕ,

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5StructuralSpliceState
-import Boltzmann.Molecule.Section5ActualLifespanShears
+module
+
+public import Boltzmann.HardSphere.Section5StructuralSpliceState
+public import Boltzmann.Molecule.Section5ActualLifespanShears
 
 /-!
 # True physical interface matching identifies compression-end phases
@@ -10,6 +12,8 @@ run is then crossed one original interface at a time. Its interior empty
 occurrences have the same literal top and bottom edge, so the equality
 reaches the actual lower-top and upper-bottom compression endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

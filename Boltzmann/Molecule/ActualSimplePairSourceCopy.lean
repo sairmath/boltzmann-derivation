@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualVectorJointCutReadback
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Cutting.Regular
+module
+
+public import Boltzmann.Molecule.ActualVectorJointCutReadback
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Cutting.Regular
 
 /-!
 # Actual source copies for an arbitrary original O simple pair
@@ -20,6 +22,8 @@ In a fixed/star chart application the fixed tuple must be the one split
 from the SAME current source state, not an independently prescribed fiber.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

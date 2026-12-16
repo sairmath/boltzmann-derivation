@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # The two sequences of equation (1.34)
@@ -31,6 +33,8 @@ Nothing here fixes `L` itself.  Definition 1.6(1) only says that `L` is "a
 large positive integer depending on `(d, t_fin, beta, A, B)`", with no threshold
 given, so there is no value to define.
 -/
+
+@[expose] public section
 
 namespace Boltzmann
 

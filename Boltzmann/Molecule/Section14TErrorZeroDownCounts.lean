@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
 
 /-!
 # Identity (12.1) on a recorded DOWN run (shared by nodes B5 and B6b)
@@ -28,6 +30,8 @@ For the Point 4 regularized molecule of a single-root input,
 recorded run without `{4}` has `#{2} + #{33A} = rho`; in particular, for
 `rho = 1`, exactly one `{2}` or `{33A}` piece. No estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,7 +111,7 @@ private theorem cut_sigma (path : M.LinePathWellFormed) (acyclic : M.ParentAcycl
       obtain ⟨m, single', degree'⟩ := four_degree path regular four
       rw [singleton_degree_unique (single.symm.trans single')] at degree
       omega
-    rw [if_neg notFour, if_pos two, if_neg (notPairOfSingleton n single), singletonStep n single, degree]
+    rw [ite_eq_right notFour, ite_eq_left two, ite_eq_right (notPairOfSingleton n single), singletonStep n single, degree]
     ring
   · obtain ⟨n, single, degree⟩ := three_degree path regular three
     have notFour : ¬ M.PieceIsFour st.remaining B := fun four => by
@@ -118,14 +122,14 @@ private theorem cut_sigma (path : M.LinePathWellFormed) (acyclic : M.ParentAcycl
       obtain ⟨m, single', degree'⟩ := two_degree path regular two
       rw [singleton_degree_unique (single.symm.trans single')] at degree
       omega
-    rw [if_neg notFour, if_neg notTwo, if_neg (notPairOfSingleton n single), singletonStep n single, degree]
+    rw [ite_eq_right notFour, ite_eq_right notTwo, ite_eq_right (notPairOfSingleton n single), singletonStep n single, degree]
     ring
   · obtain ⟨n, single, degree⟩ := four_degree path regular four
     have notTwo : ¬ M.PieceIsTwo st.remaining B := fun two => by
       obtain ⟨m, single', degree'⟩ := two_degree path regular two
       rw [singleton_degree_unique (single.symm.trans single')] at degree
       omega
-    rw [if_pos four, if_neg notTwo, if_neg (notPairOfSingleton n single), singletonStep n single, degree]
+    rw [ite_eq_left four, ite_eq_right notTwo, ite_eq_right (notPairOfSingleton n single), singletonStep n single, degree]
     ring
   · have card := M.card_eq_two_of_pieceIsThirtyThree pair.1
     have notTwo : ¬ M.PieceIsTwo st.remaining B := fun two => by
@@ -141,7 +145,7 @@ private theorem cut_sigma (path : M.LinePathWellFormed) (acyclic : M.ParentAcycl
       · rw [single', Finset.card_singleton] at card
         omega
       · exact value
-    rw [if_neg notFour, if_neg notTwo, if_pos pair, pairStep]
+    rw [ite_eq_right notFour, ite_eq_right notTwo, ite_eq_left pair, pairStep]
     ring
 
 /-- **Identity (12.1) along a recorded DOWN run.** Over the recorded steps,

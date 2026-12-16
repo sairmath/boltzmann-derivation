@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
 
 /-!
 # A fixed actual velocity set for the separated polygon path
@@ -10,6 +12,8 @@ not on the quadratic perturbation, diameter, nonnegative time or particle.
 The native append embeddings and original translated tail reader are used
 literally; no admissibility or reduction certificate is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

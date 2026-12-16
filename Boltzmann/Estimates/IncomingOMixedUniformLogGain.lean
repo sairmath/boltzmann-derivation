@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedSignedCasesGain
-import Boltzmann.Molecule.Definition93IncomingOMixedFiberReadback
-import Boltzmann.Estimates.IncomingOMixedUniformLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedSignedCasesGain
+public import Boltzmann.Molecule.Definition93IncomingOMixedFiberReadback
+public import Boltzmann.Estimates.IncomingOMixedUniformLogCoefficient
 
 /-!
 # Original incoming mixed native-source uniform logarithmic gain
@@ -31,6 +33,8 @@ source-law, profile-measurability, contact, L1 or ambient-essential-input
 premise is introduced. No physical conditional-fiber, unrestricted Delta,
 orientation reduction or full P9.3 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
-import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
+module
+
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
+public import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
 
 /-!
 # The actual closed-prefix line graph through one O-deletion
@@ -19,6 +21,8 @@ does not identify its cycle branch with Definition3.19, count single
 roots, assign thin layers, or claim P12.9(8). Empty line vertices and all
 initial-link identities are retained. No full/fixed/F hypothesis occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

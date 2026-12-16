@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Main
+module
+
+public import Boltzmann.Estimates.Main
 
 /-!
 # Iterating the layer error
@@ -36,6 +38,8 @@ factor as a parameter, and the instantiation below uses the factor from (3.19),
 which is the estimate actually being iterated.  Nothing here asserts the page-62
 display.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

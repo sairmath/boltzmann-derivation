@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
 
 /-!
 # Y is retained and free along the same two actual inner sweeps
@@ -10,6 +12,8 @@ isolated bulk selections miss both zones. Consequently the exact two
 traces returned by the actual inner prefix retain all of Y and its no-fixed
 property, without assuming a legacy bulk UP/DOWN reachability witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

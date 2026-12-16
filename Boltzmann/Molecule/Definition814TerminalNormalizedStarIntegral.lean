@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
-import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
+public import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Exact normalized SAME-Q star/time identity for the terminal all-C cut
@@ -21,6 +23,8 @@ These are star/time tests of the independently constructed retained-top
 regular backward kernels. This does not identify unrestricted Delta, impose
 general fixed-bottom conditioning, or claim all of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

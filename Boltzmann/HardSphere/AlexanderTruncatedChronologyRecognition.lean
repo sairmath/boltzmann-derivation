@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryWindow
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyDomain
+module
+
+public import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryWindow
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyDomain
 
 /-!
 # Recognizing actual history-dependent truncated chronology windows
@@ -12,6 +14,8 @@ The two flights of an isolated event use the old and updated words.
 Geometric unordered-pair uniqueness is needed only to exclude other pairs
 at the two values of the event endpoint. No global integral claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ theorem ModifiedDynamicsCertificate.truncatedCollisionAt_iff_mem_enabledContactL
     (actual : ActualBackwardCollisionWord ε certificate.trajectory T word) :
     Boltzmann.HardSphere.CollisionAt ε certificate.trajectory T ↔
       certificate.trajectory T ∈ alexanderTruncatedEnabledContactLocus ε Λ Γ word := by
-  simp only [alexanderTruncatedEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq]
+  simp only [alexanderTruncatedEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq]
   constructor
   · rintro ⟨i, j, ω, collision⟩
     have contact := collision.precollisional.2.1
@@ -92,7 +96,7 @@ private theorem truncated_other_enabled_implies_enabled
     {p : AlexanderBackwardPair N} {Z : Boltzmann.Configuration d N}
     (member : Z ∈ alexanderTruncatedOtherEnabledContactLocus ε Λ Γ word p) :
     Z ∈ alexanderTruncatedEnabledContactLocus ε Λ Γ word := by
-  simp only [alexanderTruncatedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq] at member
+  simp only [alexanderTruncatedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq] at member
   obtain ⟨i, j, contact, scalar, gate, _⟩ := member
   exact Set.mem_iUnion.mpr ⟨i, Set.mem_iUnion.mpr ⟨j, contact, scalar, gate⟩⟩
 
@@ -103,7 +107,7 @@ private theorem truncated_not_other_enabled_of_unique_positions
     (positions : ∀ k, (W k).1 = (Z k).1) :
     W ∉ alexanderTruncatedOtherEnabledContactLocus ε Λ Γ word p := by
   intro member
-  simp only [alexanderTruncatedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq] at member
+  simp only [alexanderTruncatedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq] at member
   obtain ⟨i, j, contact, _, _, other⟩ := member
   have actual : dist (Z i).1 (Z j).1 = ε := by
     have equality : dist (W i).1 (W j).1 = ε := contact.2

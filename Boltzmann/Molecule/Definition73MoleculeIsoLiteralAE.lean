@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ActualLiteralAE
-import Boltzmann.Molecule.Definition73MoleculeIsoFullRegularMeasure
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ActualLiteralAE
+public import Boltzmann.Molecule.Definition73MoleculeIsoFullRegularMeasure
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralIntegral
 
 /-!
 # Complete literal input transport through the original full-real chart
@@ -14,6 +16,8 @@ measure. Real equality retains source product L1 and derives target L1 first.
 No physical-indicator correspondence, fixed-end cutting, unrestricted Delta
 or full Proposition 7.5 is asserted. See docs/OBSERVED_LITERAL_INPUT_C538.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,11 +67,11 @@ theorem definition73FullLiteralInput_fullRealAssociatedMeasurableEquiv
   rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
     definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight]
   by_cases intime : input.2 ∈ definition73RealAssociatedTimeDomain source.layers tau
-  · rw [if_pos intime, if_pos (times.mpr intime), decoded,
+  · rw [ite_eq_left intime, ite_eq_left (times.mpr intime), decoded,
       iso.incidenceIso.definition73BottomPhaseRestriction_realStateMeasurableEquiv]
     exact iso.definition73LiteralEquation78BottomWeight_bottomPhaseMeasurableEquiv
       wellFormed lowest labels tau fA epsilon first (definition73BottomEndPhaseRestriction state.1)
-  · rw [if_neg intime, if_neg (fun ht => intime (times.mp ht))]
+  · rw [ite_eq_right intime, ite_eq_right (fun ht => intime (times.mp ht))]
 
 variable (targetLabels : NormalizedLineLabeling target.incidence)
   (second : AdmissibleInitialLinkFactor (d := d) (iso.wellFormed wellFormed)

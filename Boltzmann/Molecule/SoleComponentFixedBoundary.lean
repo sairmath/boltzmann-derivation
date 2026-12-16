@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.SmallSoleComponentIso
-import Boltzmann.Molecule.FixedTopIsoVolume
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
-import Boltzmann.Molecule.Definition73RetainedTopStarFiber
+module
+
+public import Boltzmann.Molecule.SmallSoleComponentIso
+public import Boltzmann.Molecule.FixedTopIsoVolume
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+public import Boltzmann.Molecule.Definition73RetainedTopStarFiber
 
 /-!
 # The literal supplied fixed boundary of the actual sole component
@@ -15,6 +17,8 @@ This is finite boundary geometry. The existing RetainedTopStarFiber theorems
 already supply each retained law's raw/star inverse at every fixed tuple;
 no source, kernel, normalization or almost-everywhere transfer is added here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

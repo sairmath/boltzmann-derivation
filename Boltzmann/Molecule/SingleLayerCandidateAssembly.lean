@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # Auxiliary one-layer assembly of the same candidate incidence
@@ -13,6 +15,8 @@ The original ambient molecule, roots and physical layer width are not
 changed. Returning to the original width uses the existing prescribed
 relayer separately. No target reduction or physical history is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

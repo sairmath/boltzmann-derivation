@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledCompletedBeforeCollisionGate
-import Boltzmann.Molecule.Definition73AssembledPointwiseFreeFlight
-import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCompletedBeforeCollisionGate
+public import Boltzmann.Molecule.Definition73AssembledPointwiseFreeFlight
+public import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Actual assembled motion laws and the strictly completed collision gate
@@ -29,6 +31,8 @@ completedBefore, and no prescribed-dynamics certificate is manufactured.
 This does not assert nonoverlap, an original hard-sphere trajectory,
 grazing or tie nullity, or the physical indicator in Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

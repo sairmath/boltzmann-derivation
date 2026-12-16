@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
 
 /-!
 # The per-layer raw carrier bounds, separated from clause (1a)
@@ -23,6 +25,8 @@ this predicate is what both families share.
 No representative predicate, whole-molecule bound, finiteness statement,
 enumeration, or Proposition 3.25 statement is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

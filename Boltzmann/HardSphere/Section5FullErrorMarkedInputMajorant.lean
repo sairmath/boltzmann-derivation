@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
-import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
-import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
+public import Boltzmann.HardSphere.Section5NativePaperGeometricMajorant
+public import Boltzmann.HardSphere.Section5GeometricCSourceWeight
 
 /-!
 # The original full error molecule consumes the previous marked input
@@ -13,6 +15,8 @@ domination; root Fubini then gives its epsilon-weighted positive integral.
 No regular qualification, output L1 assumption or finite upper integral
 is imposed on the error carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

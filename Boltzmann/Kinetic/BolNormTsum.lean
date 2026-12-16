@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.BolNorm
+module
+
+public import Boltzmann.Kinetic.BolNorm
 
 /-!
 # Countable sums under the `Bol_beta` norm
@@ -19,6 +21,8 @@ facts, proved here for every extended nonnegative function:
 `Boltzmann.Estimates.Section14ActualClassDiameterRate`, without its unused
 countability hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

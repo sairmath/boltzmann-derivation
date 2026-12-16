@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BolLocalSupSpatialBridge
-import Boltzmann.Main.SpatialEssentialDensityBound
+module
+
+public import Boltzmann.Estimates.BolLocalSupSpatialBridge
+public import Boltzmann.Main.SpatialEssentialDensityBound
 
 /-!
 # Ordinary Bol norm of an all-velocity spatial representative
@@ -24,6 +26,8 @@ and the ordinary norm of the original exceptional point values is not
 identified with that of the representative. No gradient propagation,
 complete (A.5), or Theorem 1 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

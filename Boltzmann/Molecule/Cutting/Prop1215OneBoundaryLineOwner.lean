@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215LowerComponentLineExit
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215LowerComponentLineExit
 
 /-!
 # A one-boundary lower component has only its boundary line above
@@ -9,6 +11,8 @@ component has at most one boundary bond, that bond must be the specified
 boundary bond, so the particle line is its original owner. This is the
 source exclusion needed for lower components outside the G predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

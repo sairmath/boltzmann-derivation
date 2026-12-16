@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
-import Boltzmann.HardSphere.CanonicalCollisionWordParticleEvents
-import Boltzmann.Molecule.PhysicalCollisionWordLinePath
-import Boltzmann.Molecule.EdgeOrder
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
+public import Boltzmann.HardSphere.CanonicalCollisionWordParticleEvents
+public import Boltzmann.Molecule.PhysicalCollisionWordLinePath
+public import Boltzmann.Molecule.EdgeOrder
 
 /-!
 # General-prescription component collision-word events and ordered segment edges
@@ -36,6 +38,8 @@ restriction closure. The ordered pair witnesses used to construct the two
 words may choose different orientations. The present particle/time and gap
 readers do not identify those arbitrary orientations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -371,7 +375,6 @@ theorem definition514GeneralProjectedComponentWordEdgeEquiv_form
   rw [definition514GeneralProjectedComponentWordEdgeEquiv_gap]
   simp only [physicalCollisionWordGapEdge, physicalCollisionWordRawIncidence_edgeForm_naming,
     physicalCollisionWordEdgeForm, Fin.val_cast, (Counts) particle]
-  rfl
 
 /-- Exact bottom-to-top serial order on the independently constructed raw
 edges. This includes the negative case of distinct physical particle lines. -/

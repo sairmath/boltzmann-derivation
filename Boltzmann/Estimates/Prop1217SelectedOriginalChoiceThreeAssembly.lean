@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217SelectedOriginalGoodRebase
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
-import Boltzmann.Molecule.Section14GoodCountConcatenation
+module
+
+public import Boltzmann.Estimates.Prop1217SelectedOriginalGoodRebase
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+public import Boltzmann.Molecule.Section14GoodCountConcatenation
 
 /-!
 # Contextual Choice3 credit in one original SELECT Run
@@ -11,6 +13,8 @@ isolation retains its normal shapes and contextual credit. The contextual
 good count of the final component list is at least the sum of the actual
 part counts; its Four counter is exactly the sum of the actual part costs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSeparation
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksOutput
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSeparation
 
 /-!
 # The Case 3 leaves of the extended refined co-spine
@@ -30,6 +32,8 @@ Only the pairs of Case 3 leaves are read; no separation (9.23), measure,
 kernel or estimate is stated here, and no statement is made about which
 `{33B}` components give Case 3 leaves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

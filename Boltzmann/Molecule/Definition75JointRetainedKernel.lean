@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition75HeadBoundaryKernel
-import Boltzmann.Molecule.Definition75RetainedRawKernelComposition
-import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition75HeadBoundaryKernel
+public import Boltzmann.Molecule.Definition75RetainedRawKernelComposition
+public import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Proposition 7.5: joint fixed-head and retained-state kernel fibers
@@ -25,6 +27,8 @@ These are final-state fiber identities. They do not impose chronological
 time windows, construct a global associated Delta measure, establish the
 physical-indicator recursion, or prove the complete Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

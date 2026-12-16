@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFullKernelProfileLimit
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+module
+
+public import Boltzmann.Molecule.ActualFullKernelProfileLimit
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
 
 /-!
 # Literal nested output states at their actual derived fixed parameters
@@ -19,6 +21,8 @@ in ActualFullKernelProfileLimit. The singleton-lowest printed-bottom
 prescription is not identified with the implemented incoming-bond anchor.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

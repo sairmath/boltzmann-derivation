@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricGate
-import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricGate
+public import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # The body event has the actual geometric prescribed closed history
@@ -12,6 +14,8 @@ this projection. Genuine topological reduction supplies the forward collision
 law; actual T caps supply the reverse geometric gate. Local uniqueness then
 identifies the geometric representative through the CLOSED original endpoint.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

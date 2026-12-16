@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainMono
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainMono
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Elementary outputs of toy model I
@@ -8,6 +10,8 @@ Locked source: arXiv:2408.07818v3, Proposition 11.7, printed pages 104--107.
 Every output below is an entry in the actual ordered refinement list. The
 singleton degree-two case retains the required same-side fixed-end condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

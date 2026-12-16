@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
-import Boltzmann.Molecule.Cutting.ToyCutRawForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
+public import Boltzmann.Molecule.Cutting.ToyCutRawForms
 
 /-!
 # Original port layers and unchanged cut-edge forms outside a layer window
@@ -13,6 +15,8 @@ The actual output form formula retains the original port decoder and the
 literal free/fixed side. It applies to the complete output with its new
 serial-component line carrier, without identifying old and new lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

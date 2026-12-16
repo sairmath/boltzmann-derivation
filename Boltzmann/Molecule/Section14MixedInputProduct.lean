@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14SubleadingInputExpansion
+module
+
+public import Boltzmann.Molecule.Section14SubleadingInputExpansion
 
 /-!
 # The actual mixed input as one product over original bottom ends
@@ -7,6 +9,8 @@ Point 2 localizes each original factor independently. This finite product
 identity keeps the selected remainder set V, all density factors and the
 literal shifted phases; it is used by the actual mixed-input localization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

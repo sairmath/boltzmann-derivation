@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The contact boundary of `D_N` is a null set
@@ -16,6 +18,8 @@ union over pairs.  Consequently almost every point of `D_N` is strictly
 separated, and the flow-map half of Proposition 4.5(2) holds almost
 everywhere on the paper's domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,7 @@ def contactBoundary (epsilon : ℝ) : Set (Boltzmann.Configuration d N) :=
 theorem contactBoundary_eq_iUnion (epsilon : ℝ) :
     contactBoundary (d := d) (N := N) epsilon = ⋃ i, ⋃ j, contactPairSet epsilon i j := by
   ext z
-  simp only [contactBoundary, contactPairSet, Set.mem_setOf_eq, Set.mem_iUnion]
+  simp only [contactBoundary, contactPairSet, Set.mem_ofPred_eq, Set.mem_iUnion]
 
 /-- One position coordinate among the others. -/
 private def coordinateSplit (i : Fin N) :
@@ -49,7 +53,7 @@ private def coordinateSplit (i : Fin N) :
         ({k : Fin N // ¬ k ≠ i} → Boltzmann.Position d) :=
   MeasurableEquiv.piEquivPiSubtypeProd (fun _ : Fin N => Boltzmann.Position d) (fun k => k ≠ i)
 
-private instance uniqueEqIndex (i : Fin N) : Unique {k : Fin N // ¬ k ≠ i} where
+instance uniqueEqIndex (i : Fin N) : Unique {k : Fin N // ¬ k ≠ i} where
   default := ⟨i, not_not.mpr rfl⟩
   uniq k := Subtype.ext (not_not.mp k.2)
 
@@ -99,7 +103,8 @@ private theorem volume_positionContactSet_eq_zero {epsilon : ℝ} (hε : epsilon
         (volume : Measure ({k : Fin N // ¬ k ≠ i} → Boltzmann.Position d))) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Fin N => Boltzmann.Position d)
-      (fun _ => (volume : Measure (Boltzmann.Position d))) (fun k => k ≠ i) using 1 <;> rfl
+      (fun _ => (volume : Measure (Boltzmann.Position d))) (fun k => k ≠ i) using 1
+    rfl
   rw [hpre, hsplit.measure_preimage hB.nullMeasurableSet, measure_prod_null hB]
   refine Filter.Eventually.of_forall fun b => ?_
   show (volume : Measure ({k : Fin N // ¬ k ≠ i} → Boltzmann.Position d))
@@ -119,7 +124,7 @@ theorem volume_contactPairSet_eq_zero {epsilon : ℝ} (hε : epsilon ≠ 0) (i j
     have hpre : contactPairSet (d := d) epsilon i j =
         e ⁻¹' (positionContactSet epsilon i j ×ˢ Set.univ) := by
       ext z
-      simp only [contactPairSet, positionContactSet, Set.mem_setOf_eq, Set.mem_preimage,
+      simp only [contactPairSet, positionContactSet, Set.mem_ofPred_eq, Set.mem_preimage,
         Set.mem_prod, Set.mem_univ, and_true]
       exact ⟨fun h => h.2, fun h => ⟨hij, h⟩⟩
     have hmp := volume_measurePreserving_arrowProdEquivProdArrow (Boltzmann.Position d)

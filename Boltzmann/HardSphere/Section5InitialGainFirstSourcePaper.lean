@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5InitialGainFirstPaperExpansion
-import Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection
-import Boltzmann.HardSphere.Section5InitialGainMarkedPaperNaturality
-import Boltzmann.HardSphere.Section5InitialGainAttachmentPaper
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFirstPaperExpansion
+public import Boltzmann.HardSphere.Section5InitialGainFirstSourceInjection
+public import Boltzmann.HardSphere.Section5InitialGainMarkedPaperNaturality
+public import Boltzmann.HardSphere.Section5InitialGainAttachmentPaper
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualNextCoherentCumulant
 
 /-!
 # The actual first corrected PAPER source sum
@@ -14,6 +16,8 @@ row with its actual normalized recursive source. The faithful source map
 then enlarges the sum with coefficient one. The final startup estimate
 uses the genuine initial cumulant bound, with no forest-bound premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,15 +44,15 @@ private def firstLayer (parameters : Proposition325Parameters) :
 private abbrev StepChoice (parameters : Proposition325Parameters) (Q : Finset ℕ) :=
   Choice (normalizedSections parameters 1 Q)
 
-private instance stepFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance stepFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Finite (StepChoice parameters Q) := choice_finite _
-private instance stepFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance stepFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Fintype (StepChoice parameters Q) := Fintype.ofFinite _
-private instance forestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
+instance forestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
   Fintype.ofFinite _
-private instance sourceFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance sourceFinite (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Finite (SourceChoice (normalizedSections parameters) 1 Q) := sourceChoice_finite _ _ _
-private instance fullFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
+instance fullFintype (parameters : Proposition325Parameters) (Q : Finset ℕ) :
     Fintype (FullSource parameters (firstLayer parameters) Q) := Fintype.ofFinite _
 
 private def marked (parameters : Proposition325Parameters) (Q : Finset ℕ)
@@ -117,7 +121,7 @@ private def target {parameters : Proposition325Parameters} {Q : Finset ℕ}
     change (pieceAt (normalizedSections parameters)
       (firstSource (normalizedSections parameters) Q (rowSource row)).1 piece).data.IsFull
     have notLower : ¬piece.1 ≤ 0 := by have positive := (Finset.mem_Icc.mp piece.2).1; omega
-    rw [pieceAt, dif_neg notLower]
+    rw [pieceAt, dite_eq_right notLower]
     exact (firstSource_full_iff (normalizedSections parameters) Q (rowSource row)).mpr row.1.2.1⟩
 
 private theorem target_injective (parameters : Proposition325Parameters) (Q : Finset ℕ) :
@@ -229,9 +233,9 @@ private theorem sum_supported {A : Type*} [Fintype A]
     _ = _ := by
       have present : (∑ a : {a // qualifies a}, if h : qualifies a.1 then value a.1 h else 0) =
           ∑ a : {a // qualifies a}, value a.1 a.2 :=
-        Finset.sum_congr rfl (fun a _ => dif_pos a.2)
+        Finset.sum_congr rfl (fun a _ => dite_eq_left a.2)
       have absent : (∑ a : {a // ¬qualifies a}, if h : qualifies a.1 then value a.1 h else 0) = 0 :=
-        Finset.sum_eq_zero (fun a _ => dif_neg a.2)
+        Finset.sum_eq_zero (fun a _ => dite_eq_right a.2)
       rw [present, absent, add_zero]
 
 private theorem finite_sum_comp_le {A B : Type*} [Fintype A] [Fintype B]
@@ -264,7 +268,7 @@ private theorem forestSum_read (parameters : Proposition325Parameters) (Q : Fins
     intro choice _
     by_cases supported : Supported parameters Q choice
     · change (if h : Supported parameters Q choice then _ else 0) = _
-      rw [dif_pos supported, dif_pos supported]
+      rw [dite_eq_left supported, dite_eq_left supported]
       apply Finset.sum_congr rfl
       intro forest _
       unfold rowValue
@@ -283,7 +287,7 @@ private theorem forestSum_read (parameters : Proposition325Parameters) (Q : Fins
           (bounds parameters Q positiveQ choice) hd parameters.epsilon_positive tau
           (fun point => |(f0 point).toReal|) previous root nonroot) prior
     · change (if h : Supported parameters Q choice then _ else 0) = _
-      rw [dif_neg supported, dif_neg supported]
+      rw [dite_eq_right supported, dite_eq_right supported]
   exact read.trans ((sum_supported (Supported parameters Q) value).trans
     (Fintype.sum_sigma (fun row : Row parameters Q =>
       rowValue row positiveQ hd parameters.epsilon_positive tau fA convention root)).symm)

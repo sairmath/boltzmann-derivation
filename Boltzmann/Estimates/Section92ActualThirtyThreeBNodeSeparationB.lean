@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
-import Boltzmann.Estimates.Section92ActualThirtyThreeBPrefixSeparation
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB2
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBPrefixSeparation
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBRestriction
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # (9.23) at the leaf state of every `{33B}` node, on the support of the actual prefix lift
@@ -65,6 +67,8 @@ support of the lift, and off `{33B}` nodes nothing new is claimed. No measure,
 kernel mass, `ThirtyThreeBNodeMass` set, integral or rate is stated, and no
 existing statement is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

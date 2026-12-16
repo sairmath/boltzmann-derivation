@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RadialTimeKernel
-import Mathlib.Probability.Kernel.MeasurableLIntegral
+module
+
+public import Boltzmann.Molecule.Definition73RadialTimeKernel
+public import Mathlib.Probability.Kernel.MeasurableLIntegral
 
 /-!
 # Definition 7.3: radius-integrated inversion of the radial-time measure
@@ -27,6 +29,8 @@ disintegration, does not infer any termwise equality from an aggregate,
 and does not construct the global associated Delta distribution or prove
 complete Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

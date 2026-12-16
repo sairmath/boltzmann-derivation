@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBondCount
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeSelectedBondFamily
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBondCount
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeSelectedBondFamily
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
 
 /-!
 # The original selected bond family in the actual free thin band
@@ -11,6 +13,8 @@ both original endpoints are retained, and the native endpoints belong to
 the canonical upper target and lower thin fiber. Source line attachment
 continues to refer to the original selected line and actual original Y.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingMaximalFlight
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingMaximalFlight
 
 /-!
 # Actual initial maximal flights, including a zero-time collision
@@ -11,6 +13,8 @@ at `b`. For `b = 0`, no collision-free or positive-duration premise is used:
 the unique piece containing the actual initial phase supplies the bottom
 approach by the source's explicit zero-time convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

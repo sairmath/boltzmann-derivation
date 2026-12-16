@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseComplete
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseComplete
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
 
 /-!
 # Degree-two cleanup after exhausting the fixed upper focus
@@ -8,6 +10,8 @@ The existing finite degree-two selector and its proved whole-state replay
 apply once the sweep restores global no-C-top. Cleanup records only Two
 pieces. It is appended after, never interleaved with, the fixed-focus trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

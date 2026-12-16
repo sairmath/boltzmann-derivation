@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
-import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
+public import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Representation-neutral scalar closure for the final page-62 budget
@@ -39,6 +41,8 @@ a supplied legacy context belongs in the later legacy layer as an explicit
 `Iff.rfl` bridge, so this neutral module has neither a legacy dependency nor a
 dependency cycle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

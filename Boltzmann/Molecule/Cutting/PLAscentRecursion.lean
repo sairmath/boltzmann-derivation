@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.PLAscentBase
+module
+
+public import Boltzmann.Molecule.Cutting.PLAscentBase
 
 /-!
 # The post-refining (PL) ascent, run as a recursion over the layers
@@ -152,6 +154,8 @@ as the printed auxiliary set `extra`; and `M~_(zD:zU) \ Y` is reached from
    `C.rline C.hi` is whatever the caller supplies as the top level, and the
    printed `|H|` is `(C.rline C.hi).card`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -404,13 +408,13 @@ theorem ascPick_spec (C : M.ascContext) (k : ℕ)
       M.LineIntersectsAtomSet (M.componentOfClass C.ground c) p
   · have hval : ascPick C k c = some hex.choose := by
       unfold ascPick
-      exact dif_pos hex
+      exact dite_eq_left hex
     rw [hval, Option.some.injEq] at h
     subst h
     exact hex.choose_spec
   · have hval : ascPick C k c = none := by
       unfold ascPick
-      exact dif_neg hex
+      exact dite_eq_right hex
     rw [hval] at h
     exact absurd h (by simp)
 
@@ -424,7 +428,7 @@ theorem ascPick_isSome (C : M.ascContext) (k : ℕ)
   classical
   refine ⟨hex.choose, ?_⟩
   unfold ascPick
-  exact dif_pos hex
+  exact dite_eq_left hex
 
 /-- A component in play stays in play when a fresh entry is available. -/
 theorem ascOrPick_isSome (C : M.ascContext) (k : ℕ)
@@ -477,14 +481,14 @@ theorem ascReach_spec (C : M.ascContext) (c : M.BondComponent C.ground) :
           by_cases hr : r ∈ C.rline (C.lo + d + 1)
           · have hadv : ascAdvance C (C.lo + d) c (ascReach C c d) =
                 some r := by
-              rw [hprev, ascAdvance_some, if_pos hr]
+              rw [hprev, ascAdvance_some, ite_eq_left hr]
             rw [ascReach, hadv, ascOrPick_some] at h
             have hrp : r = p := Option.some.inj h
             subst hrp
             exact ⟨hr, (ih hprev).2⟩
           · have hadv : ascAdvance C (C.lo + d) c (ascReach C c d) =
                 ascPick C (C.lo + d + 1) c := by
-              rw [hprev, ascAdvance_some, if_neg hr]
+              rw [hprev, ascAdvance_some, ite_eq_right hr]
             rw [ascReach, hadv, ascOrPick_self] at h
             exact ascPick_spec C (C.lo + d + 1) c h
 
@@ -581,7 +585,7 @@ theorem ascReached_succ (C : M.ascContext) (c : M.BondComponent C.ground)
     exact ⟨q, by rw [ascReach]; exact hq⟩
   · exact absurd hposn hpos
   · have hval : ascAdvance C (C.lo + d) c (ascReach C c d) = some p := by
-      rw [hp, ascAdvance_some, if_pos hcross]
+      rw [hp, ascAdvance_some, ite_eq_left hcross]
     obtain ⟨q, hq⟩ := ascOrPick_isSome_of_some C (C.lo + d + 1) c hval
     exact ⟨q, by rw [ascReach]; exact hq⟩
 
@@ -912,7 +916,7 @@ theorem ascLayerOf_val {data : LayerData M} (base : AtomLayer data.bounds)
     {k : ℕ} (hk : k ∈ Finset.Icc data.bounds.ellLo data.bounds.ellHi) :
     (ascLayerOf data base k).1 = k := by
   unfold ascLayerOf
-  rw [dif_pos hk]
+  rw [dite_eq_left hk]
 
 /-- A natural number between two layers is itself the index of a layer. -/
 theorem ascMemIcc {data : LayerData M} (lo hi : AtomLayer data.bounds)
@@ -934,7 +938,7 @@ def pabFloorIndex (lo cut k : ℕ) : ℕ := if k = lo then cut else 0
 
 /-- Above the lowest level of the ascent the bottom cut is vacuous. -/
 theorem pabFloorIndex_of_ne {lo cut k : ℕ} (h : k ≠ lo) :
-    pabFloorIndex lo cut k = 0 := if_neg h
+    pabFloorIndex lo cut k = 0 := ite_eq_right h
 
 /-- A component of an empty atom set does not exist. -/
 theorem pabBondComponentOfEmpty {M : RawIncidence} {A : Finset M.Atom}
@@ -1048,14 +1052,14 @@ noncomputable def ascContextOfRefinement (M : RawIncidence)
     have hv : (ascLayerOf data lo k).1 = k :=
       ascLayerOf_val lo (ascMemIcc lo hi hk1 hk2)
     by_cases hflo : pabFloorIndex lo.1 cut k = 0
-    · rw [if_pos hflo]
+    · rw [ite_eq_left hflo]
       refine h.thin_subset (ascLayerOf data lo k) 0 (by rw [hv]; exact hk1)
         (by rw [hv]; exact hk2) (Nat.zero_le _) ?_
       intro hlayer
       rw [hv] at hlayer
-      rw [pabFloorIndex, if_pos hlayer] at hflo
+      rw [pabFloorIndex, ite_eq_left hlayer] at hflo
       omega
-    · rw [if_neg hflo]
+    · rw [ite_eq_right hflo]
       exact Finset.empty_subset _
   posThin_subset := by
     intro k hk1 hk2
@@ -1068,7 +1072,7 @@ noncomputable def ascContextOfRefinement (M : RawIncidence)
     intro hlayer
     rw [hv] at hlayer
     have hfl : pabFloorIndex lo.1 cut k = cut := by
-      rw [pabFloorIndex, if_pos hlayer]
+      rw [pabFloorIndex, ite_eq_left hlayer]
     have hmax : max (pabFloorIndex lo.1 cut k) 1 ≤ j := hj.1
     rw [hfl] at hmax
     exact le_trans (le_max_left _ _) hmax
@@ -1091,7 +1095,7 @@ noncomputable def ascContextOfRefinement (M : RawIncidence)
     · refine Or.inl ?_
       have hflo : pabFloorIndex lo.1 cut (data.atomLayer a).1 = 0 := by
         omega
-      rw [if_pos hflo, R.mem_atomsAtThin, ThinLayer.ext_iff']
+      rw [ite_eq_left hflo, R.mem_atomsAtThin, ThinLayer.ext_iff']
       exact ⟨hsurv, rfl, hzero⟩
     · refine Or.inr (Finset.mem_biUnion.mpr ⟨R.index a,
         Finset.mem_Icc.mpr ⟨max_le hfl hposn, h.index_le a⟩, ?_⟩)
@@ -1105,7 +1109,7 @@ noncomputable def ascContextOfRefinement (M : RawIncidence)
       ascLayerOf_val lo (ascMemIcc lo hi (by omega) (by omega))
     have hflo : pabFloorIndex lo.1 cut (k + 1) = 0 :=
       pabFloorIndex_of_ne (by omega)
-    rw [if_pos hflo, data.mem_linesOccurringAt]
+    rw [ite_eq_left hflo, data.mem_linesOccurringAt]
     rw [data.mem_linesCrossingAt] at hp
     exact ascLineCrossesAt_occursAt_succ p (ascLayerOf data lo k)
       (ascLayerOf data lo (k + 1)) (by rw [hv1, hv2]) hp
@@ -1114,13 +1118,13 @@ noncomputable def ascContextOfRefinement (M : RawIncidence)
     refine pabClauseSixOfSet M R h.prop104SevenComponents
       (ascLayerOf data lo k) (h.zeroThinClosed (ascLayerOf data lo k)) _ ?_ c
     by_cases hflo : pabFloorIndex lo.1 cut k = 0
-    · exact Or.inl (if_pos hflo)
-    · exact Or.inr (if_neg hflo)
+    · exact Or.inl (ite_eq_left hflo)
+    · exact Or.inr (ite_eq_right hflo)
   clauseSeven := by
     intro k _ _ p hp hexc
     by_cases hflo : pabFloorIndex lo.1 cut k = 0
-    · rw [if_pos hflo] at hp
-      rw [if_pos hflo]
+    · rw [ite_eq_left hflo] at hp
+      rw [ite_eq_left hflo]
       rw [data.mem_linesOccurringAt] at hp
       rcases M.tr129clauseSevenHolds_of_notMem R gamma (ascLayerOf data lo k)
         hp hexc with hzero | hposn | hcross
@@ -1131,7 +1135,7 @@ noncomputable def ascContextOfRefinement (M : RawIncidence)
         rw [Finset.mem_Icc, hflo]
         exact ⟨le_trans (le_of_eq (max_eq_right (Nat.zero_le 1))) hj1, hj2⟩
       · exact Or.inr (Or.inr ((data.mem_linesCrossingAt _ p).mpr hcross))
-    · rw [if_neg hflo] at hp
+    · rw [ite_eq_right hflo] at hp
       exact absurd hp (Finset.notMem_empty p)
 
 /-- **Proposition 12.9(3) in the form the ascent consumes.**  "Each

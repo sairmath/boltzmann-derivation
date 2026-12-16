@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812CutParameterCarrier
+module
+
+public import Boltzmann.Molecule.Definition812CutParameterCarrier
 
 /-!
 # Actual outer-dependent cut parameters and ordered ordinary integrals
@@ -16,6 +18,8 @@ coordinate chart. This is not singular contact-operator composition.
 No fullness, physical acceptance, unrestricted Delta or full Proposition
 8.14 closure is asserted. See docs/CUT_ORDERED_INTEGRATION_C542.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem measurable_toyCutRemainderFixedParameters (d : ℕ) :
     Measurable (fun parameters : Definition73FixedPhaseConfiguration d data.incidence ×
         Definition73StarPhaseConfiguration d Free =>
       data.toyCutRemainderFixedParameters wellFormed selection d parameters.1 parameters.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold toyCutRemainderFixedParameters
   cases data.toyCutRemainderFixedEdgeSource wellFormed selection edge with

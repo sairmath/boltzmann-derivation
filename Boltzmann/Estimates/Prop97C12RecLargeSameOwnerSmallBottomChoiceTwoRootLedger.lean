@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoRegion
-import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop1213ActualPrefixRank
-import Boltzmann.Molecule.LayerCutAtomComponents
-import Boltzmann.Molecule.ActualThinComponentOwner
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoRegion
+public import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop1213ActualPrefixRank
+public import Boltzmann.Molecule.LayerCutAtomComponents
+public import Boltzmann.Molecule.ActualThinComponentOwner
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -26,11 +30,11 @@ private theorem atom_owner_on_line (N : LabeledMolecule)
     have same : N.data.exactLayerLineOfAtomOnLine N.wellFormed layer a atLayer line.1 on =
         line := Subtype.ext rfl
     rw [same] at read
-    simp only [atomComponent, dif_pos kind]
+    simp only [atomComponent, dite_eq_left kind]
     rw [← read, N.data.exactLayerClusterToComponent_clusterOfLine]
   · have isO := Setup.kind_O_of_not_C kind
     let o : N.data.LayerOAtom layer := ⟨⟨a, isO⟩, atLayer⟩
-    simp only [atomComponent, dif_neg kind]
+    simp only [atomComponent, dite_eq_right kind]
     rw [← N.data.exactLayerClusterToComponent_clusterOfLine]
     rcases cluster_of_line_at_O N.data N.wellFormed layer o line on with first | second
     · rw [first]
@@ -296,7 +300,7 @@ private theorem seed_nonempty (M N : LabeledMolecule) (trace : ODeletionPrefix M
     (q97ActualRecLargeCyclicSeed M N trace one cluster).Nonempty := by
   obtain ⟨a, read⟩ := positive_has_cAtom M N trace one cluster positive
   refine ⟨a.1.1, (seed_mem_owner M N trace one cluster a.1.1).mpr ⟨a.2, ?_⟩⟩
-  simp only [atomComponent, dif_pos a.1.2]
+  simp only [atomComponent, dite_eq_left a.1.2]
   change N.data.exactLayerClusterToComponent _
     (N.data.exactLayerClusterOfCAtom N.wellFormed _ a) = _
   rw [read]
@@ -436,8 +440,8 @@ private theorem original_rank_credit
     apply Finset.sum_le_sum
     intro cluster _
     by_cases live : 0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed one cluster
-    · simpa only [if_pos live, mul_one] using caps cluster
-    · rw [if_neg live, mul_zero]
+    · simpa only [ite_eq_left live, mul_one] using caps cluster
+    · rw [ite_eq_right live, mul_zero]
       have nonnegative := M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed one cluster
       omega
   exact_mod_cast bound

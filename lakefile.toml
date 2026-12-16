@@ -1,16 +1,30 @@
 name = "boltzmann"
 defaultTargets = ["Boltzmann"]
 
-[leanOptions]
-autoImplicit = false
-relaxedAutoImplicit = false
-pp.unicode.fun = true
-warningAsError = true
+# Lean options for every module of the package.  The last eight entries are
+# compatibility options for the Lean v4.35.0 / module-system port; see
+# docs/COMPAT_OPTIONS.md for what each one does and why it is set.
+# (Array form, because `backward.privateInPublic` and
+# `backward.privateInPublic.warn` cannot both be TOML dotted keys.)
+leanOptions = [
+  ["autoImplicit", false],
+  ["relaxedAutoImplicit", false],
+  ["pp.unicode.fun", true],
+  ["warningAsError", true],
+  ["weak.linter.style.haveILetI", false],
+  ["backward.privateInPublic", true],
+  ["backward.privateInPublic.warn", false],
+  ["backward.isDefEq.respectTransparency", false],
+  ["backward.isDefEq.respectTransparency.types", false],
+  ["backward.isDefEq.respectTransparency.instanceSearchTypes", false],
+  ["synthInstance.maxHeartbeats", 40000],
+  ["synthInstance.maxSize", 256],
+]
 
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.32.1"
+rev = "v4.35.0"
 
 [[require]]
 name = "checkdecls"

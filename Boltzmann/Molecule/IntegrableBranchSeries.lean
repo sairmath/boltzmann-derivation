@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
+module
+
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
 
 /-!
 # Absolutely summable integrable branch series
@@ -17,6 +19,8 @@ convention is never used as a substitute for convergence. Dynamical
 consumers must derive the hypotheses from the actual source partition
 and the genuine branch change of variables.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

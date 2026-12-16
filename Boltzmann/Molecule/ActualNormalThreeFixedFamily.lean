@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.OSurgery
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.OSurgery
 
 /-!
 # The genuine fixed-first family of an actual co-singleton normal O
@@ -19,6 +21,8 @@ are excluded only from the actual fixed allocation; all original and newly
 created empty components of the free output remain untouched. This is the
 finite geometry for the retained bottom/top kernel, not its source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

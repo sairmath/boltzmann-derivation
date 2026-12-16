@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualBodyMeasurability
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
+module
+
+public import Boltzmann.HardSphere.Section5ActualBodyMeasurability
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometricHistory
 
 /-!
 # Integrable original BODY-weighted inputs
@@ -9,6 +11,8 @@ are measurable bounded multipliers of every original signed L1 density.
 This discharges the BODY part of the input integrability problem. It does
 not assert measurability of ordered O contacts or the complete mixed weight.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -50,7 +54,7 @@ theorem aemeasurable_clusterSupportIndicator
   convert indicator using 1
   funext initial
   simp only [clusterSupportIndicator, definition55_finiteIndicatorProduct_eq_indicator_forall,
-    Set.indicator_apply, Set.mem_iInter, Set.mem_setOf_eq]
+    Set.indicator_apply, Set.mem_iInter, Set.mem_ofPred_eq]
 
 /-- The original complete first factor of (5.10) is an integrable
 multiplier of the original signed L1 input, with no measurability premise. -/

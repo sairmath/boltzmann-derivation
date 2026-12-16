@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentIsolation
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentIsolation
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
 
 /-!
 # Exact finite transports for current-component cleanup
@@ -13,6 +15,8 @@ BondEdge set to the same upper carrier, not just its cardinality.
 These are the two one-step transports used by finite zero-component cleanup.
 No cleanup recursion, new Option 1 transition or residual is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

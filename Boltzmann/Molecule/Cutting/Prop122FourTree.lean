@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop122Four
-import Boltzmann.Molecule.Cutting.UpComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122Four
+public import Boltzmann.Molecule.Cutting.UpComponents
 
 /-!
 # Proposition 12.2(4) as an operation sequence with two sub-cases
@@ -19,6 +21,8 @@ of Definition 9.4 for the restricted support.
 The base support restriction is any set of associated variables constant
 along maximal ov-segments, as the support of the integrand of (7.6) is.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

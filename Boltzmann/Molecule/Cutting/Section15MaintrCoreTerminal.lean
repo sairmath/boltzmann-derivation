@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCore
-import Boltzmann.Molecule.Section15TransversalOriented
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCore
+public import Boltzmann.Molecule.Section15TransversalOriented
 
 /-!
 # Section 15: exact terminal condition and the full-base obstruction
@@ -16,6 +18,8 @@ The full-input obstruction below concerns a genuine original state and the
 actual upper closure. It does not assert that arbitrary preprocessing reaches
 that state; the no-cut forest/empty-seed case must be checked separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

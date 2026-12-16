@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14OriginalInputBol
-import Boltzmann.Estimates.Section14VelocityTailWeights
-import Boltzmann.Estimates.Section14RetainedVelocityTails
-import Boltzmann.Estimates.Section14SpatialDyadicSum
+module
+
+public import Boltzmann.Estimates.Section14OriginalInputBol
+public import Boltzmann.Estimates.Section14VelocityTailWeights
+public import Boltzmann.Estimates.Section14RetainedVelocityTails
+public import Boltzmann.Estimates.Section14SpatialDyadicSum
 
 /-!
 # Proposition 14.3: original input product without a velocity cutoff
@@ -12,6 +14,8 @@ Bol estimate. The original output intermediate weight is unchanged. The
 remaining spatial coefficient is the explicit finite Gaussian lattice
 sum; its paper-specific logarithmic bound is not assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -180,12 +184,12 @@ theorem section14_originalTree_inputProduct_full_bol_bound
       ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index := by
     have velocities : ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index := by
       by_contra outside
-      exact nonzero (if_neg outside)
+      exact nonzero (ite_eq_right outside)
     have qNonzero : Q state ≠ 0 := by
       intro zero
       apply nonzero
       dsimp only [cutoff, raised]
-      rw [if_pos velocities, zero, mul_zero]
+      rw [ite_eq_left velocities, zero, mul_zero]
     exact ⟨wholeDomain state qNonzero, velocities⟩
   let density : (State → ℝ≥0∞) → PhasePoint d → ℝ≥0∞ :=
     M.section14OriginalTreeRetainedDensity uniqueRoot connected hasAtom schedule presentations epsilon query
@@ -212,7 +216,7 @@ theorem section14_originalTree_inputProduct_full_bol_bound
       (2 * previous) adjustedRange query inputs inputFinite (cutoff index) (cutoffInput index) (by positivity) (cutoffSupport index)
     rw [outputWeight] at actual
     refine actual.trans ?_
-    have product := Finset.prod_le_prod' (fun edge (_ : edge ∈ (Finset.univ : Finset (B).data.incidence.BottomEnd)) => inputNorm edge)
+    have product := Finset.prod_le_prod (fun edge (_ : edge ∈ (Finset.univ : Finset (B).data.incidence.BottomEnd)) => inputNorm edge)
     have integralConstant := uniform_tail_integral_coefficient (d := d) (n := M.data.incidence.atomCount) betaPositive lower timeNonnegative tau
     exact mul_le_mul_right (mul_le_mul' product integralConstant) (count index)
   calc

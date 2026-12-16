@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ComplementComponentRecovery
-import Boltzmann.HardSphere.Section5DiscardedCanonicalBase
+module
+
+public import Boltzmann.HardSphere.Section5ComplementComponentRecovery
+public import Boltzmann.HardSphere.Section5DiscardedCanonicalBase
 
 /-!
 # Exact physical split after replacing the complement
@@ -9,6 +11,8 @@ physical source and its canonical split. Both canonical restrictions recover
 the requested summands by the existing complete physical restriction maps.
 This is an existence producer, with no assumed trace or output certificate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

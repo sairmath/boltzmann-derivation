@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalForestClassSum
+module
+
+public import Boltzmann.HardSphere.Section5OriginalForestClassSum
 
 /-!
 # Actual operator substitution of the complete forest class sum
@@ -8,6 +10,8 @@ and has finite raw fibers. Thus the actual complete input class identity
 holds on EVERY original preimage at one output conull set, before all real
 densities. Both sums are finite, so their interchange needs no extra premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

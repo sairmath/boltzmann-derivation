@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
-import Boltzmann.Molecule.Section14TErrorGeometry
-import Boltzmann.Molecule.Section14RegularizedGoodCount
-import Boltzmann.Molecule.Section14RecordedOperation
-import Boltzmann.Molecule.ActualODeletionNoTwo
+module
+
+public import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
+public import Boltzmann.Molecule.Section14TErrorGeometry
+public import Boltzmann.Molecule.Section14RegularizedGoodCount
+public import Boltzmann.Molecule.Section14RecordedOperation
+public import Boltzmann.Molecule.ActualODeletionNoTwo
 
 /-!
 # Section 14.3 Point 5 error operations keyed on NoTwo
@@ -27,6 +29,8 @@ molecule passes to its T source by the same O-deletion
 trajectory, its horizon and its contact certificate; proofs are the published
 proofs with that NoTwo supplied. No published statement or proof is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

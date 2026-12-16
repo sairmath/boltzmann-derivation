@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentPairShapes
 
 /-!
 # Construct singleton shapes on any atom-retaining complete restriction
@@ -8,6 +10,8 @@ without identifying or deleting any other original empty components.
 The native degree and later-state Two readers then construct the whole
 Two/Three/Four shape required at the actual terminal component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

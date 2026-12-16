@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TreeMembership
+module
+
+public import Boltzmann.Molecule.Section14TreeMembership
 
 /-!
 # Section 14.1: the tree classes embed in the original exact T quotient
@@ -9,6 +11,8 @@ root/component clause produces complete connectedness. Together with the
 leading tree conditions this reconstructs the displayed non-descendant
 family, deriving its particle count rather than assuming it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

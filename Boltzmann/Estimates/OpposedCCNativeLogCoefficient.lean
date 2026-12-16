@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativePerpendicularBallVolume
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.AssociatedTransport
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularBallVolume
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.AssociatedTransport
 
 /-!
 # Exact native perpendicular-ball logarithmic absorption
@@ -22,6 +24,8 @@ rounded or replaced by a maximum. No source, density, physical-fiber or
 supplied volume-finiteness premise is used; this numerical result is for
 the literal coefficient in the actual opposed C/C native density bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

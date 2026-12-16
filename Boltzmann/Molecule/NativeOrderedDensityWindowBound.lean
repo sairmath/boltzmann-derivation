@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NativeJointBoundaryReordering
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.Molecule.NativeJointBoundaryReordering
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Original clock windows bound the native ordered density
@@ -18,6 +20,8 @@ is integrated again, and no sphere is normalized or assumed atomless.
 The constant K may be infinite. This is a native integral implication,
 not an assumed original source law or physical conditional identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

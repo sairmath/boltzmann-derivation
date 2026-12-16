@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ActualError
-import Boltzmann.HardSphere.ExactPenroseEquation517FiniteComposition
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ActualError
+public import Boltzmann.HardSphere.ExactPenroseEquation517FiniteComposition
 
 /-!
 # Strict physical error majorants for equation (5.17)
@@ -21,6 +23,8 @@ No generic retained index, raw discarded-complement fiber, or aggregate
 flow with the existing literal complement-flow operator whenever a concrete
 physical representative is supplied explicitly.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

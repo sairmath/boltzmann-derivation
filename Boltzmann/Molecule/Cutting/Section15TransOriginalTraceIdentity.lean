@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceShapes
-import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceShapes
+public import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
 
 /-!
 # Exact fixed endpoint reader of the original TRANSDN records
@@ -11,6 +13,8 @@ saved complete molecule together with its common-source reader, as a
 dependent pair. Equality of only surviving atoms or output cardinalities
 is not substituted. No terminal sweep or physical-goodness claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

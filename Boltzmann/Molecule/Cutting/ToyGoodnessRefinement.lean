@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
-import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+public import Boltzmann.Molecule.Cutting.ToyRefinementThirtyThreeKinds
 
 /-!
 # Literal goodness on actual nested macro outputs
@@ -10,6 +12,8 @@ identities. The layer reader inherits the original labels. Fixed ends,
 nonempty ends, distinct edges, and the support-wide alternatives are
 transported with those literal maps before counting any output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

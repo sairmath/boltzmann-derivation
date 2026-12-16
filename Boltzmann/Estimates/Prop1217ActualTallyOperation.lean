@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
 
 /-!
 # Execute the recorded tally as an actual cutting sequence
@@ -8,6 +10,8 @@ subset laws prove legality at every step and identify the resulting
 components with the actual tally list.  No new cut or history is selected;
 this cutting tree has one sub-case and preserves the support restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -30,7 +34,10 @@ private theorem execute_steps {M : RawIncidence} (V : Type)
       ⟨prefix_ ++ steps.map (fun sa => (CutComponent.remainderOf M sa.1).piece sa.2) ++
         CutMolecule.optional (CutComponent.remainderOf M (M.proposition1217Remaining S steps)), restriction⟩ := by
   induction steps generalizing S prefix_ with
-  | nil => simp [OperationTree.branchOfCuts, OperationTree.Branch.Legal, OperationTree.Branch.run,
+  | nil =>
+    dsimp only
+    rw [List.map_nil]
+    simp [OperationTree.branchOfCuts, OperationTree.Branch.Legal, OperationTree.Branch.run,
       proposition1217Remaining]
   | cons sa rest ih =>
     obtain ⟨link, tailChain⟩ := List.isChain_cons.mp chain

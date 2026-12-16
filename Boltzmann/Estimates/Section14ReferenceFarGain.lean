@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14TallyPairTerminal
-import Boltzmann.Estimates.Section14GoodThirtyThreeTestGain
-import Boltzmann.Molecule.Section14FirstPairWitness
+module
+
+public import Boltzmann.Estimates.Section14TallyPairTerminal
+public import Boltzmann.Estimates.Section14GoodThirtyThreeTestGain
+public import Boltzmann.Molecule.Section14FirstPairWitness
 
 /-!
 # The original far reference branch gives the SAME input's actual pair gain
@@ -10,6 +12,8 @@ tally and produces its actual 33A terminal. Original contact and the far
 branch give the same pair's goodness, transported to that terminal's exact
 image support. The existing native factory supplies the SAME q gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

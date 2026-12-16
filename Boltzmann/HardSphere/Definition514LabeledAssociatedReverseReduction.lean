@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedCollisionIncidenceTransport
-import Boltzmann.HardSphere.Definition514AssociatedOverlapIncidenceTransport
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedCollisionIncidenceTransport
+public import Boltzmann.HardSphere.Definition514AssociatedOverlapIncidenceTransport
 
 /-!
 # Reverse gluing of Definition 5.14 labeled associated reductions
@@ -19,6 +21,8 @@ at arbitrary positive physical layers and retains nonempty O-atom carriers.
 It is a pointwise support theorem, not equation (5.59), equation (5.60), or
 Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

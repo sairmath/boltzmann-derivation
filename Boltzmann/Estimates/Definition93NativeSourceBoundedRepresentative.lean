@@ -1,7 +1,9 @@
-import Mathlib.MeasureTheory.Measure.WithDensity
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
-import Mathlib.MeasureTheory.Order.Group.Lattice
-import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+module
+
+public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+public import Mathlib.MeasureTheory.Order.Group.Lattice
+public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 /-!
 # A bounded representative intrinsic to the given source measure
@@ -19,6 +21,8 @@ In particular, this result does not restrict an ambient-volume exceptional
 set to a singular source, impose finiteness on the source, or identify a
 physical measure or a prescribed conditional fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,10 +56,10 @@ theorem exists_measurable_bounded_representative
     simp only [clipped, zero, ite_self]
   have boundedClipped (x : α) : |clipped x| ≤ B := by
     by_cases good : |Q x| ≤ B
-    · simpa only [clipped, if_pos good] using good
-    · simpa only [clipped, if_neg good, abs_zero] using hB
+    · simpa only [clipped, ite_eq_left good] using good
+    · simpa only [clipped, ite_eq_right good, abs_zero] using hB
   have same : clipped =ᵐ[μ] Q :=
-    bound.mono fun _ good => if_pos good
+    bound.mono fun _ good => ite_eq_left good
   have positive : μ.withDensity (fun x => ENNReal.ofReal (clipped x)) =
       μ.withDensity (fun x => ENNReal.ofReal (Q x)) :=
     withDensity_congr_ae (same.mono fun _ equal => congrArg ENNReal.ofReal equal)

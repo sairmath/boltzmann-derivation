@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ClosedHistoryMaximalPieceEquiv
-import Boltzmann.Molecule.CompletedCandidateTerminalPieces
+module
+
+public import Boltzmann.Molecule.ClosedHistoryMaximalPieceEquiv
+public import Boltzmann.Molecule.CompletedCandidateTerminalPieces
 
 /-!
 # All genuine candidate segments correspond to original observed pieces
@@ -16,6 +18,8 @@ are preserved. Original terminal outgoing pieces touching only in closure
 are not inserted into an incoming-history candidate. No original molecular
 atom/edge identity, source-piece restriction or geometric gate is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,7 +85,7 @@ def actualClosedHistoryPieceEquiv (horizon : ℝ≥0) (bounded : query ≤ horiz
     (closedHistoryMaximalPieceEquiv
       (fun time before => by
         funext particle
-        simp only [historyFreeContinuation, dif_pos before, restrictTrajectory])
+        simp only [historyFreeContinuation, dite_eq_left before, restrictTrajectory])
       le_rfl bounded)
 
 include admissible lines in
@@ -99,7 +103,7 @@ theorem actualClosedHistoryPieceEquiv_readers (horizon : ℝ≥0) (bounded : que
   exact closedHistoryMaximalPieceEquiv_readers
     (fun time before => by
       funext particle
-      simp only [historyFreeContinuation, dif_pos before, restrictTrajectory])
+      simp only [historyFreeContinuation, dite_eq_left before, restrictTrajectory])
     le_rfl bounded (observedSegmentEquiv admissible lines segment)
 
 end

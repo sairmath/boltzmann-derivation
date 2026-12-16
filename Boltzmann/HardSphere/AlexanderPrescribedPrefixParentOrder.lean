@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidenceLaws
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidenceLaws
 
 /-!
 # Parent order of the constructed raw prefix
@@ -10,6 +12,8 @@ parent acyclicity gives target acyclicity without a target order certificate,
 a numerical layer argument, or a cardinality shortcut. No nonempty line-path
 or layered physical realization is claimed by this separate order theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

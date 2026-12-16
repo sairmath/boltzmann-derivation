@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKindsProof
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateParallel
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKindsProof
 
 /-!
 # The omitted clocks of a gain branch (node B5, item 3)
@@ -23,6 +25,8 @@ the terminals that are not `{3}` leaves, and the gain terminals `g i`.
   `nonThreeAtoms pkg` (`card_atoms_nonThree_le`); the gain terminals number at
   most `|I|`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,7 @@ theorem card_atoms_nonThree_le {M : RawIncidence} (steps : List (Finset M.Atom �
         rcases inList with same | inRest
         · subst same
           apply Finset.mem_union_left
-          rw [if_neg notThree]
+          rw [ite_eq_right notThree]
           exact inPiece
         · apply Finset.mem_union_right
           simp only [Finset.mem_filter, Finset.mem_univ, true_and]
@@ -65,9 +69,9 @@ theorem card_atoms_nonThree_le {M : RawIncidence} (steps : List (Finset M.Atom �
           (((sa :: rest).filter fun entry => !decide (M.PieceIsThree entry.1 entry.2)).map
             fun entry => entry.2.card).sum := by
         by_cases three : M.PieceIsThree sa.1 sa.2
-        · rw [if_pos three, List.filter_cons_of_neg (by simp [three])]
+        · rw [ite_eq_left three, List.filter_cons_of_neg (by simp [three])]
           simp
-        · rw [if_neg three, List.filter_cons_of_pos (by simp [three])]
+        · rw [ite_eq_right three, List.filter_cons_of_pos (by simp [three])]
           simp
       calc
         _ ≤ _ := Finset.card_le_card split

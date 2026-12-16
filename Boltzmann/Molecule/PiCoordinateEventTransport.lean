@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.JointEventResidualTransport
-import Boltzmann.Molecule.WeightedResidualEventComposition
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.JointEventResidualTransport
+public import Boltzmann.Molecule.WeightedResidualEventComposition
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # One exact event substitution in a finite dependent native product
@@ -19,6 +21,8 @@ implication, not asserted actual causal laws. No Jacobian is recomputed,
 no product-event assumption is made, and no global source law is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

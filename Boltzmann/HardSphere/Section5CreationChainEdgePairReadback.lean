@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.Section5OriginalCreationTraceConstruction
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # Actual creation pairs read from final O atoms
@@ -9,6 +11,8 @@ the chain's existing edge map. The established one-step retained and new
 atom readers supply exact coverage and exclude repetitions whenever the
 final mapped pairs are distinct. No tagged trace is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.LabeledOCreationChain

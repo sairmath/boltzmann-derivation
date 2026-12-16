@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcretePenroseTsum
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcretePenroseTsum
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly
 
 /-!
 # Definition 5.39: integrated FullFlow/L1 support bridge
@@ -17,6 +19,8 @@ factorized equation-(5.29) realization.  In particular, this module does not
 infer termwise vanishing from an aggregate equality and does not assert orbit
 constancy.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

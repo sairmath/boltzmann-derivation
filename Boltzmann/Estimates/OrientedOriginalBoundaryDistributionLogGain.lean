@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OrientedActualOriginalLogMarginalDomination
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+module
+
+public import Boltzmann.Estimates.OrientedActualOriginalLogMarginalDomination
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
 
 /-!
 # Original compact boundary distributional logarithmic gain
@@ -27,6 +29,8 @@ case. It does not assert convergence with discontinuous physical/domain
 indicators inserted into the approximants, different regularization rates,
 other orientations, or complete Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateFarPair
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarTree
-import Boltzmann.Molecule.Section14SingleAtomLeafFactoryFarPorts
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateFarPair
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarTree
+public import Boltzmann.Molecule.Section14SingleAtomLeafFactoryFarPorts
 
 /-!
 # The far pair step of the tally sided spine: proof (node B5r, H1)
@@ -35,6 +37,8 @@ regular-contact support the boundary values are the original port values
 (`terminal_port_phase`, Definition 3.1(4)), and ports of one class carry one phase; the bound is
 `section14_far_pair_tree_bound`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem edge_eq_of_originalState_eq {data : MoleculeData} {wf : data.WellFormed}
   change (definition73StarFixedPhaseMeasurableEquiv 1 data.incidence (star, fixed)) first =
     (definition73StarFixedPhaseMeasurableEquiv 1 data.incidence (star, fixed)) second at read
   rw [readback] at read
-  simp only [phases, if_pos rfl, if_neg (Ne.symm different)] at read
+  simp only [phases, ite_eq_left rfl, ite_eq_right (Ne.symm different)] at read
   exact distinct read
 
 /-- A terminal fixed coordinate that reads a free coordinate of a terminal reads the same

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
-import Boltzmann.Estimates.Prop1217ActualWitnessPorts
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+public import Boltzmann.Estimates.Prop1217ActualWitnessPorts
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Original physical witness coordinates on the actual retained piece
@@ -13,6 +15,8 @@ its physical phase law. Broken O serial exchanges preserve the full phase
 on the SAME original regular-contact state. Both cuts use their actual
 output readers; no target alignment or phase equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -233,7 +237,7 @@ theorem q1217_actual_retained_piece_physical_ports
           CutComponent.brokenForm M (corr p).val := by
         rw [form p]
         change M.portForm S (corr p).val = CutComponent.brokenForm M (corr p).val
-        simp only [RawIncidence.portForm, broken, if_false, CutComponent.brokenForm]
+        simp only [RawIncidence.portForm, broken, ite_false, CutComponent.brokenForm]
       obtain ⟨status, endForm⟩ : ∃ status,
           F.incidence.edgeForm (F.incidence.portEdge p) = .nonemptyEnd status := by
         rw [inherited]

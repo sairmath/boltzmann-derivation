@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PartialDynamicsPenroseRegrouping
+module
+
+public import Boltzmann.HardSphere.PartialDynamicsPenroseRegrouping
 
 /-!
 # Localized component operators for equation (5.28)
@@ -29,6 +31,8 @@ the supports, local multipliers, flow operators, and retained interaction
 multiplier with the Definition-5.3 component indicators and the
 Proposition-5.10 interaction data used in equation (5.28).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseEmbedding
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # Exact reconstruction by the actual cut regular-contact kernel
@@ -28,6 +30,8 @@ is asserted here. In particular, no target contact, diagonal, fullness,
 fixed-end disintegration, or unit-mass premise is added to the actual
 source-kernel and source-joint consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ theorem generalCutOriginalState_regularContact
     hpath hacyclic selection (presentations atom) state.1 diagonal
   have sourceContact := regular atom
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq] at sourceContact ⊢
+    Set.mem_ofPred_eq] at sourceContact ⊢
   simp only [generalCutOriginalBranchPresentationFamily, generalCutOriginalState]
   rw [pairs.1, pairs.2]
   exact sourceContact

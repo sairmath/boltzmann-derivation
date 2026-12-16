@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14TreeTermCoefficient
-import Boltzmann.Estimates.Section14TreeClassRootIntegrable
+module
+
+public import Boltzmann.Estimates.Section14TreeTermCoefficient
+public import Boltzmann.Estimates.Section14TreeClassRootIntegrable
 
 /-! # Proposition 14.4: the actual finite root sum is the coefficient convolution -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,7 +80,7 @@ theorem section14TreeClassRootSum_eq_convolution {d : ℕ} (n : ℕ) (tau : Posi
   apply Finset.sum_congr rfl
   intro kind _
   by_cases member : parameters.1 ∈ Set.Ioo 0 time
-  · simp only [orderSplitData, section14TreeRootClassIntegrand, if_pos member]
+  · simp only [orderSplitData, section14TreeRootClassIntegrand, ite_eq_left member]
     rw [Finset.mul_sum]
     apply Finset.sum_congr rfl
     intro orders _
@@ -84,12 +88,7 @@ theorem section14TreeClassRootSum_eq_convolution {d : ℕ} (n : ℕ) (tau : Posi
       (section14BoltzmannBranchPair kind rootPhase parameters).1
       (section14BoltzmannBranchPair kind rootPhase parameters).2
       ((if kind = .O then -1 else 1) * max ⟪rootPhase.2 - parameters.2.2, (parameters.2.1 : Velocity d)⟫_ℝ 0) using 1
-    apply Finset.sum_congr (by ext; simp)
-    intro left _
-    apply Finset.sum_congr (by ext; simp)
-    intro right _
-    rfl
-  · simp only [orderSplitData, section14TreeRootClassIntegrand, if_neg member, mul_zero, Finset.sum_const_zero]
+  · simp only [orderSplitData, section14TreeRootClassIntegrand, ite_eq_right member, mul_zero, Finset.sum_const_zero]
 
 end
 end Boltzmann.Molecule

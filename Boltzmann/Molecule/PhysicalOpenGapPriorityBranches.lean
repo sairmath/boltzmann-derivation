@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.PhysicalOpenGapWordMeasurableRestriction
-import Mathlib.Data.Countable.Defs
-import Mathlib.Order.Disjointed
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapWordMeasurableRestriction
+public import Mathlib.Data.Countable.Defs
+public import Mathlib.Order.Disjointed
 
 /-!
 # Exact measurable priority restrictions of physical collision-word branches
@@ -21,6 +23,8 @@ support identity, or integral law is hypothesized by the definitions.
 The later actual E-consumer must supply its proved good domain and genuine
 coverage/output identifications.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBonds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBonds
 
 /-!
 # The literal bond-subset conclusion of Proposition 11.24
@@ -12,6 +14,8 @@ This only calibrates the conclusion's statement. It supplies no lower
 bound for the paired count and assumes no crossing-line route or upper
 atom coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

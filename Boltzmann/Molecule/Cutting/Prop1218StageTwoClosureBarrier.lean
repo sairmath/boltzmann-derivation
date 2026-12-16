@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryMarks
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryMarks
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodClosure
 
 /-!
 # A fixed closure confines the actual phase and cleanup traces
@@ -13,6 +15,8 @@ outside partner, by uniqueness of the affected maximal ov-segment.
 Both trace conclusions retain their given chronological records and
 their whole current states.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,9 +50,9 @@ theorem p1218_closureBarrier_degree_ge_three
     forest hno hB hBne connected hq
   have minimum : 3 ≤ M.degreeIn (U.state \ B) q := by
     by_cases boundary : q ∈ M.proposition1218StageTwoOvBoundary U.state U.lower B
-    · rw [if_pos boundary, boundaryFour q boundary] at law
+    · rw [ite_eq_left boundary, boundaryFour q boundary] at law
       omega
-    · rw [if_neg boundary] at law
+    · rw [ite_eq_right boundary] at law
       have original := oldThree q (Finset.mem_sdiff.mp hq).1
       omega
   have monotone := M.degreeIn_add_card_newlyFixedPortsAt hpath hreg keep qMin

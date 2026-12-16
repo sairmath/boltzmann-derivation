@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutNamingExtensions
-import Boltzmann.Molecule.LayerCutRawRelations
-import Boltzmann.Molecule.LineTraversalTransport
+module
+
+public import Boltzmann.Molecule.LayerCutNamingExtensions
+public import Boltzmann.Molecule.LayerCutRawRelations
+public import Boltzmann.Molecule.LineTraversalTransport
 
 /-!
 # Genuine traversals in the actual finite-named temporal raw incidence
@@ -11,6 +13,8 @@ Total extensions agree with the fixed finite carrier naming at EVERY
 recorded atom and edge. No target relation-preservation hypothesis,
 target end form, line-end certificate, or target path certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedAEBackwardNullPreservation
-import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
+module
+
+public import Boltzmann.HardSphere.ExtendedAEBackwardNullPreservation
+public import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
 
 /-!
 # Exact test-function duality for the raw E-fiber transfer
@@ -18,6 +20,8 @@ inputs and proves that integrability. No global raw-map measurability,
 everywhere boundedness, volume-preserving map or arbitrary multiplier
 integrability is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

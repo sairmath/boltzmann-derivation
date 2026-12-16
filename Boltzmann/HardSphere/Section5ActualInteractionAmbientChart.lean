@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualTimedInteractionChart
+module
+
+public import Boltzmann.HardSphere.Section5ActualTimedInteractionChart
 
 /-!
 # Actual AE interaction transport across ambient particle numbers
@@ -8,6 +10,8 @@ the literal selected-coordinate projection. One original source-input
 conull set works before all target ambient inputs, full edge carriers,
 closed windows and original contact clocks.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -18,7 +22,7 @@ local instance timedAmbientComplementFintype {N : ℕ} (lambda : Definition51Par
     Fintype (Definition51ComplementLabel lambda) := Subtype.fintype _
 
 private theorem restriction_preserving {d N : ℕ} (lambda : Definition51ParticleSubset N) :
-    Measure.QuasiMeasurePreserving (definition51RestrictConfiguration (d := d) lambda) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (definition51RestrictConfiguration (d := d) lambda) volume volume := by
   haveI : SigmaFinite (volume : Measure (Definition51PartialConfiguration d lambda)) := Measure.pi.sigmaFinite _
   haveI : SigmaFinite (volume : Measure (Definition51ComplementConfiguration d lambda)) := Measure.pi.sigmaFinite _
   have split := (measurePreserving_definition51SplitConfigurationMeasurableEquiv d lambda).quasiMeasurePreserving

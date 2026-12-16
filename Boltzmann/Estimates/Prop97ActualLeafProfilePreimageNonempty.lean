@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Estimates.Prop1217ActualClassifiedPairFamily
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
 
 /-!
 # A bad actual profile forces a nonempty original leaf preimage
@@ -12,6 +14,8 @@ reader. A bad profile index supplies a genuinely nonempty native profile cell.
 That cell lies in this image, so its member has an original leaf representative.
 All original clocks stay in the original base; no reader surjectivity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTallies
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeak
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTallies
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeak
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
 
 /-!
 # Actual ThirtyThreeB lower no-weak certificates on produced profile cells
@@ -23,6 +25,8 @@ exact readers. No count, no-weak, separation or successful-output hypothesis
 is added. This source certificate precedes the final word occurrence and
 physical restriction transport; it does not assert an arbitrary Output export.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

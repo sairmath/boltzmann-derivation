@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FirstOutputSharedPhaseShear
-import Boltzmann.Molecule.Definition73SerialTwoContactTopOrder
+module
+
+public import Boltzmann.Molecule.Definition73FirstOutputSharedPhaseShear
+public import Boltzmann.Molecule.Definition73SerialTwoContactTopOrder
 
 /-!
 # A first output contact followed by the genuine forward second contact
@@ -21,6 +23,8 @@ are retained. No restriction of an ambient almost-everywhere identity to
 a singular first-contact slice, measurable-profile premise, finite-test
 premise, supplied source equality or every-fixed physical law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

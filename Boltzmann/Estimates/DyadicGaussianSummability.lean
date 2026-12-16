@@ -1,5 +1,7 @@
-import Mathlib.Analysis.SpecialFunctions.Exp
-import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Exp
+public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 /-!
 # Gaussian summability over the literal dyadic index
@@ -17,6 +19,8 @@ spatial covering, dyadic decomposition, norm inequality, or density
 propagation estimate. In particular it does not alter the literal
 Euclidean unit-ball Bol norm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

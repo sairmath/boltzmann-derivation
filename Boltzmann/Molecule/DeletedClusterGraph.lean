@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
-import Boltzmann.Molecule.DeletedClusters
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
+public import Boltzmann.Molecule.DeletedClusters
 
 /-!
 # The intrinsic auxiliary graph on all-O-deleted clusters
@@ -18,6 +20,8 @@ two branches.  Although a classical representative is selected below, the
 endpoint-independence theorem proves that its ordering and identities do not
 affect the resulting unordered pair.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

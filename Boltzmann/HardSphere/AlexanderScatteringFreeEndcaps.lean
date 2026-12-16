@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderScatteringTailDomain
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionEndcaps
-import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringTailDomain
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionEndcaps
+public import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
 
 /-!
 # Constructed open original extensions of geometric scattering tails
@@ -17,6 +19,8 @@ new realization premises. They will permit overlap gluing at both ends of
 a finite original collision history. All finite dimensions and label sets
 are retained; positive diameter is explicit in the original-law results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

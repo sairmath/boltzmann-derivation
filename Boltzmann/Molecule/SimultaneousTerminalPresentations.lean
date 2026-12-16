@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalPresentationLift
+module
+
+public import Boltzmann.Molecule.ActualTerminalPresentationLift
 
 /-!
 # One original family for all selected actual terminal presentations
@@ -17,6 +19,8 @@ finite choice is made before any observable Q, for the simultaneous normal
 independence, or simultaneous angular-extraction claim is made here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,13 +121,13 @@ theorem exists_simultaneous_terminal_presentations
         localLift located (terminalAtomSigmaEquiv tree located.val) := by
       dsimp only [lifted]
       rw [(terminalAtomSigmaEquiv tree).symm_apply_apply]
-      simp only [liftAt, dif_pos located.property]
+      simp only [liftAt, dite_eq_left located.property]
     have nativeSame := terminalPresentations_eq_of_original_value tree lifted
       (localLift located) located.val.1 located.val.2 same
     rw [nativeSame]
     exact localDirect located
   · intro atom outside
-    simp only [lifted, liftAt, dif_neg outside]
+    simp only [lifted, liftAt, dite_eq_right outside]
 
 end
 

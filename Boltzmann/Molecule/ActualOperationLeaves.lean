@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
 
 /-!
 # Leaves of an actual cut tree, with their original atom sets
@@ -19,6 +21,8 @@ atom-free ones that carry isolated empty edges.
 
 No measure, integral, mask or port statement is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

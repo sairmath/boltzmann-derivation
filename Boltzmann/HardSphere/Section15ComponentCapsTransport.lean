@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
-import Boltzmann.Molecule.Section15CausalWordHistoryCongruence
+module
+
+public import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
+public import Boltzmann.Molecule.Section15CausalWordHistoryCongruence
 
 /-!
 # Original component caps under exact word and particle-label transport
@@ -20,6 +22,8 @@ These are representation equivalences, not word rigidity, trajectory
 realization, an AE specialization, or a physical error estimate. No cap
 positivity, supplied component-count equality, or final invariant is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

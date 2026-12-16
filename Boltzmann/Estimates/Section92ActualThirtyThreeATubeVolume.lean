@@ -1,13 +1,15 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Boltzmann.Molecule.ActualTopCAngularVariables
-import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
-import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisGain
-import Boltzmann.Molecule.Definition93TwoContactVelocityGain
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Boltzmann.HardSphere.TranslatedNormalSlabVolume
-import Boltzmann.HardSphere.AffineTubeLogCoefficient
+module
+
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Boltzmann.Molecule.ActualTopCAngularVariables
+public import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisGain
+public import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisGain
+public import Boltzmann.Molecule.Definition93TwoContactVelocityGain
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Boltzmann.HardSphere.TranslatedNormalSlabVolume
+public import Boltzmann.HardSphere.AffineTubeLogCoefficient
 
 /-!
 # The {33A} tube volume at the {3} step of the Section 9.2 co-spine fold
@@ -68,6 +70,8 @@ the compact clock window, so Tonelli applies), the slice/fiber reduction
 without flux weight, the explicit-T small-axis proximity, and the
 coefficient bookkeeping. No contact, support or gain premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

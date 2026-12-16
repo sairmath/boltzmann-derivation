@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition812GeneralCutActualFixedSignedIntegralMeasurable
-import Boltzmann.Molecule.Definition93OrientedActualFixedSignedProfile
-import Boltzmann.Molecule.Definition93OrientedActualOriginalSupport
-import Boltzmann.Molecule.Definition93ActualIncomingOriginalAlternativeSourceGain
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutActualFixedSignedIntegralMeasurable
+public import Boltzmann.Molecule.Definition93OrientedActualFixedSignedProfile
+public import Boltzmann.Molecule.Definition93OrientedActualOriginalSupport
+public import Boltzmann.Molecule.Definition93ActualIncomingOriginalAlternativeSourceGain
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # The original support alternative gives an actual nested-source gain
@@ -32,6 +34,8 @@ fixed tuple. It does not identify every original mixed-fixed fiber with
 that density, retag an orientation, or replace G by a weak/physical Delta
 indicator. Both actual C/O kinds and all original signed clocks remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeBoundaryRetainedInput
-import Boltzmann.Estimates.Section14NormalizedInputLimit
+module
+
+public import Boltzmann.Molecule.Section14TreeBoundaryRetainedInput
+public import Boltzmann.Estimates.Section14NormalizedInputLimit
 
 /-! # Proposition 14.4: an actual rooted child integral agrees with its proper tree-family boundary -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

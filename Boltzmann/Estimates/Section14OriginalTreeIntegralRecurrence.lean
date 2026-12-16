@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ZeroTreeNativeSource
-import Boltzmann.Estimates.Section14ActualBranchIntegral
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeNativeSource
+public import Boltzmann.Estimates.Section14ActualBranchIntegral
 
 /-! # Proposition 14.4: actual original single-tree integral recurrence -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -98,7 +102,7 @@ theorem section14ZeroTreeInputIntegral_root_recurrence
     ∂Measure.pi (fun _ : {atom : M.data.incidence.Atom // atom ∈ (childAtoms) 0} => angularVolume)) =
     draw.2.2.toReal * (if 0 < clock ∧ clock < (tau.val : ℝ) ∧ clock < time then firstIntegral * secondIntegral else 0)
   by_cases member : 0 < clock ∧ clock < (tau.val : ℝ) ∧ clock < time
-  · simp only [if_pos member]
+  · simp only [ite_eq_left member]
     simp_rw [integral_const_mul, integral_mul_const]
     exact congrArg (fun value : ℝ => draw.2.2.toReal * value)
       (congrArg₂ (· * ·)
@@ -106,7 +110,7 @@ theorem section14ZeroTreeInputIntegral_root_recurrence
           0 tau clock input draw.2.1.2.1)
         (M.section14OriginalBranchSource_integral uniqueRoot connected hasAtom allDescendants rhoZero schedule presentations
           1 tau clock input draw.2.1.2.2))
-  · simp only [if_neg member, mul_zero, integral_zero]
+  · simp only [ite_eq_right member, mul_zero, integral_zero]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

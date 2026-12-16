@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
 
 /-!
 # Density covariance for equation (5.33)
@@ -22,6 +24,8 @@ symmetry follows unconditionally from equation (1.7).  The final section
 therefore constructs the required density covariance at that first layer
 without a new dynamics-covariance premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -61,7 +65,7 @@ private def definition533RootPermutationExtension
     finSumFinEquiv
 
 @[simp]
-private theorem definition533RootPermutationExtension_castAdd
+theorem definition533RootPermutationExtension_castAdd
     (s n : ℕ) (permutation : Equiv.Perm (Fin s)) (root : Fin s) :
     definition533RootPermutationExtension s n permutation
         (Fin.castAdd n root) =
@@ -69,7 +73,7 @@ private theorem definition533RootPermutationExtension_castAdd
   simp [definition533RootPermutationExtension]
 
 @[simp]
-private theorem definition533RootPermutationExtension_natAdd
+theorem definition533RootPermutationExtension_natAdd
     (s n : ℕ) (permutation : Equiv.Perm (Fin s)) (tail : Fin n) :
     definition533RootPermutationExtension s n permutation
         (Fin.natAdd s tail) =

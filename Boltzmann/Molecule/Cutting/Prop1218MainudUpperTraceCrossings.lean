@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFocusCrossings
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFocusCrossings
 
 /-!
 # Same upper MAINUD trace crossing loss and recorded anchor charges
@@ -8,6 +10,8 @@ charges over the recorded phases and original anchors. Every crossing
 identity affected by lower deletion is covered by a phase loss, and the
 chronological list and anchor list are those of the supplied execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

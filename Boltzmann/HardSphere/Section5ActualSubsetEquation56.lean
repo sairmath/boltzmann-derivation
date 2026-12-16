@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualEquation56
-import Boltzmann.HardSphere.Proposition512PartialFlowFiberBridge
+module
+
+public import Boltzmann.HardSphere.Section5ActualEquation56
+public import Boltzmann.HardSphere.Proposition512PartialFlowFiberBridge
 
 /-!
 # Actual equation (5.6) on any literal subset with frozen complement
@@ -9,6 +11,8 @@ original subset chart. The existing extended-to-partial fiber proof applies
 to actual representatives. One ambient output conull set precedes every
 full density, including the empty subset and arbitrary frozen coordinates.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -87,7 +91,7 @@ omit hd positive Lambda Gamma in
 /-- Ambient restriction followed by the exact local physical chart pulls
 back null sets, so one local output set works for every frozen complement. -/
 theorem actualSubsetPhysicalOutput_quasiMeasurePreserving :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun output : Definition51FullConfiguration d N =>
         actualSubsetPhysicalChart lambda (definition51RestrictConfiguration lambda output)) volume volume := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
@@ -99,7 +103,7 @@ theorem actualSubsetPhysicalOutput_quasiMeasurePreserving :
   letI : SigmaFinite (volume : Measure (Definition51ComplementConfiguration d lambda)) := by
     rw [volume_pi]
     exact Measure.pi.sigmaFinite _
-  have restrict : Measure.QuasiMeasurePreserving
+  have restrict : MeasureTheory.QuasiMeasurePreserving
       (definition51RestrictConfiguration (d := d) lambda) volume volume := by
     have split := (measurePreserving_definition51SplitConfigurationMeasurableEquiv d lambda).quasiMeasurePreserving
     simpa only [Function.comp_def, definition51SplitConfigurationMeasurableEquiv_apply,

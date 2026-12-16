@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricSupportClockReadback
-import Boltzmann.Molecule.Section5LayerCutActualPast
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSupportClockReadback
+public import Boltzmann.Molecule.Section5LayerCutActualPast
 
 /-!
 # Actual full strict-prefix split under geometric piece/whole supports
@@ -10,6 +12,8 @@ The source-to-whole atom map is the original structural injection.
 This is a physical prefix comparison, not uniqueness of arbitrary
 geometric submolecule embeddings.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

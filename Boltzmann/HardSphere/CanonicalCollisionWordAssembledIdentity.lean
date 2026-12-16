@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordGapTrajectory
-import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordGapTrajectory
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
 
 /-!
 # The actual canonical word assembles the incoming history continuation
@@ -25,6 +27,8 @@ There is no equality to the original trajectory's unrestricted future,
 layer/noGrid hypothesis, reduction, governing-oracle identification,
 measurable event-code selection or almost-everywhere assertion here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

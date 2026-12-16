@@ -1,23 +1,25 @@
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileTerminalDispatch
-import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
-import Boltzmann.Estimates.Prop97ActualFreeGainReflection
-import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
-import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
-import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
-import Boltzmann.Molecule.Definition83GeneralCutParent
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileTerminalDispatch
+public import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
+public import Boltzmann.Estimates.Prop97ActualFreeGainReflection
+public import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
+public import Boltzmann.Estimates.Prop1217ActualOutputInheritedFactor
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
+public import Boltzmann.Molecule.Definition83GeneralCutParent
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
 
 /-!
 Read corrected native good positions on the same all-code word. The actual
@@ -25,6 +27,8 @@ history, source cell and retained refiner are used once; a native 33B that
 becomes original 33A retains its uniform clock separation. No tally or
 refiner is selected by this consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,7 @@ private theorem source_output_domain {M N : LabeledMolecule}
   have originalDomain : point.2 ∈ definition73RealAssociatedTimeDomain M.data.layers input.tau := by
     by_contra outside
     have zero : input.originalPlusQ point = 0 := by
-      simp only [QualifiedSourceInput.originalPlusQ, if_neg outside, mul_zero]
+      simp only [QualifiedSourceInput.originalPlusQ, ite_eq_right outside, mul_zero]
     exact member.1 zero
   exact free_time_domain N A input.tau _
     (trace.stateTransport_mem_realTimeDomain input.tau

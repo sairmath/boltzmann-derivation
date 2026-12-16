@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition812GeneralCutActualFixedIntegralMeasurable
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopNormalization
-import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutActualFixedIntegralMeasurable
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopNormalization
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomBondFixed
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # The normalized actual fixed-boundary density in angular coordinates
@@ -31,6 +33,8 @@ The literal oriented two-atom geometry and absence of empty spectators
 are explicit; no new source, AE, L1, finite-mass or finite-test premise is
 introduced. Both original C/O kinds remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

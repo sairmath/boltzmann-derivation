@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualForestGaussianProduct
-import Boltzmann.Estimates.ActualForestCommonClockPrefactor
+module
+
+public import Boltzmann.Estimates.ActualForestGaussianProduct
+public import Boltzmann.Estimates.ActualForestCommonClockPrefactor
 
 /-!
 # One actual forest prefactor for velocities and projected clocks
@@ -25,6 +27,8 @@ This is the forest, single-layer implication; recollision removal,
 multilayer assembly and the full Proposition9.8 remain outside its scope.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

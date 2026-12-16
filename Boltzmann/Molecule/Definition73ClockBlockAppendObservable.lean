@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedClockPiTransport
-import Boltzmann.Molecule.Definition73HistoricalClockProduct
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockPiTransport
+public import Boltzmann.Molecule.Definition73HistoricalClockProduct
 
 /-!
 # Full selected-clock observable at an actual appended history
@@ -15,6 +17,8 @@ normalized marginal. All finite/sigma-finite hypotheses below are derived
 from the existing original clock law. These pointwise observable formulas
 do not assume or claim the later original/reduced prefix source equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem clockBlockObservable_append_of_not_mem
     isFiniteMeasure_overlapClockKernel epsilon (pastIncoming schedule hpath presentations
       (Nat.le_trans (Nat.le_succ count) bound) position.val history)
   have selectionEq : selectedBefore selected (count + 1) bound = selectedSucc selection := by
-    rw [selectedBefore_succ, if_neg nextNotSelected]
+    rw [selectedBefore_succ, ite_eq_right nextNotSelected]
   have familyEq :
       (fun position : selectedSucc selection => overlapClockKernel d (epsilon,
         pastIncoming schedule hpath presentations bound position.val appended)) =
@@ -137,7 +141,7 @@ theorem clockBlockObservable_append_of_mem
   letI : IsFiniteMeasure nu := isFiniteMeasure_overlapClockKernel epsilon incoming
   have selectionEq : selectedBefore selected (count + 1) bound =
       insert (Fin.last count) (selectedSucc selection) := by
-    rw [selectedBefore_succ, if_pos nextSelected]
+    rw [selectedBefore_succ, ite_eq_left nextSelected]
   have familyEq :
       (fun position : ↥(insert (Fin.last count) (selectedSucc selection)) =>
         overlapClockKernel d (epsilon,

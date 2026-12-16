@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualReductionTwoSource
-import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
+module
+
+public import Boltzmann.Estimates.Prop1215ActualReductionTwoSource
+public import Boltzmann.Estimates.Prop1218ActualCurrentNativeEntry
 
 /-!
 # One actual source constructs original and native Reduction 2
@@ -12,6 +14,8 @@ cleanup, replacement D, arbitrary native count or Reduction 2 oracle is
 introduced. The source geometry, genuine selector and original numeric
 constant/reduction assumptions remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

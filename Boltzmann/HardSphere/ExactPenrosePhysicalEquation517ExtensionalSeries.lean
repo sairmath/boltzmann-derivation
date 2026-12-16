@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517Series
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525526ExtensionalSums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517Series
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525526ExtensionalSums
 
 /-!
 # Paper-facing physical operator reindexing toward equation (5.17)
@@ -15,6 +17,8 @@ and both still-uninhabited bijection boundaries remain unchanged.  Concrete
 Definition-5.7 operator terms and the later Definition-3.3 averaging are not
 constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

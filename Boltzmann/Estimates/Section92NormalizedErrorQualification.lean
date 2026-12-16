@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92NormalizedRegularQualification
-import Boltzmann.Molecule.InitialGainErrorRepresentative
-import Boltzmann.Molecule.InitialGainTruncationRepresentative
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Section92NormalizedRegularQualification
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
+public import Boltzmann.Molecule.InitialGainTruncationRepresentative
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Actual Proposition 10.1 candidates for both error classes
@@ -17,6 +19,8 @@ below is proved on these candidates, not assumed on the original source.
 This is static qualification for a normalized-error I2 consumer, not the
 production of its operation word, estimate (9.51), or an integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem clauseDAt_iff_original
     else ∃ previous : AtomLayer original.molecule.data.layers.bounds,
       original.molecule.data.Definition320ClauseDAbove layer previous) ↔ _
   by_cases bottom : layer = original.molecule.data.layers.bounds.bottom
-  · simp only [if_pos bottom]
+  · simp only [ite_eq_left bottom]
     unfold InitialGainSet.Definition320ClauseDBottom
     change (∀ line ∈ original.molecule.data.layers.linesCrossingAt
         original.molecule.data.layers.bounds.bottom,
@@ -101,7 +105,7 @@ theorem clauseDAt_iff_original
         (normalizedSource original lowest forest candidate).gain.LineHasInitialSupport
           (normalizedSource original lowest forest candidate).molecule.wellFormed line) ↔ _
     simp only [lineHasInitialSupport_iff_original]
-  · simp only [if_neg bottom]
+  · simp only [ite_eq_right bottom]
 
 /-- The actual Ferr predicate retains every strictly lower clause and the
 original unique exceptional top component. -/

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedPenroseCoverage
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseConstruction
-import Boltzmann.Statistical.ContactBoundary
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedPenroseCoverage
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseConstruction
+public import Boltzmann.Statistical.ContactBoundary
 
 /-!
 # Physical factors for the concrete unordered Penrose output
@@ -44,6 +46,8 @@ is proved.  The statement is valid for the supplied fixed output, including
 empty finite carriers, and inserts no dimension or positive-particle-number
 premise beyond the paper caller's later requirements.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

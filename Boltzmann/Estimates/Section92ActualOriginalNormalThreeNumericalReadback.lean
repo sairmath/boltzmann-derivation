@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+module
+
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixBottomEnergy
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
 
 /-!
 # Numerical readback of the original normal-three fixed child
@@ -11,6 +13,8 @@ relative-speed norm and parent bottom energy equal to free plus partner energy.
 The copied-set restriction is proved under that same native child measure.
 These are the source readers needed by HUB's same-gamma numerical CPS step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

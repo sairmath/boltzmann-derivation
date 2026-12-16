@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
 
 /-!
 # No degree-four pair in actual MAINTRUP core outputs
@@ -8,6 +10,8 @@ use exact shape transport. The actual greedy-triple first refinement has
 one atom by its literal two-stage decoders, and the second refinement is
 the actual fixed thirty-three output. No atomless data is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -145,7 +149,7 @@ theorem Section15MaintrCoreStep.actual_noFortyFour
           rw [M.section15MaintrCore_selection_card S stateMap {r} rInside, Finset.card_singleton] at card
           have actualPair := paired
           simp only [ToyMainAction.atoms, ToyGreedyAction.atoms, Finset.insert_ne_empty,
-            if_false, ToyMainAction.refinement, ToyGreedyAction.refinement,
+            ite_false, ToyMainAction.refinement, ToyGreedyAction.refinement,
             List.dropLast_cons_cons, List.dropLast_singleton, List.map_cons, List.map_nil,
             MoleculeData.toyCutMacroExecution_singleton, ToyMainAction.entries, toyRefinementEntries,
             List.forall₂_cons] at actualPair

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceSectorConstructors
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceSectorConstructors
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
 
 /-!
 # Canonical bounded exact-sector constructors for Proposition 5.12
@@ -21,6 +23,8 @@ certified equation-(5.10) factorization: identifying its order factor with the
 literal paper `1_prec`, and identifying the candidate `allowedPrime` family
 with the paper-specific `AL'(F)` factors, remain separate obligations.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

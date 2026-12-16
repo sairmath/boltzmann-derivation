@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.Molecule.Labeling
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.Molecule.Labeling
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Associated transport operators from Definition 3.22
@@ -34,6 +36,8 @@ flow operator.  The signed operator multiplies this result by the literal
 factor `(-1) ^ |M|_O`; no pointwise absolute value is inserted into the
 operator denoted by `|(S o 1)_M|` in the paper.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

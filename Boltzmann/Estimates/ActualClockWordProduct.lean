@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualSelectedClockFamily
-import Boltzmann.Estimates.ActualTwoClockFamily
-import Boltzmann.Estimates.ActualOrdinaryOClockFamily
-import Boltzmann.Estimates.ActualOrdinaryCClockFamily
-import Boltzmann.Estimates.ActualClockWindowFiniteFamily
-import Boltzmann.Estimates.ActualRetainedClockFamily
-import Boltzmann.Estimates.ActualRetainedCClockFamily
-import Boltzmann.Estimates.ActualUniformSpatialSectors
+module
+
+public import Boltzmann.Estimates.ActualSelectedClockFamily
+public import Boltzmann.Estimates.ActualTwoClockFamily
+public import Boltzmann.Estimates.ActualOrdinaryOClockFamily
+public import Boltzmann.Estimates.ActualOrdinaryCClockFamily
+public import Boltzmann.Estimates.ActualClockWindowFiniteFamily
+public import Boltzmann.Estimates.ActualRetainedClockFamily
+public import Boltzmann.Estimates.ActualRetainedCClockFamily
+public import Boltzmann.Estimates.ActualUniformSpatialSectors
 
 /-!
 # Exact native clock product through the complete actual selected word
@@ -23,6 +25,8 @@ No physical goodCount, legal-word coverage, sharp terminal classification
 or epsilon-uniformity is asserted. Original graphs, fields and clocks are
 not recentered; only the terminal numerical volume is center-independent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

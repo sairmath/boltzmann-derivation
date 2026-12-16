@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeIsoRootPresentation
-import Boltzmann.Molecule.Section14RootChildMolecule
+module
+
+public import Boltzmann.Molecule.Section14TreeIsoRootPresentation
+public import Boltzmann.Molecule.Section14RootChildMolecule
 
 /-! # Proposition 14.4: original isomorphisms preserve the intrinsic child slots -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

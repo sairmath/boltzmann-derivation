@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightFactorization
-import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedUncheckedWeightFactorization
+public import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
 
 /-!
 # The exact ambient phase of each canonical normalized single
@@ -8,6 +10,8 @@ The existing canonical normalized single root coordinate is evaluated at
 the ambient label of its actual discarded root. This is the z_r in
 (5.58)--(5.63); no relabeling covariance or operator property is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyCutSecondConditions
-import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyCutSecondConditions
+public import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
 
 /-!
 # Complete components of the actual second free output
@@ -11,6 +13,8 @@ with the explicit two-cut graph map identifies the second free output's
 complete components with the original induced atom components. This is the
 carrier used for the strict upper outside piece in Remark 11.25(1).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

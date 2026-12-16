@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeAfterStageOne
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeAfterStageOne
 
 /-!
 # One original Stage 1 prefix followed by actual SELECT and upper cleanup
@@ -10,6 +12,8 @@ retained geometry and original-D goodness after removal of current weak
 seeds. Small-branch numerical facts are conclusions under the original
 weak-count and the produced state's restricted-Z0 tests.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

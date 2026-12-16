@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14TreeRootConvolution
-import Boltzmann.Estimates.Section14RootSeriesInterchange
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
+module
+
+public import Boltzmann.Estimates.Section14TreeRootConvolution
+public import Boltzmann.Estimates.Section14RootSeriesInterchange
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
 
 /-! # Proposition 14.4: the actual original-class series satisfies its quadratic root equation -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ theorem section14_actual_root_series_eq_quadratic (smallTime : 4096 * K * H < 1)
         else 0) := by
   simp_rw [section14TreeClassRootSum_eq_convolution]
   by_cases member : parameters.1 ∈ Set.Ioo 0 time
-  · simp only [if_pos member]
+  · simp only [ite_eq_left member]
     have each (kind : AtomKind) := (convolution_summable hd positiveLayers betaPositive largeLayers tau timeBudget
       previous inRange parameters.1 input measurable spatial finite smallTime
       (section14BoltzmannBranchPair kind rootPhase parameters).1
@@ -95,7 +99,7 @@ theorem section14_actual_root_series_eq_quadratic (smallTime : 4096 * K * H < 1)
     rw [tsum_mul_left]
     rw [convolution_tsum hd positiveLayers betaPositive largeLayers tau timeBudget previous inRange parameters.1
       input measurable spatial finite smallTime]
-  · simp only [if_neg member, mul_zero, Finset.sum_const_zero, tsum_zero]
+  · simp only [ite_eq_right member, mul_zero, Finset.sum_const_zero, tsum_zero]
 
 /-- The original input plus its actual positive original-tree series
 satisfies the physical signed C/O root equation. Finite/infinite integral

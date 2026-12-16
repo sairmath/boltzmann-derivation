@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Definition514FullRegularAssociatedMeasureProduct
-import Boltzmann.Molecule.Definition73FullRegularAssociatedSigmaFinite
-import Boltzmann.HardSphere.Definition514FullAssociatedEpsilonProduct
-import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Definition514FullRegularAssociatedMeasureProduct
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedSigmaFinite
+public import Boltzmann.HardSphere.Definition514FullAssociatedEpsilonProduct
+public import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Actual full regular lower integrals of component-local observables
@@ -28,6 +30,8 @@ not identify the complete source Delta distribution or physical-prescription
 indicator, insert a time restriction, or construct a general fixed-end
 integral. Original fullness remains explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

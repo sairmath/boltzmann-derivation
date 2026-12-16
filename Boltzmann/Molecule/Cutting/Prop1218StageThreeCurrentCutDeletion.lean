@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutDeletion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutDeletion
 
 /-!
 # Original deletion events and later degree in the actual Stage 3 cuts
@@ -14,6 +16,8 @@ port set and, using the existing degree law, the original later degree.
 Only the degree consumer requires regularity. These results do not yet
 transport pair shapes, original runs, or their complete tallies.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -165,7 +169,7 @@ theorem p1218_currentCut_newlyFixedPortsAt_sdiff
           (form.trans (M.portForm_of_intact later).symm)
       · have actual : ¬ N0.SegmentIntact R (N0.portEdge p) :=
           fun current => later (agree.mp current)
-        simp only [portForm, actual, later, if_false]
+        simp only [portForm, actual, later, ite_false]
         rfl
     constructor
     · rintro ⟨before, after⟩

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.HardSphere.SphereReflection
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.HardSphere.SphereReflection
 
 /-!
 # The native fixed-top C angular law in the original signed variables
@@ -19,6 +21,8 @@ The complete raw test is unchanged; in particular a signed clock window
 inside that test is not replaced or discarded. No source equality,
 conditional mass-one law or generic reversal framework is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -257,7 +261,7 @@ theorem lintegral_retainedFixedTopKernel_C_original_angular
             owners.1 output.2.1) owners.2 output.2.2),
           ((fixed first, second), output.1)))
   have htop : Measurable top := (topSplit hpath).symm.measurable.comp
-    (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id))
+    (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id))
   have hlines : Measurable (fun pair : PhasePoint d × (ℝ × (PhasePoint d × PhasePoint d)) =>
       Function.update (Function.update (top pair.1)
         owners.1 pair.2.2.1) owners.2 pair.2.2.2) := by fun_prop

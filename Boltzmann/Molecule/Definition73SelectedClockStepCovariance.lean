@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedClockRestoration
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockRestoration
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
 
 /-!
 # Finite restored-clock covariance of the actual and reduced next steps
@@ -22,6 +24,8 @@ There is no independence, contact support, kind, positive-radius, positive-
 dimension, unit-mass or compatibility premise. This is finite one-step
 covariance, not a selected clock-block law or a cut composition identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,9 +88,9 @@ theorem reducedLocal_restoreClocks (selected : Finset (Fin M.atomCount)) (epsilo
         (restoreClocks selection clocks history) =
       reducedLocalKernel schedule hpath presentations selected index epsilon history := by
   by_cases member : index ∈ selected
-  · simp only [reducedLocalKernel, if_pos member, Kernel.deterministic_apply]
+  · simp only [reducedLocalKernel, ite_eq_left member, Kernel.deterministic_apply]
     rfl
-  · simpa only [reducedLocalKernel, if_neg member] using
+  · simpa only [reducedLocalKernel, ite_eq_right member] using
       actualLocal_restoreClocks schedule hpath presentations index epsilon selection clocks history
 
 /-- Exact finite-clock covariance of the independently reduced step.

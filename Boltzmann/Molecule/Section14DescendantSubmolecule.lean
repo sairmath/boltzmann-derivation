@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14DescendantPrefixGeometry
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+module
+
+public import Boltzmann.Molecule.Section14DescendantPrefixGeometry
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
 
 /-!
 # Proposition 14.4: the actual standalone descendant submolecule
@@ -12,6 +14,8 @@ retained, while every synthetic empty spectator line is excluded. Its line
 carrier is exactly the original lines meeting the descendant set. No target
 well-formedness, connectedness, carrier equivalence or factorization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

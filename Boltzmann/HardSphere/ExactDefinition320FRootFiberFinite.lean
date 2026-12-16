@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
-import Boltzmann.HardSphere.Remark513Equation532BoundedRawIncidenceFiniteCode
-import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
-import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
-import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
-import Boltzmann.Molecule.FiniteEnumerationOfFinite
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+public import Boltzmann.HardSphere.Remark513Equation532BoundedRawIncidenceFiniteCode
+public import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
+public import Boltzmann.HardSphere.Remark513Equation532BoundedSingleLayerNormalizedFiniteCode
+public import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
+public import Boltzmann.Molecule.FiniteEnumerationOfFinite
 
 /-!
 # Track B, gates B2.2 and B2.3: finite corrected regular-F root fibers
@@ -30,6 +32,8 @@ the legacy `IsFRepresentative` carrier is used.
 This proves finiteness and supplies the enumeration record.  It proves no
 cardinality estimate, no equation (7.2), and no Proposition 7.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -180,7 +184,7 @@ theorem labeledMoleculeEquivalent_of_exactFRepresentativeCode_eq
   apply labeledMoleculeEquivalent_of_eq_data_of_rootLabels
   intro line hroot
   have hline := congrFun hlabels' line
-  simp only [dif_pos hroot, Option.some.injEq, Subtype.mk.injEq] at hline
+  simp only [dite_eq_left hroot, Option.some.injEq, Subtype.mk.injEq] at hline
   exact hline.symm
 
 /-! ## Encoding the fixed-root fiber -/

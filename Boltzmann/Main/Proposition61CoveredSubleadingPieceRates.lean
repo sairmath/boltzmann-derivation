@@ -1,4 +1,6 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseCoveredFiniteTreeError
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseCoveredFiniteTreeError
 
 /-!
 # The covered subleading payment reduced to its two named piece-rates
@@ -23,6 +25,8 @@ residual rate and the subleading own-Q rate); this module produces
 neither. It claims no numerical rate, no finite mass and no Proposition
 6.1 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

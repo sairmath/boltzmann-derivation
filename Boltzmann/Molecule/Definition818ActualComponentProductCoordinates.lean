@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualComponentCoordinates
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCoordinates
 
 /-!
 # Ordinary associated coordinates grouped by actual complete component
@@ -12,6 +14,8 @@ Fixed-end values remain external parameters. No fixed-end orientation,
 fullness, C/O-kind or dimension assumption is added, and no singular source
 factorization, physical restriction or native boundary volume is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -29,13 +33,13 @@ def dependentPiProdMeasurableEquiv {ι : Type*} (A B : ι → Type*)
     ((∀ index, A index) × (∀ index, B index)) ≃ᵐ
       (∀ index, A index × B index) where
   toEquiv := (Equiv.arrowProdEquivProdArrow ι A B).symm
-  measurable_toFun := measurable_pi_lambda _ fun index =>
+  measurable_toFun := Measurable.of_eval fun index =>
     ((measurable_pi_apply index).comp measurable_fst).prodMk
       ((measurable_pi_apply index).comp measurable_snd)
   measurable_invFun :=
-    (measurable_pi_lambda _ fun index =>
+    (Measurable.of_eval fun index =>
       measurable_fst.comp (measurable_pi_apply index)).prodMk
-    (measurable_pi_lambda _ fun index =>
+    (Measurable.of_eval fun index =>
       measurable_snd.comp (measurable_pi_apply index))
 
 /-- Finite dependent regrouping preserves the product measures themselves.

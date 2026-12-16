@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
 
 /-!
 # Actual C cross-pair velocity proximity and its perpendicular volume bound
@@ -27,6 +29,8 @@ zero-radius cases. A small epsilon gain requires dimension at least two
 and is separate. This is not the position/tube cases, other fixed
 orientations, ambient-AE transport, unrestricted Delta or complete P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -255,7 +259,7 @@ theorem retainedFixedBottom_bound_of_original_cross_velocity_support
           _ = 2 * R := (two_mul R).symm
       have member : v₂ ∈ region omega := ⟨speed₂, close⟩
       rw [show box time omega v₂ = C by
-        simp only [box, if_pos ht, if_pos member]]
+        simp only [box, ite_eq_left ht, ite_eq_left member]]
       calc
         _ ≤ ENNReal.ofReal (2 * R) * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)
@@ -265,14 +269,14 @@ theorem retainedFixedBottom_bound_of_original_cross_velocity_support
       (∫⁻ v₂ : Velocity d, box time omega v₂ ∂volume) ≤
         if time ∈ Set.Icc a b then C * V else 0 := by
     by_cases ht : time ∈ Set.Icc a b
-    · simp only [box, if_pos ht]
+    · simp only [box, ite_eq_left ht]
       calc
         _ = C * volume (region omega) := by
           simpa only [Set.indicator_apply] using
             lintegral_indicator_const (μ := (volume : Measure (Velocity d)))
               (region_measurable omega) C
         _ ≤ C * V := mul_le_mul' le_rfl (region_volume omega)
-    · simp only [box, if_neg ht, lintegral_zero]
+    · simp only [box, ite_eq_right ht, lintegral_zero]
       exact le_rfl
   let K : ℝ≥0∞ := C * volume (Set.Icc a b) *
     HardSphere.collisionSphereMeasure d Set.univ * V

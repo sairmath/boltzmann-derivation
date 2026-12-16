@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Separation after an actual binary collision
@@ -13,6 +15,8 @@ interval, including both endpoints. This does not assert the same result
 for a different pair that happens to be in contact at that collision time.
 The latter distinction matters for the non-strict assertion in Remark 4.2.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

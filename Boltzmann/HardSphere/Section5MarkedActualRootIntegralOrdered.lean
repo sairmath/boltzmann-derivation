@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeOrdered
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeOrdered
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Actual marked root integrals under the ordered component map
@@ -11,6 +13,8 @@ without changing the associated-integral epsilon factor. Root labels and
 ambient root thresholds may change. No prescribed root slice, integrability
 premise or pointwise equation-(5.15) certificate is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

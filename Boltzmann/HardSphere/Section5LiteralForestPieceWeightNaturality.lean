@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5LiteralForestUnsignedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5LiteralForestUnsignedNaturality
 
 /-!
 # Naturality of the original literal-forest piece-product integral
@@ -11,6 +13,8 @@ piece-to-native nonroot chart can be used, in particular the literal-owner
 charts constructed by the original forest integral theorem. The boundary
 is transported only by the actual first-piece link isomorphism.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

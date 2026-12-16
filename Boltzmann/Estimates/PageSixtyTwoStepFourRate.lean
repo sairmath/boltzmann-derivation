@@ -1,7 +1,9 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Legacy page-62 Step-4 terminal wrapper after combinatorics-owner migration
@@ -34,6 +36,8 @@ allocation, Formulae package, high-dimensional estimate, uniform-time
 statement, or Theorem 1 conclusion.  It supplies no common-to-legacy map and
 derives no termwise fact from an aggregate inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

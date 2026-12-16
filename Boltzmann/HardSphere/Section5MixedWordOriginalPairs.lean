@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MixedWordDeletedEdgeCells
-import Boltzmann.HardSphere.Section5OriginalContactEdgeCells
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordDeletedEdgeCells
+public import Boltzmann.HardSphere.Section5OriginalContactEdgeCells
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # Mixed-word O atoms recover the original selected edge pairs
@@ -9,6 +11,8 @@ Every selected overlap gives its literal chronological O atom. The same
 actual deletion and terminal isomorphism recover both of its original
 incoming edges, using their actual contact time cells and particle names.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ChronologicalMixedWord
@@ -96,7 +100,7 @@ theorem originalWordOverlapAtom_pair_read
       rw [physicalCollisionWordRawIncidence_port_owner, Equiv.symm_apply_apply]
       cases slot <;>
         simp only [physicalCollisionWordParticipant, originalEventWord_get, event,
-          Equiv.apply_symm_apply, originalEventPair, original, Bool.false_eq_true, if_false, if_true]
+          Equiv.apply_symm_apply, originalEventPair, original, Bool.false_eq_true, ite_false, ite_true]
     · apply incomingEdge_mem_timeCell (wellFormed Word Kinds ell).linePathWellFormed
         (fun current => (times (Events ((physicalCollisionWordAtomEquivIdentity Word).symm current)) : ℝ))
         (fun parent child related => NNReal.coe_lt_coe.mpr

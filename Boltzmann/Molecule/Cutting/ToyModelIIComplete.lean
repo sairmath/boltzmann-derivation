@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
-import Boltzmann.Molecule.Cutting.ToyModelIIUpper
-import Boltzmann.Molecule.Cutting.ToyMainTermination
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
+public import Boltzmann.Molecule.Cutting.ToyModelIIUpper
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
 
 /-!
 # Proposition 11.19: the complete two-phase toy Model II algorithm
@@ -10,6 +12,8 @@ realized incidence carrier. The original remaining upper tree is then
 processed by actual 3COMPUP. All phase states, atom maps and operation order
 remain explicit in the resulting chronological record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,15 +66,11 @@ theorem toy_proposition1119 (M : RawIncidence)
       (M.toyFreePiece D).toyReverse.toyUpCount (M.toyFreePiece D).PieceIsFour lower +
         M.toyUpCount M.PieceIsFour (upper.map fun e => (e.1.up, e.2)) := by
     simp [toyModelIIOutputs, toyModelIIOutputFour, toyUpCount, List.filter_map, Function.comp_def]
-    apply congrArg₂ Nat.add <;> apply congrArg List.length <;> apply List.filter_congr <;>
-      intro entry _ <;> exact decide_eq_decide.mpr Iff.rfl
   have h33 : ((M.toyModelIIOutputs D lower upper).filter fun entry =>
       M.toyModelIIOutputThirtyThree D entry).length =
       (M.toyFreePiece D).toyReverse.toyUpCount (M.toyFreePiece D).PieceIsThirtyThree lower +
         M.toyUpCount M.PieceIsThirtyThree (upper.map fun e => (e.1.up, e.2)) := by
     simp [toyModelIIOutputs, toyModelIIOutputThirtyThree, toyUpCount, List.filter_map, Function.comp_def]
-    apply congrArg₂ Nat.add <;> apply congrArg List.length <;> apply List.filter_congr <;>
-      intro entry _ <;> exact decide_eq_decide.mpr Iff.rfl
   refine ⟨lower, lowerFin, upper, hlower, hlowerFin, hupper, ?_, ?_, ?_, ?_⟩
   · intro entry he hne
     rcases List.mem_append.mp he with he | he
@@ -89,7 +89,7 @@ theorem toy_proposition1119 (M : RawIncidence)
     have hLower : (lower.filter fun entry =>
         atom ∈ M.toyModelIIOutputAtoms D (.inl entry)).length = if atom ∈ D then 1 else 0 := by
       by_cases hd : atom ∈ D
-      · rw [if_pos hd]
+      · rw [ite_eq_left hd]
         have hh := hlowerAtoms ⟨atom, hd⟩
         have heq : (lower.filter fun entry =>
             atom ∈ M.toyModelIIOutputAtoms D (.inl entry)).length =
@@ -102,7 +102,7 @@ theorem toy_proposition1119 (M : RawIncidence)
           have hm := M.toyModelIIOutput_lower_mem D entry ⟨atom, hd⟩
           by_cases hc : (M.toyFreeAtomEquiv D).symm ⟨atom, hd⟩ ∈ entry.2 <;> simp [hm, hc]
         exact heq.trans hh
-      · rw [if_neg hd]
+      · rw [ite_eq_right hd]
         have hempty : lower.filter (fun entry =>
             atom ∈ M.toyModelIIOutputAtoms D (.inl entry)) = [] := by
           apply List.filter_eq_nil_iff.mpr
@@ -122,8 +122,8 @@ theorem toy_proposition1119 (M : RawIncidence)
     have hcover : atom ∈ U ∪ D := hmodel.1.cover.symm ▸ Finset.mem_univ atom
     rcases Finset.mem_union.mp hcover with hu | hd
     · have hd : atom ∉ D := fun hd => Finset.disjoint_left.mp hmodel.1.disjoint hu hd
-      simp only [hu, hd, if_true, if_false, Nat.zero_add]
+      simp only [hu, hd, ite_true, ite_false, Nat.zero_add]
     · have hu : atom ∉ U := fun hu => Finset.disjoint_left.mp hmodel.1.disjoint hu hd
-      simp only [hu, hd, if_true, if_false, Nat.add_zero]
+      simp only [hu, hd, ite_true, ite_false, Nat.add_zero]
 
 end Boltzmann.Molecule.RawIncidence

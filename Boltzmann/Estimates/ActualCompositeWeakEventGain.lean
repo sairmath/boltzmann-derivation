@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualCompositeWeakEvent
-import Boltzmann.Estimates.OriginalWeakVelocityEventGain
-import Boltzmann.Estimates.ActualOneFixedTimeLogGain
-import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
-import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
+module
+
+public import Boltzmann.Molecule.ActualCompositeWeakEvent
+public import Boltzmann.Estimates.OriginalWeakVelocityEventGain
+public import Boltzmann.Estimates.ActualOneFixedTimeLogGain
+public import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
+public import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
 
 /-!
 # The actual one-C-atom composite (9.14) gain
@@ -22,6 +24,8 @@ Cv. One further log power absorbs eleven. This result is C-only; it does
 not include the forbidden O serial events or assert any O gain, different
 fixed orientation, ambient-essential-norm trace or full-paper closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

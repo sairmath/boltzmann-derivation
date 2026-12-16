@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
 
 /-!
 # Current free full components charge to original selected components
@@ -14,6 +16,8 @@ membership along original paths. Distinct native full components thus
 have distinct original component representatives. No intactness or
 component-count bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75AtomKindRetag
-import Boltzmann.Molecule.Definition75SmallestOAtomInheritedSchedule
+module
+
+public import Boltzmann.Molecule.Definition75AtomKindRetag
+public import Boltzmann.Molecule.Definition75SmallestOAtomInheritedSchedule
 
 /-!
 # Proposition 7.5: the kind-neutral smallest-atom structural bridge
@@ -18,6 +20,8 @@ does not assert an O-deletion from a source whose removed atom is C, identify
 collision and overlap kernels, compare trajectory indicators, or prove
 equations (7.13)/(7.15) or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

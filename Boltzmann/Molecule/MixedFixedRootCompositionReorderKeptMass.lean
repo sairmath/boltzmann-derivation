@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
-import Boltzmann.Molecule.ActualMixedTwoUnitKernel
-import Boltzmann.Molecule.Definition73CollisionJointReversal
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
+public import Boltzmann.Molecule.ActualMixedTwoUnitKernel
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
 
 /-!
 # The kept `{2}` leaves of a co-spine have normalized mass at most one
@@ -29,6 +31,8 @@ fiber at the one atom, each zero or a Dirac mass.
 Not claimed: a mass identity, a lower bound, any statement for the normal
 `{3}` or isolated leaves, or any transfer from an ambient AE statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

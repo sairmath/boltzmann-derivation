@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildSourceReadback
+module
+
+public import Boltzmann.Molecule.ActualFixedChildSourceReadback
 
 /-!
 # Actual second-cut splitting of first-fixed union untouched stars
@@ -8,6 +10,8 @@ decides the two subtypes, including isolated empty ends. Parent copy fibers
 and the actual new-chain family are unchanged. All tests remain correlated;
 no probability normalization, fresh root or positive dimension is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,11 +84,11 @@ theorem childUntouchedJoin_fixed (pair : (XF → PhasePoint d) × (XX → PhaseP
   congrFun (congrArg Prod.snd
     ((childUntouchedSplit data wf selection childSelection d).apply_symm_apply pair)) edge
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance secondFixedVolume_sigmaFinite : SigmaFinite (volume : Measure (XX → PhasePoint d)) := by
+instance secondFixedVolume_sigmaFinite : SigmaFinite (volume : Measure (XX → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

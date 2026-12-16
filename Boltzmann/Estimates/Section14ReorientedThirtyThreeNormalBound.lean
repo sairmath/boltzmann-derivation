@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14AllBottomThirtyThreeNormalBound
-import Boltzmann.Estimates.Section14MixedThirtyThreeNormalBound
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Section14AllBottomThirtyThreeNormalBound
+public import Boltzmann.Estimates.Section14MixedThirtyThreeNormalBound
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Normal and good bounds on the SAME reoriented actual 33A kernel
@@ -11,6 +13,8 @@ chosen before all tests retains both the proved ordinary bound and gain;
 original joint choice independence retains the complete original joint law.
 Consumer: normal and selected actual 33A factors in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814GeneralCutProfileKernelComposition
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutProfileKernelComposition
 
 /-!
 # Actual finite cut trees for ordinary profile laws
@@ -20,6 +22,8 @@ This is a finite-tree ordinary-profile result. It asserts no native
 singular mixed-fixed contraction, distributional limit interchange,
 exhaustion, deletion step, or unrestricted Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

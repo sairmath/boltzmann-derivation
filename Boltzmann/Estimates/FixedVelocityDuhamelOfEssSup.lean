@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.FixedVelocityGaussianCollision
-import Boltzmann.Estimates.FixedVelocityDuhamelIntegrability
+module
+
+public import Boltzmann.Estimates.FixedVelocityGaussianCollision
+public import Boltzmann.Estimates.FixedVelocityDuhamelIntegrability
 
 /-!
 # Original Duhamel formula at every fixed velocity and almost every position
@@ -26,6 +28,8 @@ spatial regularity, cover, finite ordinary norm, or assumed Duhamel/time-L1
 premise is used. The position exception may depend on the chosen velocity
 and target time; no common-all-velocity or common-all-time event is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

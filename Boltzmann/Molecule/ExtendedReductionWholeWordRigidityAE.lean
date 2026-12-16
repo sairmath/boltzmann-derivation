@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedReductionWholeWordRigidity
-import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
-import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionWholeWordRigidity
+public import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+public import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 
 /-!
 # Uniform rigidity of every admitted physical open-gap collision word
@@ -29,6 +31,8 @@ opposite orientations may still describe the same collision. No disjoint
 partition, support measurability or full selected-flow integral law is
 inferred. Incoming query events and both closed-window endpoints remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -137,7 +141,7 @@ theorem ae_extendedReduction_physicalOpenGapBranch_eq_query_and_length_le
       (definition73PhysicalLineClockMeasurableEquiv
         r.lineParticleEquiv r.realClockOrigin initial) := by
     simpa only [definition73PhysicalOpenGapCollisionWordBranch_source,
-      Set.mem_preimage, Set.mem_setOf_eq] using member
+      Set.mem_preimage, Set.mem_ofPred_eq] using member
   obtain ⟨length, output⟩ := rigid certificate r schedule presentations monotone
     query queryIn count bounded cut word admitted
   refine ⟨length.trans_le bounded, ?_⟩

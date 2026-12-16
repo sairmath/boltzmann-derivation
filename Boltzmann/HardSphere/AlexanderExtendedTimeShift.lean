@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # Genuine time translation of extended hard-sphere certificates
@@ -8,6 +10,8 @@ essential to recover a collision at the new endpoint from its right-hand
 velocity jump. The governing rule is the constant-true Definition 4.1 rule;
 no restart invariance is claimed for arbitrary history-dependent rules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,7 +138,7 @@ theorem AdmissibleTrajectory.timeShift {d N : ℕ} {ε : ℝ} {γ : RawTrajector
     have he : velocityDiscontinuityTimes (alexanderRawTrajectoryTimeShift γ s) =
         (fun u : ℝ≥0 => s + u) ⁻¹' velocityDiscontinuityTimes γ := by
       ext t
-      simp only [velocityDiscontinuityTimes, Set.mem_setOf_eq, Set.mem_preimage,
+      simp only [velocityDiscontinuityTimes, Set.mem_ofPred_eq, Set.mem_preimage,
         VelocityDiscontinuousAt]
       apply exists_congr
       intro i

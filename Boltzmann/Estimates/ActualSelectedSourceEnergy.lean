@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedSourceReadback
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.InjectiveEnergyCancellation
+module
+
+public import Boltzmann.Molecule.ActualSelectedSourceReadback
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.InjectiveEnergyCancellation
 
 /-!
 # Actual selected energy cancellation on the genuine regular source
@@ -21,6 +23,8 @@ components remain. There is no supplied collision, energy, readback or
 contraction law. This proves the (9.111) inequality on genuine original
 regular-contact states, not on arbitrary selected-only P9.9 assignments.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -95,9 +99,9 @@ theorem exists_selected_free_energy_le_original_and_bad
     rcases slots t with ⟨hSlot, fSlot, rSlot⟩
     rw [fSlot, hSlot, rSlot 0, rSlot 1]
     by_cases bottom : side t = .bottom
-    · simp only [if_pos bottom]
+    · simp only [ite_eq_left bottom]
       simpa only [add_comm] using localEnergy t
-    · simp only [if_neg bottom]
+    · simp only [ite_eq_right bottom]
       simpa only [add_comm] using (localEnergy t).symm
   have ledger : (∑ t : ↥selected, ‖f t‖ ^ 2) + (∑ t : ↥selected, ‖h t‖ ^ 2) =
       ∑ slot : ↥selected × Fin 2, ‖r slot‖ ^ 2 := by

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
 
 /-!
 # Literal original component identities for the actual Stage 4 remainder
@@ -9,6 +11,8 @@ whole-state connectivity between native atoms and their literal originals.
 Quotienting the decoder constructs an injection of native components into
 the original components, retaining their identities for cumulative budgets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # The original one-contact composite weak event
@@ -16,6 +18,8 @@ The later gain is C-only. For an O atom the printed serial exclusions
 would be necessary; no O gain is asserted by these event definitions.
 No source, support, integrability or boundary-nullity premise is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem measurableSet_event {M : RawIncidence} {d : ℕ} {atom : M.Atom}
       {state : Definition73AllEdgeRealAssociatedVariables d M |
         ∃ edge : M.Edge, edge ∈ M.edgesAtAtom atom ∧ edge ≠ p.bottomEdgeAtSlot 0 ∧
           ‖(state.1 edge).1 - center‖ ≤ radius} := by
-    simp only [Set.setOf_exists, Set.setOf_and]
+    simp only [Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         (measurableSet_le (by fun_prop) measurable_const))
@@ -96,13 +100,13 @@ theorem measurableSet_event {M : RawIncidence} {d : ℕ} {atom : M.Atom}
         ∃ edge edge' : M.Edge, edge ∈ M.edgesAtAtom atom ∧
           edge' ∈ M.edgesAtAtom atom ∧ edge ≠ edge' ∧
           ‖(state.1 edge).1 - (state.1 edge').1‖ ≤ radius} := by
-    simp only [Set.setOf_exists, Set.setOf_and]
+    simp only [Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
           (measurableSet_le (by fun_prop) measurable_const)))
   unfold event
-  simp only [Set.setOf_or]
+  simp only [Set.ofPred_or]
   exact (measurableSet_le (by fun_prop) measurable_const).union
     ((OriginalWeakVelocityEvent.measurableSet_event atom r).union (external.union pairs))
 

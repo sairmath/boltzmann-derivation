@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance
-import Boltzmann.HardSphere.Remark513Equation534UpperSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance
+public import Boltzmann.HardSphere.Remark513Equation534UpperSummability
 
 /-!
 # Upper-summability provenance for the paper-root actual source orbit
@@ -18,6 +20,8 @@ reduction, without using the ambient source-to-orbit identity being built.
 No coverage, full-flow inhabitant, positivity, or unconditional upper-series
 estimate is constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

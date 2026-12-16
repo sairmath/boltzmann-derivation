@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SharpDomainNoncompact
-import Boltzmann.Molecule.Definition812CutProfileOrderedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73SharpDomainNoncompact
+public import Boltzmann.Molecule.Definition812CutProfileOrderedIntegral
 
 /-!
 # Noncompact nonnegative tests in the original sharp-domain cut estimate
@@ -24,6 +26,8 @@ arbitrary fixed-end singular composition, general O-segment surgery,
 discontinuous physical-test equivalence or unrestricted Delta. The source
 and output epsilon factors are unchanged. See docs/NONCOMPACT_SHARP_DOMAIN_C547.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

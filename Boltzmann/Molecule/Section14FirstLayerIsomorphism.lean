@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FirstLayerNormalization
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerNormalization
 
 /-!
 # The first-layer change preserves the original class relation
@@ -9,6 +11,8 @@ relation: the original layer values are forced by their bounds and root
 predicates. No end decoration or original identity is forgotten. These
 maps are used to transport the actual leading-class sum through (14.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,11 +47,11 @@ private theorem single_code (M : LabeledMolecule)
       rw [form]
       intro impossible
       cases impossible
-    rw [if_neg notRoot]
+    rw [ite_eq_right notRoot]
     exact congrArg some (single_layer_value single layer)
   | rootSentinel =>
     have root : M.data.layers.IsRootLine line := form
-    rw [if_pos root]
+    rw [ite_eq_left root]
     rfl
 
 /-- An original labeled isomorphism induces an isomorphism of the actual

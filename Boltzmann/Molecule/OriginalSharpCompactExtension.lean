@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalPaperSupportCompactness
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import Boltzmann.Molecule.OriginalPaperSupportCompactness
+public import Mathlib.Topology.UrysohnsLemma
 
 /-!
 # A compact continuous base for the same original sharp-time test
@@ -18,6 +20,8 @@ all original edge coordinates, including fixed ends, all real clocks,
 arbitrary dimensions and empty carriers. The radius is any real number.
 No source, norm, measure, profile limit or prescribed-fiber claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

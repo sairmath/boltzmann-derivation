@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1218ActualNumericOriginalSource
-import Boltzmann.Estimates.Prop1218ActualCurrentNativeTail
-import Boltzmann.Estimates.Prop1218ActualNumericPrefixAppend
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1218ActualNumericOriginalSource
+public import Boltzmann.Estimates.Prop1218ActualCurrentNativeTail
+public import Boltzmann.Estimates.Prop1218ActualNumericPrefixAppend
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 
 /-!
 # One actual source and the same inner Q give an original-D band completion
@@ -12,6 +14,8 @@ same Q. Physical D is read from the prescribed current-N data; the original
 Reduction 1 and remaining alternative are still explicit upstream inputs.
 No extra cleanup or source selection occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

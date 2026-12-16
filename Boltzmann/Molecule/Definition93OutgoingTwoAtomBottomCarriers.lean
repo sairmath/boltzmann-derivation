@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Literal original bottom carriers for the outgoing two-atom orientation
@@ -23,6 +25,8 @@ The no-empty hypothesis is explicit: without it an isolated empty edge
 would remain in the original complementary bottom carrier. No empty
 carrier is silently discarded, and no singular cut formula is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

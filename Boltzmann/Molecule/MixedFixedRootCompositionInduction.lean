@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionSteps
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionSteps
 
 /-!
 # Co-spine composition by induction over the actual cut tree
@@ -22,6 +24,8 @@ sources with fixed roots (Section 14.3), cut trees that are not co-spines,
 or any quantitative estimate.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -35,7 +39,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantSurfaceFlux
+module
+
+public import Boltzmann.Molecule.Section14DescendantSurfaceFlux
 
 /-! # Proposition 14.4: literal original flux factors into the two actual branches -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,7 +117,7 @@ theorem section14OriginalBranchPrefixFlux_step (slot : Fin 2) (epsilon : ℝ)
         slot epsilon (index.val + 1) base parameters occupied,
         branchFlux_none M uniqueRoot connected hasAtom allDescendants rhoZero schedule presentations
         slot epsilon index.val _ parameters occupied]
-      simp only [section14OriginalChildDescendants, occupied, Finset.notMem_empty, if_false, mul_one]
+      simp only [section14OriginalChildDescendants, occupied, Finset.notMem_empty, ite_false, mul_one]
   | some child =>
       rw [branchFlux_some M uniqueRoot connected hasAtom allDescendants rhoZero schedule presentations
         slot epsilon (index.val + 1) base parameters child occupied,
@@ -168,9 +172,9 @@ theorem section14OriginalTreeSurfaceRealization_branch_flux (epsilon : ℝ)
         by_cases first : (originalOrder).atomAt index ∈ (childAtoms) 0
         · have second : (originalOrder).atomAt index ∉ (childAtoms) 1 :=
             fun member => Finset.disjoint_left.mp split.1 first member
-          simp only [weight, if_pos first, if_neg second, mul_one]
+          simp only [weight, ite_eq_left first, ite_eq_right second, mul_one]
         · have second := (Finset.mem_union.mp belongs).resolve_left first
-          simp only [weight, if_neg first, if_pos second, one_mul]
+          simp only [weight, ite_eq_right first, ite_eq_left second, one_mul]
       have firstStep := M.section14OriginalBranchPrefixFlux_step uniqueRoot connected hasAtom allDescendants rhoZero
         schedule presentations 0 epsilon index before base parameters
       have secondStep := M.section14OriginalBranchPrefixFlux_step uniqueRoot connected hasAtom allDescendants rhoZero

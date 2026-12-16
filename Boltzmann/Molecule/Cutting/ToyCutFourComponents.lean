@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyDownFourComponents
-import Boltzmann.Molecule.Cutting.ToyCutUpActual
-import Boltzmann.Molecule.Cutting.ToyCutDownActual
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDownFourComponents
+public import Boltzmann.Molecule.Cutting.ToyCutUpActual
+public import Boltzmann.Molecule.Cutting.ToyCutDownActual
 
 /-!
 # Four bounds on the actual outputs of the same supplied runs
@@ -11,6 +13,8 @@ the global trace bounds to these counters keeps the supplied run and action
 encoding, including on disconnected inputs. No new componentwise runs are
 selected, and NoTwo remains explicit in the actual shape transfer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

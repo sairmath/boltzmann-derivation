@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
-import Boltzmann.Molecule.AllLineAtomPrefixClassification
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPortEdges
+public import Boltzmann.Molecule.AllLineAtomPrefixClassification
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # Actual original-prefix edge forms under explicit original fullness
@@ -28,6 +30,8 @@ identification, uncapped Footnote-6 layer equality, semantic oracle
 acceptance or terminal-germ identification is asserted. Initial links
 are outside the atom-incidence sub-molecule certificate, not erased.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

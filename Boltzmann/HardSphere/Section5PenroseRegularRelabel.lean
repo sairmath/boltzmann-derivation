@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PenroseRelabelOrder
-import Boltzmann.Combinatorics.RootedPenroseComponentOrder
-import Boltzmann.Combinatorics.RootedPenroseCarrierChosenRegime
+module
+
+public import Boltzmann.HardSphere.Section5PenroseRelabelOrder
+public import Boltzmann.Combinatorics.RootedPenroseComponentOrder
+public import Boltzmann.Combinatorics.RootedPenroseCarrierChosenRegime
 
 /-!
 # Actual regular Penrose forests and allowed sets under physical relabeling
@@ -11,6 +13,8 @@ base. A temporary pulled-back order permits reuse of the existing carrier
 renaming theorems. The proved component-order locality then compares that
 order with the original source order; no global order condition is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

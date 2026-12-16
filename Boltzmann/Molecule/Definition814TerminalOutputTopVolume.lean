@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814TerminalOutputComplementTop
+module
+
+public import Boltzmann.Molecule.Definition814TerminalOutputComplementTop
 
 /-!
 # Native top volume on the actual terminal cut outputs
@@ -14,6 +16,8 @@ This concerns native top volume only, not a singular contact/source measure
 or the full cut-measure identity. No original fixed-top-only condition is
 needed for this native complementary-coordinate result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -187,7 +191,7 @@ theorem terminalOutputComplementTopSplit_symm_fixed
   rw [MeasurableEquiv.apply_symm_apply] at readback
   exact readback.symm
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

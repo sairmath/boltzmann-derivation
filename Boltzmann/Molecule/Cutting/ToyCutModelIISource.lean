@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIIComplete
-import Boltzmann.Molecule.Cutting.ToyCutMainSource
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIComplete
+public import Boltzmann.Molecule.Cutting.ToyCutMainSource
 
 /-!
 # Exact original-source inputs for the same actual Model II branches
@@ -12,6 +14,8 @@ premise. Empty H0 also gives zero input links; both actual branches retain
 zero links. The original ToyModelII and support-wide goodness remain
 explicit. No geometric or goodness condition is inferred merely from F.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

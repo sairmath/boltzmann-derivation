@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderWellDefinedness
-import Boltzmann.HardSphere.AlexanderFiniteRationalRepresentation
+module
+
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
+public import Boltzmann.HardSphere.AlexanderFiniteRationalRepresentation
 
 /-!
 # Fixed-time nullity for the constructed modified dynamics
@@ -14,6 +16,8 @@ The governing property need not be measurable for this null-preimage
 statement. No measurable-flow or volume-preservation claim is inferred
 from a potentially nonmeasurable state-dependent branch selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

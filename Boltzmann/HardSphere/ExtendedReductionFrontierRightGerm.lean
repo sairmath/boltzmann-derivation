@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedReductionEventCompleteness
-import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
-import Boltzmann.Molecule.AssociatedReductionCollisionContact
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionEventCompleteness
+public import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
+public import Boltzmann.Molecule.AssociatedReductionCollisionContact
 
 /-!
 # The actual E post-event frontier is the genuine outgoing right limit
@@ -25,6 +27,8 @@ phase tuple limit in the reduction's OWN physical labels and absolute
 clock. No right-germ, phase alignment, strict window, separation, E/O
 comparison, governed-word converse or measurable branch partition is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

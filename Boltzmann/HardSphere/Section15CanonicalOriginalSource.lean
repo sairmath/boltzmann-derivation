@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.HardSphere.TruncatedDynamics
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.HardSphere.TruncatedDynamics
 
 /-!
 # A constructed prescribed source on the ORIGINAL canonical trajectory
@@ -18,6 +20,8 @@ pointwise qualifiers. No AE statement is specialized, no reduction or label
 agreement is assumed, and no nongrid or terminal-collision extension is made.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -33,7 +37,7 @@ private theorem originalGrid_prescribedLayerTimeWindow
       layerTimeWindow tau layer := by
   rw [associatedTransportTime_eq_reductionHorizon_of_ellLo_eq_one firstLayer]
   by_cases earlier : layer.1 < data.layers.bounds.ellHi
-  · simp only [prescribedLayerTimeWindow, earlier, if_pos]
+  · simp only [prescribedLayerTimeWindow, earlier, ite_eq_left]
   · have last : layer.1 = data.layers.bounds.ellHi :=
       le_antisymm (AtomLayer.le_upper layer) (le_of_not_gt earlier)
     simp only [prescribedLayerTimeWindow, layerTimeWindow, reductionHorizon, last, ite_self]

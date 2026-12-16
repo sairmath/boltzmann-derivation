@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftEndTransport
-import Boltzmann.Molecule.Section14GraftEdgeFibers
+module
+
+public import Boltzmann.Molecule.Section14GraftEndTransport
+public import Boltzmann.Molecule.Section14GraftEdgeFibers
 
 /-! # Proposition 14.4: the complete original unique-end certificate for the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

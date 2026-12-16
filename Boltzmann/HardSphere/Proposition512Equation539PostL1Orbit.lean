@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539LinearOperatorPostL1
-import Boltzmann.HardSphere.Remark513Equation532PhysicalChartedDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539LinearOperatorPostL1
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalChartedDefinition511
 
 /-!
 # Equation-(5.39) post-L1 endpoint on the Remark-5.13 physical orbit
@@ -25,6 +27,8 @@ legacy signed exact-error branch retains its explicit compatibility inputs.
 Both branches begin after the equation-(5.38) tail collapse; this file does
 not identify the original coupled placement series with the post-`L1` orbit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -217,7 +221,7 @@ theorem
       else 0) /
           (↑((Quotient.out index.1).1.data.incidence.particleLineNumber -
             s).factorial : ℝ) = _
-    rw [dif_pos representative.2]
+    rw [dite_eq_left representative.2]
   change
     definition48InverseFactorialReal
         ((Quotient.out index.1).1.data.incidence.particleLineNumber - s) *

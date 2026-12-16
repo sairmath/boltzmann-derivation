@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # The literal original fixed boundary of a whole {33} molecule
@@ -15,6 +17,8 @@ The proof does not remove isolated empty edges, assume seven edges or a
 unique bond, or assert a branch orientation, source law or analytic bound.
 In particular it is valid before the remaining {33A} orientation analysis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

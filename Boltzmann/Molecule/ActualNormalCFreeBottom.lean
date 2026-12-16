@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCLineInjective
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Molecule.ActualNormalCLineInjective
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Actual free-bottom inheritance for the co-singleton last-site cut
@@ -16,6 +18,8 @@ additional geometric hypothesis is imposed. These are finite endpoint
 and raw bottom-reader identities for the ACTUAL free co-singleton output.
 They do not yet identify its complete cut raw state or copied fixed tuple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop132ChargeableLabels
-import Boltzmann.Molecule.Cutting.Prop132CleanupStepLabels
-import Boltzmann.Molecule.Cutting.Prop132UpperLoop
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ChargeableLabels
+public import Boltzmann.Molecule.Cutting.Prop132CleanupStepLabels
+public import Boltzmann.Molecule.Cutting.Prop132UpperLoop
 
 /-!
 # Actual chargeable-label loss on the whole original upper loop
@@ -10,6 +12,8 @@ compose through the canonical endpoints of the same recorded rounds.
 Summing the resulting actual step inequalities uses the upper Run's own
 Four and 33A counters.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

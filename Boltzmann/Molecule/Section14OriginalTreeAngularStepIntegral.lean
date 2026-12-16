@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularContinuation
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularContinuation
 
 /-!
 # Section 14: the actual angular step with all earlier free inputs retained
@@ -8,6 +10,8 @@ pair and previous-background substitutions therefore put the entire native
 joint test into the same complete continuation for every earlier tuple.
 The earlier law remains the existing actual backwardPrefixKernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

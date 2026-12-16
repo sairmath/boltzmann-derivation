@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactor
-import Boltzmann.HardSphere.Definition529AllowedPrimeOwnerProduct
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactor
+public import Boltzmann.HardSphere.Definition529AllowedPrimeOwnerProduct
 
 /-!
 # The original AL-prime multiplier as a product of actual local factors
@@ -22,6 +24,8 @@ selected local AL-prime boundary, local prescribed flow, certified-order
 factorization, or complete operator identity is asserted. Empty owner
 fibers contribute one without an additional nonemptiness hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

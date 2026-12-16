@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # Complete end fibers of an actual oriented traversal
@@ -13,6 +15,8 @@ determine both complete end fibers as their precise boundary singletons.
 Each result only needs the opposite boundary to be nonempty. No nodup,
 line-end/path well-formedness, acyclicity, or target uniqueness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

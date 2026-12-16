@@ -1,22 +1,24 @@
-import Boltzmann.Estimates.Prop1217ActualWeakAtomPortWitnessSplitting
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileTerminalDispatch
-import Boltzmann.Estimates.Prop97ActualLeafBranchReplayWord
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop1217ActualSparsePhysicalReaders
-import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217ActualWeakAtomPortWitnessSplitting
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileTerminalDispatch
+public import Boltzmann.Estimates.Prop97ActualLeafBranchReplayWord
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop1217ActualSparsePhysicalReaders
+public import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
 
 /-!
 # Uniform weak charges on a genuine fallback cell of the same tally
@@ -27,6 +29,8 @@ Both charge maps use the supplied complete tally and its actual history;
 neither classifier chooses a new cutting. Quantitative statements below
 are point-quantified. Empty restrictions do not assert a density budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -186,7 +190,7 @@ private theorem uniform_atom_count {M : RawIncidence} {d : ℕ}
       step n ∈ T.steps ∧ (step n).2 = {n} ∧
         ∀ i, T.steps[i]? = some (step n) → ctx.IsGood ((q1217TallyComponents T).take i)
           ((CutComponent.remainderOf M (step n).1).piece (step n).2) := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness n member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness n member)
   have injective : Set.InjOn step (atoms : Set M.Atom) := by
     intro a ha b hb equal
     exact Finset.singleton_inj.mp ((facts a ha).2.1.symm.trans
@@ -269,7 +273,7 @@ private theorem uniform_pair_count {M : RawIncidence} {d : ℕ}
         (step pair).2 = {b} ∧ a ∉ (step pair).1 ∧
         M.pieceDegree (step pair).1 {b} b = 3 ∧
         M.CutPrecedes (q1217StepsCutTree M T.steps) {a} {b} := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness pair member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness pair member)
   have injective : Set.InjOn step (pairs : Set (Finset M.Atom)) := by
     intro pair member other inOther equal
     obtain ⟨_, a, b, pairEq, weak, single, removed, degree, _⟩ := facts pair member

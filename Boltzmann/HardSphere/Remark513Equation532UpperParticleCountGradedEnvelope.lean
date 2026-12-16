@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
 
 /-!
 # Particle-count graded envelope for the equation-(5.32) upper class sum
@@ -24,6 +26,8 @@ different signed grand-canonical particle-tail series from Definition 4.8.
 There is currently no exact reindexing and termwise comparison from that
 series to these unsigned equation-(5.32) class fibers.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

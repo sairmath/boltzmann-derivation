@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateScales
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateScales
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The original selected path scales with a strict goodness gap
@@ -9,6 +11,8 @@ epsilon bound preserves all original parameter identities, source caps,
 actual choices and literal counts on the same candidate. The additional gap
 is the actual scheduled atom gap because its atom count is 4m+3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

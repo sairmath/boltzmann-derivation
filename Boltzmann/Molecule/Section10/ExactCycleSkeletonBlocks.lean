@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.ExactCycleMaximalSegments
+module
+
+public import Boltzmann.Molecule.Section10.ExactCycleMaximalSegments
 
 /-!
 # Actual layer C-skeleton bonds forming a genuine original cycle
@@ -9,6 +11,8 @@ same literal segment identity. Both original C-endpoints lie on the cycle
 and belong to the exact cluster of one actual C-atom of that cycle.
 The previously proved disjoint finite edge partition supplies coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

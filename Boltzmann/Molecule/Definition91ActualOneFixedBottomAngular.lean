@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # The normalized original one-fixed-bottom angular formula
@@ -21,6 +23,8 @@ every parameter value. The exact four-edge shape excludes extra empty-edge
 spectators. This is an identity for the existing regular retained source,
 not unrestricted Delta, native cut composition or Proposition 6.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -105,7 +109,7 @@ theorem lintegral_retainedFixedBottomKernel_normalized_angular
   have hseed : Measurable seed :=
     measurable_definition73BottomSeed.comp
       ((bottomSplit d M).symm.measurable.comp
-        (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id)))
+        (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id)))
   let test : PhasePoint d × Definition73LocalPhaseTimeOutput d → ℝ≥0∞ :=
     fun pair => Q (presentation.updateAllEdgePhaseTimeState (seed pair.1) pair.2)
   have htest : Measurable test :=

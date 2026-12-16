@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualPrefixRestrictionSupportB
-import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixRestrictionSupportB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
 
 /-!
 # The clock bound and the time domain on the support of the actual extended prefix lift
@@ -29,6 +31,8 @@ source, exactly as `covered_speed_gaussian_actual_prefix_restrictionB`.
 
 Nonclaims: no event mass, no integral bound, no new premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

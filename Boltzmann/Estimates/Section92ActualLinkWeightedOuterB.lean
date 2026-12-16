@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
-import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegralB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedPaymentB
+public import Boltzmann.Estimates.Section92ActualCoveredWordOuterIntegralB
 
 /-!
 # The outer integral of the extended word from a link-weighted sector bound
@@ -39,6 +41,8 @@ No weighted sector bound, no assignment of links to nodes and no near-event
 mass is proved here; no (9.78) product, (9.54) absorption or Proposition 9.7 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -164,7 +168,7 @@ private theorem measurableSet_originalEndRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (originalEndRadiusSector (d := d) X) := by
   unfold originalEndRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -429,6 +433,7 @@ private theorem measurePreserving_wordPartnerCoordinatesB
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 /-- **The outer integral of a link-weighted word-sector bound, at one lattice
 label.** The selected-angle integral of the end-radius masked word pairing of
@@ -516,9 +521,9 @@ theorem actual_word_end_radius_outer_of_weighted_sector_boundB
     funext obs
     by_cases inside : ∀ edge : ↥source.molecule.data.incidence.endEdges,
         ‖(obs.2.1 edge.1).2‖ ≤ X edge
-    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside]
-    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside,
-        if_false]
+    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside]
+    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside,
+        ite_false]
   suffices normalized :
       (∫⁻ theta, F theta ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
         C * Ybound * volume (ActualProjectedClockDomain.projectedDomain

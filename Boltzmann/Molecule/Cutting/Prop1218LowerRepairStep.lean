@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerPairSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerPairSelection
 
 /-!
 # Source-produced next repair in Definition 13.12(4)--(5)
@@ -8,6 +10,8 @@ distance-two triple only when no pair remains. Every nonproper state with
 the source single-loss geometry constructs one of these actual Runs,
 strictly decreases its carrier, and retains the same reference geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15NativeAtomComponent
+module
+
+public import Boltzmann.Molecule.Section15NativeAtomComponent
 
 /-!
 # Native connectedness implies atom ov-connectedness
@@ -9,6 +11,8 @@ atom in the single native component first excludes isolated empty edges.
 Every remaining edge has an actual incident port; the two incidences of
 one edge are either at the same atom or form its actual oriented bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
-import Boltzmann.Molecule.Cutting.Prop1215ActualYAttachment
-import Boltzmann.Molecule.Cutting.Prop1215OriginalYSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
+public import Boltzmann.Molecule.Cutting.Prop1215ActualYAttachment
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalYSource
 
 /-!
 # The actual selected Option 1 full-upper-component bound
@@ -16,6 +18,8 @@ premise is supplied. Both execution invariants are derived from reaches.
 Geometry, literal selected upper/Y identities, the P12.13 numerical input,
 and the existing forest/unique-attachment constructor inputs remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

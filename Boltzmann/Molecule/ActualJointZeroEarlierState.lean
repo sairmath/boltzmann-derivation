@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualJointZeroFold
-import Boltzmann.Molecule.ActualPartnerEarlierState
+module
+
+public import Boltzmann.Molecule.ActualJointZeroFold
+public import Boltzmann.Molecule.ActualPartnerEarlierState
 
 /-!
 # Actual later complementary zeros preserve the completed native prefix
@@ -18,6 +20,8 @@ No joint-zero fold equality is reproved here. These are pointwise readbacks,
 not a source-measure identity, legal-operation certificate, contact limit,
 or normalization of any singular native kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

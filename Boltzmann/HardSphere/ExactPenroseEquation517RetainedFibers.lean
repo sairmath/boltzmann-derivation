@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517Series
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517Series
 
 /-!
 # Retained-only fibers toward equation (5.17)
@@ -25,6 +27,8 @@ literal `F_Lambda^err` branch.  The `O_1` statements below are the pointwise
 operator lifting of the scalar inequality in Definition 1.6(7), and no such
 domination is inferred without its displayed termwise premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

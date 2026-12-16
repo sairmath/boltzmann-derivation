@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 
 /-!
 # Exact first contact-time matching from genuine open-gap constraints
@@ -23,6 +25,8 @@ them separately; no genericity assumption is silently added to an actual
 global theorem. This result does not identify the head pair, its ordering,
 its output, a recursive trajectory, or a disjoint word partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

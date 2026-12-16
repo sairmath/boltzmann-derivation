@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AtomFreeLineLifespanCoverageBoundary
+module
+
+public import Boltzmann.Molecule.AtomFreeLineLifespanCoverageBoundary
 
 /-!
 # The Definition-3.20 all-line lifespan coverage gap
@@ -15,6 +17,8 @@ paper-facing Definition 3.20 or Proposition 3.25: Table 3 and Proposition
 10.4(5) supply the intended nonempty-lifespan semantics that the legacy Lean
 predicate omits.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,14 +154,14 @@ private theorem emptyLineData_definition320ClauseDAt
       ∃ previous : AtomLayer bounds,
         (emptyLineData bounds).Definition320ClauseDAbove layer previous
   by_cases hbottom : layer = bounds.bottom
-  · rw [if_pos hbottom]
+  · rw [ite_eq_left hbottom]
     intro line hline
     change line ∈
       (emptyLineLayers bounds).linesCrossingAt bounds.bottom at hline
     rw [emptyLineLayers_linesCrossingAt_eq_empty bounds hlt bounds.bottom]
       at hline
     simp at hline
-  · rw [if_neg hbottom]
+  · rw [ite_eq_right hbottom]
     have hvalue_ne : layer.1 ≠ bounds.ellLo := by
       intro hvalue
       apply hbottom

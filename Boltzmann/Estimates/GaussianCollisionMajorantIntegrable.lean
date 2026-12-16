@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.GaussianCollisionMajorant
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMajorant
 
 /-!
 # Velocity integrability of the actual Gaussian collision majorant
@@ -12,6 +14,8 @@ Gaussian mass and first moments. The positive-part collision kernel and
 the ordinary unnormalized full-sphere surface measure are unchanged.
 It asserts neither whole-space integrability nor (A.5) nor Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

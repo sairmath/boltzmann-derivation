@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionContactSelector
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualCollisionContactSelector
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # A spectator contact at the genuine selected collision time is null
@@ -27,6 +29,8 @@ exceptional set uniform over all events remain separate obligations.
 No all-trajectory separation or Alexander conclusion is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -39,7 +43,7 @@ noncomputable section
 /- The nested product instance is the literal mathlib product constructor;
 its volume is definitionally the same pair-volume times phase-volume below.
 Naming it avoids repeated typeclass search through six Euclidean factors. -/
-private instance threePhaseMeasureSpace (d : ℕ) :
+instance threePhaseMeasureSpace (d : ℕ) :
     MeasureSpace ((PhasePoint d × PhasePoint d) × PhasePoint d) :=
   Measure.prod.measureSpace (α := PhasePoint d × PhasePoint d) (β := PhasePoint d)
 
@@ -52,7 +56,7 @@ private theorem freeTransport_position_contact_volume_zero
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -83,7 +87,7 @@ theorem measurableSet_definition73SelectedTimeSpectatorContactSet
   have timeMeasurable : Measurable time :=
     (measurable_definition73ActualCollisionContactTime epsilon).comp measurable_fst
   have activeMeasurable : Measurable active := by
-    cases chooseFirst <;> simp only [active, Bool.false_eq_true, if_false, if_true] <;> fun_prop
+    cases chooseFirst <;> simp only [active, Bool.false_eq_true, ite_false, ite_true] <;> fun_prop
   have spectatorPosition : Measurable (fun state : State =>
       (Kinetic.freeTransport (time state) state.2).1) :=
     measurable_snd.fst.add (timeMeasurable.smul measurable_snd.snd)

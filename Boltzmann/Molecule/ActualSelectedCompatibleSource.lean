@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSelectedSourceReadback
-import Boltzmann.Molecule.CompatibleRouteLinearSpace
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+module
+
+public import Boltzmann.Molecule.ActualSelectedSourceReadback
+public import Boltzmann.Molecule.CompatibleRouteLinearSpace
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 
 /-!
 # Genuine original sources in the selected compatible linear space
@@ -28,6 +30,8 @@ actual singleton-slot producer. This theorem is a genuine original-source
 specialization, not a claim about arbitrary independently assigned
 terminal states or the full Proposition9.9 measurable covering set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

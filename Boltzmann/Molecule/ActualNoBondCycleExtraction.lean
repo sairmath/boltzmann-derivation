@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.ExactCycleSegmentCarriers
-import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
-import Boltzmann.Molecule.Cutting.TreeCount
-import Mathlib.Combinatorics.SimpleGraph.Walk.Traversal
+module
+
+public import Boltzmann.Molecule.Section10.ExactCycleSegmentCarriers
+public import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
+public import Boltzmann.Molecule.Cutting.TreeCount
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Traversal
 
 /-!
 # Genuine layer cycles and the actual surviving raw forest
@@ -20,6 +22,8 @@ this proved decoding is used.  No line-path or well-formedness statement
 for an arbitrary selected set, connectivity, or path convexity is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

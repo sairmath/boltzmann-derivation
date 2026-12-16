@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualHalfSomeHalfOpenBudget
-import Boltzmann.Estimates.Prop1213ActualHalfRootOuterBudget
-import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteSingletonTally
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfSomeHalfOpenBudget
+public import Boltzmann.Estimates.Prop1213ActualHalfRootOuterBudget
+public import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteSingletonTally
 
 /-!
 # Actual Option 2 on the corrected half-selector source
@@ -10,6 +12,8 @@ outer replay. Corrected half-selector bounds pay all of its actual source
 component charges. The same whole tally keeps every original V atom in
 a Three/Four singleton, with no 33B/44 and the original Four budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

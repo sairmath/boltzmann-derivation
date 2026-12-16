@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClusterExpansion
-import Boltzmann.HardSphere.ExactPenroseClusters
+module
+
+public import Boltzmann.HardSphere.ClusterExpansion
+public import Boltzmann.HardSphere.ExactPenroseClusters
 
 /-!
 # Physical one-layer carriers for Sections 5.1 and 5.2
@@ -27,6 +29,8 @@ the latter is never inferred from the former.  Projection maps forget only
 this additional physical certificate.  No equation-(5.25) or equation-(5.26)
 reindexing is changed or asserted in this file.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

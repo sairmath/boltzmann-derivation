@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314AlmostEverywhere
-import Boltzmann.Statistical.ConfigurationAppendTonelli
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314AlmostEverywhere
+public import Boltzmann.Statistical.ConfigurationAppendTonelli
 
 /-!
 # Equation (3.14) almost everywhere from the grand-canonical `L^1` bounds
@@ -15,6 +17,8 @@ The paper's setting supplies them through the grand-canonical `L^1` bounds
 absolute convergence of both series at almost every retained configuration,
 and hence equation (3.14) almost everywhere with no further premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

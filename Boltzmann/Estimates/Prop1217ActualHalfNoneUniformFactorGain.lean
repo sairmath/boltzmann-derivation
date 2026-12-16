@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformNumeric
-import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformNumeric
+public import Boltzmann.Estimates.Prop1217HalfNoneOriginalPowers
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
 
 /-!
 # One fixed actual cutting earns the original full-density factor gain
@@ -12,6 +14,8 @@ original reached-link product uniformly. The physical cutting choice has
 one branch; this statement is still a pointwise joint factor estimate,
 not the final integral bound or a pure-good reading of (12.11).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

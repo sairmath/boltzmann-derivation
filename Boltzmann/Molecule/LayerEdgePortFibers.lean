@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerAtomPortCarriers
+module
+
+public import Boltzmann.Molecule.LayerAtomPortCarriers
 
 /-!
 # Exact retained layer-port fibers over original edges
@@ -10,6 +12,8 @@ port finsets. Pointwise edge arity laws then give the retained counts.
 No aggregate identity, synthetic cut edge, induced free/fixed status,
 Definition 8.1 identification, or target cut molecule is used.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definition 3.1, pages 25--27; Definitions 3.18--3.20, pages 31--32;

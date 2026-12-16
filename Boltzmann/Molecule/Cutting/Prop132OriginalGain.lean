@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalCharge
-import Boltzmann.Molecule.Cutting.Prop132GainArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalCharge
+public import Boltzmann.Molecule.Cutting.Prop132GainArithmetic
 
 /-!
 # The original Proposition 13.2 gain on one complete actual 2CONNUP
@@ -9,6 +11,8 @@ upper loop and final DOWN once. Their proved (13.2), (13.3), full-component
 costs and chronological concatenation give the printed (13.1) coefficient
 upsilon^3/512 on this same complete tally, with no numerical gain premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

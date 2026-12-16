@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
-import Boltzmann.Molecule.Section14CurrentFreeContact
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
+public import Boltzmann.Molecule.Section14CurrentFreeContact
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # Contact and literal port phases on the SAME historical fixed stage
@@ -17,6 +19,8 @@ actualSource explicitly. It is support of that measure, not identification
 of a transported fixed marginal with native volume or an independent source.
 All clocks remain the literal readers of the preceding stage producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.DeletedClusterGraph
+module
+
+public import Boltzmann.Molecule.DeletedClusterGraph
 
 /-!
 # Components of the all-O-deleted auxiliary graph
@@ -15,6 +17,8 @@ incident to an O-atom belongs to one of the two branches recorded by the
 intrinsic bottom-port endpoint pair.  Loops, parallel O-atom identities, and
 isolated clusters represented by empty ends remain literal throughout.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

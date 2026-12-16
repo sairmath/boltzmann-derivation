@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedStructure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedStructure
 
 /-!
 # Disjoint component budgets for the actual isolated free remainder
@@ -8,6 +10,8 @@ component. Retained connectivity therefore cannot split within any layer.
 Native components retain their original identities, and a native full whole
 component has no removed original atoms needing a fullness assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

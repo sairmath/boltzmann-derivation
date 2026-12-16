@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBranchAssembly
-import Boltzmann.Molecule.Definition93OriginalTwoTopDistinctLayerShortGain
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBranchAssembly
+public import Boltzmann.Molecule.Definition93OriginalTwoTopDistinctLayerShortGain
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Original two-top signed bounds for the paper's two cases
@@ -18,6 +20,8 @@ prove actual raw-source L1 BEFORE the signed integral estimate. Neither
 L1 nor a contact/source/ambient-AE bridge is assumed. No uniform logarithmic,
 physical-test, unrestricted Delta or full Proposition9.3 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

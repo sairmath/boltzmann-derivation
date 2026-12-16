@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.SmallBottomCutStep
-import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
+module
+
+public import Boltzmann.Molecule.SmallBottomCutStep
+public import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
 
 /-!
 # Literal bottom-boundary expansion for the existing actual cut chart
@@ -11,6 +13,8 @@ tuple, independent of the current outer raw state. These two identities feed
 the existing complete-component update executor. The orientation-independent
 raw/associated recovery theorem is reused, not redeclared.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

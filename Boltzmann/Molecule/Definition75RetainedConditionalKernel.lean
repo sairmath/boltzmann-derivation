@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition75HeadTargetBottomBoundary
-import Boltzmann.Molecule.Definition75JointRetainedKernel
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+module
+
+public import Boltzmann.Molecule.Definition75HeadTargetBottomBoundary
+public import Boltzmann.Molecule.Definition75JointRetainedKernel
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
 
 /-!
 # Proposition 7.5: the retained kernel at the exact head-dependent boundary
@@ -26,6 +28,8 @@ the removed atom's transition. It changes no original C/O kind and makes
 no fixed-top, chronological-window, global Delta, ordinary-volume or
 physical-indicator assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

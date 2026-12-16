@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
-import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+public import Boltzmann.Molecule.Definition814FixedTopGeneralCutBoundary
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native inherited-top blocks and actual copied fixed-top parameters
@@ -19,6 +21,8 @@ The allocated original blocks are NOT yet identified with the entire actual
 OUTPUT complementary-top carriers. That terminal/all-C endpoint-completeness
 theorem is separate, as is any comparison of singular source measures.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,7 +66,7 @@ def fixedTopToAllFixed
 theorem measurable_fixedTopToAllFixed
     (fixedAreTop : ∀ edge : data.incidence.Edge, edge ∈ data.incidence.fixedEndEdges → data.incidence.IsTopEnd edge) :
     Measurable (fixedTopToAllFixed (d := d) data fixedAreTop) :=
-  measurable_pi_lambda _ fun edge => measurable_pi_apply (fixedEdgeAsTop data fixedAreTop edge)
+  Measurable.of_eval fun edge => measurable_pi_apply (fixedEdgeAsTop data fixedAreTop edge)
 
 theorem fixedTopToAllFixed_readback
     (fixedAreTop : ∀ edge : data.incidence.Edge, edge ∈ data.incidence.fixedEndEdges → data.incidence.IsTopEnd edge)
@@ -123,7 +127,7 @@ theorem measurable_outputFixedTopFromFree (side : Bool)
     Measurable (fun pair : FixedTopPhase d M ×
       Definition73StarPhaseConfiguration d (Out true) =>
         outputFixedTopFromFree data wellFormed selection side fixedAreTop pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold outputFixedTopFromFree generalCutFixedPhaseFromFree
   cases generalCutFixedEdgeEquiv hp ha selection
@@ -260,7 +264,7 @@ theorem nativeComplementTopSplit_symm_fixed
   rw [nativeComplementTopSplit_apply] at readback
   exact congrFun (congrArg Prod.snd readback) line
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkLeafRouteB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkLeafRouteB
 
 /-!
 # The empty ends of the terminal remainder and the terminal links of a leaf
@@ -61,6 +63,8 @@ another empty end, is not paid at the terminal here; the once-gain count is a
 named input of the route.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -108,7 +112,7 @@ theorem edge_eq_of_phase_eq {d : ℕ} (hd : 1 ≤ d) {M : RawIncidence} {e e' : 
   change (if e = e then ((EuclideanSpace.single (⟨0, hd⟩ : Fin d) (1 : ℝ), 0) : PhasePoint d)
       else 0) = (if e' = e then ((EuclideanSpace.single (⟨0, hd⟩ : Fin d) (1 : ℝ), 0) : PhasePoint d)
       else 0) at read
-  rw [if_pos rfl, if_neg other] at read
+  rw [ite_eq_left rfl, ite_eq_right other] at read
   exact vNonzero read
 
 end Separation
@@ -578,7 +582,7 @@ def terminalLinkReadingB (output : PerLeafCore constants input) (leaf : Leaf out
   reads := by
     intro l member
     change l ∈ terminalLinksB output leaf select noTwo at member
-    simp only [dif_pos member]
+    simp only [dite_eq_left member]
     exact terminalLink_readsB output leaf select noTwo ⟨l, member⟩
 
 end Links

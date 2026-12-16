@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerLineEmbedding
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerLineEmbedding
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
 
 /-!
 # Exact roots of an actual physical owner component
@@ -21,6 +23,8 @@ The supplied physical split/retained link remains explicit. No source-edge
 injectivity, local associated transport, semantic restriction closure or
 complete local equation-(5.29) boundary is assumed or constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

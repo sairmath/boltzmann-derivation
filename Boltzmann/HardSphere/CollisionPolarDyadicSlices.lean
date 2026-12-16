@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CollisionPolarCapVolume
-import Mathlib.MeasureTheory.Integral.Lebesgue.Add
+module
+
+public import Boltzmann.HardSphere.CollisionPolarCapVolume
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 /-!
 # Finite dyadic integration of the actual polar-angle inverse
@@ -20,6 +22,8 @@ All constants stay in ENNReal, including infinity and zero. N=0 and d=1
 are retained. No limit, logarithmic simplification, assumed angular-volume
 law, source identity, or Proposition 9.3 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

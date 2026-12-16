@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
 
 /-!
 # Actual intermediate states of the ordered source-piece AllO flow
@@ -8,6 +10,8 @@ carrier at every layer. At each original adjacent root interface, the next
 piece's actual initial phase equals the preceding piece's terminal phase.
 This identity is pointwise, including all selected-flow fallback inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,7 +100,7 @@ private theorem layer_on_line
         (pieceLabels (deleted.deletion.lineEquiv line)) := by
   have occurs := (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   simp only [pieceLayerMap, Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line

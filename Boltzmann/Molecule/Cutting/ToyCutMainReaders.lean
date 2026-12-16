@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Common-source readers on the existing actual main execution
@@ -10,6 +12,8 @@ actions preserve the current reader. Every reader has the same source domain.
 Forgetting the decoration recovers the exact existing output list and final
 molecule. This construction does not assert output goodness or a count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem toyCutMainActionsReaders_forget (M : RawIncidence) (hC : M.IsCMolecule)
         have hfold : rest.foldl (fun T op => T \ op.atoms) S =
             (op :: rest).foldl (fun T op => T \ op.atoms) S := by
           simp only [List.foldl_cons, hempty, Finset.sdiff_empty]
-        rw [toyCutMainActionsReaders, if_pos hempty, toyCutMainActions, dif_pos hempty]
+        rw [toyCutMainActionsReaders, ite_eq_left hempty, toyCutMainActions, dite_eq_left hempty]
         have hfields := result_cast_fields M hfold
           (congrArg M.ToyCutMainResult hfold.symm)
           (M.toyCutMainActions hC S data hdata stateMap rest)
@@ -97,7 +101,7 @@ theorem toyCutMainActionsReaders_forget (M : RawIncidence) (hC : M.IsCMolecule)
         have hiOutputs := congrArg (fun result : List MoleculeData × MoleculeData => result.1) ih
         have hiFinal := congrArg (fun result : List MoleculeData × MoleculeData => result.2) ih
         have hbOutputs := congrArg (fun result : List MoleculeData × MoleculeData => result.1) hb
-        rw [toyCutMainActionsReaders, if_neg hempty, toyCutMainActions, dif_neg hempty]
+        rw [toyCutMainActionsReaders, ite_eq_right hempty, toyCutMainActions, dite_eq_right hempty]
         simp only [List.map_append]
         exact Prod.ext (congrArg₂ List.append hbOutputs hiOutputs) hiFinal
 termination_by ops.length

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SingleCollisionFixedEnd
-import Boltzmann.HardSphere.Equation588CandidateLayerCutConsumedEndObstruction
+module
+
+public import Boltzmann.HardSphere.SingleCollisionFixedEnd
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutConsumedEndObstruction
 
 /-!
 # An exact regular sequence with a genuinely consumed fixed endpoint
@@ -21,6 +23,8 @@ Definition 5.14 and Remark 5.15, pages 49--50; (5.87)--(5.88), pages 57--58;
 and the ordinary submolecule rule Definition 8.1(3), pages 67--68.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -40,7 +44,7 @@ private theorem fixedEndRootFamily_current {ell : ℕ}
     fixedEndRootFamily (equation587CurrentRootIndex piece) = Finset.Icc 1 2 := by
   have positive := (Finset.mem_Icc.mp piece.2).1
   simp only [fixedEndRootFamily, equation587CurrentRootIndex_value]
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
 
 /-- A complete exact regular representative sequence, including the first
 piece's actual descent into the empty zero-root set. -/

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1215ThinActualComponentBudgets
-import Boltzmann.Estimates.Prop1215ThinDenseCleanupCore
-import Boltzmann.Estimates.Prop1215ActualBoundaryNumericCleanup
-import Boltzmann.Estimates.Prop1215ActualWholeNumericComposition
-import Boltzmann.Estimates.Prop1218ActualBoundaryCompleteBand
-import Boltzmann.Estimates.Prop1218ActualBoundaryWholeGain
+module
+
+public import Boltzmann.Estimates.Prop1215ThinActualComponentBudgets
+public import Boltzmann.Estimates.Prop1215ThinDenseCleanupCore
+public import Boltzmann.Estimates.Prop1215ActualBoundaryNumericCleanup
+public import Boltzmann.Estimates.Prop1215ActualWholeNumericComposition
+public import Boltzmann.Estimates.Prop1218ActualBoundaryCompleteBand
+public import Boltzmann.Estimates.Prop1218ActualBoundaryWholeGain
 
 /-!
 # Complete the actual Option 1 band and whole tally from thin inputs
@@ -14,6 +16,8 @@ The same dense survivor gives Reduction 2 and feeds the accepted actual
 and total source Four loss forty times rhoThird/C5. The actual remaining
 alternative and original physical Reduction 1 are retained explicitly here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

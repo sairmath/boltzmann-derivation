@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteStructure
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteStructure
 
 /-!
 # The exceptional-component bound at the actual lower successor
@@ -7,6 +9,8 @@ The successor can equal the selected upper layer. That endpoint is handled
 by the literal empty slab, rather than by applying a maximum theorem outside
 its allowed domain. Crossing and component carriers remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

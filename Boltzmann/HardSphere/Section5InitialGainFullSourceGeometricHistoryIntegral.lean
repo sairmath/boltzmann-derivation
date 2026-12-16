@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
-import Boltzmann.HardSphere.Section5InitialGainGeometricMajorant
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
+public import Boltzmann.HardSphere.Section5InitialGainGeometricMajorant
 
 /-!
 # The corrected actual PAPER source bounded by its same whole Q
@@ -9,6 +11,8 @@ corrected history integral with its actual operator product. The proven
 whole majorant contains the source's actual gain decoration once. Neither
 geometric integrability nor a target weight identity is an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

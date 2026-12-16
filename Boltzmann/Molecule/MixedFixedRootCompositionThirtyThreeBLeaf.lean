@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLocal
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
-import Boltzmann.Molecule.Definition93OpposedCCBoundaryWeightedTest
-import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundaryWeightedTest
-import Boltzmann.Molecule.Definition93OriginalCrossTopBoundarySource
-import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceFixedReadback
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBLocal
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+public import Boltzmann.Molecule.Definition93OpposedCCBoundaryWeightedTest
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomBoundaryWeightedTest
+public import Boltzmann.Molecule.Definition93OriginalCrossTopBoundarySource
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomIncidenceFixedReadback
 
 /-!
 # The every-bottom law of each serial `{33B}` leaf
@@ -31,6 +33,8 @@ explicit leaf integral at the boundary `(t, beta)`.
 
 Nonclaims: Case 3 is not treated; no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

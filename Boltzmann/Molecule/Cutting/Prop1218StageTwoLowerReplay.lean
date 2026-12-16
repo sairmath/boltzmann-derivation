@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.CutComponent
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.CutComponent
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # Section 13.5, Stage 2: replaying cuts inside a free lower component
@@ -21,6 +23,8 @@ These are identities in the existing component model. They do not
 construct a `RawIncidence`, identify its port forms with the endpoint
 forms of `generalCutOutputData`, or assert a native DOWN execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

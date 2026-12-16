@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalChronologyComparison
-import Boltzmann.HardSphere.AlexanderOriginalSemigroup
-import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyComparison
+public import Boltzmann.HardSphere.AlexanderOriginalSemigroup
+public import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
 
 /-!
 # Actual one-collision derivatives on the exact existence carrier
@@ -12,6 +14,8 @@ states is not asserted. Consequently the derivative is a within-derivative
 on the exact existence carrier, with the explicit branch derivative and
 its determinant `+1`. No uniqueness of an arbitrary `fderivWithin` is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

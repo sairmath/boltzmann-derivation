@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14OriginalTreeTopEnergy
-import Boltzmann.Molecule.Section14OriginalTreeActiveInputs
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeTopEnergy
+public import Boltzmann.Molecule.Section14OriginalTreeActiveInputs
 
 /-!
 # Section 14: the full active tuple is the original fixed-root chart
@@ -9,6 +11,8 @@ fixed top coordinates keep the supplied root phase. The resulting full
 tuple is exactly (14.7), with native atom reindexing and no alignment
 hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

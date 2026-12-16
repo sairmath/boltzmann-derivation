@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # The Choice 2 term of the J_1 comparison (cc, P12.11 / P12.5)
@@ -24,6 +26,8 @@ The debit `υΓ/(2h) · E₂` stays explicit: the roots, the complement and the
 Choice 1 word debits are paid by their own producers.  Nonclaims: no count, no
 word and no Output; scalar comparison only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

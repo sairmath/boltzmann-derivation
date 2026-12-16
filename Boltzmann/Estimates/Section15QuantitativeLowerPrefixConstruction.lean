@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixComponents
-import Boltzmann.Molecule.ComponentRestrictionInitialGain
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixComponents
+public import Boltzmann.Molecule.ComponentRestrictionInitialGain
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
 
 /-!
 # Section 15, Case 1: the molecule `M<ℓ`
@@ -29,6 +31,8 @@ below `ℓ`, a lower line, ... in `M<ℓ`.
 Nonclaims: no clause of Definition 3.20 is transported here, and nothing about
 Proposition 9.7 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

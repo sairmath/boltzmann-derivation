@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
 
 /-!
 # Actual local original laws for a matching chronology
@@ -16,6 +18,8 @@ the existing ordered or swapped pair events, with the same genuine normal
 and incoming-at-root value. No global future, realization certificate,
 NoSimultaneousCollisions, or strict ordering of roots is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

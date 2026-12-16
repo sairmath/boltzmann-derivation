@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualPrefixRank
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.Cutting.Proposition1211
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPrefixRank
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.Cutting.Proposition1211
 
 /-!
 # The actual large-recollision source of (12.15)
@@ -14,6 +16,8 @@ forests and cluster caps pay that layer's literal cyclic-cluster count.
 This is a source for the recLarge execution, not a cutting, Word, or gain
 estimate. No physical datum, desired count, or successful run is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,8 +58,8 @@ private theorem actual_layer_cyclic_credit (M : LabeledMolecule)
     apply Finset.sum_le_sum
     intro cluster _member
     by_cases live : 0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed layer cluster
-    · simpa only [if_pos live, mul_one] using caps cluster
-    · rw [if_neg live, mul_zero]
+    · simpa only [ite_eq_left live, mul_one] using caps cluster
+    · rw [ite_eq_right live, mul_zero]
       have nonnegative := M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed layer cluster
       omega
   exact_mod_cast bound

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.TruncatedDynamics
-import Boltzmann.Molecule.ExactClusterIsomorphism
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Boltzmann.Molecule.ExactClusterIsomorphism
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Definition 4.3 cluster gates under genuine labeled prefix isomorphism
@@ -20,6 +22,8 @@ existing relation. They prove invariance of the finite test, not semantic
 soundness or measurability of that oracle, construction of a history-local
 reduction, a T-flow branch partition, or equality of the two size readings.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

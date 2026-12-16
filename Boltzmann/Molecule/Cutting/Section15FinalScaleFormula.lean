@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CollisionBounds
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmeticConstants
+module
+
+public import Boltzmann.Molecule.Section15CollisionBounds
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmeticConstants
 
 /-!
 # Exact natural realization of the final Section 15 scales
@@ -13,6 +15,8 @@ construction of molecule cuts or a proof of Proposition 15.1.
 `section15FinalScale d n` denotes the printed K_(n+1); thus index zero is
 the printed K_1 = D. The source does not define K_0.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

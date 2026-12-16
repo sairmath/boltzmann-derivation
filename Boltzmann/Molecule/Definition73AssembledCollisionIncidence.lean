@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledCollision
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCollision
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Exact particle incidence at an assembled C-collision
@@ -19,6 +21,8 @@ partial-order domain. The conclusion does not construct maximal pieces
 or their temporal approach, and does not assert a topological reduction,
 prescribed governing rule, physical indicator, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

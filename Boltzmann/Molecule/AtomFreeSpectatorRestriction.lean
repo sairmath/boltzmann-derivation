@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
 
 /-!
 # Exact particle restriction after proving omitted lines atom-free
@@ -15,6 +17,8 @@ constructor, component-closure assumption, or deletion of a chosen empty
 line is introduced. Actual local histories are handled separately by the
 existing state pullback and associated-history construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

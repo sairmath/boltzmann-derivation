@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToySelectedState
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyForestCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToySelectedState
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyForestCount
 
 /-!
 # Model II: untouched components retain their original marked atoms
@@ -9,6 +11,8 @@ A complement component without a boundary attachment is an entire original
 component. Its atom identities and individual degrees stay unchanged, so a
 source component with at least two marks is retained by cleanup.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

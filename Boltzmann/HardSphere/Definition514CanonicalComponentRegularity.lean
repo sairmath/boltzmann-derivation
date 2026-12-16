@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Regularity and label transport for Definition 5.14 components
@@ -14,6 +16,8 @@ Both results use the literal canonical restriction and line equivalence from
 `Definition514CanonicalComponentDecomposition`; no replacement carrier or
 cardinality-only identification is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

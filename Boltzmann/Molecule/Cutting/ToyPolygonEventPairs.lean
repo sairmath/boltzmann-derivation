@@ -1,4 +1,6 @@
-import Mathlib.Data.Fin.Basic
+module
+
+public import Mathlib.Data.Fin.Basic
 
 /-!
 # Explicit original ghost labels for the four polygon groups
@@ -9,6 +11,8 @@ the distinctness and inverse statements. These names do not assert incoming
 velocity order or physical rank: those require subsequent trigonometric and
 sorting proofs. No correspondence is selected from cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

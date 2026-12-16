@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFourComponentFullCarriers
-import Boltzmann.Estimates.ActualFullCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Molecule.ActualFourComponentFullCarriers
+public import Boltzmann.Estimates.ActualFullCompositeSharpAmbientNormGain
 
 /-!
 # The original three-way gain on an actual whole-{4} component
@@ -22,6 +24,8 @@ components, including isolated empty edges, are untouched. This is the
 continuous-compact sharp subclass, not arbitrary measurable traces,
 unrestricted physical Delta or complete Proposition9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

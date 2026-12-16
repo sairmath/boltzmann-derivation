@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317RelativeLineInterval
-import Boltzmann.Molecule.LineTraversalRestriction
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Definition317RelativeLineInterval
+public import Boltzmann.Molecule.LineTraversalRestriction
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Source-exact retained segments on every occupied original particle line
@@ -13,6 +15,8 @@ The latter includes both original boundary edges and their actual ports.
 No empty line, target initial link, or complete layer-cut isomorphism is
 chosen by this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedFixedFirstTopSurface
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedFirstTopSurface
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
 
 /-!
 # Whole original top readback for the first-anchored terminal surface
@@ -24,6 +26,8 @@ support, nonzero mass nor normalization is required for these readbacks.
 Empty fixed, remaining and spectator carriers and a zero-length preceding
 history are included. There is no prescribed bottom or full cut/star claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

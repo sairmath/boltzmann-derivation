@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
+module
+
+public import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
 
 /-!
 # Fixed-parameter threshold for the original crossing coefficient
@@ -13,6 +15,8 @@ into the SAME real logarithmic base. No layer count, real exponent or
 gamma is rounded, and no desired clock or velocity estimate is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ContractiveBoxImageCover
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import Boltzmann.Estimates.ContractiveBoxImageCover
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-!
 # Anisotropic input boxes under an L2 contraction
@@ -21,6 +23,8 @@ rounding of X or replacement of the Euclidean L2 contraction by a sup-norm
 contraction is used. Empty source/target coordinate types are included.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -121,7 +125,7 @@ theorem exists_anisotropic_unit_box_cover_of_l2_contraction (F G : ℕ)
       3 ^ G * ∏ i, width i := by
     calc
       (∏ i, ((Nat.ceil (width i) : ℝ) + 1)) ≤ ∏ i, 3 * width i := by
-        apply Finset.prod_le_prod
+        apply Finset.prod_le_prod₀
         · intro i _
           positivity
         · intro i _

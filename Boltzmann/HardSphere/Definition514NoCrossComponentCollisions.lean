@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ReductionSplitGlue
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.HardSphere.Definition514ReductionSplitGlue
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # No realized collisions between distinct Definition 5.14 components
@@ -16,6 +18,8 @@ It does not construct a certificate, local component trajectories, a
 history-local restriction oracle, or a Penrose-operator factorization, and it
 does not prove (5.59) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

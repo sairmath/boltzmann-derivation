@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalNormalizedStarIntegral
-import Boltzmann.Molecule.Definition814TerminalFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNormalizedStarIntegral
+public import Boltzmann.Molecule.Definition814TerminalFixedEndsAreTop
 
 /-!
 # Actual recursive terminal peeling in the printed cut order
@@ -23,6 +25,8 @@ fuel exhausts the atoms, or identify this restricted sequence with arbitrary
 cut selections or all of Proposition 8.18. Empty coordinate carriers, all
 signed real clocks, and zero or infinite integral values remain literal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -128,7 +132,7 @@ theorem terminalPeelingIntegral_eq_normalized (fuel : ℕ) :
   | succ fuel inductionHypothesis =>
       intro data wellFormed schedule allC fixedAreTop presentations epsilon hepsilon fixed Q hQ
       by_cases nonempty : 0 < data.incidence.atomCount
-      · rw [terminalPeelingIntegral, dif_pos nonempty]
+      · rw [terminalPeelingIntegral, dite_eq_left nonempty]
         let last : Fin data.incidence.atomCount :=
           ⟨data.incidence.atomCount - 1, by omega⟩
         have hlast : last.val + 1 = data.incidence.atomCount := by
@@ -187,7 +191,7 @@ theorem terminalPeelingIntegral_eq_normalized (fuel : ℕ) :
           _ = _ :=
             (lintegral_terminalNormalizedStarIntegral data wellFormed schedule last hlast allC
               fixedAreTop presentations hepsilon fixed hQ).symm
-      · rw [terminalPeelingIntegral, dif_neg nonempty]
+      · rw [terminalPeelingIntegral, dite_eq_right nonempty]
 
 end
 

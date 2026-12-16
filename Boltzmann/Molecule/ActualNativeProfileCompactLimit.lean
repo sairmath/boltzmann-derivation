@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualJointWholeProfileConsumer
-import Boltzmann.Molecule.ActualRootMaskedCompactLimit
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import Boltzmann.Molecule.ActualJointWholeProfileConsumer
+public import Boltzmann.Molecule.ActualRootMaskedCompactLimit
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The actual native angular profile has the original compact common limit
@@ -27,6 +29,8 @@ This is a compact joint-test limit for one angularized selected native O,
 not an iterated native singular kernel or full Proposition 8.18 endpoint.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnInventory
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnConnections
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnInventory
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnConnections
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
 
 /-!
 # Genuine selective MAINTRDN Good/Bad bounds and original weighted gain
@@ -15,6 +17,8 @@ The exact constants ten, ten-to-the-fifth, T, D and u are unchanged.
 These are full-qualified physical-support results, not unrestricted
 Proposition 15.1 or an exact-root equation (3.20) application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
 
 /-!
 # Original fixed-top input of the actual terminal free output
@@ -13,6 +15,8 @@ The pointwise raw readback uses original inherited edge identities. No
 all-C, fullness, contact, positivity or source measure premise is needed.
 This does not yet assemble the two independent singular output laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ def terminalFreeFixedTop {d : ℕ} (fixed : FixedTopPhase d data.incidence) :
 
 theorem measurable_terminalFreeFixedTop (d : ℕ) :
     Measurable (terminalFreeFixedTop (d := d) data wellFormed schedule last hlast) :=
-  measurable_pi_lambda _ fun top =>
+  Measurable.of_eval fun top =>
     measurable_pi_apply (terminalFreeFixedTopEdge data wellFormed schedule last hlast top)
 
 /-- Every actual inherited free-output top reads its same original phase,

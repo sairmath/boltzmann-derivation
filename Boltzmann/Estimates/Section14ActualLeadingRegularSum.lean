@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ActualLeadingClassSplit
-import Boltzmann.Estimates.Section14PaperLeadingExpression
+module
+
+public import Boltzmann.Molecule.Section14ActualLeadingClassSplit
+public import Boltzmann.Estimates.Section14PaperLeadingExpression
 
 /-!
 # The canonical regular integral sum on the actual leading T classes
@@ -15,6 +17,8 @@ the finite descendant expression already estimated in Section 14.
 The separate identification of prescribed physical IN with these retained
 integrals is not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

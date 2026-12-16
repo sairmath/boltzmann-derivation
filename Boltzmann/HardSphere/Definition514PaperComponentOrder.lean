@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514LiftedComponentOperators
+module
+
+public import Boltzmann.HardSphere.Definition514LiftedComponentOperators
 
 /-!
 # Singles-first, residual-last component order
@@ -14,6 +16,8 @@ groups this order; it never commutes operators.  The multiplication results
 are the pure common-carrier algebra of the lifted component operators, not an identification with
 Penrose operators, physical flows, (5.59), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14DescendantSchedule
-import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
-import Boltzmann.Molecule.ActualRootClockDomain
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Section14DescendantSchedule
+public import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+public import Boltzmann.Molecule.ActualRootClockDomain
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # Proposition 14.4: original owner pairs at inherited child positions
@@ -10,6 +12,8 @@ The actual independent child schedule and presentation read the same C/O
 kind and ordered original particle owners. These alignment facts are
 produced from the original finite construction, not supplied as premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem rootClockDomain_iff (times : Definition73RealAtomTimes source.incidence)
       ActualRootClockDomain.rootClockDomain (molecule source hWF child).incidence
         (root source hWF child) a b ↔
       times ∈ ActualRootClockDomain.rootClockDomain source.incidence child a b := by
-  simp only [ActualRootClockDomain.rootClockDomain, Set.mem_setOf_eq,
+  simp only [ActualRootClockDomain.rootClockDomain, Set.mem_ofPred_eq,
     allDescendants, Finset.mem_univ, forall_const]
   constructor
   · intro member

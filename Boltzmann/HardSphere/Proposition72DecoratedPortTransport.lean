@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualShapePortCoordinates
-import Boltzmann.Combinatorics.RankedForestColoredIncidenceReadback
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualShapePortCoordinates
+public import Boltzmann.Combinatorics.RankedForestColoredIncidenceReadback
 
 /-!
 # Original local port transport produced by equal decorated layer codes
@@ -10,6 +12,8 @@ equivalence. The original port sides, bond/fixed/free end forms and local
 particle-line pairing relation are proved invariant from the actual
 decoration readback. These laws are not extra premises on a chosen map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

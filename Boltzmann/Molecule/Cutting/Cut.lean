@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.SegmentOrder
+module
+
+public import Boltzmann.Molecule.Cutting.SegmentOrder
 
 /-!
 # Definition 8.3: cutting a subset as free (and its complement as fixed)
@@ -62,6 +64,8 @@ carries the fixed end of the simple pair; Remark 8.7 explains that the choice is
 immaterial, since the pair is detached from the rest of the molecule.  The
 canonical choice made here puts the fixed end on the bottom port.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

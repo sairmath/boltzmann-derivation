@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationProfiledRecovery
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationProfiledRecovery
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # Inject original real truncation classes into the full finite code
@@ -9,6 +11,8 @@ truncation trigger. Each original fixed-size/rho class is read using an
 actual representative; equality of readers gives equality in that same
 original quotient through the proved complete labeled reconstruction.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

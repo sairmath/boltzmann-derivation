@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualLiteralCapEvent
-import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
+module
+
+public import Boltzmann.Estimates.ActualLiteralCapEvent
+public import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
 
 /-!
 # The actual bottom-localized literal source has the SAME clock-volume bound
@@ -17,6 +19,8 @@ literal data, clocks, end radii, compensation, empty components and the
 unselected-terminal hypotheses remain exactly those of C852. Constructing
 the physical localization or its tails and P9.7 classification is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -268,7 +272,7 @@ theorem original_real_scale_bottom_localized_dyadic_clock_volume_bound
         ((terminalCoordinates selection d).symm
           (fun terminal => (time terminal, (omega terminal, velocity terminal)))), obs.2) ∈
         readbackGraph selection choices orientations full d scales.epsilon presentations
-    · simp only [if_pos graph]
+    · simp only [ite_eq_left graph]
       have same := regularAgreement obs.2 graph.1
       by_cases radius : obs.2 ∈ {state : Raw | ∀ edge : ↥M.data.incidence.endEdges,
           ‖(state.1 edge.val).2‖ ≤ (2 : ℝ) ^ n edge}
@@ -276,7 +280,7 @@ theorem original_real_scale_bottom_localized_dyadic_clock_volume_bound
         simp only [Set.indicator_of_mem radius, same]
       · dsimp only [Raw] at radius ⊢
         simp only [Set.indicator_of_notMem radius]
-    · simp only [if_neg graph]
+    · simp only [ite_eq_right graph]
   have sameRemainder : cappedRemainder = remainder := by
     funext n
     dsimp only [cappedRemainder, remainder]

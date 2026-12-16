@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppend
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppend
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Admissibility for native configurationwise trajectory concatenation
@@ -14,6 +16,8 @@ and disjointness of these two sets. It concludes the existing local
 admissibility predicate, without asserting spatial non-overlap or constructing
 any source molecule or associated reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

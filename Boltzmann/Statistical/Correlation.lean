@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.GrandCanonical
+module
+
+public import Boltzmann.Statistical.GrandCanonical
 
 /-!
 # Grand-canonical correlation functions
@@ -8,6 +10,8 @@ grand-canonical correlation: it sums over every number `n` of integrated
 particles with coefficient `1/n!`, then applies the rescaling
 `ε^((d-1)s)`.  It is not a fixed-`N` marginal.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

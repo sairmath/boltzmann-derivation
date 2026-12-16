@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
 
 /-!
 # An original S3 component must meet the lower thin layer
@@ -10,6 +12,8 @@ both defining S3 alternatives: a cycle, or connection to another crossing
 line. Original line convexity identifies the component for any chosen
 atom on that selected particle line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

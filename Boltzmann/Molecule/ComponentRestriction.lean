@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedDynamics
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Restriction to complete molecule components
@@ -26,6 +28,8 @@ including atom-free lines; no claim is made that such a witness can always be
 constructed from a component finset without a separate finite-carrier
 allocation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

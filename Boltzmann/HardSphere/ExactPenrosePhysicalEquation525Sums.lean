@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525BijectionBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525BijectionBoundary
 
 /-!
 # Strict physical summation transport for equation (5.25)
@@ -15,6 +17,8 @@ constructed here.  These are strict all-physical-label presentation sums;
 they are not the later Definition-3.3 root-label class sum and contain no
 non-root-label averaging argument.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

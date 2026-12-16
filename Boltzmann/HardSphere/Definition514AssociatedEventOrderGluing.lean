@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AssociatedStructuralGluing
-import Boltzmann.HardSphere.Definition514AssociatedEventGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedStructuralGluing
+public import Boltzmann.HardSphere.Definition514AssociatedEventGluing
 
 /-!
 # Cover-free associated event and order gluing for Definition 5.14
@@ -15,6 +17,8 @@ layer window.  The ambient incidence fields remain separate.  All statements
 retain general Definition-5.7 overlap atoms and arbitrary positive physical
 layers; no equation (5.59), equation (5.60), or Proposition 5.16 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RestrictedCComponentCharts
-import Boltzmann.HardSphere.Section5ActualPairChartComparison
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedCComponentCharts
+public import Boltzmann.HardSphere.Section5ActualPairChartComparison
 
 /-!
 # Actual original component events after restricting the C-base
@@ -9,6 +11,8 @@ restriction. The exact component flattening supplies all line phases.
 One local full-input set precedes every original ambient input with the
 same selected coordinates and all original component events.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -20,8 +24,8 @@ variable {d K N ell : ℕ}
 
 /-- Literal coordinate restriction pulls back every local volume-null set. -/
 theorem actualSubsetRestriction_quasiMeasurePreserving (lambda : Definition51ParticleSubset N) :
-    Measure.QuasiMeasurePreserving (definition51RestrictConfiguration (d := d) lambda) volume volume := by
-  have inverse : Measure.QuasiMeasurePreserving (actualSubsetPhysicalChart (d := d) lambda).symm volume volume :=
+    MeasureTheory.QuasiMeasurePreserving (definition51RestrictConfiguration (d := d) lambda) volume volume := by
+  have inverse : MeasureTheory.QuasiMeasurePreserving (actualSubsetPhysicalChart (d := d) lambda).symm volume volume :=
     ((measurePreserving_definition51SubsetConfigurationEquiv d lambda).symm
       (definition51SubsetConfigurationMeasurableEquiv d lambda)).quasiMeasurePreserving.comp
         (measurePreserving_definition51FullConfigurationEquiv d (actualSubsetParticleCount lambda)).quasiMeasurePreserving

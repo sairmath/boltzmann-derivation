@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOSignedCasesGain
-import Boltzmann.Estimates.OriginalTwoTopOUniformLogCoefficient
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedSpeedReadback
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOSignedCasesGain
+public import Boltzmann.Estimates.OriginalTwoTopOUniformLogCoefficient
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedSpeedReadback
 
 /-!
 # Original two-top O actual-source uniform logarithmic gain
@@ -23,6 +25,8 @@ trace. No supplied fixed-speed, L1, contact or source correspondence
 premise is added. This is not a physical Delta identification, arbitrary
 orientation transfer or a closure of Proposition 9.3 or Section 6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

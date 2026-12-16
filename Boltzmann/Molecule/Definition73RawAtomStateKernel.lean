@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedStateMutation
-import Boltzmann.Molecule.Definition73CompatibleKernelFullness
+module
+
+public import Boltzmann.Molecule.Definition73FixedStateMutation
+public import Boltzmann.Molecule.Definition73CompatibleKernelFullness
 
 /-!
 # Definition 7.3: raw state kernels and exact fixed-state forgetting
@@ -19,6 +21,8 @@ These are local state-kernel identities. They do not identify the global
 associated Delta distribution, impose chronological time windows, or prove
 the physical-indicator recursion or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

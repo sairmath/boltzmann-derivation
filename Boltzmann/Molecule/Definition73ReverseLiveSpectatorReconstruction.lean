@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
-import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
+module
+
+public import Boltzmann.Molecule.Definition73BackwardSpectatorReconstruction
+public import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
 
 /-!
 # Full reverse-step reconstruction from the actual retained line law
@@ -19,6 +21,8 @@ The terminal free-output instance obtains all finite owner/kind alignment
 from its actual cut geometry and original-rank schedule. Neither native cut
 composition nor commutation with the raw cut-output chart is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

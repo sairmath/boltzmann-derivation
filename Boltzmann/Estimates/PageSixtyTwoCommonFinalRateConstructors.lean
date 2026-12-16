@@ -1,12 +1,14 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
-import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Common-context final-rate constructors
@@ -47,6 +49,8 @@ remainder estimate, Proposition 5.18 result, uniform-time statement, or
 Theorem 1 conclusion.  It neither inverts the five-power aggregate premise nor
 infers any component bound from it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

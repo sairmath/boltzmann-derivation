@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullRegularComplementNormalization
-import Boltzmann.HardSphere.Section5PenroseFootnote8Order
-import Boltzmann.HardSphere.Definition537NormalizationIsOrderPreserving
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularComplementNormalization
+public import Boltzmann.HardSphere.Section5PenroseFootnote8Order
+public import Boltzmann.HardSphere.Definition537NormalizationIsOrderPreserving
 
 /-!
 # Original equation-(5.37) normalization for complete actual regular terms
@@ -11,6 +13,8 @@ creation/restriction reader supplies the graph order internally. Therefore
 the complete own retained operator and complementary dynamics normalize
 without an extra graph-order or dynamics-invariance premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

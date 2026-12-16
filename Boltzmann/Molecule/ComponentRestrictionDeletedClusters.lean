@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Molecule.ComponentRestriction
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.ODeletionCSkeleton
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Molecule.ComponentRestriction
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.ODeletionCSkeleton
 
 /-!
 # Deleted clusters under restriction to complete molecule components
@@ -17,6 +19,8 @@ parallel O-atoms, loop O-atoms, and clusters represented only by an empty end
 are retained.  A carrier-exact multigraph isomorphism identifies this graph
 with the deleted-cluster graph of the standalone target.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -237,7 +241,8 @@ theorem cSkeletonBond_boundary_cards (M : RawIncidence)
 def cSkeletonBondLowerCAtom (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) : M.CAtom :=
   let oriented := M.orientedCSkeletonEdge hpath bond.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.firstEdge .top)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).1]
     omega))
 
@@ -245,7 +250,8 @@ def cSkeletonBondLowerCAtom (M : RawIncidence)
 def cSkeletonBondUpperCAtom (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) : M.CAtom :=
   let oriented := M.orientedCSkeletonEdge hpath bond.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.lastEdge .bottom)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).2]
     omega))
 
@@ -254,7 +260,9 @@ theorem cSkeletonBondLowerCAtom_mem (M : RawIncidence)
     let oriented := M.orientedCSkeletonEdge hpath bond.1
     M.cSkeletonBondLowerCAtom hpath bond ∈
       M.cAtomsAtEdgeSide oriented.firstEdge .top := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  intro oriented
+  exact Classical.choose_spec
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.firstEdge .top)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).1]
     omega))
 
@@ -263,7 +271,9 @@ theorem cSkeletonBondUpperCAtom_mem (M : RawIncidence)
     let oriented := M.orientedCSkeletonEdge hpath bond.1
     M.cSkeletonBondUpperCAtom hpath bond ∈
       M.cAtomsAtEdgeSide oriented.lastEdge .bottom := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  intro oriented
+  exact Classical.choose_spec
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide oriented.lastEdge .bottom)).mp (by
     rw [(M.cSkeletonBond_boundary_cards hpath bond).2]
     omega))
 

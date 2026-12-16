@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ThreeClockCausalNearGain
-import Boltzmann.Estimates.Section14NormalClockWord
+module
+
+public import Boltzmann.Estimates.Section14ThreeClockCausalNearGain
+public import Boltzmann.Estimates.Section14NormalClockWord
 
 /-!
 # Supported normal and near factors retain one original clock test
@@ -10,6 +12,8 @@ branches. Near branches use its actual amplitude bound by one; normal
 Three branches retain their original Lebesgue clock coordinate.
 Consumer: reserved near gains and the original clock budget in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -293,7 +297,7 @@ private theorem measurable_factor (data : MoleculeData)
     Measurable (Section14SupportedTerminalAmplitude.factor (d := d) data p tau epsilon weight) := by
   have contact : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
       ∀ atom, state ∈ (p atom).definition73RegularContactStateSet epsilon} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom => (p atom).measurableSet_definition73RegularContactStateSet epsilon
   have amplitude : Measurable (Section14NormalizedTerminalAmplitude.amplitude (d := d) data p weight) := by
     unfold Section14NormalizedTerminalAmplitude.amplitude
@@ -604,8 +608,8 @@ theorem terminal_supported_normal_near_original_clock_word
     dsimp only [E, replace]
     simp only [originalState_update]
     by_cases atNear : terminal ∈ near
-    · simpa only [if_pos atNear, Function.comp_apply] using normal.fun_mul nearMeasurable
-    · simpa only [if_neg atNear] using normal.mul_const (1 : ℝ≥0∞)
+    · simpa only [ite_eq_left atNear, Function.comp_apply] using normal.fun_mul nearMeasurable
+    · simpa only [ite_eq_right atNear] using normal.mul_const (1 : ℝ≥0∞)
   have clockReplace : ∀ terminal value state,
       clock (replace terminal value state) = Function.update (clock value) terminal (time terminal state) := by
     intro terminal value state
@@ -619,7 +623,7 @@ theorem terminal_supported_normal_near_original_clock_word
     intro terminal outside value
     by_cases atNear : terminal ∈ near
     · have outsideTwo : terminal ∉ two := fun atTwo => Finset.disjoint_left.mp disjoint atTwo atNear
-      simpa only [E, replace, originalState_update, B, if_pos atNear, gain] using
+      simpa only [E, replace, originalState_update, B, ite_eq_left atNear, gain] using
         nearBound terminal outsideTwo tau beta betaPositive.le smallLog small Cx Cv (centers terminal)
           (selected terminal) (selectedOwner terminal atNear) (location terminal)
           (admissible terminal atNear outsideTwo) fixed value
@@ -627,7 +631,7 @@ theorem terminal_supported_normal_near_original_clock_word
         by_contra outsideTwo
         exact outside (Finset.mem_sdiff.mpr ⟨Finset.mem_univ _,
           Finset.notMem_union.mpr ⟨outsideTwo, atNear⟩⟩)
-      simpa only [E, replace, originalState_update, B, if_neg atNear, mul_one] using
+      simpa only [E, replace, originalState_update, B, ite_eq_right atNear, mul_one] using
         (bound terminal tau beta fixed value).1 atTwo
   have threeBound : ∀ terminal, terminal ∈ three → ∀ value (H : ℝ → ℝ≥0∞), Measurable H →
       a terminal * (∫⁻ state, H (time terminal state) * E terminal (replace terminal value state)
@@ -636,7 +640,7 @@ theorem terminal_supported_normal_near_original_clock_word
     have outside := Finset.mem_sdiff.mp member
     have outsideTwo := (Finset.notMem_union.mp outside.2).1
     have outsideNear := (Finset.notMem_union.mp outside.2).2
-    simpa only [E, replace, originalState_update, if_neg outsideNear, mul_one] using
+    simpa only [E, replace, originalState_update, ite_eq_right outsideNear, mul_one] using
       (bound terminal tau beta fixed value).2 outsideTwo H measurableH
   have orderUniv : order.toFinset = Finset.univ := by
     ext terminal
@@ -648,7 +652,7 @@ theorem terminal_supported_normal_near_original_clock_word
     measurableE causal clock time clockReplace three (Estimates.collisionLocalizationMass (beta / 8) d)
     (Estimates.collisionLocalizationMass_ne_top (div_pos betaPositive (by norm_num)))
     B (fun terminal => by dsimp only [B, gain]; split_ifs <;> simp)
-    (fun terminal member => if_neg (Finset.notMem_union.mp (Finset.mem_sdiff.mp member).2).2)
+    (fun terminal member => ite_eq_right (Finset.notMem_union.mp (Finset.mem_sdiff.mp member).2).2)
     twoBound threeBound order nodup ordered G measurableG dependsG
     (fun value => Q (originalState tree d fixed value)) 1 ENNReal.one_ne_top (fun value => by
       simp only [Q, E, one_mul]

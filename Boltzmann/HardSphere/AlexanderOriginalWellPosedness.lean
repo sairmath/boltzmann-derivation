@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalUniqueness
-import Boltzmann.HardSphere.AlexanderOriginalTrajectory
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalUniqueness
+public import Boltzmann.HardSphere.AlexanderOriginalTrajectory
 
 /-!
 # Almost-everywhere well-posedness of the actual original trajectories
@@ -14,6 +16,8 @@ These are forward-time Euclidean statements. A measurable, invertible,
 measure-preserving all-real-time flow remains a separate theorem; it is
 not asserted by existence and uniqueness of these paths alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

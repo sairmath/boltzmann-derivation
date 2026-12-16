@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingCandidate
-import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
-import Boltzmann.HardSphere.AlexanderOneCollisionSymmetries
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCandidate
+public import Boltzmann.HardSphere.AlexanderOneCollisionRawSmooth
+public import Boltzmann.HardSphere.AlexanderOneCollisionSymmetries
 
 /-!
 # The ordinary matching backward-anchor test domain
@@ -27,6 +29,8 @@ is assumed or concluded. These analytic statements treat the fixed real
 parameters explicitly; later physical uses must retain their positive
 diameter and positive-offset hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -183,7 +187,7 @@ theorem matchingBackwardAnchor_apply_of_contains {d N m : ℕ}
   classical
   have hasEdge : ∃ f, M.Contains f k := ⟨e, contains⟩
   unfold matchingBackwardAnchor
-  rw [dif_pos hasEdge]
+  rw [dite_eq_left hasEdge]
   have same : Classical.choose hasEdge = e :=
     M.contains_unique (Classical.choose_spec hasEdge) contains
   rw [same]
@@ -196,7 +200,7 @@ theorem matchingBackwardAnchor_apply_unused {d N m : ℕ}
     matchingBackwardAnchor ε δ M z k = configurationFreeTransport (-δ) z.1.1 k := by
   classical
   have noEdge : ¬ ∃ e, M.Contains e k := not_exists.mpr unused
-  simp only [matchingBackwardAnchor, dif_neg noEdge]
+  simp only [matchingBackwardAnchor, dite_eq_right noEdge]
 
 /-- Empty matching gives the actual single free backward transport;
 its test domain still retains all distinct-pair strict separation. -/
@@ -225,7 +229,7 @@ private theorem continuousAt_backwardAnchorEdge
         configurationFreeTransport (-δ) w.1.1) := continuous_ordinaryFreeTransport ε (-δ)
     apply free.continuousAt.congr_of_eventuallyEq
     filter_upwards [scalar.continuousAt.eventually_lt_const incoming.1] with w negative
-    exact if_pos negative
+    exact ite_eq_left negative
   · have reversedSpeed : ‖oneCollisionRelativeVelocity i j
         (reverseConfigurationVelocities z.1.1)‖ ^ 2 ≠ 0 := by
       rw [oneCollisionRelativeSpeed_sq_reverse z.1.1 i j]
@@ -244,7 +248,7 @@ private theorem continuousAt_backwardAnchorEdge
           (continuous_ordinaryAmbient ε).continuousAt
     apply inverse.congr_of_eventuallyEq
     filter_upwards [scalar.continuousAt.eventually_const_lt outgoing.1] with w positive
-    exact if_neg (not_lt_of_ge positive.le)
+    exact ite_eq_right (not_lt_of_ge positive.le)
 
 /-- The actual coordinate backward anchor is continuous at every point
 of `U0`, in the ordinary representative topology. Strict scalar signs

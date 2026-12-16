@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPhaseSplit
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPhaseSplit
 
 /-!
 # The initial degree-two cleanup prefix of an actual cleanup trace
@@ -8,6 +10,8 @@ cleanup stage. That actual component-selection step supplies the absence
 of degree-two atoms at its source. If no exit occurs, the whole given trace
 is the prefix and its supplied terminal stopping condition is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

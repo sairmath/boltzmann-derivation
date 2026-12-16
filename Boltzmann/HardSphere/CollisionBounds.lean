@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Collision-count bounds quoted by the paper
@@ -7,6 +9,8 @@ This file records the explicit numerical functions used in Appendix A and
 Section 15. It does not assert the Burago-Ferleger-Kononenko theorem; that
 result remains an explicit external input.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

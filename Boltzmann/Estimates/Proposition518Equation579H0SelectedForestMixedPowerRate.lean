@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerCompression
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
-import Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerCompression
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
+public import Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
 
 /-!
 # Selected-forest mixed-power epsilon rate around equation (5.79)
@@ -40,6 +42,8 @@ does not prove a sum--integral interchange, a uniform-in-`rho` rate, a
 positive target exponent without an additional caller hypothesis, complete
 equation (5.82), Proposition 5.18, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -123,7 +127,7 @@ theorem equation579H0SelectedPreAbsorptionMixedPowerSum_le_weightedOuter
       by_cases hretained :
           (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F = H0
-      · simp only [hretained, if_pos]
+      · simp only [hretained, ite_eq_left]
         rw [ofReal_initialLinkUpsilon_mul_card
           parameters.epsilon_positive H1.1.card]
       · simp [hretained]

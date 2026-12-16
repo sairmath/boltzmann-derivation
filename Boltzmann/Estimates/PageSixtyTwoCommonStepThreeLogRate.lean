@@ -1,10 +1,12 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Representation-neutral page-62 Step-3 logarithmic threshold
@@ -47,6 +49,8 @@ high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
 statement, or Theorem 1 conclusion.  It supplies no reverse representation
 map and derives no termwise fact from an aggregate inequality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

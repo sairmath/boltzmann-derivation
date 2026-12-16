@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Original-direction goodness for actual DOWN outputs
@@ -17,6 +19,8 @@ one common original support. Empty control steps emit no molecule. The
 saved fixed remainder and its literal composed reader are propagated at
 each step; no goodness predicate is transported through direction reversal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,16 +93,16 @@ theorem ToyDownRun.toyCut_outputs_goodThirtyThree {M : RawIncidence}
         rw [hremaining] at ih'
         simp only [List.filter_cons, hempty, ne_eq, not_true_eq_false, decide_false,
           Bool.false_eq_true, ↓reduceIte]
-        rw [toyCutMainActionsReaders, if_pos hop]
+        rw [toyCutMainActionsReaders, ite_eq_left hop]
         exact ih' data hdata stateMap reader hReader hLayer
       · have hop : op.atoms ≠ ∅ := fun h => hempty (hatoms.symm.trans h)
         have hentries : op.entries (⟨st.remaining, st.focus, st.anchor⟩ : UpState M) =
             [(⟨st.remaining, st.focus, st.anchor⟩, A)] := by
-          simp only [ToyMainAction.entries, hrefinement, if_neg hempty,
+          simp only [ToyMainAction.entries, hrefinement, ite_eq_right hempty,
             toyRefinementEntries]
         change List.Forall₂ _ _
           (op.entries (⟨st.remaining, st.focus, st.anchor⟩ : UpState M)) at hlocal
-        simp only [if_neg hop, hentries] at hlocal
+        simp only [ite_eq_right hop, hentries] at hlocal
         have hlocalDown : List.Forall₂ (fun (output : ToyCutReadOutput M d) entry =>
             output.1.incidence.ToyGoodThirtyThree output.1.layers d epsilon
               (output.2 '' support) Finset.univ Finset.univ ↔
@@ -120,7 +124,7 @@ theorem ToyDownRun.toyCut_outputs_goodThirtyThree {M : RawIncidence}
             hLayer op.atoms)
         simp only [List.filter_cons, hempty, ne_eq, not_false_eq_true, decide_true,
           ↓reduceIte]
-        rw [toyCutMainActionsReaders, if_neg hop]
+        rw [toyCutMainActionsReaders, ite_eq_right hop]
         exact List.rel_append hlocalDown hlater
 
 end

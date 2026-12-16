@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Molecule.Cutting.Lemma126
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Molecule.Cutting.Lemma126
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Nonprimitive refinement on the actual recorded component list
@@ -16,6 +18,8 @@ convention or refinement outcome is an input.
 Original-source primitivity transport, later-history gain preservation,
 the exceptional pair budget and C12 absorption remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ private theorem actual_components_sound {M : RawIncidence}
     have distinct : sa ≠ sb := by
       intro same
       apply different
-      exact (List.getElem?_inj (List.getElem?_eq_some_iff.mp atFirst).1 T.steps_nodup).mp
+      exact (List.Nodup.getElem?_inj (List.getElem?_eq_some_iff.mp atFirst).1 T.steps_nodup).mp
         (by rw [atFirst, atSecond, same])
     rcases q1217_tally_steps_compare T (List.mem_of_getElem? atFirst)
         (List.mem_of_getElem? atSecond) distinct with ⟨_order, apart⟩ | ⟨_order, apart⟩

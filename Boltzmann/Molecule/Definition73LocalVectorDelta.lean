@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Layering
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Molecule.Layering
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Definition 7.3: local vector-Dirac factors
@@ -15,6 +17,8 @@ atoms, the global associated distribution, the operator `I_M`, equation
 (7.15), and Proposition 7.5 are not asserted here.  In particular, the
 flux-weighted kernel below is not the complete distribution `Delta_n`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -203,11 +207,10 @@ theorem measurePreserving_definition73CollisionResidual {d : ℕ}
     (measurePreserving_serialResidual p.1 p.2.2
       (HardSphere.postPartnerVelocity p.2.1.2 p.2.2.2
         (definition73ContactNormal epsilon p)))
-  convert h using 1 <;> first
-    | rfl
-    | (funext q
-       dsimp [Prod.map, HardSphere.postVelocity, HardSphere.postPartnerVelocity]
-       apply Prod.ext <;> apply Prod.ext <;> first | rfl | module)
+  convert h using 1
+  funext q
+  dsimp [Prod.map, HardSphere.postVelocity, HardSphere.postPartnerVelocity]
+  apply Prod.ext <;> apply Prod.ext <;> first | rfl | module
 
 /-- Changing the two outgoing phases to the four vector residuals in (7.4)
 also preserves full Lebesgue volume.  This records the normalization of the
@@ -219,11 +222,10 @@ theorem measurePreserving_definition73OverlapResidual {d : ℕ}
         (q.2.1 - p.2.2.1, q.2.2 - p.2.2.2))) volume volume := by
   have h := (measurePreserving_serialResidual 0 p.2.1 p.2.1.2).prod
     (measurePreserving_serialResidual 0 p.2.2 p.2.2.2)
-  convert h using 1 <;> first
-    | rfl
-    | (funext q
-       apply Prod.ext <;> apply Prod.ext <;>
-         dsimp [Prod.map] <;> module)
+  convert h using 1
+  funext q
+  apply Prod.ext <;> apply Prod.ext <;>
+    dsimp [Prod.map] <;> module
 
 /-- A genuine measure kernel representing the four vector Dirac factors
 alone.  The scalar radial contact distribution is intentionally absent. -/

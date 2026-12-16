@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPairTailFibers
-import Boltzmann.HardSphere.Proposition512Equation538TailShift
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPairTailFibers
+public import Boltzmann.HardSphere.Proposition512Equation538TailShift
 
 /-!
 # Physical tail subsets on the lower-bounded index in equation (5.38)
@@ -15,6 +17,8 @@ fixed-cardinality subset in every fiber.  They therefore cannot introduce a
 term below the paper lower bound, and they make no label-invariance or
 subset-collapse assumption.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

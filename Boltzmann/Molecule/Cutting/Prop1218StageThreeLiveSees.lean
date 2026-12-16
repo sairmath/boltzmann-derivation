@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSingletonShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSingletonShape
 
 /-!
 # Original live visibility from the same actual cuts
@@ -12,6 +14,8 @@ cannot come from an affected original class: its retained owner would
 then lie in the complement selection. Exact unaffected carriers and the
 selected deletion comparison recover original live visibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

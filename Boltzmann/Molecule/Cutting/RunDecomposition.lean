@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # Decomposing an execution of UP at a chosen step
@@ -12,6 +14,8 @@ that port's segment; and the pieces of an execution are the pieces of its
 two halves.  The comparability of two atoms of an intact segment from a top
 port complements the bottom-port version of `Prop122Three`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,7 +100,7 @@ theorem exists_first_of_count_pos (M : RawIncidence)
       · exact ⟨[], e, rest, rfl, he, by simp⟩
       · have hrest : 1 ≤ M.toyUpCount P rest := by
           obtain ⟨st, A⟩ := e
-          rw [toyUpCount_cons, if_neg he] at hpos
+          rw [toyUpCount_cons, ite_eq_right he] at hpos
           omega
         obtain ⟨pre, e', post, hsteps, hP, hpre⟩ := ih hrest
         refine ⟨e :: pre, e', post, by rw [hsteps]; rfl, hP, ?_⟩
@@ -190,7 +194,7 @@ theorem mem_upRunPieces_of_mem (M : RawIncidence) {steps : List (UpState M × Fi
         rw [M.upRunPieces_cons_of_ne st hA]
         exact List.mem_cons_self
       · by_cases hA' : A' = ∅
-        · simp only [upRunPieces, hA', if_true]
+        · simp only [upRunPieces, hA', ite_true]
           exact ih hmem
         · rw [M.upRunPieces_cons_of_ne st' hA']
           exact List.mem_cons_of_mem _ (ih hmem)

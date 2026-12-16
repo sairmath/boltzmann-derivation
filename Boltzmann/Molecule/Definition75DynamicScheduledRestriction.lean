@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75ClosedScheduleTimeDomain
+module
+
+public import Boltzmann.Molecule.Definition75ClosedScheduleTimeDomain
 
 /-!
 # Proposition 7.5: dynamic windowing is exact final-state restriction
@@ -23,6 +25,8 @@ retained. No fullness, normalization, finite-mass, or independence premise
 is used. The result is not a replacement of the strict domains (7.5) or
 (7.12) by closed windows, nor a complete Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -142,8 +146,8 @@ private theorem scheduledAtom_restrict_dynamicPrefix
         schedule layers tau tMin epsilon zFixed index state else 0
   rw [hunwindowed, Measure.restrict_map hupdate hnext, hpreimage]
   by_cases hstate : state ∈ oldSet
-  · simp only [if_pos hstate, hwindowed]
-  · simp only [if_neg hstate, Measure.restrict_empty, Measure.map_zero]
+  · simp only [ite_eq_left hstate, hwindowed]
+  · simp only [ite_eq_right hstate, Measure.restrict_empty, Measure.map_zero]
 
 /-- Every actual dynamic-lower prefix is precisely the unwindowed compatible
 prefix restricted by the existing exact prefix condition on its final

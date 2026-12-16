@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalPresentation
 
 /-!
 # Actual cluster-product flow on physical created presentations
@@ -8,6 +10,8 @@ The actual disjoint product therefore uses the same selected subset path
 at every particle, including exceptional inputs and every query time.
 No molecule-event support, total flow certificate or AE replacement is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,7 @@ theorem product_reindex
       rintro ⟨index, member⟩
       obtain ⟨source, rfl⟩ := indices.surjective index
       exact active ⟨source, (subsets source).symm ▸ member⟩
-    simp only [ambientComposedPartialFlowMap, dif_neg active, dif_neg inactive]
+    simp only [ambientComposedPartialFlowMap, dite_eq_right active, dite_eq_right inactive]
 
 /-- The original ambient actual cluster products are equal at every input
 and time under a complete physical-label presentation isomorphism.

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualComponentCoordinates
-import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
-import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCoordinates
+public import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
+public import Boltzmann.Molecule.ComponentRestrictionTargetBranchPresentation
 
 /-!
 # Actual complete-component restriction of the fixed profile density
@@ -18,6 +20,8 @@ isolated empty edges remain in the component index and in the phase chart;
 their empty atom product is 1.  Only ordinary finite profile densities are
 treated here, not native singular measures or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -57,7 +61,7 @@ theorem measurable_fixedRestriction (d : ℕ)
     (component : data.incidence.MoleculeComponent) :
     Measurable (fun fixed : Definition73FixedPhaseConfiguration d data.incidence =>
       fixedRestriction data wellFormed d fixed component) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact measurable_pi_apply (fixedEdgeOriginal data wellFormed component edge)
 

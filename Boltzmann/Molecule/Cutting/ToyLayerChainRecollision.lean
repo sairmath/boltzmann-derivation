@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainExactF
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainExactF
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Uniform exact-cluster recollision bounds for the chain diagnostic
@@ -13,6 +15,8 @@ recollision cap can be fixed at zero for all sizes. The remaining finite
 caps still depend on the diagnostic; no physical parameter or support
 realization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

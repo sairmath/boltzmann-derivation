@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
-import Boltzmann.Molecule.ActualCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
+public import Boltzmann.Molecule.ActualCollisionWordBranch
 
 /-!
 # One exceptional set for all genuine finite collision words
@@ -25,6 +27,8 @@ reduction for an arbitrary selected E-history remain separate bridges.
 There is no assertion of full selected-flow regularity, separation,
 measurability, disjointness, or an Alexander theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

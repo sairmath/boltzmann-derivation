@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.LayerCutCandidateEdgeForms
-import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
-import Boltzmann.HardSphere.LayerCutCandidateLifespan
-import Boltzmann.HardSphere.LayerCutCandidateLabelsBounds
-import Boltzmann.HardSphere.LayerCutCandidateQualification
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.LayerCutCandidateEdgeForms
+public import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
+public import Boltzmann.HardSphere.LayerCutCandidateLifespan
+public import Boltzmann.HardSphere.LayerCutCandidateLabelsBounds
+public import Boltzmann.HardSphere.LayerCutCandidateQualification
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Actual cut reassembly recovers the original complete labeled molecule
@@ -26,6 +28,8 @@ or the full quotient/sum/integral identity (5.88).
 Source: COMPLETE Definition 3.1 and Definition 3.3, pages 25--27;
 Definitions 3.18--3.20, pages 31--32; and (5.87)--(5.88), pages 57--58.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

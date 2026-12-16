@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
-import Boltzmann.Molecule.IntegrableBranchSeries
+module
+
+public import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
+public import Boltzmann.Molecule.IntegrableBranchSeries
 
 /-!
 # Integrable series from genuine disjoint full-domain branch sources
@@ -16,6 +18,8 @@ replaced by the norm of the signed aggregate. All partition and measure
 premises are explicit geometric data; the actual dynamical consumer must
 supply its constructed branches rather than assume the analytic result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

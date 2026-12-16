@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutRawArity
-import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRawArity
+public import Boltzmann.Molecule.Cutting.ToyCutLineCarrier
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # The actual two sets of complete cut components
@@ -11,6 +13,8 @@ port at an atom has that atom's cut side. Selecting components by this
 coordinate therefore retains exactly the requested edge copies, including
 all original empty edges on the free side. No old-line equivalence is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

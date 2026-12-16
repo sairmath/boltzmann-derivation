@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNewChildFamilyCut
-import Boltzmann.Molecule.ActualFixedChildUntouchedSplit
-import Boltzmann.Molecule.ActualFixedChildOldCopySplit
+module
+
+public import Boltzmann.Molecule.ActualNewChildFamilyCut
+public import Boltzmann.Molecule.ActualFixedChildUntouchedSplit
+public import Boltzmann.Molecule.ActualFixedChildOldCopySplit
 
 /-!
 # Independent kernels for a cut in the actual fixed child
@@ -12,6 +14,8 @@ No root is resampled and no infinite factor is discarded. This supplies the
 fixed-side source seam for the already proved joint profile limit; the
 actual STAR readers and signed joint application are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,11 +89,11 @@ theorem measurable_sourceJoin : Measurable (fun input : BF × (CF × CX) =>
   (measurable_originalReader data wf selection childSelection d).comp
     (measurable_fst.prodMk ((measurable_innerJoin data wf selection childSelection d).comp measurable_snd))
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

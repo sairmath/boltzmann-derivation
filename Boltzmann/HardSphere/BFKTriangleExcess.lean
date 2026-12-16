@@ -1,7 +1,9 @@
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Analysis.Convex.Segment
-import Mathlib.Topology.MetricSpace.HausdorffDistance
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Convex.Segment
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.Tactic
 
 /-!
 # The triangle-excess comparison in the supplied BFK proof
@@ -10,6 +12,8 @@ This module expands Lemma 3 of `latex/BFK.tex` in a real inner product space.
 The distance is to the closed segment, including its endpoints.  The constant
 is explicit and independent of the points or the dimension.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere.BFK
 

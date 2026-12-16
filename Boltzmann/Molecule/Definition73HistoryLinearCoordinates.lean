@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
-import Mathlib.Analysis.Calculus.FDeriv.Linear
-import Mathlib.Topology.Algebra.Module.Equiv
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+public import Mathlib.Analysis.Calculus.FDeriv.Linear
+public import Mathlib.Topology.Algebra.Module.Equiv
 
 /-!
 # Exact linear history coordinates and actual incoming derivatives
@@ -25,6 +27,8 @@ and every real atom time is retained. This is a coordinate and derivative
 bridge only: there is no nonlinear residual Jacobian, determinant, volume
 transport, regular-fiber existence, or global Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,9 +78,9 @@ def definition73AtomOutputHistoryContinuousLinearEquiv
       | inl bottom => fun_prop
       | inr atomSlot =>
         by_cases hslot : atomSlot.2 = 0
-        · simp only [if_pos hslot]
+        · simp only [ite_eq_left hslot]
           fun_prop
-        · simp only [if_neg hslot]
+        · simp only [ite_eq_right hslot]
           fun_prop
     · fun_prop
 

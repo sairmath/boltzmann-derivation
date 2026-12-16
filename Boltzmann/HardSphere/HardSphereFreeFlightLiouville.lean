@@ -1,7 +1,9 @@
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Group.Measure
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Free flight preserves phase-space volume
@@ -15,6 +17,8 @@ preserves Lebesgue measure on phase space; the `N`-particle free flight is
 the product of the one-particle shears.  This is the first of the two
 building blocks of Liouville's theorem for the hard-sphere flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,7 +95,7 @@ theorem configurationFreeFlight_add (s t : ℝ) (z : Boltzmann.Configuration d N
 
 theorem measurable_configurationFreeFlight (t : ℝ) :
     Measurable (configurationFreeFlight (d := d) (N := N) t) :=
-  measurable_pi_lambda _ fun i => (measurable_phaseFreeFlight t).comp (measurable_pi_apply i)
+  Measurable.of_eval fun i => (measurable_phaseFreeFlight t).comp (measurable_pi_apply i)
 
 /-- **Free flight preserves `N`-particle phase volume.** -/
 theorem measurePreserving_configurationFreeFlight (t : ℝ) :

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129OriginalSingleRoots
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
+module
+
+public import Boltzmann.Estimates.Prop129OriginalSingleRoots
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
 
 /-!
 # Actual molecular Clause 8 exceptions on the physical closed prefix
@@ -11,6 +13,8 @@ single-root set using actual line convexity and the exact cycle reader.
 Hence at most twice the actual O-prefix step count are exceptions. The
 source R budget and the thin-successor presentation are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
-import Boltzmann.HardSphere.PhysicalRestrictionOriginalAllowed
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
+public import Boltzmann.HardSphere.PhysicalRestrictionOriginalAllowed
 
 /-!
 # Recompute the complete original AL-prime after discarding rootless components
@@ -9,6 +11,8 @@ to the entire retained original base region. Existing regular AL-prime
 endpoint locality removes the internal-edge filter, so every original
 AL-prime edge is recovered. Both physical raw-edge identities are retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

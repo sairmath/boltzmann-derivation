@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
-import Boltzmann.HardSphere.AlexanderWellDefinedness
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
 
 /-!
 # Replay transport through actual atoms, lines and parent order
@@ -12,6 +14,8 @@ The hypotheses are structural carrier maps, never governing or flow
 identities. The constructed rule retains its strict finite history and
 original non-strict physical collision test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+module
+
+public import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
 
 /-!
 # Inserting the actual last incoming collision
@@ -9,6 +11,8 @@ onto all incoming events strictly before `T`. The real times are unchanged.
 The event at zero is included when it is the inserted collision; no event
 at the observation time is included. No finite-count premise is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

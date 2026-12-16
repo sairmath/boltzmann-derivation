@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition45
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.HardSphere.Proposition45
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Forward null images from the existing raw-transport integral law
@@ -22,6 +24,8 @@ The existing integral-preservation property remains an EXPLICIT hypothesis.
 This file does not establish it for general prescribed dynamics, construct a
 new realization, or replace an actual raw flow by a different partial flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ theorem modifiedFlowMap_image_volume_eq_zero_of_preservesL1Integral
     fun z => if z ∈ exceptional then 1 else 0
   have indicator_zero : indicator =ᵐ[volume] 0 := by
     filter_upwards [measure_eq_zero_iff_ae_notMem.mp hexceptional] with z hz
-    simp only [indicator, if_neg hz, Pi.zero_apply]
+    simp only [indicator, ite_eq_right hz, Pi.zero_apply]
   have indicator_integrable : Integrable indicator volume :=
     (integrable_zero (Boltzmann.Configuration d N) ℝ volume).congr indicator_zero.symm
   have indicator_nonnegative : ∀ z, 0 ≤ indicator z := by
@@ -85,7 +89,7 @@ theorem modifiedFlowMap_image_volume_eq_zero_of_preservesL1Integral
       (fun other _ => indicator_nonnegative other.1)
   have one_le : (1 : ℝ) ≤
       modifiedFlowOperator realization t indicator witness.fiberSummable z := by
-    simpa only [indicator, if_pos hinput] using input_le
+    simpa only [indicator, ite_eq_left hinput] using input_le
   have impossible : (1 : ℝ) ≤ 0 := one_le.trans_eq hz
   exact (not_le_of_gt zero_lt_one) impossible
 

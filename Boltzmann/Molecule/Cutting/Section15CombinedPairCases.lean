@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedProfiles
-import Boltzmann.Molecule.Cutting.Section15StrongCurrentCases
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveNativeGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedProfiles
+public import Boltzmann.Molecule.Cutting.Section15StrongCurrentCases
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveNativeGoodness
 
 /-!
 # Good A-pairs or genuine near-time repair on one combined cell
@@ -13,6 +15,8 @@ uniform near-time bound needed by the actual three/two refinement.
 Chronological realization and support-wide physical time order are not
 manufactured by this finite case analysis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

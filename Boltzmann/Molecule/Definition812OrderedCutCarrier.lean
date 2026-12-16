@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # Definition 8.12(3): an ordered nearest-selected cut-edge bijection
@@ -19,6 +21,8 @@ bonds, a singleton selected bottom atom, and nonproper selections remain
 within scope. Bridging this ordered model to actual molecule atoms, bonds,
 and the general-cut output carrier is a separate dependency.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -128,10 +132,10 @@ theorem fromOutput_toOutput (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
   · change (anchor A nonempty).val - 1 = bond.val
     omega
   · have strictlyHigher : bond.val + 1 < (anchor A nonempty).val := by omega
-    simp only [fromOutput, Fin.val_succ, dif_pos strictlyHigher]
+    simp only [fromOutput, Fin.val_succ, dite_eq_left strictlyHigher]
     omega
   · rfl
-  · simp only [fromOutput, Fin.val_castSucc, dif_neg higher]
+  · simp only [fromOutput, Fin.val_castSucc, dite_eq_right higher]
 
 /-- Exact inverse on the independently defined output identities. -/
 theorem toOutput_fromOutput (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
@@ -147,7 +151,7 @@ theorem toOutput_fromOutput (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
       omega
     have selected : bond.castSucc ∈ A := by rw [atomEq]; exact down.2.1
     change toOutput A nonempty bond = Sum.inl down
-    rw [toOutput, dif_neg notHigher, dif_pos selected]
+    rw [toOutput, dite_eq_right notHigher, dite_eq_left selected]
     apply congrArg Sum.inl
     exact Subtype.ext atomEq
   · rcases boundary with ⟨value, positive⟩
@@ -158,7 +162,7 @@ theorem toOutput_fromOutput (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
     have higher : bond.val < (anchor A nonempty).val := by dsimp [bond]; omega
     have reaches : bond.val + 1 = (anchor A nonempty).val := by dsimp [bond]; omega
     change toOutput A nonempty bond = Sum.inr (Sum.inl ⟨(), positive⟩)
-    simp only [toOutput, dif_pos higher, dif_pos reaches]
+    simp only [toOutput, dite_eq_left higher, dite_eq_left reaches]
   · by_cases higher : internal.1.val < (anchor A nonempty).val
     · let bond : Fin q := ⟨internal.1.val - 1, by
         have bound := internal.2.2.1
@@ -173,9 +177,9 @@ theorem toOutput_fromOutput (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
         simp only [Fin.val_succ]
         dsimp [bond]
         omega
-      rw [fromOutput, dif_pos higher]
+      rw [fromOutput, dite_eq_left higher]
       change toOutput A nonempty bond = Sum.inr (Sum.inr internal)
-      rw [toOutput, dif_pos bondHigher, dif_neg notReaches]
+      rw [toOutput, dite_eq_left bondHigher, dite_eq_right notReaches]
       apply congrArg Sum.inr
       apply congrArg Sum.inr
       exact Subtype.ext atomEq
@@ -183,9 +187,9 @@ theorem toOutput_fromOutput (A : Finset (Fin (q + 1))) (nonempty : A.Nonempty)
       have atomEq : bond.castSucc = internal.1 := Fin.ext rfl
       have bondNotHigher : ¬ bond.val < (anchor A nonempty).val := higher
       have unselected : bond.castSucc ∉ A := by rw [atomEq]; exact internal.2.2.2
-      rw [fromOutput, dif_neg higher]
+      rw [fromOutput, dite_eq_right higher]
       change toOutput A nonempty bond = Sum.inr (Sum.inr internal)
-      rw [toOutput, dif_neg bondNotHigher, dif_neg unselected]
+      rw [toOutput, dite_eq_right bondNotHigher, dite_eq_right unselected]
       apply congrArg Sum.inr
       apply congrArg Sum.inr
       exact Subtype.ext atomEq

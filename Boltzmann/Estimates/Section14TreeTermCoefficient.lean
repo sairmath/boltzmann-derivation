@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14ActualTreeSeries
-import Boltzmann.Estimates.Section14TreeBranchClassInput
-import Boltzmann.Molecule.Section14TreeOrderSplitSum
+module
+
+public import Boltzmann.Estimates.Section14ActualTreeSeries
+public import Boltzmann.Estimates.Section14TreeBranchClassInput
+public import Boltzmann.Molecule.Section14TreeOrderSplitSum
 
 /-! # Proposition 14.4: actual order-zero input and positive tree coefficients -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -32,8 +36,11 @@ theorem section14TreeTermCoefficient_eq_branchSum {d : ℕ} (n : ℕ) (tau : Pos
         section14TreeBranchSignedInput (section14TreeTermBranchEquiv n term).val tau time input rootPhase := by
   cases n with
   | zero =>
-      letI : Unique (Section14TreeTermClass 0) := inferInstanceAs (Unique Unit)
-      rw [Fintype.sum_unique]
+      letI : Fintype (Section14TreeTermClass 0) :=
+        @Fintype.ofFinite _ (section14TreeTermClass_finite 0)
+      haveI : Subsingleton (Section14TreeTermClass 0) := inferInstanceAs (Subsingleton Unit)
+      rw [Fintype.sum_eq_single (show Section14TreeTermClass 0 from ())
+        (fun x hx => (hx (Subsingleton.elim _ _)).elim)]
       rfl
   | succ n => rfl
 

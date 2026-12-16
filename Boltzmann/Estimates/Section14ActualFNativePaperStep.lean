@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
-import Boltzmann.Molecule.Section14CanonicalInputTransport
-import Boltzmann.Molecule.Section14RootBoundaryConvention
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Remark513Definition511SubtypeAverage
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
+public import Boltzmann.Molecule.Section14RootBoundaryConvention
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The full one-root F sum with the literal Section 14 native kernel
@@ -17,6 +19,8 @@ comparison with the retired exact-root-fiber package.
 Measurability and AE identification with the actual Chapter 5 operator are
 separate producer obligations. Defining this step does not prove them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -137,7 +141,7 @@ theorem actualFNativePaperRow_measurable {parameters : Definition57Parameters} {
           boundary.wellFormed.linePathWellFormed boundary.section14CanonicalPresentations
           epsilon)).measurable
     exact measurable_const.mul
-      (measurableIntegral.comp (measurable_pi_lambda _ fun _ =>
+      (measurableIntegral.comp (Measurable.of_eval fun _ =>
         Kinetic.measurable_freeTransport _))
   · exact hg.comp (Kinetic.measurable_freeTransport _)
   · exact measurable_const
@@ -190,7 +194,7 @@ theorem nativeLayerFactors_succ {d : ℕ} (parameters : Proposition325Parameters
       actualFNativePaperStep ⟨parameters.Lambda (n + 1), parameters.Gamma⟩ (n + 1)
         (geometry.layer (n + 1) (by omega) bounded) parameters.epsilon parameters.tau
         (nativeLayerFactors parameters geometry f0 n) := by
-  rw [nativeLayerFactors, dif_pos bounded]
+  rw [nativeLayerFactors, dite_eq_left bounded]
 
 end
 end Boltzmann.Estimates.Section14ActualFNativePaperStep

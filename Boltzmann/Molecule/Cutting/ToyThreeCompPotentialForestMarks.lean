@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialUntouched
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialUntouched
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialForest
 
 /-!
 # Model II: marked components in an arbitrary current forest
@@ -8,6 +10,8 @@ Old surviving marks are retained either with their distinct newly marked
 boundary atom or with their entire untouched original component. This gives
 the exact final marked carrier needed for the forest potential estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

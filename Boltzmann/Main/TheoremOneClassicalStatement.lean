@@ -1,10 +1,12 @@
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Statistical.HardSphereEvolution
-import Boltzmann.Statistical.TheoremOneInitialRegularity
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Boltzmann.Statistical.FiniteCorrelationError
-import Boltzmann.Statistical.OriginalCorrelationFinite
-import Boltzmann.Statistical.CorrelationErrorIntegrability
+module
+
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Statistical.HardSphereEvolution
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Boltzmann.Statistical.FiniteCorrelationError
+public import Boltzmann.Statistical.OriginalCorrelationFinite
+public import Boltzmann.Statistical.CorrelationErrorIntegrability
 
 /-!
 # Theorem 1: concrete statement under an explicit characteristic convention
@@ -40,6 +42,8 @@ claims. That package includes the global all-dimension regularity input,
 not only the fixed-dimension Theorem 1 conclusion. Neither proposition is proved here. No old-model theorem is silently
 reinterpreted as a theorem about this corrected target.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

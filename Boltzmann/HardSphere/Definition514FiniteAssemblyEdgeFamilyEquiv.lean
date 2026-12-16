@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Exact edge-family recovery for the actual finite component assembly
@@ -16,6 +18,8 @@ cardinality equality, incidence alignment, or partition hypothesis is
 supplied. This is an edge-carrier theorem, not a full ambient molecule
 isomorphism, a source initial-link partition, or outer decoder injectivity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

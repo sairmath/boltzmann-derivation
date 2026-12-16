@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualThinConvexity
+module
+
+public import Boltzmann.Estimates.Prop1213ActualThinConvexity
 
 /-!
 # Actual regions for the whole molecule and upper thin tails
@@ -8,6 +10,8 @@ and its proved parent-thin order. Remark 10.5 is discharged by actual line
 convexity. The whole target and every strict upper thin tail therefore need
 no supplied region certificate, target root clause or all-layer forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

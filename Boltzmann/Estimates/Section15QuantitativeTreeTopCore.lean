@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTopBase
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopBase
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalQualification
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
 
 /-!
 # Section 15 trees: the E-word core as the base of the class without its
@@ -33,6 +35,8 @@ Nonclaims: no word is built, no classification or count is produced, and
 nothing about Proposition 15.1 or 6.3 is asserted.  The physical content of
 the provenance (the same E certificate) is used only through its fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -321,8 +325,8 @@ def toRemoval
       rw [hin', hout']
     by_cases hc : source.molecule.data.incidence.ToyCutCrosses
         (TopMolecule.topAtoms source.molecule.data) (source.molecule.data.incidence.portEdge (base.portOf q))
-    · rw [if_pos hc, if_pos (hcross.mpr hc)]
-    · rw [if_neg hc, if_neg (fun h => hc (hcross.mp h)), hform]
+    · rw [ite_eq_left hc, ite_eq_left (hcross.mpr hc)]
+    · rw [ite_eq_right hc, ite_eq_right (fun h => hc (hcross.mp h)), hform]
   segment_iff q x hx := by
     have hwf := (removal source).molecule.wellFormed
     have hCo : (removal source).molecule.data.incidence.IsCAtomSet

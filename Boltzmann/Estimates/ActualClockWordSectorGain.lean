@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualClockWordProduct
-import Boltzmann.Estimates.ActualCappedSectorConsumer
+module
+
+public import Boltzmann.Estimates.ActualClockWordProduct
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
 
 /-!
 # Actual clock-word product in the SAME original capped spatial sector
@@ -17,6 +19,8 @@ matching or supplied estimate premise is added. This is a capped clock-list
 consumer, not physical goodCount, a sharp terminal classification, cap removal
 or the complete paper (9.77)--(9.79). UNCOMPILED scratch draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionPairLocal
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairLocal
 
 /-!
 # A common-clock candidate for a finite matching of physical pairs
@@ -18,6 +20,8 @@ is not declared globally original or even nonoverlapping: excluding
 unselected geometric contacts and constructing an open physical matching
 cell are separate tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -158,7 +162,7 @@ theorem matchingRealCandidate_apply_unused {d N m : ℕ}
     matchingRealCandidate ε M Z t k = configurationFreeTransport t Z k := by
   classical
   have noEdge : ¬ ∃ e, M.Contains e k := not_exists.mpr unused
-  simp only [matchingRealCandidate, dif_neg noEdge]
+  simp only [matchingRealCandidate, dite_eq_right noEdge]
 
 /-- Empty matching is literally free transport, not an arbitrary physical
 realization or an unrestricted admissible carrier. -/

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
-import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
+public import Boltzmann.HardSphere.Section5PaperOIndexingPresentation
 
 /-!
 # Complete body paper weight under physical presentation changes
@@ -12,6 +14,8 @@ order certificate or support restriction is added to the original weight.
 These are the body-event time objects and literal factors. Canonical docking,
 physical transport, indexing and original O-order are existing shared results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -143,7 +147,7 @@ theorem ae_physicalCreatedPaperWeight_presentation_eq
         (PaperOverlapTimeRealization secondM secondBoundary hd positive Lambda Gamma tau initial secondIndex) := by
       rintro ⟨times⟩
       exact existsTimes ⟨times.physicalPresentationMap iso.symm firstIndex⟩
-    rw [paperWeight, dif_neg existsTimes, paperWeight, dif_neg noTarget]
+    rw [paperWeight, dite_eq_right existsTimes, paperWeight, dite_eq_right noTarget]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

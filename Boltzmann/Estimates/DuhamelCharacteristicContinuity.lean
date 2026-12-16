@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
+module
+
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
 
 /-!
 # Genuine time continuity of the collision integral along characteristics
@@ -16,6 +18,8 @@ established zero extension of the interval collision operator and do
 not assert dynamics outside the physical interval. No velocity
 exceptional set is removed and no ordinary norm is propagated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.SameLabelPairTimedInteractionExistence
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
-import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
+module
+
+public import Boltzmann.HardSphere.SameLabelPairTimedInteractionExistence
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
+public import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
 
 /-!
 # Actual component joined-pair interactions at a supplied pre-collision time
@@ -18,6 +20,8 @@ dynamics, original initial configuration and supplied time are unchanged.
 No first-time selection, overlap-time uniqueness, order-choice independence,
 certified order factor or new dynamics identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

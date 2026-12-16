@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Definition 7.3 input-sign isolation for equation (7.8)
@@ -37,6 +39,8 @@ This slice does not define a Dirac distribution, `I_M`, or any assertion from
 (7.7) or (7.10)--(7.15).  It does not choose a correction to the paper, and it
 does not touch the signs inside (7.3), (7.4), or (7.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -561,7 +565,7 @@ theorem associatedInputQMProofCompatiblePlus_eq_associatedInputQ
       times ∈ definition73AssociatedTimeDomain data.layers tau
   · rw [associatedInputQMProofCompatiblePlus_of_mem
         hfull _ _ _ _ _ _ htimes,
-      if_pos htimes]
+      ite_eq_left htimes]
     unfold associatedInputQ
     rw [associatedInputQMProofCompatiblePlus_bottomEndProduct_eq_lineProduct
       wellFormed.lineEndWellFormed compatibility]
@@ -643,7 +647,7 @@ theorem associatedInputQMProofCompatiblePlusMagnitude_eq_absoluteAssociatedInput
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
   · rw [associatedInputQMProofCompatiblePlusMagnitude,
-      if_pos htimes, if_pos htimes,
+      ite_eq_left htimes, ite_eq_left htimes,
       absoluteAssociatedInputQ_eq_initialLink_mul_product_abs hepsilon,
       associatedInputQMProofCompatiblePlusMagnitude_bottomEndProduct_eq_lineProduct
         wellFormed.lineEndWellFormed compatibility]
@@ -679,7 +683,7 @@ theorem associatedInputQMLiteralMinusRaw_eq_literalEquation78_of_nonnegative
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
   · simp only [associatedInputQMLiteralMinusRaw,
-      associatedInputQMLiteralEquation78, if_pos htimes]
+      associatedInputQMLiteralEquation78, ite_eq_left htimes]
     congr 1
     apply Fintype.prod_congr
     intro endEdge
@@ -709,7 +713,7 @@ theorem associatedInputQMProofCompatiblePlus_eq_magnitude_of_nonnegative
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
   · simp only [associatedInputQMProofCompatiblePlus,
-      associatedInputQMProofCompatiblePlusMagnitude, if_pos htimes]
+      associatedInputQMProofCompatiblePlusMagnitude, ite_eq_left htimes]
     congr 1
     apply Fintype.prod_congr
     intro endEdge
@@ -818,7 +822,7 @@ theorem associatedInputQMLiteralEquation78_eq_proofCompatiblePlusMagnitude_of_co
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
   · simp only [associatedInputQMLiteralEquation78,
-      associatedInputQMProofCompatiblePlusMagnitude, if_pos htimes]
+      associatedInputQMProofCompatiblePlusMagnitude, ite_eq_left htimes]
     congr 1
     apply Fintype.prod_congr
     exact compatible

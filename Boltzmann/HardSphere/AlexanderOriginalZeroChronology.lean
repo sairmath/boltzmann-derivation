@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalFreeFlightComparison
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalFreeFlightComparison
 
 /-!
 # Actual zero-collision chronology on a compact horizon
@@ -14,6 +16,8 @@ No collision-free premise is supplied for the actual path. No freely
 continued comparison path is assumed to be an original trajectory. Time
 zero and the degenerate horizon `T = 0` are retained explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ theorem isOpen_originalZeroCollisionChronologyDomain
   have carrier : originalZeroCollisionChronologyDomain d N ε T =
       ⋂ i : Fin N, ⋂ j : Fin N, ⋂ (_distinct : i ≠ j), (bad i j)ᶜ := by
     ext Z
-    simp only [originalZeroCollisionChronologyDomain, Set.mem_setOf_eq,
+    simp only [originalZeroCollisionChronologyDomain, Set.mem_ofPred_eq,
       Set.mem_iInter, Set.mem_compl_iff, bad, not_exists, not_le]
     constructor
     · intro separated i j distinct t

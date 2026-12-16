@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
 
 /-!
 # Original position-pair identities on every actual fixed-top source
@@ -26,6 +28,8 @@ There is no singleton/top-shape, finite-mass, supplied source law,
 ambient-AE restriction, test-function or integrability premise, and no
 new bound, physical profile or full Proposition9.2 closure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

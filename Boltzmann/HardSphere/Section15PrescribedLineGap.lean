@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15PrescribedFreeGap
-import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
-import Boltzmann.Molecule.Section15PrescribedWordBranch
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedFreeGap
+public import Boltzmann.HardSphere.Section15CausalCanonicalWordPrefix
+public import Boltzmann.Molecule.Section15PrescribedWordBranch
 
 /-!
 # The computed prescribed rule on the original actual line word
@@ -14,6 +16,8 @@ and the original certificate enables each actual canonical next event.
 The generic canonical-word prefix identities are reused. No causal cap
 rule, independent word, successful replay or geometric oracle is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

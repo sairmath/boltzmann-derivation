@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualLayerEnergyFrontier
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.ActualLayerEnergyFrontier
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # Every original edge is bounded by the original bottom energy
@@ -20,6 +22,8 @@ scheduled regular joint measure's conservation theorem.
 This does not construct the localized physical input or its tail estimate,
 choose a logarithmic cutoff exponent, or classify P9.7 final components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

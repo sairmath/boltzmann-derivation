@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Measure.WithDensity
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Exact joint-event transport from the actual fiber laws
@@ -18,6 +20,8 @@ the event in the standard Borel setting. The outer measure is arbitrary.
 No actual global complementary-history law is asserted here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

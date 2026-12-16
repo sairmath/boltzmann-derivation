@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndSource
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndSource
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # A finite signed bound on the original single-empty-end source
@@ -21,6 +23,8 @@ chart and actual map-seed source. No ambient AE bound, logarithmic-radius
 simplification, sphere/flux variable, physical indicator, unrestricted Delta,
 native cut composition or complete Proposition 9.1/6.2 claim is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,7 +80,7 @@ theorem integrable_and_abs_associatedIntegral_le
       Metric.closedBall (0 : Velocity d) velocityRadius
   have seedMeasurable : Measurable seed :=
     measurable_definition73BottomSeed.comp
-      (measurable_pi_lambda _ (fun _ => measurable_id))
+      (Measurable.of_eval (fun _ => measurable_id))
   have decodeMeasurable : Measurable decode :=
     chart.symm.measurable.comp seedMeasurable
   have sourceMap : mu = (volume : Measure (PhasePoint d)).map decode := by

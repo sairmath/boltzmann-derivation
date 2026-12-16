@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
-import Boltzmann.Estimates.ActualOverlapVelocityImage
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
+public import Boltzmann.Estimates.ActualOverlapVelocityImage
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The actual word's velocity image with ORIGINAL end radii, on the extended co-spine
@@ -31,6 +33,8 @@ are the parameters of `outputCoSpineBCore`). No gain/count estimate or whole
 (9.75)/(9.81) rate is asserted; original time/Q are unchanged and there is no
 alternate kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ private theorem original_radius_product {source target : MoleculeData} (d : ℕ)
       ∏ edge : ↥target.incidence.endEdges, X (originalEnd trace edge) ^ d :=
     Finset.prod_image (originalEnd_injective trace).injOn
   rw [← product]
-  exact Finset.prod_le_prod_of_subset_of_one_le (Finset.subset_univ image)
+  exact Finset.prod_le_prod_of_subset_of_one_le₀ (Finset.subset_univ image)
     (fun edge _ => pow_nonneg (le_trans zero_le_one (one edge)) d)
     (fun edge _ _ => one_le_pow₀ (one edge))
 

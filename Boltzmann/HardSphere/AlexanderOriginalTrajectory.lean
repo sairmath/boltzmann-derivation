@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedSeparation
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedSeparation
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 /-!
 # Original trajectories from the regular extended dynamics
@@ -15,6 +17,8 @@ diameter then identifies the specified oriented normal.
 This establishes trajectory-level original/extended agreement, not the
 global measurable flow, semigroup, or collision-quotient smoothness claims.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

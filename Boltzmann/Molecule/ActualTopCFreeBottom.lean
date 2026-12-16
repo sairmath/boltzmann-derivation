@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCPostFirstLive
-import Boltzmann.Molecule.ActualNormalCFreeReadback
+module
+
+public import Boltzmann.Molecule.ActualTopCPostFirstLive
+public import Boltzmann.Molecule.ActualNormalCFreeReadback
 
 /-!
 # Actual top-first cut-free bottom and complete raw readback
@@ -12,6 +14,8 @@ empty lines occur in the inherited arm. The existing original affected-
 bond diagonal is used only to read an affected port's original phase.
 No source law, AE transfer, positivity or native-state identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

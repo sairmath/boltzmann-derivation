@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
-import Boltzmann.Molecule.NativePrefixMeasurability
-import Boltzmann.Molecule.RetainedMarginalNativePolar
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
+public import Boltzmann.Molecule.NativePrefixMeasurability
+public import Boltzmann.Molecule.RetainedMarginalNativePolar
 
 /-!
 # The actual next native polar coordinate on the retained prefix source
@@ -19,6 +21,8 @@ The RHS keeps the explicit positive radius, Jacobian, epsilon ratio, sphere
 and reconstructed full original state. It precedes the separate attached
 take-(m+1) assembly, outer clock marginal and finite induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

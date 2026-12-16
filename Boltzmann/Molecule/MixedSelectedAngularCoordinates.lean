@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedSelectedSpine
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedSpine
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Finite angular coordinates for the actual mixed selected spine
@@ -9,6 +11,8 @@ C/O steps prepend one coordinate; kept steps leave the remaining chart alone.
 The dependent current-state native kernels are not reordered or modified.
 The empty carrier is the existing PUnit Dirac law, not an angular mass factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -21,7 +25,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
+instance sigmaFinite_angularMeasure (d : ℕ) : SigmaFinite (angularMeasure d) := by
   unfold angularMeasure
   infer_instance
 

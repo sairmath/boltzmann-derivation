@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
-import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
+public import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
 
 /-!
 # Explicit original all-bottom native kernel and every-input gains
@@ -15,6 +17,8 @@ The two C bond slots and O slot1 case are handled on the SAME kernel with
 the original common threshold and full p+3 exponent. No native-AE trace
 onto another source or general recursive-tail identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

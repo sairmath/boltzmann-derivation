@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
-import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
 
 /-!
 # One actual Option 1 cleanup supplies both original and native sources
@@ -13,6 +15,8 @@ Reduction 2, and its original G bound survives literal materialization.
 The source Reduction 2 is the original upstream input on the Option 1 UD
 state; no native Reduction 2 field is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

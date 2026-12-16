@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNormalCAngularOuter
-import Boltzmann.Molecule.ActualNormalCFreeReadback
-import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.ActualNormalCAngularOuter
+public import Boltzmann.Molecule.ActualNormalCFreeReadback
+public import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Genuine original support on the actual weighted C angular source
@@ -19,6 +21,8 @@ then supplies C2260's COMPLETE actual free raw-cut readback almost everywhere.
 All AE conclusions are under this weighted source, never the unweighted
 ambient product. Zero-flux points are not assigned unsupported geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

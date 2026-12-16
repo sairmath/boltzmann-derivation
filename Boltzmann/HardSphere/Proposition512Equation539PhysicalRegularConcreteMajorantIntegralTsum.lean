@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsumMajorant
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteNormMajorant
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsumMajorant
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteNormMajorant
 
 /-!
 # Concrete majorant reduction for the regular equation-(5.38) L1 boundary
@@ -13,6 +15,8 @@ The weighted majorant's own infinite-tail `L1` boundary and measurability of
 the signed target terms remain explicit.  In particular, pointwise signed
 factorial-series summability is not used as integrated-norm summability.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

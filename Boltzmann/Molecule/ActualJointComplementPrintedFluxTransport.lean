@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualJointComplementResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualJointComplementResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Joint printed-flux transport with all original bottom phases retained
@@ -26,6 +28,8 @@ All original bottom phases, untouched/empty coordinates, signed clocks and
 natural dimensions remain. Integrability is asserted only as an equivalence.
 This is not a profile limit, physical indicator or global Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ private theorem joint_radial_integral_and_integrable (epsilon : ℝ)
   let mu : Measure X := nativeVolume
   let subtypeMeasure : Measure stratum :=
     Measure.comap (Subtype.val : stratum → X) (mu.withDensity jacobian)
-  let forward : stratum → X := stratum.restrict residual
+  let forward : stratum → X := stratum.domRestrict residual
   have measurableStratum : MeasurableSet stratum :=
     measurableSet_strictStratum_joint schedule hpath presentations selection
   have measurableResidual : Measurable residual :=
@@ -213,7 +217,7 @@ theorem integral_and_integrable_joint_complement_printedFlux
       ((definition73FixedBottomRadialJacobianProduct hpath presentations input.1 output)⁻¹ *
         definition73FixedBottomPrintedFluxProduct hpath presentations epsilon input.1 output).toReal *
         Q (input.1, output) else 0) = density input * Q (input.1, decoded input)
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have cancelDensity (input : X) (strict : input ∈ stratum) :
       (jacobian input).toReal * density input = (flux input).toReal := by
     have positiveFinite := definition73FixedBottomRadialJacobianProduct_pos_ne_top
@@ -260,7 +264,7 @@ theorem integral_and_integrable_joint_complement_printedFlux
         ((definition73FixedBottomRadialJacobianProduct hpath presentations input.1 output)⁻¹ *
           definition73FixedBottomPrintedFluxProduct hpath presentations epsilon input.1 output).toReal *
           Q (input.1, output) else 0) = 0
-      exact if_neg notFullImage
+      exact ite_eq_right notFullImage
     exact mul_eq_zero_of_right (kernel input) zero
   have transport := joint_radial_integral_and_integrable schedule hpath presentations selection
     epsilon target

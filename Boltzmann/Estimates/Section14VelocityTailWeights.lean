@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
 
 /-!
 # Proposition 14.3: leave Gaussian decay for the velocity tails
@@ -10,6 +12,8 @@ bottom Maxwellian remains for the tail decomposition in part 2.
 Only the original (1.34) sequence and the actual positive-layer range
 are used; this is not an additional integral estimate hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalGeometricHistory
-import Boltzmann.HardSphere.Section5RetainedCanonicalFlow
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalGeometricHistory
+public import Boltzmann.HardSphere.Section5RetainedCanonicalFlow
 
 /-!
 # The retained molecule's geometric update in the full physical space
@@ -8,6 +10,8 @@ Use the existing injected geometric flow with the literal physical inclusion.
 The old closed history comparison and retained-only component comparison give
 the desired update on one original input conull set.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -63,7 +67,7 @@ theorem canonicalGeometricUpdate_outside (query : ℝ≥0) (initial : Definition
   change Section5GeometricFlowInjection.injectedFlow deleted Identity.equivFin hd positive tau query
     (canonicalPhysicalInputEmbedding M bounds) (definition51FullConfigurationEquiv d N initial)
     (definition46ParticleLabelEquivFin N label) = _
-  rw [Section5GeometricFlowInjection.injectedFlow, dif_neg outside]
+  rw [Section5GeometricFlowInjection.injectedFlow, dite_eq_right outside]
   exact congrArg initial ((definition46ParticleLabelEquivFin N).symm_apply_apply label)
 
 /-- A trajectory comparison identifies the complete ambient update,
@@ -103,7 +107,7 @@ theorem canonicalGeometricUpdate_eq_partial_of_history
         ⟨((boundary.clusters.realizes cluster).lineEquiv line).1, original.symm.trans physical⟩)
     change _ = ambientComposedPartialFlowMap hd positive Lambda Gamma
       (definition57PhysicalClusterSubsets M boundary) query initial label
-    rw [ambientComposedPartialFlowMap, dif_neg inactive]
+    rw [ambientComposedPartialFlowMap, dite_eq_right inactive]
 
 variable {s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
   (split : Definition510Equation525526PhysicalSplitBoundary N ell s parameters s_le_N)

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildKernels
+module
+
+public import Boltzmann.Molecule.ActualFixedChildKernels
 
 /-!
 # Side-local actual outputs of the fixed-child source
@@ -10,6 +12,8 @@ the existing coordinate reader; zero completion of the unread side is
 harmless by that proved locality, not a compatibility or support assumption.
 No old parent root is resampled and no source-measure assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -135,7 +139,7 @@ private theorem read_join_congr (left right : CF × CX)
       have same := newBondStar data wf selection childSelection c bond allocation
       rw [same] at free fixed
       rw [fixedStarReader_index, fixedStarReader_index]
-      simp only [fixedIndexReader, dif_neg nonempty]
+      simp only [fixedIndexReader, dite_eq_right nonempty]
       change ActualNewChildFamilyCut.familyJoin data wf selection false childSelection d
           (left.1.2.2, left.2.2.2) cc cb =
         ActualNewChildFamilyCut.familyJoin data wf selection false childSelection d

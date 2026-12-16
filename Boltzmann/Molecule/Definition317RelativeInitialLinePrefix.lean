@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317RelativeLineInterval
-import Boltzmann.Molecule.Definition317RelativeActualLineEvents
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+module
+
+public import Boltzmann.Molecule.Definition317RelativeLineInterval
+public import Boltzmann.Molecule.Definition317RelativeActualLineEvents
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
 
 /-!
 # Exact whole-query prefixes on lines retaining their original first atom
@@ -11,6 +13,8 @@ block to start at the original line bottom. Actual event counts identify
 this whole-query prefix with the SAME original strict-past prefix. No
 strict domain or earlier-layer anchor is needed for this implication.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

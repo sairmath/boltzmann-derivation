@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedGood
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedGood
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedPotential
 
 /-!
 # Complete actual isolated-upper step with one generated native UP tally
@@ -8,6 +10,8 @@ The same source-produced UP execution supplies the isolated tally. Combine
 its removed-component Four charge with the actual remainder's disjoint
 full-component budget, zero GoodUD loss and complete structural invariants.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedParameterizedNormalization
-import Boltzmann.Molecule.ActualParameterizedKernelProfileLimit
+module
+
+public import Boltzmann.Molecule.ActualNestedParameterizedNormalization
+public import Boltzmann.Molecule.ActualParameterizedKernelProfileLimit
 
 /-!
 # Independently normalized actual output profiles and original source limits
@@ -19,6 +21,8 @@ are the original normalized scheduled regular and nonfull joint measures,
 not separately postulated child weak limits or everywhere fixed-fiber laws.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

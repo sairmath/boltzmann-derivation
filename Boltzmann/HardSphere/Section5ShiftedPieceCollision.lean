@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BareExtendedCertificateRestart
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.HardSphere.BareExtendedCertificateRestart
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # Exact physical pair transfer from a shifted closed piece history
@@ -12,6 +14,8 @@ same shifted time suffices to recover the ambient pair from its two jumps.
 No governing rule, future history or particle-complement behavior is
 inferred from the mere equality of the retained particle phases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

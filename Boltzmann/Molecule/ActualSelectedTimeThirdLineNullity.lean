@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
-import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
+public import Boltzmann.Molecule.Definition73SelectedLinePhaseCoordinates
 
 /-!
 # Actual selected-time third-line contacts are null in full original volume
@@ -27,6 +29,8 @@ selector values have no physical interpretation. No Alexander field or
 universal finite-collision separation claim is assumed.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -38,7 +42,7 @@ noncomputable section
 
 /- Literal standard product instances avoid nested Euclidean instance
 search; both regroupings keep definitionally the ordinary product volume. -/
-private instance rightThreePhaseMeasureSpace (d : ℕ) :
+instance rightThreePhaseMeasureSpace (d : ℕ) :
     MeasureSpace (PhasePoint d × (PhasePoint d × PhasePoint d)) :=
   Measure.prod.measureSpace (α := PhasePoint d) (β := PhasePoint d × PhasePoint d)
 

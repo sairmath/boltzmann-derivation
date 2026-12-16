@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PhysicalOpenGapWordChoice
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 /-!
 # A jointly measurable choice from all genuine finite collision words
@@ -21,6 +23,8 @@ This is an implementation selection, not a disjoint physical partition,
 actual E-realization, support equivalence, BFK bound or flow integral law.
 Actual finite-history coverage and output rigidity are separate bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,16 +62,16 @@ theorem exists_measurable_definition73PhysicalOpenGap_allWord_choice
   have sourceMeasurable (word : Word) : MeasurableSet {state : State | admitted word state} :=
     measurableSet_definition73PhysicalOpenGapCollisionWordBranch_source_joint he labels word
   have coveredMeasurable : MeasurableSet {state : State | ∃ word : Word, admitted word state} := by
-    simp only [Set.setOf_exists]
+    simp only [Set.ofPred_exists]
     exact MeasurableSet.iUnion sourceMeasurable
   have boundedMeasurable (bound : ℕ) :
       MeasurableSet {state : State | ∃ word : Word, word.length ≤ bound ∧ admitted word state} := by
-    simp only [Set.setOf_exists]
+    simp only [Set.ofPred_exists]
     apply MeasurableSet.iUnion
     intro word
     by_cases bounded : word.length ≤ bound
     · simpa only [bounded, true_and] using sourceMeasurable word
-    · simpa only [bounded, false_and, Set.setOf_false] using MeasurableSet.empty
+    · simpa only [bounded, false_and, Set.ofPred_false] using MeasurableSet.empty
   let predicate (bound : ℕ) (state : State) : Prop :=
     (∃ word : Word, word.length ≤ bound ∧ admitted word state) ∨
       ¬ (∃ word : Word, admitted word state)

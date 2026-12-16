@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalAffine
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalAffine
 
 /-!
 # Genuine left contact-free and incoming affine germs
@@ -23,6 +25,8 @@ No global extension, reversed existence certificate, local-finiteness,
 no-simultaneity, matching or dimension lower bound is assumed. Arbitrary
 disjoint simultaneous contacts at the observation time remain permitted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

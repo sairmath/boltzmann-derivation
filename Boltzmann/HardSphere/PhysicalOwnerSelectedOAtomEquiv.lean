@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
-import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
+public import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
 
 /-!
 # Actual owner O-atoms and the independently computed physical local forest
@@ -21,6 +23,8 @@ selection-range witness, root compression, deletion-commutation theorem,
 source-edge lift, local retained-boundary constructor, or dynamical/operator
 identity is introduced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

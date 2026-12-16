@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
+module
+
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
 
 /-!
 # Zero-layer canonical remainder from the actual shared initial datum
@@ -16,6 +18,8 @@ Only the initial layer is proved. This does not construct the context family,
 equation (3.16), a solution, or any positive-layer Section-14 estimate. The
 formula truncation error fAError is not identified with the P6.1 remainder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

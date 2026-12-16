@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Actual O-deletion preserves every original regular edge phase
@@ -23,6 +25,8 @@ positive-diameter hypothesis is added. These are pointwise phase identities,
 not trajectory preservation, target regularity, a measure transport,
 grazing nullity, prescribed dynamics or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

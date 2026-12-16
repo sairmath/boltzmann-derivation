@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNativeGain
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreePowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNativeGain
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreePowerConstants
 
 /-!
 # Original-power completion of the connection-free half of Proposition 13.3
@@ -10,6 +12,8 @@ the original half-component count supplies its good gain for the same D.
 The printed hundredth powers imply (12.26), with no final scalar bound
 or output-count assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

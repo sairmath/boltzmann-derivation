@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalLeftAffine
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalLeftAffine
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
 
 /-!
 # Finite actual contacts in a closed local original window
@@ -22,6 +24,8 @@ provide the existing real-time event carrier; the global BFK or suffix
 finiteness theorems are not used. Closed endpoints are retained, and no
 ordering of the window endpoints is required for an empty window.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem OriginalHardSphereTrajectoryOnOpenInterval.finite_geometricContactTimes_
     have carrier : S = ⋃ i : Fin N, ⋃ j : Fin N, ⋃ (_distinct : i ≠ j),
         {s : ℝ | s ∈ Icc l r ∧ dist (Γ s i).1 (Γ s j).1 = ε} := by
       ext s
-      simp only [S, mem_setOf_eq, mem_iUnion]
+      simp only [S, mem_ofPred_eq, mem_iUnion]
       constructor
       · rintro ⟨hs, i, j, distinct, contact⟩
         exact ⟨i, j, distinct, hs, contact⟩

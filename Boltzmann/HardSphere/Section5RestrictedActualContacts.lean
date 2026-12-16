@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RestrictedActualEdges
-import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
-import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedActualEdges
+public import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
+public import Boltzmann.HardSphere.Section5ActualAEJoinedPairPresentation
 
 /-!
 # Actual timed contacts on the original restricted joined pairs
@@ -10,6 +12,8 @@ The same restricted-cluster isomorphisms now transport actual interaction
 contexts and precollision at the unchanged time, after exact raw-edge
 identification. No total dynamics or supplied event compatibility is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

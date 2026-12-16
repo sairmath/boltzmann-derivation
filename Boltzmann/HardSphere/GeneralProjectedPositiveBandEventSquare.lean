@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedPrescribedWordRestriction
-import Boltzmann.HardSphere.Definition514AssociatedForwardEvents
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedPrescribedWordRestriction
+public import Boltzmann.HardSphere.Definition514AssociatedForwardEvents
 
 /-!
 # The exact existing positive-band collision-occurrence square
@@ -26,6 +28,8 @@ projections agree coordinatewise. The same positive prescribed band is
 retained. No original O-owner/word identification, independent local-oracle
 acceptance, first-band repair or unrestricted-future identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

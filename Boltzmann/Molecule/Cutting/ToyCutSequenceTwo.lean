@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutIncidence
-import Boltzmann.Molecule.Cutting.ToyCutRawForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutIncidence
+public import Boltzmann.Molecule.Cutting.ToyCutRawForms
 
 /-!
 # Two successive actual C-cuts
@@ -16,6 +18,8 @@ These statements concern two cuts on the whole previous output. They do
 not identify the free/fixed allocation of zero-port empty edges with an
 operation performed only on the residual component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ private theorem second_form_eq_single_of_not_first (M : RawIncidence)
         (((M.toyCutIncidence A).toyCutIncidence B).portEdge p) =
       (M.toyCutIncidence B).edgeForm ((M.toyCutIncidence B).portEdge p) := by
   rw [cut_port_form, crosses_second_iff_of_not_first M A B p notFirst,
-    cut_port_form, if_neg notFirst, cut_port_form]
+    cut_port_form, ite_eq_right notFirst, cut_port_form]
   rfl
 
 private theorem intact_compl_of_not_first (M : RawIncidence) (hC : M.IsCMolecule)
@@ -121,7 +125,7 @@ theorem toyCutIncidence_twice_previous_portForm (M : RawIncidence)
     have previousQ := (M.toyCutPortSide_eq_true A q).mp
       (side.trans ((M.toyCutPortSide_eq_true A p).mpr previous))
     exact Finset.disjoint_left.mp disjoint previousQ member
-  rw [cut_port_form, if_neg notCross]
+  rw [cut_port_form, ite_eq_right notCross]
 
 /-- The second free output has the original piece form at the true
 residual state after the first emission, including preexisting fixed ends. -/
@@ -135,13 +139,13 @@ theorem toyCutIncidence_twice_next_portForm (M : RawIncidence)
   have outside : M.portAtom p ∉ A := fun ha => Finset.disjoint_left.mp disjoint ha next
   by_cases first : M.ToyCutCrosses A (M.portEdge p)
   · have notSecond := second_not_crosses_of_first M A B hpath hacyclic p first
-    rw [cut_port_form, if_neg notSecond,
+    rw [cut_port_form, ite_eq_right notSecond,
       M.toyCutRaw_fixed_portForm A hC p outside,
       M.piecePortForm_of_broken (not_intact_compl_of_first M hC outside first)]
   · rw [second_form_eq_single_of_not_first M A B p first,
       M.toyCutRaw_free_portForm B hpath hC p next]
     have intact := intact_compl_of_not_first M hC outside first
-    simp only [piecePortForm, M.segmentIntact_univ, intact, not_true_eq_false, if_false]
+    simp only [piecePortForm, M.segmentIntact_univ, intact, not_true_eq_false, ite_false]
 
 /-- The twice-cut residual has the original fixed form for the complement
 of the two emitted sets; the original surviving carrier is unchanged. -/
@@ -161,7 +165,7 @@ theorem toyCutIncidence_twice_residual_portForm (M : RawIncidence)
       intro a ha
       exact Finset.mem_compl.mpr (fun hA =>
         (Finset.mem_compl.mp (intact ha)) (Finset.mem_union_left B hA))
-    rw [cut_port_form, if_neg notSecond, M.toyCutRaw_fixed_portForm A hC p outsideA,
+    rw [cut_port_form, ite_eq_right notSecond, M.toyCutRaw_fixed_portForm A hC p outsideA,
       M.portForm_of_broken_cAtom notIntact (hC _), M.portForm_of_broken_cAtom notUnion (hC _)]
   · rw [second_form_eq_single_of_not_first M A B p first,
       M.toyCutRaw_fixed_portForm B hC p outsideB]

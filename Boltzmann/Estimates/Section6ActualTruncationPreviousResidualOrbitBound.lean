@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualFamilyBound
-import Boltzmann.Estimates.Section6ActualTruncationTopClassCount
-import Boltzmann.Estimates.Section6ActualResidualOrbitEpsilonPayment
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousResidualFamilyBound
+public import Boltzmann.Estimates.Section6ActualTruncationTopClassCount
+public import Boltzmann.Estimates.Section6ActualResidualOrbitEpsilonPayment
 
 /-!
 # The actual previous-residual orbit coefficient
@@ -10,6 +12,8 @@ The top clause bounds each molecule's non-root particle count by
 coefficient into a finite class count and its worst epsilon weight.  The
 class count is then paid for by the quantitative normalized top code.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -79,7 +83,7 @@ theorem actualPreviousResidualOrbitCoefficient_le_card_mul_epsilonWeight
             (parameters.epsilon ^ (-(((d - 1) * P : ℕ) : ℤ))) :=
           mul_le_mul' invBound (ENNReal.ofReal_le_ofReal weightBound)
         _ = W := by simp only [one_mul, W]
-    simp only [actualPreviousResidualOrbitCoefficient, if_neg initial, tsum_fintype]
+    simp only [actualPreviousResidualOrbitCoefficient, ite_eq_right initial, tsum_fintype]
     calc
       _ ≤ ∑ _fiber : alpha, W := Finset.sum_le_sum (fun fiber _ => each fiber)
       _ = (Nat.card alpha : ℝ≥0∞) * W := by

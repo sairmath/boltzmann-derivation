@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionAdmissibleNormalization
+module
+
+public import Boltzmann.Molecule.ODeletionAdmissibleNormalization
 
 /-!
 # Complete O-deletion on full molecules
@@ -19,6 +21,8 @@ not record this, which is why the complete-O-deletion premise of the
 equation-(5.15) endpoints could not be discharged on them.  On the paper's
 domain it is a theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

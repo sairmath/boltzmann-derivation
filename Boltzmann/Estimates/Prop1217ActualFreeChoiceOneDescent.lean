@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ExactForestChoiceOne
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+module
+
+public import Boltzmann.Estimates.Prop1217ExactForestChoiceOne
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
 
 /-!
 # Choice1 descent on the literal parent-convex free output
@@ -10,6 +12,8 @@ same selected carrier, and true ov-visibility transports each segment to
 the literal free output. No output forest or descendant-chain premise is
 assumed; no deletion-prefix strengthening is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -103,7 +107,7 @@ theorem q1217_actual_free_choice_one_descent
   let encode : data.incidence.Atom → F.incidence.Atom := fun a =>
     if h : a ∈ A then atoms.symm ⟨a, by simpa using h⟩ else n
   have decodeEncode (a : data.incidence.Atom) (inside : a ∈ A) : decode (encode a) = a := by
-    simp only [encode, dif_pos inside, decode, Equiv.apply_symm_apply]
+    simp only [encode, dite_eq_left inside, decode, Equiv.apply_symm_apply]
   have encodeDecode (a : F.incidence.Atom) : encode (decode a) = a := by
     apply atoms.injective
     apply Subtype.ext

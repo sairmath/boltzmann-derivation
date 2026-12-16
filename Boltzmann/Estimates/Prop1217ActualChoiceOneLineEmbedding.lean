@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop1217ActualFreeBondShapes
-import Boltzmann.Molecule.Cutting.Proposition125
-import Boltzmann.Molecule.Cutting.Proposition104
-import Boltzmann.Molecule.Cutting.Remark105
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.Definition814TerminalFixedLine
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeBondShapes
+public import Boltzmann.Molecule.Cutting.Proposition125
+public import Boltzmann.Molecule.Cutting.Proposition104
+public import Boltzmann.Molecule.Cutting.Remark105
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Literal original lines of an actual primitive Choice1 head
@@ -25,6 +27,8 @@ literally and remain distinct from every line carrying an atom.
 No Parent-convexity of the pair, forest certificate, source independence,
 physical phase condition, or assumed line embedding is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

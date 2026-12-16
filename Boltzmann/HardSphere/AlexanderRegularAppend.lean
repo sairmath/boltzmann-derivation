@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.AlexanderEnabledExtension
-import Boltzmann.HardSphere.AlexanderContactRegularity
-import Boltzmann.HardSphere.AlexanderPhysicalBranch
-import Boltzmann.HardSphere.AlexanderConcreteRegularSet
-import Boltzmann.HardSphere.AlexanderPostcollisionGap
-import Boltzmann.HardSphere.BFKPhysicalTrajectoryTermination
+module
+
+public import Boltzmann.HardSphere.AlexanderEnabledExtension
+public import Boltzmann.HardSphere.AlexanderContactRegularity
+public import Boltzmann.HardSphere.AlexanderPhysicalBranch
+public import Boltzmann.HardSphere.AlexanderConcreteRegularSet
+public import Boltzmann.HardSphere.AlexanderPostcollisionGap
+public import Boltzmann.HardSphere.BFKPhysicalTrajectoryTermination
 
 /-!
 # The concrete regular rational-checkpoint invariant
@@ -14,6 +16,8 @@ and the governing collision iff already proved on the closed prefix.
 Every field is constructed from the physical append, contact-free gap and
 actual one-collision branch formulas.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

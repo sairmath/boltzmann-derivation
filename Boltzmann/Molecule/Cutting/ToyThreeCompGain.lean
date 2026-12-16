@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRegionSigma
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRegionSigma
 
 /-!
 # Section 11: a selected two-mark sweep must produce a `{33}`
@@ -8,6 +10,8 @@ The positive localized sigma increment is combined with the actual UP trace.
 The resulting output assertion is derived from graph and degree hypotheses;
 it is not included as an execution certificate assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -164,7 +168,7 @@ theorem ToyUpRun.four_count_zero_below_marked_source (M : RawIncidence)
   | @cons st st' fin cut steps hstep _ ih =>
       have hnot := M.toyUpStep_not_four_below_marked_source hpath hacyclic hC htop hbottom
         hconn hmarked hstep hinv hmono hRS
-      rw [toyUpCount_cons, if_neg hnot, Nat.add_zero]
+      rw [toyUpCount_cons, ite_eq_right hnot, Nat.add_zero]
       exact ih (hstep.upInvariant hinv)
         (M.monoProperty_step hpath hacyclic (M.isRegular_of_isCMolecule hC)
           htop hbottom hstep hinv hmono)

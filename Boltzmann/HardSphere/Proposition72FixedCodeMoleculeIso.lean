@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.HardSphere.Proposition72FixedCodeCoordinates
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Full single-layer molecule recovery from common code coordinates
@@ -11,6 +13,8 @@ the same fixed incidence representative. Initial-link identities are
 recovered from their exact unordered pairs, not from a count or an assumed
 isomorphism. The bounds remain explicit absolute physical bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

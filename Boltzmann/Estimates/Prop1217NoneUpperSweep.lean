@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217NoneForestEntry
-import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
+module
+
+public import Boltzmann.Estimates.Prop1217NoneForestEntry
+public import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
 
 /-!
 # The none case sweeps only the actual upper boundary
@@ -9,6 +11,8 @@ The genuine local degree-two erase law preserves that guard. Replay the
 literal upper-only trace as elementary two-pieces, without introducing a
 lower-boundary sweep or supposing the lowest thin fiber is empty.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

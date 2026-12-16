@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
-import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
-import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+module
+
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
+public import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
+public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 /-!
 # An actual empty component: source equality and its own-norm bound
@@ -31,6 +33,8 @@ ONLY; it is not a trace assertion for singular collision sources. Other
 source components remain untouched. No weighted/event gain or general
 physical Delta identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

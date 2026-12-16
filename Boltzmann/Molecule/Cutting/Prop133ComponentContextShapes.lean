@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ActualComponentGeometry
-import Boltzmann.Molecule.Cutting.Prop133IsolatedContextShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ActualComponentGeometry
+public import Boltzmann.Molecule.Cutting.Prop133IsolatedContextShapes
 
 /-!
 # Exact replay geometry with other post-cut components retained
@@ -9,6 +11,8 @@ Only segments intact in the displayed source state must stay inside it.
 That proved relative closure suffices to retain every piece shape while
 adding any untouched subset of the other actual components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

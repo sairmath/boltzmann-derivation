@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryRealTimeVolume
-import Boltzmann.HardSphere.AlexanderQuotientRealTimeRepresentative
-import Boltzmann.HardSphere.AlexanderCompletedMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryRealTimeVolume
+public import Boltzmann.HardSphere.AlexanderQuotientRealTimeRepresentative
+public import Boltzmann.HardSphere.AlexanderCompletedMeasure
 
 /-!
 # Exact completed-volume preservation of the actual quotient flow
@@ -20,6 +22,8 @@ the explicitly completed quotient measurable spaces. No measurable section,
 new invariant carrier, volume certificate, or replacement representative is
 assumed. The stationary complement remains uncertified as physical.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

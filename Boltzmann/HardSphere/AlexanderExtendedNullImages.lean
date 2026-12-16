@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderForwardRawWord
-import Boltzmann.HardSphere.AlexanderSignedTransfer
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+module
+
+public import Boltzmann.HardSphere.AlexanderForwardRawWord
+public import Boltzmann.HardSphere.AlexanderSignedTransfer
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
 
 /-!
 # Null images for the SAME invariant E-flow representative
@@ -15,6 +17,8 @@ uses the stationary fallback, whose image is again null.
 No equality of fibers is inferred from AE equality of raw maps. The signed
 input-AE congruence below uses null images of this exact representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,7 +68,7 @@ theorem volume_image_alexanderExtendedInvariantFlow_of_null
     change realization.flowMap T Z ∈ bad
     simpa only [ModifiedDynamicsRegularRealization.flowMap,
       ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using badZ
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using badZ
   · apply Or.inr
     let certificate : ExtendedDynamicsCertificate ε Z := realization.certificate Z exceptional
     obtain ⟨word, domain, value⟩ := certificate.exists_forwardRawWord T

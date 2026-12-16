@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualJointTerminalResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualJointTerminalResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Joint printed-flux transport on the actual complete-tree complement
@@ -28,6 +30,8 @@ phases, fixed/empty ends, remaining coordinates, signed clocks and natural
 dimensions remain. Integrability is only an equivalence, not a universal
 claim. This is not a rough-test limit, physical acceptance or P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ private theorem measurableEmbedding_reducedResidual_joint (epsilon : ℝ) :
     MeasurableEmbedding
       (({input : Definition73BottomEndPhaseConfiguration d data.incidence ×
           TreeResidual tree presentations d |
-        input.2 ∈ strictStratum tree schedule presentations input.1}).restrict
+        input.2 ∈ strictStratum tree schedule presentations input.1}).domRestrict
         (fun input => (input.1,
           reducedResidual tree schedule presentations epsilon input.1 input.2))) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
@@ -117,7 +121,7 @@ private theorem joint_radial_integral_and_integrable (epsilon : ℝ)
   let mu : Measure X := nativeVolume
   let subtypeMeasure : Measure stratum :=
     Measure.comap (Subtype.val : stratum → X) (mu.withDensity jacobian)
-  let forward : stratum → X := stratum.restrict residual
+  let forward : stratum → X := stratum.domRestrict residual
   have measurableStratum : MeasurableSet stratum :=
     measurableSet_strictStratum_joint tree schedule presentations
   have measurableResidual : Measurable residual :=
@@ -253,7 +257,7 @@ theorem integral_and_integrable_joint_tree_printedFlux
       ((definition73FixedBottomRadialJacobianProduct wf.linePathWellFormed presentations input.1 output)⁻¹ *
         definition73FixedBottomPrintedFluxProduct wf.linePathWellFormed presentations epsilon input.1 output).toReal *
         Q (input.1, output) else 0) = density input * Q (input.1, decoded input)
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have cancelDensity (input : X) (strict : input ∈ stratum) :
       (jacobian input).toReal * density input = (flux input).toReal := by
     have positiveFinite := definition73FixedBottomRadialJacobianProduct_pos_ne_top
@@ -300,7 +304,7 @@ theorem integral_and_integrable_joint_tree_printedFlux
         ((definition73FixedBottomRadialJacobianProduct wf.linePathWellFormed presentations input.1 output)⁻¹ *
           definition73FixedBottomPrintedFluxProduct wf.linePathWellFormed presentations epsilon input.1 output).toReal *
           Q (input.1, output) else 0) = 0
-      exact if_neg notFullImage
+      exact ite_eq_right notFullImage
     exact mul_eq_zero_of_right (kernel input) zero
   have transport := joint_radial_integral_and_integrable tree schedule presentations
     epsilon target

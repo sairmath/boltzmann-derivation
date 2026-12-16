@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalComponentRelabel
-import Boltzmann.HardSphere.Section5TopologicalInteractionRelabel
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
-import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalComponentRelabel
+public import Boltzmann.HardSphere.Section5TopologicalInteractionRelabel
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
+public import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
 
 /-!
 # Original BODY Penrose factors under ambient relabeling
@@ -12,6 +14,8 @@ map are reused. The body interaction follows from the proved timed body
 interaction law. Both original edge orientations and the neutral value off
 component support are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

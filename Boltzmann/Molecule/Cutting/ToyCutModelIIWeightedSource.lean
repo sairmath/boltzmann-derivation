@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIISource
-import Boltzmann.Molecule.Cutting.ToyCutModelIIWeighted
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIISource
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIWeighted
 
 /-!
 # Weighted Model II at the original Definition 7.1 rho
@@ -19,6 +21,8 @@ The numerical threshold is sufficient for the large-rho implication and
 is not a numeral stated in the paper. This does not close Proposition
 11.24 or derive model or goodness assumptions from exact F.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

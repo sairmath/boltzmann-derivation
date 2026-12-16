@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeFamilyReduction
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeFamilyReduction
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Reduce exact-Clause-C retained sources to bottom-forest sources
@@ -48,6 +50,8 @@ or singleton retained carriers.  It proves no signed equation (5.79),
 complete estimate (5.82), cumulant representation, Proposition 5.18,
 epsilon-rate, zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

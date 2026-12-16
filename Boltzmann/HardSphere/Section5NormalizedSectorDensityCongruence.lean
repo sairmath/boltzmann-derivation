@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualRetainedDensityCongruence
+module
+
+public import Boltzmann.HardSphere.Section5ActualRetainedDensityCongruence
 
 /-!
 # Original normalized sector terms depend only on the input AE class
@@ -7,6 +9,8 @@ Keep the original finite placement fibers, original factorials and zero
 oversized branches. Null-image density congruence and original tail slicing
 transport the complete normalized regular/error terms to an AE-equal input.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -35,15 +39,15 @@ theorem ae_normalizedFullRegularSectorTerm_congr (cls : Definition511F parameter
       by_cases full : retainedClassIsFull placement.1.1.1
       · filter_upwards [ae_fullRegularRetainedComplementTerm_congr (fits := fits) two hd positive tau
           ⟨placement.1.1.1, placement.1.1.2, full⟩ first second same] with output equal
-        simpa only [fullRegularPlacementTerm, dif_pos full] using equal
+        simpa only [fullRegularPlacementTerm, dite_eq_left full] using equal
       · filter_upwards [] with output
-        simp only [fullRegularPlacementTerm, dif_neg full]
+        simp only [fullRegularPlacementTerm, dite_eq_right full]
     filter_upwards [ae_all_iff.mpr each] with head terms
-    simp only [normalizedFullRegularSectorTerm, dif_pos size, fullRegularSubsetTailIntegral]
+    simp only [normalizedFullRegularSectorTerm, dite_eq_left size, fullRegularSubsetTailIntegral]
     exact congrArg (fun value => (definition48InverseFactorialReal (definition537Definition511FParticleCount cls - s) *
       definition48InverseFactorialReal (n - (definition537Definition511FParticleCount cls - s))) * value) (tsum_congr terms)
   · filter_upwards [] with head
-    simp only [normalizedFullRegularSectorTerm, dif_neg size]
+    simp only [normalizedFullRegularSectorTerm, dite_eq_right size]
 
 include same in
 /-- The complete original normalized full error majorant respects AE input equality. -/
@@ -62,15 +66,15 @@ theorem ae_normalizedFullErrorSectorTerm_congr (cls : Definition511FError parame
       by_cases full : retainedClassIsFull placement.1.1.1
       · filter_upwards [ae_fullErrorRetainedComplementMajorant_congr
           ⟨placement.1.1.1, placement.1.1.2, full⟩ hd positive tau first second same] with output equal
-        simpa only [fullErrorPlacementTerm, dif_pos full] using equal
+        simpa only [fullErrorPlacementTerm, dite_eq_left full] using equal
       · filter_upwards [] with output
-        simp only [fullErrorPlacementTerm, dif_neg full]
+        simp only [fullErrorPlacementTerm, dite_eq_right full]
     filter_upwards [ae_all_iff.mpr each] with head terms
-    simp only [normalizedFullErrorSectorTerm, dif_pos size, fullErrorSubsetTailIntegral]
+    simp only [normalizedFullErrorSectorTerm, dite_eq_left size, fullErrorSubsetTailIntegral]
     exact congrArg (fun value => (definition48InverseFactorialReal (definition537Definition511FErrorParticleCount cls - s) *
       definition48InverseFactorialReal (n - (definition537Definition511FErrorParticleCount cls - s))) * value) (tsum_congr terms)
   · filter_upwards [] with head
-    simp only [normalizedFullErrorSectorTerm, dif_neg size]
+    simp only [normalizedFullErrorSectorTerm, dite_eq_right size]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

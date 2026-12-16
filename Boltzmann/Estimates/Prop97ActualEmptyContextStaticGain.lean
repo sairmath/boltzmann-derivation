@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop97ActualStaticZeroSeedCleanup
-import Boltzmann.Estimates.Prop1217ActualWitnessPorts
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
-import Boltzmann.Molecule.Cutting.Prop124
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97ActualStaticZeroSeedCleanup
+public import Boltzmann.Estimates.Prop1217ActualWitnessPorts
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+public import Boltzmann.Molecule.Cutting.Prop124
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Actual empty-context credit for the same static tally
@@ -15,6 +17,8 @@ An empty restriction supplies no physical weak witness. The actual raw
 the universal geometry. The same D-free static tally is selected before
 any context and all its raw 33 positions inject into actual good indices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

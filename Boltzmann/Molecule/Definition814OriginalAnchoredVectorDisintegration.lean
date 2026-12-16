@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814OriginalBondPinnedDisintegration
-import Boltzmann.Molecule.Definition814OriginalVectorMeasure
+module
+
+public import Boltzmann.Molecule.Definition814OriginalBondPinnedDisintegration
+public import Boltzmann.Molecule.Definition814OriginalVectorMeasure
 
 /-!
 # Simultaneous original vector-chain disintegration at the actual anchors
@@ -22,6 +24,8 @@ This remains a VECTOR-ONLY identity. No null set is transferred to a new
 singular measure, and no full contact/radial/cut operator, global endpoint
 gluing, or lowest-C printed external-bottom prescription is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

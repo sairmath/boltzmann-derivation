@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73Equation78PlusInput
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # The approved plus bottom weight recovers the original input at layer one
@@ -10,6 +12,8 @@ plus-phase/line reindexing identifies the entire weight with the original
 absoluteAssociatedInputQ. The exact initial-link factor is retained.
 No claim of initial-link invariance for a nonzero origin is made.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

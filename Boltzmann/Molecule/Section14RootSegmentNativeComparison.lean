@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14BackwardStateFixedPoint
-import Boltzmann.Molecule.Section14RootSegmentContactRecovery
-import Boltzmann.Molecule.Section14RootSegmentNativeSource
+module
+
+public import Boltzmann.Molecule.Section14BackwardStateFixedPoint
+public import Boltzmann.Molecule.Section14RootSegmentContactRecovery
+public import Boltzmann.Molecule.Section14RootSegmentNativeSource
 
 /-!
 # Native backward and every-fixed-root measure identity for Point 4
@@ -14,6 +16,8 @@ retained-kernel identity for EVERY supplied original fixed-root phase.
 The original strict domain remains part of the full test; no new measure,
 normalization, source identity premise or volume-exceptional root is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

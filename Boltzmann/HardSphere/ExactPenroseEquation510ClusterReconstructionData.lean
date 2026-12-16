@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Canonical carrier data for equation-(5.10) cluster reconstructions
@@ -18,6 +20,8 @@ equivalence clauses of `Definition57ExactClusterReconstruction` — build on
 this carrier data and are not treated here.  Everything in this file is
 proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

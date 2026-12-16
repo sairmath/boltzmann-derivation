@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510FullBoundedDomain
-import Boltzmann.HardSphere.ExactPenroseEquation529SubdomainFactorizedWiring
-import Boltzmann.HardSphere.ExactPenroseEquation529UnitFactorFamily
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510FullBoundedDomain
+public import Boltzmann.HardSphere.ExactPenroseEquation529SubdomainFactorizedWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation529UnitFactorFamily
 
 /-!
 # Equation (5.15) on the full bounded domain, without a deletion premise
@@ -25,6 +27,8 @@ map conjugacy of the associated transports, and factorwise naturality of the
 their `globalDeletion` and `labelBounds` premises; the endpoints here are
 the non-vacuous replacements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEInteractions
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEInteractions
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Physical reindexing of the actual interaction truncation Boolean
@@ -12,6 +14,8 @@ equivalence and component graph-gate isomorphism theorem are reused.
 No rule-equivariance boundary, selected-flow identity or future estimate
 is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

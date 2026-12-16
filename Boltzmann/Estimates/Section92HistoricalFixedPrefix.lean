@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
-import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
-import Boltzmann.Molecule.Section14FixedTerminalState
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyFixedStage
+public import Boltzmann.Estimates.Prop1217ActualNativeCutSpine
+public import Boltzmann.Molecule.Section14FixedTerminalState
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # Literal terminal readers through the same chronological fixed prefix
@@ -14,6 +16,8 @@ This uses pointwise actual cut readers, not a standalone source-AE fact or
 an independence premise. It is the prefix alignment needed before the
 historical/direct atomic B comparison can enter the original word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,11 +96,7 @@ private theorem historicalCutSelections_next {original : MoleculeData} {d : ℕ}
   intro B _
   ext a
   simp only [Function.comp_apply, Finset.mem_filter, Finset.mem_univ, true_and]
-  constructor
-  · intro member
-    exact Finset.mem_filter.mpr ⟨Finset.mem_univ a, member⟩
-  · intro member
-    exact (Finset.mem_filter.mp member).2
+  exact Iff.rfl
 
 /-- The next actual free leaf and false continuation are on the same chronological spine. -/
 theorem historicalContinuationTree_cons {original : MoleculeData} {d : ℕ}

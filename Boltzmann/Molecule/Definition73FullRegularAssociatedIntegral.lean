@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Regular full associated integrals with the literal source prefactor
@@ -29,6 +31,8 @@ indicator, endpoint exclusion, grazing removal, fixed-end disintegration,
 or identification of the printed input with its proof-sign variant is
 claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

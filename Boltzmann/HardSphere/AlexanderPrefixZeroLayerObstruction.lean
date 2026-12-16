@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.TruncatedDynamics
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
-import Boltzmann.HardSphere.BFKBoundaryStrictnessCounterexample
+module
+
+public import Boltzmann.HardSphere.TruncatedDynamics
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+public import Boltzmann.HardSphere.BFKBoundaryStrictnessCounterexample
 
 /-!
 # Positive first-layer indices and independent strict-history geometry
@@ -10,6 +12,8 @@ through tau. The old first-band semantic-oracle impossibility corollaries
 are retired. The genuine interior-germ, collision-exclusion and physical
 two-particle constructions remain, with their original proofs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514RootNonrootAssemblyCompatibility
-import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedIntegralTransport
+module
+
+public import Boltzmann.HardSphere.Definition514RootNonrootAssemblyCompatibility
+public import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedIntegralTransport
 
 /-!
 # Fixed-root locality of the Definition 5.14 component reader
@@ -14,6 +16,8 @@ carriers by cardinality.
 This supplies the missing coordinate-locality step after the actual associated integral transport.  It contains
 no flow, signed-series, Fubini, or integral-factorization assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

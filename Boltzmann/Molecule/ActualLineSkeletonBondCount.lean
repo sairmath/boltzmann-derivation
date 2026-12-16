@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Exact skeleton-bond counting on each original particle line
@@ -19,6 +21,8 @@ including O-only lines and original isolated empty lines, have no bonds.
 No terminal O-deletion, supplied counting equality, global parent
 acyclicity, or exclusion of parallel bonds or empty lines is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -195,9 +199,9 @@ theorem card_bondsOnLine_add_one_eq_collisions
   by_cases empty : M.collisionsOnLine line = ∅
   · rw [empty, Finset.card_empty] at portCount
     rw [empty, Finset.card_empty] at split
-    rw [if_pos empty, empty, Finset.card_empty]
+    rw [ite_eq_left empty, empty, Finset.card_empty]
     omega
-  · rw [if_neg empty]
+  · rw [ite_eq_right empty]
     have nonempty := Finset.nonempty_iff_ne_empty.mpr empty
     have bottomNonempty := bottom_nonempty_of_collision M path line nonempty
     have atMostOne : ((M.collisionTopPortsOnLine line).filter (fun port =>

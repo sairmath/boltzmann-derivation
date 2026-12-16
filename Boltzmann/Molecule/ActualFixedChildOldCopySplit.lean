@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildSourceReadback
+module
+
+public import Boltzmann.Molecule.ActualFixedChildSourceReadback
 
 /-!
 # Old parent copies split at the actual fixed-child cut
@@ -9,6 +11,8 @@ finite products of Dirac factors at the SAME supplied parent-free anchors.
 No original root is resampled. New-child chains, untouched volume and all
 clock/radial factors remain separate. This is not a whole operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ theorem firstFixedCopyStar_phase
         inner.2.1 edgeClass bond := by
   unfold firstFixedCopyStar
   rw [fixedStarReader_index]
-  simp only [fixedIndexReader, dif_pos edgeClass.property]
+  simp only [fixedIndexReader, dite_eq_left edgeClass.property]
 
 def copySplit (original : Copies) : F × X :=
   ((fun edgeClass bond => original edgeClass bond.val),
@@ -106,20 +110,20 @@ theorem measurable_copyJoin : Measurable (copyJoin data wf selection childSelect
   apply measurable_pi_iff.mpr
   intro bond
   by_cases belongs : childSide data wf selection childSelection edgeClass bond = true
-  · simp only [copyJoin, dif_pos belongs]
+  · simp only [copyJoin, dite_eq_left belongs]
     exact (measurable_pi_apply _).comp ((measurable_pi_apply _).comp measurable_fst)
-  · simp only [copyJoin, dif_neg belongs]
+  · simp only [copyJoin, dite_eq_right belongs]
     exact (measurable_pi_apply _).comp ((measurable_pi_apply _).comp measurable_snd)
 
 theorem copyJoin_free (pair : F × X) (edgeClass : CP)
     (bond : FreeCopyBond data wf selection childSelection edgeClass) :
     copyJoin data wf selection childSelection d pair edgeClass bond.val = pair.1 edgeClass bond := by
-  simp only [copyJoin, dif_pos bond.property]
+  simp only [copyJoin, dite_eq_left bond.property]
 
 theorem copyJoin_fixed (pair : F × X) (edgeClass : CP)
     (bond : FixedCopyBond data wf selection childSelection edgeClass) :
     copyJoin data wf selection childSelection d pair edgeClass bond.val = pair.2 edgeClass bond := by
-  simp only [copyJoin, dif_neg bond.property]
+  simp only [copyJoin, dite_eq_right bond.property]
 
 theorem copyJoin_split (original : Copies) :
     copyJoin data wf selection childSelection d

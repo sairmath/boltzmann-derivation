@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
 
 /-!
 # Section 14: actual line displacement under the paper's cutoffs
@@ -9,6 +11,8 @@ by the actual number of visited atoms, original clock bound and velocity
 cutoff. Empty lines remain present. No spatial-support or phase-alignment
 identity is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

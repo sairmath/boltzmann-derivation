@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ProjectedPairEquivalence
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedPairEquivalence
 
 /-!
 # A trajectory-relative component certificate for Definition 5.14
@@ -16,6 +18,8 @@ the certificate below is an exact intermediate bridge, but it is not the
 local-flow identification needed for equation (5.59), the Penrose operator
 factorization, or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

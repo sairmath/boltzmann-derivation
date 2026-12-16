@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSplitForestWeight
 
 /-!
 # Actual error forest domination on retained/discarded fibers
@@ -8,6 +10,8 @@ regimes. AL-prime is bounded by one even when its error-regime factors are
 not retained-local. The actual finite geometric fibers therefore give the
 printed domination without a false locality assertion for error AL-prime.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -70,7 +74,7 @@ theorem sourceRetainedForestFactor_abs_le
       hd positive parameters.Lambda parameters.Gamma tau.1 overlap initial
   have primeNonneg : 0 ≤ prime :=
     Finset.prod_nonneg fun overlap _ => (noninteraction_unit hd positive tau source overlap initial).1
-  have primeLe : prime ≤ 1 := Finset.prod_le_one
+  have primeLe : prime ≤ 1 := Finset.prod_le_one₀
     (fun overlap _ => (noninteraction_unit hd positive tau source overlap initial).1)
     (fun overlap _ => (noninteraction_unit hd positive tau source overlap initial).2)
   have coreNonneg := (sourceUnsignedSplitFactors_nonneg hd positive tau source initial).1

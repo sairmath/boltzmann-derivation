@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualLeafExceptionFamilyReflection
-import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
-import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafExceptionFamilyReflection
+public import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
+public import Boltzmann.Estimates.Prop1217ActualInitialGainTransport
 
 /-!
 # The original NONE budget for the same finished profile
@@ -15,6 +17,8 @@ exception family.  No tally, refiner, phase or word is chosen again.
 This pays only the profile exception count.  It does not bound Four/EMPTY
 or identify the native exceptions with every assembled source component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

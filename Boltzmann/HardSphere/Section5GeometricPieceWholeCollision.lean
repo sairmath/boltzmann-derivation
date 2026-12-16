@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ShiftedPieceCollision
-import Boltzmann.HardSphere.Section5GeometricSupportedAssembly
+module
+
+public import Boltzmann.HardSphere.Section5ShiftedPieceCollision
+public import Boltzmann.HardSphere.Section5GeometricSupportedAssembly
 
 /-!
 # Genuine source-piece geometric gates on the constructed whole history
@@ -12,6 +14,8 @@ precollisional contact. The particle embedding and absolute layer shift
 are precisely the original source maps. No whole geometric gate or whole
 selected-support membership is inferred from this local collision law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

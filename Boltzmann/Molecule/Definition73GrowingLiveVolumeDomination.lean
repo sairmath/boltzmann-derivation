@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingLiveKernelSquare
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+module
+
+public import Boltzmann.Molecule.Definition73GrowingLiveKernelSquare
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
 
 /-!
 # Ordinary-volume domination for every actual stopped live prefix
@@ -26,6 +28,8 @@ replacement, past-time absolute continuity, contact/time ordering,
 event-time injectivity, first-tie nullity or physical indicator is claimed.
 Positive dimension and radius are the actual local C volume hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

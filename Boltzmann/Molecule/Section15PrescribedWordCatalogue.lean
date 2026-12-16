@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PrescribedWordActual
-import Boltzmann.Molecule.Definition73AssembledCompletedBeforeCollisionGate
+module
+
+public import Boltzmann.Molecule.Section15PrescribedWordActual
+public import Boltzmann.Molecule.Definition73AssembledCompletedBeforeCollisionGate
 
 /-!
 # Computed actual words recover the genuine completed-atom gate
@@ -16,6 +18,8 @@ does not identify the computed rule with the legacy zeroLayer_empty
 history oracle or assert a physical indicator; the first-band annotation
 ambiguity of Footnote 6 remains a separate source issue.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSingletonTopVolume
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSingletonTopVolume
 
 /-!
 # The genuine singleton native source inside every actual original fiber
@@ -13,6 +15,8 @@ and O and every nonnegative joint test. The real original conditional
 mass remains; neither a source equality nor an independence assumption
 is added. Other terminals and all original coordinates remain in the rest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

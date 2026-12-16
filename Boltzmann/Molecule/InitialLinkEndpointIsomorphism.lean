@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Exact initial-link endpoint transport through incidence isomorphisms
@@ -12,6 +14,8 @@ pair is equivalent to transport of its full line pair. Diagonal pairs,
 shared endpoints, and all raw link identities are retained; no forest,
 label, endpoint-ordering, or counting condition is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ForestCreationTrace
-import Boltzmann.HardSphere.Section5RetainedComplementCBase
-import Boltzmann.HardSphere.Section5CreationChainBaseTransport
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluedCreationCertificate
-import Boltzmann.Molecule.ODeletionFullNormalization
+module
+
+public import Boltzmann.HardSphere.Section5ForestCreationTrace
+public import Boltzmann.HardSphere.Section5RetainedComplementCBase
+public import Boltzmann.HardSphere.Section5CreationChainBaseTransport
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluedCreationCertificate
+public import Boltzmann.Molecule.ODeletionFullNormalization
 
 /-!
 # Construct the original bounded base and trace of a full forest molecule
@@ -12,6 +14,8 @@ reverse chain constructs the original overlap trace, and the existing exact
 cluster-count identities recover the ORIGINAL particle and recollision
 bounds on the constructed base. Realizability is a conclusion.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 
 /-!
 # Structural well-formedness for canonical O-deletion targets
@@ -8,6 +10,8 @@ This module proves the parent-acyclicity, layer, and initial-link fields of
 target well-formedness for the canonical raw O-deletion surgery.  It does not
 assume a target line-path, retained-atom valence, or completed deletion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

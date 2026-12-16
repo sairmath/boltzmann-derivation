@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordGraph
 
 /-!
 # The original PLUS leaf restoration consumes its real C-three event
@@ -13,6 +15,8 @@ The original good-three event is then consumed on that target's actual
 frame, with its already fixed gain/link alternatives and free parameters.
 No target qualification or expected integral bound is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,7 +66,7 @@ theorem original_plus_integral_eq_sum_regular_restored
               (output.word.trace leaf.1).target_wellFormed d epsilon := by
   intro Q regular
   have measurableRegular : MeasurableSet regular := by
-    simp only [regular, Set.setOf_forall]
+    simp only [regular, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (input.presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   have mask : (∫⁻ raw, Q raw
@@ -98,7 +102,7 @@ private theorem restored_plus_nonzero_original_support
           (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full z) = state := by
   intro Q regular nonzero original z
   have measurableRegular : MeasurableSet regular := by
-    simp only [regular, Set.setOf_forall]
+    simp only [regular, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (input.presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   have measurablePayload := (hQ.indicator measurableRegular).indicator

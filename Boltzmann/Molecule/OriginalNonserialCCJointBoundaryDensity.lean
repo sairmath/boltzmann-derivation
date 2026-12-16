@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.NativeTerminalPositionJointExactDensity
-import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
-import Boltzmann.Molecule.NativeJointBoundaryReordering
-import Boltzmann.Molecule.OriginalNonserialCCJointWeightRestriction
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionJointExactDensity
+public import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
+public import Boltzmann.Molecule.NativeJointBoundaryReordering
+public import Boltzmann.Molecule.OriginalNonserialCCJointWeightRestriction
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The explicit original nonserial single-branch native boundary density
@@ -28,6 +30,8 @@ Neither the test nor the marginal is assumed finite or globally L1.
 The RN statement is native-volume AE, not an every-prescribed physical
 fiber identity. Native dimension-two sphere masses are not normalized.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

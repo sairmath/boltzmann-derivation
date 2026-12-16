@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyChildBound
-import Boltzmann.Molecule.Cutting.ToyDownTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyChildBound
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
 
 /-!
 # Section 15: the live-alternative-path port obstruction
@@ -10,6 +12,8 @@ dual assertion holds for two parents. These statements do not suppose
 goodness, primitivity, or absence of a fixed end as an input. They supply
 the local incidence step in the nonprimitive-pair reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

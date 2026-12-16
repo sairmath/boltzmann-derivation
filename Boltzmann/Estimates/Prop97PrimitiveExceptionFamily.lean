@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
 
 /-!
 # Exact primitive exception family on the same actual profile cell
@@ -8,6 +10,8 @@ any dense-layer selection. The source is the immediate parent of the
 actual free output; reflection through an original O-deletion prefix is
 not asserted here. No physical state selects this family or its ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem q97_actual_primitive_exception_family
         A convex D mol R gain finished code i flags.1 flags.2
     have sourceDifferent : decode n ≠ decode n' := fun h => different (injective h)
     have sourceCarrier : (mol[i.val]).atoms.image decode = {decode n, decode n'} := by
-      simp only [carrier, Finset.image_insert, Finset.image_singleton]
+      rw [carrier, Finset.image_insert, Finset.image_singleton]
     rcases primitive with forward | backward
     · refine ⟨decode n, decode n', sourceDifferent, sourceCarrier, forward, certificate, ?_⟩
       intro z inCell

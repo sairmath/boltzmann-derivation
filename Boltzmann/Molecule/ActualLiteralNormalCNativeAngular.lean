@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNormalCNativeAngular
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeAngular
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Literal original Q_M indicator through the actual normal-C angular cut
@@ -16,6 +18,8 @@ using the actual fixed child's exact one-fixed-bottom normalization.
 This is the single bottom-C instance needed by finite mixed (9.66), not the
 arbitrary selected sequence, top-C source or the executed-remainder bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

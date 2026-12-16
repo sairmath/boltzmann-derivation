@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217NativeJointFromWeightedMarginals
-import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+module
+
+public import Boltzmann.Estimates.Prop1217NativeJointFromWeightedMarginals
+public import Boltzmann.Molecule.Definition93OrientedActualFixedBoundaryMarginal
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
 
 /-!
 # An explicit oriented mixed cut kernel with the full original joint law
@@ -17,6 +19,8 @@ kinds, original phases, signed clocks and actual free/fixed anchoring are
 retained. This establishes the two-atom oriented mixed-fixed case; it is
 not a general arbitrary-tail ancestor composition theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem q1217_actual_oriented_cut_native_joint_kernel
     isSFiniteKernel_retainedFixedBottomKernel freeSchedule freePresentations epsilon
   let bottom := fun (originalFixed : Boundary) (_ : FixedBottomEdge Free) => originalFixed firstFixed
   have hbottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _
     exact measurable_pi_apply firstFixed
   let freeSource := freeKernel.comap bottom hbottom
@@ -122,7 +126,7 @@ theorem q1217_actual_oriented_cut_native_joint_kernel
       (measurable_fst.prodMk (houter.comp measurable_snd))
   let top := fun (input : Input) (edge : FixedTopEdge Fixed) => parameters input ⟨edge.1.1, edge.2⟩
   have htop : Measurable top := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     have coordinate : Measurable
         (fun fixed : Definition73FixedPhaseConfiguration d Fixed =>

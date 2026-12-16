@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FiniteTailResidualTransport
-import Boltzmann.Molecule.ActualTerminalStepTransport
+module
+
+public import Boltzmann.Molecule.FiniteTailResidualTransport
+public import Boltzmann.Molecule.ActualTerminalStepTransport
 
 /-!
 # Actual complete-tree residual transport on measurable strict events
@@ -21,6 +23,8 @@ end. It proves an event-level residual transport, not a native contact
 source identity, profile limit or completed Proposition 8.18.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -37,7 +41,7 @@ noncomputable section
 
 variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}
 
-private instance block_standardBorel (mask : Finset Bool) :
+instance block_standardBorel (mask : Finset Bool) :
     StandardBorelSpace (CompressedOutput d mask) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace ((Remaining mask → PhasePoint d) × ℝ)

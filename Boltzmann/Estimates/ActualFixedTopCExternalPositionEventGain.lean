@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualOneFixedTopCFirstBottomExternalPositionLogGain
-import Boltzmann.Estimates.ActualOneFixedTopCSecondBottomExternalPositionLogGain
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopCFirstBottomExternalPositionLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopCSecondBottomExternalPositionLogGain
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
 
 /-!
 # The literal C external-position event at every actual fixed TOP0
@@ -26,6 +28,8 @@ coincidence with a supplied fixed position. This is the C external-position
 alternative only, not O, an own-norm/profile or physical-operation theorem,
 the full composite event or complete Proposition9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -233,7 +237,7 @@ theorem integrable_and_abs_normalizedIntegral_le_C_external_position_event_log
     · exact secondBottom
     · exact otherTop
   have measurableE : MeasurableSet E := by
-    simp only [E, Set.setOf_exists, Set.setOf_and]
+    simp only [E, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         (measurableSet_le

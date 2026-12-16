@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.SlotTreePlaneEncoding
-import Mathlib.Data.Finset.Preimage
+module
+
+public import Boltzmann.Combinatorics.SlotTreePlaneEncoding
+public import Mathlib.Data.Finset.Preimage
 
 /-!
 # Exact reconstruction of a fixed-slot tree from its finite path domain
@@ -11,6 +13,8 @@ the original domain exactly. Its genuine vertex count is the original
 domain cardinality; no depth cutoff or size estimate is assumed.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -20,7 +24,7 @@ open Classical
 noncomputable section
 variable {k : ℕ}
 
-private theorem cons_injective (slot : Fin k) : Function.Injective (List.cons slot) :=
+theorem cons_injective (slot : Fin k) : Function.Injective (List.cons slot) :=
   fun _ _ same => (List.cons.inj same).2
 
 /-- All root-to-vertex paths, keeping each original slot position. -/

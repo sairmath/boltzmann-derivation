@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OperationSequence
+module
+
+public import Boltzmann.Molecule.Cutting.OperationSequence
 
 /-!
 # Small-component shape exclusion along the actual legal branch
@@ -9,6 +11,8 @@ must retain the entire old component. This invariant therefore survives
 the actual CF cuts and splits. Its elementary terminal output has exactly
 the permitted Two, Three, Four and 33A alternatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,8 +92,8 @@ private theorem remainder_preserves_small (C : M.CutComponent) (A : Finset M.Ato
 private theorem eq_of_mem_optional {C Y : M.CutComponent}
     (member : Y ∈ CutMolecule.optional C) : Y = C := by
   by_cases empty : C.atoms = ∅
-  · simp only [CutMolecule.optional, if_pos empty, List.not_mem_nil] at member
-  · simpa only [CutMolecule.optional, if_neg empty, List.mem_singleton] using member
+  · simp only [CutMolecule.optional, ite_eq_left empty, List.not_mem_nil] at member
+  · simpa only [CutMolecule.optional, ite_eq_right empty, List.mem_singleton] using member
 
 private theorem cut_preserves_small (mol : M.CutMolecule) (i : ℕ) (A : Finset M.Atom)
     (legal : mol.LegalCut i A)

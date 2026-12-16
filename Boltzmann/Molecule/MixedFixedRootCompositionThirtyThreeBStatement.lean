@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
-import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeBoundaryProfile
-import Boltzmann.Molecule.Definition93OriginalCrossTopBoundaryMarginal
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.Definition93OpposedCCNativeBoundaryProfile
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomNativeBoundaryProfile
+public import Boltzmann.Molecule.Definition93OriginalCrossTopBoundaryMarginal
 
 /-!
 # The two-sided `{33B}` leaf: statement
@@ -41,6 +43,8 @@ in the (9.23) separated domain and for small epsilon, and it is treated
 separately (`NonserialGeometry`). No estimate, no signed statement and no
 claim about other cases is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

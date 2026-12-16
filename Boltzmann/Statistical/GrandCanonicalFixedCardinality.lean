@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
+module
+
+public import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 
 /-!
 # Fixed-cardinality grand-canonical scalar cancellation
@@ -26,6 +28,8 @@ not choose `H₁`, establish its cardinality or cutoff, identify `f_A(0)` with
 derive the zero-time correlation rate.  Thus it is not a proof of printed
 equation (5.82) as a whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

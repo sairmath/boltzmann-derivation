@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedActualCutPairIntegral
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualCutPairIntegral
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # Actual free-output source in the oriented dependent cut integral
@@ -21,6 +23,8 @@ fixed bottom0. It is not the mixed fixed-bottom source at every bottom0.
 The inner law remains the native backward pair law, not an asserted G
 source identity. No source/alignment, contact, AE or L1 premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

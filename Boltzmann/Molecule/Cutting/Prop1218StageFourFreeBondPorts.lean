@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 
 /-!
 # Literal original bonds of the Stage 4 free complement
@@ -9,6 +11,8 @@ maximal segment. Parent convexity forces those atoms to be consecutive
 original atoms, so its two literal ports still belong to one original
 bond. The unique Stage 4 boundary supplies that convexity internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

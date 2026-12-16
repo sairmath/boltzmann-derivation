@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
-import Boltzmann.Molecule.PhysicalCollisionWordLinePath
-import Boltzmann.HardSphere.Section15ActualComponentCollisionBound
-import Boltzmann.Molecule.Section15ComponentConvex
+module
+
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
+public import Boltzmann.Molecule.PhysicalCollisionWordLinePath
+public import Boltzmann.HardSphere.Section15ActualComponentCollisionBound
+public import Boltzmann.Molecule.Section15ComponentConvex
 
 /-!
 # Original physical events of the canonical word, without a grid reduction
@@ -16,6 +18,8 @@ particles are the image of their original participating lines.
 No prescribed reduction, free-continuation E certificate, grid equality,
 or assertion that Q support consists of E-trajectories is used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAESourceOutputPresentation
-import Boltzmann.HardSphere.Section5ActualAESourceGeometricOperator
+module
+
+public import Boltzmann.HardSphere.Section5ActualAESourceOutputPresentation
+public import Boltzmann.HardSphere.Section5ActualAESourceGeometricOperator
 
 /-!
 # Original geometric source operator on physical presentations
@@ -11,6 +13,8 @@ source weight. Both body and stronger source consumers use their proved
 raw-output and original-indicator readbacks. The forest sign occurs exactly
 once, inside that weight.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualGlobalThinAssembly
+module
+
+public import Boltzmann.Estimates.ActualGlobalThinAssembly
 
 /-!
 # The actual canonical thin index retains its intrinsic physical-layer budget
@@ -8,6 +10,8 @@ current cut's cyclic-component count. Preserve that intrinsic bound before
 charging it to a pre-deletion source. Exact literal cut/fiber transport
 then gives the current raw physical layer's recollision number.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

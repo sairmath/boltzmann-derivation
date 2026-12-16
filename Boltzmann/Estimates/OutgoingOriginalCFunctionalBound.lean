@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Mathlib.Probability.Kernel.MeasurableIntegral
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Mathlib.Probability.Kernel.MeasurableIntegral
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Native ALL-fixed output essential bound for both original C slots
@@ -27,6 +29,8 @@ Q, the tuple and arbitrary real Cstar. The honest exponent is p+3,
 retaining the double logarithm in the C coefficient; no sharper p+2,
 other orientation, physical Delta or full Proposition 9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -128,7 +132,7 @@ theorem measurable_and_eLpNorm_top_normalizedIntegral_le_bounded_either_C_log
       ENNReal.ofReal (B * epsilon ^ upsilon *
         |Real.log epsilon| ^ (((d : ℝ) + 1) * max 0 Cstar + 3))
   refine ⟨hJ, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top hJ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   exact Filter.Eventually.of_forall fun originalFixed => by
     have gain := integrable_and_abs_normalizedIntegral_le_bounded_either_case_C_log

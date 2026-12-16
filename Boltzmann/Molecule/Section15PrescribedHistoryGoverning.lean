@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15PrescribedWordHistory
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedWordHistory
 
 /-!
 # A total history-based prescribed rule computed from the actual finite word
@@ -15,6 +17,8 @@ property carrier. It does not assert all admissible histories are finite,
 identify the legacy zeroLayer_empty oracle, resolve Footnote 6's first-band
 annotation, or assert a selected-flow/indicator theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ theorem section15PrescribedHistoryState_eq_regular
   have finite : ∃ gamma : RawTrajectory d data.incidence.lineCount,
       ∃ regular : RegularTrajectoryOn epsilon gamma query,
         restrictTrajectory gamma query = history.1 := ⟨gamma, regular, same⟩
-  rw [section15PrescribedHistoryState, dif_pos finite]
+  rw [section15PrescribedHistoryState, dite_eq_left finite]
   exact TrajectoryPrefixEquivalent.section15PrescribedWordState_eq
     (finite.choose_spec.choose_spec.trans same.symm) finite.choose_spec.choose regular labels
 
@@ -61,7 +65,7 @@ theorem section15PrescribedHistoryState_eq_none_of_no_regular_extension
       ∃ _regular : RegularTrajectoryOn epsilon gamma query,
         restrictTrajectory gamma query = history.1) :
     section15PrescribedHistoryState labels history = none := by
-  rw [section15PrescribedHistoryState, dif_neg noExtension]
+  rw [section15PrescribedHistoryState, dite_eq_right noExtension]
 
 /-- Total Boolean from the computed actual history and the original
 next-atom gate. Failed or non-finite matching disables the pair. -/

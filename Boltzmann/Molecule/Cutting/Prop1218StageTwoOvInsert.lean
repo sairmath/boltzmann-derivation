@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
-import Boltzmann.Molecule.Cutting.PieceShape
-import Boltzmann.Molecule.Cutting.OvAdjacentIn
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+public import Boltzmann.Molecule.Cutting.PieceShape
+public import Boltzmann.Molecule.Cutting.OvAdjacentIn
 
 /-!
 # The component cost of inserting current degree-three atoms
@@ -18,6 +20,8 @@ serial O atoms and needs neither an all-C assumption nor a bound on the
 number of atoms on a segment. Degree three consequently costs at most two
 components, and finite insertion gives the corresponding union bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

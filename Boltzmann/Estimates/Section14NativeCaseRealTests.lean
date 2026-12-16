@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14LocalizedGammaAbsorption
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+module
+
+public import Boltzmann.Estimates.Section14LocalizedGammaAbsorption
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
 
 /-!
 # Bounded real tests for the actual Section 14 native cases
@@ -11,6 +13,8 @@ constructed ENNReal case tests are at most one, and taking toReal keeps
 their exact values, nonzero supports and native integrals. No raw-volume
 essential norm is substituted for a pointwise bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,7 @@ theorem native_case_real_tests {M : RawIncidence} {d L previous : ℕ}
   have weights := compensated_weights_nonnegative layers inRange nonnegative
   have bounded (branch state) : qCase branch state ≤ 1 := by
     apply (gaussian branch state).trans
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro edge _
       exact zero_le
     · intro edge _

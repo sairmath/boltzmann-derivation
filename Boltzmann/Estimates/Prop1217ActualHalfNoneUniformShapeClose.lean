@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneCloseTally
-import Boltzmann.Estimates.Prop1217ActualUniformPrefixedClose
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneCloseTally
+public import Boltzmann.Estimates.Prop1217ActualUniformPrefixedClose
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
 
 /-!
 # The same uniform actual cutting retains all permitted shapes
@@ -11,6 +13,8 @@ supply its permitted shapes.  Thus ONE complete actual tally has these
 shapes before every physical state and candidate, together with the
 unchanged Four budgets and uniform close witnesses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

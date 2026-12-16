@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588FixedEndConcreteParameters
-import Boltzmann.HardSphere.Equation588FixedEndQualifiedCounterexample
+module
+
+public import Boltzmann.HardSphere.Equation588FixedEndConcreteParameters
+public import Boltzmann.HardSphere.Equation588FixedEndQualifiedCounterexample
 
 /-!
 # A fully instantiated structural fixed-end recovery obstruction
@@ -18,6 +20,8 @@ Source: Definition 1.6, pages 13--15; Definitions 3.1--3.3, pages 25--27;
 Definition 5.7, pages 40--42; (5.71), page 54; (5.87)--(5.88), pages 57--58;
 and the ordinary submolecule rule of Definition 8.1(3), pages 67--68.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

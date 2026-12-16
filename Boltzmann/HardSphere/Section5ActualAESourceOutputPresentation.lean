@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAEProductPresentation
-import Boltzmann.HardSphere.Section5ActualAESourcePresentation
-import Boltzmann.HardSphere.Section5TopologicalSourcePresentation
-import Boltzmann.HardSphere.Section5TopologicalSourceGeometricFibers
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEProductPresentation
+public import Boltzmann.HardSphere.Section5ActualAESourcePresentation
+public import Boltzmann.HardSphere.Section5TopologicalSourcePresentation
+public import Boltzmann.HardSphere.Section5TopologicalSourceGeometricFibers
 
 /-!
 # Original weighted source output fibers on physical presentations
@@ -13,6 +15,8 @@ actual geometric-fiber result supplies absolute summability. Every original
 preimage and the complete signed source weight are retained. The body and
 stronger consumers share the same raw-preimage disagreement exclusion proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

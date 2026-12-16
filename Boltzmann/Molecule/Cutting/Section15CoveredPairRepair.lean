@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativePriorTimeCover
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativePriorTimeCover
 
 /-!
 # Nonprimitive pair repair from real prior-time coverage
@@ -10,6 +12,8 @@ refining a previous A-pair. Actual three-shape supplies the fixed end;
 original parent-time order supplies the same-point near-time inequality.
 No unrefined output is retained as an imaginary comparison molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

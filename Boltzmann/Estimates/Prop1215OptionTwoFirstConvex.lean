@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOuterGeometry
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOuterGeometry
 
 /-!
 # Parent convexity of the actual Option 2 first selection
@@ -8,6 +10,8 @@ inside that same layer. The component definition of V then closes the
 lower boundary of the printed first free selection. This gives precisely
 the convexity needed to transport its original bonds without contraction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

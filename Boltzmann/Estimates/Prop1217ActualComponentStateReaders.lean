@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentDegreeReaders
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentDegreeReaders
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Exact component port forms and degrees after arbitrary deletions
@@ -9,6 +11,8 @@ maximal segment. Thus its literal inverse atom map pulls back an arbitrary
 original state with exactly the original port forms and degrees. This is
 the later-state bridge for the intermediate Two test of paired components.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

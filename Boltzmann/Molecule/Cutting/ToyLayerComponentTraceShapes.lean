@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentPairShapes
-import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentPairShapes
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceForms
 
 /-!
 # Elementary shapes at the original entries of a component DOWN run
@@ -9,6 +11,8 @@ the existing atom equivalence. Their pullbacks recover those same sets, so
 the proved current-state shape equivalences apply to the original trace.
 No completion, replacement run, or shape certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFirstErrorZero
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
-import Boltzmann.HardSphere.Section5InitialGainActualFamily
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstErrorZero
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
+public import Boltzmann.HardSphere.Section5InitialGainActualFamily
 
 /-!
 # Reading (6.4) in the actual residual-family iteration
@@ -15,6 +17,8 @@ estimate remains its Section-6 input; it is not proved by this consumer.
 The residual, both errors, every cutoff and the doubled amplification
 exponent from (3.19) are unchanged. No pointwise signed split is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

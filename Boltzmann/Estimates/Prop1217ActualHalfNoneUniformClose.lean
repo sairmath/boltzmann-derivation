@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneCloseTally
-import Boltzmann.Estimates.Prop1217ActualUniformPrefixedClose
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneCloseTally
+public import Boltzmann.Estimates.Prop1217ActualUniformPrefixedClose
 
 /-!
 # One actual none-band cutting for every physical state
@@ -10,6 +12,8 @@ supplies all original close-pair good steps for every dimension and actual
 regular physical state satisfying the original Reduction1. This removes
 configuration-dependent cutting choices from this branch altogether.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

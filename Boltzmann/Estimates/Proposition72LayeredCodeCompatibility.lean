@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72LayeredCodeGeometry
+module
+
+public import Boltzmann.Estimates.Proposition72LayeredCodeGeometry
 
 /-!
 # Existing source callers retain the common code-recovery interface
@@ -8,6 +10,8 @@ explicit geometry projections. CoeOut infers the original source parameters
 from the supplied source, including Gamma; it never constructs a source
 from a weaker geometry. Original namespace recovery calls remain usable.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

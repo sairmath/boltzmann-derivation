@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588PiecewiseRawIncidenceIso
-import Boltzmann.HardSphere.Equation588PiecewiseInitialLinkLines
-import Boltzmann.HardSphere.Equation588PiecewiseLineLayers
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseRawIncidenceIso
+public import Boltzmann.HardSphere.Equation588PiecewiseInitialLinkLines
+public import Boltzmann.HardSphere.Equation588PiecewiseLineLayers
 
 /-!
 # Full candidate molecule-data naturality under compatible piecewise maps
@@ -23,6 +25,8 @@ Labeled candidate compatibility is separate. This is full DATA naturality
 under the stated inputs, not arbitrary coarse source-class descent, reverse
 coverage, enumeration, or the complete (5.88) quotient/sum/integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

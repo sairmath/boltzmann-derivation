@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualEmptyLinkTerminal
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Estimates.ActualEmptyLinkTerminal
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Keeping unspent original links under one actual empty-terminal update
@@ -10,6 +12,8 @@ dropped at most-one, while links with both owners elsewhere remain unchanged.
 No ordering, good-count, native source factorization or extra gain is assumed.
 Verification evidence is recorded in the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,7 +115,7 @@ theorem originalNearClosedLinkProduct_le_one (ctx : MainEstimateCommonContext d)
     (remaining : Finset data.incidence.Link)
     (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
     originalNearClosedLinkProduct wf labels ctx.parameters.epsilon remaining state ≤ 1 :=
-  Finset.prod_le_one' (fun link _ => weight_le_one ctx wf labels state link)
+  Finset.prod_le_one (fun link _ => weight_le_one ctx wf labels state link)
 
 /-- Majorize the supplied admissible WHOLE product without discarding any link. -/
 theorem originalInitialLinkWeight_le_nearClosedProduct (ctx : MainEstimateCommonContext d)
@@ -126,7 +130,7 @@ theorem originalInitialLinkWeight_le_nearClosedProduct (ctx : MainEstimateCommon
   change ENNReal.ofReal (initialLinks.value z) ≤ _
   rw [valueEq, ENNReal.ofReal_prod_of_nonneg
     (fun link _ => ((allowed link).pos ctx.parameters.epsilon_positive).le)]
-  apply Finset.prod_le_prod'
+  apply Finset.prod_le_prod
   intro link _
   apply ENNReal.ofReal_le_ofReal
   change contribution link ≤ if initialLinkDistance wf labels z link ≤
@@ -215,7 +219,7 @@ theorem exists_empty_link_extraction_update (ctx : MainEstimateCommonContext d)
       (∏ otherLink ∈ remaining.erase link,
         originalNearClosedLinkWeight wf labels ctx.parameters.epsilon updated otherLink) ≤
       originalNearClosedLinkProduct wf labels ctx.parameters.epsilon kept updated :=
-    Finset.prod_le_prod_of_subset_of_le_one' subset
+    Finset.prod_le_prod_of_subset_of_le_one subset
       (fun otherLink _ _ => weight_le_one ctx wf labels updated otherLink)
   have chosenWeight : originalNearClosedLinkWeight wf labels ctx.parameters.epsilon updated link =
       ENNReal.ofReal (if ‖(value.1 (located bottom).2).1 -

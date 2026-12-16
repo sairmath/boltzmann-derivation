@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.OvSegmentIncomingBond
-import Boltzmann.Molecule.Definition814SelectedBondReindex
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentIncomingBond
+public import Boltzmann.Molecule.Definition814SelectedBondReindex
 
 /-!
 # The actual singleton-first free-port anchor
@@ -14,6 +16,8 @@ This constructs an actual port and its proved decoration, not a standalone
 general-cut edge carrier. The latter carrier and complete operator
 reconstruction remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

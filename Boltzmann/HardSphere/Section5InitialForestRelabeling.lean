@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+module
+
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
 
 /-!
 # Actual initial forest and boundary factors under a vertex equivalence
@@ -7,6 +9,8 @@ The new forest consists of the mapped ORIGINAL unordered pairs, with its
 forest and full-support conditions derived. Its edge bijection transports
 each supplied near/far boundary convention and the complete H0 tensor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

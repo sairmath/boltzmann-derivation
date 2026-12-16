@@ -1,7 +1,11 @@
-import Boltzmann.Main.FullHorizonGenuineRepresentative
-import Boltzmann.Estimates.Section14UniformLeadingComparison
+module
+
+public import Boltzmann.Main.FullHorizonGenuineRepresentative
+public import Boltzmann.Estimates.Section14UniformLeadingComparison
 
 /-! # Original data and the preceding-layer error give the same-solution leading budget (14.27) -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

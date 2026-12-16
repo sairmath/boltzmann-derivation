@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeGeometricEvent
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussian
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSpatialBox
 
 /-!
 # The actual weighted Covered test supplies its same-frame C-three event
@@ -14,6 +16,8 @@ transports to the SAME target state, so the original port witness applies
 at the computed canonical component frame. No event, source alignment,
 velocity cap or integral rate is supplied as an additional premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -218,7 +222,7 @@ theorem measurable_plusSectorCapTest
     input alpha).preimage expansion
   have cap : MeasurableSet {raw : Definition73AllEdgeRealAssociatedVariables d
       source.molecule.data.incidence | ∀ edge, ‖(raw.1 edge).2‖ ≤ V} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro edge
     exact measurableSet_le (by fun_prop) measurable_const
@@ -241,8 +245,8 @@ private theorem lift_product_support {A B : Type*}
       (fun b original => Q original * (if P (reader original) then H b original else 0)) := by
     funext b original
     by_cases member : P (reader original)
-    · rw [if_pos member]
-    · rw [if_neg member, mul_zero]
+    · rw [ite_eq_left member]
+    · rw [ite_eq_right member, mul_zero]
       by_contra nonzeroProduct
       exact member (support b original nonzeroProduct)
   have same := joint (fun b current original => if P current then H b original else 0)
@@ -250,7 +254,7 @@ private theorem lift_product_support {A B : Type*}
   rw [← inserted] at same
   have vanish : lift (fun b original => Q original *
       (if P state then H b original else 0)) scalar state = 0 := by
-    simpa only [if_neg outside, mul_zero] using zero scalar state
+    simpa only [ite_eq_right outside, mul_zero] using zero scalar state
   exact nonzero (same.trans vanish)
 
 theorem actual_weighted_component_sector_box
@@ -468,7 +472,7 @@ theorem restored_weighted_covered_c_three_sector_joint_event_or_original_payment
         ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full).symm
           (prefixContactExpansion (output.word.trace leaf.1) input.presentations p.epsilon state))
         inside
-      simpa only [event, Set.mem_setOf_eq, transportChart] using selected
+      simpa only [event, Set.mem_ofPred_eq, transportChart] using selected
     refine ⟨support, ?_⟩
     let n := (refinePlanFrom (normalThreeSelect output leaf) (i + 1)
       ((outputMolecule output.word leaf).drop (i + 1))).length
@@ -515,7 +519,7 @@ theorem restored_weighted_covered_c_three_sector_joint_event_or_original_payment
               p.epsilon original).1 edge).2‖ ≤ V := by
           by_contra outside
           apply productNonzero
-          simp only [plusSectorCapTest, if_neg outside, mul_zero]
+          simp only [plusSectorCapTest, ite_eq_right outside, mul_zero]
         exact originalBoxes alpha V nonnegativeV original sourceNonzero mask.1 mask.2
       exact (lift_product_support lift restored (actualComponentState output leaf no33B i d)
         joint zero (plusSectorCapTest p output leaf alpha V H) P supported scalar current nonzero) edge

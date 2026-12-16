@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootPhaseShift
-import Boltzmann.Molecule.ActualTerminalClassStarSource
+module
+
+public import Boltzmann.Molecule.Section14RootPhaseShift
+public import Boltzmann.Molecule.ActualTerminalClassStarSource
 
 /-!
 # Root translation on the actual mixed tree source
@@ -12,6 +14,8 @@ pairing at a translated root is the pairing of the shifted SAME test.
 This is the source covariance needed to localize the existing joint limit
 at the single original root before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -31,11 +35,11 @@ variable {data : MoleculeData} {wf : data.WellFormed} (tree : CutTree data wf) (
 def rootShift (offset : PhasePoint d) (roots : RootBlocks tree d) : RootBlocks tree d :=
   (fun edge => roots.1 edge + offset, fun edgeClass => roots.2 edgeClass + offset)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

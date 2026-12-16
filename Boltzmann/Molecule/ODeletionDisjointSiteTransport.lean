@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionSameAtomTargetIso
+module
+
+public import Boltzmann.Molecule.ODeletionSameAtomTargetIso
 
 /-!
 # Transport of an edge-disjoint O-deletion site
@@ -8,6 +10,8 @@ are disjoint from the first site. This module constructs the transported site
 and records its exact atom, edge, and removed-edge maps. It does not assert
 that a deletion at the transported site has a target.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

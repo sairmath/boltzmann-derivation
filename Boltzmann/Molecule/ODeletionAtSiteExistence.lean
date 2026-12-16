@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
+module
+
+public import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 
 /-!
 # Site-indexed existence boundary for O-deletion
@@ -8,6 +10,8 @@ carrier-explicit `ODeletion` relation does not provide a canonical target
 constructor. This module isolates the weakest reusable local existence result
 needed to supply both second steps of an edge-disjoint peak.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

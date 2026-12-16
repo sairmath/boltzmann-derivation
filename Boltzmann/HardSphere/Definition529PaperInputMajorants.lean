@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529TotalPaperOperator
-import Boltzmann.HardSphere.ClusterExpansion
+module
+
+public import Boltzmann.HardSphere.Definition529TotalPaperOperator
+public import Boltzmann.HardSphere.ClusterExpansion
 
 /-!
 # Literal PAPER multiplier bounds before transport
@@ -18,6 +20,8 @@ All inequalities are pointwise BEFORE any transport. No transport
 positivity, flow-fiber null-set propagation, certified/PAPER identification,
 Lemma 5.9, or closure of (5.12)--(5.13) is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,14 +51,14 @@ theorem definition57ExactTotalPaperIndicatorProduct_eq_zero_or_one :
       definition57ExactTotalPaperIndicatorProduct truncated M boundary z0 indexing = 1 := by
   by_cases supported : Nonempty (Definition57ExactPaperOverlapTimeRealization
       truncated M boundary z0 indexing)
-  · simp only [definition57ExactTotalPaperIndicatorProduct, dif_pos supported,
+  · simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_left supported,
       definition57ExactPaperIndicatorProductAtRealization,
       definition53TruncatedMoleculeIndicator,
       definition57ExactJoinedPairInteractionIndicator,
       definition57PropositionIndicator,
       definition55_finiteIndicatorProduct_eq_indicator_forall]
     split_ifs <;> norm_num
-  · simp only [definition57ExactTotalPaperIndicatorProduct, dif_neg supported]
+  · simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_right supported]
     exact Or.inl trivial
 
 /-- Pointwise nonnegativity of the existing total PAPER multiplier. -/
@@ -103,7 +107,7 @@ theorem allowedPrimeNoninteractionMultiplier_mem_Icc (z0 : realization.Phase) :
     split_ifs <;> norm_num
   constructor
   · exact Finset.prod_nonneg fun index _hindex => factorNonneg index
-  · exact Finset.prod_le_one (fun index _hindex => factorNonneg index)
+  · exact Finset.prod_le_one₀ (fun index _hindex => factorNonneg index)
       (fun index _hindex => factorLeOne index)
 
 /-- The complete literal PAPER-times-AL-prime input is dominated in

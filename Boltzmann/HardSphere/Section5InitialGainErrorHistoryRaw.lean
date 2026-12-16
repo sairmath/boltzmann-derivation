@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorSource
-import Boltzmann.HardSphere.Section5GeometricOperatorReadback
-import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorSource
+public import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+public import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
 
 /-!
 # Actual coordinate incidences for the corrected exceptional append
@@ -10,6 +12,8 @@ only to the actual corrected prefix plus the original exceptional top.
 They supply the finite history/product reader without changing the flow,
 the lower source, or any initial gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

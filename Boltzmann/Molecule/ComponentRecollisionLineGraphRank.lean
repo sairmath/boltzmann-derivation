@@ -1,8 +1,10 @@
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
-import Boltzmann.Molecule.ComponentRestrictionBondGraph
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.CMoleculeCollisionLineGraph
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+public import Boltzmann.Molecule.ComponentRestrictionBondGraph
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.CMoleculeCollisionLineGraph
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Complete-component recollision as actual line-component circuit rank
@@ -23,6 +25,8 @@ the collision-only component rank. Isolated atomless lines retain zero
 recollision and their actual one-vertex/zero-edge line component. The
 recollision number remains the original integer-valued definition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualDeletedFreeState
-import Boltzmann.Molecule.Definition75RetainedAtomPresentation
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreeState
+public import Boltzmann.Molecule.Definition75RetainedAtomPresentation
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Actual retained free-output presentations and contact equations
@@ -14,6 +16,8 @@ all four port identities are retained. Their exact phase/clock readers then
 give a two-way regular-contact condition on the actual old-plus-empty chart.
 No source identity, port alignment, fixed-top law or linked isomorphism is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -192,7 +196,7 @@ theorem mem_regularContact_deletedFreeState_iff {source target : MoleculeData} {
         (targetSelection deletion selection) true (freeCutAtomEquiv deletion selection outside atom)).val)
     rw [Equiv.apply_symm_apply, freeCutAtomEquiv_original] at mapped
     exact mapped
-  simp only [definition73RegularContactStateSet, mem_setOf_eq,
+  simp only [definition73RegularContactStateSet, mem_ofPred_eq,
     deletedFreeStateEquiv_time, ← incoming, ← outgoing, kind]
 
 end

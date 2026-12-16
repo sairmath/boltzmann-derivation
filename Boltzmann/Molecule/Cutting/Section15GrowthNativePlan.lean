@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthNativePhases
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthNativePhases
 
 /-!
 # Complete actual growth plan with one common-source native cut tree
@@ -8,6 +10,8 @@ The native tree is recursively constructed from the same paired, cleanup
 and terminal executors. Each continuation consumes the preceding actual
 remainder AND its exact reader. No phase or residual is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

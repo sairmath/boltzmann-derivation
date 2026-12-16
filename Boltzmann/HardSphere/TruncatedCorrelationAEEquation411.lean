@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedCorrelationAE
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelationAE
 
 /-!
 # Proposition 4.7 and equations (4.10)-(4.12) on almost-everywhere realizations
@@ -20,6 +22,8 @@ integrability the total version carries.
 Not claimed: no realization is constructed, and Propositions 4.5 and 4.7 are
 not proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

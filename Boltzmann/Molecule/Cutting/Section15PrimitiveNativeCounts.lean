@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeInventory
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveNativeInventory
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
 
 /-!
 # Native good/bad accounting for the qualified primitive branch
@@ -11,6 +13,8 @@ qualification of every retained leaf, proves the literal cut-tree order,
 and counts independent native Good/Bad identities. It is not the full
 unqualified Proposition 15.1, nor a partition into strong-degeneracy cells.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

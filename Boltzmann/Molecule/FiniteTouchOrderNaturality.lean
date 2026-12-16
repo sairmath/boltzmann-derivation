@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.FiniteTouchRank
+module
+
+public import Boltzmann.Molecule.FiniteTouchRank
 
 /-!
 # Exact ranks and enumerations under participating-event order isomorphisms
@@ -11,6 +13,8 @@ The cardinal equality in the second statement is only the proof used by
 `Fin.cast`; an order isomorphism already implies it. No trajectory, pair
 orientation, port incidence, reduction, or semantic closure is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15RateAbsorption
+module
+
+public import Boltzmann.Estimates.Section15RateAbsorption
 
 /-!
 # Section 15 supplied class rate: one source at the class rate, and the class-rate algebra
@@ -26,6 +28,8 @@ the removed roots.
 
 No Output, leaf sum or class statement is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

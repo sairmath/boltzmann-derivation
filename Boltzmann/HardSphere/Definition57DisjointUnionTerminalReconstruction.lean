@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionDeletedEdge
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionDeletedEdge
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Terminal component reconstruction for a Definition 5.7 disjoint union
@@ -18,6 +20,8 @@ terminal target.  It does not yet assemble a standalone summand cluster into
 that canonical union.  All principal identifications are carrier
 equivalences; no cardinality surrogate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

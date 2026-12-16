@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+module
+
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
 
 /-!
 # Sigma-finiteness on the original full real associated-variable carrier
@@ -17,6 +19,8 @@ Every original star-edge phase and real atom time remains. This changes no
 normalization or singular measure and claims no general fixed-end integral,
 full Delta identification, or physical-indicator equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
+module
+
+public import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 
 /-!
 # Causal decoding of intrinsic collision pairs into original atoms
@@ -16,6 +18,8 @@ No atom matching, trajectory, history oracle, prefix acceptance, outside-
 ambient classification, or Footnote-6 uniqueness premise is supplied. Actual
 collision-word correctness is a separate consumer of this finite decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,7 +101,7 @@ theorem definition317NextCollisionAtom_eq_some_iff
         NormalizedParticlePairIntersectsAtAtom data labels pair atom := by
   classical
   by_cases gate : MoleculePrescribedGate data labels completed pair
-  · rw [definition317NextCollisionAtom, dif_pos gate]
+  · rw [definition317NextCollisionAtom, dite_eq_left gate]
     constructor
     · intro selected
       have same : Classical.choose gate = atom := Option.some.inj selected
@@ -107,7 +111,7 @@ theorem definition317NextCollisionAtom_eq_some_iff
       exact hWF.eq_of_enabledNextCollisionAtom_same_pair labels completed pair
         (Classical.choose gate) atom (Classical.choose_spec gate).1 properties.1
         (Classical.choose_spec gate).2 properties.2
-  · rw [definition317NextCollisionAtom, dif_neg gate]
+  · rw [definition317NextCollisionAtom, dite_eq_right gate]
     constructor
     · intro impossible
       cases impossible

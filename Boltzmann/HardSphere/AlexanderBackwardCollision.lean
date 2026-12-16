@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Backward reconstruction of one actual last collision
@@ -13,6 +15,8 @@ state. The backward contact search uses only the specified actual pair;
 it is not a claim that the globally time-reversed path obeys E-dynamics.
 Initial overlaps and unrelated outward contacts are not excluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

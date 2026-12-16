@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588FreshRawIncidenceIso
-import Boltzmann.HardSphere.Equation588FreshLineLayers
-import Boltzmann.HardSphere.Equation588FreshInitialLinkLines
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.HardSphere.Equation588FreshInitialForest
+module
+
+public import Boltzmann.HardSphere.Equation588FreshRawIncidenceIso
+public import Boltzmann.HardSphere.Equation588FreshLineLayers
+public import Boltzmann.HardSphere.Equation588FreshInitialLinkLines
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.HardSphere.Equation588FreshInitialForest
 
 /-!
 # Full candidate compatibility under coherent freshening
@@ -30,6 +32,8 @@ This proves compatibility for the specified coherent freshening only.
 It is not arbitrary source-class representative independence, reverse
 layer coverage, root-fiber enumeration, or the full (5.88) sum identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

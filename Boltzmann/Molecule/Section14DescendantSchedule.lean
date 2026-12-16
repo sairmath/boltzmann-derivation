@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
-import Boltzmann.Molecule.Definition73AtomLinearization
+module
+
+public import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
+public import Boltzmann.Molecule.Definition73AtomLinearization
 
 /-!
 # Proposition 14.4: the actual child's inherited atom order
@@ -9,6 +11,8 @@ all other atoms omitted. Its finite enumeration is constructed by sorting
 the original indices. Both the parent-order law and strict preservation
 of the original order are proved from the actual incidence correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

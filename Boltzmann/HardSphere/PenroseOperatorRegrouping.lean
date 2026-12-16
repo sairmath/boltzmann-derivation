@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PenroseMolecules
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
 
 /-!
 # Ordered operator regrouping for equation (5.28)
@@ -12,6 +14,8 @@ This file isolates the exact algebraic argument.  It does not assert any
 physical commutation theorem: downstream molecule realizations must supply
 those hypotheses from disjoint coordinate support.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

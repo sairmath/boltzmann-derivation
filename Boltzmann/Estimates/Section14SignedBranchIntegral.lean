@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14ActualBranchIntegral
-import Boltzmann.Molecule.Section14DescendantOverlapCount
+module
+
+public import Boltzmann.Estimates.Section14ActualBranchIntegral
+public import Boltzmann.Molecule.Section14DescendantOverlapCount
 
 /-! # Proposition 14.4: the actual signed independent child integrals -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

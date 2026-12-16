@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianLimitJointContinuity
-import Boltzmann.Estimates.PhysicalGaussianDerivativeLimit
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianLimitJointContinuity
+public import Boltzmann.Estimates.PhysicalGaussianDerivativeLimit
 
 /-!
 # Genuine spatial derivatives of the same actual Gaussian fixed point
@@ -23,6 +25,8 @@ measurable and retains its Gaussian cap and actual geometric convergence.
 No derivative continuity, new density, assumed value convergence, ordinary
 Bol norm, mild/classical equation, or old-solution identification is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

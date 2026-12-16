@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondEmbedding
-import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondEmbedding
+public import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
 
 /-!
 # Retained original bonds in an actual free output
@@ -9,6 +11,8 @@ ports still share their new cut edge. Original adjacent indices have no
 intermediate selected index. The actual output port equivalence then lifts
 both ports, and native arity proves that their common edge is a bond.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

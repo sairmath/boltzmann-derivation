@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorSourceOrbitBridge
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorSourceOrbitBridge
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Finite-summability provenance for the generic actual source-orbit bridge
@@ -16,6 +18,8 @@ summability field.  It does not construct the supplied post-`L1` assembly,
 placement anchors, faithfulness, permutation transports, integral
 equalities, or source reindexing data.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

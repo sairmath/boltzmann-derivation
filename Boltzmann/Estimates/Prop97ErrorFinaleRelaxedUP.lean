@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ErrorFinaleUP
-import Boltzmann.Estimates.Prop97ErrorFinaleTarget
+module
+
+public import Boltzmann.Estimates.Prop97ErrorFinaleUP
+public import Boltzmann.Estimates.Prop97ErrorFinaleTarget
 
 /-!
 # The `F^err` finale, part (a), on normalized candidates
@@ -25,6 +27,8 @@ qualification is not used.
 Nonclaims: the range is `ρ ≤ C*·C13·|H|` only; no small-root output and no
 Proposition 9.7 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

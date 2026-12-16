@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BFKNondegeneracy
-import Boltzmann.HardSphere.BFKReflectionLength
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.HardSphere.BFKNondegeneracy
+public import Boltzmann.HardSphere.BFKReflectionLength
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # Hard-sphere collisions are Euclidean supporting reflections
@@ -10,6 +12,8 @@ with an orthogonal reflection in the Euclidean configuration space used in
 `BFK.tex`. The normal has entries `ω / √2` and `-ω / √2`. The resulting
 support and incoming laws instantiate the finite reflected-path estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

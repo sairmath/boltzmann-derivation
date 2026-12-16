@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
-import Boltzmann.Molecule.Definition73RegularStateFixedPoint
+module
+
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+public import Boltzmann.Molecule.Definition73RegularStateFixedPoint
 
 /-!
 # A complete actual reduced state gives a unit-Dirac reduced prefix
@@ -17,6 +19,8 @@ one-deletion reduced-source comparison. The absent-extension zero branch
 and the target deletion-locus correspondence remain separate. No regular
 contact is required at a selected reference-zero step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

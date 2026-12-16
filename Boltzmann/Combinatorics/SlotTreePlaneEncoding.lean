@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.PlaneTreeCounting
+module
+
+public import Boltzmann.Combinatorics.PlaneTreeCounting
 
 /-!
 # Fixed-slot trees embedded into the existing counted plane trees
@@ -8,6 +10,8 @@ retained as explicit plane leaves, so the slot positions are recoverable.
 The existing plane-tree parser and counting kernel are reused. This module
 does not assume or construct the full molecule encoding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

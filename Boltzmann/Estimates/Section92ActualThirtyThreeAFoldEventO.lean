@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolume
+module
+
+public import Boltzmann.Estimates.Section92ActualOriginalNormalThreeGaussianInventory
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Estimates.Section92ActualThirtyThreeAFoldEvent
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolume
 
 /-!
 # The normal O `{3}` kept step with an event indicator
@@ -32,6 +34,8 @@ identity at an O atom).
 Nonclaims: no estimate of the event chart integral, no choice of `E`, no
 whole-word fold or rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,7 +164,7 @@ theorem measurable_bottomChart {atom : M.Atom} (P : M.Definition73AtomBranchPres
       definition73BottomSeed ((bottomSplit d M).symm
         (fixed, fun _ : ComplementBottomEdge M => chartPartner .minus epsilon (fixed first) theta))) :=
     measurable_definition73BottomSeed.comp ((bottomSplit d M).symm.measurable.comp
-      (measurable_const.prodMk (measurable_pi_lambda _ fun _ => hpartner)))
+      (measurable_const.prodMk (Measurable.of_eval fun _ => hpartner)))
   have houtput : Measurable (fun theta : AngularVariables d =>
       (definition73SerialOutput (M.atomKind atom) epsilon
         (theta.1, (fixed first, chartPartner .minus epsilon (fixed first) theta)), theta.1)) :=
@@ -205,7 +209,7 @@ theorem measurable_topChartO (schedule : M.Definition73AtomLinearization)
     (topSplit hpath).symm (fixed, fun _ : ComplementTopLine hpath => partner theta)
   have htop : Measurable top :=
     (topSplit hpath).symm.measurable.comp
-      (measurable_const.prodMk (measurable_pi_lambda _ fun _ => hpartner))
+      (measurable_const.prodMk (Measurable.of_eval fun _ => hpartner))
   have hlines : Measurable (fun theta : AngularVariables d =>
       Function.update (Function.update (top theta) owners.1
         (definition73SerialOutput .O epsilon (theta.1, (fixed first, partner theta))).1)
@@ -353,14 +357,14 @@ private theorem bottom_envelope_event_le
     by_cases member : time ∈ Set.Ioo a b
     · by_cases inside : input time omega v₂ ∈ Echild
       · have inP : (time, (omega, v₂)) ∈ P := inside
-        simp only [F, if_pos member, Set.indicator_of_mem inside, Set.indicator_of_mem member,
+        simp only [F, ite_eq_left member, Set.indicator_of_mem inside, Set.indicator_of_mem member,
           Set.indicator_of_mem inP, Pi.one_apply, mul_one, one_mul]
         calc
           _ ≤ D * ENNReal.ofReal (Real.exp (-gamma * ‖v₂‖ ^ 2)) := flux_div_boundEv z₁.2 v₂ omega D _
           _ = _ := mul_comm _ _
       · rw [Set.indicator_of_notMem inside, mul_zero, mul_zero]
         exact _root_.zero_le
-    · rw [if_neg member, zero_mul, mul_zero]
+    · rw [ite_eq_right member, zero_mul, mul_zero]
       exact _root_.zero_le
   have iterated : (∫⁻ theta, F theta * D ∂angularMeasure d) =
       ∫⁻ time : ℝ, ∫⁻ omega : HardSphere.CollisionNormal d, ∫⁻ v₂ : Velocity d,
@@ -467,7 +471,7 @@ private theorem top_envelope_event_le
     by_cases member : time ∈ Set.Ioo a b
     · by_cases inside : input time omega velocity ∈ Echild
       · have inP : (time, (omega, velocity)) ∈ P := inside
-        simp only [F, if_pos member, Set.indicator_of_mem inside, Set.indicator_of_mem member,
+        simp only [F, ite_eq_left member, Set.indicator_of_mem inside, Set.indicator_of_mem member,
           Set.indicator_of_mem inP, Pi.one_apply, mul_one, one_mul]
         calc
           _ ≤ D * ENNReal.ofReal (Real.exp (-gamma * ‖velocity‖ ^ 2)) :=
@@ -475,7 +479,7 @@ private theorem top_envelope_event_le
           _ = _ := mul_comm _ _
       · rw [Set.indicator_of_notMem inside, mul_zero, mul_zero]
         exact _root_.zero_le
-    · rw [if_neg member, zero_mul, mul_zero]
+    · rw [ite_eq_right member, zero_mul, mul_zero]
       exact _root_.zero_le
   have iterated : (∫⁻ theta, F theta * D ∂angularMeasure d) =
       ∫⁻ time : ℝ, ∫⁻ omega : HardSphere.CollisionNormal d, ∫⁻ velocity : Velocity d,
@@ -773,7 +777,7 @@ theorem normalThreeChartChild_of_bottom (full : source.IsFull)
         (fun edge : FixedBottomEdge (B).incidence =>
           copiedBoundary source wf S full d free ⟨edge.1.val, edge.property⟩)
         (normalThreeBottomFirst deletion full shape hside) epsilon theta :=
-  dif_pos hside
+  dite_eq_left hside
 
 theorem normalThreeChartChild_of_top (full : source.IsFull)
     (shape : (B).incidence.PieceIsThree Finset.univ Finset.univ) {d : ℕ} (epsilon : ℝ)
@@ -788,7 +792,7 @@ theorem normalThreeChartChild_of_top (full : source.IsFull)
   have notBottom : ¬ normalThreeSide deletion full shape = .bottom := by
     rw [hside]
     exact fun same => Side.noConfusion same
-  exact dif_neg notBottom
+  exact dite_eq_right notBottom
 
 theorem measurable_normalThreeChartChild (full : source.IsFull)
     (shape : (B).incidence.PieceIsThree Finset.univ Finset.univ) {d : ℕ} (epsilon : ℝ)
@@ -932,7 +936,7 @@ theorem normal_three_gaussian_inventory_event_step
         contacts (previous (R child))
       have clock := clocks child zero (normalThreeAtom deletion full shape)
       have inside : child ∈ Echild := event (R child) zero
-      simp only [W, sideEnvelopeEv, if_pos clock, Set.indicator_of_mem inside, Pi.one_apply,
+      simp only [W, sideEnvelopeEv, ite_eq_left clock, Set.indicator_of_mem inside, Pi.one_apply,
         mul_one]
       exact pointwise.1
   have angular : ENNReal.ofReal (definition73AssociatedEpsilonFactor d (B).incidence epsilon) *

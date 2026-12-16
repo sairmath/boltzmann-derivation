@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.NativeTerminalPositionMap
-import Boltzmann.HardSphere.NativePositionResidualJacobian
-import Boltzmann.HardSphere.NativePositionResidualInjectivity
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionMap
+public import Boltzmann.HardSphere.NativePositionResidualJacobian
+public import Boltzmann.HardSphere.NativePositionResidualInjectivity
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # A jointly measurable inverse of the actual terminal-position family
@@ -29,6 +31,8 @@ prescribed-boundary conditional, or physical Dirac identity. Empty fibers
 are allowed, and the measurable inverse extension is unconstrained off
 the image. Scalar fluxes may be appended as passive coordinates later.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,7 +136,7 @@ theorem exists_positive_threshold_joint_inverse (d : ℕ) :
           (q.1, positionFamily epsilon n0 refF refG q.1 q.2)
         let domain := separatedDomain epsilon gamma delta refF refG
         Measurable psi ∧ MeasurableSet domain ∧
-          MeasurableEmbedding (domain.restrict psi) ∧
+          MeasurableEmbedding (domain.domRestrict psi) ∧
           MeasurableSet (psi '' domain) ∧
           ∃ inverse : Parameters refF refG × Position d → Velocity d,
             Measurable inverse ∧
@@ -209,11 +213,11 @@ theorem exists_positive_threshold_joint_inverse (d : ℕ) :
     dsimp only [Parameters]
     infer_instance
   letI : StandardBorelSpace domain := measurableDomain.standardBorel
-  have embedding : MeasurableEmbedding (domain.restrict psi) :=
+  have embedding : MeasurableEmbedding (domain.domRestrict psi) :=
     (measurablePsi.comp measurable_subtype_coe).measurableEmbedding
       (Set.injOn_iff_injective.mp injective)
   have imageMeasurable : MeasurableSet (psi '' domain) := by
-    rw [← Set.range_restrict]
+    rw [← Set.range_domRestrict]
     exact embedding.measurableSet_range
   obtain ⟨inverse, inverseMeasurable, inverseEq⟩ :=
     embedding.exists_measurable_extend

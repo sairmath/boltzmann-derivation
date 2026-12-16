@@ -1,4 +1,6 @@
-import Boltzmann.Main.TheoremOneMassNormalization
+module
+
+public import Boltzmann.Main.TheoremOneMassNormalization
 
 /-!
 # Actual Theorem-1 error integrability before a convergence estimate
@@ -17,6 +19,8 @@ does not prove the remaining numerical inequality, choose a uniform
 diameter threshold, construct the external flow input, or identify a more
 general paper solution class.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15SubsystemCollisionBound
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+module
+
+public import Boltzmann.HardSphere.Section15SubsystemCollisionBound
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 
 /-!
 # Actual closed-history components and the original G bound
@@ -17,6 +19,8 @@ is certified, and no condition is asserted for every point of Q's support.
 The component may be chosen after inspecting the original finite history;
 no almost-everywhere result is specialized to that choice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

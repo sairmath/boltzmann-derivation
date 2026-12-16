@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsCharge
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsComponents
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsCharge
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsComponents
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsActual
 
 /-!
 # Original MAINTRUP connection lower bound on actual complete outputs
@@ -13,6 +15,8 @@ argument imply the printed `1/10` and `10^5` lower bound. No global
 enumeration, substitute output carrier, or final-count premise is used.
 Supplied marks remain distinct from the separate physical Y1 construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

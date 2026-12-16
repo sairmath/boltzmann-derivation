@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Data.Finset.Max
+module
+
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Data.Finset.Max
 
 /-!
 # Exact source criterion for an incoming-history free continuation
@@ -28,6 +30,8 @@ This is only the empty-future-word source criterion. It constructs no
 governing flow, repeated-collision trajectory, selected history oracle,
 measurable branch partition, or full Definition 4.3 source converse.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

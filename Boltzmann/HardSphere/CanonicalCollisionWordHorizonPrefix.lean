@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClosedHistoryChronologicalWordAgreement
-import Boltzmann.Molecule.FiniteTouchRank
+module
+
+public import Boltzmann.HardSphere.ClosedHistoryChronologicalWordAgreement
+public import Boltzmann.Molecule.FiniteTouchRank
 
 /-!
 # Canonical actual collision words at nested horizons
@@ -22,6 +24,8 @@ This is not an inference of ordered equality from an unordered pair.
 There is no governing rule, associated reduction, oracle, measurability,
 collision-count bound, or assertion about a terminal outgoing germ.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoCycleClosure
 
 /-!
 # The first lower cut in Definition 13.12(8)
@@ -10,6 +12,8 @@ that atom leaves only degrees three and four. Its new marks are precisely
 the old boundary, and each actual surviving component contains at most
 one such new mark. These are source-derived local facts for Lemma 13.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,10 +94,10 @@ theorem p1218_lower_proper_single_cut
     change M.degreeIn (S \ {n}) q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
     by_cases boundary : q ∈ Q
     · have four := boundaryFour q boundary
-      simp only [if_pos boundary] at law
+      simp only [ite_eq_left boundary] at law
       exact Or.inl (by omega)
     · have original := proper.2.1 q (Finset.mem_sdiff.mp alive).1
-      simp only [if_neg boundary, Nat.add_zero] at law
+      simp only [ite_eq_right boundary, Nat.add_zero] at law
       rw [law]
       exact original
   · intro a _

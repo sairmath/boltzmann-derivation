@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualOption1ZeroCleanup
-import Boltzmann.Molecule.Cutting.Prop1215CurrentOneAttachmentMark
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOption1ZeroCleanup
+public import Boltzmann.Molecule.Cutting.Prop1215CurrentOneAttachmentMark
 
 /-!
 # The actual cleanup produces the strong lower-component alternative
@@ -13,6 +15,8 @@ All suffix outputs are retained. No caller supplies this alternative, a
 mark, or a new run. Original good-connection counts, the component bound G,
 prefix alignment and the complete Proposition 12.18 input remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Backward comparison of literal original trajectories
@@ -14,6 +16,8 @@ observation time. Neither comparison trajectory is assumed to have a
 modified-dynamics certificate, unique contact pair, or no simultaneous
 collisions. No backward existence or measure-preservation claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

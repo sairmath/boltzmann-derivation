@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualPerLeafRateB
-import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
-import Boltzmann.Estimates.Section92ActualTerminalEmptyEndMassB
+module
+
+public import Boltzmann.Estimates.Section92ActualPerLeafRateB
+public import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
+public import Boltzmann.Estimates.Section92ActualTerminalEmptyEndMassB
 
 /-!
 # The terminal event transfer of the extended fold
@@ -87,6 +89,8 @@ the literal form of the two terminal hypotheses of
 No node transfer, no (9.54) count, no Proposition 9.7 and no rate. The
 (3e)/(3f) initial-link gains are not produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -667,7 +671,7 @@ theorem refinePlanB_eq_cons_of_isolated (output : PerLeafCore constants input)
   have component : refineComponentB (select 0) 0 X =
       [(⟨X.atoms, .isolated, false, 0⟩ : BlockB (output.word.target leaf.1).incidence)] := by
     unfold refineComponentB
-    rw [if_neg notTwo, if_neg notThree, if_pos isolated]
+    rw [ite_eq_right notTwo, ite_eq_right notThree, ite_eq_left isolated]
   cases molecule : outputMolecule output.word leaf with
   | nil =>
       rw [molecule] at lookup
@@ -741,7 +745,7 @@ theorem terminal_gainWeight_of_isolated (output : PerLeafCore constants input)
   unfold prefixGainWeightB
   rw [terminal_block_eq_of_isolated output leaf select lookup isolated, Option.elim_some]
   show (if TagB.isolated = TagB.two then 1 else componentGainWeightCore output leaf 0) = _
-  rw [if_neg (by decide)]
+  rw [ite_eq_right (by decide)]
   unfold componentGainWeightCore
   rw [lookup, Option.elim_some]
 
@@ -934,7 +938,7 @@ theorem terminal_box_blockB (output : PerLeafCore constants input) (leaf : Leaf 
     mul_nonneg badNonnegative (Real.rpow_nonneg (zero_le_one.trans logOne) _)
   rw [terminal_blockFactor_of_four output leaf select lookup four]
   rcases paid with notGood | marked
-  · rw [if_neg notGood, one_mul]
+  · rw [ite_eq_right notGood, one_mul]
     have weightOne := prefixGainWeightB_le_one output leaf select positive small
       (terminalIndexB output leaf select)
     calc
@@ -946,7 +950,7 @@ theorem terminal_box_blockB (output : PerLeafCore constants input) (leaf : Leaf 
   · have good : InitialGainGoodness.Component.IsGood (inheritedGain output.word leaf)
         (goodnessContext input output.word leaf) ((outputMolecule output.word leaf).take 0) X :=
       InitialGainGoodness.Component.good_four_of_gain _ _ four marked
-    rw [if_pos good]
+    rw [ite_eq_left good]
     have weightFar := terminal_gainWeight_le_of_gain output leaf select lookup (Or.inl four) marked
       positive small
     calc

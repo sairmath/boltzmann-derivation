@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
-import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedSeparableOperatorProduct
+public import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
 
 /-!
 # Complete ordered block replacement reconstructs the actual configuration
@@ -11,6 +13,8 @@ empty residual slot. It does not commute operators, assume an input tensor,
 or identify any physical flow or indicator. This is the coordinate bridge
 between ordered arbitrary-input local transport and the ambient fiber sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,17 +51,17 @@ theorem definition514ReadComponentConfiguration_foldl_replace
       else definition514ReadComponentConfiguration M Hprev ambientLabels d
         selected (componentLabels selected) z := by
   induction parts generalizing z with
-  | nil => simp only [List.foldl_nil, List.not_mem_nil, if_false]
+  | nil => simp only [List.foldl_nil, List.not_mem_nil, ite_false]
   | cons first rest ih =>
       simp only [List.foldl_cons]
       rw [ih]
       by_cases member : selected ∈ rest
-      · simp only [member, if_true, List.mem_cons, or_true]
+      · simp only [member, ite_true, List.mem_cons, or_true]
       · by_cases equal : selected = first
         · subst selected
-          simp only [member, if_false, List.mem_cons, true_or, if_true,
+          simp only [member, ite_false, List.mem_cons, true_or, ite_true,
             definition514ReadComponentConfiguration_replace_self]
-        · simp only [member, if_false, List.mem_cons, equal, false_or]
+        · simp only [member, ite_false, List.mem_cons, equal, false_or]
           exact definition514ReadComponentConfiguration_replace_other
             M Hprev ambientLabels d selected first equal
               (componentLabels selected) (componentLabels first) (input first) z
@@ -83,7 +87,7 @@ theorem definition514CompleteComponentReplacement_eq_familyReconstruction
     part (componentLabels part) _ = input part
   exact (definition514ReadComponentConfiguration_foldl_replace M Hprev
     ambientLabels d componentLabels input parts part z).trans
-      (if_pos (complete part))
+      (ite_eq_left (complete part))
 
 /-- The exact singles-first, residual-last paper list reconstructs all
 supplied component configurations; even an empty residual is retained. -/

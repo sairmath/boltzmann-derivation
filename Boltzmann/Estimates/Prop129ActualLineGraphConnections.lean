@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129ActualPrefixLineGraph
-import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
+module
+
+public import Boltzmann.Estimates.Prop129ActualPrefixLineGraph
+public import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 
 /-!
 # Exact line-graph connectivity and Definition 3.19 connections
@@ -10,6 +12,8 @@ same region. Empty lines retain their reflexive components. This bridges
 the actual O-prefix graph reader to the original connection predicate;
 it makes no convexity assertion about an erased original bond graph.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

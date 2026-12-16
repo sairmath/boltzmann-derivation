@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514InputMultiplierBridge
-import Boltzmann.HardSphere.Definition514ComponentFlowFiberProductTsum
+module
+
+public import Boltzmann.HardSphere.Definition514InputMultiplierBridge
+public import Boltzmann.HardSphere.Definition514ComponentFlowFiberProductTsum
 
 /-!
 # Conditional factorization of the inherited input under the component flow
@@ -18,6 +20,8 @@ introduced here.  Thus the last theorem is a conditional input-transport
 factorization shaped like one ingredient of (5.59)--(5.60), not either equation
 and not Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

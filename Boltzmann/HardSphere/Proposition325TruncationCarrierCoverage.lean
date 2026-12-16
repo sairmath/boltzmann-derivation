@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
-import Boltzmann.Molecule.Definition320TruncationClusterRecollisionCap
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320FTruncationErrorRootFiberFinite
+public import Boltzmann.Molecule.Definition320TruncationClusterRecollisionCap
 
 /-!
 # Full truncation-carrier coverage for Proposition 3.25
@@ -16,6 +18,8 @@ without changing any molecule, root label, or parameter. This removes that
 carrier restriction only; it does not construct the physical class integrals
 or prove the truncation-error inequality (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

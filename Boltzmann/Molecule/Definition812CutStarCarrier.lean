@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutVariables
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutVariables
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Exact ordinary-cut integration carriers and variable volumes
@@ -19,6 +21,8 @@ volume is not the singular contact distribution. No full operator Fubini,
 whole-time-domain factorization, physical acceptance or Proposition 8.14
 closure is asserted. See docs/CUT_INTEGRATION_CARRIERS_C540.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ theorem toyCutStarEdge_original_mem (hpath : M.LinePathWellFormed)
   · simp [M.toyCutCrosses_form_bond A hpath crossed]
   · have member := edge.property
     change edge.val ∈ (M.toyCutRaw A).starEdges at member
-    simpa only [mem_starEdges, toyCutRaw_edgeForm, if_neg crossed] using member
+    simpa only [mem_starEdges, toyCutRaw_edgeForm, ite_eq_right crossed] using member
 
 /-- The integrated crossing copy is necessarily the literal FREE-side copy. -/
 theorem toyCutStarEdge_side_of_crosses
@@ -72,7 +76,7 @@ theorem toyCutStarEdge_side_of_crosses
     (M.toyCutEdgeEquiv A edge.val).val.2 = true := by
   have member := edge.property
   change edge.val ∈ (M.toyCutRaw A).starEdges at member
-  rw [mem_starEdges, toyCutRaw_edgeForm, if_pos crossed] at member
+  rw [mem_starEdges, toyCutRaw_edgeForm, ite_eq_left crossed] at member
   cases side : (M.toyCutEdgeEquiv A edge.val).val.2 with
   | false => simp [side] at member
   | true => rfl
@@ -112,7 +116,7 @@ private theorem starProjectionSurjective (hpath : M.LinePathWellFormed)
       rw [mem_starEdges, toyCutRaw_edgeForm, decode]
       by_cases crossed : M.ToyCutCrosses A original.val
       · simp [copy, crossed, integrated crossed]
-      · simpa only [copy, if_neg crossed] using (M.mem_starEdges original.val).mp original.property
+      · simpa only [copy, ite_eq_right crossed] using (M.mem_starEdges original.val).mp original.property
     exact ⟨⟨edge, star⟩, congrArg (fun c : ↥(M.toyCutEdgeCopies A) => c.val.1) decode⟩
   by_cases crossed : M.ToyCutCrosses A original.val
   · obtain ⟨p, hp, hpA⟩ := crossed.1

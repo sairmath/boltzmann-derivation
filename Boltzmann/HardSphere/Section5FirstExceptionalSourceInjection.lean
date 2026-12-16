@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # Original first-layer error sources
@@ -17,6 +19,8 @@ This is the first-layer counterpart of ExceptionalTerminalSourceInjection,
 used by the original error sum in the Chapter 5 recursion. It does not
 identify orbit permutations or discard the inverse factorial average.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -175,19 +179,19 @@ theorem firstSourceToErrorRootFiber_injective :
           (parameters.definition57ParametersAt ell) ell.1 s right.1.1))
   exact Subtype.ext (source_eq_of_class_eq left.1 right.1 classes)
 
-private instance marksFintype (labels : Finset ℕ) :
+instance marksFintype (labels : Finset ℕ) :
     Fintype {previous : Finset ℕ // previous ⊆ labels} :=
   Fintype.subtype labels.powerset (fun _ => Finset.mem_powerset)
 
-private instance sourceFinite : Finite ErrorSource := by
+instance sourceFinite : Finite ErrorSource := by
   letI : Finite (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) :=
     definition511FError_finite
   letI (labels : Finset ℕ) : Finite (Equation571InitialForestSummand labels) :=
     Equation571InitialForestSummand.finite labels
   infer_instance
 
-private instance fullSourceFintype : Fintype FullErrorSource := Fintype.ofFinite _
-private instance targetFintype : Fintype ErrorTarget := Fintype.ofFinite _
+instance fullSourceFintype : Fintype FullErrorSource := Fintype.ofFinite _
+instance targetFintype : Fintype ErrorTarget := Fintype.ofFinite _
 
 /-- Original first-layer image enlargement has coefficient one, including
 every supported previous subset and its actual literal initial forest. -/

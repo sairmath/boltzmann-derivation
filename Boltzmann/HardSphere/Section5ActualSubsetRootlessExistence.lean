@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualDiscardedCarrier
-import Boltzmann.HardSphere.Section5ActualSubsetClassOperator
+module
+
+public import Boltzmann.HardSphere.Section5ActualDiscardedCarrier
+public import Boltzmann.HardSphere.Section5ActualSubsetClassOperator
 
 /-!
 # Actual bounded rootless C existence on every literal subset
@@ -9,6 +11,8 @@ subset chart, then apply the existing fixed rerooting. One ambient input
 conull set supplies a genuine bounded full rootless C BODY witness on the
 literal subset, including the empty subset. No new dynamics is constructed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -29,7 +33,7 @@ theorem ae_exists_actualSubset_rootlessC
         (∀ component, physicalComponentBound (physicalOneLayerOfSubsetC M).molecule Lambda Gamma component) ∧
         actualTopologicalMoleculeEvent hd positive Lambda Gamma tau.1 M initial := by
   have projection := actualSubsetPhysicalOutput_quasiMeasurePreserving (d := d) lambda
-  have inverse : Measure.QuasiMeasurePreserving
+  have inverse : MeasureTheory.QuasiMeasurePreserving
       (actualSubsetPhysicalChart (d := d) lambda).symm volume volume :=
     ((measurePreserving_definition51SubsetConfigurationEquiv d lambda).symm
       (definition51SubsetConfigurationMeasurableEquiv d lambda)).quasiMeasurePreserving.comp

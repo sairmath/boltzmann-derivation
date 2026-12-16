@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixSubmolecule
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixSubmolecule
 
 /-!
 # Exact layer comparison for the original strict-prefix incidence certificate
@@ -21,6 +23,8 @@ piece realization or oracle acceptance. The original lowest layer remains
 ONE and the printed positive band is explicit. No shifted original domain,
 first-band zero-layer semantics or terminal-germ invariance is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

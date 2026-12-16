@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualLayerPaperBound
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
 
 /-!
 # The actual previous correlation on the same top physical source
@@ -15,6 +17,8 @@ The final readback replaces each rooted PAPER value by its original joint
 lower history integral at these SAME current roots. It does not assert
 physical matching to the top first-bad trajectory or a global splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -32,7 +36,7 @@ noncomputable section
 /-- Every literal retained subset, including the empty subset. -/
 abbrev RetainedSets (q : ℕ) := {H : Finset ℕ // H ⊆ Finset.Icc 1 q}
 
-private instance retainedSetsFintype (q : ℕ) : Fintype (RetainedSets q) :=
+instance retainedSetsFintype (q : ℕ) : Fintype (RetainedSets q) :=
   Fintype.subtype (Finset.Icc 1 q).powerset (fun _ => Finset.mem_powerset)
 
 private theorem retained_positive {q : ℕ} (H : RetainedSets q) :
@@ -69,7 +73,8 @@ theorem retainedRoot_quasiMeasurePreserving {d q : ℕ} (H : RetainedSets q) :
   have result := chartPreserving.quasiMeasurePreserving.comp
     ((quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving).comp
       paperPreserving.quasiMeasurePreserving)
-  convert result using 1 <;> try rfl
+  convert result using 1
+  rfl
 
 /-- The original one-particle factors on the complement of the preceding
 root subset, evaluated at the same current configuration. -/

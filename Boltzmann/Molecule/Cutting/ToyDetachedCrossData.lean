@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
 
 /-!
 # Original cross data after removing detached lower components
@@ -9,6 +11,8 @@ between the surviving lower endpoints is unchanged, by actual path
 restriction to the closed complement. This is an identity of existing
 carriers, not a claim about a global cutting execution or its fixed ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

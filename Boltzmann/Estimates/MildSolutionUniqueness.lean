@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.DensityDifferenceDuhamelSummation
-import Boltzmann.Estimates.ENNHalfSingularConversion
+module
+
+public import Boltzmann.Estimates.DensityDifferenceDuhamelSummation
+public import Boltzmann.Estimates.ENNHalfSingularConversion
 
 /-!
 # Pointwise uniqueness of two actual mild solutions in a finite Bol class
@@ -24,6 +26,8 @@ everywhere spatial differentiability, or claim general weak/classical
 solution-class equivalence. Its finite density norms and Gaussian bounds
 are explicit comparison-class hypotheses, not hidden existence claims.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

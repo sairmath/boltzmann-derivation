@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Original velocity-event output controlled by the SAME sharp input norm
@@ -23,6 +25,8 @@ This is velocity-event restriction with the unselected sharp test's norm,
 not a claim about the selected test's own norm, arbitrary Borel traces,
 all spatial/time alternatives, physical profiles or full P9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,7 +130,7 @@ theorem measurable_C_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2
@@ -211,7 +215,7 @@ theorem measurable_O_output_and_ambient_norm_gain
     (measurableSet_definition73RealAssociatedTimeDomain layers tau).preimage measurable_snd
   have measurableSharp : Measurable sharpQ := continuousQ.measurable.indicator measurableTime
   have measurableEvent : MeasurableSet event := by
-    simp only [event, Set.setOf_exists, Set.setOf_and]
+    simp only [event, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
@@ -244,7 +248,7 @@ theorem measurable_O_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

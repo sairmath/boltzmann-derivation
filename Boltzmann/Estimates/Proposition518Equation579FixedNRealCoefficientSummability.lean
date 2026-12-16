@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Pointwise particle-number summability for the equation-(5.79) coefficient
@@ -61,6 +63,8 @@ correlation bound, or Theorem 1.  No termwise conclusion is inferred from an
 aggregate identity.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Molecule Boltzmann.Statistical MeasureTheory
@@ -78,7 +82,7 @@ private theorem retainedTailCoverageIndicator_le_one
     retainedTailCoverageIndicator retained tail epsilon ≤ 1 := by
   classical
   unfold retainedTailCoverageIndicator
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro p _
     split_ifs <;> simp
   · intro p _

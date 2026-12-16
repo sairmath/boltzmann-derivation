@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKCollisionSet
+module
+
+public import Boltzmann.HardSphere.BFKCollisionSet
 
 /-!
 # One collision bound for the whole real line
@@ -9,6 +11,8 @@ two half-line estimates are never added. Finiteness is established before
 using `ncard`, whose value on an infinite set must not be read as a count.
 The physical restriction and event-identification lemmas are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

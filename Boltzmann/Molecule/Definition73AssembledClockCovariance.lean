@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Exact clock covariance of the actual assembled trajectory
@@ -25,6 +27,8 @@ of that half-line is claimed. No layer or whole-domain invariance, bottom
 weight invariance, literal-minus/proof-plus input identification, measure,
 physical-indicator or topological-reduction statement is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,11 +91,11 @@ theorem definition73LinePhasePath_clockOrigin_symm
         ((definition73AllEdgeClockOriginMeasurableEquiv origin).symm state).2 query =
       hpath.definition73LinePhasePath line state.1 state.2 (query + origin) := by
   by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [definition73LinePhasePath, dif_pos hempty]
+  · simp only [definition73LinePhasePath, dite_eq_left hempty]
     change Kinetic.freeTransport query
         (Kinetic.freeTransport origin (state.1 (hpath.lineEnds.bottomEndOf line).1)) = _
     exact (Kinetic.freeTransport_add query origin _).symm
-  · simp only [definition73LinePhasePath, dif_neg hempty]
+  · simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact (hpath.definition73CertifiedLineTraversal line hempty).2.1.definition73PhasePath_clockOrigin_symm
       origin state query
 

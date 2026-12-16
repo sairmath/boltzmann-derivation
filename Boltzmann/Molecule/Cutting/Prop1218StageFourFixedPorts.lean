@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
-import Boltzmann.Molecule.Definition83GeneralCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
 
 /-!
 # Actual owned ports of the standalone fixed state
@@ -10,6 +12,8 @@ can differ from the canonical state convention. A pairwise involution gives
 the exact form correspondence while preserving owners and serial pairs.
 The native incidence and its port sides are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -287,18 +291,18 @@ private theorem fixedState_port_involution
     intro p
     by_cases h : flip p
     · have hr : flip (r p) := (flip_partner p).mpr h
-      simp only [swap, if_pos h, if_pos hr, rr p]
-    · simp only [swap, if_neg h]
+      simp only [swap, ite_eq_left h, ite_eq_left hr, rr p]
+    · simp only [swap, ite_eq_right h]
   have commute (p : M.Port) : swap (r p) = r (swap p) := by
     by_cases h : flip p
     · have hr : flip (r p) := (flip_partner p).mpr h
-      simp only [swap, if_pos h, if_pos hr]
+      simp only [swap, ite_eq_left h, ite_eq_left hr]
     · have hr : ¬ flip (r p) := fun hr => h ((flip_partner p).mp hr)
-      simp only [swap, if_neg h, if_neg hr]
+      simp only [swap, ite_eq_right h, ite_eq_right hr]
   have owner (p : M.Port) : M.portAtom (swap p) = M.portAtom p := by
     by_cases h : flip p
-    · simpa only [swap, if_pos h] using rOwner p
-    · simp only [swap, if_neg h]
+    · simpa only [swap, ite_eq_left h] using rOwner p
+    · simp only [swap, ite_eq_right h]
   have injective : Function.Injective swap := by
     intro p q equal
     calc
@@ -330,7 +334,7 @@ private theorem fixedState_port_involution
       obtain ⟨_, kind, broken, mismatch⟩ := h
       rcases pair_match alive kind broken with matched | reversed
       · exact False.elim (mismatch matched.1)
-      · simpa only [swap, if_pos keepFlip] using reversed.1
+      · simpa only [swap, ite_eq_left keepFlip] using reversed.1
     · have straight : fresh p = old p := by
         by_cases intact : M.SegmentIntact S (M.portEdge p)
         · calc
@@ -350,7 +354,7 @@ private theorem fixedState_port_involution
           | O =>
               by_contra mismatch
               exact h ⟨alive, kind, intact, mismatch⟩
-      simpa only [swap, if_neg h] using straight
+      simpa only [swap, ite_eq_right h] using straight
   let sigma : M.Port ≃ M.Port :=
     { toFun := swap
       invFun := swap
@@ -365,11 +369,11 @@ private theorem fixedState_port_involution
       rw [kind] at otherKind
       cases otherKind
     change swap p = p
-    simp only [swap, if_neg noFlip]
+    simp only [swap, ite_eq_right noFlip]
   · intro p intact
     have noFlip : ¬ flip p := fun h => h.2.2.1 intact
     change swap p = p
-    simp only [swap, if_neg noFlip]
+    simp only [swap, ite_eq_right noFlip]
   · intro p alive bond
     have noFlip : ¬ flip p := by
       rintro ⟨_, kind, broken, _⟩
@@ -381,14 +385,14 @@ private theorem fixedState_port_involution
       · cases bond.symm.trans fixed
       · cases bond.symm.trans free
     change swap p = p
-    simp only [swap, if_neg noFlip]
+    simp only [swap, ite_eq_right noFlip]
   · intro p
     change swap p = p ∨ M.SerialPortsAt p (swap p)
     by_cases h : flip p
     · right
-      simpa only [swap, if_pos h] using serial p
+      simpa only [swap, ite_eq_left h] using serial p
     · left
-      simp only [swap, if_neg h]
+      simp only [swap, ite_eq_right h]
 
 private theorem fixedState_output_decoder (data : MoleculeData)
     (wf : data.WellFormed) (S : Finset data.incidence.Atom) :

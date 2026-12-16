@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionOverlapCopies
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
+module
+
+public import Boltzmann.Molecule.ODeletionOverlapCopies
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.Definition73ODeletionRegularJointDomination
 
 /-!
 # Actual partial O-deletion prefixes and exact original-edge recovery
@@ -19,6 +21,8 @@ No contact, radial factor, measure identity or arbitrary fixed-top law is
 assumed. This is the actual prefix transport needed before a cut tree;
 realization of arbitrary legacy operation syntax remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

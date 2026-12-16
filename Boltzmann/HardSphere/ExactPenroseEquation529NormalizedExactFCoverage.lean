@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedCommonDynamics
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedCommonDynamics
 
 /-!
 # Normalized exact-F coverage for the retained equation-(5.29) domain
@@ -32,6 +34,8 @@ normalized equation-(5.15) proof, which is derived from the datum-backed
 domain and its naturality rather than stored as an assumption.  The hypothesis
 `2 ≤ Lambda` remains explicit throughout.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

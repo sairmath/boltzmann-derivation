@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedCarrierExactNaturality
-import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
-import Boltzmann.HardSphere.TruncatedCorrelation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedCarrierExactNaturality
+public import Boltzmann.HardSphere.Remark513Equation515NormalizedPhysicalBoundary
+public import Boltzmann.HardSphere.TruncatedCorrelation
 
 /-!
 # Exact-sector bridge to normalized physical equation (5.15)
@@ -24,6 +26,8 @@ would be needed to replace the exact sector by a larger common cap.  The
 current `Definition48GrandCanonicalDynamics` supplies separate data in every
 sector but contains no cross-`N` stabilization or locality field.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -122,7 +126,7 @@ theorem definition57NIndexedBoundedPenroseExactSectorExtension_of_bounded
         ⟨M, bounded⟩ := by
   classical
   unfold definition57NIndexedBoundedPenroseExactSectorExtension
-  rw [dif_pos bounded]
+  rw [dite_eq_left bounded]
 
 /-- On a normalized exact representative, the fallback branch of the total
 extension is unreachable. -/
@@ -188,7 +192,7 @@ theorem definition57ExactFNormalizedPhysicalEquation515_of_exactSectorFamily
   unfold definition57NIndexedBoundedPenroseExactSectorExtension
   rw [show targetM.molecule.data.incidence.particleLineNumber = N from
     iso.dataIso.particleLineNumber_eq]
-  rw [dif_pos targetBounded, dif_pos sourceBounded]
+  rw [dite_eq_left targetBounded, dite_eq_left sourceBounded]
   exact covariance
 
 /-! ## Direct bridge from N-indexed equation-(5.29) presentations -/

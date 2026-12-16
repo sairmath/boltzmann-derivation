@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
-import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
-import Mathlib.Data.Set.Finite.List
-import Mathlib.Analysis.Normed.Group.InfiniteSum
-import Mathlib.Topology.Algebra.InfiniteSum.Order
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
+public import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
+public import Mathlib.Data.Set.Finite.List
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+public import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # A finite physical-branch envelope for exact associated transport
@@ -29,6 +31,8 @@ are unchanged, and supported-series summability is derived. No raw-fiber
 finiteness, selected-flow integral law, paper quantitative estimate, or
 raw PAPER operator conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -163,16 +167,16 @@ private theorem associatedTransport_abs_le_finiteEnvelope_of_actualSoundness
     apply actual.congr
     intro input
     by_cases reduces : reducesToM (flow.trajectory input.1)
-    · simp only [moleculeIndicatorOperator, moleculeReductionIndicator, if_pos reduces,
+    · simp only [moleculeIndicatorOperator, moleculeReductionIndicator, ite_eq_left reduces,
         one_mul, value, Real.norm_eq_abs]
-    · simp only [moleculeIndicatorOperator, moleculeReductionIndicator, if_neg reduces,
+    · simp only [moleculeIndicatorOperator, moleculeReductionIndicator, ite_eq_right reduces,
         zero_mul, value, norm_zero]
   have supportSubset : Function.support (fun input : Fiber => ‖value input‖) ⊆ supported := by
     intro input nonzero
     by_contra absent
     change ¬ reducesToM (flow.trajectory input.1) at absent
     change ‖value input‖ ≠ 0 at nonzero
-    exact nonzero (by simp only [value, moleculeReductionIndicator, if_neg absent, zero_mul, norm_zero])
+    exact nonzero (by simp only [value, moleculeReductionIndicator, ite_eq_right absent, zero_mul, norm_zero])
   have termNonnegative (index : Definition73AssociatedTransportEnvelopeIndex data) :
       0 ≤ branchValue index := by
     by_cases member : output ∈ (branch index).target
@@ -188,7 +192,7 @@ private theorem associatedTransport_abs_le_finiteEnvelope_of_actualSoundness
         ((branch (selected input)).left_inv chosen.1)
     have reduces : reducesToM (flow.trajectory input.1.1) := input.property
     simp only [branchValue, Set.indicator_of_mem targetMember, inverseReader,
-      value, moleculeReductionIndicator, if_pos reduces, one_mul, Real.norm_eq_abs]
+      value, moleculeReductionIndicator, ite_eq_left reduces, one_mul, Real.norm_eq_abs]
   have dominated : (∑' input : Fiber, ‖value input‖) ≤
       ∑' index : Definition73AssociatedTransportEnvelopeIndex data, branchValue index := by
     rw [← tsum_subtype_eq_of_support_subset supportSubset]

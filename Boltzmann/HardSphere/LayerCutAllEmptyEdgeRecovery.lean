@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutAllEmptyRecovery
-import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
+module
+
+public import Boltzmann.HardSphere.LayerCutAllEmptyRecovery
+public import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
 
 /-!
 # Every all-empty actual cut owner recovers exactly one original empty edge
@@ -16,6 +18,8 @@ of the merge (5.87)--(5.88), pages 57--58. No original empty line is omitted.
 The original source-exact representative supplies complete occurrence
 coverage; no separate edge count, inverse, or atom-free exclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

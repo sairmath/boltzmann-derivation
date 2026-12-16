@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPresentation
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPresentation
 
 /-!
 # Complete actual paper weight on physical subset presentations
@@ -7,6 +9,8 @@ All three original factors reduce to BODY times existence of genuinely
 ordered O contacts. Canonical physical presentation transport retains these
 same contact times and the literal original order, on arbitrary subsets.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -51,7 +55,7 @@ theorem ae_paperWeight_eq_body_mul_orderedContact :
       have noOrder : ¬ Definition57OverlapOrderEvent M times.overlapTime := fun order => ordered ⟨times, order⟩
       rw [read times, paperWeightAtRealization,
         (definition57PropositionIndicator_eq_zero_iff _).mpr noOrder, mul_zero]
-    · exact dif_neg existsTimes
+    · exact dite_eq_right existsTimes
 
 variable {first second : Definition57OneLayerMolecule ell}
   (firstDeletion : AllODeletedCMolecule first.molecule.data)

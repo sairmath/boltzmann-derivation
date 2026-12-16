@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Mathlib.Data.ENNReal.BigOperators
+module
+
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Mathlib.Data.ENNReal.BigOperators
 
 /-!
 # Exact native clock coefficients and their finite logarithmic product
@@ -16,6 +18,8 @@ constant 4*sphereMass*ballConstant; no inverse epsilon power is inserted.
 This numeric consumer does not supply future-window propagation, trace
 finiteness, goodCount, a uniform terminal bound or a physical operation word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -124,7 +128,7 @@ theorem clock_coefficient_prod_le_log_power
   calc
     _ ≤ ∏ i : Fin count, ENNReal.ofReal (epsilon ^ u i *
         |Real.log epsilon| ^ (((d : ℝ) + 1) * Cv + 1)) :=
-      Finset.prod_le_prod' (fun i _ => clock_coefficient_le_log_power hd he hsmall (u i) Cv)
+      Finset.prod_le_prod (fun i _ => clock_coefficient_le_log_power hd he hsmall (u i) Cv)
     _ = ENNReal.ofReal (∏ i : Fin count, (epsilon ^ u i *
         |Real.log epsilon| ^ (((d : ℝ) + 1) * Cv + 1))) :=
       (ENNReal.ofReal_prod_of_nonneg (fun i _ =>

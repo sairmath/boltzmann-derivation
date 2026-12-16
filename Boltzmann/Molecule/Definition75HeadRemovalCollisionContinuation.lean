@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75HeadRemovalTrajectoryContinuation
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.Definition75HeadRemovalTrajectoryContinuation
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Actual collision germs after canonical smallest-atom removal
@@ -33,6 +35,8 @@ This is not an oracle-acceptance theorem, a modified-dynamics certificate,
 or a physical-indicator recursion. In particular, the raw mixed C/O gate
 is not identified with its all-O-deleted physical prescription.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

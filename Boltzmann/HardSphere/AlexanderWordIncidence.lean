@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderBackwardWord
-import Boltzmann.Molecule.Classification
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.AlexanderBackwardWord
+public import Boltzmann.Molecule.Classification
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Literal finite incidence carriers from a collision word
@@ -15,6 +17,8 @@ Finite namings only encode these explicit carriers in `RawIncidence`.
 No physical equivalence is inferred from cardinalities. This module does
 not yet supply line paths, layers, initial links or a trajectory reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold
 
 /-!
 # Canonical-`H0` equation-(3.16) tensor specialization toward equation (5.82)
@@ -46,6 +48,8 @@ termwise statement, and no cancellation or paper-forest exhaustiveness is
 inferred.  The module proves no cumulant representation, Proposition 5.18,
 missing `B0` estimate, zero-time correlation bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

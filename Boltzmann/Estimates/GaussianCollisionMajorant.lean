@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
 
 /-!
 # A finite measurable Gaussian collision majorant
@@ -17,6 +19,8 @@ The function is an analytic majorant intended for separate gain/loss
 comparison theorems. This file makes no density bound, pointwise solution,
 time-integrability, or time-dependent conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

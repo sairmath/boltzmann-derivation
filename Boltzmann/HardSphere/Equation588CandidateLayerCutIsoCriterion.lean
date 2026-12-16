@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutFixedEndLoss
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutFixedEndLoss
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
 
 /-!
 # Exact existence domain for every candidate-cut isomorphism
@@ -18,6 +20,8 @@ Source: complete Definitions 3.1--3.3, printed pages 25--27; the merge before
 This is a structural existence criterion, not a sum identity or a proof
 that all source sequences satisfy the necessary condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

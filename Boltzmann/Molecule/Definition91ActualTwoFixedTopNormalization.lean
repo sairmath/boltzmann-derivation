@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Exact normalization with the original fixed ends equal to all top ends
@@ -16,6 +18,8 @@ All dimensions and real epsilon values are retained, including zero.
 The argument is valid for arbitrary atom count under the stated shape;
 it does not erase empty ends (the shape itself excludes empty fixed ends).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

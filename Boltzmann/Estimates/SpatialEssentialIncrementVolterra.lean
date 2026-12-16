@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
-import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
-import Boltzmann.Estimates.SpatialTranslationDuhamel
-import Boltzmann.Estimates.IntegralEssSup
-import Boltzmann.Kinetic.StandingBound
-import Boltzmann.Estimates.SpatialEssentialIncrementTime
+module
+
+public import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
+public import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
+public import Boltzmann.Estimates.SpatialTranslationDuhamel
+public import Boltzmann.Estimates.IntegralEssSup
+public import Boltzmann.Kinetic.StandingBound
+public import Boltzmann.Estimates.SpatialEssentialIncrementTime
 
 /-!
 # Actual all-velocity spatial-essential increment Volterra comparison
@@ -32,6 +34,8 @@ No desired modulus, evolution inequality, spatial or velocity regularity,
 finite ordinary norm, or outside-time equation is assumed. Zero target
 time and a singleton physical time interval are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

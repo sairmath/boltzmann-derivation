@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition61ClassRateHeads
-import Boltzmann.Estimates.Proposition72NaturalTCounting
+module
+
+public import Boltzmann.Main.Proposition61ClassRateHeads
+public import Boltzmann.Estimates.Proposition72NaturalTCounting
 
 /-!
 # The two Section 14.3 counting heads hold
@@ -17,6 +19,8 @@ of `Proposition61ClassRateHeads` are exactly the natural-cap counts
 
 No rate head and no class sum is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

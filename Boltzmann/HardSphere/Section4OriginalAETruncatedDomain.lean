@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualAEProposition47
-import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
+module
+
+public import Boltzmann.HardSphere.Section4ActualAEProposition47
+public import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
 
 /-!
 # Original-trajectory Definition 4.6 and particle-cap comparison
@@ -25,6 +27,8 @@ no additional source points and introduces no operator-equality premise.
 Both original (4.7) and its supported-input (4.8) follow on the correct
 output AE domain. Genuine convergence remains a separate theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,7 +117,7 @@ private theorem originalTruncatedDomain_indicator_nested
       extended horizon positive extendedFinite
   · exact Set.indicator_of_mem
       (originalTruncatedDomain_subset extended horizon positive extendedFinite member) _
-  · simp only [Set.indicator_apply, if_neg member, ite_self]
+  · simp only [Set.indicator_apply, ite_eq_right member, ite_self]
 
 include truncatedFinite in
 /-- Equation (4.7) for the ORIGINAL trajectory-defined D, on the literal

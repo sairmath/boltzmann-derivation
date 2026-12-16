@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
-import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
-import Boltzmann.Molecule.RootDescentLabels
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
+public import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+public import Boltzmann.Molecule.RootDescentLabels
 
 /-!
 # A kernel-checked one-collision molecule with a fixed bottom end
@@ -11,6 +13,8 @@ explicitly. All finite computations are kernel-reduced. This construction
 will be used to test the exact consumed-end boundary; no gluing failure or
 qualifying sequence is asserted merely from the raw incidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

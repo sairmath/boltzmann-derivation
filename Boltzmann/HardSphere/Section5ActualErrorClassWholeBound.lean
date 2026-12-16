@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualErrorSplit
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
 
 /-!
 # The original exceptional class average consumes complete lower sources
@@ -9,6 +11,8 @@ The proved finite PAPER prior comparison is pulled through the same root
 chart and summed with the unchanged inverse factorial. This is the actual
 class consumer before the separate target reindexing and orbit comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -159,19 +163,19 @@ theorem ae_actualErrorClassPaperMarkedRow_le_wholeSourceRow :
       have all := ae_all_iff.mpr (fun permutation : NonrootLinePermutation anchor.representative.1 =>
         ae_all_iff.mpr (each permutation))
       filter_upwards [all] with head bounded
-      rw [actualErrorClassPaperMarkedRow, dif_pos present, dif_pos full,
-        actualErrorClassWholeSourceRow, dif_pos present, dif_pos full]
+      rw [actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_left full,
+        actualErrorClassWholeSourceRow, dite_eq_left present, dite_eq_left full]
       apply mul_le_mul_right _ _
       apply Finset.sum_le_sum
       intro permutation _
       exact Finset.sum_le_sum (fun H _ => bounded permutation H)
     · filter_upwards [] with head
       have notFull : ¬ (Classical.choice present).representative.1.data.IsFull := full
-      rw [actualErrorClassPaperMarkedRow, dif_pos present, dif_neg notFull,
-        actualErrorClassWholeSourceRow, dif_pos present, dif_neg notFull]
+      rw [actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassWholeSourceRow, dite_eq_left present, dite_eq_right notFull]
   · filter_upwards [] with head
-    rw [actualErrorClassPaperMarkedRow, dif_neg present,
-      actualErrorClassWholeSourceRow, dif_neg present]
+    rw [actualErrorClassPaperMarkedRow, dite_eq_right present,
+      actualErrorClassWholeSourceRow, dite_eq_right present]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualErrorClassWholeBound

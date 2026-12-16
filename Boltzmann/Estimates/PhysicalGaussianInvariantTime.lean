@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+module
+
+public import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 
 /-!
 # One common positive time for the physical Gaussian coefficients
@@ -10,6 +12,8 @@ derivative field, or iteration index is introduced. The same linear
 weight reserve is then imposed by taking a minimum. No monotonicity of
 the coefficient functions or desired iteration invariant is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

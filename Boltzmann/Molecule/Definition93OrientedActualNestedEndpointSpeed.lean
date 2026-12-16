@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualFixedEndpointSpeed
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFixedEndpointSpeed
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Original fixed endpoint speeds from a nonzero actual nested functional
@@ -17,6 +19,8 @@ positivity premise is needed for this necessary support implication.
 Outside these endpoint bounds the Q-weighted functional is zero, not
 necessarily the retained kernel. No physical mixed-fiber identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

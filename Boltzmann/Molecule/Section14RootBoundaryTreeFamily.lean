@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14DescendantTreeClass
-import Boltzmann.Molecule.Section14DescendantTreeGeometry
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeClass
+public import Boltzmann.Molecule.Section14DescendantTreeGeometry
 
 /-! # Definition 14.1: the actual paper root convention produces the tree family -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

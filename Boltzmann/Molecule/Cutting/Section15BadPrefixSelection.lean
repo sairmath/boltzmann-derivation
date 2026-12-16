@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixWord
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixWord
 
 /-!
 # Minimal bad prefix of the original finite collision word
@@ -14,6 +16,8 @@ The whole-word violation is an input, not an asserted consequence of an
 unrealized error-domain oracle. This graph selection does not yet provide
 the prescribed molecule reduction or its exact-root Definition 3.20 data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

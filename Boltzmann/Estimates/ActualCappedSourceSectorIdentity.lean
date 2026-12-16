@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualCappedSectorConsumer
+module
+
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
 
 /-!
 # Literal source-sector identification for the original clock-volume consumer
@@ -10,6 +12,8 @@ This is the matching step needed to apply the produced clock-volume bound
 to each actual source sector, without a matching-law premise or a spatial
 cover assertion. No sum is moved through an unweighted native word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,15 +66,15 @@ theorem original_capped_source_sector_test_eq {d : ℕ}
   dsimp only [cappedSectorLiteralTest]
   by_cases graph : (parameterProjection selection d theta, obs.2) ∈
       readbackGraph selection choices orientations full d ctx.parameters.epsilon presentations
-  · simp only [if_pos graph]
+  · simp only [ite_eq_left graph]
     by_cases radius : ∀ edge : ↥data.incidence.endEdges,
         ‖(obs.2.1 edge.1).2‖ ≤ (2 : ℝ) ^ n edge
     <;> by_cases sector : obs.2 ∈ originalBottomCellSector ctx data lowest alpha
-    <;> simp only [Set.indicator_apply, Set.mem_setOf_eq, Set.mem_inter_iff,
+    <;> simp only [Set.indicator_apply, Set.mem_ofPred_eq, Set.mem_inter_iff,
       sectorEvent, Set.mem_preimage, chart.apply_symm_apply, radius, sector,
-      and_true, and_false, if_false, zero_mul, ite_self]
+      and_true, and_false, ite_false, zero_mul, ite_self]
     rfl
-  · simp only [if_neg graph]
+  · simp only [ite_eq_right graph]
 
 end
 

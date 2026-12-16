@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14TreeIsoChildSlots
-import Boltzmann.Molecule.Section14DescendantIsoCarriers
-import Boltzmann.Molecule.Section14TreeRawIsoExtension
+module
+
+public import Boltzmann.Molecule.Section14TreeIsoChildSlots
+public import Boltzmann.Molecule.Section14DescendantIsoCarriers
+public import Boltzmann.Molecule.Section14TreeRawIsoExtension
 
 /-! # Proposition 14.4: a whole-tree isomorphism induces the original child isomorphism -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,9 +154,9 @@ private theorem edge_form (edge : (first source slot child occupied).data.incide
     (edge_read source target iso slot child occupied edge)).trans mapped
   by_cases entering : edge.val = M.data.incidence.portEdge
       (if slot = 0 then source.rootPresentation.bottomFirst else source.rootPresentation.bottomSecond)
-  · exact (actual.trans (if_pos (test.mpr entering))).trans (original.trans (if_pos entering)).symm
-  · exact (actual.trans (if_neg (fun equal => entering (test.mp equal)))).trans
-      (((I).edgeForm_map edge.val).trans (original.trans (if_neg entering)).symm)
+  · exact (actual.trans (ite_eq_left (test.mpr entering))).trans (original.trans (ite_eq_left entering)).symm
+  · exact (actual.trans (ite_eq_right (fun equal => entering (test.mp equal)))).trans
+      (((I).edgeForm_map edge.val).trans (original.trans (ite_eq_right entering)).symm)
 
 /-- Restricting the original whole-tree isomorphism gives complete raw
 incidence preservation on the actual original child molecules. -/

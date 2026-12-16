@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73MeasurableFinalReader
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
-import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
-import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
-import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
+module
+
+public import Boltzmann.Molecule.Definition73MeasurableFinalReader
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
+public import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
+public import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
+public import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
 
 /-!
 # Actual final transport on an original labeled reduction support
@@ -20,6 +22,8 @@ original molecule and the actual trajectory endpoint are retained. This
 support-local construction does not assert global measurability of the
 unrestricted family or a statement for every fixed final root.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,9 +113,9 @@ private theorem masked_rawFiber_transfer_integrable_and_integral
       refine ⟨index + 1, ?_, ?_⟩
       · simpa only [branches, initialized, labelEq,
           AssociatedTopologicalReduction.realClockOrigin, origin] using member
-      · simpa only [branches, selected, if_pos inside, initialized, labelEq,
+      · simpa only [branches, selected, ite_eq_left inside, initialized, labelEq,
           AssociatedTopologicalReduction.realClockOrigin, origin] using value.symm
-    · exact ⟨0, Set.mem_univ _, by simp only [branches, selected, if_neg inside]; rfl⟩
+    · exact ⟨0, Set.mem_univ _, by simp only [branches, selected, ite_eq_right inside]; rfl⟩
   obtain ⟨good, gates, _goodMeasurable, goodFull, _goodSubset, _gatesMeasurable,
       disjoint, union, properties⟩ :=
     exists_measurable_agreeing_priorityBranchPartition_of_aemeasurable
@@ -130,8 +134,8 @@ private theorem masked_rawFiber_transfer_integrable_and_integral
     by_cases inside : initial ∈ support
     · obtain ⟨r, _⟩ := reduces initial inside
       exact Or.inl ⟨trajectories initial, r, (initialized initial).symm ▸ discarded,
-        if_pos inside⟩
-    · exact Or.inr (by simpa only [selected, if_neg inside] using discarded)
+        ite_eq_left inside⟩
+    · exact Or.inr (by simpa only [selected, ite_eq_right inside] using discarded)
   exact rawFiber_transfer_integrable_and_integral_of_full_branchPartition
     volume volume selected good goodFull (fun index => (branches index).restr (gates index))
     (fun index => ⟨(properties index).1, (properties index).2.1,

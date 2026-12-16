@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14FixedTopCutStepLaw
-import Boltzmann.Molecule.Section14FixedTopPeelCertificate
-import Boltzmann.Molecule.Section14SelectedNativeIntegration
-import Boltzmann.Molecule.Section14TerminalWitnessReadback
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+module
+
+public import Boltzmann.Molecule.Section14FixedTopCutStepLaw
+public import Boltzmann.Molecule.Section14FixedTopPeelCertificate
+public import Boltzmann.Molecule.Section14SelectedNativeIntegration
+public import Boltzmann.Molecule.Section14TerminalWitnessReadback
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
 
 /-!
 # The flat per-terminal form of a sided spine (node B4, F1--F3)
@@ -33,6 +35,8 @@ form consumed by the Section 14 word machinery:
 
 Only definitions and statements; the proofs are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

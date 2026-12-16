@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullIncomingVelocityGain
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullIncomingVelocityGain
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original full-source incoming-velocity logarithmic gain
@@ -19,6 +21,8 @@ Only the original incoming pair for C/O is proved here, with measurable
 pointwise-controlled Q. Other pairs, singular essential-supremum transfer,
 unrestricted Delta, Proposition9.7 and Section6 closure remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

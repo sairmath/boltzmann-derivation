@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # Complete free-state readback through the actual kept native steps
@@ -15,6 +17,8 @@ the supplied complete free state on each fiber. The existing actual source
 laws then retain arbitrary two-variable observations on that SAME joint.
 There is no mass-one, free-marginal or general fixed-subtree claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,11 +111,11 @@ private theorem ae_recovered_freeReader (full : data.IsFull)
         ((recoverOriginalCutPair data wf selection d) ⁻¹'
           {output | ¬ freeReader data wf selection d output = state}) = ∅ := by
       ext fixed
-      simp only [Set.mem_preimage, Set.mem_setOf_eq, Set.mem_empty_iff_false,
+      simp only [Set.mem_preimage, Set.mem_ofPred_eq, Set.mem_empty_iff_false,
         freeReader_recover_of_full data wf selection d full, not_true_eq_false]
     rw [empty, measure_empty]
   · simp only [Kernel.prod_of_not_isSFiniteKernel_right _ finite,
-      Kernel.map_zero, Kernel.zero_apply, ae_zero, Filter.eventually_bot]
+      Kernel.map_zero, zero_apply, ae_zero, Filter.eventually_bot]
 
 end Coordinates
 

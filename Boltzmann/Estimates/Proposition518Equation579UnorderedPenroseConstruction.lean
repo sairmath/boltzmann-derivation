@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
-import Boltzmann.Estimates.Proposition518Equation579PenroseSupportCarrier
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+public import Boltzmann.Estimates.Proposition518Equation579PenroseSupportCarrier
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # An explicit unordered Penrose construction around equation (5.79)
@@ -36,6 +38,8 @@ sum over outputs or `H1`, identify an initial cumulant, prove Proposition
 5.18, or derive a zero-time correlation rate.  In particular the printed
 singleton/no-isolated issue remains open.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -114,7 +118,7 @@ abbrev Equation579UnorderedPenroseVertex {s : ℕ} (H1 : PaperLabelSubset s) :=
 abbrev Equation579UnorderedPenroseEdge {s : ℕ} (H1 : PaperLabelSubset s) :=
   (⊤ : SimpleGraph (Equation579UnorderedPenroseVertex H1)).edgeSet
 
-private noncomputable instance equation579UnorderedPenroseVertexFintype
+noncomputable instance equation579UnorderedPenroseVertexFintype
     {s : ℕ} (H1 : PaperLabelSubset s) :
   Fintype (Equation579UnorderedPenroseVertex H1) :=
   Fintype.ofFinset
@@ -126,12 +130,12 @@ private noncomputable instance equation579UnorderedPenroseVertexFintype
             (label ∈ paperParticleLabelSet s ∧ label ∉ H1.1)
         rfl)
 
-private noncomputable instance equation579UnorderedPenroseEdgeFintype
+noncomputable instance equation579UnorderedPenroseEdgeFintype
     {s : ℕ} (H1 : PaperLabelSubset s) :
     Fintype (Equation579UnorderedPenroseEdge H1) :=
   Fintype.ofFinite _
 
-private noncomputable instance equation579UnorderedPenroseEdgeLinearOrder
+noncomputable instance equation579UnorderedPenroseEdgeLinearOrder
     {s : ℕ} (H1 : PaperLabelSubset s) :
     LinearOrder (Equation579UnorderedPenroseEdge H1) :=
   (Fintype.equivFin (Equation579UnorderedPenroseEdge H1)).linearOrder

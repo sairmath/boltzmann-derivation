@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Actual edge identities in corresponding multigraph components
@@ -14,6 +16,8 @@ These generic readers permit actual collision-event isomorphisms to
 transport component event counts. They do not identify a collision graph
 component with a molecule component or equate any recollision ranks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

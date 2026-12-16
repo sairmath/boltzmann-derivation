@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildRetainedFamily
-import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
+module
+
+public import Boltzmann.Molecule.ActualFixedChildRetainedFamily
+public import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
 
 /-!
 # Actual fixed-child family inside the WHOLE original union source
@@ -16,6 +18,8 @@ keeps one arbitrary correlated observable and the SAME original fixed tuple.
 It does not yet split the child into its own two output kernels or claim
 the complete Proposition 8.18 operation induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,11 +47,11 @@ local notation "UX" => FixedUntouched data wf selection second → PhasePoint d
 local notation "Copies" => CopyClassPhases data wf selection second d
 local notation "Child" => ChildFamilyPhases data wf selection false childSelection d
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance untouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
+instance untouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

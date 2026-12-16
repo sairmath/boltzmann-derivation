@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526SplitBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526SplitBoundary
 
 /-!
 # Restriction-choice independence for physical equation (5.26)
@@ -21,6 +23,8 @@ their commuting certificates.  It does not compare different creation
 traces or schedules, and it does not prove that restriction realizations
 exist.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -215,7 +219,7 @@ def definition57RerootPhysicalLabeledMoleculeIso
     rw [hlabel]
     by_cases hroot : source.labels line ∈ rootLabels
     · simp [hroot]
-    · simp only [hroot, if_false, FinishLayer.exactCode_physical,
+    · simp only [hroot, ite_false, FinishLayer.exactCode_physical,
         LayerBounds.top]
       exact congrArg some iso.dataIso.ellHi_eq.symm
   · intro link

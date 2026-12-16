@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeIndexEquiv
-import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactorProduct
+module
+
+public import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeIndexEquiv
+public import Boltzmann.HardSphere.Definition529ActualComponentAllowedPrimeFactorProduct
 
 /-!
 # Genuine owner-local factors indexed by recomputed physical AL-prime
@@ -23,6 +25,8 @@ molecule. The existing full physical split link remains explicit, and its
 factor-locality field is unused. No local equation-(5.29) boundary, local
 associated transport, prescribed flow, or operator identity is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

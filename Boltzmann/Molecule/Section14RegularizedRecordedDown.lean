@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RegularizedPairCount
-import Boltzmann.Molecule.Section14RegularizedNoFour
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+module
+
+public import Boltzmann.Molecule.Section14RegularizedPairCount
+public import Boltzmann.Molecule.Section14RegularizedNoFour
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
 
 /-!
 # The same actual DOWN execution has a chronological positive pair record
@@ -10,6 +12,8 @@ published exact counted replay on the actual regularized molecule. Every
 recorded entry is a step of that same run, so its forbidden-shape exclusions
 and its new-fixed-port witness apply without choosing a different execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

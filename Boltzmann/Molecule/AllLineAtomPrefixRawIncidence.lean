@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Submolecule
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.Submolecule
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Literal raw prefixes retaining every original particle line
@@ -32,6 +34,8 @@ layers. No completed-before/history-oracle identification, prescribed
 trajectory, complete MoleculeData well-formedness or Proposition 7.5 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -213,7 +217,6 @@ theorem allLineAtomPrefixRawIncidence_serialAt_iff (data : MoleculeData)
       data.incidence.SerialAt atom.1 bottom.1 top.1 := by
   simp only [RawIncidence.SerialAt, allLineAtomPrefixRawIncidence_edgeAtAtomOnSide_iff,
     allLineAtomPrefixRawIncidence_lineOfEdge_naming, allLineAtomPrefixEdgeLine]
-  rfl
 
 /-- The complete target edge fiber of every nonintersecting original line
 is EXACTLY its single synthetic empty edge, even if the source line was

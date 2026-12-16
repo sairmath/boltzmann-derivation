@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.ActualSkeletonRawRankBound
-import Boltzmann.Molecule.ActualExactClusterRankSum
+module
+
+public import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.ActualSkeletonRawRankBound
+public import Boltzmann.Molecule.ActualExactClusterRankSum
 
 /-!
 # The actual rank contributed by joining clusters with O-atoms
@@ -17,6 +19,8 @@ This is the whole-incidence identity to be applied to an ACTUAL singleton
 component restriction. It does not infer individual component equalities
 from a global sum and does not yet assert the terminal Gamma bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

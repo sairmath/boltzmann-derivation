@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullRetainedRootMarginal
-import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
+module
+
+public import Boltzmann.HardSphere.Section5FullRetainedRootMarginal
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalCovariance
 
 /-!
 # Native nonroot integrals under the original physical molecule map
@@ -9,6 +11,8 @@ native AE operator covariance into equality of the original paper-root
 integrals. This is the exact integral transport needed when the containing
 particle sector selects a different presentation of the retained molecule.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

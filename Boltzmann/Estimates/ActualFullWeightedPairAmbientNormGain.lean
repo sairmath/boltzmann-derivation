@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
-import Boltzmann.Estimates.ActualFullWeightedPositionPairLogGain
+module
+
+public import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
+public import Boltzmann.Estimates.ActualFullWeightedPositionPairLogGain
 
 /-!
 # Full original weighted pair-position gain with its own sharp norm
@@ -16,6 +18,8 @@ inverse epsilon factor and free real upsilon are unchanged. The weight
 uses the closed near event; the complement has weight epsilon^upsilon.
 This is not an arbitrary ambient-AE trace or unrestricted Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

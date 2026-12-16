@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTruncatedPositiveHistory
-import Boltzmann.HardSphere.AlexanderWellDefinedness
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedPositiveHistory
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
 
 /-!
 # Almost-everywhere actual truncated dynamics with source history bounds
@@ -11,6 +13,8 @@ source gates. The same regular-domain construction is used; no singular
 certified fallback, semantic oracle or physical count bound is postulated.
 The first-band and printed atom-count discrepancies remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

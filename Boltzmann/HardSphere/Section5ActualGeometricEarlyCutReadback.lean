@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeEarlyCutPhases
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeEarlyCutPhases
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Original mixed-history early cuts: exact atoms and all incident edge phases
@@ -10,6 +12,8 @@ the candidate's original strict atom filter is exactly the actual completed
 set, and EVERY original edge incident to that set is retained with its SAME
 local-clock phase. Empty-line and initial-link data are not inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

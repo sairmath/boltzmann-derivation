@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairEvent
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairPartition
-import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
-import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairEvent
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairPartition
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperIndexing
+public import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
 
 /-!
 # Exact actual-component partition of paper-time support
@@ -24,6 +26,8 @@ local pair carriers and the residual component are included. No equality
 between independently chosen time functions, certified/paper order bridge,
 independent local configuration dependence or equation (5.59) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -131,7 +135,7 @@ theorem retainedActualComponentTotalPaperIndicatorProduct_exists_eq_zero_of_not_
         Hprev z0).mpr allTimes)
   obtain ⟨part, hpart⟩ := not_forall.mp notAll
   refine ⟨part, ?_⟩
-  simp only [definition57ExactTotalPaperIndicatorProduct, dif_neg hpart]
+  simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_right hpart]
 
 /-- The existing total original PAPER multiplier factors exactly off its
 paper-time support. Both sides vanish by their literal unsupported factors;
@@ -152,7 +156,7 @@ theorem retainedTotalPaperIndicatorProduct_eq_prod_actualComponents_of_not_nonem
   have originalZero : definition57ExactTotalPaperIndicatorProduct realization.truncated
       realization.retained realization.equation510Boundary z0
       realization.retainedPaperOAtomIndexing = 0 := by
-    simp only [definition57ExactTotalPaperIndicatorProduct, dif_neg unsupported]
+    simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_right unsupported]
   obtain ⟨part, hzero⟩ :=
     realization.retainedActualComponentTotalPaperIndicatorProduct_exists_eq_zero_of_not_nonempty
       Hprev z0 unsupported

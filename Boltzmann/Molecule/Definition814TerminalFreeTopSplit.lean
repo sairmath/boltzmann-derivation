@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
-import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
+module
+
+public import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
 
 /-!
 # Exact free-output top chart for a terminal all-C cut
@@ -15,6 +17,8 @@ Every original empty line remains in the free block. No original
 fixed-ends-are-top, fullness, positivity, contact, kernel or source-measure
 premise is introduced. These are pointwise coordinate identities only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

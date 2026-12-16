@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.Section15ClosureRankUpper
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.Section15ClosureRankUpper
 
 /-!
 # Section 15: literal weak-degeneracy tests and the marked atom set
@@ -14,6 +16,8 @@ always false. This harmless refinement gives a uniform exponential branch
 bound without enumerating arbitrary atom pairs. The marked set below is
 derived from a Boolean profile, not supplied as an arbitrary goodness set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

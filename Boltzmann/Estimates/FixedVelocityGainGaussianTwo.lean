@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
-import Boltzmann.Estimates.FixedVelocityLossLocalization
-import Boltzmann.Estimates.GaussianCollisionMajorant
-import Boltzmann.Estimates.CollisionWeightFactorization
+module
+
+public import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
+public import Boltzmann.Estimates.FixedVelocityLossLocalization
+public import Boltzmann.Estimates.GaussianCollisionMajorant
+public import Boltzmann.Estimates.CollisionWeightFactorization
 
 /-!
 # Genuine fixed-velocity Gaussian gain control in dimension two
@@ -23,6 +25,8 @@ is any real number. The second-outgoing geometry, and consequently this
 consumer, remain explicitly two-dimensional. No higher-dimensional or
 pointwise-position upgrade, time propagation, or (A.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

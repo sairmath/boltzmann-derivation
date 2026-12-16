@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.HardSphere.ExactDefinition57Definition320RegularFBaseBridge
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Initial-layer normalized source integrability for the literal regular input
@@ -22,6 +24,8 @@ provides the normalized density. No unrestricted Delta, physical-event
 identification or complete Proposition 7.5 is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -40,7 +44,7 @@ private theorem initialLinks_le_one
     (z : Configuration d data.incidence.lineCount) : links.value z ≤ 1 := by
   obtain ⟨contribution, admissible, value⟩ := links.satisfies z
   rw [value]
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro link _
     exact ((admissible link).pos positive).le
   · intro link _

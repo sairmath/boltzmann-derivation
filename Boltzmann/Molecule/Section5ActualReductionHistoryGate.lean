@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section5OriginalAtomGateMeasurability
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.Section5OriginalAtomGateMeasurability
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # The actual C-reduction history gate reads original atom times
@@ -12,6 +14,8 @@ finite-history cap/rank gate at every query in the original closed window.
 No graph alignment, terminal exclusion or governing compatibility is an
 input. Query-time collisions are excluded and zero-time collisions retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.AssociatedTopologicalReduction

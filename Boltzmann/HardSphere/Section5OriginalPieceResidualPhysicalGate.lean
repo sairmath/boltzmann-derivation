@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalPiecePairCharts
-import Boltzmann.HardSphere.Section5OriginalPieceHistoryRelabel
-import Boltzmann.HardSphere.Section5OriginalPieceResidualGeometricGate
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPiecePairCharts
+public import Boltzmann.HardSphere.Section5OriginalPieceHistoryRelabel
+public import Boltzmann.HardSphere.Section5OriginalPieceResidualGeometricGate
 
 /-!
 # The original physical piece test from a whole residual
@@ -12,6 +14,8 @@ in its original arbitrary labels. No target comparison or local geometric
 witness is assumed. The physical history reader is the existing supported
 history interface, to be supplied by the AE assembly consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

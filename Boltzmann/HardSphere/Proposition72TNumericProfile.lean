@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72SingletonCoordinates
-import Boltzmann.HardSphere.ExactDefinition320TFinite
+module
+
+public import Boltzmann.HardSphere.Proposition72SingletonCoordinates
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
 
 /-!
 # The original T numerical profile
@@ -9,6 +11,8 @@ links and exactly one root. These prove s0=0, s=1 and rho=1+R for the
 ORIGINAL Definition-7.1 readers. The direct original singleton incidence
 code therefore uses exactly the fixed atom number and rho-1 extra edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

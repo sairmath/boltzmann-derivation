@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
 
 /-!
 # Actual corrected regularity of the native glued source
@@ -10,6 +12,8 @@ ordinary-edge forest conditions. At the bottom, retain the original full
 previous-label root descent and transport its link-or-gain support. All
 higher-layer root-descent clauses reuse the existing native proof unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -140,11 +144,11 @@ theorem decoratedCandidate_exactIsFRepresentative
     intro layer
     by_cases bottom : layer = (equation588CandidateMoleculeData source).layers.bounds.bottom
     · unfold InitialGainSet.Definition320ClauseDAt
-      rw [if_pos bottom]
+      rw [ite_eq_left bottom]
       exact candidate_bottom selectors choice
     · have upper := equation588Candidate_definition320ClauseDAt_of_ne_bottom source layer bottom
       simpa only [InitialGainSet.Definition320ClauseDAt, MoleculeData.Definition320ClauseDAt,
-        if_neg bottom] using upper
+        ite_eq_right bottom] using upper
 
 end
 end Boltzmann.HardSphere.Section5InitialGainRecursiveSource

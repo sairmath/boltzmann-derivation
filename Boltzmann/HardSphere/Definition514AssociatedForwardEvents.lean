@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ProjectedAssociatedAdmissibility
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedAssociatedAdmissibility
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # General associated forward event restriction for Definition 5.14
@@ -16,6 +18,8 @@ layers are retained.  No C-molecule assumption is made and O-atoms are not
 discarded.  Incidence and the remaining full-reduction fields are separate
 obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

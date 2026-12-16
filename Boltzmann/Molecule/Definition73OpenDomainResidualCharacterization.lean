@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FullRegularRadonCharacterization
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularRadonCharacterization
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Local compact-test characterization on the original strict source domain
@@ -30,6 +32,8 @@ no interchange of a cutoff exhaustion with their limit, and no physical
 prescribed-dynamics identification in (7.10). The existing exact conditional
 restriction and literal equation-(7.8) formulas are not redefined here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
-import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
 
 /-!
 # The literal equation-(7.8) input at the original chain reader
@@ -16,6 +18,8 @@ The density, epsilon, labels and admissible link factor remain inputs.
 Nonvanishing is equivalent to nonvanishing at each displayed bottom edge;
 no positivity, collision compatibility or physical realization is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

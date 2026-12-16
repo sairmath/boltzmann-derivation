@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
-import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrUpGain
-import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrDnGain
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBTransDn
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBTransUp
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBOptionOne
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
+public import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrUpGain
+public import Boltzmann.Molecule.Cutting.Section15ExportDownMaintrDnGain
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBTransDn
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBTransUp
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBOptionOne
 
 /-!
 # Section 15 DOWN exports: the selected growth case with the full (9.23) gaps
@@ -23,6 +25,8 @@ twin).
 
 Nonclaims: the selected case is a premise, as in the original.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

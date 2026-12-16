@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedCarrierConstruction
-import Boltzmann.HardSphere.Section5PhysicalCreatedIndicatorReadback
-import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedCarrierConstruction
+public import Boltzmann.HardSphere.Section5PhysicalCreatedIndicatorReadback
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
 
 /-!
 # Original physical coordinates of the actual created cluster product
@@ -10,6 +12,8 @@ used by the mixed-reduction producer. Its physical-label chart reads the
 same actual product at every time and preserves complete physical volume.
 These are coordinate identities, with no flow comparison hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualUpperRegions
+module
+
+public import Boltzmann.Estimates.Prop1213ActualUpperRegions
 
 /-!
 # First three original Proposition 12.13 component bounds on actual N
@@ -9,6 +11,8 @@ PL ascent; Reduction 1 transports on that trace and the genuine Definition
 12.12 selector supplies the original printed scale. No PL or Remark 10.5
 conclusion is an input, and no target Clause (1b) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

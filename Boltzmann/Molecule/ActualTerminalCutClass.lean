@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalAtomPartition
-import Boltzmann.Molecule.ActualBothChildClassAllocation
+module
+
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
+public import Boltzmann.Molecule.ActualBothChildClassAllocation
 
 /-!
 # Exact original class splitting through both actual child trees
@@ -15,6 +17,8 @@ This uses Definition 8.16's existing CutTree/complete-component carriers.
 It does not identify a child canonical maximal-class family or prove a
 source measure, consumed-mask identity, or full operation composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

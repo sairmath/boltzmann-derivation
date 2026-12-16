@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteLeaf
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteLeaf
 
 /-!
 # The complementary-top coordinates of an O-site cut (node B4)
@@ -14,6 +16,8 @@ native volumes.
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Boltzmann.HardSphere.SphereMeasure
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Boltzmann.HardSphere.SphereMeasure
 
 /-!
 # Literal C angular positions in normal and perpendicular tubes
@@ -24,6 +26,8 @@ here. The excluded O top-slot-zero position does not give a gain.
 These are pointwise position identities and implications only, not
 volume, flux, source-integral, or complete Proposition 9.2 estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

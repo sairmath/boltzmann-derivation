@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14InputTwist
+module
+
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14InputTwist
 
 /-!
 # The actual root-boundary decoration keeps the literal (14.1) input
@@ -8,6 +10,8 @@ The existing whole time-domain equivalence and bottom-end readers identify
 the complete signed input. Reindex both finite products by their original
 particle lines; no density factor or empty line is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ theorem section14RootBoundary_inputQ (M : LabeledMolecule)
   unfold MoleculeData.section14InputQ
   by_cases inside : state.2 ∈ definition73RealAssociatedTimeDomain M.data.layers tau
   · have boundaryInside : boundaryState.2 ∈ definition73RealAssociatedTimeDomain B.data.layers tau := domain.mpr inside
-    rw [if_pos inside, if_pos boundaryInside]
+    rw [ite_eq_left inside, ite_eq_left boundaryInside]
     rw [← B.wellFormed.lineEndWellFormed.lineEquivBottomEnd.prod_comp,
       ← M.wellFormed.lineEndWellFormed.lineEquivBottomEnd.prod_comp]
     apply Finset.prod_congr rfl
@@ -47,7 +51,7 @@ theorem section14RootBoundary_inputQ (M : LabeledMolecule)
     rfl
   · have boundaryOutside : boundaryState.2 ∉ definition73RealAssociatedTimeDomain B.data.layers tau :=
       fun member => inside (domain.mp member)
-    rw [if_neg inside, if_neg boundaryOutside]
+    rw [ite_eq_right inside, ite_eq_right boundaryOutside]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

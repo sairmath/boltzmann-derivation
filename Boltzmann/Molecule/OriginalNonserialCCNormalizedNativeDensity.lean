@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCFourBranchNativeDensity
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCFourBranchNativeDensity
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # Exact associated-epsilon normalization of the four original native densities
@@ -23,6 +25,8 @@ upper-speed/time-window support, L1, finite mass, supplied measure equality
 or physical prescribed-fiber premise is added. The RN conclusion is native
 ALL-fixed-volume AE and is not a physical conditional-operator identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

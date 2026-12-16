@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Actual piece phases agree at a common side germ inside a closed history
@@ -10,6 +12,8 @@ strictly interior event from the same side. The carriers themselves need
 not agree outside the history. Order-connectedness and the actual side
 germs produce a common carrier time inside the closed history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

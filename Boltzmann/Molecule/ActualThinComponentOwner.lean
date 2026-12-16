@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComponentTreeSplitting
-import Boltzmann.Molecule.Cutting.Definition128
+module
+
+public import Boltzmann.Molecule.ActualComponentTreeSplitting
+public import Boltzmann.Molecule.Cutting.Definition128
 
 /-!
 # The actual complete component used by the pure thin-layer construction
@@ -20,6 +22,8 @@ empty-edge components are not removed; they simply own no atom. The
 actual cut, its component cap, and the positive exact-cluster criterion
 are supplied/proved separately by their existing actual consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

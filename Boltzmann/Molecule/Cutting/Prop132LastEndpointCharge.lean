@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132PendingTwoConnections
-import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132PendingTwoConnections
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
 
 /-!
 # Charge actual last-endpoint losses by original segment degrees
@@ -10,6 +12,8 @@ source incidences bounds these completions by their original degrees.
 The actual crowded-terminal test bounds each surviving label's degree
 by the original threshold A, producing the local P2 charge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

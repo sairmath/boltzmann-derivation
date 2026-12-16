@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementAppend
-import Boltzmann.Molecule.Cutting.ToySelectedComponentUnion
-import Boltzmann.Molecule.Cutting.ToyLayerComponentOrderedWitnesses
-import Boltzmann.Molecule.Cutting.ToyLayerComponentOrderedOutputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementAppend
+public import Boltzmann.Molecule.Cutting.ToySelectedComponentUnion
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentOrderedWitnesses
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentOrderedOutputs
 
 /-!
 # Original ordered outputs of a list of actual component DOWN executions
@@ -17,6 +19,8 @@ The actual dependent native run family is retained in the conclusion. The
 ambient record is not asserted to be a legal whole-molecule DOWN run, nor
 are its focus and anchor identified with those of the different native runs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

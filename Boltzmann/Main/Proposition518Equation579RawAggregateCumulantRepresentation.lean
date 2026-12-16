@@ -1,9 +1,11 @@
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
-import Boltzmann.Main.Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget
-import Boltzmann.Main.Proposition518Equation579AggregateInitialSeries
-import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
-import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+public import Boltzmann.Main.Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget
+public import Boltzmann.Main.Proposition518Equation579AggregateInitialSeries
+public import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
+public import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Raw aggregate cumulant representation for equation (5.79)
@@ -55,6 +57,8 @@ Proposition 5.18, a zero-time bound or rate, the missing `B0` estimate, a
 positive-time estimate, or Theorem 1.  The neutral constructors are derived
 and are not printed verbatim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariant
 
 /-!
 # Section 15: actual shapes in the central TRANSDN prefix
@@ -9,6 +11,8 @@ singletons of types `{2}`, `{3}`, `{4}` and actual `{33A}` pairs. The pair
 argument retains the explicit upstream `NoTwoOvSegments` hypothesis.
 The final upper/lower sweeps and the quantitative counts are not claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

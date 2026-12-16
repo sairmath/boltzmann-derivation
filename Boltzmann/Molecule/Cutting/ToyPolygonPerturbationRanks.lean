@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPairIsolated
-import Boltzmann.Molecule.Cutting.ToyPolygonSortedRanks
-import Boltzmann.Molecule.Cutting.ToySortedPerturbationRanks
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairIsolated
+public import Boltzmann.Molecule.Cutting.ToyPolygonSortedRanks
+public import Boltzmann.Molecule.Cutting.ToySortedPerturbationRanks
 
 /-!
 # Uniform preservation of the original polygon pair ranks
@@ -11,6 +13,8 @@ polygon and time scale, independently of any later sphere diameter. The
 conclusion uses the existing canonical sorter at each pair's own actual
 perturbed crossing time, with no rank-preservation assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

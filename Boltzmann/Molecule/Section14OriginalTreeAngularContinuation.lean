@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
 
 /-!
 # Section 14: the complete joint continuation of an actual angular step
@@ -7,6 +9,8 @@ The exact current ordered pair and signed clock restore the full current
 top and append to the entire earlier history. Original freshness shows
 that this same continuation works for every earlier active free tuple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

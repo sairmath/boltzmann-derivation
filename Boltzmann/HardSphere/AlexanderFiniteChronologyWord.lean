@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionDerivative
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionDerivative
 
 /-!
 # Finite chronological words of actual zero- and one-collision charts
@@ -25,6 +27,8 @@ proof; thus no terminal collision at T is moved across the half-open
 are retained explicitly. No word-selection, cover, partition, or complete
 finite-time openness theorem is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

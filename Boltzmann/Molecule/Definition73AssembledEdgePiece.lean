@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
-import Boltzmann.Molecule.Definition73AssembledInitialPiece
-import Boltzmann.Molecule.Definition73AssembledEmptyLinePiece
-import Boltzmann.Molecule.Definition73AssembledTerminalPiece
-import Boltzmann.Molecule.Definition73AssembledBondPiece
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
+public import Boltzmann.Molecule.Definition73AssembledInitialPiece
+public import Boltzmann.Molecule.Definition73AssembledEmptyLinePiece
+public import Boltzmann.Molecule.Definition73AssembledTerminalPiece
+public import Boltzmann.Molecule.Definition73AssembledBondPiece
 
 /-!
 # The actual global maximal piece of every original assembled edge
@@ -30,6 +32,8 @@ its outgoing half-line through closure. This supplies each edge's piece,
 not a surjectivity theorem, an edge/segment equivalence, a topological
 reduction, prescribed dynamics, a physical indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

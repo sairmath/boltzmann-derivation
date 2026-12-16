@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
-import Boltzmann.Molecule.HistoryFreeContinuation
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import Mathlib.Analysis.Calculus.Deriv.Mul
+module
+
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
+public import Boltzmann.Molecule.HistoryFreeContinuation
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Actual pointwise free flight at the incoming history cutoff
@@ -26,6 +28,8 @@ trajectory is identified with its incoming value. No global governing-law
 certificate for the continuation, local-admissibility extension theorem,
 word-source converse, measurability or source-gate compatibility is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

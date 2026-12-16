@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
+module
+
+public import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 
 /-!
 # Propagation of prior AE equality through the actual mixed source step
@@ -10,6 +12,8 @@ The literal previous-H projection is quasi-measure-preserving, and the
 true root/nonroot product chart carries the conclusion to the original
 source marginal. One root conull set precedes all one-particle factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ private theorem restriction_quasiMeasurePreserving {ι κ : Type*} [Fintype ι] 
     volume_measurePreserving_piCongrLeft (fun _ : ι => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : ι => PhasePoint d)
     index.symm ((split phases).1) (index particle)

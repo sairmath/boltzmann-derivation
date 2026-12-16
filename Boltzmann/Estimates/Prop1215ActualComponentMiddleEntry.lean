@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualYMiddleEntry
+module
+
+public import Boltzmann.Estimates.Prop1215ActualYMiddleEntry
 
 /-!
 # The middle-cut entry depends only on the actual selected components
@@ -9,6 +11,8 @@ implication for a literal component union so the unchanged original Y can
 be transported through the actual free-band atom decoder. No recomputation
 or replacement of Y on the output molecule is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

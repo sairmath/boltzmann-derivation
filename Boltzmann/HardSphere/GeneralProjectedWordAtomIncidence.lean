@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedComponentWordEdges
-import Boltzmann.HardSphere.Definition514AssociatedForwardEvents
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedComponentWordEdges
+public import Boltzmann.HardSphere.Definition514AssociatedForwardEvents
 
 /-!
 # Actual atoms of independently enumerated general projected collision words
@@ -25,6 +27,8 @@ projection of the supplied certificate; its governing rule remains the
 global-history pullback. Empty words and query-time collisions require no
 additional assumptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

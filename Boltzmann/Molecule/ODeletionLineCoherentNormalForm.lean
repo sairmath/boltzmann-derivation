@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
+module
+
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 
 /-!
 # Line-coherent normal forms for certified O-deletion
@@ -28,6 +30,8 @@ but it does not manufacture the still-missing local port/line/layer/link
 diamond for O-surgery and does not assert deletion existence for an arbitrary
 molecule.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -181,7 +185,7 @@ private def retainedPortEquivOfSourceIso
     simp [ODeletionSite.mapOfIso])
 
 @[simp]
-private theorem retainedAtomEquivOfSourceIso_apply_val
+theorem retainedAtomEquivOfSourceIso_apply_val
     {source renamed : RawIncidence}
     (iso : RawIncidenceIso source renamed) (site : ODeletionSite source)
     (atom : RetainedODeletionAtom site) :
@@ -190,7 +194,7 @@ private theorem retainedAtomEquivOfSourceIso_apply_val
   rfl
 
 @[simp]
-private theorem retainedAtomEquivOfSourceIso_symm_apply_val
+theorem retainedAtomEquivOfSourceIso_symm_apply_val
     {source renamed : RawIncidence}
     (iso : RawIncidenceIso source renamed) (site : ODeletionSite source)
     (atom : RetainedODeletionAtom (site.mapOfIso iso)) :
@@ -199,7 +203,7 @@ private theorem retainedAtomEquivOfSourceIso_symm_apply_val
   rfl
 
 @[simp]
-private theorem retainedEdgeEquivOfSourceIso_symm_apply_val
+theorem retainedEdgeEquivOfSourceIso_symm_apply_val
     {source renamed : RawIncidence}
     (iso : RawIncidenceIso source renamed) (site : ODeletionSite source)
     (edge : RetainedODeletionEdge (site.mapOfIso iso)) :
@@ -208,7 +212,7 @@ private theorem retainedEdgeEquivOfSourceIso_symm_apply_val
   rfl
 
 @[simp]
-private theorem retainedPortEquivOfSourceIso_symm_apply_val
+theorem retainedPortEquivOfSourceIso_symm_apply_val
     {source renamed : RawIncidence}
     (iso : RawIncidenceIso source renamed) (site : ODeletionSite source)
     (port : RetainedODeletionPort (site.mapOfIso iso)) :

@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierParents
-import Boltzmann.Combinatorics.RootedPenroseCarrierLeaders
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierParents
+public import Boltzmann.Combinatorics.RootedPenroseCarrierLeaders
 
 /-!
 # Exact rooted Penrose selection under ordered carrier renaming
@@ -23,6 +25,8 @@ The equalities hold for the existing definitions at every natural Lambda;
 at Lambda = 0 they do not claim fidelity to the paper's positive-capacity
 algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

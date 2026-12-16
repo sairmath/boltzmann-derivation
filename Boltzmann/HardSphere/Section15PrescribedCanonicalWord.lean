@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15PrescribedCanonicalWordGaps
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedCanonicalWordGaps
 
 /-!
 # Actual canonical-word coverage of the prescribed measurable branches
@@ -14,6 +16,8 @@ geometric Definition-3.17 identity is assumed. Empty histories, zero-time
 events and incoming terminal collisions are retained. This is pointwise
 coverage, not rigidity of competing words or whole-flow measurability.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

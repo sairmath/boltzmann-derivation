@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOffLayerAuxiliary
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Molecule.ActualOperationStaged
+module
+
+public import Boltzmann.Molecule.ActualOffLayerAuxiliary
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Molecule.ActualOperationStaged
 
 /-!
 # Actual prefix forest preservation and exact concatenation length
@@ -19,6 +21,8 @@ induction counts the EXISTING staged-operation append, not a new trace.
 These are inputs for a future finite ORIGINAL-layer list consumer, not
 that consumer, the original sum-R estimate, thin layers, or P12.9 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

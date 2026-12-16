@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossStep
-import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
-import Boltzmann.Estimates.FrozenGainLossStability
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossStep
+public import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
+public import Boltzmann.Estimates.FrozenGainLossStability
 
 /-!
 # The physical positive frozen step under one Gaussian schedule
@@ -17,6 +19,8 @@ needed: the time majorant is a continuous exponential at a fixed target.
 This is the raw value estimate, not an invariant, convergence, ordinary
 Bol-norm, or spatial derivative theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

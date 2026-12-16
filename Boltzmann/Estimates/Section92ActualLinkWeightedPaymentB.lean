@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedFoldB
-import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedFoldB
+public import Boltzmann.Estimates.Section92ActualCoveredRestoredWordGaussianB
 
 /-!
 # The (9.75) payment keeping the initial-link majorants
@@ -49,6 +51,8 @@ No outer (selected-angle) integral or lattice sum of the weighted test, no
 assignment of links to nodes and no near-event mass is proved here; no (9.78)
 product or Proposition 9.7 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -144,7 +148,7 @@ private theorem selected_flux_times_complement_speedB {M : RawIncidence} {d : �
         ENNReal.ofReal (∏ atom ∈ selected, atomOriginalSpeedB presentations raw atom) := by
     calc
       _ ≤ ∏ atom ∈ selected, ENNReal.ofReal (atomOriginalSpeedB presentations raw atom) :=
-        Finset.prod_le_prod' fun atom _ =>
+        Finset.prod_le_prod fun atom _ =>
           incomingFlux_le_atomOriginalSpeedB presentations epsilon positive raw regular atom
       _ = _ := (ENNReal.ofReal_prod_of_nonneg
         (fun atom _ => zero_le_one.trans (atomOriginalSpeedB_one presentations raw atom))).symm
@@ -217,7 +221,7 @@ theorem sourceLinkWeightB_le_one (input : QualifiedSourceInput source family d e
     (A : Finset source.molecule.data.incidence.Link)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
     sourceLinkWeightB input A raw ≤ 1 := by
-  apply Finset.prod_le_one'
+  apply Finset.prod_le_one
   intro link _
   rw [← ENNReal.ofReal_one]
   exact ENNReal.ofReal_le_ofReal (linkMajorant_le_one positive small _)
@@ -456,7 +460,7 @@ theorem sector_original_le_link_weighted_testB
   by_cases graph : (projection, raw) ∈ graphSet
   · by_cases cap : raw ∈ cappedSectorL p (input := input) alpha Cv
     · by_cases nonzero : payload ≠ 0
-      · rw [if_pos graph, Set.indicator_of_mem cap, if_pos ⟨graph, cap, nonzero⟩]
+      · rw [ite_eq_left graph, Set.indicator_of_mem cap, ite_eq_left ⟨graph, cap, nonzero⟩]
         let W := sourceLinkWeightB input A raw
         let modulation := latticeModulation p hd two f0 finite beta Bq q alpha
         let Eb := ∑ edge ∈ source.molecule.data.incidence.bottomEndEdges, ‖(raw.1 edge).2‖ ^ 2
@@ -478,7 +482,7 @@ theorem sector_original_le_link_weighted_testB
         have remainingPositive : 0 < ENNReal.ofReal (remainingSpeedB p output leaf select noTwo raw) := by
           rw [remainingEq]
           exact ENNReal.ofReal_pos.mpr (zero_lt_one.trans_le
-            (Finset.one_le_prod fun atom _ => atomOriginalSpeedB_one input.presentations raw atom))
+            (Finset.one_le_prod₀ fun atom _ => atomOriginalSpeedB_one input.presentations raw atom))
         -- the weighted amplitude with the gain and lattice coefficient
         have carrier : (∑ edge : source.molecule.data.incidence.BottomEnd,
             ‖(raw.1 edge.val).2‖ ^ 2) = Eb := by
@@ -563,11 +567,11 @@ theorem sector_original_le_link_weighted_testB
             ring
       · have zero : coveredWeightedPlusPayload p hd two f0 finite input beta raw = 0 :=
           not_ne_iff.mp nonzero
-        rw [if_pos graph, Set.indicator_of_mem cap, zero, mul_zero]
+        rw [ite_eq_left graph, Set.indicator_of_mem cap, zero, mul_zero]
         exact bot_le
-    · rw [if_pos graph, Set.indicator_of_notMem cap, mul_zero]
+    · rw [ite_eq_left graph, Set.indicator_of_notMem cap, mul_zero]
       exact bot_le
-  · rw [if_neg graph, mul_zero]
+  · rw [ite_eq_right graph, mul_zero]
     exact bot_le
 
 /-- **The word-pairing (9.75) payment keeping the link weight**, for the
@@ -616,7 +620,7 @@ theorem wordPairing_sector_original_le_link_weightedB
     {obs | ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge}
   have measurableSector : MeasurableSet sector := by
     dsimp only [sector]
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro edge
     apply measurableSet_le _ measurable_const
@@ -655,7 +659,7 @@ theorem wordPairing_sector_original_le_link_weightedB
         sectorOriginalTestB p hd two f0 finite output leaf select noTwo
           choices orientations theta beta alpha Cv obs else 0 := by
     funext obs
-    simp only [Set.indicator_apply, sector, Set.mem_setOf_eq]
+    simp only [Set.indicator_apply, sector, Set.mem_ofPred_eq]
   have weightedEq : sector.indicator (fun obs => sourceLinkWeightB input A obs.2 *
       sectorSpeedGaussianTestB p hd two f0 finite output leaf select noTwo
         choices orientations theta beta Bq alpha Cv obs) = fun obs =>
@@ -664,7 +668,7 @@ theorem wordPairing_sector_original_le_link_weightedB
           sectorSpeedGaussianTestB p hd two f0 finite output leaf select noTwo
             choices orientations theta beta Bq alpha Cv obs else 0 := by
     funext obs
-    simp only [Set.indicator_apply, sector, Set.mem_setOf_eq]
+    simp only [Set.indicator_apply, sector, Set.mem_ofPred_eq]
   rw [originalEq, weightedEq] at pairing
   exact pairing
 

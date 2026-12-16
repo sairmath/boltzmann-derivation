@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativeClassification
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeClassification
 
 /-!
 # Literal provenance through complete actual cut executions
@@ -9,6 +11,8 @@ The complete outputs and retained final remainder remain in their original
 order and on their original carriers. No support, native-component shape,
 goodness, or initial-link factorization is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem section15Native_main_origins (M : RawIncidence) (allC : M.IsCMolecule)
       exact ⟨by simp, ⟨origin⟩⟩
   | cons op rest =>
       by_cases empty : op.atoms = ∅
-      · simpa only [toyCutMainActionsReaders, if_pos empty] using
+      · simpa only [toyCutMainActionsReaders, ite_eq_left empty] using
           M.section15Native_main_origins allC S data wf stateMap rest source d reader origin
       · let A := M.toyCutStateSelection S stateMap op.atoms
         let innerCuts := op.refinement.dropLast.map (M.toyCutStateSelection S stateMap)
@@ -97,7 +101,7 @@ theorem section15Native_main_origins (M : RawIncidence) (allC : M.IsCMolecule)
           (data.toyCutMacroExecution_wellFormed wf A innerCuts).2
           (M.toyCutStateTransition S stateMap allC wf op.atoms) rest source d
           branchReaders.2.2 (Classical.choice branch.2)
-        rw [toyCutMainActionsReaders, if_neg empty]
+        rw [toyCutMainActionsReaders, ite_eq_right empty]
         refine ⟨?_, ih.2⟩
         intro output member
         rcases List.mem_append.mp member with earlier | later

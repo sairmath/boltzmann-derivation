@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
-import Boltzmann.Molecule.Definition317GeometricPrescription
+module
+
+public import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
+public import Boltzmann.Molecule.Definition317GeometricPrescription
 
 /-!
 # Original initial bottom phases in every genuine relative candidate
@@ -10,6 +12,8 @@ including lines with no selected atom, using only the actual supplied
 reduction and closed-history continuation. No cut-time restriction, strict
 domain or global admissibility is needed for this initial reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,7 +45,7 @@ theorem bottom_local_phase
     change whole.lineParticleEquiv (lines.lineEquiv line) = labels (lines.lineEquiv line)
     rw [named]
   rw [originalLabel]
-  simp only [historyFreeContinuation, dif_pos (zero_le : (0 : ℝ≥0) ≤ query), restrictTrajectory]
+  simp only [historyFreeContinuation, dite_eq_left (zero_le : (0 : ℝ≥0) ≤ query), restrictTrajectory]
 
 end
 end Boltzmann.Molecule.Definition317RelativeInitialBottomPhases

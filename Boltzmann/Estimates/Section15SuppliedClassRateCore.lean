@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateCandidates
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateCandidates
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
 
 /-!
 # Section 15 supplied class rate: candidate profiles and the per-leaf core of a branch Output
@@ -22,6 +24,8 @@ the layers).
 
 Nonclaims: no export, leaf sum or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

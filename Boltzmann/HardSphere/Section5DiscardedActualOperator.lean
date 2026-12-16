@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5DiscardedActualFlow
-import Boltzmann.HardSphere.Section5ActualSubsetNullImages
-import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
+module
+
+public import Boltzmann.HardSphere.Section5DiscardedActualFlow
+public import Boltzmann.HardSphere.Section5ActualSubsetNullImages
+public import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
 
 /-!
 # The actual discarded factor is the proper-subset C BODY operator
@@ -9,6 +11,8 @@ Both sides use their original complete raw fibers. Actual null-image
 control removes the input comparison exceptions at one output set before
 all signed densities. No operator identity or summability is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -81,8 +85,8 @@ theorem ae_sourceDiscardedOperator_eq_actualBody (capPositive : 1 ≤ parameters
     dsimp only
     rw [same]
     by_cases member : initial.1 ∈ support
-    · rw [if_pos member, one_mul, Set.indicator_of_mem member]
-    · rw [if_neg member, zero_mul, Set.indicator_of_notMem member]
+    · rw [ite_eq_left member, one_mul, Set.indicator_of_mem member]
+    · rw [ite_eq_right member, zero_mul, Set.indicator_of_notMem member]
   exact weight.trans (raw.1 density).2.2
 
 /-- The coefficient-one realized-pair expansion now uses this actual

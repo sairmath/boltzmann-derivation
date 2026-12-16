@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksCaseThree
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBWord
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBBlocksCaseThree
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBWord
 
 /-!
 # A qualified output's original integral as a sum of extended co-spine integrals
@@ -39,6 +41,8 @@ has no weakly degenerate atom or atom pair) → HUB's
 No estimate (9.51) is used or produced; the gain factor and the
 classification are not read by the identity. No signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

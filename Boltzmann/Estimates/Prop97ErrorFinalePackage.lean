@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97NormalizedErrorInterface
-import Boltzmann.Estimates.Prop97LargeRootNineTop
-import Boltzmann.HardSphere.ExactLayerCarrierBounds
-import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
+module
+
+public import Boltzmann.Estimates.Prop97NormalizedErrorInterface
+public import Boltzmann.Estimates.Prop97LargeRootNineTop
+public import Boltzmann.HardSphere.ExactLayerCarrierBounds
+public import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
 
 /-!
 # The `F^err` finale, part (b): the shared small-root clause package
@@ -64,6 +66,8 @@ snapshot (sha `30376f27…`, recorded in `cc_audit/gain_snapshot_manifest.json`)
 Nonclaims: no small-root output, operation word, (9.51) or Proposition 9.7
 is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

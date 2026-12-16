@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIncidence
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIncidence
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Candidate event correspondence uniform in the later scale parameters
@@ -14,6 +16,8 @@ set. No candidate equality, cardinality correspondence, or quantifier exchange
 is used. This module supplies original events and their exact clock and jump
 classification; layer/parent time laws and maximal-piece assembly are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

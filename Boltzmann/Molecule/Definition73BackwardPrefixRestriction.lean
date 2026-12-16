@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiveLineRestriction
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Definition73LiveLineRestriction
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # Exact restriction of independently constructed backward prefix laws
@@ -17,6 +19,8 @@ discarded only along the stated injection containing all visited owners.
 No positivity, fullness, probability, nonzero-fiber, or dimension premise is
 used. Instantiating the finite alignment at an actual cut is separate work.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

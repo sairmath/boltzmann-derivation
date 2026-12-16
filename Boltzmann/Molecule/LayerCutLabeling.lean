@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutLayerData
-import Boltzmann.Molecule.Labeling
+module
+
+public import Boltzmann.Molecule.LayerCutLayerData
+public import Boltzmann.Molecule.Labeling
 
 /-!
 # Original physical labels on actual temporal cut lines
@@ -10,6 +12,8 @@ label. The complete local label image is the original occurring-label
 image; the complete local root-label image is the original crossing-label
 image. Both equalities retain actual line witnesses in both directions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

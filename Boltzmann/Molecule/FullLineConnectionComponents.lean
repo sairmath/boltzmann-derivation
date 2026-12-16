@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CollisionEventClusterRank
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.CollisionEventClusterRank
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Complete-component ownership supplies the original line-connection relation
@@ -11,6 +13,8 @@ atom-free line remains a singleton component. The existing certified-line
 bond-component theorem and line-graph/component equivalence are reused.
 No induced-prefix, later-chapter estimate or dynamical fact is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

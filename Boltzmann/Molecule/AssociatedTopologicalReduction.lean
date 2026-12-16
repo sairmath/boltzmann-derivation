@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedTransport
+module
+
+public import Boltzmann.Molecule.AssociatedTransport
 
 /-!
 # Shifted topological reduction for associated molecule operators
@@ -23,6 +25,8 @@ renumbering theorem will identify it with ordinary `TopologicalReduction` of
 the renumbered molecule.  When `ellLo = 1`, the two horizons and every layer
 window are already proved equal below.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

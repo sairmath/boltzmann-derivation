@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PhysicalGaussianInvariantTime
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianInvariantTime
 
 /-!
 # One numerical horizon for the actual derivative-difference coefficients
@@ -17,6 +19,8 @@ coefficients. This is only a numerical selector: it does not construct
 the coupled derivative recurrence, prove derivative Cauchy convergence,
 or identify any derivative of the current density or limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

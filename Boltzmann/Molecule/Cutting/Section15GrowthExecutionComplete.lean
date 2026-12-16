@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionInitial
 
 /-!
 # Original complete-molecule growth execution from the Figure 68 chain
@@ -14,6 +16,8 @@ The two-sided cleanup is a legal existential alternative, not the printed
 global-lowest algorithm's identity. No physical-goodness, subcase count,
 or unrestricted original Proposition 15.1 conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem section15GrowthExecution_exists_from_chain (data : MoleculeData) (wf : d
   have notFull : A ≠ Finset.univ := fun equal => outside (equal.symm ▸ Finset.mem_univ m)
   obtain ⟨plan, count⟩ := chain.exists_executionPlan wf.atomsHaveTwoTopPorts
     wf.atomsHaveTwoBottomPorts rfl w
-  rw [if_neg notFull] at count
+  rw [ite_eq_right notFull] at count
   have count' : 1 + plan.activeCount = steps.length := by omega
   refine ⟨m, active, plan, ?_⟩
   have result := data.section15GrowthExecution_spec wf allC full noTwo plan growth w active

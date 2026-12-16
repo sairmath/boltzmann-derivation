@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Exact initial-forest naturality under supported label preservation
@@ -24,6 +26,8 @@ identity. Physical-label isomorphisms supply the supported label premise.
 Bare root-label-only equivalence does not. No forest existence, full
 (5.71) summation, source-quotient coherence, or (5.88) identity is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

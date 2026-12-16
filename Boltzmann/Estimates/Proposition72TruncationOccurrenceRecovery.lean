@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition72LayeredCodeCompatibility
-import Boltzmann.HardSphere.Proposition72ActualMatchingOwnerRecovery
-import Boltzmann.Molecule.LayerOccurrenceQuotient
+module
+
+public import Boltzmann.Estimates.Proposition72LayeredCodeCompatibility
+public import Boltzmann.HardSphere.Proposition72ActualMatchingOwnerRecovery
+public import Boltzmann.Molecule.LayerOccurrenceQuotient
 
 /-!
 # Actual truncation code matches recover every original particle line
@@ -11,6 +13,8 @@ existing interval-connectivity quotient and original lifespan coverage
 then recover a bijection of ALL original raw lines, including empty lines.
 No regular top clause or whole-line reconstruction premise is supplied.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

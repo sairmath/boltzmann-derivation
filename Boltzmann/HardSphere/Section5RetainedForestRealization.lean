@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedCreationChain
-import Boltzmann.HardSphere.PhysicalRestrictionExtendedForest
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCreationChain
+public import Boltzmann.HardSphere.PhysicalRestrictionExtendedForest
 
 /-!
 # The retained creation chain realizes its actual regular local forest
@@ -9,6 +11,8 @@ pair is the original deletion pair, and its membership is the already
 proved intrinsic forest test. Thus the genuine chain has exactly the
 constructed local selection forest, with the original regular capacity.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

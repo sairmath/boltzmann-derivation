@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveMajorant
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveMajorant
 
 /-!
 # Original far-factor payment on actual reached OWN identities
@@ -10,6 +12,8 @@ positive and at most one, so the actual reached product is bounded by
 the far value to this exact finite cardinality. This supplies scalar far
 payment while keeping the original physical D and equality conventions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,7 @@ theorem q1217_actual_free_effective_far_payment (M : LabeledMolecule)
   change (∏ edge, factor edge) ≤ _
   calc
     _ ≤ ∏ edge ∈ far, factor edge :=
-      Finset.prod_le_prod_of_subset_of_le_one (Finset.filter_subset _ _)
+      Finset.prod_le_prod_of_subset_of_le_one₀ (Finset.filter_subset _ _)
         (fun edge _ => (initialLinkRelaxedFactor_pos (boundary edge.val.val) D.eps_pos).le)
         (fun edge _ _ => initialLinkRelaxedFactor_le_one (boundary edge.val.val) D.eps_pos.le small)
     _ = ∏ _edge ∈ far, initialLinkFarFactor d D.eps := by

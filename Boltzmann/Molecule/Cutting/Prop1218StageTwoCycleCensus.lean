@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPositivePair
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRestoredSigma
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPositivePair
 
 /-!
 # Restored-state census on the original selected-region cycles
@@ -16,6 +18,8 @@ The source producer is called once. The endpoint difference has not yet
 been bounded numerically, and no unweighted linear bound on good-component
 count is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

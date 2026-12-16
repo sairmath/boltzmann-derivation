@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoConnectedPrefixes
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoConnectedPrefixes
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # The whole-state sigma endpoint of a connected region
@@ -22,6 +24,8 @@ The hypothesis is restricted ov-connectivity in S. No whole maximal segment
 is required to lie in the region or lower. The numerical two-mark endpoint
 and its application to the original recorded census are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem p1218_connected_endpoint_sigmaTwo
         ⟨remaining, b, hb, adjacent⟩
     have degree := p1218_boundary_degree_law hpath hacyclic hreg hnoTwo hbond
       forest hno lower nonemptyB connectedB remaining
-    rw [if_pos boundary] at degree
+    rw [ite_eq_left boundary] at degree
     have current : m ∈ U.state \ B := Finset.mem_sdiff.mpr
       ⟨proposition1217_lower_subset_state U (hA hmA), hmB⟩
     have law := M.sigmaTwo_erase hpath hacyclic hreg hnoTwo current

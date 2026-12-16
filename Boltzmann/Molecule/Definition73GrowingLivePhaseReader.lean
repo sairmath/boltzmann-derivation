@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledFrontierInput
-import Boltzmann.Molecule.Definition73GrowingHistoryStepKernel
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledFrontierInput
+public import Boltzmann.Molecule.Definition73GrowingHistoryStepKernel
 
 /-!
 # Actual live virtual phases of growing atom-output histories
@@ -23,6 +25,8 @@ injectivity, aligned phase copy or input-distribution hypothesis is used.
 This is an exact measurable reader, not a live marginal nonsingularity,
 normalization, physical-indicator or Delta-product assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem measurable_definition73GrowingLivePhaseReader
             (earlierData.2 (Fin.last count)).1.1)
           (M.lineOfEdge (M.portEdge presentation.bottomSecond))
           (earlierData.2 (Fin.last count)).1.2)
-      apply measurable_pi_lambda
+      apply Measurable.of_eval
       intro line
       by_cases second : line = M.lineOfEdge (M.portEdge presentation.bottomSecond)
       · subst line
@@ -201,7 +205,7 @@ private theorem exists_fullHistory_of_growingPrefix
   · rfl
   · funext earlier
     simp only [definition73GrowingHistoryPrefixProjection, outputs,
-      indexOf_atomAt, dif_pos earlier.isLt]
+      indexOf_atomAt, dite_eq_left earlier.isLt]
 
 /-- The existing causal incoming reader is exactly the ordered pair of
 current live phases at the actual bottom-port owners. No input alignment

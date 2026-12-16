@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
-import Boltzmann.Molecule.Cutting.Prop1218StageFourTallyReplay
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveComplete
-import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourTallyReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveComplete
+public import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
 
 /-!
 # Both actual terminal branches replay through Stage 4 to its original input
@@ -12,6 +14,8 @@ tally with the recorded cleanup and trace. Original-D goodness is proved
 only after replay, using the original lower weak count and Reduction 1.
 The small branch retains the explicitly alternative six-and-two estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

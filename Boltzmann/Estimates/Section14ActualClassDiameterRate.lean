@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SignedTreeDiameterRate
-import Boltzmann.Estimates.Section14ActualTreeSeries
+module
+
+public import Boltzmann.Estimates.Section14SignedTreeDiameterRate
+public import Boltzmann.Estimates.Section14ActualTreeSeries
 
 /-! # P14.5: sum the diameter error over the actual original tree classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.NativeZeroHeightProfileLimit
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Boltzmann.HardSphere.NativeCentralHeightBound
-import Boltzmann.HardSphere.ActualOutputNormal
+module
+
+public import Boltzmann.HardSphere.NativeZeroHeightProfileLimit
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Boltzmann.HardSphere.NativeCentralHeightBound
+public import Boltzmann.HardSphere.ActualOutputNormal
 
 /-!
 # The actual ambient height integral tends to the native equator profile
@@ -25,6 +27,8 @@ ambient volume, measurable-profile or dominated-convergence premise is
 added. This is not yet zero-offset incidence measure equality or its
 extension from compact tests to arbitrary measurable tests.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

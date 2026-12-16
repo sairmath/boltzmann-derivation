@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStagesAE
-import Boltzmann.HardSphere.Section5StructuralSpliceState
-import Boltzmann.HardSphere.Section5ActualCompressionPhases
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStagesAE
+public import Boltzmann.HardSphere.Section5StructuralSpliceState
+public import Boltzmann.HardSphere.Section5ActualCompressionPhases
 
 /-!
 # Initial-phase readback for the actual ordered source-piece splice
@@ -9,6 +11,8 @@ Before a global line is born, all actual source-piece prefix updates leave
 its original T1 coordinate unchanged. Undoing its literal birth shear
 therefore recovers the original normalized initial phase pointwise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ private theorem stage_before_birth
       have started := ((equation588CandidateMoleculeData sequence).layers.mem_linesOccurringAt _ line).mp occurs |>.1
       change ((equation588CandidateMoleculeData sequence).layers.startLayer line).1 ≤ index.1 + 1 at started
       omega
-    rw [dif_neg absent]
+    rw [dite_eq_right absent]
   exact foldl_preserves_coordinate flows (labels line) fixed
     (equation593InitialShearMeasurableEquiv labels (tau.1 : ℝ) initial)
 
@@ -165,7 +169,7 @@ private theorem state_port {d : ℕ}
       (equation588CandidateRawIncidence sequence).portEdge (equation588CandidateRawPort piece port) then
       taggedPhase sequence states (equation588TaggedPortEdge sequence
         ((equation588TaggedPortEquivIdentity sequence).symm hasPort.choose)) else _) = _
-  rw [dif_pos hasPort]
+  rw [dite_eq_left hasPort]
   have equal := port_phases_eq sequence states compatible
     ((equation588TaggedPortEquivIdentity sequence).symm hasPort.choose) ⟨piece, port⟩
     (by simpa only [Equiv.apply_symm_apply, equation588CandidateRawPort] using hasPort.choose_spec)
@@ -467,7 +471,7 @@ theorem actualPieceReductions_splice_bottomPhases
     have bottomOwner := wf.lineEndWellFormed.lineOfEdge_bottomEndOf line
     change (if hasPort : ∃ port, (equation588CandidateRawIncidence sequence).portEdge port = bottom.1 then
       _ else emptyPhases ((equation588CandidateMoleculeData sequence).incidence.lineOfEdge bottom.1)) = _
-    rw [dif_neg noPort, bottomOwner]
+    rw [dite_eq_right noPort, bottomOwner]
 
 end
 end Boltzmann.HardSphere.Section15StructuralEngine.Section5SpliceInitialReadback

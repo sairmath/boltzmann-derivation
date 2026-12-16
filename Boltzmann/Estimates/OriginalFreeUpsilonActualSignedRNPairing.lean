@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalFreeUpsilonActualLogMarginalGain
-import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
+module
+
+public import Boltzmann.Estimates.OriginalFreeUpsilonActualLogMarginalGain
+public import Boltzmann.Estimates.OriginalNonserialCCActualSignedRNPairing
 
 /-!
 # The actual signed native boundary pairing at every printed exponent
@@ -20,6 +22,8 @@ signed source, without a global source/Q integrability assumption.
 The conclusion is an essential bound and exact weak native pairing,
 not an every-fixed physical trace, unrestricted Delta or full P9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -162,7 +166,7 @@ theorem exists_positive_scale_measurable_eLpNorm_and_pairing
       ((ENNReal.measurable_toReal.comp (Measure.measurable_rnDeriv plus nativeVolume)).sub
         (ENNReal.measurable_toReal.comp (Measure.measurable_rnDeriv minus nativeVolume)))
   have essentialBound : eLpNorm RQ ∞ nativeVolume ≤ ENNReal.ofReal gain := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableRQ.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     filter_upwards [positiveGain.1, negativeGain.1] with fixed positiveAt negativeAt
     have positiveReal := ENNReal.toReal_mono ENNReal.ofReal_ne_top positiveAt

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
-import Boltzmann.Molecule.Cutting.LayerSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+public import Boltzmann.Molecule.Cutting.LayerSelection
 
 /-!
 # Actual full components charge only to the original isolated family
@@ -13,6 +15,8 @@ component. An original bond to Z would either meet a removed atom, creating
 a fixed port, or contradict current separation. Hence each full native
 component charges to a distinct original K component with no bond to Z.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

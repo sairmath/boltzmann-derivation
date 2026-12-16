@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentNoTwo
-import Boltzmann.Molecule.Cutting.Prop122DownOne
-import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentNoTwo
+public import Boltzmann.Molecule.Cutting.Prop122DownOne
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoRegular
 
 /-!
 # Actual Section 14 regularization enters the published DOWN theorem
@@ -13,6 +15,8 @@ facts give a complete DOWN run and the published elementary-piece shapes.
 This is the Point 5 input for the subsequent good-piece count; no target
 NoTwo, degree or piece-shape conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

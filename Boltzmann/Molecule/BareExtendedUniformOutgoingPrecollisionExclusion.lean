@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BareExtendedOutgoingPrecollisionExclusion
-import Boltzmann.Molecule.BareExtendedEventThirdContactExclusion
+module
+
+public import Boltzmann.HardSphere.BareExtendedOutgoingPrecollisionExclusion
+public import Boltzmann.Molecule.BareExtendedEventThirdContactExclusion
 
 /-!
 # Full outgoing pre-collision exclusion at every finite actual E-event
@@ -17,6 +19,8 @@ trajectory selection, total realization or new Alexander input is used.
 The raw incidence supplies only a finite line carrier. This theorem
 does not construct trajectories or assert a global separation law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

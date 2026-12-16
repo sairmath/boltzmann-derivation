@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLifespanCoverage
 
 /-!
 # Exact source-piece line carriers in candidate physical layers
@@ -15,6 +17,8 @@ later occurrence, contradicting maximality.  This module proves only the
 occurring-line carrier bridge; it does not yet identify crossing lines,
 components, clusters, root labels, or a Definition 3.20 representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

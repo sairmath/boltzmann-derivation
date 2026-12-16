@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ErrorDeletionBackward
-import Boltzmann.Molecule.Section14RootBoundaryBackward
-import Boltzmann.Molecule.Section14ErrorRootVolume
+module
+
+public import Boltzmann.Molecule.Section14ErrorDeletionBackward
+public import Boltzmann.Molecule.Section14RootBoundaryBackward
+public import Boltzmann.Molecule.Section14ErrorRootVolume
 
 /-!
 # Error O-deletion domination at every actual fixed root
@@ -11,6 +13,8 @@ kernels are compared for EVERY supplied root phase. The entire measurable
 observable is pulled back by the actual deletion; no new measure or
 volume-AE disintegration is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
 
 /-!
 # Provenance constructor for the paper-root actual source orbit
@@ -27,6 +29,8 @@ The old source-to-tail-marginal boundary remains an explicit physical and
 analytic input.  Nothing here constructs that boundary, assumes orbit
 coverage, or identifies the actual term with a signed or upper error term.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -169,7 +173,7 @@ theorem
       (definition539PhysicalPaperRootActualRetainedTailSupport_of_classSupport
         definition511Class classSupport k)
   rw [definition539PhysicalPaperRootActualTargetKTerm,
-    dif_neg noClassSupport]
+    dite_eq_right noClassSupport]
 
 /-! ## Canonical reanchoring -/
 
@@ -227,7 +231,7 @@ private noncomputable def actualReanchoredPermutationEquiv
 /-- Reanchoring does not change the represented point of the honest residual
 fiber. -/
 @[simp]
-private theorem actualReanchoredPermutationEquiv_fiber
+theorem actualReanchoredPermutationEquiv_fiber
     {parameters : Definition57Parameters} {ell s n : ℕ}
     {definition511Class : Definition511FError parameters ell s}
     {subset : Definition537PhysicalErrorAdmissibleTailSubset n

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The second C cross pair retains the same original source bound
@@ -24,6 +26,8 @@ clock interval, both original speed bounds, unnormalized sphere, and
 exact two radius factors remain, including zero-radius cases. This
 does not assert other fixed orientations or whole Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

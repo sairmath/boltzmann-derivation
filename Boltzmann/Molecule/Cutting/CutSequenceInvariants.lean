@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop122FourTree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122FourTree
 
 /-!
 # Invariants of cutting sequences on the whole molecule
@@ -17,6 +19,8 @@ current molecule satisfy three structural properties used by Lemma 12.6:
   segment is broken on the fixed side only, and the fixed side is the
   remainder, listed after the piece cut as free.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -60,14 +64,14 @@ theorem cutAt_getElem?_single (mol : M.CutMolecule) {i : ℕ} {C : M.CutComponen
   have hlen := mol.length_take_of_getElem hC
   rw [hcut]
   by_cases hji : j < i
-  · rw [if_neg (by omega), List.getElem?_append_left (by simp only [List.length_append, hlen]; simp; omega),
+  · rw [ite_eq_right (by omega), List.getElem?_append_left (by simp only [List.length_append, hlen]; simp; omega),
       List.getElem?_append_left (by omega), List.getElem?_take_of_lt hji]
   · by_cases hj : j = i
     · subst hj
-      rw [if_pos rfl, List.getElem?_append_left (by simp only [List.length_append, hlen]; simp),
+      rw [ite_eq_left rfl, List.getElem?_append_left (by simp only [List.length_append, hlen]; simp),
         List.getElem?_append_right (by omega), hlen, Nat.sub_self]
       rfl
-    · rw [if_neg hj, List.getElem?_append_right (by simp only [List.length_append, hlen]; simp; omega),
+    · rw [ite_eq_right hj, List.getElem?_append_right (by simp only [List.length_append, hlen]; simp; omega),
         List.getElem?_drop]
       congr 1
       simp only [List.length_append, hlen, List.length_cons, List.length_nil]
@@ -120,9 +124,9 @@ theorem cutAt_position_single (mol : M.CutMolecule) {i : ℕ} {C : M.CutComponen
     (i = j ∧ X = P) ∨ (j ≠ i ∧ mol[j]? = some X) := by
   rw [mol.cutAt_getElem?_single hC hcut] at hX
   by_cases hj : j = i
-  · rw [if_pos hj] at hX
+  · rw [ite_eq_left hj] at hX
     exact Or.inl ⟨hj.symm, (Option.some.inj hX).symm⟩
-  · rw [if_neg hj] at hX
+  · rw [ite_eq_right hj] at hX
     exact Or.inr ⟨hj, hX⟩
 
 theorem Sound.cutAt {mol : M.CutMolecule} (h : mol.Sound) {i : ℕ} {A : Finset M.Atom}
@@ -166,18 +170,18 @@ theorem Sound.cutAt {mol : M.CutMolecule} (h : mol.Sound) {i : ℕ} {A : Finset 
         ⟨hji, hX⟩
       · obtain ⟨k, hk, Y, hY, a, hae, haY⟩ := h.deadWitnessed j X hX e hdead
         obtain ⟨k', hk', Y', hY', haY'⟩ := hwitness hY haY hk
-        exact ⟨k', by rw [if_pos (by omega)] at hk'; exact hk', Y', hY', a, hae, haY'⟩
+        exact ⟨k', by rw [ite_eq_left (by omega)] at hk'; exact hk', Y', hY', a, hae, haY'⟩
       · obtain ⟨k, hk, Y, hY, a, hae, haY⟩ := h.deadWitnessed i C hC e hdead
         obtain ⟨k', hk', Y', hY', haY'⟩ := hwitness hY haY hk
-        exact ⟨k', by rw [if_pos le_rfl] at hk'; exact hk', Y', hY', a, hae, haY'⟩
+        exact ⟨k', by rw [ite_eq_left le_rfl] at hk'; exact hk', Y', hY', a, hae, haY'⟩
       · rcases hdead with hdead | ⟨a, haA, hae⟩
         · obtain ⟨k, hk, Y, hY, a, hae, haY⟩ := h.deadWitnessed i C hC e hdead
           obtain ⟨k', hk', Y', hY', haY'⟩ := hwitness hY haY hk
-          exact ⟨k', by rw [if_pos le_rfl] at hk'; omega, Y', hY', a, hae, haY'⟩
+          exact ⟨k', by rw [ite_eq_left le_rfl] at hk'; omega, Y', hY', a, hae, haY'⟩
         · exact ⟨i, by omega, C.piece A, hpiece, a, hae, by rw [CutComponent.piece_atoms]; exact haA⟩
       · obtain ⟨k, hk, Y, hY, a, hae, haY⟩ := h.deadWitnessed (j - 1) X hX e hdead
         obtain ⟨k', hk', Y', hY', haY'⟩ := hwitness hY haY hk
-        exact ⟨k', by rw [if_neg (by omega)] at hk'; omega, Y', hY', a, hae, haY'⟩
+        exact ⟨k', by rw [ite_eq_right (by omega)] at hk'; omega, Y', hY', a, hae, haY'⟩
     · intro j j' hjj' X X' hX hX'
       -- each new component lies inside an old one; only piece and remainder share it
       have hold : ∀ {j : ℕ} {X : M.CutComponent}, (mol.cutAt i A)[j]? = some X →
@@ -240,8 +244,8 @@ theorem Sound.cutAt {mol : M.CutMolecule} (h : mol.Sound) {i : ℕ} {A : Finset 
       · subst hk
         rw [hC] at hY
         obtain rfl := Option.some.inj hY
-        exact ⟨P, by rw [hget, if_pos rfl], by rw [hPatoms]; exact haY⟩
-      · exact ⟨Y, by rw [hget, if_neg hk]; exact hY, haY⟩
+        exact ⟨P, by rw [hget, ite_eq_left rfl], by rw [hPatoms]; exact haY⟩
+      · exact ⟨Y, by rw [hget, ite_eq_right hk]; exact hY, haY⟩
     refine ⟨?_, ?_, ?_⟩
     · intro j X hX e hdead
       rcases mol.cutAt_position_single hC hcut hX with ⟨rfl, rfl⟩ | ⟨_, hX⟩

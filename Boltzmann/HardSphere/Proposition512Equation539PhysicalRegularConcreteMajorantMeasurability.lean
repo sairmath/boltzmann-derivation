@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteNormMajorant
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcreteNormMajorant
 
 /-!
 # Measurable-coordinate reduction for the regular signed tail
@@ -17,6 +19,8 @@ gives a lower-dimensional slice, so an ambient null set need not pull back to
 a null set on that slice.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -33,7 +37,7 @@ private theorem measurable_configurationEquivOfFinEquiv_symm
     (coordinate : Fin sourceCount ≃ Fin targetCount) :
     Measurable (configurationEquivOfFinEquiv d coordinate).symm := by
   change Measurable (configurationEquivOfFinEquiv d coordinate.symm)
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro index
   exact measurable_pi_apply (coordinate.symm index)
 
@@ -44,7 +48,7 @@ private theorem measurable_assembleMoleculeConfiguration_fixedRoot
     Measurable (fun nonroot : MoleculeNonrootConfiguration d moleculeData ↦
       assembleMoleculeConfiguration labels (root, nonroot)) := by
   classical
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro label
   let line := labels.symm label
   by_cases hroot : moleculeData.layers.IsRootLine line

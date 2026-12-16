@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
-import Boltzmann.Molecule.Definition317RelativePrefixPairs
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
+public import Boltzmann.Molecule.Definition317RelativePrefixPairs
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # The arbitrary-prefix event map preserves original physical endpoints
@@ -11,6 +13,8 @@ actual labeling. This follows from exact event times, collision rigidity,
 and the proved incidence readers. It is not an assumed matching square
 and does not imply that repeated-pair ambient atoms are identical.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

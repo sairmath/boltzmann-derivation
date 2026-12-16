@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.BareExtendedCertificateRestart
-import Boltzmann.HardSphere.RegularTrajectory
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.HardSphere.BareExtendedCertificateRestart
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Actual collision events and regularity under a literal time restart
@@ -21,6 +23,8 @@ silently discarded. No Alexander theorem is applied to arbitrary paths,
 and no prescribed selector, molecule reduction or operator composition is
 asserted. This is a deterministic statement about a given genuine path.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

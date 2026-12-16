@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6InitialGainClassCounting
-import Boltzmann.HardSphere.Section5InitialGainFullSourceWholeSum
-import Boltzmann.HardSphere.Section5InitialGainErrorWholeSum
+module
+
+public import Boltzmann.Estimates.Section6InitialGainClassCounting
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceWholeSum
+public import Boltzmann.HardSphere.Section5InitialGainErrorWholeSum
 
 /-!
 # Count the attained physical profiles in the actual whole-Q integral sums
@@ -13,6 +15,8 @@ factor is the supremum of the actual integral values in that finite fiber.
 No per-molecule integral rate, quotient invariance of Q, measurability of Q,
 or value of Q outside the attained image is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

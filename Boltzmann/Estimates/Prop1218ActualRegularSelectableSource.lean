@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1218ActualSelectableEquationSource
+module
+
+public import Boltzmann.Estimates.Prop1218ActualSelectableEquationSource
 
 /-!
 # The same full actual source supplies regularity internally
@@ -10,6 +12,8 @@ selector-existence, literal chronology and current-N original-D (12.11)
 contracts. NoTwo, geometry and original remaining alternatives remain
 explicit; this does not assert original-M physical replay.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedParameterizedStates
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Molecule.ActualNestedParameterizedStates
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # Read the same original state through the actual fixed continuation
@@ -9,6 +11,8 @@ Restricting that state recovers the SAME dependent boundary and star/time
 input. Every terminal in the fixed continuation therefore reads the same
 state, as required by the recursive Section 14 good-33A support transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

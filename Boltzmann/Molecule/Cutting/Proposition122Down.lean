@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop122Down
-import Boltzmann.Molecule.Cutting.Proposition122
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122Down
+public import Boltzmann.Molecule.Cutting.Proposition122
 
 /-!
 # Proposition 12.2 for the dual algorithm DOWN, bundled
@@ -17,6 +19,8 @@ and Definition 12.1, printed page 127:
 This module packages clauses (2) and (3) of Proposition 12.2 for one complete
 execution of DOWN, mirroring `Proposition122.lean`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedParameterObservation
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterObservation
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # Retain the actual mixed parameter graph before removing selected densities
@@ -14,6 +16,8 @@ This is the actual graph input for the existing Y application in (9.72)--
 (9.74). Terminal factory-slot identification and that application remain
 separate. Only the existing co-singleton mixed Selection is covered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ theorem measurableSet_readbackGraph (selection : Selection tree) (choices : Choi
       {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
         ∀ atom : data.incidence.Atom, state ∈
           (presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter
@@ -140,7 +144,7 @@ theorem exists_original_le_unweighted_physicalFlux_graph
     · have same : obs.1 = physicalProduct obs.2 := member.2
       apply le_of_eq
       rw [show W (parameter, obs) = Q obs.2 from Set.indicator_of_mem member _,
-        same, if_pos member.1]
+        same, ite_eq_left member.1]
     · rw [show W (parameter, obs) = 0 from Set.indicator_of_notMem member _, mul_zero]
       exact bot_le
   calc

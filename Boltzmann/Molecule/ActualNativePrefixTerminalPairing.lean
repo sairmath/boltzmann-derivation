@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
-import Boltzmann.Molecule.ActualTerminalNormalization
-import Boltzmann.Molecule.ActualTerminalOrderedSource
+module
+
+public import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
+public import Boltzmann.Molecule.ActualTerminalNormalization
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
 
 /-!
 # The actual native prefix equals the literal normalized terminal pairing
@@ -24,6 +26,8 @@ not identify the ordered factors with canonical singular contact kernels,
 take inner contact limits, or claim complete Proposition 8.18.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -44,22 +48,22 @@ noncomputable section
 
 attribute [local instance] Classical.propDecidable
 
-private instance phaseSigmaFinite (d : ℕ) :
+instance phaseSigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance phasePiSigmaFinite (d : ℕ) (I : Type*) [Fintype I] :
+instance phasePiSigmaFinite (d : ℕ) (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance realPiSigmaFinite (I : Type*) [Fintype I] :
+instance realPiSigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → ℝ)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance terminalSigmaFinite {data : MoleculeData} {wf : data.WellFormed}
+instance terminalSigmaFinite {data : MoleculeData} {wf : data.WellFormed}
     (tree : CutTree data wf) (d : ℕ) (terminal : TerminalComponent tree) :
     SigmaFinite (terminalMeasure tree d terminal) := by
   unfold terminalMeasure terminalPhaseMeasure

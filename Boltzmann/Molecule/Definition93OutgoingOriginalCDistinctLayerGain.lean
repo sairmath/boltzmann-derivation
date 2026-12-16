@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
-import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
-import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
-import Boltzmann.Molecule.Definition93ActualDistinctLayerCOutputSourceGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalCutoffProfile
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSignedSource
+public import Boltzmann.Molecule.Definition93OutgoingOriginalNormalization
+public import Boltzmann.Molecule.Definition93ActualDistinctLayerCOutputSourceGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Different original layers give the original outgoing C source gain
@@ -31,6 +33,8 @@ the full original Q and signed original clocks remain. Other orientations,
 O-output estimates, physical Delta correspondence, logarithmic closure,
 general Proposition 9.3 and Section 6 are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

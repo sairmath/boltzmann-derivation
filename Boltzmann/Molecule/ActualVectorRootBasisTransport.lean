@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualComplementVectorTransport
+module
+
+public import Boltzmann.Molecule.ActualComplementVectorTransport
 
 /-!
 # Actual class roots, original fixed parameters, and complementary volume
@@ -17,6 +19,8 @@ the existing exact one-root normalization with a finite coordinate chart.
 It does not restrict ambient volume to a diagonal or assert a radial,
 contact, chronological, or full hybrid-source limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -228,19 +232,19 @@ private theorem rootPhaseEquiv_apply_basis (hpath : M.LinePathWellFormed)
 
 attribute [local instance] Fintype.ofFinite
 
-private instance rootUntouchedSigmaFinite (hpath : M.LinePathWellFormed)
+instance rootUntouchedSigmaFinite (hpath : M.LinePathWellFormed)
     (selection : Finset M.Atom) (d : ℕ) :
     SigmaFinite (volume : Measure (OriginalUntouchedStar hpath selection → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance rootClassSigmaFinite (hpath : M.LinePathWellFormed)
+instance rootClassSigmaFinite (hpath : M.LinePathWellFormed)
     (selection : Finset M.Atom) (d : ℕ) :
     SigmaFinite (volume : Measure (AffectedOriginalClass hpath selection → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance rootFixedSigmaFinite (d : ℕ) :
+instance rootFixedSigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

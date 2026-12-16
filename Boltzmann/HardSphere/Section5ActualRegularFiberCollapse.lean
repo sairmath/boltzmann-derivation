@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualComplementFiberOperator
-import Boltzmann.HardSphere.Section5ActualOwnCRegularErrorSum
+module
+
+public import Boltzmann.HardSphere.Section5ActualComplementFiberOperator
+public import Boltzmann.HardSphere.Section5ActualOwnCRegularErrorSum
 
 /-!
 # Actual regular retained-fiber collapse inside the Penrose operator
@@ -9,6 +11,8 @@ Its finite raw fibers allow the finite complement sum to move inside, and
 actual forward null images then insert the proved complementary truncated
 flow. The result is the complete regular inner sum in (5.17)/(5.30).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -79,11 +83,11 @@ theorem ae_actualRegularFiber_sum_eq_retained_complement
     have otherRegular : actualRealizedPairIsRegular two other.1 := by
       rw [← actualPairRetainedClass_regular_iff, other.2]
       exact (actualPairRetainedClass_regular_iff two pair).mpr regular
-    rw [actualOwnCRegularPairTerm, dif_pos otherRegular]
+    rw [actualOwnCRegularPairTerm, dite_eq_left otherRegular]
     have same := (independent other.1 pair other.2
       (actualSubsetBodyOperator (discardedCanonicalCMolecule (actualRealizedPairSplit two other.1))
         hd positive parameters.Lambda parameters.Gamma tau density)).1
-    simpa only [actualRetainedRegularOperator, dif_pos otherRegular, dif_pos regular,
+    simpa only [actualRetainedRegularOperator, dite_eq_left otherRegular, dite_eq_left regular,
       retainedActualPenroseOperator, retainedFlow, weight, split] using same
   calc
     _ = ∑' other : ActualRetainedFiber two pair,

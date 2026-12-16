@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalPresentationLift
-import Boltzmann.Molecule.ActualTerminalOAngularReadback
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualTerminalPresentationLift
+public import Boltzmann.Molecule.ActualTerminalOAngularReadback
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # An actual terminal's chosen native orientation under the original source
@@ -19,6 +21,8 @@ independence or fixed-fiber assumption is added. This serves the actual
 one-fixed bottom/top native-kernel insertion, not full terminal composition.
 Ignored draft, uncompiled; ROOT owns compilation and promotion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

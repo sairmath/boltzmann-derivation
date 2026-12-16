@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RootedPenroseCreationTrace
-import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
-import Boltzmann.Molecule.ODeletionSameAtomTargetIso
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCreationTrace
+public import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
+public import Boltzmann.Molecule.ODeletionSameAtomTargetIso
 
 /-!
 # Creation chains under relabeling, and under exchanging a creation's roles
@@ -26,6 +28,8 @@ Neither of these is the retagging itself.  The tagged chain binds each creation'
 first replacement to an overlap's first edge, and rebuilding those bindings after
 a reorientation is the step these two feed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation561SingleRootNormalization
-import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
+module
+
+public import Boltzmann.HardSphere.Section5Equation561SingleRootNormalization
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
 
 /-!
 # The printed fixed-root (5.15) instance for the actual single orbit
@@ -11,6 +13,8 @@ module derives that fact from actual creation targets. Operator covariance
 then follows only at this particular pair from the printed (5.15) input.
 It is not inferred for arbitrary data isomorphisms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,8 +120,7 @@ def section5Equation561NormalizedSingleOrbitMarkedDataIso
   intro line
   rw [definition514MarkedRelabelByNonrootPermutation_previous_mem_iff]
   simp only [definition514CanonicalSingleEmptyMarkedComponent,
-    definition514Equation561RealizedMarkedComponent ]
-  simp
+    definition514Equation561RealizedMarkedComponent, Subtype.coe_eta, Finset.notMem_empty]
 
 set_option maxHeartbeats 5000000 in
 /-- The particular normalized single transport consumed by the original

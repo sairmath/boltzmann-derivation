@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyBottomSource
-import Boltzmann.Molecule.ActualTotalBottomComposition
-import Boltzmann.Molecule.SmallCutGeometry
+module
+
+public import Boltzmann.Molecule.ActualEmptyBottomSource
+public import Boltzmann.Molecule.ActualTotalBottomComposition
+public import Boltzmann.Molecule.SmallCutGeometry
 
 /-!
 # The actual retained-bottom cut step for singleton-or-zero molecules
@@ -21,6 +23,8 @@ with isolated empty edges is never assigned unit mass. No all-C, fullness,
 positivity, source/matching identity, AE or finite-mass premise is added.
 This module is a single cut step; it defines no tree or evaluator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

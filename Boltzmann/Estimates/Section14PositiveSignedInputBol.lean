@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14FirstLayerInputBol
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.Section14FirstLayerInputBol
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-! # Equation (14.13): signed positive-radius inputs in the first-layer frame -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,10 +71,11 @@ theorem section14_positive_signed_inputProduct_bol_bound
         (Prod.snd : State → Definition73RealAtomTimes (B).data.incidence)))
       (measurable_const : Measurable (fun _ : State => time))) using 1
     ext state
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   have hQ : Measurable Q := by
-    apply Measurable.ite (((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage measurable_snd).inter cutoff)
+    refine Measurable.ite (p := fun state : State => state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧ ∀ atom, state.2 atom < time)
+      (((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage measurable_snd).inter cutoff) ?_ ?_
     · apply Finset.measurable_prod
       intro edge _
       exact (measurable edge).comp (by fun_prop)
@@ -78,16 +83,16 @@ theorem section14_positive_signed_inputProduct_bol_bound
   have product (state : State) : absolute state ≤ ∏ edge, inputs edge (state.1 edge.1) := by
     by_cases member : state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧ ∀ atom, state.2 atom < time
     · dsimp only [absolute, Q, inputs]
-      rw [if_pos member, Finset.abs_prod, ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
+      rw [ite_eq_left member, Finset.abs_prod, ENNReal.ofReal_prod_of_nonneg (fun _ _ => abs_nonneg _)]
     · dsimp only [absolute, Q]
-      rw [if_neg member, abs_zero, ENNReal.ofReal_zero]
+      rw [ite_eq_right member, abs_zero, ENNReal.ofReal_zero]
       exact zero_le
   have domain (state : State) (nonzero : absolute state ≠ 0) :
       state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau := by
     by_contra outside
     apply nonzero
     dsimp only [absolute, Q]
-    rw [if_neg (fun h => outside h.1), abs_zero, ENNReal.ofReal_zero]
+    rw [ite_eq_right (fun h => outside h.1), abs_zero, ENNReal.ofReal_zero]
   have actual := M.section14_originalTree_firstLayer_bol_bound uniqueRoot connected hasAtom allDescendants rhoZero
     schedule presentations hd positiveLayers betaPositive largeLayers tau timeBudget singleLayer he previous inRange
     inputs finite absolute hQ.abs.ennreal_ofReal product domain
@@ -107,7 +112,8 @@ theorem section14_positive_signed_inputProduct_bol_bound
     have weighted : maxwellianWeight (section14IntermediateBeta L beta previous) phase * density phase ≤
         bolNorm (section14IntermediateBeta L beta previous) density :=
       (le_iSup (fun point : {z : PhasePoint d // ‖z.1 - latticePosition cell‖ ≤ Real.sqrt (d : ℝ)} =>
-        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans (ENNReal.le_tsum cell)
+        bolIntegrand (section14IntermediateBeta L beta previous) density point.1) ⟨phase, member⟩).trans
+          (ENNReal.le_tsum (f := bolLocalSup (section14IntermediateBeta L beta previous) density) cell)
     have densityFinite : density phase < ⊤ := ENNReal.lt_top_of_mul_ne_top_right
       (ne_top_of_le_ne_top normFinite weighted) (ENNReal.ofReal_ne_zero_iff.mpr (Real.exp_pos _))
     have rawFinite := ENNReal.lt_top_of_mul_ne_top_right densityFinite.ne

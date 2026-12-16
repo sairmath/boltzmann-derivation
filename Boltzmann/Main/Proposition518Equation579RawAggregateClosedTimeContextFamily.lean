@@ -1,5 +1,7 @@
-import Boltzmann.Main.ClosedTimeContextFamily
-import Boltzmann.Main.Proposition518Equation579RawAggregateZeroTimeBoundary
+module
+
+public import Boltzmann.Main.ClosedTimeContextFamily
+public import Boltzmann.Main.Proposition518Equation579RawAggregateZeroTimeBoundary
 
 /-!
 # Raw-aggregate conditional closed-time context family
@@ -48,6 +50,8 @@ for `L` or `Cstar14` is proved.  The result concerns the generated original
 hard-sphere evolution carried by the family.  It does not establish
 Proposition 5.18 in full or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73PrintedHistoryDifferentiability
-import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
-import Boltzmann.Molecule.Definition73PrintedHistoryCoordinateSlices
-import Mathlib.Analysis.Calculus.FDeriv.Pi
+module
+
+public import Boltzmann.Molecule.Definition73PrintedHistoryDifferentiability
+public import Boltzmann.Molecule.Definition73FixedBottomPrintedCoordinates
+public import Boltzmann.Molecule.Definition73PrintedHistoryCoordinateSlices
+public import Mathlib.Analysis.Calculus.FDeriv.Pi
 
 /-!
 # Actual derivative blocks of the fixed-bottom printed map
@@ -27,6 +29,8 @@ actual bottom end, ordered phase pair and atom time is retained. These are
 derivative identities, not a global determinant, measure transport,
 regular-state existence, physical nullity, or associated Delta theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

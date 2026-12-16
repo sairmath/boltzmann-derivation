@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Original-kind regular states after canonical smallest-atom removal
@@ -37,6 +39,8 @@ not a total chronological sector. This does not identify prescribed
 physical dynamics or prove the physical regular-extension event identity.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -72,7 +76,7 @@ theorem mem_regularContactStateSet_retainedAssociatedVariablesTransport_iff
         (input.pullbackDefinition73AtomBranchPresentation presentation).outgoingPhasePair
           state.1 :=
     input.outgoingPhasePair_eq_pullback state.1 presentation
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq, incoming, outgoing,
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq, incoming, outgoing,
     input.retainedAssociatedVariablesTransport_time, input.retainedTarget_atomKind]
 
 /-- Complete ORIGINAL-kind source regularity yields target regularity for

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineFluxWeight
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineFluxWeight
 
 /-!
 # The actual selected-flux observation through a finite native spine
@@ -11,6 +13,8 @@ not an assumed trace-matching variable. The selected surface scalar stays
 outside throughout. No normalization, fixed-angular AE assertion, or
 identification with the final printed B_N presentation is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -30,7 +34,7 @@ noncomputable section
 variable {data : MoleculeData} {wf : data.WellFormed} {tree : CutTree data wf}
   {spine : FreeSpine tree}
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedAllowedPrimeFactors
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularSplitCanonicalBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedRetainedAllowedPrimeFactors
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RegularSplitCanonicalBoundary
 
 /-!
 # Pointwise equation-(5.29) presentations on the physical split image
@@ -24,6 +26,8 @@ on the zero-complement section.  No static exact-`F` coverage, split-image
 stability under arbitrary retained relabelings, or equation-(5.15) covariance
 is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

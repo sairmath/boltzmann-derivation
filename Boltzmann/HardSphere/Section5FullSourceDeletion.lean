@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.Molecule.ODeletionFullNormalization
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.Molecule.ODeletionFullNormalization
 
 /-!
 # Complete O-deletion for the original full Figure-11 source
@@ -9,6 +11,8 @@ edges. Full original pieces therefore give a full original whole. Reuse the
 existing complete-deletion theorem on that whole and every original piece.
 No deletion chain is supplied as a premise and no carrier is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

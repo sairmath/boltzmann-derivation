@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532UpperBoundedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532UpperBoundedFiniteFibers
 
 /-!
 # Definition-5.7 particle-count bound for the equation-(5.32) upper sum
@@ -22,6 +24,8 @@ criterion, leaving only finiteness of normalized fixed-particle-count classes
 up to the proved bound.  No representative enumeration or bridge to the
 signed Definition-4.8 series is assumed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15PrimitiveFirstCut
-import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+module
+
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveFirstCut
+public import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
 
 /-!
 # The actual primitive-pair remainder starts a legal UP continuation
@@ -11,6 +13,8 @@ Primitivity proves MONO from the original ports, and the existing UP
 termination and shape results apply. Fullness and NoTwo remain explicit;
 this is not an unconditional closure of Proposition 15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

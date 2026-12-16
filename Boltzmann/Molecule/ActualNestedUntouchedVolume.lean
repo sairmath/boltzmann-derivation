@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualUnionFirstOutputReadback
+module
+
+public import Boltzmann.Molecule.ActualUnionFirstOutputReadback
 
 /-!
 # Native untouched volume under the two actual cuts
@@ -11,6 +13,8 @@ definition or a probability normalization of a nonempty phase space.
 This is the untouched factor of the full nested union-source law; the
 genuine class chains and dependent copy fibers are handled separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,11 +117,11 @@ def childUntouchedSplit : (UF → PhasePoint d) ≃ᵐ
   MeasurableEquiv.piEquivPiSubtypeProd (fun _ : UF => PhasePoint d)
     (fun edge => childSide data wf first child edge = true)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance secondFixedVolume_sigmaFinite :
+instance secondFixedVolume_sigmaFinite :
     SigmaFinite (volume : Measure (FX → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

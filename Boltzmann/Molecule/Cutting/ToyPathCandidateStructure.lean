@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathLabelKernel
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLabelKernel
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkData
 
 /-!
 # Original structural counts of the native path candidate
@@ -11,6 +13,8 @@ The original first-piece link equivalence and the actual terminal-line
 equivalence give their respective counts. No equivalence is manufactured
 from those numerical consequences.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

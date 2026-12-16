@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPlusLower
-import Boltzmann.Molecule.Cutting.ToyMainFour
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusLower
+public import Boltzmann.Molecule.Cutting.ToyMainFour
 
 /-!
 # The actual upper MONO regions in model I plus
@@ -9,6 +11,8 @@ is fixed for the entire execution. The existing no-fixed-end predicates
 are applied to the exact upper carriers in the ambient surviving state;
 lower normalization may change ports elsewhere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

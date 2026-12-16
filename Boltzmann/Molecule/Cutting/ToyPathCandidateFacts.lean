@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidate
-import Boltzmann.Molecule.Cutting.ToyPathCandidateForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidate
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateForest
 
 /-!
 # Concrete structural facts of the native two-piece path candidate
@@ -9,6 +11,8 @@ literal original carrier counts, labels, full C-structure, and every
 single-layer bond forest. The line-label statement uses the actual terminal
 occurrence equivalence. No physical input or additional cap is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -22,16 +26,16 @@ noncomputable section
 private theorem localPiece_C (m : ℕ) (k : PositiveCumulantLayerIndex 2) :
     (localPiece m k).data.incidence.IsCMolecule := by
   by_cases hone : k.1 = 1
-  · simpa only [localPiece, if_pos hone] using
+  · simpa only [localPiece, ite_eq_left hone] using
       ToyPathLocal.lower_C m k.1 (Finset.Icc 1 (2 * m + 2))
-  · simpa only [localPiece, if_neg hone] using ToyPathLocal.upper_C m k.1 {1}
+  · simpa only [localPiece, ite_eq_right hone] using ToyPathLocal.upper_C m k.1 {1}
 
 private theorem localPiece_full (m : ℕ) (k : PositiveCumulantLayerIndex 2) :
     (localPiece m k).data.incidence.IsFull := by
   by_cases hone : k.1 = 1
-  · simpa only [localPiece, if_pos hone] using
+  · simpa only [localPiece, ite_eq_left hone] using
       ToyPathLocal.lower_full m k.1 (Finset.Icc 1 (2 * m + 2))
-  · simpa only [localPiece, if_neg hone] using ToyPathLocal.upper_full m k.1 {1}
+  · simpa only [localPiece, ite_eq_right hone] using ToyPathLocal.upper_full m k.1 {1}
 
 private theorem localPiece_forest (m : ℕ) (k : PositiveCumulantLayerIndex 2) :
     ((localPiece m k).data.incidence.inducedBondMultigraph
@@ -39,10 +43,10 @@ private theorem localPiece_forest (m : ℕ) (k : PositiveCumulantLayerIndex 2) :
       (localPiece m k).data.incidence.atomFinset).IsForest := by
   by_cases hone : k.1 = 1
   · have heq : localPiece m k =
-        ToyPathLocal.lower m k.1 (Finset.Icc 1 (2 * m + 2)) := if_pos hone
+        ToyPathLocal.lower m k.1 (Finset.Icc 1 (2 * m + 2)) := ite_eq_left hone
     rw [heq]
     exact ToyPathLocal.lower_forest m k.1 (Finset.Icc 1 (2 * m + 2))
-  · have heq : localPiece m k = ToyPathLocal.upper m k.1 {1} := if_neg hone
+  · have heq : localPiece m k = ToyPathLocal.upper m k.1 {1} := ite_eq_right hone
     rw [heq]
     exact ToyPathLocal.upper_forest m k.1 {1}
 

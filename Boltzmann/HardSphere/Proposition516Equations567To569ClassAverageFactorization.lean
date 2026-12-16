@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition516Equation569ClassSizeRecombination
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation569ClassSizeRecombination
 
 /-!
 # Conditional class-average factorization template for (5.67)--(5.69)
@@ -15,6 +17,8 @@ previous-root containment and root-descent conditions belong.  This theorem
 does not claim that an ambient molecule decomposition is equivalent to the
 dependent class family; that still requires the marked quotient bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Literal fixed-top velocity-event and complementary sharp-profile pairings
@@ -25,6 +27,8 @@ L1, native pairing L1 and global output measurability are derived.
 This is not every-fixed profile convergence, a selected-own-norm bound,
 an arbitrary Borel trace theorem, or the full physical operation identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -156,12 +160,12 @@ theorem measurable_integrable_and_tendsto_velocity_event_profile_pairing
       hd schedule hpath presentations one top_shape fixed_shape hC he hr
   have branchMeasurable : MeasurableSet branch := by
     by_cases choice : keepEvent = true
-    · simpa only [branch, if_pos choice] using velocityMeasurable
-    · simpa only [branch, if_neg choice] using velocityMeasurable.compl
+    · simpa only [branch, ite_eq_left choice] using velocityMeasurable
+    · simpa only [branch, ite_eq_right choice] using velocityMeasurable.compl
   have branchNull : mu (frontier branch) = 0 := by
     by_cases choice : keepEvent = true
-    · simpa only [branch, if_pos choice] using velocityNull
-    · simpa only [branch, if_neg choice, frontier_compl] using velocityNull
+    · simpa only [branch, ite_eq_left choice] using velocityNull
+    · simpa only [branch, ite_eq_right choice, frontier_compl] using velocityNull
   have timeMeasurable : MeasurableSet timeEvent :=
     (measurableSet_definition73RealAssociatedTimeDomain layers tau).preimage measurable_snd
   have timeNull : mu (frontier timeEvent) = 0 :=

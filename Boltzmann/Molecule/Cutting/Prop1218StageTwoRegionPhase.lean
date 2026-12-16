@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseEntry
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseEntry
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseRun
 
 /-!
 # A subsequent phase inside the surviving original region
@@ -10,6 +12,8 @@ The local entry proof supplies the actual post-first-cut invariant; the
 previous finite fixed-focus sweep and lower cleanup then execute unchanged.
 Every degree and piece is read in the whole current state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

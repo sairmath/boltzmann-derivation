@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517PhysicalCarriers
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517PhysicalCarriers
 
 /-!
 # Finite operator composition toward equation (5.17)
@@ -16,6 +18,8 @@ pointwise `tsum` operator.
 No theorem below interchanges an arbitrary infinite sum with a linear map,
 and no family is identified with the physical summands in equation (5.6).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

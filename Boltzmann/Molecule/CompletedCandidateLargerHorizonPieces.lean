@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.CompletedCandidateTerminalPieces
-import Boltzmann.HardSphere.AlexanderMaximalPieceHorizon
+module
+
+public import Boltzmann.Molecule.CompletedCandidateTerminalPieces
+public import Boltzmann.HardSphere.AlexanderMaximalPieceHorizon
 
 /-!
 # Unchanged global pieces under a candidate's own free-tail extension
@@ -11,6 +13,8 @@ physical line. Genuine maximal-piece uniqueness then brings it back to the
 old endpoint. The bijection changes only horizon-relevance proofs and keeps
 the original particle, entire global carrier and virtual phase literally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

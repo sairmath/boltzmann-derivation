@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
-import Mathlib.Data.List.Pi
+module
+
+public import Boltzmann.HardSphere.Definition514ArbitraryInputTransportComposition
+public import Mathlib.Data.List.Pi
 
 /-!
 # Full ordered component transport on arbitrary inputs
@@ -20,6 +22,8 @@ This is the full finite-component local transport composition, not an
 identification with an ambient associated or Penrose operator. The latter
 still requires the actual ambient flow and reduction-factorization bridges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

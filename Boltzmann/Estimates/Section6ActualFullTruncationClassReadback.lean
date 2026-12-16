@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
-import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
+module
+
+public import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
+public import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
 
 /-!
 # The original full truncation correlation reaches all actual whole classes
@@ -13,6 +15,8 @@ root epsilon scale, inverse tail factorials and physical width are unchanged.
 This is the actual source predecessor of Proposition 6.3, not its numerical
 rate or an unconditional construction of the I1 integral-rate contract.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -114,7 +118,7 @@ theorem exists_pos_actualErrorCorrelation_le_fullLayerWholeClassPLUSSum_fixedSca
       dsimp only at first
       dsimp only [actualFullTruncationWholeClassPLUSLayerMass,
         actualFullTruncationPreviousResidualLayerMass]
-      rw [if_pos initial, add_zero, sameLayer]
+      rw [ite_eq_left initial, add_zero, sameLayer]
       simpa only [rootScale, bad, initial, zero_add] using first
     · let previous : PositiveCumulantLayerIndex parameters.L :=
         ⟨prior.1, Finset.mem_Icc.mpr ⟨by omega, by omega⟩⟩
@@ -129,7 +133,7 @@ theorem exists_pos_actualErrorCorrelation_le_fullLayerWholeClassPLUSSum_fixedSca
       rw [sameLayer] at actual
       dsimp only [actualFullTruncationWholeClassPLUSLayerMass,
         actualFullTruncationPreviousResidualLayerMass]
-      rw [if_neg initial]
+      rw [ite_eq_right initial]
       simpa only [rootScale, bad, previous] using actual
   have original := actualErrorCorrelation_lintegral_le_physicalBadMass parameters hd two f0 s
   calc

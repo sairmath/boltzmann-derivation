@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
 
 /-!
 # Construct the original optional lower selector from its upper selection
@@ -7,6 +9,8 @@ Apply the two printed stopping tests. In the remaining case the finite
 maximal threshold construction supplies the same original zetaD and both
 (12.25) inequalities. No lower selector or stopping outcome is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOrderedNativeElimination
+module
+
+public import Boltzmann.Molecule.ActualOrderedNativeElimination
 
 /-!
 # The actual simultaneous residual zero is the finite sequential elimination
@@ -14,6 +16,8 @@ do not create extra coordinates. This does not assert that an arbitrary
 list is a legal native operation sequence or identify its singular measure.
 Original fixed parameters and clocks are not modified by these root maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -148,7 +152,7 @@ theorem zeroComplement_complete_fold
     ownIncoming ownOutgoing d order residual spectators]
   have zero : order.foldl (fun values i => Function.update values i 0) residual = 0 := by
     funext i
-    simpa only [if_pos (complete i), Pi.zero_apply] using fold_zero_apply d order residual i
+    simpa only [ite_eq_left (complete i), Pi.zero_apply] using fold_zero_apply d order residual i
   rw [zero]
 
 end

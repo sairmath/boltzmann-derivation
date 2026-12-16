@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
-import Boltzmann.Estimates.PageSixtyTwoStepFourRate
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
+public import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 
 /-!
 # Constructors for the final-layer paper-rate allocation
@@ -14,6 +16,8 @@ is necessary: bounding Step 4 directly by the final paper power would leave no
 room for the other four nonnegative contributions in the final absorption
 gate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

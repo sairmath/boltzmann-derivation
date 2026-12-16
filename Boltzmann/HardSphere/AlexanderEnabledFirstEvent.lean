@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFirstEvent
-import Boltzmann.HardSphere.AlexanderFiniteTrajectoryPrefix
+module
+
+public import Boltzmann.HardSphere.AlexanderFirstEvent
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectoryPrefix
 
 /-!
 # The next actually enabled contact of a finite physical history
@@ -11,6 +13,8 @@ exists whenever the set is nonempty, without a measurability assumption on
 the property and without a collision-selection oracle. Disabled inward
 contacts are retained as overlaps rather than reflected automatically.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

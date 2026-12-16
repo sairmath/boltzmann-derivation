@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TreeClassRootSplit
+module
+
+public import Boltzmann.Molecule.Section14TreeClassRootSplit
 
 /-! # Proposition 14.4: original branch carriers used in root grafting
 
@@ -7,6 +9,8 @@ Definition 3.3 representative. An absent branch has one particle and one
 free end, with no atoms or ports. The incoming fixed end of an occupied
 branch is changed to a bond when the new root is attached.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

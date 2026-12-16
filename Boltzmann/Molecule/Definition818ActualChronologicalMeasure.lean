@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualFlatExecutionEquality
+module
+
+public import Boltzmann.Molecule.Definition818ActualFlatExecutionEquality
 
 /-!
 # Actual chronological execution has the component-refined source law
@@ -16,6 +18,8 @@ fullness, independence or mass-one hypothesis is needed for this structural
 equality. Local profiles are ordinary measurable finite profiles; no native
 singular source, physical indicator or unrestricted Delta is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

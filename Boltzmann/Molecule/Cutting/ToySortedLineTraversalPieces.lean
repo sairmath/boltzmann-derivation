@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLineTraversalEventCuts
-import Boltzmann.Molecule.Cutting.ToySortedOrderedPieces
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLineTraversalEventCuts
+public import Boltzmann.Molecule.Cutting.ToySortedOrderedPieces
 
 /-!
 # Actual traversal edges and original sorted maximal pieces
@@ -11,6 +13,8 @@ equivalence. Actual atom membership turns the supplied per-particle event
 classification into the original event-cut classification, and the proved
 sorted-piece theorem supplies all physical maximal pieces of this rank.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

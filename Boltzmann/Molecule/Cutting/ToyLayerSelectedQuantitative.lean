@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectedLoss
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectedLoss
 
 /-!
 # A retained proportion of paired bonds at the original source maxima
@@ -12,6 +14,8 @@ These are separate positive estimates on the original carriers. Neither
 redefines rho-double-prime nor replaces the unit-coefficient assertion of
 Proposition 11.24. No upper-atom incidence premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

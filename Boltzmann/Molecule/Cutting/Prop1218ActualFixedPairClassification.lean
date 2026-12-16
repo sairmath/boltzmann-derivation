@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
 
 /-!
 # General pair classification on the actual fixed output
@@ -8,6 +10,8 @@ pieces on the original retained state, preserving Four exactly and all
 ThirtyThree pairs. Original ThirtyThreeB reflects to the same native
 piece, so its lower-carrier location can subsequently be recovered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftSourceRoot
+module
+
+public import Boltzmann.Molecule.Section14GraftSourceRoot
 
 /-! # Proposition 14.4: all edges and particles of an occupied source meet its atoms -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

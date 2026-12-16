@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryMarks
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionClosure
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryMarks
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionClosure
 
 /-!
 # Exact closure at the actual pre-single-component cut
@@ -14,6 +16,8 @@ Consequently each becomes a new degree-three atom, and no old degree-three
 boundary loss remains. This is the precise marked-set preparation for
 Proposition 13.7; its remote pair charge and positive gain are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Supplied original fixed-bottom speeds from a nonzero retained functional
@@ -21,6 +23,8 @@ fixed-bottom carrier remain unchanged, including empty subcarriers and
 any other original ends. No speed bound for fixed TOP parameters, finite
 source mass, two-atom shape, normalization or physical Delta is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

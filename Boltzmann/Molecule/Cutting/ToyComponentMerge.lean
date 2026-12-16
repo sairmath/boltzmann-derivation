@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
 
 /-!
 # Section 11: the component cost of a newly degree-three atom
@@ -8,6 +10,8 @@ in equation (11.14). Adding one atom can join at most as many old components
 as it has actual neighbors in the old induced carrier. The proof constructs
 component maps and bounds their fibers before taking cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

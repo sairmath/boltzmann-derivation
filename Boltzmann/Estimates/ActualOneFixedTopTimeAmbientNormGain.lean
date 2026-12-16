@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # The actual fixed-TOP time gain uses the SAME sharp test's own norm
@@ -26,6 +28,8 @@ premise is supplied. This is the continuous compact sharp-time subclass
 and the time alternative only, not the other alternatives of (9.14), an
 arbitrary measurable trace theorem, unrestricted Delta or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,7 +130,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Three-way disintegration of one actual original O-class
@@ -26,6 +28,8 @@ untouched native coordinates and the full class-family product remains
 separate from this finite chain law. No profile limit is exchanged.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

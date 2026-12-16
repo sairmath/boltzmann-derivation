@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
-import Boltzmann.Molecule.CanonicalCReductionUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalMoleculePresentation
+public import Boltzmann.Molecule.CanonicalCReductionUniqueness
 
 /-!
 # Actual same-input uniqueness on a fixed complete root marking
@@ -11,6 +13,8 @@ Free ends, absent initial links and the single fixed all-root marking are
 explicit carrier conditions. There is no sum over root markings and no
 uniqueness assertion on the older unrestricted decorated carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

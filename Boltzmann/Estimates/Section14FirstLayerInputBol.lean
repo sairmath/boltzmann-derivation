@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14FirstLayerSpatialFactor
+module
+
+public import Boltzmann.Estimates.Section14FirstLayerSpatialFactor
 
 /-!
 # Proposition 14.4: the uniform first-layer input-product estimate
@@ -8,6 +10,8 @@ C(d,T,beta)^n tau^(n/2) times the input Bol norms, without a logarithmic
 factor or a small-diameter condition. This uniform positive-diameter
 estimate will pass to the explicit zero-radius surface expression.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

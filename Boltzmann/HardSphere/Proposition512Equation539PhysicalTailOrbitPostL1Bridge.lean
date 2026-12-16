@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
-import Boltzmann.HardSphere.Proposition512Equation539PostL1Orbit
-import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailOrbitCovarianceBoundary
+public import Boltzmann.HardSphere.Proposition512Equation539PostL1Orbit
+public import Boltzmann.HardSphere.Remark513Equation515ChartConjugation
 
 /-!
 # The regular physical tail-orbit bridge to equation (5.39)
@@ -27,6 +29,8 @@ Only the regular branch is treated here.  No signed-error, upper-error, or
 actual recurrence-error statement is asserted.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -40,7 +44,7 @@ noncomputable section
 
 /-- Finite products of phase-space volume are sigma-finite on every
 molecule non-root carrier. -/
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+noncomputable instance moleculeNonrootVolume_sigmaFinite
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by

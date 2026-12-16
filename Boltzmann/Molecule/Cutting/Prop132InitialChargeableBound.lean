@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperLoopCharge
-import Boltzmann.Molecule.Cutting.Prop132LabelAccounting
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperLoopCharge
+public import Boltzmann.Molecule.Cutting.Prop132LabelAccounting
 
 /-!
 # Charging every initially eligible label on the same complete upper Run
@@ -9,6 +11,8 @@ label still intact at loop entry is therefore charged when its unique
 actual loss occurs. Exact Run telescoping and empty final upper discharge
 the coverage; the same Run's Four and 33A counts pay the resulting bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

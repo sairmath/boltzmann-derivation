@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14AngularDraw
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Section14AngularDraw
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # Section 14: original signed whole clocks in angular coordinates
@@ -9,6 +11,8 @@ retains it. Their finite product preserves ordinary real volume. The
 actual schedule then restores original atom labels. Arbitrary joint clock
 tests, in particular the entire original domain D, are kept together.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

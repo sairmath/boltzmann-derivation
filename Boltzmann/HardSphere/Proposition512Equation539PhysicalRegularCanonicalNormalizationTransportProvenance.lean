@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance
-import Boltzmann.Molecule.Remark513OrbitTransport
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance
+public import Boltzmann.Molecule.Remark513OrbitTransport
 
 /-!
 # Canonical normalization transport for the regular paper-root support bridge
@@ -26,6 +28,8 @@ In particular, this module proves no realized-support coverage, no
 source-to-target Penrose-block identification, no placement integral
 transport, and no new post-`L1` analytic interchange.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

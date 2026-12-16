@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopOSiteTransfer
+module
+
+public import Boltzmann.Molecule.Section14FixedTopOSiteTransfer
 
 /-!
 # The O-site cut at every top configuration (node B4)
@@ -19,6 +21,8 @@ the complete source state recovered before the test. Proof: the cut direction
 (`cut_freeTop`, `cut_leafBottom`) and the reverse direction
 (`recovered_of_outputs`) of `Section14FixedTopOSiteTransfer`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

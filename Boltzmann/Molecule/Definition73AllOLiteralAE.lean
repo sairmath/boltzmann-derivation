@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AllOFullRegularMeasure
-import Boltzmann.Molecule.Definition73ActualLiteralAE
-import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
+module
+
+public import Boltzmann.Molecule.Definition73AllOFullRegularMeasure
+public import Boltzmann.Molecule.Definition73ActualLiteralAE
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
 
 /-!
 # Actual complete-input domination through all-O deletion
@@ -17,6 +19,8 @@ an arbitrary deleted-clock observable is not claimed to descend.
 Regular-only scope: no unrestricted Delta, fixed-end cutting, physical
 acceptance or full numbered closure. See docs/ALL_O_OBSERVED_INPUT_C539.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,7 +82,7 @@ theorem definition73FullLiteralInput_stateTransport_of_regular_mem_domain
     deletion.definition73RealAssociatedStateTransport_mem_realAssociatedTimeDomain tau state intime
   rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
     definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
-    if_pos intime, if_pos targetTime,
+    ite_eq_left intime, ite_eq_left targetTime,
     deletion.definition73FullRealAssociatedStateTransport_allEdge,
     deletion.definition73BottomPhaseRestriction_stateTransport_of_regular
       presentations epsilon state regular]
@@ -108,7 +112,7 @@ theorem definition73FullLiteralInput_stateTransport_ae_le
   · exact le_of_eq (deletion.definition73FullLiteralInput_stateTransport_of_regular_mem_domain
       full lowest labels tau fA epsilon first sourcePresentations input regular intime).symm
   · have sourceZero : SourceInput input = 0 := by
-      rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight, if_neg intime]
+      rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight, ite_eq_right intime]
     rw [sourceZero]
     exact literalNonnegative deletion.target_wellFormed TargetFull TargetLowest MappedLabels
       tau fA MappedFactor positive (Transport input)

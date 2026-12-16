@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodThree
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodFour
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodThree
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodFour
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodB
 
 /-!
 # The whole physical native good counter survives the same free replay
@@ -11,6 +13,8 @@ reader handles original 33B. With no 44 piece, every good native step is
 therefore good in the literal original list. Counting the very same map
 proves the full goodCount bound, not only a raw pair-count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

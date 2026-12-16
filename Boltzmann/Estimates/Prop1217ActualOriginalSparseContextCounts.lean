@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
-import Boltzmann.Estimates.Prop1217ActualOriginalSparseCellGood
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseContextGoodCount
+public import Boltzmann.Estimates.Prop1217ActualOriginalSparseCellGood
 
 /-!
 # Actual analytic component counts on original sparse cells
@@ -10,6 +12,8 @@ cell, occupied slots inject into actual good components and the Four
 count is exactly the recorded one.  Hence the analytic good/Four gain
 dominates the sparse gain on this same branch and actual history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyRelativeSelection
-import Boltzmann.Molecule.Cutting.ToySelectedState
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyRelativeSelection
+public import Boltzmann.Molecule.Cutting.ToySelectedState
 
 /-!
 # Section 11: selecting the next region in a surviving forest
@@ -9,6 +11,8 @@ Lemma 11.16 is applied to an actual component, using the unchanged port
 forms and marked atom carrier of that component. Its no-bottom property
 then lifts to the complete surviving forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

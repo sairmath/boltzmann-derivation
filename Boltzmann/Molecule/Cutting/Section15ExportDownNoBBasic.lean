@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.HardSphere.TruncatedDynamics
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.HardSphere.TruncatedDynamics
 
 /-!
 # Section 15 DOWN exports: two ways a leaf is not a `{33B}` molecule
@@ -22,6 +24,8 @@ leaves need a separate argument:
 
 Nonclaims: no tree, inventory, classification or gain is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

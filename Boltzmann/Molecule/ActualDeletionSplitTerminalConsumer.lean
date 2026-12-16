@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalLiteralIntegral
-import Boltzmann.Molecule.Definition73ODeletionLiteralIntegral
-import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+module
+
+public import Boltzmann.Molecule.ActualTerminalLiteralIntegral
+public import Boltzmann.Molecule.Definition73ODeletionLiteralIntegral
+public import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 
 /-!
 # One actual O-deletion followed by branch-dependent complete cut trees
@@ -23,6 +25,8 @@ claimed to descend. There is no indicator-profile convergence argument.
 The result is a concrete bounded operation consumer, not arbitrary deletion
 traces, canonical terminal-kernel identification or full P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

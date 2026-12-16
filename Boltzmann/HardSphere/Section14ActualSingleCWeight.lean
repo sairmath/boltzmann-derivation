@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualSingleCBody
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
-import Boltzmann.HardSphere.Section5MarkedActualGeometricProduct
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCBody
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+public import Boltzmann.HardSphere.Section5MarkedActualGeometricProduct
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
 
 /-!
 # The actual single-C native weight and its active scattering trajectory
@@ -20,6 +22,8 @@ has the original C serial output on every reconstructed line. The signed
 operator retains its same geometric fibers and the whole density. This is
 the single-C predecessor of the actual I3 retained-row readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

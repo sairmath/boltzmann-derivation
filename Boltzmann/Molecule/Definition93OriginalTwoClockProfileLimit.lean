@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93PositionPairProfileApproximation
-import Boltzmann.Molecule.Definition93OriginalTwoClockSignedTransport
+module
+
+public import Boltzmann.Molecule.Definition93PositionPairProfileApproximation
+public import Boltzmann.Molecule.Definition93OriginalTwoClockSignedTransport
 
 /-!
 # The original two-position residual profile limit
@@ -18,6 +20,8 @@ endpoint phases and signed clocks remain fixed in this local theorem.
 No limit exchange with time or perpendicular-velocity integration, no
 velocity-output disintegration or opposed C/C source identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

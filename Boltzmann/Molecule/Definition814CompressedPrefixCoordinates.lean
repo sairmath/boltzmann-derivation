@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
-import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73CausalHistoryIncoming
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+public import Boltzmann.Molecule.Definition814ConsumedMaskScheduleGrouping
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73CausalHistoryIncoming
 
 /-!
 # Causal coordinates omitting exactly the consumed original output branches
@@ -23,6 +25,8 @@ not an original-source marginal, clock law, kernel equality, contact-support
 assertion or fixed-end cut composition. Empty masks, both consumed branches,
 empty prefixes, empty atom carriers and every natural dimension are allowed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

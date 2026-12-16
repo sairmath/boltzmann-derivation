@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72SingleLayerLineDecoding
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+module
+
+public import Boltzmann.HardSphere.Proposition72SingleLayerLineDecoding
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
 
 /-!
 # The complete original line decoder on the existing actual temporal cuts
@@ -11,6 +13,8 @@ maps are constructed from actual cut-code equality, including induced
 empty lines. Crossing bonds use their actual cut-end forms. This supplies
 the complete line maps needed for the adjacent-cut matching decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

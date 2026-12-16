@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualTreeSeries
+module
+
+public import Boltzmann.Estimates.Section14ActualTreeSeries
 
 /-! # Proposition 14.4 and the P14.5 tail: Bol-norm control of the actual original tree series -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

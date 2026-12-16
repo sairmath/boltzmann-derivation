@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588FixedEndPieceClassObstruction
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
+module
+
+public import Boltzmann.HardSphere.Equation588FixedEndPieceClassObstruction
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
 
 /-!
 # Exact ordinary-cut recovery of a selected Definition-5.11 class
@@ -24,6 +26,8 @@ This concerns one selected source piece and this actual candidate. It does
 not descend gluing to a source-product quotient, prove a weighted sum
 identity, or identify the ordinary submolecule with Definition-8.3 cutting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalPositionLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalPositionLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Actual fixed-TOP weighted output with its own sharp ambient norm
@@ -25,6 +27,8 @@ Only this legal top1 weighted external-position case is addressed. No
 input source L1, finite-source or source-law premise, arbitrary Borel trace,
 other-slot/pair law, unrestricted Delta or full P9.2/Section6 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -159,7 +163,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

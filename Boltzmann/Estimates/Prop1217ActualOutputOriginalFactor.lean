@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
 
 /-!
 # The SAME original raw-link factor on an actual cut output
@@ -10,6 +12,8 @@ of both labelings. The full printed factor relation and each explicitly
 chosen original boundary convention are consequently unchanged. This
 does not assert that cross-side links belong to either standalone output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

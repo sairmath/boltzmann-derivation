@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionAdmissibleNormalization
+module
+
+public import Boltzmann.Molecule.ODeletionAdmissibleNormalization
 
 /-!
 # Isomorphism invariance of the O-deletion domain
@@ -7,6 +9,8 @@ The exact local domain of Definition-3.10 O-deletion depends only on atom
 kinds, edge forms, and side-resolved incidence.  All three are preserved and
 reflected by a complete molecule-data isomorphism.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

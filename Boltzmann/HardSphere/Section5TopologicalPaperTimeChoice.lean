@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEPaperTimeChoice
-import Boltzmann.HardSphere.Section5TopologicalPaperWeight
-import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPaperTimeChoice
+public import Boltzmann.HardSphere.Section5TopologicalPaperWeight
+public import Boltzmann.HardSphere.Section5TopologicalInteractionTimeRigidity
 
 /-!
 # Genuine governing histories and choice-independent actual paper weight
@@ -12,6 +14,8 @@ Independent physical input genericity then proves that all genuine O-time
 realizations have the same times on ONE original-input conull set. Thus the
 full three-factor raw paper weight agrees with every genuine realization.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -90,7 +94,7 @@ theorem ae_paperWeight_eq_atRealization :
   intro times
   have existsTimes : Nonempty
       (PaperOverlapTimeRealization M boundary hd positive Lambda Gamma tau initial indexing) := ⟨times⟩
-  rw [paperWeight, dif_pos existsTimes]
+  rw [paperWeight, dite_eq_left existsTimes]
   unfold paperWeightAtRealization
   rw [same (Classical.choice existsTimes) times]
 

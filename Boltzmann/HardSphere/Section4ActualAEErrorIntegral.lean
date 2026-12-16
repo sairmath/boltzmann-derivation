@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualAEEquation411
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+module
+
+public import Boltzmann.HardSphere.Section4ActualAEEquation411
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
 
 /-!
 # Actual integrability and L1 bounds for the error in (4.12)
@@ -15,6 +17,8 @@ The two actual transports contract the signed L1 norm. Their difference
 bounds the error norm by twice the input norm, the sector estimate needed
 before ordered layer iteration and the grand-canonical tail argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

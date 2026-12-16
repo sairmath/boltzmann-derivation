@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Positive-radius relative-velocity boundaries of the actual contact surface
@@ -17,6 +19,8 @@ slot-zero contact surface, including its actual flux and signed clock.
 No two-contact lift, original-source frontier, finite source, profile
 convergence, physical fixed-fiber or splitting-selection law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,7 +48,7 @@ def velocityBoundary {d : ℕ} (r : ℝ) : Set (ContactJoint d) :=
 private theorem measurableSet_velocityBoundary {d : ℕ} (r : ℝ) :
     MeasurableSet (velocityBoundary (d := d) r) := by
   unfold velocityBoundary
-  simp only [Set.setOf_or]
+  simp only [Set.ofPred_or]
   repeat' apply MeasurableSet.union
   all_goals exact measurableSet_eq_fun (by fun_prop) measurable_const
 
@@ -122,7 +126,7 @@ theorem native_coordinate_boundary_eq_zero
         ((Prod.snd ⁻¹' Metric.sphere (0 : ↥K) r) ∪
           ((normalPerpendicularChart 0 omega) ⁻¹' Metric.sphere (0 : Velocity d) r)) := by
     ext p
-    simp only [Set.mem_setOf_eq, Set.mem_union, Set.mem_preimage, Metric.mem_sphere,
+    simp only [Set.mem_ofPred_eq, Set.mem_union, Set.mem_preimage, Metric.mem_sphere,
       dist_zero_right, Real.norm_eq_abs, normalPerpendicularChart_apply, zero_add]
   change mu _ = 0
   rw [sets]

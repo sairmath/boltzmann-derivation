@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeCapsBridge
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeCapsBridge
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
 
 /-!
 # Section 15 tree, file 12: the per-class assembly (statements)
@@ -46,6 +48,8 @@ statement; it is proved in `Section15QuantitativeTreeAssembly`.
 Nonclaims: neither premise is proved here; nothing about the Section 9.2
 rate, Proposition 6.3 or equation (3.20) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

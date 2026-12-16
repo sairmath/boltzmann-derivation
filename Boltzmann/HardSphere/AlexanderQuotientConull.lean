@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderQuotientMeasure
-import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientMeasure
+public import Boltzmann.HardSphere.AlexanderOrdinaryFiniteWindowDomain
 
 /-!
 # Conullness for the actual quotient volume
@@ -22,6 +24,8 @@ Conullness, category, full-domain openness and flow preservation remain
 separate assertions. Dimension `2 <= d` is retained exactly where actual
 global original existence is used to include the free witness in the core.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

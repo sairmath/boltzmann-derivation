@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
-import Boltzmann.HardSphere.AlexanderPrescribedReductionCollisionCount
+module
+
+public import Boltzmann.HardSphere.AlexanderClosedIncomingEventEquiv
+public import Boltzmann.HardSphere.AlexanderPrescribedReductionCollisionCount
 
 /-!
 # Appending one fresh atom to a genuinely represented collision prefix
@@ -20,6 +22,8 @@ topological reduction, select a governing atom, or assert any transition
 law for an oracle-selected history view. All old reduction and induced
 submolecule hypotheses remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ def freshClosedCollisionRetainedAtomEmbedding
   by_cases firstTerminal : first.time = T
   · by_cases secondTerminal : second.time = T
     · exact Subtype.ext (firstTerminal.trans secondTerminal.symm)
-    · simp only [assign, dif_pos firstTerminal, dif_neg secondTerminal] at values
+    · simp only [assign, dite_eq_left firstTerminal, dite_eq_right secondTerminal] at values
       apply False.elim
       apply fresh
       rw [values]
@@ -112,14 +116,14 @@ def freshClosedCollisionRetainedAtomEmbedding
         ⟨second.time, second.collisionAt,
           lt_of_le_of_ne second.time_mem_window.2 secondTerminal⟩).2
   · by_cases secondTerminal : second.time = T
-    · simp only [assign, dif_neg firstTerminal, dif_pos secondTerminal] at values
+    · simp only [assign, dite_eq_right firstTerminal, dite_eq_left secondTerminal] at values
       apply False.elim
       apply fresh
       rw [← values]
       exact (incoming
         ⟨first.time, first.collisionAt,
           lt_of_le_of_ne first.time_mem_window.2 firstTerminal⟩).2
-    · simp only [assign, dif_neg firstTerminal, dif_neg secondTerminal] at values
+    · simp only [assign, dite_eq_right firstTerminal, dite_eq_right secondTerminal] at values
       apply Subtype.ext
       exact congrArg (fun event : AlexanderIncomingCollisionTime ε γ T => event.1)
         (incoming.injective (Subtype.ext values))
@@ -135,7 +139,7 @@ theorem freshClosedCollisionRetainedAtomEmbedding_terminal
     (reduction.freshClosedCollisionRetainedAtomEmbedding realization gap atom fresh event).1 =
       atom := by
   simp only [freshClosedCollisionRetainedAtomEmbedding, Function.Embedding.coeFn_mk,
-    dif_pos terminal]
+    dite_eq_left terminal]
 
 /-- Each old closed-prefix event keeps its literal retained ambient atom
 after enlarging the observation window and inserting the fresh atom. -/
@@ -150,7 +154,7 @@ theorem freshClosedCollisionRetainedAtomEmbedding_earlier
       (reduction.closedCollisionRetainedAtomEmbedding realization event).1 := by
   have earlier : event.1 ≠ T := (event.time_mem_window.2.trans_lt gap.1).ne
   simp only [freshClosedCollisionRetainedAtomEmbedding, Function.Embedding.coeFn_mk,
-    CollisionOccurrenceOn.time, dif_neg earlier]
+    CollisionOccurrenceOn.time, dite_eq_right earlier]
   rfl
 
 private def freshClosedCollisionTimeSetEquiv (ε : ℝ)

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedInputQNaturality
-import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedMoleculeRecovery
+module
+
+public import Boltzmann.Molecule.AssociatedInputQNaturality
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedMoleculeRecovery
 
 /-!
 # Actual associated-input recovery for an equation-(5.88) marked cut
@@ -22,6 +24,8 @@ The retained fixed marks are not discarded. No dynamics, support identity,
 integrability, full associated-integral covariance or weighted (5.88)
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

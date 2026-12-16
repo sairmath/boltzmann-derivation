@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
-import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
+module
+
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+public import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
 
 /-!
 # Freshening preserves the complete literal initial forest
@@ -23,6 +25,8 @@ class, not an asserted equality to an unfreshened candidate. No arbitrary-
 sequence kernel, full source-class independence, reverse coverage, finite
 root-fiber enumeration, or complete (5.71)/(5.88) identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

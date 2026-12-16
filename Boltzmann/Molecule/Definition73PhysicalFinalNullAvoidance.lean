@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ActualReductionTopNullAvoidance
-import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73ActualReductionTopNullAvoidance
+public import Boltzmann.Molecule.Definition73ActualReductionFinalCoordinates
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
 
 /-!
 # Actual final configurations avoid null sets at generic physical initial data
@@ -31,6 +33,8 @@ theorem, an everywhere exceptional-set exclusion, a measure-preserving
 prescribed flow or the Proposition 7.5 indicator identity. All original
 particles, empty ends, labels and time coordinates are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

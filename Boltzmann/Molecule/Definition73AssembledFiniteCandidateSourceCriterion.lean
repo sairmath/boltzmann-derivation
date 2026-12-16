@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
-import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
-import Boltzmann.Molecule.Definition73AssembledFreeFlightLaw
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+public import Boltzmann.Molecule.Definition73AssembledPhysicalCollisionCatalogue
+public import Boltzmann.Molecule.Definition73AssembledFreeFlightLaw
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # An exact governing-source criterion for the concrete regular C/O assembly
@@ -35,6 +37,8 @@ excludes the query itself, whose path value is incoming: this theorem does
 NOT identify terminal outgoing germs or the original closed event graphs.
 Query zero, negative excluded atom times and isolated lines are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionWordBranch
-import Mathlib.Topology.Algebra.InfiniteSum.Basic
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordBranch
+public import Mathlib.Topology.Algebra.InfiniteSum.Basic
 
 /-!
 # Exact restricted fibers of actual collision words
@@ -20,6 +22,8 @@ flow fiber, measurable support, chronological partition, or chosen-flow
 coverage is substituted for this literal restricted branch fiber. All
 original line coordinates, including untouched complements, are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Physical canonical recovery of either literal disjoint-union summand
@@ -18,6 +20,8 @@ coproduct injections, including atom-free lines and empty summands.
 No exact-F, connectivity, root or count premise is added.  This binary
 recovery alone does not identify an arbitrary iterated canonical decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

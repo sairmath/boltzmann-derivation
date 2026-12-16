@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ThreeC
-import Boltzmann.Molecule.Cutting.Prop1213Bounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeC
+public import Boltzmann.Molecule.Cutting.Prop1213Bounds
 
 /-!
 # Selected S2 lines supply capture and partner separation
@@ -14,6 +16,8 @@ This supplies capture, Y closure and separation for the original partner
 consumer. It does not produce endpoints outside thin-D, a crossing bond,
 a cleanup run, a cycle/stem route or the complete S3 connection bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

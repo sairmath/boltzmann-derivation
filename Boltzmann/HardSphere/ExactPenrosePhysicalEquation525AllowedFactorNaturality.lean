@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
 
 /-!
 # Factorwise naturality of the equation-(5.25) `AL(F)` multiplier
@@ -21,6 +23,8 @@ contexts remain explicit.  No created-target reconstruction, equation-(5.25)
 bijection, or global operator-series identity is asserted without the
 separate hypotheses already required by the imported modules.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

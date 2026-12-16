@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixTraversalCoverage
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixEdgeArity
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixTraversalCoverage
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixEdgeArity
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # Proved line paths of the actual all-particle prescribed prefix
@@ -16,6 +18,8 @@ Only original line-path and parent-acyclicity laws are assumed. Neither
 target path nor target acyclicity nor physical realization is assumed.
 Layers, initial links and actual incoming trajectory pieces remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

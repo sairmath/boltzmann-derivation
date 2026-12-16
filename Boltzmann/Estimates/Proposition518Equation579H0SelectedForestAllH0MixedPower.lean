@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate
 
 /-!
 # Direct all-`H0` selected-forest mixed-power compression
@@ -41,6 +43,8 @@ interchange, or cumulant representation.  The threshold depends on the fixed
 `rho`, so it is not uniform in `rho`; `targetRate` is not assumed positive, so
 no decay claim is made.  Proposition 5.18 and Theorem 1 remain downstream.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -562,7 +566,7 @@ theorem
       by_cases hcandidate :
           ((equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F).1.Nonempty
-      · simp only [hcandidate, if_pos]
+      · simp only [hcandidate, ite_eq_left]
         exact congrArg
           (fun factor ↦ factor *
             q ^ ((equation579UnorderedPenroseSpecification H1).selected

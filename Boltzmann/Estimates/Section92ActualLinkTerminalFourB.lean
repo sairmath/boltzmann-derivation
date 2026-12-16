@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkTerminalReadingB
-import Boltzmann.Estimates.Section92ActualTerminalFourCertificateB
-import Boltzmann.Estimates.Section92ActualLinkReadOnceB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkTerminalReadingB
+public import Boltzmann.Estimates.Section92ActualTerminalFourCertificateB
+public import Boltzmann.Estimates.Section92ActualLinkReadOnceB
 
 /-!
 # A first `{4}` good only through an initial link, at the terminal of the fold
@@ -47,6 +49,8 @@ The once-gain count `paid` of the empty ends is a premise of
 `exists_weighted_terminal_extended_transfer_and_boundB`; it fails for a leaf
 with an atom-free initial-link tree (`Section92ActualLinkDeficitAbsorptionB`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -876,7 +880,7 @@ theorem extendedTerminalAssignmentB_le_canonicalB (output : PerLeafCore constant
     (extendedTerminalAssignmentB output leaf select noTwo).terminalFactor original ≤
       (canonicalTerminalAssignmentB output leaf select noTwo).terminalFactor original := by
   rw [extendedTerminalAssignmentB_terminalFactor]
-  exact mul_le_of_le_one_right' (Finset.prod_le_one' fun l _ =>
+  exact mul_le_of_le_one_right' (Finset.prod_le_one fun l _ =>
     linkFactorB_le_one output leaf positive small l original)
 
 /-- The terminal factor of the extended assignment is at most that of the
@@ -893,7 +897,7 @@ theorem extendedTerminalAssignmentB_le_linkB (output : PerLeafCore constants inp
         linkFactorB output leaf l₀ original := by
   rw [extendedTerminalAssignmentB_terminalFactor, ← Finset.mul_prod_erase _ _ member]
   refine mul_le_mul' le_rfl ?_
-  exact mul_le_of_le_one_right' (Finset.prod_le_one' fun l _ =>
+  exact mul_le_of_le_one_right' (Finset.prod_le_one fun l _ =>
     linkFactorB_le_one output leaf positive small l original)
 
 end Links

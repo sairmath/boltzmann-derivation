@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualHistoryPhysicalWordBranch
+module
+
+public import Boltzmann.Molecule.ActualHistoryPhysicalWordBranch
 
 /-!
 # A measurable finite choice of the exact history-filter physical branches
@@ -10,6 +12,8 @@ no all-pair source or disjointness of the original word domains is assumed.
 The original bounded-word catalogue remains the existing one, to be
 supplied by the actual prescribed atom-count theorem in the flow consumer.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -72,7 +76,7 @@ theorem definition73HistoryPhysicalWordChoice_eq_admitted
       by_cases member : initial ∈ (definition73HistoryPhysicalWordBranch
           he rule labels initialClock queryClock word []).source
       · refine ⟨word, List.mem_cons_self, member, ?_⟩
-        simp only [definition73HistoryPhysicalWordChoice, if_pos member]
+        simp only [definition73HistoryPhysicalWordChoice, ite_eq_left member]
       · have tailCovered : ∃ other ∈ words, initial ∈
             (definition73HistoryPhysicalWordBranch
               he rule labels initialClock queryClock other []).source := by
@@ -83,7 +87,7 @@ theorem definition73HistoryPhysicalWordChoice_eq_admitted
           · exact ⟨other, inTail, source⟩
         obtain ⟨other, inTail, source, selected⟩ := ih tailCovered
         refine ⟨other, List.mem_cons_of_mem word inTail, source, ?_⟩
-        simpa only [definition73HistoryPhysicalWordChoice, if_neg member] using selected
+        simpa only [definition73HistoryPhysicalWordChoice, ite_eq_right member] using selected
 
 end
 

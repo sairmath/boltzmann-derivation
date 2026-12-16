@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialGainDecoration
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.InitialGainDecoration
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Corrected bottom support for initial-gain sources
@@ -10,6 +12,8 @@ conditions are the existing ones. Empty gain sets recover the old predicate.
 The predicates below are used by the corrected Section 5 source construction;
 they do not assert that an arbitrary decorated molecule is a regular source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

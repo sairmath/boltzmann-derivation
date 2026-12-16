@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopSerialVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSerialVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual fixed-TOP serial-velocity logarithmic gain
@@ -27,6 +29,8 @@ and the retained-TOP source are unchanged. No bottom-source identification,
 assumed source law/L1/finite-source mass, own-norm trace, other pair,
 unrestricted Delta or full P9.2/Section6 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

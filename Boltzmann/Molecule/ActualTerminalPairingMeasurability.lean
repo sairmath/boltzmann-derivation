@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalDistributionRealization
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
-import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
+module
+
+public import Boltzmann.Molecule.ActualTerminalDistributionRealization
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+public import Boltzmann.Molecule.Definition73FixedProfileFluxKernel
 
 /-!
 # Joint measurability of the actual complete-terminal real profile test
@@ -13,6 +15,8 @@ Every real scale is allowed. Canonical normed bumps discharge the two
 profile-measurability inputs by their proved continuity; no new analytical
 premise is needed by that caller. This is not an integrability or limit law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

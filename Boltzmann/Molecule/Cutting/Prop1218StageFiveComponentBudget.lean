@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveCycleOutside
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionReselect
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveCycleOutside
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionReselect
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
 
 /-!
 # Ordinary component balance on the same complete upper cycle
@@ -12,6 +14,8 @@ recorded whole-component suffix preserves exactly the boundary components
 with at least two marks. Unrelated original components remain unchanged.
 These actual components yield the ordinary balance in (13.10).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem p1218_stageFive_cycle_component_budget
     have law := p1218_boundary_degree_law path acyclic regular noTwo hbond (U := U)
       forest noReverse bS bNonempty bConnected (qP q hq)
     change M.degreeIn P q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-    rw [if_pos hq] at law
+    rw [ite_eq_left hq] at law
     omega
   have boundarySurvival (q : M.Atom) (hq : q ∈ Q) : q ∈ T ↔ q ∈ F := by
     have survives := p1218_stageFive_singleTrace_survives_iff path dtrace

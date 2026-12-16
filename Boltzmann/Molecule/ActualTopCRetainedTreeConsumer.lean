@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.SmallRetainedCutEvaluator
-import Boltzmann.Molecule.ActualTopCFixedRefinement
-import Boltzmann.Molecule.ActualTopCJointNativeSource
-import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
+module
+
+public import Boltzmann.Molecule.SmallRetainedCutEvaluator
+public import Boltzmann.Molecule.ActualTopCFixedRefinement
+public import Boltzmann.Molecule.ActualTopCJointNativeSource
+public import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 
 /-!
 # Actual original input through the whole small fixed-subtree recursion
@@ -13,6 +15,8 @@ original observable is recovered only afterward. No subtree source premise
 or new assumption record occurs. Complete-component chronological linkage
 and the general mixed operation word remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

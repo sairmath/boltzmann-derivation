@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedConsumedBranchEquiv
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualFixedConsumedBranchEquiv
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Actual fixed-child partial vector law on its own STAR and clock carrier
@@ -18,6 +20,8 @@ fixed inner substitution needed by the existing common joint profile limit.
 Every unconsumed vector/radial/contact factor stays inside the test; this
 partial measure alone is not the completed child operator or full P8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,15 +48,15 @@ local notation "BF" => VectorPhaseBlocksOnSide data wf selection d true
 local notation "CX" => FixedConsumedBranch data wf selection p → PhasePoint d
 local notation "TX" => Definition73RealAtomTimes (Fixed)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance untouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
+instance untouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance clockVolume_sigmaFinite : SigmaFinite (volume : Measure TX) := by
+instance clockVolume_sigmaFinite : SigmaFinite (volume : Measure TX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

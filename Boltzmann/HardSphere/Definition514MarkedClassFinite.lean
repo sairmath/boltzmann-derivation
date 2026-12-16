@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514RetainedClassEligibility
-import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.HardSphere.Definition514RetainedClassEligibility
+public import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # Finiteness of the original fixed-root marked class carrier
@@ -22,6 +24,8 @@ quotient, normalized marking, cardinality hypothesis, or legacy/corrected
 predicate identification is introduced. This is a finiteness statement, not
 an identification of raw orbit weights or a proof of (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

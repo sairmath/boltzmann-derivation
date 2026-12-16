@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # The actual LAST-C two-original-clock gain at the current free state
@@ -17,6 +19,8 @@ volume. No matching, source-support transfer, classification or all-word
 gain is assumed. The estimate is valid for every real upsilon; the paper's
 fixed positive upsilon is a special case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,7 +114,7 @@ theorem stepKernel_original_external_clock_unit_bound
     · apply MeasurableSet.inter
       · change MeasurableSet {original : Definition73AllEdgeRealAssociatedVariables d
           source.incidence | ∀ edge, ‖(original.1 edge).2‖ ≤ L}
-        simp only [Set.setOf_forall]
+        simp only [Set.ofPred_forall]
         exact MeasurableSet.iInter fun edge => measurableSet_le
           (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
       · exact measurableSet_le

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
-import Boltzmann.Molecule.Cutting.Section15TransProposition156
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
+public import Boltzmann.Molecule.Cutting.Section15TransProposition156
 
 /-!
 # Actual MAINTRUP core counts from the literal source prefix
@@ -11,6 +13,8 @@ the initial upper invariant and removal of the original upper seed.
 The count concerns the actual source executor and original NoTwo is
 transported to its outputs. Physical Y1 and physical goodness remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

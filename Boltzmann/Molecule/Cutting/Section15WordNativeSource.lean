@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15WordCollisionBound
-import Boltzmann.Molecule.Cutting.Section15ComponentNativeSource
+module
+
+public import Boltzmann.HardSphere.Section15WordCollisionBound
+public import Boltzmann.Molecule.Cutting.Section15ComponentNativeSource
 
 /-!
 # Native all-case gain for a genuine nongrid word component
@@ -13,6 +15,8 @@ the chosen closed layer horizon may be larger. No positive prescribed
 source at a nongrid horizon, target E certificate, or Q-to-E implication
 is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

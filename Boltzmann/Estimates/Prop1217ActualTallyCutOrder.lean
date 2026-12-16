@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
-import Boltzmann.Molecule.Cutting.Prop124
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
+public import Boltzmann.Molecule.Cutting.Prop124
 
 /-!
 # The actual free-first tree and chronology of a recorded tally
@@ -10,6 +12,8 @@ the empty residue of a complete tally. Its support, disjoint cuts and
 chronology are proved from the recorded chain, rather than supplied as
 an independent order or a prior-atom witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

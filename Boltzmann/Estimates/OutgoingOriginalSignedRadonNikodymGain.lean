@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalBoundaryDensity
-import Boltzmann.Estimates.OutgoingOriginalOFunctionalBound
-import Boltzmann.Estimates.OutgoingOriginalCFunctionalBound
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalBoundaryDensity
+public import Boltzmann.Estimates.OutgoingOriginalOFunctionalBound
+public import Boltzmann.Estimates.OutgoingOriginalCFunctionalBound
 
 /-!
 # Signed original all-bottom boundary RN logarithmic gains
@@ -28,6 +30,8 @@ finite marginal mass or ambient essential-input restriction premise.
 This is the original regular-source RN output, not an identification of
 every physical conditional fiber or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

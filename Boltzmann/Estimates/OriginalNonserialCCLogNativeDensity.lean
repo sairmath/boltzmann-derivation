@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCBoundedNativeDensity
-import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCBoundedNativeDensity
+public import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
 
 /-!
 # A coefficient-one logarithmic bound for the actual original native density
@@ -23,6 +25,8 @@ RN identification is native-volume AE. No physical prescribed-fiber law,
 ambient essential-input transfer or full Proposition 9.3 claim is made.
 No global L1, finite mass or additional source-law premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

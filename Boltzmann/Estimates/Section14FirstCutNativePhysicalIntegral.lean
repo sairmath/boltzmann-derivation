@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutNativeTopPhysicalSource
-import Boltzmann.Estimates.Section14FirstCutNativeRemainderIntegral
+module
+
+public import Boltzmann.Estimates.Section14FirstCutNativeTopPhysicalSource
+public import Boltzmann.Estimates.Section14FirstCutNativeRemainderIntegral
 
 /-!
 # SAME full physical Q in the actual native first-cut integral
@@ -11,6 +13,8 @@ chooses every copied phase before the remainder integral. Only the
 proved original complement chart and genuine free step law are used.
 This is the native source consumed by physical14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,18 +84,18 @@ private def copied (root : FixedTopPhase d data.incidence) (free : SF) :
 
 private theorem measurable_copied (root : FixedTopPhase d data.incidence) :
     Measurable (copied (d := d) data wf schedule last fixedAreTop root) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact (measurable_pi_apply (generalCutOutputFixedEdge data wf selection false edge)).comp
     ((measurable_generalCutFixedPhaseFromFree data wf selection d
       (fixedTopToAllFixed data fixedAreTop root)).comp
         ((measurable_definition73RestrictStarPhase d (Free)).comp measurable_fst))
 
-private instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance other_sigmaFinite :
+instance other_sigmaFinite :
     SigmaFinite (volume : Measure (OtherPhase data wf schedule last d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

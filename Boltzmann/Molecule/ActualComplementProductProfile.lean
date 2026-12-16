@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualConsumedResidualSlice
-import Boltzmann.Molecule.Definition73ProductResidualProfile
+module
+
+public import Boltzmann.Molecule.ActualConsumedResidualSlice
+public import Boltzmann.Molecule.Definition73ProductResidualProfile
 
 /-!
 # Constructed product profiles on the actual complementary residual space
@@ -22,6 +24,8 @@ can feed the complementary inverse-slice limit directly. No vector/history
 source identity, radial change of variables, or physical Delta is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

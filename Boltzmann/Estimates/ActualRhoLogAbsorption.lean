@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ProjectedClockLogLoss
+module
+
+public import Boltzmann.Estimates.ProjectedClockLogLoss
 
 /-!
 # Scalar absorption of the actual feedback and crossing losses
@@ -17,6 +19,8 @@ No molecule, source law, clock-volume bound or full Proposition9.8
 conclusion is assumed or asserted here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

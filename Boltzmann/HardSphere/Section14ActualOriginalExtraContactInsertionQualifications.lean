@@ -1,17 +1,19 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.HardSphere.AlexanderGlobalConstruction
-import Boltzmann.HardSphere.Section15ActualCollisionHistory
-import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.AssociatedReductionOverlapPair
-import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
-import Boltzmann.Molecule.ActualContactOInsertion
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.HardSphere.AlexanderGlobalConstruction
+public import Boltzmann.HardSphere.Section15ActualCollisionHistory
+public import Boltzmann.Molecule.ComponentRestrictionAssociatedHistory
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AlmostEverywhereAssembledReduction
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.AssociatedReductionOverlapPair
+public import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
+public import Boltzmann.Molecule.ActualContactOInsertion
 
 /-!
 # Original extra contacts supply the actual O-insertion qualifications
@@ -38,6 +40,8 @@ These are produced qualifications, not a target regularity, BODY, majorant,
 prescribed-flow matching or integral premise. The signed residual estimate
 and its complete original Q remain the subsequent consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -274,7 +278,7 @@ private theorem physicalInitial_quasiMeasurePreserving {ell d : ℕ}
     (M : Definition57OneLayerMolecule ell) (tau : PositiveLayerWidth)
     (schedule : M.molecule.data.incidence.Definition73AtomLinearization)
     (presentations : M.molecule.data.incidence.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
-    Measure.QuasiMeasurePreserving (physicalInitial M (d := d) tau)
+    MeasureTheory.QuasiMeasurePreserving (physicalInitial M (d := d) tau)
       ((schedule.definition73ScheduledRegularJointMeasure presentations epsilon).restrict
         {state | state.2 ∈ definition73RealAssociatedTimeDomain M.molecule.data.layers tau}) volume := by
   let domain : Set (Definition73AllEdgeRealAssociatedVariables d M.molecule.data.incidence) :=
@@ -289,7 +293,7 @@ private theorem physicalInitial_quasiMeasurePreserving {ell d : ℕ}
   have same : Fintype.ofFinite M.molecule.data.incidence.BottomEnd =
       Subtype.fintype M.molecule.data.incidence.IsBottomEnd := Subsingleton.elim _ _
   rw [same] at law
-  have bottomQMP : Measure.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
+  have bottomQMP : MeasureTheory.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
     refine ⟨measurable_definition73BottomEndPhaseRestriction.comp measurable_fst, ?_⟩
     rw [law]
     exact Measure.absolutelyContinuous_restrict
@@ -839,7 +843,7 @@ theorem ae_originalTforest_extraContact_insertionQualifications
       M.molecule.wellFormed.linePathWellFormed presentations epsilon)
   have distinctAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' measurableDomain, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       schedule.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         M.molecule.wellFormed.linePathWellFormed presentations (by omega : 0 < d)
         positive M.molecule.data.layers tau

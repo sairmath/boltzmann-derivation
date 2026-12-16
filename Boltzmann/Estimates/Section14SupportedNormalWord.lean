@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SupportedCausalNormal
+module
+
+public import Boltzmann.Estimates.Section14SupportedCausalNormal
 
 /-!
 # The actual supported normal Two/Three word keeps each Three time factor
@@ -12,6 +14,8 @@ no target bound/allocation/source identity is assumed. Consumer: the
 normal-factor part of14.28/P6.1 and its all-normal branch. Identifying the
 word with the physical source and mixed33A Gaussian payment remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,14 +143,14 @@ private theorem normal_factory {data : MoleculeData} {wf : data.WellFormed}
     obtain ⟨source, sfinite, joint, readback, bound⟩ := factory d dimension epsilon positive
     refine ⟨source, sfinite, joint, readback, ?_⟩
     intro tau beta _ fixed inputs
-    simpa only [atTwo, if_true] using (bound tau beta fixed inputs).2.2.1
+    simpa only [atTwo, ite_true] using (bound tau beta fixed inputs).2.2.1
   · obtain ⟨one, side, p, factory⟩ := terminal_three_supported_causal_normal tree i.val (threeShape i.val i.property atTwo)
     refine ⟨p, ?_⟩
     intro d dimension epsilon positive
     obtain ⟨source, sfinite, joint, readback, bound⟩ := factory d dimension epsilon positive
     refine ⟨source, sfinite, joint, readback, ?_⟩
     intro tau beta betaPositive fixed inputs
-    simpa only [atTwo, if_false] using (bound tau beta betaPositive fixed inputs).2.2.1
+    simpa only [atTwo, ite_false] using (bound tau beta betaPositive fixed inputs).2.2.1
 
 /-- Actual Two/Three sources integrate their SAME complete supported
 normal-factor word with exact per-component coefficients at every boundary. -/

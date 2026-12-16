@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveEquation
-import Boltzmann.Molecule.Cutting.Prop1218StageSixAlternativeEquation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveEquation
+public import Boltzmann.Molecule.Cutting.Prop1218StageSixAlternativeEquation
 
 /-!
 # An actual native-input splitting in both branches of the original dichotomy
@@ -14,6 +16,8 @@ This constructs a splitting of the native input satisfying the original
 conclusion. It neither proves original Proposition 13.13 nor assembles
 prior physical reductions into this native tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

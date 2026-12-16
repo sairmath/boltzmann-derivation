@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
-import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentProductFlowConjugacy
+public import Boltzmann.HardSphere.Proposition512Equation536CurrentLayerBridge
 
 /-!
 # Exact factorization of a component product-flow fiber
@@ -18,6 +20,8 @@ claim is made here, and no aggregate fiber identity is used to infer a
 termwise statement.  Hence this is a conditional carrier factorization, not
 yet equation (5.59) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

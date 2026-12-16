@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutCompressionBoundary
-import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
-import Boltzmann.HardSphere.Equation588GlobalPortTargetCollision
+module
+
+public import Boltzmann.HardSphere.LayerCutCompressionBoundary
+public import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
+public import Boltzmann.HardSphere.Equation588GlobalPortTargetCollision
 
 /-!
 # Actual merged port-edge equality reflects original edge identity
@@ -16,6 +18,8 @@ including the actual finite candidate implementation. It assumes no edge
 equivalence, reverse kernel law or full incidence isomorphism. Source:
 Definition 3.1, printed pages 25--27, and (5.87)--(5.88), pages 57--58.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

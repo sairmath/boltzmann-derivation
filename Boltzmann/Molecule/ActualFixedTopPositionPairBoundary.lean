@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.Molecule.OriginalWeakVelocityEvent
-import Boltzmann.HardSphere.AffineTimeSphereNullity
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.Molecule.OriginalWeakVelocityEvent
+public import Boltzmann.HardSphere.AffineTimeSphereNullity
 
 /-!
 # Original pair-position boundaries on the actual fixed-top source
@@ -25,6 +27,8 @@ mass, input L1, atom-kind restriction, legal-velocity or boundary premise is
 added. Even equal original edges give an empty positive-radius level.
 These are boundary facts, not yet weighted profile or physical-fiber laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -247,7 +251,7 @@ theorem retainedFixedTopKernel_position_sphere_eq_zero
     bad.indicator (fun _ => 1)
   have hQ : Measurable Q := measurable_const.indicator hbad
   have htop : Measurable top := (topSplit hpath).symm.measurable.comp
-    (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id))
+    (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id))
   have hlines : Measurable (fun pair : PhasePoint d × (ℝ × (PhasePoint d × PhasePoint d)) =>
       Function.update (Function.update (top pair.1)
         owners.1 pair.2.2.1) owners.2 pair.2.2.2) := by fun_prop

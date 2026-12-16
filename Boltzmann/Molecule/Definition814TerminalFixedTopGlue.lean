@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFreeTopSplit
-import Boltzmann.Molecule.Definition814TerminalFreeStepBottomReadback
-import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeTopSplit
+public import Boltzmann.Molecule.Definition814TerminalFreeStepBottomReadback
+public import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
 
 /-!
 # The actual fixed top supplied by a reconstructed free reverse step
@@ -15,6 +17,8 @@ independently defined output kernels. The first native composition retains
 the explicit original-fixed-ends-are-top scope. No support, positive mass,
 fullness or measure identity is assumed; all clocks and empty blocks remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

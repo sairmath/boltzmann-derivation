@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionContactSelector
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+module
+
+public import Boltzmann.Molecule.ActualCollisionContactSelector
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 
 /-!
 # A jointly measurable open-gap exclusion for actual strict contacts
@@ -25,6 +27,8 @@ This is a necessary measurable contact-exclusion condition, not a complete
 E-governing rule, a trajectory realization, a branch partition, or a claim
 that chronological words already describe all selected physical dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,10 +87,10 @@ theorem measurableSet_definition73ActualCollisionOpenGapGate_joint
       definition73ActualCollisionOpenGapGate epsilon state.1.1 state.1.2 state.2} := by
   let State := (ℝ × ℝ) × Definition73LinePhaseConfiguration d M
   unfold definition73ActualCollisionOpenGapGate
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro first
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro second
   let pair : State → PhasePoint d × PhasePoint d :=

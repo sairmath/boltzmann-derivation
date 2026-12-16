@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 
 /-!
 # Four bounds on the same actual standalone SELECT execution
@@ -11,6 +13,8 @@ counter forces this actual output to be full and hence forces degree four
 at every original atom of the selected part. The tally producer retains
 the same execution and its exact counter throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualHistoryRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHistoryRefinement
 
 /-!
 # Joining the actual finite Lemma 12.6 continuations
@@ -7,6 +9,8 @@ This is the branch composition needed to run the actual two-subcase local
 refinement repeatedly. The same cuts and support cells are retained.
 No cutting conclusion or analytic estimate is an input to these identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,6 @@ theorem q1217_refinement_branch_compose_legal :
   | .leaf, _, .leaf, _, _ => by
       simp only [q1217RefinementBranchCompose,
         OperationTree.Branch.Legal, OperationTree.Branch.run, true_and]
-      rfl
   | .cut _ _ _, next, .cut b, c, s => by
       change (_ ∧ (q1217RefinementBranchCompose (fun b => next (.cut b)) b c).Legal _) ↔ _
       rw [q1217_refinement_branch_compose_legal]
@@ -73,8 +76,7 @@ theorem q1217_refinement_tree_compose_decode :
         branch.run s = c.run (b.run s) ∧
         (branch.Legal s ↔ b.Legal s ∧ c.Legal (b.run s))
   | .leaf, _, branch, _ => ⟨.leaf, branch, rfl, by
-      simp only [OperationTree.Branch.run, OperationTree.Branch.Legal, true_and]
-      rfl⟩
+      simp only [OperationTree.Branch.run, OperationTree.Branch.Legal, true_and]⟩
   | .cut i A t, next, .cut branch, s => by
       obtain ⟨b, c, same, legal⟩ := q1217_refinement_tree_compose_decode t
         (fun b => next (.cut b)) branch ⟨s.molecule.cutAt i A, s.restriction⟩

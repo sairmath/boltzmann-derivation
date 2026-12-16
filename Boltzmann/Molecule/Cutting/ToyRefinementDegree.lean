@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementNested
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementNested
 
 /-!
 # Degrees and elementary shapes of actual nested toy pieces
@@ -7,6 +9,8 @@ All transports use the existing free-piece maps to the original atom and
 port identities. Pointwise equality of the cut port forms gives equality
 of the actual port fibers, and hence the existing degrees and shapes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

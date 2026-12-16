@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop97ActualRawPairGoodFortyFour
-import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
-import Boltzmann.Molecule.Section14GoodCountConcatenation
-import Boltzmann.Molecule.Cutting.Prop123Run
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualRawPairGoodFortyFour
+public import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
+public import Boltzmann.Molecule.Section14GoodCountConcatenation
+public import Boltzmann.Molecule.Cutting.Prop123Run
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 # The actual One ledger pays its selected components on the same context
@@ -16,6 +18,8 @@ earlier blocks have been removed. Its Good44 clause therefore holds on the
 unchanged support. Chronological good-count concatenation pays the literal
 ledger once; no new pair, Run, state or splitting is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

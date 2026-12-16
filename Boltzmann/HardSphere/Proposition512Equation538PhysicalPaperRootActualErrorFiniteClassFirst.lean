@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorClassFirst
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Finite fixed-tail provenance for the actual class-first boundary
@@ -17,6 +19,8 @@ integrability suffices for those fixed-tail fields.  The support-conditional
 covariance and the genuinely infinite class-by-tail product-norm summability
 remain explicit and unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

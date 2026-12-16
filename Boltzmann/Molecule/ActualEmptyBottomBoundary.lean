@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualEmptyFixedReadback
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
-import Boltzmann.Molecule.RetainedBottomIsoSource
-import Boltzmann.Molecule.RetainedBottomStarFiber
+module
+
+public import Boltzmann.Molecule.ActualEmptyFixedReadback
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+public import Boltzmann.Molecule.RetainedBottomIsoSource
+public import Boltzmann.Molecule.RetainedBottomStarFiber
 
 /-!
 # Actual empty-cut inherited fixed-bottom boundary
@@ -18,6 +20,8 @@ isomorphism. No source, AE, contact, all-C, fullness, smallness, positivity,
 mass or alignment premise is used. This is only the empty-selection current
 boundary bridge, not a kernel identity or a general bottom cut theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -108,7 +112,7 @@ private theorem fixedBottomSeed_reader {M : RawIncidence} {d : ℕ}
   funext edge
   change (if h : M.IsBottomEnd edge.1.1 ∧ edge.1.1 ∈ M.fixedEndEdges then
     fixed ⟨⟨edge.1.1, h.1⟩, h.2⟩ else 0) = fixed edge
-  rw [dif_pos ⟨edge.1.property, edge.property⟩]
+  rw [dite_eq_left ⟨edge.1.property, edge.property⟩]
 
 /-- At EVERY supplied original fixed-bottom tuple and EVERY actual outer
 STAR/time tuple, the inherited ALL-fixed boundary is precisely the expansion

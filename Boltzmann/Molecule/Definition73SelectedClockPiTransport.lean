@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SelectedClockRestoration
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition73SelectedClockRestoration
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native finite selected-clock product transport and insertion
@@ -11,6 +13,8 @@ clock law, including zero laws and empty old selections. No probability,
 normalization, independence from other history data, or chronology claim
 is assumed. The test identities retain an arbitrary complete observable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -31,7 +35,7 @@ theorem map_pi_reindex {I J Y : Type*} [Fintype I] [Fintype J]
       Measure.pi (fun j => mu (equiv.symm j)) := by
   refine (Measure.pi_eq (fun s hs => ?_)).symm
   have hmap : Measurable (fun clocks : I → Y => fun j => clocks (equiv.symm j)) := by
-    exact measurable_pi_lambda _ (fun j => measurable_pi_apply (equiv.symm j))
+    exact Measurable.of_eval (fun j => measurable_pi_apply (equiv.symm j))
   rw [Measure.map_apply hmap (MeasurableSet.univ_pi hs)]
   have preimage :
       (fun clocks : I → Y => fun j => clocks (equiv.symm j)) ⁻¹' Set.pi Set.univ s =
@@ -88,7 +92,7 @@ theorem insertClockMeasures_old (selection : Finset (Fin count)) (index : Fin co
     insertClockMeasures selection index mu nu
         ⟨position.val, Finset.mem_insert_of_mem position.property⟩ = mu position := by
   have different : position.val ≠ index := fun same => fresh (same ▸ position.property)
-  simp only [insertClockMeasures, dif_neg different]
+  simp only [insertClockMeasures, dite_eq_right different]
 
 /-- Sigma-finiteness of the inserted factors follows from the actual
 factors; no extra finiteness property of the inserted product is assumed. -/
@@ -147,7 +151,7 @@ theorem map_pi_prod_insertClocks (selection : Finset (Fin count)) (index : Fin c
         simpa only [equal, insertClocks_at] using hnew
       · have selected : position.val ∈ selection :=
           (Finset.mem_insert.mp position.property).resolve_left same
-        simpa only [insertClocks, dif_neg same] using hold ⟨position.val, selected⟩
+        simpa only [insertClocks, dite_eq_right same] using hold ⟨position.val, selected⟩
   rw [preimage, Measure.prod_prod, Measure.pi_pi,
     prod_insertSubtype selection index fresh, insertClockMeasures_at]
   have oldFactors :

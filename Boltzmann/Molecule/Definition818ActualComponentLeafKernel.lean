@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentNormalizedMeasure
-import Boltzmann.Molecule.Definition814ActualCutKernelScaling
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentNormalizedMeasure
+public import Boltzmann.Molecule.Definition814ActualCutKernelScaling
 
 /-!
 # The actual component-product law at a cut-tree leaf
@@ -17,6 +19,8 @@ final components after cutting. The future recursive consumer must keep
 the existing free-before-fixed boundary readers unchanged. This file is
 ordinary finite-profile algebra, not a native singular or limit theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

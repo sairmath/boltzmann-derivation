@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
-import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourOrdinaryMixedStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourAllBottomStrongCloseGain
-import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
-import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
-import Boltzmann.Estimates.ActualFortyFourIncomingOStrongCloseGain
+module
+
+public import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
+public import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourOrdinaryMixedStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourAllBottomStrongCloseGain
+public import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
+public import Boltzmann.Molecule.Definition93OriginalRegularOBondSlots
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAOrientation
+public import Boltzmann.Estimates.ActualFortyFourIncomingOStrongCloseGain
 
 /-!
 # All four fixed-side orientations with the paper's marked regularity
@@ -37,6 +39,8 @@ asserted. The actual seven-edge and original unique-bond hypotheses stay
 explicit; isolated empty components are not silently discarded.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -142,18 +146,18 @@ theorem integrable_and_abs_original_jointIntegral_le_upsilon
   have firstMarked : marked.incidence.edgeForm firstEnd = .nonemptyEnd .fixed := by
     change (if firstEnd ∈ marks then EdgeForm.nonemptyEnd .fixed
       else data.incidence.edgeForm firstEnd) = _
-    rw [if_pos (by simp only [marks, Finset.mem_insert_self])]
+    rw [ite_eq_left (by simp only [marks, Finset.mem_insert_self])]
   have secondMarked : marked.incidence.edgeForm secondEnd = .nonemptyEnd .fixed := by
     change (if secondEnd ∈ marks then EdgeForm.nonemptyEnd .fixed
       else data.incidence.edgeForm secondEnd) = _
-    rw [if_pos (by simp only [marks, Finset.mem_insert, Finset.mem_singleton, or_true])]
+    rw [ite_eq_left (by simp only [marks, Finset.mem_insert, Finset.mem_singleton, or_true])]
   have markedBond : marked.incidence.edgeForm bond = .bond := by
     have outside : bond ∉ marks := by
       intro member
       exact EdgeForm.noConfusion ((free bond member).symm.trans bondForm)
     change (if bond ∈ marks then EdgeForm.nonemptyEnd .fixed
       else data.incidence.edgeForm bond) = .bond
-    rw [if_neg outside]
+    rw [ite_eq_right outside]
     exact bondForm
   have firstMarkedBond : marked.incidence.edgeForm
       ((markedPresentations F).bottomEdgeAtSlot parentSlot) = .bond := by

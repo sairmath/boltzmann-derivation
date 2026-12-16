@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps
+module
+
+public import Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps
 
 /-!
 # Composite edge forms for parallel double-overlap O-deletion peaks
@@ -7,6 +9,8 @@ Definition 3.10 edge-form splicing is associative.  This module
 applies that exact algebra to both direct and swapped strand pairings in the
 double-forward and double-backward overlap shapes.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

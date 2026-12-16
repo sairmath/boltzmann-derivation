@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
 
 /-!
 # Original port forms of the actual native lower component free piece
@@ -13,6 +15,8 @@ fixed ends are preserved; only new boundary ends are free.
 This is an initial piece identity, not transport of a post-cleanup state
 or of an entire recorded DOWN trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,14 +79,14 @@ private theorem layer_cut_port_form (data : MoleculeData)
     | internalBond hi =>
         have hintact := (M.toy_segmentIntact_iff_ports hC (data.layers.atomsAt layer) edge.1).mpr
           (fun r hr => hi.2 r ((M.mem_portsOfEdge _ _).mpr hr))
-        rw [if_pos hintact, hi.1]
+        rw [ite_eq_left hintact, hi.1]
     | crossingBond hc =>
         have hbroken : ¬ M.SegmentIntact (data.layers.atomsAt layer) edge.1 := by
           intro hi
           obtain ⟨r, hr, hrout⟩ := hc.2.2
           exact hrout ((M.toy_segmentIntact_iff_ports hC _ _).mp hi r
             ((M.mem_portsOfEdge _ _).mp hr))
-        rw [if_neg hbroken]
+        rw [ite_eq_right hbroken]
     | inheritedEnd hnot _ =>
         have hintact : M.SegmentIntact (data.layers.atomsAt layer) edge.1 := by
           apply (M.toy_segmentIntact_iff_ports hC _ _).mpr
@@ -90,7 +94,7 @@ private theorem layer_cut_port_form (data : MoleculeData)
           rcases same_edge_ports M hdata.linePathWellFormed q.1 r hr with heq | hb
           · exact heq ▸ hq
           · exact False.elim (hnot hb.1)
-        rw [if_pos hintact]
+        rw [ite_eq_left hintact]
   exact spec _ (data.layerIncidentEdgeForm_spec layer edge)
 
 /-- The actual component piece retains precisely the existing original

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The scalar class sum for Proposition 6.3
@@ -28,6 +30,8 @@ Here `υ/3 = 3^(-d-2)` is the exponent of (6.5) (`mainEstimateBaseExponent_eq`).
 Scalar only.  No class, count, integral, cut or physical source is used, and
 nothing here asserts Proposition 6.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

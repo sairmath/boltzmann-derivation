@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTreeActiveInputs
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeActiveInputs
 
 /-!
 # Section 14: actual prefix substitutions and retained original top readers
@@ -8,6 +10,8 @@ the preceding background because that very owner is written by the actual
 step. Earlier free inputs commute with the two writes. Restoring the
 recorded current pair recovers the complete current live tuple exactly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

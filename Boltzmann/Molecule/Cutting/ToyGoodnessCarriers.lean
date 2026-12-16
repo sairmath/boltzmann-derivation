@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
 
 /-!
 # Original coordinate readers on the actual Model II output carriers
@@ -9,6 +11,8 @@ identities. Restricting coordinates uses exactly these maps. The retained
 layer data are readers of original layer labels; no new layering
 well-formedness claim is made for an arbitrary subset.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

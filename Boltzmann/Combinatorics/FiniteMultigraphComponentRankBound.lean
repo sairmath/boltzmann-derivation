@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # One component's circuit rank never exceeds the whole graph's
@@ -14,6 +16,8 @@ a bound on the whole graph into a uniform per-component bound.  A global
 recollision bound therefore constrains each component separately, which is the
 shape Definition 3.13's per-cluster caps are consumed in.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

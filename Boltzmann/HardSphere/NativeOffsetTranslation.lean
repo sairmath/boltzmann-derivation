@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativePerpendicularAffineJacobian
-import Boltzmann.HardSphere.NativePositiveOffsetIncidence
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularAffineJacobian
+public import Boltzmann.HardSphere.NativePositiveOffsetIncidence
 
 /-!
 # Native translated offset fibers before the zero-offset limit
@@ -18,6 +20,8 @@ infinite values, all native sphere/volume normalizations, and the exact
 height density and open radius threshold. No finiteness or conditional
 law is inserted. Zero-offset convergence remains a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

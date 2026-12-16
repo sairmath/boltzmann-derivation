@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNormalCBottomAngular
+module
+
+public import Boltzmann.Molecule.ActualNormalCBottomAngular
 
 /-!
 # Actual bottom-C angular insertion over the actual free raw source
@@ -15,6 +17,8 @@ on the right is the SAME actual free child's scheduled regular raw measure.
 No literal raw-cut reader equation or copied-fixed tuple equation is assumed
 or claimed; those remain the next separate finite/support correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Remark513Definition511InvariantLift
-import Boltzmann.HardSphere.Remark513Equation532Definition511
-import Boltzmann.HardSphere.Remark513Equation532UpperCovariance
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511InvariantLift
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
+public import Boltzmann.HardSphere.Remark513Equation532UpperCovariance
 
 /-!
 # The upper equation-(5.32) term on Definition-5.11 error classes
@@ -25,6 +27,8 @@ summability domain.  It does not assert the Proposition-5.12 error inequality:
 that statement additionally needs the recurrence error decomposition and
 classwise signed-to-upper domination.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalAlignedPairDocking
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalSwappedPairDocking
-import Boltzmann.HardSphere.ExactPenroseEquation510OrientedPairDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalAlignedPairDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalSwappedPairDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation510OrientedPairDocking
 
 /-!
 # Canonical oriented joined-pair docking
@@ -14,6 +16,8 @@ Combining this family with canonical cluster docking discharges the complete
 permuted ambient coherence boundary.  The all-O-deletion normal-form witness,
 partial-dynamics relabel covariance, and rule equivariance remain explicit.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

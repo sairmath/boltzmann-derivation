@@ -1,5 +1,7 @@
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromCandidateLeafSum
-import Boltzmann.Estimates.Section92ActualLeafCountsB
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromCandidateLeafSum
+public import Boltzmann.Estimates.Section92ActualLeafCountsB
 
 /-!
 # The final Section 9.2 assembly: the per-candidate leaf-sum producer
@@ -67,6 +69,8 @@ the paragraph after it and Part 6 (p. 90), and the count (9.54) (pp. 84–85).
 
 None of the named inputs is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

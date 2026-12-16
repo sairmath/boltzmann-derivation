@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ClusterExpansion
+module
+
+public import Boltzmann.HardSphere.ClusterExpansion
 
 /-!
 # Lemma 5.6 at the strength the paper's proof actually gives
@@ -30,6 +32,8 @@ the observation is recorded in the assumption ledger rather than left implicit.
 
 Nothing here weakens or replaces `lemma56_equation57`, which is unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

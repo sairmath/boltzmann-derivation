@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderScatteringQuotientRealization
-import Boltzmann.HardSphere.AlexanderQuotientConull
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientRealization
+public import Boltzmann.HardSphere.AlexanderQuotientConull
 
 /-!
 # Conullness and the closed null complement in the actual quotient
@@ -16,6 +18,8 @@ configuration space. No incoming-section continuity or globally
 nonsimultaneous carrier is inferred. Thus this is not yet a constructor of
 the raw-phase closed-null OriginalHardSphereRegularityInput.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

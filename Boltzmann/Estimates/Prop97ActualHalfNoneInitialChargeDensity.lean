@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop1217ActualSparseCorrectedInitialChargeCount
-import Boltzmann.Estimates.Prop1217ActualSparsePhysicalReaders
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop1217ActualSparseCorrectedInitialChargeCount
+public import Boltzmann.Estimates.Prop1217ActualSparsePhysicalReaders
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
 
 /-!
 # SAME-tally half-NONE density on the actual raw sparse cell
@@ -14,6 +16,8 @@ and the inherited-link reader preserve that SAME tally datum. The existing
 inherited sparse injection then pays the initial charged positions without
 changing the raw sparse code, original image or gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

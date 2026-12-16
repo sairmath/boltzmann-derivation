@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNonprimitiveTimeRefinement
-import Boltzmann.Molecule.Cutting.InitialGainAllocation
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonprimitiveTimeRefinement
+public import Boltzmann.Molecule.Cutting.InitialGainAllocation
 
 /-!
 # Later witnesses survive the actual nonprimitive refinement
@@ -11,6 +13,8 @@ retains its original atom and chooses a live port at that atom instead.
 The initial-gain branch keeps the very same bottom-end identity and mark.
 This is a local cut transport, not a new integral or a whole-tally estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

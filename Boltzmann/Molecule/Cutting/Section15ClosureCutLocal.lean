@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutElementaryActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutElementaryActual
 
 /-!
 # Literal singleton closure cuts on original carriers
@@ -11,6 +13,8 @@ output type. This local result does not assert that the printed global
 lowest-first choice always picks an activated atom in a mixed upper/lower
 closure; that ordering identification is a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

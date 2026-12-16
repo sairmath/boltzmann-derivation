@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialRawReadback
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialRawReadback
 
 /-!
 # One original contact witness at the serial two-top inner fiber
@@ -25,6 +27,8 @@ zero or a unit Dirac with measurable singletons. Both algebraic C/O laws
 are retained; no physical regular serial-O case or analytic gain is
 asserted, nor is the original time domain replaced by a reflected one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

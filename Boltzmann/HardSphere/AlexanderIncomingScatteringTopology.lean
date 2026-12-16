@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringMeasure
 
 /-!
 # The incoming raw scattering carrier and its closed ambient complement
@@ -10,6 +12,8 @@ Its complement there therefore has a closed image in ambient phase space.
 This is not a claim that the discontinuous incoming section is continuous.
 Nullity and physical invariance are separate subsequent obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -30,7 +34,7 @@ theorem isOpen_setOf_allActiveContactsStrictIncoming
       ⋂ i : Fin N, ⋂ j : Fin N,
         ({Z | ActiveContact ε Z i j} ∩ {Z | 0 ≤ contactNormalVelocityScalar Z i j})ᶜ := by
     ext Z
-    simp only [AllActiveContactsStrictIncoming, mem_setOf_eq, mem_iInter, mem_compl_iff,
+    simp only [AllActiveContactsStrictIncoming, mem_ofPred_eq, mem_iInter, mem_compl_iff,
       mem_inter_iff, not_and, not_le]
   rw [description]
   apply isOpen_iInter_of_finite

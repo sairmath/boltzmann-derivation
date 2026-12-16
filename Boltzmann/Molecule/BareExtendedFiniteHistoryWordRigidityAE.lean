@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.BareExtendedFiniteHistoryWordRigidity
-import Boltzmann.Molecule.BareExtendedUniformOutgoingPrecollisionExclusion
-import Boltzmann.HardSphere.UniformInitialCollisionExclusion
+module
+
+public import Boltzmann.HardSphere.BareExtendedFiniteHistoryWordRigidity
+public import Boltzmann.Molecule.BareExtendedUniformOutgoingPrecollisionExclusion
+public import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 
 /-!
 # Uniform bare finite E-history word rigidity almost everywhere
@@ -21,6 +23,8 @@ input, total realization, word-code uniqueness or branch disjointness is
 assumed or asserted. This result does not construct any trajectory or
 derive measurability or an integral law for a selected flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

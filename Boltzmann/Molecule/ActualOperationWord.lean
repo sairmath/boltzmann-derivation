@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationAssembly
-import Boltzmann.Molecule.Definition818RegularIntegralSplitting
+module
+
+public import Boltzmann.Molecule.ActualOperationAssembly
+public import Boltzmann.Molecule.Definition818RegularIntegralSplitting
 
 /-!
 # legal operation words with splittings at every stage
@@ -26,6 +28,8 @@ original branch.  `LegalWord.corresponds` records that, when every target
 branch is legal in the legacy sense, its actual tree corresponds to the
 legacy run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

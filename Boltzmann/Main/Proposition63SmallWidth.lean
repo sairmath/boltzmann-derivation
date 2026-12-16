@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition61ThroughHolds
-import Boltzmann.Molecule.Cutting.Section15QuantitativeGamma
+module
+
+public import Boltzmann.Main.Proposition61ThroughHolds
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeGamma
 
 /-!
 # Theorem 1 from a small-width context-form Proposition 6.3
@@ -49,6 +51,8 @@ head already does (`NamedActualCoveredThroughProducerRestrictedGamma`); every
 No Proposition 6.3 producer is proved here, so Theorem 1 is not claimed. The
 published heads and assemblies are unchanged; this module is additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
 
 /-!
 # Execute one freshly selected upper region to exhaustion
@@ -8,6 +10,8 @@ cleanup, then consume the finite continuation on the same original region.
 The combined original Run records all choices and strictly decreases the
 whole current state because its first anchor is removed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

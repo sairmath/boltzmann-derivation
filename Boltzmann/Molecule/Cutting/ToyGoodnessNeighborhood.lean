@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
 
 /-!
 # Open neighborhoods with uniform original-coordinate goodness
@@ -14,6 +16,8 @@ Nonempty selected support uses the value of that same Q at the reader.
 Openness here concerns the original reader coordinates. It neither asserts
 collision compatibility nor positive mass for a collision-supported measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,7 +47,7 @@ theorem toy_exists_open_good_neighborhood (M : RawIncidence)
         initialLinkFarFactor d epsilon < dist (z.1 e).2 (z.1 f).2)}
   have hopen : IsOpen U := by
     dsimp only [U]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     apply IsOpen.inter
     · apply isOpen_iInter_of_finite
       intro m

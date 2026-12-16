@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Mathlib.Topology.Algebra.Support
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Mathlib.Topology.Algebra.Support
 
 /-!
 # Topological transport of the exact residual-Dirac coordinates
@@ -19,6 +21,8 @@ identification of the original star-edge carrier with all literal edges.
 All dimensions and empty carriers are retained, and no diameter restriction
 or additional measure assumption occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,9 +75,9 @@ theorem continuous_definition73AtomOutputHistoryMeasurableEquiv_symm
     | inl bottom => fun_prop
     | inr atomSlot =>
       by_cases hslot : atomSlot.2 = 0
-      · simp only [if_pos hslot]
+      · simp only [ite_eq_left hslot]
         fun_prop
-      · simp only [if_neg hslot]
+      · simp only [ite_eq_right hslot]
         fun_prop
   · fun_prop
 

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Molecule.Section10.InitialLinkRelaxedFactor
-import Boltzmann.Molecule.Cutting.Prop123Count
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Molecule.Section10.InitialLinkRelaxedFactor
+public import Boltzmann.Molecule.Cutting.Prop123Count
 
 /-!
 # Proposition 9.7 on qualified actual sources
@@ -15,6 +17,8 @@ These are qualified production contracts. No normalization candidate is
 identified with a new molecule, and no class producer is asserted here.
 The explicit root-set variant is bound to the same source's natural labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

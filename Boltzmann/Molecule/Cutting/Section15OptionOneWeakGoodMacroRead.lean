@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNative
-import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNative
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
 
 /-!
 # Actual Option 1 free-macro common-source reader
@@ -10,6 +12,8 @@ cut reader. Its port certificate and atom-time identity are constructed
 from the original initial state map. Nothing is inferred from equal atom
 counts or from an independently chosen support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

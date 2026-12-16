@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
-import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedDownTrace
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedDownTrace
 
 /-!
 # The same terminal inner sweep produces the actual isolated DOWN block
@@ -11,6 +13,8 @@ original replay, exact remainder and Four count, now charged to the exact
 original isolated family. No terminal sweep, side guard or numerical
 output budget is assumed. The sweep's own elementary tally remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

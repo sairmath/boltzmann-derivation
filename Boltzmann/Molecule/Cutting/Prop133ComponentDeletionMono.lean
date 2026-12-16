@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133ActualComponentGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ActualComponentGeometry
 
 /-!
 # Deleting an actual component preserves the other components' MONO
@@ -7,6 +9,8 @@ Every currently intact segment meeting the deleted original actual
 component stays entirely in that component. Thus no port of an outside
 atom changes when deleting it, even after earlier cuts elsewhere.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
-import Boltzmann.Molecule.Definition73RegularContactPositionSurface
-import Boltzmann.HardSphere.SphereReflection
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomResidual
+public import Boltzmann.Molecule.Definition73RegularContactPositionSurface
+public import Boltzmann.HardSphere.SphereReflection
 
 /-!
 # Actual second-bottom anchored forward C source in paper normal coordinates
@@ -19,6 +21,8 @@ measure is not normalized; epsilon^(d-1) occurs exactly once.
 No every-mixed-fixed conditional law, source replacement, event hypothesis,
 coarea formula, physical indicator or unrestricted Delta is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

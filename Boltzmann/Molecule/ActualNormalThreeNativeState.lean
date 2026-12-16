@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.ActualComplementCopiedFixed
-import Boltzmann.Molecule.ActualNormalThreeFixedFamily
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
-import Boltzmann.Molecule.ActualOneFixedTopSource
-import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
-import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+module
+
+public import Boltzmann.Molecule.ActualComplementCopiedFixed
+public import Boltzmann.Molecule.ActualNormalThreeFixedFamily
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
+public import Boltzmann.Molecule.ActualOneFixedTopSource
+public import Boltzmann.Molecule.Definition73SingleAtomRawStateExt
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
 
 /-!
 # The actual normal-O fixed child is its native local decoded state
@@ -18,6 +20,8 @@ The latter keeps the O clock unchanged. No measure/source alignment is assumed.
 This supplies the state argument of the next one-node source pairing, not
 that kernel equality or a whole remaining-word identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

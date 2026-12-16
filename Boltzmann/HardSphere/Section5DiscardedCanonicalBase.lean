@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalBase
-import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalBase
+public import Boltzmann.HardSphere.ExactPenroseEquation517ComplementCarrier
 
 /-!
 # The discarded C molecule is the original complementary C-base
@@ -8,6 +10,8 @@ No O atom is discarded. The existing restricted complete-deletion
 comparison therefore identifies the discarded molecule itself with the
 literal complementary original C components, preserving every label.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

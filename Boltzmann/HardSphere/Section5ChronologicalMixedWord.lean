@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.PhysicalCollisionWordLayers
-import Boltzmann.Molecule.ODeletionCanonicalConsequences
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluedCreationCertificate
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordLayers
+public import Boltzmann.Molecule.ODeletionCanonicalConsequences
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526GluedCreationCertificate
 
 /-!
 # Literal mixed chronological words for the equation-(5.25) construction
@@ -15,6 +17,8 @@ This is the carrier construction used before identifying the selected
 forest with its original base-edge pairs. It does not assert that an
 arbitrary chronological word realizes a specified forest or actual history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

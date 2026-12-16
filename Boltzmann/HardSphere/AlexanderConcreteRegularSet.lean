@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
-import Boltzmann.HardSphere.AlexanderFirstEvent
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
+public import Boltzmann.HardSphere.AlexanderFirstEvent
 
 /-!
 # A single conull set stable under actual defined rational branches
@@ -10,6 +12,8 @@ one-collision formulas. Its complement is stable under every defined
 rational branch. This permits state-dependent choices without introducing
 a measurability or regularity oracle for the choices themselves.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14DescendantSurfaceFlux
+module
+
+public import Boltzmann.Molecule.Section14DescendantSurfaceFlux
 
 /-! # Proposition 14.4: actual complete child reconstructions at the original root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

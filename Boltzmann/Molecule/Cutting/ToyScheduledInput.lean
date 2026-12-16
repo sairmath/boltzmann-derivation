@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyScheduledGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyScheduledGoodness
 
 /-!
 # The original literal Q on the constructed scheduled reader
@@ -11,6 +13,8 @@ singleton/complement indicator split has all-33 goodness on its entire
 selected support. Its nonemptiness is exactly the stated density condition.
 No global collision support, trajectory, or complement goodness is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

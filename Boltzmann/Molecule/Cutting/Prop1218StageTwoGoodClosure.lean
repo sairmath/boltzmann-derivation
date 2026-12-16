@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # The old marked-component closure in Proposition 13.7
@@ -22,6 +24,8 @@ boundary geometry, and is supplied separately. No forest, detached raw
 incidence, current canonical decomposition, or numerical gain is assumed
 or produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

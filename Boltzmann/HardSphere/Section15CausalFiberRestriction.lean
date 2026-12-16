@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15CausalDensityAlgebra
+module
+
+public import Boltzmann.HardSphere.Section15CausalDensityAlgebra
 
 /-!
 # The actual E/T fiber difference is supported on the input bad domain
@@ -17,6 +19,8 @@ off-domain map coincidence remains an explicit premise to be discharged
 by a dynamical cap argument, not an assumed molecular majorant or a new
 definition of an error function. No claim of (3.20) closure is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

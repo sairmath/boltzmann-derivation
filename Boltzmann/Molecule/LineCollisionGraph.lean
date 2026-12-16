@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # The graph carrying Proposition 7.2's collision count
@@ -51,6 +53,8 @@ stays open at that point.
 
 Nothing here claims Proposition 7.2 or any part of it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -2966,7 +2970,7 @@ theorem two_mul_card_cAtom_add_card_collisionFreeLines_le (M : RawIncidence)
     by_cases hz : M.collisionsOnLine line = ∅
     · rw [hz, Finset.card_empty]
       simp
-    · rw [if_neg hz]
+    · rw [ite_eq_right hz]
       have hbound :=
         M.card_collisionsOnLine_le_card_bondsOnLine_add_one hpath htop hbottom
           line

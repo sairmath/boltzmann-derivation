@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeIsolatedBudget
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeIsolatedBudget
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # The original Option 1 isolated family pays for actual full components
@@ -10,6 +12,8 @@ every surviving atom in the upper layer or open middle lies in that same
 upper-layer-or-Y target. Thus the actual free selection of the surviving
 isolated region charges to the precise original family from Proposition 12.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

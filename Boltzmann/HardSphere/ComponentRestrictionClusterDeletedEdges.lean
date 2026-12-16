@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Exact cluster-owned deleted edges under whole-component restriction
@@ -15,6 +17,8 @@ maps, not a count or particle-line surrogate. Singleton segments on
 atom-free lines and empty component selections are included. No O-atom
 pair-index transport, reconstruction comparison, or dynamics claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

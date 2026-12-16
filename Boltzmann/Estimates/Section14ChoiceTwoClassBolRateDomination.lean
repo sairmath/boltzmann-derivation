@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAllocation
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSpine
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAllocation
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSpine
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
 
 /-!
 # Pointwise domination of the weighted branch tests (node B5)
@@ -18,6 +20,8 @@ branch test is at most `B` times the product of the supported terminal factors
 weight is read at the root top end of the recovered state, which is the fixed
 root tuple (`stateRecover_root_eq`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ theorem stateRecover_root_eq {d : ℕ} (tree : CutTree (Reg) (regWf)) (z : Boltz
         (Section14RootSegment.edgeNaming (Root) (.inr (⟨(Root).1.1, split⟩, .bottom)))
     else (originalState tree d (fun _ => z) x).1
         (Section14RootSegment.edgeNaming (Root) (.inl ⟨(Root).1.1, split⟩))) = z
-  rw [dif_neg notSplit]
+  rw [dite_eq_right notSplit]
   exact definition73GlueFixedPhase_apply_fixed d (Reg).incidence (fun _ => z) _ ⟨_, fixedMem⟩
 
 /-- The product of the supported terminal factors of a cut tree of the

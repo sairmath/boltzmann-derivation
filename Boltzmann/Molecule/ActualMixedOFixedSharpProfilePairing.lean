@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Original mixed-fixed O sharp-domain profile pairing
@@ -30,6 +32,8 @@ in scope, without discarding empty components. No every-fixed convergence,
 ambient-AE trace, physical Delta, arbitrary Borel test or independent
 conditional-uniqueness assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

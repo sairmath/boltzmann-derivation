@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
-import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+module
+
+public import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
+public import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
 
 /-!
 # Definition 4.3's gate is invariant among actual positive closed histories
@@ -25,6 +27,8 @@ that AE set. This does not construct candidates, compare zero-layer views,
 assert an all-times null set, identify full molecule structures, assume an
 oracle, or prove selected-map measurability or an integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

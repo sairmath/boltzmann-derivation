@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualFullSourceLeadingClassEquivalence
-import Boltzmann.Estimates.Section14OriginalLayerLeadingRegularSum
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceLeadingClassEquivalence
+public import Boltzmann.Estimates.Section14OriginalLayerLeadingRegularSum
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
 
 /-!
 # The original positive leading paper slice
@@ -17,6 +19,8 @@ non-descendant cancellation and real cutoff identify its regular part
 with the original finite tree approximation. Native weights and their
 explicit residuals are not made constant by this paper-only identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -126,9 +130,9 @@ private theorem boundary_form (M : LabeledMolecule)
     | form => form) = M.data.incidence.edgeForm edge
   simp only [Finset.mem_singleton]
   by_cases same : edge = top
-  · rw [if_pos same]
+  · rw [ite_eq_left same]
     exact ((fixedRootEnd edge).mpr same).symm
-  · rw [if_neg same]
+  · rw [ite_eq_right same]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl
@@ -249,7 +253,7 @@ private theorem paperRow_eq_boundary {parameters : Definition57Parameters} {ell 
       regularValue (actualLeadingFullSourceBoundary M supported hasAtom) epsilon tau g
         (Kinetic.freeTransport (-((ell : ℝ) * (tau.val : ℝ))) phase) := by
   unfold actualFNativePaperRow
-  rw [dif_pos supported, dif_pos hasAtom]
+  rw [dite_eq_left supported, dite_eq_left hasAtom]
   dsimp only
   exact signedTerm_choices (actualLeadingFullSourceBoundary M supported hasAtom)
     _ _ _ _ positive tau g _
@@ -410,7 +414,7 @@ private theorem selectedRow_active {parameters : Definition57Parameters} {ell d 
     (g : PhasePoint d → ℝ) (phase : PhasePoint d) :
     selectedRow earlier cls epsilon tau g phase = paperClassRow cls epsilon tau g phase := by
   obtain ⟨support, hasAtom, leading⟩ := active
-  simp only [selectedRow, dif_pos support, dif_pos hasAtom, if_pos leading]
+  simp only [selectedRow, dite_eq_left support, dite_eq_left hasAtom, ite_eq_left leading]
 
 private theorem selectedRow_inactive {parameters : Definition57Parameters} {ell d : ℕ}
     (earlier : MoleculeData.Definition320TParameters) (cls : Definition511T parameters ell)
@@ -566,9 +570,6 @@ private theorem selected_sum_eq_original {parameters : Definition57Parameters} {
   · apply Finset.sum_congr
     · ext cls
       simp only [Finset.mem_univ]
-      exact iff_of_true trivial
-        (@Finset.mem_univ {cls : Definition511T parameters ell // selected earlier cls}
-          (Fintype.ofFinite _) cls)
     · intro cls _
       rfl
   trans (∑ entry : (Σ i : Fin (section14PaperTreeOrderCount Lambda),

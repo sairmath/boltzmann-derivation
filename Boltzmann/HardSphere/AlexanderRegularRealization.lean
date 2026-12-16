@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
 
 /-!
 # Regular-domain realizations for Alexander's almost-everywhere theorem
@@ -17,6 +19,8 @@ trajectories, not just separately at each time.  Existence of this interface
 is proved equivalent to the existing `ModifiedDynamicsWellDefinedAE`
 statement; the equivalence does not prove that statement.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -85,7 +89,7 @@ theorem extendTrajectory_eq_certificate
     (fallback : Boltzmann.Configuration d N → RawTrajectory d N)
     {z : Boltzmann.Configuration d N} (hz : z ∉ realization.exceptional) :
     realization.extendTrajectory fallback z = (realization.certificate z hz).trajectory := by
-  simp only [extendTrajectory, dif_neg hz]
+  simp only [extendTrajectory, dite_eq_right hz]
 
 /-- Two independently chosen conull realizations and arbitrary exceptional
 extensions agree almost everywhere as full time-indexed trajectories. -/
@@ -131,7 +135,7 @@ including on the exceptional set. -/
 theorem trajectory_zero (realization : ModifiedDynamicsRegularRealization epsilon Pro)
     (z : Boltzmann.Configuration d N) : realization.trajectory z 0 = z := by
   by_cases hz : z ∈ realization.exceptional
-  · simp only [trajectory, extendTrajectory, dif_pos hz]
+  · simp only [trajectory, extendTrajectory, dite_eq_left hz]
   · rw [trajectory, realization.extendTrajectory_eq_certificate _ hz]
     exact (realization.certificate z hz).initial
 
@@ -165,7 +169,7 @@ theorem volume_collisionAtFixedTime_of_localBranchCover
     (domain : Index → Set (Boltzmann.Configuration d N))
     (branch : Index → Boltzmann.Configuration d N → Boltzmann.Configuration d N)
     (nonsingular : ∀ i,
-      Measure.QuasiMeasurePreserving (branch i) (volume.restrict (domain i)) volume)
+      MeasureTheory.QuasiMeasurePreserving (branch i) (volume.restrict (domain i)) volume)
     (covered : ∀ z, z ∉ realization.exceptional →
       ∃ i, z ∈ domain i ∧ realization.flowMap t z = branch i z) :
     volume (realization.collisionAtFixedTimeInitialSet t) = 0 := by

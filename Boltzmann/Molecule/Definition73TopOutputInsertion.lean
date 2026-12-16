@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

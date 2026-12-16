@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNormalCPhaseSplit
+module
+
+public import Boltzmann.Molecule.ActualNormalCPhaseSplit
 
 /-!
 # The actual normal-C incoming anchor and missing phase
@@ -11,6 +13,8 @@ This is the finite coordinate bridge needed by the actual last-C local
 kernel and its fixed-first angular formula. No kernel or source equality,
 alignment premise, or normalized conditional law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

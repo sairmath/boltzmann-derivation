@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
-import Boltzmann.HardSphere.Section5Equation561RetainedOrbitOrder
-import Boltzmann.HardSphere.Section5Equation561NonconstantSums
-import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
+public import Boltzmann.HardSphere.Section5Equation561RetainedOrbitOrder
+public import Boltzmann.HardSphere.Section5Equation561NonconstantSums
+public import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
 
 /-!
 # The actual retained row at the concrete allocation permutation
@@ -13,6 +15,8 @@ allocation encoder. Both the marking and the complete line order are proved
 from the existing assembly and component decoder. No equation-(5.15) family
 or supplied weight covariance is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -726,7 +730,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
       realization.retainedClass_eq realization.retainedQualified two hd positive tau fA cumulant
     filter_upwards [terms, classReadback] with z termEqual classEqual
     unfold actualRetainedAllocatedOrbitAverage
-    rw [dif_pos supported, if_pos supported, classEqual]
+    rw [dite_eq_left supported, ite_eq_left supported, classEqual]
     let term : (part : Definition514Equation561Component choice) →
         Definition514Equation561RealizedComponentPermutation (ordered realization) part → ℝ :=
       fun part => match part with
@@ -745,7 +749,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
             (reconstruction realization) permutation).2 part) := by
       apply Finset.sum_congr rfl
       intro permutation _
-      rw [termEqual permutation, Fintype.prod_option]; rfl
+      rw [termEqual permutation, Fintype.prod_option]
     rw [numerator]
     erw [reindex, Fintype.prod_option]
     have retainedAverage :
@@ -755,11 +759,11 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class
           actualMarkedRepresentativeOrbitScalar realization.retainedRepresentative.marked
             realization.retainedQualified two hd positive tau fA cumulant z := by
       unfold actualMarkedRepresentativeOrbitScalar
-      rw [dif_pos retainedSupport]
+      rw [dite_eq_left retainedSupport]
       rfl
     exact congrArg₂ (fun a b : ℝ => a * b) retainedAverage rfl
   · exact Filter.Eventually.of_forall (fun _ => by
-      rw [actualRetainedAllocatedOrbitAverage, dif_neg supported, if_neg supported])
+      rw [actualRetainedAllocatedOrbitAverage, dite_eq_right supported, ite_eq_right supported])
 
 end
 
@@ -812,7 +816,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
     filter_upwards [terms, classReadback] with z termEqual classEqual
     intro singleTerm
     unfold actualRetainedAllocatedOrbitAverage
-    rw [dif_pos supported, if_pos supported, classEqual]
+    rw [dite_eq_left supported, ite_eq_left supported, classEqual]
     let term : (part : Definition514Equation561Component choice) →
         Definition514Equation561RealizedComponentPermutation (ordered realization) part → ℝ :=
       fun part => match part with
@@ -831,7 +835,7 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
             (reconstruction realization) permutation).2 part) := by
       apply Finset.sum_congr rfl
       intro permutation _
-      rw [termEqual permutation, Fintype.prod_option]; rfl
+      rw [termEqual permutation, Fintype.prod_option]
     rw [numerator]
     erw [reindex, Fintype.prod_option]
     have retainedAverage :
@@ -841,11 +845,11 @@ theorem ae_actualRetainedAllocatedOrbitAverage_eq_class_allSingleTerms
           actualMarkedRepresentativeOrbitScalar realization.retainedRepresentative.marked
             realization.retainedQualified two hd positive tau fA cumulant z := by
       unfold actualMarkedRepresentativeOrbitScalar
-      rw [dif_pos retainedSupport]
+      rw [dite_eq_left retainedSupport]
       rfl
     exact congrArg₂ (fun a b : ℝ => a * b) retainedAverage rfl
   · exact Filter.Eventually.of_forall (fun _ _ => by
-      rw [actualRetainedAllocatedOrbitAverage, dif_neg supported, if_neg supported])
+      rw [actualRetainedAllocatedOrbitAverage, dite_eq_right supported, ite_eq_right supported])
 
 
 end

@@ -1,5 +1,7 @@
-import Boltzmann.Main.TheoremOneClassicalStatement
-import Boltzmann.Statistical.CorrelationCertificateIndependence
+module
+
+public import Boltzmann.Main.TheoremOneClassicalStatement
+public import Boltzmann.Statistical.CorrelationCertificateIndependence
 
 /-!
 # One original-flow witness suffices for the repaired uniform target
@@ -15,6 +17,8 @@ solution, diameter, particle number and time retain their existing order.
 The named witness must actually be supplied; no external existence result,
 decay estimate or broader solution-class equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
 
 /-!
 # Temporal side germs preserved by exact closed-history carriers
@@ -8,6 +10,8 @@ and including its endpoint, with the explicit zero-time membership branch.
 Outgoing germs are preserved strictly before the endpoint. No outgoing
 continuation agreement is inferred at the endpoint itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

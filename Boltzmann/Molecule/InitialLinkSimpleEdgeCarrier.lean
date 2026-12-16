@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactor
-import Mathlib.Combinatorics.SimpleGraph.Basic
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Conditional simple-edge carrier for initial links
@@ -17,6 +19,8 @@ Penrose carrier `E` in equation (5.77).  In particular, it proves no
 diagonal-freeness of the source data, forest or acyclicity property,
 no-isolated-vertex condition, or resolution of the singleton case.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

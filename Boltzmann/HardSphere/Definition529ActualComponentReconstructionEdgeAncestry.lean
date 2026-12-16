@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529ActualComponentReconstructionIso
-import Boltzmann.HardSphere.AllODeletionRestrictedClusterEdgeAncestry
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentReconstructionIso
+public import Boltzmann.HardSphere.AllODeletionRestrictedClusterEdgeAncestry
 
 /-!
 # Actual component reconstruction preserves original raw-edge ancestry
@@ -21,6 +23,8 @@ No private implementation declaration is referenced. The two actual
 Definition-5.14 slot cases only expose the existing canonical restriction
 carriers. No interaction, prescribed-flow or overlap-order assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

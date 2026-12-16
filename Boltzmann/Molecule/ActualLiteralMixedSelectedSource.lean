@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedSelectedSource
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedSource
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Literal original input under an actual mixed selected source word
@@ -16,6 +18,8 @@ matching or continuation-measurability premise is added. Scope is the existing
 actual co-singleton free-spine geometry with fixed children that are leaves;
 this does not construct a paper-selected set or a general P8.18 legal run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

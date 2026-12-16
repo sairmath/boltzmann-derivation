@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section15SuppliedClassRateTheoremOne
-import Boltzmann.HardSphere.AlexanderOriginalRegularityInput
+module
+
+public import Boltzmann.Main.Section15SuppliedClassRateTheoremOne
+public import Boltzmann.HardSphere.AlexanderOriginalRegularityInput
 
 /-!
 # Theorem 1 holds
@@ -35,6 +37,8 @@ The solution class is the explicit classical-along-characteristics convention
 of `TheoremOneClassicalStatement`; an equivalence with a more general solution
 class of the source is not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

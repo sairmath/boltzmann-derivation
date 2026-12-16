@@ -1,6 +1,8 @@
-import Boltzmann.Statistical.HardSphereEvolution
-import Boltzmann.Statistical.CorrelationError
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+module
+
+public import Boltzmann.Statistical.HardSphereEvolution
+public import Boltzmann.Statistical.CorrelationError
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
 
 /-!
 # Zero-time correlation representation by the initial sector series
@@ -18,6 +20,8 @@ existing `absoluteDifference` convention at infinite values.  These bridges
 do not prove Proposition 5.18, a `B0` bound, a cumulant estimate, a decay
 rate, or `ZeroTimeCorrelationBound`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

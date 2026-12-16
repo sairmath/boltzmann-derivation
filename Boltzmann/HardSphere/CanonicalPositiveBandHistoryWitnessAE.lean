@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalPositiveBandHistoryWitness
-import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
+module
+
+public import Boltzmann.HardSphere.CanonicalPositiveBandHistoryWitness
+public import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
 
 /-!
 # One original full-volume set of actual positive-band history witnesses
@@ -29,6 +31,8 @@ fields are unused, and there is no intersection of time-indexed AE sets.
 No selected-oracle identification, uniqueness of molecule data, zero-layer
 first-band repair, measurability or unconditional Alexander theorem is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

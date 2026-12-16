@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudCleanupGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudCleanupGeometry
 
 /-!
 # All actual degree branches of one MAINUD upper/lower cycle
@@ -8,6 +10,8 @@ A degree-two choice has no lower neighbour and gives the literal Two cut;
 a degree-three/four choice runs the original upper branch and finite lower
 repair. The same Run and algorithm trace carry all endpoint and cost facts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

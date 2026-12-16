@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestriction
-import Boltzmann.Molecule.ODeletionAdmissibleNormalization
+module
+
+public import Boltzmann.Molecule.ComponentRestriction
+public import Boltzmann.Molecule.ODeletionAdmissibleNormalization
 
 /-!
 # O-deletion normalization under component restriction
@@ -9,6 +11,8 @@ local domain of Definition-3.10 O-deletion.  This is a carrier-level fact:
 the restriction realization preserves atom kinds, edge forms, and
 side-resolved incidence.  It does not require the source to be full.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
 
 /-!
 # Original regions inside an actual free output
@@ -10,6 +12,8 @@ map of original K components onto native K components is surjective.
 Thus inner native region component counts charge to the original region,
 without requiring equality of component relations or induced subgraphs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

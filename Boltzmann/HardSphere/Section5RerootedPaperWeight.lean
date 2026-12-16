@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RerootedPaperRealization
-import Boltzmann.HardSphere.Section5CanonicalDeletionPaperTransport
+module
+
+public import Boltzmann.HardSphere.Section5RerootedPaperRealization
+public import Boltzmann.HardSphere.Section5CanonicalDeletionPaperTransport
 
 /-!
 # Complete actual paper weights under deletion choice and fixed rerooting
@@ -8,6 +10,8 @@ The existing AE uniqueness of paper contact times identifies the total
 weight with every actual realization. Apply the exact time-preserving maps
 already constructed, retaining all three factors and the original order.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -45,9 +49,9 @@ theorem ae_canonicalDeletion_paperWeight_eq
       exact existsTimes ⟨times.canonicalDeletionMap M secondDeletion firstDeletion bounds injective
         fullLabels hd positive Lambda Gamma tau initial⟩
     have firstZero : paperWeight M first hd positive Lambda Gamma tau initial indexing = 0 :=
-      dif_neg existsTimes
+      dite_eq_right existsTimes
     have secondZero : paperWeight M second hd positive Lambda Gamma tau initial indexing = 0 :=
-      dif_neg noSecond
+      dite_eq_right noSecond
     exact firstZero.trans secondZero.symm
 
 variable {d N ell : ℕ} (base : Definition55FullOneLayerCMolecule N ell)
@@ -114,9 +118,9 @@ theorem ae_creationTrace_reroot_paperWeight_eq
       rintro ⟨times⟩
       exact existsTimes ⟨times.unrootTrace base M trace roots hd positive Lambda Gamma tau.1 initial firstIndex⟩
     have firstZero : paperWeight M firstBoundary hd positive Lambda Gamma tau.1 initial firstIndex = 0 :=
-      dif_neg existsTimes
+      dite_eq_right existsTimes
     have secondZero : paperWeight (oneLayerReroot M roots) secondBoundary
-        hd positive Lambda Gamma tau.1 initial secondIndex = 0 := dif_neg noSecond
+        hd positive Lambda Gamma tau.1 initial secondIndex = 0 := dite_eq_right noSecond
     exact secondZero.trans firstZero.symm
 
 end

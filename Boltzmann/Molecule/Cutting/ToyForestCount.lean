@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
 
 /-!
 # Section 11: the exact component change in an arbitrary forest
@@ -11,6 +13,8 @@ component is transported by inclusion with its original identity unchanged.
 The resulting count applies also when the lower molecule has become a
 forest with several components during the algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

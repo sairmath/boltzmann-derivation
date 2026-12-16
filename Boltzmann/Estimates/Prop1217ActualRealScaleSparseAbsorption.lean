@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparseFamilyGainAbsorbed
-import Boltzmann.Estimates.Section10RealScaleSize
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseFamilyGainAbsorbed
+public import Boltzmann.Estimates.Section10RealScaleSize
 
 /-!
 # Actual sparse-family absorption from the original real source scales
@@ -12,6 +14,8 @@ cutting. No global size, final family count or integral bound is assumed.
 The ceiling inclusion is used only as its proved one-way structural
 upper bound; real scales and original rho are retained literally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

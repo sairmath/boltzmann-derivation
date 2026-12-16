@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualInternalCopyRoute
-import Boltzmann.Molecule.Definition814CompressedOriginalBondDiagonal
+module
+
+public import Boltzmann.Molecule.ActualInternalCopyRoute
+public import Boltzmann.Molecule.Definition814CompressedOriginalBondDiagonal
 
 /-!
 # Internal own-copy readback on actual compressed coordinates
@@ -24,6 +26,8 @@ equate the singleton-lowest-C anchor with an external input, or claim the
 global exploration contraction. All cut carriers and empty components
 remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

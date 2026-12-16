@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierIso
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierIso
 
 /-!
 # Root leaders and the stopping-root predicate under literal carrier renaming
@@ -20,6 +22,8 @@ or physical multipliers/operators. No such conclusion is a premise. The
 statements concern the existing predicates for every natural capacity;
 they do not assert source-algorithm validity at capacity zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

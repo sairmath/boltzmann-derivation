@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
-import Boltzmann.Molecule.Cutting.Prop1215CleanupSeedTransport
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
+public import Boltzmann.Molecule.Cutting.Prop1215CleanupSeedTransport
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 
 /-!
 # Original G bounds both component counts on the same actual cleanup
@@ -16,6 +18,8 @@ conclusion before adding both bounds. Neither component count, a surviving
 seed, a blanket affected/stays claim, nor current/ambient equality is assumed.
 The selected-line rhoThird/4 bound and complete prefix alignment are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

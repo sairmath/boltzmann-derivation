@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # Proposition 8.14: selected-chain and anchor-star Dirac measures
@@ -21,6 +23,8 @@ Definition 8.12(3) associated-variable assignment are separate dependencies.
 The equality proved here is between normalized measures on this ordered
 implementation carrier, not yet a source-carrier cutting-operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -159,13 +163,13 @@ def definition814SelectedAnchorParents (r n : ℕ) : Fin (n + 1) :=
 theorem definition814SelectedAnchorParents_of_selected {r n : ℕ}
     (selected : n < r) :
     definition814SelectedAnchorParents r n = Fin.last n := by
-  simp only [definition814SelectedAnchorParents, if_pos selected]
+  simp only [definition814SelectedAnchorParents, ite_eq_left selected]
 
 /-- Each unselected coordinate reads the same highest-selected anchor. -/
 theorem definition814SelectedAnchorParents_of_unselected {r n : ℕ}
     (unselected : r ≤ n) :
     definition814SelectedAnchorParents r n = 0 := by
-  simp only [definition814SelectedAnchorParents, if_neg (Nat.not_lt.mpr unselected)]
+  simp only [definition814SelectedAnchorParents, ite_eq_right (Nat.not_lt.mpr unselected)]
 
 /-- The independent selected-chain plus anchor-star fibre, on the ordered
 selected-first carrier. There are `r + 1` selected and `u` unselected phases. -/

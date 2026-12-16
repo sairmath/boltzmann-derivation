@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ReferenceCausalNearGain
-import Boltzmann.Estimates.Section14ReferenceCausalFarGain
-import Boltzmann.Estimates.Section14DistinctGainTerminals
+module
+
+public import Boltzmann.Estimates.Section14ReferenceCausalNearGain
+public import Boltzmann.Estimates.Section14ReferenceCausalFarGain
+public import Boltzmann.Estimates.Section14DistinctGainTerminals
 
 /-!
 # One actual distinct terminal family with causal gain indicators
@@ -13,6 +15,8 @@ gain. The envelopes are chosen before fixed parameters and other terminal
 inputs. Consumer: retaining earlier events in reverse integration for
 (14.28)/P6.1. No whole-source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -173,7 +177,7 @@ theorem exists_distinct_reference_causal_gain_family
   intro i
   by_cases near : branch i = 0
   · have chosen_eq : chosen i = terminalOfOriginalAtom tree (refs i).creator := by
-      simp only [chosen, if_pos near]
+      simp only [chosen, ite_eq_left near]
     rw [chosen_eq]
     obtain ⟨_one, _port, p, _owner, _fixedPort, _fixedShape, _bottom, _top, factory⟩ := nearFactory i
     obtain ⟨K, sfinite, joint, readback, gain⟩ := factory d dimension epsilon positive
@@ -183,7 +187,7 @@ theorem exists_distinct_reference_causal_gain_family
         (data.incidence.portEdge (first i).port) (data.incidence.portEdge (second i).port) := by
       intro state nonzero
       have event := cases state nonzero
-      simpa only [nearFarCases, near, Fin.isValue, ↓reduceIte, Set.mem_setOf_eq] using event
+      simpa only [nearFarCases, near, Fin.isValue, ↓reduceIte, Set.mem_ofPred_eq] using event
     obtain ⟨selected, location, dominates, envelopeGain⟩ :=
       gain tau smallLog small Cx Cv centers q measurableQ bounded support contacts nearEvent
     let envelope := Section14CausalNearEnvelope.envelope tree d
@@ -199,7 +203,7 @@ theorem exists_distinct_reference_causal_gain_family
         _ _ _ selected location fixed inputs one two
   · have far : branch i = 1 := by omega
     have chosen_eq : chosen i = terminalOfOriginalAtom tree (pairs i).firstAtom := by
-      simp only [chosen, if_neg near]
+      simp only [chosen, ite_eq_right near]
     rw [chosen_eq]
     let terminal := terminalOfOriginalAtom tree (pairs i).firstAtom
     let p := terminalPresentations tree original terminal

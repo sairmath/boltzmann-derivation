@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeEquatorMeasureIdentity
-import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+module
+
+public import Boltzmann.HardSphere.NativeEquatorMeasureIdentity
+public import Boltzmann.Molecule.Definition73NativePartnerOutputSurface
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
 
 /-!
 # The actual partner-output surface in native equator coordinates
@@ -28,6 +30,8 @@ L1, source-law or alignment premise is added. This single-surface
 identity does not assert a prescribed physical boundary density,
 the later Case 3 Jacobian estimate, or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

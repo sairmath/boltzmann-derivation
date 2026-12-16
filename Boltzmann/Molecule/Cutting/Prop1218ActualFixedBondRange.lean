@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondEmbedding
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondEmbedding
 
 /-!
 # Exact surviving-bond range on the actual retained output
@@ -8,6 +10,8 @@ maximal segments are intact in the current retained state. Construct each
 reverse witness at its actual retained bottom port, using the fixed-output
 port correspondence without a new edge or arbitrary representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

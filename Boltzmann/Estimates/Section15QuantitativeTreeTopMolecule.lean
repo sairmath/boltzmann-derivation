@@ -1,13 +1,15 @@
-import Boltzmann.Molecule.Cutting.Section15ResidualSweep
-import Boltzmann.Molecule.Section10.FixedCutToyAdapter
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
-import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
-import Boltzmann.Molecule.Cutting.OvOrder
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ResidualSweep
+public import Boltzmann.Molecule.Section10.FixedCutToyAdapter
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+public import Boltzmann.Molecule.Definition73FullRealAssociatedCoordinates
+public import Boltzmann.Molecule.Cutting.OvOrder
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.Cutting.CutComponent
 
 /-!
 # Section 15 trees: the standalone top molecule `N₂`
@@ -54,6 +56,8 @@ realization; the core-to-`N₂` isomorphism is not constructed here;
 Proposition 15.1 is not applied; no native/legacy correspondence beyond this
 first cut is proved; nothing about Proposition 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -157,7 +161,7 @@ theorem port_edgeForm (p : (topMolecule data hdata).incidence.Port) :
           (data.incidence.portEdge (portEquiv data hdata p).1) then .nonemptyEnd .free
       else data.incidence.edgeForm (data.incidence.portEdge (portEquiv data hdata p).1) := by
   rw [(topFree data hdata).toyCutOutput_port_edgeForm (topFree_wellFormed data hdata) ∅ false p,
-    if_neg (not_crosses_empty _ _),
+    ite_eq_right (not_crosses_empty _ _),
     data.toyCutOutput_port_edgeForm hdata (topAtoms data) true]
   rfl
 
@@ -182,16 +186,16 @@ private theorem topFree_edgeForm_ne_fixed (hfull : data.IsFull)
   rw [toyCutOutput_edgeForm_eq]
   by_cases hcross : data.incidence.ToyCutCrosses (topAtoms data)
       (data.toyCutOutputEdgeOriginal hdata (topAtoms data) true f)
-  · rw [if_pos hcross]
+  · rw [ite_eq_left hcross]
     simp
-  · rw [if_neg hcross]
+  · rw [ite_eq_right hcross]
     exact (data.incidence.isFull_iff_no_fixedEnd.mp hfull) _
 
 /-- **`N₂` is full** when the molecule is. -/
 theorem topMolecule_isFull (hfull : data.IsFull) : (topMolecule data hdata).IsFull := by
   apply (isFull_iff_no_fixedEnd _).mpr
   intro e
-  rw [toyCutOutput_edgeForm_eq, if_neg (not_crosses_empty _ _)]
+  rw [toyCutOutput_edgeForm_eq, ite_eq_right (not_crosses_empty _ _)]
   exact topFree_edgeForm_ne_fixed data hdata hfull _
 
 /-- **`N₂` has no empty end.** -/
@@ -287,8 +291,8 @@ theorem measurable_coordinateCopy {d : ℕ} {M N : RawIncidence} (f : N.Edge →
     Measurable (fun z : Definition73AllEdgeRealAssociatedVariables d M =>
       ((fun e => z.1 (f e), fun a => z.2 (g a)) :
         Definition73AllEdgeRealAssociatedVariables d N)) :=
-  (measurable_pi_lambda _ fun e => (measurable_pi_apply (f e)).comp measurable_fst).prodMk
-    (measurable_pi_lambda _ fun a => (measurable_pi_apply (g a)).comp measurable_snd)
+  (Measurable.of_eval fun e => (measurable_pi_apply (f e)).comp measurable_fst).prodMk
+    (Measurable.of_eval fun a => (measurable_pi_apply (g a)).comp measurable_snd)
 
 /-- Each actual cut reader is measurable. -/
 theorem measurable_toyCutOutputReader (data : MoleculeData) (hdata : data.WellFormed)
@@ -374,7 +378,7 @@ theorem piecePortForm_univ_top (M : RawIncidence) (layers : LayerData M)
     · intro hx
       exact Subtype.ext hx
   by_cases hcross : M.ToyCutCrosses (layers.atomsAt layers.bounds.top) (M.portEdge p)
-  · rw [if_pos hcross]
+  · rw [ite_eq_left hcross]
     obtain ⟨_, ⟨q, hqe, hqA⟩⟩ := hcross
     -- the other port lies outside the top layer, hence `p` is a bottom port
     have hqp : q ≠ p := fun hEq => hqA (hEq ▸ hp)
@@ -431,7 +435,7 @@ theorem piecePortForm_univ_top (M : RawIncidence) (layers : LayerData M)
         have htTop := (topLayer t).mp htA
         omega
     · exact absurd (htop.symm.trans hpBottom) (by simp)
-  · rw [if_neg hcross]
+  · rw [ite_eq_right hcross]
     -- every port of the edge lies in the top layer
     have hall : ∀ r : M.Port, M.portEdge r = M.portEdge p →
         M.portAtom r ∈ layers.atomsAt layers.bounds.top := by
@@ -505,9 +509,9 @@ theorem parentVia_original {e : (topMolecule data hdata).incidence.Edge}
     rw [hre, hbond] at hform
     by_cases hcross : data.incidence.ToyCutCrosses (topAtoms data)
         (data.incidence.portEdge (portEquiv data hdata r).1)
-    · rw [if_pos hcross] at hform
+    · rw [ite_eq_left hcross] at hform
       exact absurd hform (by simp)
-    · rw [if_neg hcross] at hform
+    · rw [ite_eq_right hcross] at hform
       rw [← hre, readR.2.2]
       exact hform.symm
   · refine (data.incidence.edgeAtAtomOnSide_iff _ _ _).mpr
@@ -584,7 +588,7 @@ theorem bondNumberWithin_eq (o₂ : (topMolecule data hdata).incidence.BondOrien
             (hqs.trans (o.portSide_portOnSide bond .top).symm)
           exact hqT ▸ hmem.2
     have hform : N.edgeForm (N.portEdge r) = .bond := by
-      rw [port_edgeForm data hdata r, hrR, if_neg hnoCross, hRe]
+      rw [port_edgeForm data hdata r, hrR, ite_eq_right hnoCross, hRe]
       exact bond.2
     refine ⟨⟨N.portEdge r, hform⟩, Finset.mem_univ _, ?_⟩
     apply Subtype.ext

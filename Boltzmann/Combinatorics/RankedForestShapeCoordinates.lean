@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestPathDomain
-import Boltzmann.Combinatorics.SlotForestShapeCounting
+module
+
+public import Boltzmann.Combinatorics.RankedForestPathDomain
+public import Boltzmann.Combinatorics.SlotForestShapeCounting
 
 /-!
 # Original vertices are exactly the genuine nodes of the counted shape
@@ -9,6 +11,8 @@ root/path construction gives a bijection to the counted slot shape's
 genuine-node carrier. This lets arbitrary original vertex decorations be
 recorded without adding any vertex-label factorial or losing a vertex.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

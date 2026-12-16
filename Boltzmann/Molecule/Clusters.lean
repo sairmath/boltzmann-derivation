@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.OvSegment
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.OvSegment
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Deleting overlap atoms and forming clusters
@@ -33,6 +35,8 @@ deletion, remains a separate formalization task; no such surgery is claimed
 here.  Accordingly, this module implements the exact cluster-relevant
 quotient of deletion, not the full create/delete inverse operation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -252,7 +256,7 @@ theorem cSkeletonEdgeForm_eq_bond_iff {M : RawIncidence}
   unfold cSkeletonEdgeForm
   by_cases htwo : M.cSkeletonEndpointSlotNumber hpath edge = 2
   · simp [htwo]
-  · rw [if_neg htwo]
+  · rw [ite_eq_right htwo]
     split <;> simp [htwo]
 
 @[simp]
@@ -263,7 +267,7 @@ theorem cSkeletonEdgeForm_eq_nonemptyEnd_iff {M : RawIncidence}
   unfold cSkeletonEdgeForm
   by_cases htwo : M.cSkeletonEndpointSlotNumber hpath edge = 2
   · simp [htwo]
-  · rw [if_neg htwo]
+  · rw [ite_eq_right htwo]
     by_cases hone : M.cSkeletonEndpointSlotNumber hpath edge = 1
     · simp [hone]
     · simp [hone]
@@ -277,7 +281,7 @@ theorem cSkeletonEdgeForm_eq_emptyEnd_iff {M : RawIncidence}
   unfold cSkeletonEdgeForm
   by_cases htwo : M.cSkeletonEndpointSlotNumber hpath edge = 2
   · simp [htwo]
-  · rw [if_neg htwo]
+  · rw [ite_eq_right htwo]
     by_cases hone : M.cSkeletonEndpointSlotNumber hpath edge = 1
     · simp [hone]
     · have hzero : M.cSkeletonEndpointSlotNumber hpath edge = 0 := by omega

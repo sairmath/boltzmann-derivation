@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FiniteAssemblyLinkLines
-import Boltzmann.Molecule.ComponentRestrictionLinkLines
-import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentPhysicalRecovery
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyLinkLines
+public import Boltzmann.Molecule.ComponentRestrictionLinkLines
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentPhysicalRecovery
 
 /-!
 # Literal original-link recovery in actual assembled components
@@ -18,6 +20,8 @@ arbitrary assembly-state coherence premise. The actual restriction then
 proves that each such embedded link is internal to its allocated owner
 image, including diagonal links, shared endpoints and atom-free lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

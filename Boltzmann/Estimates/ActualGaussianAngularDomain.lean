@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualAngularDomainMajorant
-import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
-import Boltzmann.Estimates.ActualSingletonOProjectedAngularImage
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualAngularDomainMajorant
+public import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
+public import Boltzmann.Estimates.ActualSingletonOProjectedAngularImage
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # The actual singleton O Gaussian majorant on its velocity and clock domain
@@ -20,6 +22,8 @@ normalization or replacement of the original projected time domain.
 The P9.9 L threshold is retained, not inferred from the P9.8 epsilon0.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

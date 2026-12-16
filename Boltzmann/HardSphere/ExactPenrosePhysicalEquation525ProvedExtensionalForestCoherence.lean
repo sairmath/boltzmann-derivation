@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedBaseNormalForm
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalReconstruction
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedBaseNormalForm
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalReconstruction
 
 /-!
 # Residual extensional forest coherence in equation (5.25)
@@ -11,6 +13,8 @@ reconstruction law is existence of a base isomorphism that carries the first
 selected Penrose forest to the second.  This file isolates that law and does
 not prove it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

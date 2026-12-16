@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
-import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
 
 /-!
 # Actual UP and DOWN sweeps used by Section 15
@@ -15,6 +17,8 @@ carriers. It does not claim the no-fixed-end hypotheses, elementary shape,
 goodness, or Section 15 numerical counts. In particular, an atomless
 remainder is not silently discarded as if it had no empty edges or links.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

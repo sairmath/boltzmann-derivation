@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
-import Boltzmann.Molecule.Cutting.Section15Select2ProperForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+public import Boltzmann.Molecule.Cutting.Section15Select2ProperForest
 
 /-!
 # Section 15: degrees and original identities in the actual freed macro
@@ -19,6 +21,8 @@ propagation through the assembled history remains to be connected. Thus
 this degree/seed bridge does not claim the full macro version of
 Proposition 15.8 or the MAINTR Option-2 linkage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

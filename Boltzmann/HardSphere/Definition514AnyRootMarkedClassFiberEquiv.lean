@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
 
 /-!
 # A literal-root fiber of the root-varying marked quotient
@@ -19,6 +21,8 @@ and identifies an actual fixed-H representative witnessing it. It does not
 assert qualification of every representative, invariance of an old raw
 orbit weight, or any infinite-sum factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

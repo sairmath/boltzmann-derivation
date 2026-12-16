@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
-import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
+module
+
+public import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
+public import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
 
 /-!
 # Literal star/time pushforwards of the two actual terminal output laws
@@ -19,6 +21,8 @@ is introduced. Zero and infinite masses and empty coordinate carriers
 are preserved. The result does not identify unrestricted Delta, general
 fixed-bottom fibers, general cuts or the whole of Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
-import Boltzmann.Estimates.Section14ThreeClockNearFactory
+module
+
+public import Boltzmann.Molecule.Section14SingleAtomLeafFactoryGeometry
+public import Boltzmann.Estimates.Section14ThreeClockNearFactory
 
 /-!
 # Explicit-kernel single-atom whole-{3} leaf factories (node B5r, part a)
@@ -36,6 +38,8 @@ Not claimed: the joint-law disintegration conjunct of the published factories (n
 for the every-tuple leaf), any {2} leaf (see `Section14SingleAtomLeafFactoryTwo`), any
 two-sided O {2} leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

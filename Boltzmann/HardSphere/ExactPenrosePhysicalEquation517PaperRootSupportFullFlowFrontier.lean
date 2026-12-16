@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootSupport
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootSupport
 
 /-!
 # Local paper-root support and full-flow frontier for equation (5.17)
@@ -17,6 +19,8 @@ an equation-(5.25) source, proves the local coverage condition, or asserts
 surjectivity onto the broad pair carrier.  In particular, this module does not
 provide a global equation-(5.6) inhabitant.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

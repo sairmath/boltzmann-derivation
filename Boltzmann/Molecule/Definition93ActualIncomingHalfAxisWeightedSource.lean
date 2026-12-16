@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original incoming one-fixed source on a half-axis event
@@ -30,6 +32,8 @@ factor remain literal. This is not the mixed-fixed two-atom cutting
 identity (9.26), an ambient essential-bound transfer, unrestricted Delta
 or full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -175,7 +179,7 @@ theorem lintegral_retainedFixedBottomKernel_incoming_half_axis_le
       ‖((input time omega v₂).1 secondEdge.1.1).2‖ ≤ R ∧
       (∃ t₂ : ℝ, ‖((input time omega v₂).1 secondEdge.1.1).1 - z₇.1 +
         t₂ • (((input time omega v₂).1 secondEdge.1.1).2 - z₇.2)‖ ≤ epsilon) at original
-    simpa only [time_read, first_read, second_read, second, event, Set.mem_setOf_eq]
+    simpa only [time_read, first_read, second_read, second, event, Set.mem_ofPred_eq]
       using original
   have event_bound (time : ℝ) (omega : HardSphere.CollisionNormal d)
       (axis : epsilon ^ (1 - upsilon) / 2 ≤ ‖z₁.1 - z₇.1 + time • (z₁.2 - z₇.2)‖) :

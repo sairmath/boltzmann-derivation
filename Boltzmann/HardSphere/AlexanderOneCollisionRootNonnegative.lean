@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollision
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollision
 
 /-!
 # Nonnegative actual smaller roots at inward nonoverlapping states
@@ -20,6 +22,8 @@ The configuration wrapper retains the literal ordered relative position
 and velocity and the actual distance contact carrier. It may be applied
 at any configuration, including an actual velocity-reversed input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

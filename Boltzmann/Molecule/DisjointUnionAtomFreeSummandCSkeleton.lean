@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
+module
+
+public import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
 
 /-!
 # C-skeleton orientation under the atom-free coproduct
@@ -32,6 +34,8 @@ components after that deletion.  The library's ordered ov-segment and
 C-skeleton edge and bond carriers are an explicit derived implementation of
 those paper definitions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,8 +136,7 @@ noncomputable def cSkeletonEdgeMap_withAtomFreeLine
     rcases (M.incidence.mem_maximalOvSegments segment.1).mp segment.2 with
       ⟨edge, hedge⟩
     refine ⟨sourceEdgeMap_withAtomFreeLine M edge, ?_⟩
-    rw [maximalOvSegmentEdges_inl M edge, hedge]
-    rfl⟩
+    rw [maximalOvSegmentEdges_inl M edge, hedge]⟩
 
 @[simp]
 theorem cSkeletonEdgeMap_withAtomFreeLine_val

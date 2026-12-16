@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73NonfullSharpDomainCutoffLimits
-import Boltzmann.Molecule.Definition73TwoSidedIntegralLimitSqueeze
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Mathlib.Algebra.Order.Group.MinMax
+module
+
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainCutoffLimits
+public import Boltzmann.Molecule.Definition73TwoSidedIntegralLimitSqueeze
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Mathlib.Algebra.Order.Group.MinMax
 
 /-!
 # Sharp original-domain profile limits from actual source boundary nullity
@@ -25,6 +27,8 @@ Profiles retain their nonnegative compact unit-mass scope. No finite-total
 source mass, supplied Q-L1, fixed-side orientation or whole33A shape is
 assumed; no physical Delta or prescribed-fiber conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

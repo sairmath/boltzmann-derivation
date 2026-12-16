@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalReduction
-import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
-import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalReduction
+public import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
+public import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
 
 /-!
 # The constructed physical source in the original bounded carrier
@@ -10,6 +12,8 @@ set. The constructed source is full, has no initial links and retains all
 original root labels. This does not assert uniqueness on the older decorated
 carrier or an equation-(5.2) sum before the indexing convention is resolved.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE

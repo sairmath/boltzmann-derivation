@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedOAlternativeGain
-import Boltzmann.Molecule.Definition93OutgoingOMixedODistinctLayerGain
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
-import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedOAlternativeGain
+public import Boltzmann.Molecule.Definition93OutgoingOMixedODistinctLayerGain
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+public import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Uniform bounded O gain for either original mixed-boundary alternative
@@ -32,6 +34,8 @@ original epsilon factor remain unchanged. No source-law, endpoint-speed,
 profile-L1, ambient-AE or every-physical-fiber premise is added. This is a
 native-slice estimate, not unrestricted Delta or complete Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

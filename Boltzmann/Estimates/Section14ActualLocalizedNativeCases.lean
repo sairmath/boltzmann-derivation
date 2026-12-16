@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ActualNativeCases
-import Boltzmann.Estimates.Section14NativeLocalizedInput
-import Boltzmann.Estimates.Section14NativeCaseRealTests
-import Boltzmann.Molecule.Section14NativeTerminalSupport
+module
+
+public import Boltzmann.Estimates.Section14ActualNativeCases
+public import Boltzmann.Estimates.Section14NativeLocalizedInput
+public import Boltzmann.Estimates.Section14NativeCaseRealTests
+public import Boltzmann.Molecule.Section14NativeTerminalSupport
 
 /-!
 # Actual localized Choice 2 inputs on the native terminal carrier
@@ -14,6 +16,8 @@ terminal clock/position/velocity support. Its good count belongs to the
 same tally whose actual native terminals are used. Their normalized sum
 is the original regularized density at every observation phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

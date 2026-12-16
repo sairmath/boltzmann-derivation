@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
-import Boltzmann.Main.Section92ActualCoveredPlusVelocityPropagation
-import Boltzmann.Estimates.ActualEndDyadicGaussian
-import Boltzmann.Estimates.DyadicGaussianSummability
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWord975AssemblyB
+public import Boltzmann.Main.Section92ActualCoveredPlusVelocityPropagation
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
+public import Boltzmann.Estimates.DyadicGaussianSummability
 
 /-!
 # The (9.75) word-rate assembly on the full covered payload, for every output
@@ -64,6 +66,8 @@ No bound on the tail integral of `W_β` itself is given: the absorbed form multi
 `ThirtyThreeBSeparatedOnRestrictionCore` are given here; the end count `#endEdges` is not
 compared with the atom count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -223,7 +227,7 @@ def endRadiusSet (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
 theorem measurableSet_endRadiusSet (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (endRadiusSet (source := source) (d := d) X) := by
   unfold endRadiusSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -238,7 +242,7 @@ def velocityCapSet (Cv : ℝ) :
 theorem measurableSet_velocityCapSet (Cv : ℝ) :
     MeasurableSet (velocityCapSet (source := source) (d := d) p Cv) := by
   unfold velocityCapSet
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

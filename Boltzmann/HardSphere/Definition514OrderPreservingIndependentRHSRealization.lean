@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514NormalizedIndependentRHSRealization
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.Definition514NormalizedIndependentRHSRealization
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Increasing nonroot-label allocations for the same independent RHS
@@ -24,6 +26,8 @@ labels need not lie above all roots. No mixed root/nonroot order, root
 renaming covariance, Penrose product law, or orbit-average identity is
 inferred here. Empty nonroot sets and the retained component are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

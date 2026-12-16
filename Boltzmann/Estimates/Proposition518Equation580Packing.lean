@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactor
-import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 
 /-!
 # The packing cardinality behind equation (5.80)
@@ -31,6 +33,8 @@ from the nonzero left product in (5.80).  This module does not yet bridge those
 indicator products to the hypotheses below, prove the unconditional pointwise
 indicator inequality (5.80), or prove Proposition 5.18.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -79,7 +83,7 @@ private theorem card_le_mul_retainedTailNeighborSet_card
         (retainedTailNeighborSet retained tail epsilon : Set Q) := by
     intro p _hp
     simp only [retainedTailNeighborSet, Finset.coe_filter,
-      Finset.mem_univ, true_and, Set.mem_setOf_eq]
+      Finset.mem_univ, true_and, Set.mem_ofPred_eq]
     exact ⟨p, hchosen p⟩
   calc
     Fintype.card P =

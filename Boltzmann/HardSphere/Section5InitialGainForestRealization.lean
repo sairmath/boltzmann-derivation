@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation571InitialGainLinkForest
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.InitialGainDecoration
+module
+
+public import Boltzmann.HardSphere.Equation571InitialGainLinkForest
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.InitialGainDecoration
 
 /-!
 # Recovering actual first-piece gain ends from a corrected forest
@@ -12,6 +14,8 @@ as well. These two facts construct the gain decoration on that actual
 representative, so the recursive source can enter native gluing with every
 initial gain retained. No new initial edge or physical molecule is created.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

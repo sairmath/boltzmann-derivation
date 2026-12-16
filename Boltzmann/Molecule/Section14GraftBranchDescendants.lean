@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftRootPresentation
+module
+
+public import Boltzmann.Molecule.Section14GraftRootPresentation
 
 /-! # Proposition 14.4: exact original descendant sets inside a graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
 
 /-!
 # Unconditional fiberwise summation along equation (5.26)
@@ -16,6 +18,8 @@ classification premise `2 <= Lambda` and summability of the source term.  It
 does not identify the fiber sum with a pre-existing printed-pair summand and
 does not assert that any fiber is a singleton.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

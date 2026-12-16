@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15PrescribedActualWord
-import Boltzmann.HardSphere.AlexanderFiniteCanonicalSelection
-import Mathlib.Data.Set.Finite.Lattice
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedActualWord
+public import Boltzmann.HardSphere.AlexanderFiniteCanonicalSelection
+public import Mathlib.Data.Set.Finite.Lattice
 
 /-!
 # A prescribed finite selector has only finitely many collisions in all time
@@ -15,6 +17,8 @@ No global collision-count assumption, successful replay assumption,
 assembled geometry or associated reduction is supplied. The bound uses
 the original ambient molecule and keeps actual zero-time collisions.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

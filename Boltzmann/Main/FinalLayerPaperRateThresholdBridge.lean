@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
-import Boltzmann.Main.FinalLayerRateBridge
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
+public import Boltzmann.Main.FinalLayerRateBridge
 
 /-!
 # Rate-free bounded-width and fixed thresholds for the selected-time Main error
@@ -29,6 +31,8 @@ family, or establish that the fixed inputs have only Theorem 1's allowed
 threshold dependencies.  Their conclusions concern only the generated
 evolution at the selected final time of each supplied compatible context.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

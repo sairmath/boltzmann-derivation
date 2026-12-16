@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
+module
+
+public import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
 
 /-!
 # Restricted-volume preserving finite words of genuine collision branches
@@ -19,6 +21,8 @@ These words are not yet a chronological branch partition of a selected
 physical flow. Their contact times need not be ordered. The exact bridge
 to the original finite-contact relation is a separate theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

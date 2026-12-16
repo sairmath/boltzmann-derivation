@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoClockResidualChart
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Group.Prod
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoClockResidualChart
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Group.Prod
 
 /-!
 # Native volume in the original two-clock residual coordinates
@@ -20,6 +22,8 @@ on the velocity factor, and measure-preserving affine maps. It assumes no
 determinant or source law. No singular residual-zero fiber, contact source,
 or Proposition 9.3 estimate is identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -101,7 +105,7 @@ theorem map_residualChart_volume {d : ℕ}
       exact congrArg (fun f : PhasePoint d → PhasePoint d => Measure.map f μ) factorization
     _ = Measure.map finish (Measure.map scale μ) := by rw [flowMP.map_eq]
     _ = Measure.map finish (c • μ) := by rw [scaleLaw]
-    _ = c • μ := by rw [Measure.map_smul, finishMP.map_eq]
+    _ = c • μ := by rw [Measure.map_smul _ finishMP.measurable.aemeasurable, finishMP.map_eq]
 
 end
 

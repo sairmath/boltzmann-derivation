@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514RootConfigurationDecomposition
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.HardSphere.Definition514RootConfigurationDecomposition
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # The single-root phase in Definition 5.14
@@ -13,6 +15,8 @@ component and for the full residual-root/single-root decomposition.
 This is a coordinate and measure statement only: no integrand localization,
 operator factorization, (5.58), (5.61), or Proposition 5.16 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

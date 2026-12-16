@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainCore
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCore
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Actual strict associated times for the layer chain
@@ -15,6 +17,8 @@ This constructs only the time coordinates. It does not assert that any
 collision position/velocity equations have a solution, or that a physical
 trajectory or a nonempty actual kernel support realizes the chain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem chainTimes_lower (n : ℕ) (tau : PositiveLayerWidth) {i : ℕ} (hi : i 
     (chainTimes n tau ⟨⟨i, by dsimp [raw]; omega⟩⟩ : ℝ) =
       ((i : ℝ) + 1) * (tau.1 : ℝ) / ((n : ℝ) + 1) := by
   rw [chainTimes_coe]
-  simp only [timeSlot, hi, if_pos]
+  simp only [timeSlot, hi, ite_eq_left]
   push_cast
   have hden : (n : ℝ) + 1 ≠ 0 := by positivity
   field_simp
@@ -81,7 +85,7 @@ theorem chainTimes_upper (n : ℕ) (tau : PositiveLayerWidth) {i : ℕ} (hi : i 
       (tau.1 : ℝ) + ((i : ℝ) + 1) * (tau.1 : ℝ) / ((n : ℝ) + 1) := by
   rw [chainTimes_coe]
   simp only [timeSlot, show ¬ n + i < n by omega,
-    show n + i < 2 * n by omega, if_pos]
+    show n + i < 2 * n by omega, ite_eq_left]
   push_cast
   field_simp
   ring

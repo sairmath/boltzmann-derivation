@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricCSourceWeight
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # The actual initial forest input is integrable
@@ -11,6 +13,8 @@ applies to the actual input, retaining every forest edge and its boundary
 choice. This supplies the bottom input needed by the actual paper-history
 contraction; no output L1 or finite geometric integral is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem initialForestInput_integrable {d : ℕ} {H0 : Finset ℕ}
   have edgesNonnegative (phases : LabelConfiguration d H0) : 0 ≤ edges phases :=
     Finset.prod_nonneg (fun edge _ => (initialLinkDistanceFactor_pos (boundary edge) positive).le)
   have edgesBound (phases : LabelConfiguration d H0) : edges phases ≤ 1 := by
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro edge _
       exact (initialLinkDistanceFactor_pos (boundary edge) positive).le
     · intro edge _

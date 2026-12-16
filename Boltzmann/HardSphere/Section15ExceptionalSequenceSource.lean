@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequence
-import Boltzmann.Molecule.Section15RootPadding
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequence
+public import Boltzmann.Molecule.Section15RootPadding
 
 /-!
 # Actual exceptional terminal sequence
@@ -11,6 +13,8 @@ Clause B or terminal component-root condition is silently reinstated.
 This is a genuine structural sequence, not yet a merged representative or
 an indicator/physical-realizability assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -57,7 +61,7 @@ theorem section15ExceptionalPiece_lower (k : PositiveCumulantLayerIndex ell.1)
     (before : k.1 < ell.1) :
     (section15ExceptionalPiece ell H roots terminalRoot lower terminal terminalLayer terminalLabels k).1 =
       (lower k before).1 := by
-  simp only [section15ExceptionalPiece, dif_pos before]
+  simp only [section15ExceptionalPiece, dite_eq_left before]
 
 theorem section15ExceptionalPiece_terminal :
     (section15ExceptionalPiece ell H roots terminalRoot lower terminal terminalLayer terminalLabels

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutComplementLines
-import Boltzmann.Estimates.Section14NextCutAllFixedSource
+module
+
+public import Boltzmann.Estimates.Section14FirstCutComplementLines
+public import Boltzmann.Estimates.Section14NextCutAllFixedSource
 
 /-!
 # The actual continued Other chart preserves inherited unpinned tops
@@ -11,6 +13,8 @@ internal copies have their distinct own TOP, and a fixed TOP retains its
 literal fixed form. This is the forward finite-coordinate fact required
 by the original physical14.28/P6.1/Theorem1 complementary-volume comparison.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

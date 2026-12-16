@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588LiteralForestRepresentativeCoverage
-import Boltzmann.HardSphere.Equation588FixedEndPieceClassObstruction
-import Boltzmann.HardSphere.Equation588FixedEndConcreteParameters
+module
+
+public import Boltzmann.HardSphere.Equation588LiteralForestRepresentativeCoverage
+public import Boltzmann.HardSphere.Equation588FixedEndPieceClassObstruction
+public import Boltzmann.HardSphere.Equation588FixedEndConcreteParameters
 
 /-!
 # Different literal source classes can have the same glued target
@@ -20,6 +22,8 @@ counterexample to the weighted equation (5.88), or a nonzero physical
 support assertion. No fixed end is altered in the given input, no fullness
 restriction is added, and no root-fiber finiteness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

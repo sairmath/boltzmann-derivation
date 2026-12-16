@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCNativeState
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeState
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual bottom-C angular source through its native fixed-child update
@@ -16,6 +18,8 @@ The remaining local-kernel consumer must align the copied anchor and raw
 anchor under the OWN free source before using its angular formula. No
 pointwise equality of those distinct raw coordinates is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ theorem measurable_copiedBottom (full : source.IsFull) {d : ℕ} :
         (ReviewerP814MixedTwoNativeInsertion.full_original_fixed source full d)).comp
         (((measurable_definition73RestrictStarPhase d (Free)).comp measurable_fst).prodMk
           measurable_snd))
-  exact measurable_pi_lambda _ fun edge => (measurable_pi_apply _).comp hp
+  exact Measurable.of_eval fun edge => (measurable_pi_apply _).comp hp
 
 /-- The actual complete native C update is jointly measurable in the
 actual retained state and all three original angular coordinates. -/
@@ -87,7 +91,7 @@ theorem measurable_nativeState
         (copiedBottom source wf site full pair.2,
           fun _ : ComplementBottomEdge (Fixed) => partner pair))) :=
     measurable_definition73BottomSeed.comp ((bottomSplit d (Fixed)).symm.measurable.comp
-      (hfixed.prodMk (measurable_pi_lambda _ fun _ => hpartner)))
+      (hfixed.prodMk (Measurable.of_eval fun _ => hpartner)))
   have houtput : Measurable (fun pair : X =>
       (definition73SerialOutput ((Fixed).atomKind atom) epsilon
         (pair.1.1, (anchor pair, partner pair)), pair.1.1)) :=

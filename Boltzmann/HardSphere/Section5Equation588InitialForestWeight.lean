@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The genuine initial-link factor under the merge in (5.88)
@@ -13,6 +15,8 @@ the actual unordered endpoint maps. The SAME per-link boundary convention
 is transported; arbitrary admissible boundary witnesses are not equated.
 This proves a genuine input factor, not flow composition or weighted (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

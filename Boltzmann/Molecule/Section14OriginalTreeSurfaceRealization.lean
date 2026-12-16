@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14AngularSurfaceForm
-import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
+module
+
+public import Boltzmann.Molecule.Section14AngularSurfaceForm
+public import Boltzmann.Molecule.Section14OriginalTreeAngularRealization
 
 /-!
 # Equations (14.16)--(14.18): the original finite tree in surface coordinates
@@ -10,6 +12,8 @@ the paper's zero-radius expression retains the actual collision velocities.
 Positive radius agrees with the already identified native reconstruction.
 No measure or kernel is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -127,7 +131,7 @@ theorem measurable_section14OriginalTreeSurfaceRealization (epsilon : ℝ)
       have hupdated : Measurable updated := by dsimp only [updated]; fun_prop
       let earlier := fun input : X => fun coordinate : Fin count => input.2 coordinate.castSucc
       have hearlier : Measurable earlier := by
-        apply measurable_pi_lambda
+        apply Measurable.of_eval
         intro coordinate
         exact (measurable_pi_apply coordinate.castSucc).comp measurable_snd
       let previous := fun input : X => M.section14OriginalTreeSurfaceRealization uniqueRoot connected hasAtom allDescendants rhoZero

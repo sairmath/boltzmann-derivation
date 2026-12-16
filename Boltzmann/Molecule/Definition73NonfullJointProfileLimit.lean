@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73NonfullFixedJointVolume
-import Boltzmann.Molecule.Definition73NonfullScaledProfileIdentity
-import Boltzmann.Molecule.Definition73JointCompactResidualApproximation
-import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
+module
+
+public import Boltzmann.Molecule.Definition73NonfullFixedJointVolume
+public import Boltzmann.Molecule.Definition73NonfullScaledProfileIdentity
+public import Boltzmann.Molecule.Definition73JointCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryVolume
 
 /-!
 # Mixed-fixed joint profile limits in the original coordinates
@@ -18,6 +20,8 @@ source factorization, inner-L1 or limit-exchange premise is added.
 The limit retains positive dimension/epsilon and compact test/profile scope;
 unrestricted Delta and the physical indicator remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

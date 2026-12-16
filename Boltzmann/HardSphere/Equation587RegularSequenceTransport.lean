@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutQualification
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutQualification
 
 /-!
 # Coherent transport of actual regular representative sequences
@@ -20,6 +22,8 @@ descent, inherited-label kernel, forest, or fullness premise is assumed.
 This is explicit coherent representative transport, not preservation of an
 arbitrary target labeling or a quotient/summation identity for (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionRestoration
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionRestoration
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 
 /-!
 # Lower structure from agreement of current segment intactness
@@ -14,6 +16,8 @@ This is a structural consumer of intactness agreement. The upper cleanup
 producer supplies that agreement for its actual final state; no execution,
 geometry, canonical partition or fixed-end condition is an input here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

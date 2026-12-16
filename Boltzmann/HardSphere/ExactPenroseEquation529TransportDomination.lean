@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529
 
 /-!
 # Domination through the transport, and Definition 5.7(2a) at the truncated level
@@ -32,6 +34,8 @@ boundary, `1^{Λ,Γ}_M ≤ 1_M`, which needs the equation-(3.8) event on the
 common carrier; and, for (5.13), the identification of each `AL'(F)` term with
 the unsigned operator of the created molecule.  Neither is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -216,14 +220,13 @@ theorem truncatedIndicator_le_one
     (realization : Definition510Equation529RetainedBoundary (d := d) base s_le_N
       Lambda two_le_Lambda Gamma F epsilon tau) (z : realization.Phase) :
     realization.truncatedIndicator z ≤ 1 :=
-  mul_le_one₀
-    (mul_le_one₀
-      (Finset.prod_le_one (fun _ _ => clusterIndicator_nonneg _ _ _)
-        fun _ _ => clusterIndicator_le_one _ _ _)
-      (Finset.prod_nonneg fun _ _ => propositionIndicator_nonneg _)
-      (Finset.prod_le_one (fun _ _ => propositionIndicator_nonneg _)
-        fun _ _ => propositionIndicator_le_one _))
-    (propositionIndicator_nonneg _) (propositionIndicator_le_one _)
+  (mul_le_of_le_one_left (propositionIndicator_nonneg _)
+    ((mul_le_of_le_one_left (Finset.prod_nonneg fun _ _ => propositionIndicator_nonneg _)
+      (Finset.prod_le_one₀ (fun _ _ => clusterIndicator_nonneg _ _ _)
+        fun _ _ => clusterIndicator_le_one _ _ _)).trans
+      (Finset.prod_le_one₀ (fun _ _ => propositionIndicator_nonneg _)
+        fun _ _ => propositionIndicator_le_one _))).trans
+    (propositionIndicator_le_one _)
 
 theorem allowedPrimeInteractionIndicator_nonneg
     (realization : Definition510Equation529RetainedBoundary (d := d) base s_le_N
@@ -252,7 +255,7 @@ theorem allowedPrimeNoninteractionMultiplier_le_one
     (realization : Definition510Equation529RetainedBoundary (d := d) base s_le_N
       Lambda two_le_Lambda Gamma F epsilon tau) (z : realization.Phase) :
     realization.allowedPrimeNoninteractionMultiplier z ≤ 1 :=
-  Finset.prod_le_one
+  Finset.prod_le_one₀
     (fun index _ =>
       sub_nonneg.mpr (realization.allowedPrimeInteractionIndicator_le_one index z))
     fun index _ =>

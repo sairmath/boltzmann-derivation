@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PaperRootRegularInputsEndpoint
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorMajorantBranchMeasurability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PaperRootRegularInputsEndpoint
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorMajorantBranchMeasurability
 
 /-!
 # Equation (5.33) at one paper root at the first layer, from inputs on both sides
@@ -25,6 +27,8 @@ the same statement at the constructed assembly.
 
 Proposition 5.12 is not made unconditional.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

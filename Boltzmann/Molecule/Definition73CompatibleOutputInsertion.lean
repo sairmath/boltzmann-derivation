@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73TopOutputInsertion
+module
+
+public import Boltzmann.Molecule.Definition73TopOutputInsertion
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -265,7 +269,7 @@ theorem measurable_insertedCompatibleStarPhase {d : ℕ}
   unfold insertedCompatibleStarPhase compatibleOutgoingPair
     compatibleOriginalStarPhase insertOutgoingStarPhase
     definition73UpdateStarPhaseAtRawEdge
-  refine measurable_pi_lambda _ fun edge ↦ ?_
+  refine Measurable.of_eval fun edge ↦ ?_
   by_cases hsecond :
       edge.1 = M.portEdge presentation.topSecond
   · simp [hsecond]

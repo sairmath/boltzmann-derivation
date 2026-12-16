@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesActual
 
 /-!
 # The actual unsplit upper pair in MAINTRUP is thirty-three A
@@ -9,6 +11,8 @@ degree from three to two, while preserving both nonfixed top ports. This
 proves the printed A-subtype and transports it to the actual unsplit free
 output. No physical-goodness predicate is asserted by this shape theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

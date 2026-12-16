@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseLinkedOwnerProduct
+module
+
+public import Boltzmann.HardSphere.RootedPenroseLinkedOwnerProduct
 
 /-!
 # Exact original base regions of actual retained Definition-5.14 slots
@@ -22,6 +24,8 @@ are internal to this region exactly when their stored Definition-5.14 owner
 is the displayed slot. No commuting deletion, new raw-edge equivalence,
 physical factor equality, local boundary, or operator identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Literal components of a finite multigraph with no edges
@@ -14,6 +16,8 @@ reduction, identify zero-layer and positive-layer candidates, or assert
 uniqueness of a molecule's layer index. Nonempty edge carriers, including
 parallel edges, are outside the hypotheses and are not collapsed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ theorem card_componentVertex_of_isEmpty_edge (component : G.Component) :
 edge carrier is empty. -/
 theorem card_componentEdge_of_isEmpty_edge (component : G.Component) :
     Fintype.card (G.ComponentEdge component) = 0 := by
-  letI : IsEmpty (G.ComponentEdge component) :=
+  let : IsEmpty (G.ComponentEdge component) :=
     ⟨fun edge => isEmptyElim edge.1⟩
   exact Fintype.card_eq_zero
 

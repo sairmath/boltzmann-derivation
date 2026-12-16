@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14OriginalRootSurfaceFlux
-import Boltzmann.Molecule.Section14OriginalBranchSurfaceInput
+module
+
+public import Boltzmann.Molecule.Section14OriginalRootSurfaceFlux
+public import Boltzmann.Molecule.Section14OriginalBranchSurfaceInput
 
 /-! # Proposition 14.4: literal original root/children surface source product -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

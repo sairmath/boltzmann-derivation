@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixFutureJoint
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
 
 /-!
 # One actual O contact extracted with its genuine past and future
@@ -22,6 +24,8 @@ This is an actual scheduled-source application. The specified cut terminal's
 original atom/pair-label readback and the full cut-order composition are
 separate, not inferred from the result. ROOT alone compiles/promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

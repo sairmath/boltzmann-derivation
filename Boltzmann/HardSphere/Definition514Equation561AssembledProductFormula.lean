@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
-import Boltzmann.HardSphere.Definition514Equation561RealizedFactorizationFromEquation560
+module
+
+public import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
+public import Boltzmann.HardSphere.Definition514Equation561RealizedFactorizationFromEquation560
 
 /-!
 # Equations (5.59)-(5.61) for the actual assembly of a chosen right-hand side
@@ -16,6 +18,8 @@ The remaining inputs are the paper's own: the Definition-5.7(2b) certificate
 behind (5.59)-(5.60), the integrability of the component integrands, and
 equation (5.15) for the component transports and for the Remark-5.13 orbits.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

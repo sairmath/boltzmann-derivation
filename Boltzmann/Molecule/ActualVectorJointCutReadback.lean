@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualVectorCutRoute
-import Boltzmann.Molecule.FixedClockVectorJointSource
+module
+
+public import Boltzmann.Molecule.ActualVectorCutRoute
+public import Boltzmann.Molecule.FixedClockVectorJointSource
 
 /-!
 # Exact O-copy and cut-route readback under the original vector joint source
@@ -20,6 +22,8 @@ original clock-domain restrictions, mixed-fixed operator composition and
 the full physical Q_M application remain separate. No unconditioned raw
 source is relabeled as an arbitrary fixed-end fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,7 @@ theorem ae_vectorJointSource_overlapCopies
       ∀ atom : M.Atom, M.atomKind atom = .O →
         (presentations atom).outgoingPhasePair state.1 =
           (presentations atom).incomingPhasePair state.1} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom => MeasurableSet.iInter fun _ =>
       measurableSet_eq_fun
         ((presentations atom).measurable_outgoingPhasePair.comp measurable_fst)

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
-import Boltzmann.Molecule.Cutting.ToyCutOutputFreeCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFreeCarriers
 
 /-!
 # The actual emitted free molecule retains the current-state correspondence
@@ -11,6 +13,8 @@ broken segment has just its one retained port, so it cannot become free
 again when the selected piece contains that port. No path certificate of
 the raw current-state prototype is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,12 +53,12 @@ private theorem freeCollapse_form (M : RawIncidence) (S A : Finset M.Atom)
     have hf : R.edgeForm f = M.edgeForm g := by
       change (if M.SegmentIntact S g then (M.toyFreePiece S).edgeForm f
         else .nonemptyEnd .fixed) = _
-      rw [if_pos hS, M.toyFreePiece_edgeForm]
-      exact if_pos hS
+      rw [ite_eq_left hS, M.toyFreePiece_edgeForm]
+      exact ite_eq_left hS
     by_cases hT : R.SegmentIntact T f
-    · rw [if_pos hT, if_pos hS, if_pos (hrel.mp hT)]
+    · rw [ite_eq_left hT, ite_eq_left hS, ite_eq_left (hrel.mp hT)]
       exact hf
-    · rw [if_neg hT, if_pos hS, if_neg (mt hrel.mpr hT)]
+    · rw [ite_eq_right hT, ite_eq_left hS, ite_eq_right (mt hrel.mpr hT)]
   · obtain ⟨p, hp, he⟩ := (M.mem_toyFreePieceEdges A _).mp (M.toyFreeEdgeEquiv A e).2
     have hpe : M.portEdge p = g := he.trans hg.symm
     have hboundary : M.segmentAtoms g ∩ S = {M.portAtom p} := by
@@ -63,10 +67,10 @@ private theorem freeCollapse_form (M : RawIncidence) (S A : Finset M.Atom)
     have hT : R.SegmentIntact T f := hi.mpr (by
       rw [hboundary]
       exact Finset.singleton_subset_iff.mpr hp)
-    rw [if_pos hT, if_neg hS]
+    rw [ite_eq_left hT, ite_eq_right hS]
     change (if M.SegmentIntact S g then (M.toyFreePiece S).edgeForm f
       else .nonemptyEnd .fixed) = _
-    exact if_neg hS
+    exact ite_eq_right hS
 
 private def freeCollapse (M : RawIncidence) (S A : Finset M.Atom) (hAS : A ⊆ S)
     (hpath : M.LinePathWellFormed) (hC : M.IsCMolecule) :
@@ -104,8 +108,8 @@ private def freeFunctor {R N : RawIncidence} (map : R.ToyCutIncidenceMap N)
     then (N.toyFreePiece _).edgeForm _ else .nonemptyEnd .fixed) =
     (if R.SegmentIntact Finset.univ _
     then (R.toyFreePiece A).edgeForm e else .nonemptyEnd .fixed) at h
-  rw [Finset.map_univ_equiv, if_pos (N.segmentIntact_univ _),
-    if_pos (R.segmentIntact_univ _)] at h
+  rw [Finset.map_univ_equiv, ite_eq_left (N.segmentIntact_univ _),
+    ite_eq_left (R.segmentIntact_univ _)] at h
   exact h
 
 private theorem freeFunctor_atom {R N : RawIncidence} (map : R.ToyCutIncidenceMap N)

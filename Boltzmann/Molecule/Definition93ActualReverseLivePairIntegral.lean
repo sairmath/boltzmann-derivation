@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # Actual reverse live step in native ordered-pair coordinates
@@ -16,6 +18,8 @@ No supplied source identity, contact support, probability normalization,
 positivity, all-C restriction or replacement of a singular input by volume
 is involved. Full mixed-fixed source assembly remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,14 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
 
 /-!
 # Section 11: exact component carriers under closed restriction
 
 The inclusion preserves the actual atoms connected to each retained atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

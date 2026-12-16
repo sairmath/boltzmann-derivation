@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.Proposition101Molecule
-import Boltzmann.Molecule.Section10.InitialLinkSmallness
-import Boltzmann.Molecule.Section10.InitialLinkFamilyLogBound
+module
+
+public import Boltzmann.Molecule.Section10.Proposition101Molecule
+public import Boltzmann.Molecule.Section10.InitialLinkSmallness
+public import Boltzmann.Molecule.Section10.InitialLinkFamilyLogBound
 
 /-!
 # Uniform small-epsilon input for the actual Proposition 10.1 sum
@@ -12,6 +14,8 @@ logarithmic bound, all normalized labelings, and all configurations.
 The quantitative support bound remains explicit; it is not an assertion
 of Proposition 7.2 or a change to exact membership.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

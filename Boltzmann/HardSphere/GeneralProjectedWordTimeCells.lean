@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
 
 /-!
 # Exact physical-word edge-time cells under component projection
@@ -16,6 +18,8 @@ cut off at the observation query. Equality of these cells does not assert
 free flight outside the observed history, maximal-piece agreement, phase
 equality, local oracle acceptance, a reduction, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

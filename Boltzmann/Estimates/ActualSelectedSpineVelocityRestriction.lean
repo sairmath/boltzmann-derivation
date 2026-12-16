@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineParameterImage
-import Boltzmann.Molecule.ActualSelectedSpineClockRestriction
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineParameterImage
+public import Boltzmann.Molecule.ActualSelectedSpineClockRestriction
 
 /-!
 # Restrict the SAME fixed-dyadic literal native trace from T to T intersect V
@@ -15,6 +17,8 @@ The positive inverse Gaussian of C2345 remains inside the literal trace as
 a permitted weight. No majorant replaces Q, no source-AE claim is transferred,
 and no graph, clock restriction, source law or product-volume estimate is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -138,7 +142,7 @@ theorem exists_literal_dyadic_graph_projectedClock_velocity_restrict
           ((selectedAtomTerminalEquiv mask).symm (outputName.symm i).2)).2
             (outputName.symm i).1)) := by
     apply (WithLp.measurable_toLp 2 _).comp
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro i
     exact (PiLp.continuous_apply 2 (fun _ : Fin d => ℝ) _).measurable.comp
       (((measurable_pi_apply ((selectedAtomTerminalEquiv mask).symm (outputName.symm i).2)).comp
@@ -152,7 +156,7 @@ theorem exists_literal_dyadic_graph_projectedClock_velocity_restrict
         intro obs
         by_cases graph : (parameterProjection mask d theta, obs) ∈
             readbackGraph mask orientations d presentations epsilon
-        · rw [if_pos graph]
+        · rw [ite_eq_left graph]
           by_cases radius : obs.2 ∈ dyadic
           · have zero : allEdgeQ obs.2 = 0 := by
               by_contra nonzero
@@ -160,7 +164,7 @@ theorem exists_literal_dyadic_graph_projectedClock_velocity_restrict
                 radius (cutoff obs.2 nonzero))
             rw [Set.indicator_of_mem radius, zero, zero_mul, mul_zero]
           · rw [Set.indicator_of_notMem radius, mul_zero]
-        · rw [if_neg graph]
+        · rw [ite_eq_right graph]
       _ = 0 := trace_zero mask d epsilon full choices theta
   calc
     (∫⁻ theta in T, J theta ∂selectedAngleMeasure mask d) =

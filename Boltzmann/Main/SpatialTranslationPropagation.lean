@@ -1,4 +1,6 @@
-import Boltzmann.Main.SpatialTranslationVolterra
+module
+
+public import Boltzmann.Main.SpatialTranslationVolterra
 
 /-!
 # Propagation of the actual phase-essential spatial translation modulus
@@ -21,6 +23,8 @@ This does not make the original density representative continuous at every
 spatial point, supply velocity regularity, propagate the ordinary Bol norm,
 or assert the complete density and gradient estimates of (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

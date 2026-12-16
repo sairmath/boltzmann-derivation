@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
 
 /-!
 # The original full error retained carrier is finite
@@ -8,6 +10,8 @@ Reuse the established Definition-5.11 error-class finiteness and the exact
 physical tail-placement equivalence. No new raw-carrier count, creation
 coverage, or later-chapter estimate is required.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

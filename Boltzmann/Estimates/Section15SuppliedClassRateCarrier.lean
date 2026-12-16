@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # Section 15 supplied class rate: the artificial-root carrier carries the same whole integral
@@ -17,6 +19,8 @@ epsilon prefactor (`carrier_normalized_eq`, by definitional unfolding).
 
 Nonclaims: no Output or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

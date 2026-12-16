@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
 
 /-!
 # The exact extensional reconstruction criterion in equation (5.25)
@@ -13,6 +15,8 @@ This file packages that literal reconstruction condition and proves that it is
 equivalent to raw uniqueness, quotient injectivity, and the existing
 proposition-valued bijection boundary.  It does not construct an inhabitant.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

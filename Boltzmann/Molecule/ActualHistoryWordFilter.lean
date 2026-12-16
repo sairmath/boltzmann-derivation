@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
-import Boltzmann.Molecule.ActualCollisionOpenGapGate
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+public import Boltzmann.Molecule.ActualCollisionOpenGapGate
 
 /-!
 # Measurable history-word filters on the existing actual collision branches
@@ -15,6 +17,8 @@ The final gate is the unchanged chronological gate intersected with this
 filter. Disabled pairs may pass through contacts. This local measurable
 source is not yet asserted to cover or identify a selected physical flow.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -45,10 +49,10 @@ theorem measurableSet_definition73HistoryWordOpenGap_joint {M : RawIncidence} {d
       definition73HistoryWordOpenGap enabled past epsilon state.1.1 state.1.2 state.2} := by
   let State := (ℝ × ℝ) × Definition73LinePhaseConfiguration d M
   unfold definition73HistoryWordOpenGap
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro first
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro second
   let pair : State → PhasePoint d × PhasePoint d := fun state => (state.2 first, state.2 second)

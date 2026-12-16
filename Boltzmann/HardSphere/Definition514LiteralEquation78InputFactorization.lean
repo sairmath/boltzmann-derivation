@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514FullAssociatedBottomDensityProduct
-import Boltzmann.HardSphere.Definition514AssociatedInitialLinkFactorProduct
-import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+module
+
+public import Boltzmann.HardSphere.Definition514FullAssociatedBottomDensityProduct
+public import Boltzmann.HardSphere.Definition514AssociatedInitialLinkFactorProduct
+public import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
 
 /-!
 # The actual literal equation-(7.8) input across Definition-5.14 parts
@@ -29,6 +31,8 @@ The printed MINUS shift is unchanged and no plus-sign identification,
 physical prescription-indicator identity, unrestricted Delta statement or
 Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -186,20 +190,20 @@ theorem definition514LiteralEquation78Input_eq_components_mul_cross
       definition514RealAssociatedTimeDomain_iff_componentDomains M Hprev tau input.2
   change originalInput = (∏ part, componentInput part) * cross
   by_cases member : input.2 ∈ definition73RealAssociatedTimeDomain M.1.data.layers tau
-  · rw [originalReading, if_pos member, weightProduct]
+  · rw [originalReading, ite_eq_left member, weightProduct]
     apply congrArg (fun value : ℝ => value * cross)
     apply Fintype.prod_congr
     intro part
-    rw [localReading, if_pos ((domains.mp member) part)]
+    rw [localReading, ite_eq_left ((domains.mp member) part)]
   · have absent : ¬ ∀ part, (localInput part).2 ∈ definition73RealAssociatedTimeDomain
         (definition514ComponentPart M Hprev part).data.layers tau :=
       fun members => member (domains.mpr members)
     obtain ⟨part, notMember⟩ := not_forall.mp absent
     have localZero : componentInput part = 0 := by
-      rw [localReading, if_neg notMember]
+      rw [localReading, ite_eq_right notMember]
     have productZero : (∏ part, componentInput part) = 0 :=
       Finset.prod_eq_zero (Finset.mem_univ part) localZero
-    rw [originalReading, if_neg member, productZero, zero_mul]
+    rw [originalReading, ite_eq_right member, productZero, zero_mul]
 
 end
 

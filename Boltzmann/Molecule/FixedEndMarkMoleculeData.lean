@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FixedEndMarkEndpoints
-import Boltzmann.Molecule.Core
+module
+
+public import Boltzmann.Molecule.FixedEndMarkEndpoints
+public import Boltzmann.Molecule.Core
 
 /-!
 # The actual molecule after fixing selected free ends
@@ -18,6 +20,8 @@ isomorphism, a measure disintegration, or an associated-operator identity.
 
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -31,18 +35,18 @@ private theorem marked_bond {M : RawIncidence} (marks : Finset M.Edge)
     (free : ∀ edge ∈ marks, M.edgeForm edge = .nonemptyEnd .free) (edge : M.Edge) :
     (M.withFixedEndMarks marks).edgeForm edge = .bond ↔ M.edgeForm edge = .bond := by
   by_cases member : edge ∈ marks
-  · simp only [RawIncidence.withFixedEndMarks, if_pos member, free edge member,
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_left member, free edge member,
       reduceCtorEq]
-  · simp only [RawIncidence.withFixedEndMarks, if_neg member]
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_right member]
 
 private theorem marked_empty {M : RawIncidence} (marks : Finset M.Edge)
     (free : ∀ edge ∈ marks, M.edgeForm edge = .nonemptyEnd .free) (edge : M.Edge) :
     (M.withFixedEndMarks marks).edgeForm edge = .emptyEnd ↔
       M.edgeForm edge = .emptyEnd := by
   by_cases member : edge ∈ marks
-  · simp only [RawIncidence.withFixedEndMarks, if_pos member, free edge member,
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_left member, free edge member,
       reduceCtorEq]
-  · simp only [RawIncidence.withFixedEndMarks, if_neg member]
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_right member]
 
 private theorem marked_parentVia {M : RawIncidence} (marks : Finset M.Edge)
     (free : ∀ edge ∈ marks, M.edgeForm edge = .nonemptyEnd .free)
@@ -136,7 +140,7 @@ theorem markedLinePath {M : RawIncidence} (marks : Finset M.Edge)
     · apply h.nonemptyEndArity edge status
       change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else M.edgeForm edge) =
         .nonemptyEnd status at hedge
-      rw [if_neg member] at hedge
+      rw [ite_eq_right member] at hedge
       exact hedge
   · intro line
     have hpath := h.formsPath line

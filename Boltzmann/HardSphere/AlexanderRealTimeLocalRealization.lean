@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
+module
+
+public import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
 
 /-!
 # Genuine local original charts imply real-time original laws
@@ -15,6 +17,8 @@ limits, nonoverlap and the pointwise free-flight equation. The chart
 hypothesis is an interface for a later constructed two-sided path, not an
 assertion of all-real-time existence or an external theorem assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

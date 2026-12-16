@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+module
+
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 
 /-!
 # Lebesgue volume on nonnegative observation times
@@ -11,6 +13,8 @@ measure-space instance on `ℝ≥0`; this file supplies that specific canonical
 choice and identifies its pushforward explicitly. It changes no dynamics
 or trajectory definition and imposes no additional regularity assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

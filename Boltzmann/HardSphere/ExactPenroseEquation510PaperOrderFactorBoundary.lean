@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510
 
 /-!
 # Audit boundary for the literal order factor in equation (5.10)
@@ -28,6 +30,8 @@ would additionally have to reconstruct all fields of that full reduction.
 The definitions in this file make those facts explicit.  They do not assert
 the missing identification claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

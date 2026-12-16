@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
 
 /-!
 # Exact inherited/new fixed-edge decomposition of the actual general cut
@@ -16,6 +18,8 @@ original affected-class/local-copy identity. No cardinality argument or
 output fixed-edge classification premise is used. This file assigns no
 phase anchor to any fixed edge and asserts no factor or operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
 
 /-!
 # Definition 7.3: exact ambient volume in atom-output history coordinates
@@ -25,6 +27,8 @@ singular regular joint measure by volume. It does not identify the product
 of the paper's Delta distributions, integrate arbitrary fixed-end parameters,
 discard time endpoints, or prove a physical-indicator formula.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem measurePreserving_definition73AtomSlotPhasePairs
   have hmeasurable : Measurable
       (fun phases : M.Atom × Fin 2 → PhasePoint d ↦
         fun atom ↦ (phases (atom, 0), phases (atom, 1))) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro atom
     exact (measurable_pi_apply (atom, 0)).prodMk (measurable_pi_apply (atom, 1))
   refine (hpair.comp (hsplit.comp hindex)).congr hmeasurable ?_
@@ -132,7 +136,7 @@ theorem measurePreserving_definition73AtomOutputHistoryMeasurableEquiv
           (definition73BottomEndPhaseRestriction phases,
             fun atom ↦ (presentations atom).outgoingPhasePair phases)) :=
       measurable_definition73BottomEndPhaseRestriction.prodMk
-        (measurable_pi_lambda _ fun atom ↦ (presentations atom).measurable_outgoingPhasePair)
+        (Measurable.of_eval fun atom ↦ (presentations atom).measurable_outgoingPhasePair)
     refine (hpair.comp (hsplit.comp hindex)).congr hmeasurable ?_
     exact Filter.Eventually.of_forall (fun _ ↦ rfl)
   have hassoc := measurePreserving_prodAssoc

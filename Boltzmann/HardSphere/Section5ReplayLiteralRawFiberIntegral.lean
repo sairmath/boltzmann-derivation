@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
-import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
+public import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
 
 /-!
 # Original full-C regular associated integrals on literal replay output fibers
@@ -17,6 +19,8 @@ labels and every initial preimage. No geometric Definition-3.17 oracle is
 identified, no sign correction is imposed, and no unrestricted Delta or
 arbitrary fixed-end Proposition-7.5 identity is asserted.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

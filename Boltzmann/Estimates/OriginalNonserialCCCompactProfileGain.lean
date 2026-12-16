@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OriginalNonserialCCActualBoundaryTestGain
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Boltzmann.Molecule.Definition73CanonicalResidualProfile
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCActualBoundaryTestGain
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Boltzmann.Molecule.Definition73CanonicalResidualProfile
 
 /-!
 # Original nonserial C/C common-profile limit and logarithmic gain
@@ -24,6 +26,8 @@ This is the compact-test distributional consequence. Arbitrary physical
 indicator convergence, every prescribed fixed fiber, independently scaled
 residual profiles and unrestricted Delta remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

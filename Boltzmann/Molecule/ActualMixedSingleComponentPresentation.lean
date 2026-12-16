@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedFixedPortPresentation
-import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
+module
+
+public import Boltzmann.Molecule.ActualMixedFixedPortPresentation
+public import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
 
 /-!
 # Genuine mixed-fixed presentations of an actual singleton component
@@ -25,6 +27,8 @@ OrientedTwoAtomCutCarriers.single_atom_bottom_shape, exported without
 changing its original proof body or statement. No duplicate generic
 proof or additional component assumption is introduced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

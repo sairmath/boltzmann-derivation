@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # Section 15: circuit-rank comparison along actual graph embeddings
@@ -9,6 +11,8 @@ vertices and additional literal edges. It contracts source components and
 counts the complement edge carrier; neither simplicity nor preservation
 of ambient connected components is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,7 +40,7 @@ theorem section15_circuitRank_le_of_embeddings
     else Sum.inr ⟨v, hv⟩
   have project_image (v : V) : project (vertices v) = Sum.inl (source.componentOf v) := by
     have hv : vertices v ∈ Set.range vertices := ⟨v, rfl⟩
-    simp only [project, dif_pos hv]
+    simp only [project, dite_eq_left hv]
     exact congrArg (fun w => Sum.inl (source.componentOf w))
       (vertices.injective (Classical.choose_spec hv))
   have project_surjective : Function.Surjective project := by
@@ -46,7 +50,7 @@ theorem section15_circuitRank_le_of_embeddings
       rw [project_image]
       exact congrArg Sum.inl (Quotient.out_eq c)
     · refine ⟨v.1, ?_⟩
-      simp only [project, dif_neg v.2]
+      simp only [project, dite_eq_right v.2]
       rfl
   let Dropped := {e : E' // e ∉ Set.range edges}
   let graph : FiniteUndirectedMultigraph ContractedVertex Dropped := {

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Weighted external-position output and its own sharp ambient norm
@@ -19,6 +21,8 @@ so output measurability does not assume a new SFinite source instance.
 Original index/O exclusions, thresholds, real powers and normalization
 remain. This is not arbitrary measurable trace or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -161,7 +165,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedBottomPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

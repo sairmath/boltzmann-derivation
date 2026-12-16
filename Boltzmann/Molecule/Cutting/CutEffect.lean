@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Cut
+module
+
+public import Boltzmann.Molecule.Cutting.Cut
 
 /-!
 # Remark 8.6(2), Lemma 8.5, and the degree law of cutting
@@ -23,6 +25,8 @@ molecule the maximal ov-segment through a fixed end contains only one atom
 (`segmentAtoms_subset_singleton_of_fixed`).  Everything else in this module
 follows from it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -224,7 +228,7 @@ theorem portForm_eq_of_both_broken (M : RawIncidence) {S T : Finset M.Atom}
     M.portForm S p = M.portForm T p := by
   classical
   unfold portForm
-  simp only [hS, hT, if_false]
+  simp only [hS, hT, ite_false]
 
 /-- Cutting never turns a fixed end into a non-fixed edge at a surviving atom.
 This is the half of Definition 8.3 that Definition 12.1's monotonicity argument

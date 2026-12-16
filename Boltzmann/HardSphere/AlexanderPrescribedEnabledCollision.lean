@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Actual prescribed collisions expose a fresh source atom
@@ -13,6 +15,8 @@ This is a pointwise consequence of the existing prescribed rule. It does
 not say that the selected completed set realizes every earlier event; that
 separate source-prefix construction is not a field or premise here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

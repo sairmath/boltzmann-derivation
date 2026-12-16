@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Mathlib.Probability.Kernel.MeasurableIntegral
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OutgoingOriginalOBoundedEitherGain
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Mathlib.Probability.Kernel.MeasurableIntegral
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Native ALL-fixed output essential bound for the original outgoing O source
@@ -28,6 +30,8 @@ real Cstar. Original signed clocks, fixed phases, physical dimension and
 normalization remain unchanged. Other fixed orientations, a physical
 Delta correspondence and full Proposition 9.3 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -124,7 +128,7 @@ theorem measurable_and_eLpNorm_top_normalizedIntegral_le_bounded_either_O_log
       ENNReal.ofReal (B * epsilon ^ upsilon *
         |Real.log epsilon| ^ (((d : ℝ) + 1) * max 0 Cstar + 2))
   refine ⟨hJ, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top hJ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   exact Filter.Eventually.of_forall fun originalFixed => by
     have gain := integrable_and_abs_normalizedIntegral_le_original_bounded_either_O_log

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
-import Boltzmann.Molecule.Cutting.ToyPlusInvariant
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+public import Boltzmann.Molecule.Cutting.ToyPlusInvariant
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Full components of an actual fixed cut output
@@ -14,6 +16,8 @@ original atom also has degree four. Full output component atoms therefore
 decode to whole original components. Counts below use the existing raw
 component filter and follow from the explicit original-atom map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,8 +60,8 @@ theorem toyCutFixed_four_original_port (data : MoleculeData) (hdata : data.WellF
   rw [hq] at hnot
   have hcross : ¬ data.incidence.ToyCutCrosses A (data.incidence.portEdge p) := by
     intro hc
-    exact hnot (if_pos hc)
-  exact ⟨hcross, by simpa only [if_neg hcross] using hnot⟩
+    exact hnot (ite_eq_left hc)
+  exact ⟨hcross, by simpa only [ite_eq_right hcross] using hnot⟩
 
 /-- Fullness at an actual fixed-output atom implies degree four at its
 literal original atom, rather than at a cardinality-matched replacement. -/

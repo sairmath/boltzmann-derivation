@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Acyclic original incidence has at most one port per edge at an atom
@@ -9,6 +11,8 @@ the proved side arity identifies them, or opposite sides, which would make
 that bond a forbidden parent loop. End edges use their original arity.
 This supplies a literal port readback for the Proposition 7.2 decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

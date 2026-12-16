@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentMolecule
+module
+
+public import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentMolecule
 
 /-!
 # The canonical indexed component family
@@ -14,6 +16,8 @@ count is bounded by the particle count.
 This discharges the complete Lemma-5.5 component-family interface at the
 canonical predicate, with no boundary: every clause is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

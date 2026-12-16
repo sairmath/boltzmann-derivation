@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Joint measurability of the actual signed original-test integral
@@ -21,6 +23,8 @@ Measurability of the total Bochner integral does not by itself prove L1:
 its genuine integrability and coefficient-one bound remain separate.
 No physical mixed-fixed fiber identity or weak-contact indicator is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem measurable_integral_actual_fixed_output_original_test
   let top := fun (input : Input) (edge : FixedTopEdge Fixed) =>
     parameters input ⟨edge.1.1, edge.2⟩
   have topMeasurable : Measurable top := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     have coordinate : Measurable
         (fun fixed : Definition73FixedPhaseConfiguration d Fixed =>

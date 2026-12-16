@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeContactKernel
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
 
 /-!
 # Actual 33A terminal kernels retain every original measurable weight
@@ -16,6 +18,8 @@ The identity concerns the native terminal source. Correlated ancestor
 source compatibility and canonical fixed-tail identification remain open;
 the RN equality is not traced to arbitrary singular boundary laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

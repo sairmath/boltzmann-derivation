@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TwistLocalIntegral
-import Boltzmann.Molecule.Definition73CollisionJointReversal
+module
+
+public import Boltzmann.Molecule.Section14TwistLocalIntegral
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
 
 /-!
 # Proposition 14.2: average the two free tops in the actual backward law
@@ -14,6 +16,8 @@ This reuses the constructed reverse C and original O kernels. It is a
 local identity, not yet a schedule/prescribed physical-flow or class-sum
 identity, and does not construct another integral backend.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

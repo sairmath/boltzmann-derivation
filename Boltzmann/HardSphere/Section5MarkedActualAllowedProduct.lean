@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedBaseActualFactors
-import Boltzmann.HardSphere.RootedPenroseActualComponentOwner
-import Boltzmann.Combinatorics.RootedPenroseOwnerAllowedEquiv
+module
+
+public import Boltzmann.HardSphere.Section5RetainedBaseActualFactors
+public import Boltzmann.HardSphere.RootedPenroseActualComponentOwner
+public import Boltzmann.Combinatorics.RootedPenroseOwnerAllowedEquiv
 
 /-!
 # Actual marked C-base regions and their recomputed AL-prime product
@@ -16,6 +18,8 @@ This is the C-base multiplier decomposition. Identifying these local bases
 with the mixed marked components' complete deletion terminals and proving
 the full signed operator decomposition are separate obligations.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

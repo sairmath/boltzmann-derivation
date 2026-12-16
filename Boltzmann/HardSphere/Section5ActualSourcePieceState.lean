@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
 
 /-!
 # Actual source-piece regular coordinates
@@ -18,6 +20,8 @@ These states construct complete actual piece reductions with exact
 coordinate roundtrips. Their identification with the original history
 restart and the corresponding support equivalence remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -137,7 +141,7 @@ private theorem state_port {d : ℕ}
           (equation588CandidateRawPort piece port)) := by
   have hasPort : ∃ other, (sequence.pieces piece).1.data.incidence.portEdge other =
       (sequence.pieces piece).1.data.incidence.portEdge port := ⟨port, rfl⟩
-  simp only [structuralSourcePieceState, dif_pos hasPort]
+  simp only [structuralSourcePieceState, dite_eq_left hasPort]
   change state.1 (equation588CandidateRawPortTargetEdge piece hasPort.choose) =
     state.1 ((equation588CandidateRawIncidence sequence).portEdge _)
   rw [equation588CandidateRawPort_edge,
@@ -167,7 +171,7 @@ private theorem state_regular {d : ℕ} {epsilon : ℝ}
       (equation588CandidateRawAtom piece atom) = (sequence.pieces piece).1.data.incidence.atomKind atom :=
     equation588CandidateRawIncidence_atomKind_naming sequence ⟨piece, atom⟩
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
+    Set.mem_ofPred_eq, RawIncidence.Definition73AtomBranchPresentation.incomingPhasePair,
     RawIncidence.Definition73AtomBranchPresentation.outgoingPhasePair,
     liftPresentation, state_port, state_time, kind] using lifted
 

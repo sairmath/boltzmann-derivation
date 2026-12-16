@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualComplementZeroRowDecoder
+module
+
+public import Boltzmann.Molecule.ActualComplementZeroRowDecoder
 
 /-!
 # The same actual residual under a common original presentation family
@@ -14,6 +16,8 @@ not a new source-law assumption or a singular-measure uniqueness claim.
 The fixed tuple, signed clocks, original atom label, epsilon and ROOT input
 are unchanged. No equality of entire independently chosen families is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinCanonicalCleanup
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandGCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinCanonicalCleanup
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandGCount
 
 /-!
 # Original thin N pays every structural count on the same actual cleanup
@@ -10,6 +12,8 @@ Definition 12.14 G replaces the final native-band G charge by original
 thin N's G on its original lower and target regions. No new run or native
 count premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

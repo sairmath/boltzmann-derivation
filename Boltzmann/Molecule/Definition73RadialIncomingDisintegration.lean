@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73RadialIncomingDisintegrationAggregate
-import Boltzmann.Molecule.Definition73RadiusExtractionScalar
-import Boltzmann.Molecule.Definition73RadialSpatialDilation
-import Boltzmann.Molecule.Definition73RadialContactTimeDilation
+module
+
+public import Boltzmann.Molecule.Definition73RadialIncomingDisintegrationAggregate
+public import Boltzmann.Molecule.Definition73RadiusExtractionScalar
+public import Boltzmann.Molecule.Definition73RadialSpatialDilation
+public import Boltzmann.Molecule.Definition73RadialContactTimeDilation
 
 /-!
 # Definition 7.3: fixed-positive-radius incoming disintegration
@@ -29,6 +31,8 @@ actual inverse-flux singular fiber. No global associated Delta product,
 outgoing-vector kernel identity, chronology, or complete Proposition 7.5
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

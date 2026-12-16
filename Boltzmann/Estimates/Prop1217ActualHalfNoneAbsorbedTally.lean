@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNearFarTally
-import Boltzmann.Estimates.Prop1217ActualHalfNoneExceptionLoss
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNearFarTally
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneExceptionLoss
 
 /-!
 # Absorb actual source exceptions in the same near/far tally
@@ -10,6 +12,8 @@ recollisions. The resulting actual tally has rhoThird/4 controlled by
 its good and strict-far counts, retaining the original Four budget and
 physical far-factor payment. No final counting inequality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

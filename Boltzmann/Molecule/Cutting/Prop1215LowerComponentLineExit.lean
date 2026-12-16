@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedLineCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedLineCrossing
 
 /-!
 # A particle line exits its original lower component through its own bond
@@ -9,6 +11,8 @@ remaining in the lower layer remains in that same original component.
 The first step leaving it is an original bond on the given line, with
 child in that component and parent in the upper-or-middle target.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

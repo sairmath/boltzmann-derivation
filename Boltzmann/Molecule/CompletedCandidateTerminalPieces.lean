@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
-import Boltzmann.Molecule.HistoryFreeContinuation
-import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
-import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
+module
+
+public import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
+public import Boltzmann.Molecule.HistoryFreeContinuation
+public import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
+public import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
 
 /-!
 # Genuine terminal pieces of freely completed prescribed candidates
@@ -17,6 +19,8 @@ endpoint phase, including on empty lines. Global piece carriers are retained.
 These are derived boundary data of an existing genuine candidate, not a
 candidate restriction/extension construction or a whole/piece support law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -114,7 +118,7 @@ theorem topPiece_virtualPhase_eq_inverse_terminal (line : candidate.data.inciden
   change piece.1.virtualPhase = _ at phase
   rw [lines.segmentPiece_particle,
     candidate.reduction.moleculeWellFormed.lineEndWellFormed.lineOfEdge_topEndOf] at phase
-  simpa only [historyFreeContinuation, dif_pos le_rfl, restrictTrajectory] using phase
+  simpa only [historyFreeContinuation, dite_eq_left le_rfl, restrictTrajectory] using phase
 
 include admissible lines in
 /-- The genuine global top piece contains the complete free tail after the

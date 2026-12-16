@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceForms
-import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceForms
+public import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
 
 /-!
 # Actual current-state free pieces for nested toy refinements
@@ -8,6 +10,8 @@ The existing free-piece incidence carrier is reused literally. Only its
 edge forms are updated for original segments already broken in the current
 state. All atom, port, side, edge and line maps remain the existing maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -106,14 +110,14 @@ theorem toyRefinement_original_piece_form (M : RawIncidence)
       (if M.SegmentIntact C (M.portEdge p) then M.edgeForm (M.portEdge p) else .nonemptyEnd .free)
       else .nonemptyEnd .fixed := by
   by_cases hS : M.SegmentIntact S (M.portEdge p)
-  · rw [if_pos hS]
+  · rw [ite_eq_left hS]
     by_cases hCint : M.SegmentIntact C (M.portEdge p)
-    · rw [if_pos hCint, M.piecePortForm_of_inside hS hCint]
-    · rw [if_neg hCint]
+    · rw [ite_eq_left hCint, M.piecePortForm_of_inside hS hCint]
+    · rw [ite_eq_right hCint]
       apply M.piecePortForm_eq_free hS hCint
       rintro ⟨n, hn, _, hsee⟩
       exact hCint (M.toy_segmentIntact_of_seesAtom hpath hC hp hn hsee)
-  · rw [if_neg hS, M.piecePortForm_of_broken hS, M.portForm_of_broken_cAtom hS (hC _)]
+  · rw [ite_eq_right hS, M.piecePortForm_of_broken hS, M.portForm_of_broken_cAtom hS (hC _)]
 
 /-- The edge form at every realized macro port is exactly the existing
 current-state free-piece form, including all preexisting fixed ends. -/

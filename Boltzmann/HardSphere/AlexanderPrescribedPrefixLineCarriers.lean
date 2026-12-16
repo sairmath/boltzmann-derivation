@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidenceLaws
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixIncidenceLaws
 
 /-!
 # No missing particles in the all-line raw prefix construction
@@ -10,6 +12,8 @@ particle still owns an edge and vacant particles have exact one-edge fibers.
 These statements use actual witnesses, not equality of particle counts.
 The nonempty line-path and layered physical realization are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

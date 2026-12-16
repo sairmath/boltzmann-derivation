@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RegularFactorization
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetTerms
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RegularFactorization
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalIntegratedSubsetTerms
 
 /-!
 # Regular physical source factorization at one equation-(5.37) subset
@@ -25,6 +27,8 @@ construction, subset covariance, residual-fiber collapse, factorial
 identity, epsilon scaling, orbit normalization, equation-(5.32) estimate, or
 equation-(5.38) conclusion is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

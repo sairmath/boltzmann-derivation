@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514AllODeletionComponentEndLinkSquare
-import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
+module
+
+public import Boltzmann.HardSphere.Definition514AllODeletionComponentEndLinkSquare
+public import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
 
 /-!
 # Iterated actual component selection agrees with the original-slot selection
@@ -16,6 +18,8 @@ not assumed from counts or labels. It identifies the target SET required
 by a future surgery-localization induction, not the missing local deletion
 chain, full target isomorphism, or prescribed-flow compatibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

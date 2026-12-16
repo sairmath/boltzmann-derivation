@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14LocalizedVelocityClock
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+module
+
+public import Boltzmann.Estimates.Section14LocalizedVelocityClock
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
 
 /-!
 # The constructed localization pieces on the actual regularized measure
@@ -9,6 +11,8 @@ native recovery map on every fixed-root input. Actual localized support
 removes the cutoff implication, so the resulting estimate is ready for
 integration and the subsequent Section 14.3 cut-subcase bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

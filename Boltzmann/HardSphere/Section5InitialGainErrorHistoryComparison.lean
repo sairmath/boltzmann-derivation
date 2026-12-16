@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
-import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
-import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
+public import Boltzmann.HardSphere.Section5InitialGainPaperHistoryGeometricReadback
+public import Boltzmann.HardSphere.Section5FullErrorSourceJointGeometric
 
 /-!
 # The actual exceptional terminal consumes the corrected geometric history
@@ -10,6 +12,8 @@ Here only the proven corrected prefix comparison is transported through
 the same exceptional flow. Its existing product null-image theorem keeps
 the lower history as frozen coordinates. No geometric L1 is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,7 +120,7 @@ private theorem terminal_comparison :
       geometric (previousRead retained H included input.1, input.2)
   have inputRead := MeasureTheory.QuasiMeasurePreserving.prodMap
     (fullErrorSourcePreviousRead_quasiMeasurePreserving (d := d) retained H included)
-    (Measure.QuasiMeasurePreserving.id (volume : Measure R))
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
   have inputGood := inputRead.ae (prior_comparison two H positiveH source hd positive tau fA boundary)
   have null : volume ((fun input : Configuration d (terminal retained).data.incidence.lineCount × R =>
       (flow input.1, input.2)) '' {input | ¬good input}) = 0 :=

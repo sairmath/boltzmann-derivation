@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalUpdateRelabel
-import Boltzmann.HardSphere.Section5TopologicalInteractionRelabel
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalUpdateRelabel
+public import Boltzmann.HardSphere.Section5TopologicalInteractionRelabel
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
 
 /-!
 # Relabeling the molecule's own reconstructed paper factors
@@ -10,6 +12,8 @@ represented edges. Existing physical presentation transport compares its
 labels with the original ambient permutation. All original contact times
 are retained, on arbitrary particle subsets.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

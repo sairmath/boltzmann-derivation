@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperIndicatorBridge
 
 /-!
 # A total conditional paper indicator for equation (5.10)
@@ -16,6 +18,8 @@ keeps the two unresolved mathematical inputs visible: independence of the
 literal order predicate from that selection, and support-relative
 compatibility with the certified full associated reduction.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -85,7 +89,7 @@ private theorem definition57ExactTotalPaperIndicatorProduct_eq_selected
         truncated M boundary z0 indexing =
       definition57ExactPaperIndicatorProductAtRealization
         truncated M boundary (Classical.choice htimes) := by
-  simp only [definition57ExactTotalPaperIndicatorProduct, dif_pos htimes]
+  simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_left htimes]
 
 /-- Off joined-pair support the total paper product is exactly zero. -/
 theorem definition57ExactTotalPaperIndicatorProduct_eq_zero_of_not_pairEvents
@@ -109,7 +113,7 @@ theorem definition57ExactTotalPaperIndicatorProduct_eq_zero_of_not_pairEvents
       (definition57ExactPaperOverlapTimeRealization_nonempty_iff_pairEvents
         (truncated := truncated) (boundary := boundary) (z0 := z0)
         (indexing := indexing)) htimes)
-  simp only [definition57ExactTotalPaperIndicatorProduct, dif_neg htimes]
+  simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_right htimes]
 
 /-- Explicit choice independence identifies the total product with the paper
 product at any supported overlap-time realization. -/
@@ -211,7 +215,7 @@ theorem definition57ExactIndicatorProduct_eq_totalPaperProduct_of_identification
       exact (definition57PropositionIndicator_eq_zero_iff _).2 hpair
     simp only [definition57ExactIndicatorProduct,
       definition57ExactTotalPaperIndicatorProduct,
-      dif_neg htimes, hpairZero, mul_zero, zero_mul]
+      dite_eq_right htimes, hpairZero, mul_zero, zero_mul]
 
 end
 

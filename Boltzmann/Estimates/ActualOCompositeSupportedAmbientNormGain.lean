@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
 
 /-!
 # The original supported test in the one-O-atom estimate
@@ -13,6 +15,8 @@ OWN ambient essential norm, with no replacement test or bound constant.
 This remains the continuous compact subclass and actual retained-bottom
 regular source, not an arbitrary measurable trace or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

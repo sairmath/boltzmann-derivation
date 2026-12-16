@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedOPresentation
-import Boltzmann.Molecule.ActualTerminalOriginalForms
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualOneFixedOPresentation
+public import Boltzmann.Molecule.ActualTerminalOriginalForms
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # An actual terminal partner is one independent original root coordinate
@@ -19,6 +21,8 @@ This is a chart on the independent original root/vector-chain source.
 It is NOT a chart on an already angularized contact measure and does not
 assert a second O angularization or native kernel composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -294,8 +298,8 @@ theorem exists_bottom_partner
     have equal := (fixedShape _).mp isFixed
     rw [fixedSlot] at equal
     cases side with
-    | bottom => exact differentBottom (by simpa only [if_true] using equal)
-    | top => exact differentTop (by simpa only [reduceCtorEq, if_false] using equal)
+    | bottom => exact differentBottom (by simpa only [ite_true] using equal)
+    | top => exact differentTop (by simpa only [reduceCtorEq, ite_false] using equal)
   let star : Definition73StarEdge (terminalData tree terminal).incidence :=
     ⟨p.bottomEdgeAtSlot 1, member⟩
   refine ⟨atom, presentations, side, star, kind, fixedSlot, starSlot, rfl, ?_, compared⟩
@@ -303,8 +307,8 @@ theorem exists_bottom_partner
   have labels := congrArg Subtype.val equal
   rw [starSlot] at labels
   cases side with
-  | bottom => exact differentTop (by simpa only [if_true] using labels)
-  | top => exact differentBottom (by simpa only [reduceCtorEq, if_false] using labels)
+  | bottom => exact differentTop (by simpa only [ite_true] using labels)
+  | top => exact differentBottom (by simpa only [reduceCtorEq, ite_false] using labels)
 
 end
 

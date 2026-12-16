@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TerminalAnchoredRegularSequence
-import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
+module
+
+public import Boltzmann.HardSphere.Section5TerminalAnchoredRegularSequence
+public import Boltzmann.HardSphere.Section5Equation588CoherentInterfaces
 
 /-!
 # Genuine coherent interfaces survive terminal anchoring
@@ -9,6 +11,8 @@ matching. Thus the original coherent piece maps induce a complete labeled
 isomorphism of the existing inherited-label candidates of the anchored
 sequences. No original label kernel or consumed-free condition is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

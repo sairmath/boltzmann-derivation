@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # The real signed form of equation (5.35)
@@ -15,6 +17,8 @@ This file introduces exactly those last two analytic hypotheses.  It neither
 uses the Penrose expansion from equation (5.17) nor asserts the recurrence
 formula in equation (5.33).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

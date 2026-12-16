@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LiteralFactorChoice
+module
+
+public import Boltzmann.Molecule.Definition73LiteralFactorChoice
 
 /-!
 # Exact bottom charts for independent labels and factors
@@ -10,6 +12,8 @@ under original all-bottom volume, retaining all density factors and minus shifts
 Locked source: arXiv:2408.07818v3. See docs/INITIAL_FACTOR_CHOICE_C537.md
 for the exact premises, source mapping, frozen inventory and verification record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

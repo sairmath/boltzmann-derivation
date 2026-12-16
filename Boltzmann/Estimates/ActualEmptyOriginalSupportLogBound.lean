@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndEssentialBound
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndEssentialBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Original empty-end support and the logarithmic estimate
@@ -17,6 +19,8 @@ depending only on dimension, before the test, bound and centers. Actual
 source integrability is retained. This is the literal empty-end regular
 source, not a singular collision AE statement or full chapter closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

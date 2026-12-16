@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedConnections
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedConnections
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentSets
 
 /-!
 # Actual post-cut lower alternatives supply native Reduction 2(ii)
@@ -10,6 +12,8 @@ bond range lifts its exact boundary witnesses; the native component decoder
 uses only surviving paths. Distinct source bonds remain distinct native
 bonds and the same marked atom retains its current degree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

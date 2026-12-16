@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualBackwardNativeFixedPoint
-import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBackwardNativeFixedPoint
+public import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # A genuine singleton terminal is determined by its actual outgoing pair
@@ -12,6 +14,8 @@ mass at every genuine contact state. Equal outgoing pairs therefore imply
 equal complete native states, including all edge phases and signed clocks.
 This holds for both C and O; no empty spectator is discarded by assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

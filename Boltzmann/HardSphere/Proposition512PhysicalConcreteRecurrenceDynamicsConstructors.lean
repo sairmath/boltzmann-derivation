@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceConstructors
-import Boltzmann.HardSphere.Proposition512Equation533DensityTransportNaturality
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceConstructors
+public import Boltzmann.HardSphere.Proposition512Equation533DensityTransportNaturality
 
 /-!
 # Dynamics-natural constructors for Proposition 5.12
@@ -14,6 +16,8 @@ regular term requires no raw-index chart compatibility.  No symmetry of an
 arbitrary selected flow is asserted without the explicit equivariance
 boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

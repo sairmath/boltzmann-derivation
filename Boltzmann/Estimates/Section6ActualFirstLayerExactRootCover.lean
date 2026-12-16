@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
-import Boltzmann.Molecule.Section15ExactTruncationRootFinite
-import Boltzmann.Molecule.Section15RootPaddingFull
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
-import Boltzmann.Molecule.Definition73MoleculeIsoInitialLinkFactor
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Mathlib.Data.Fintype.CardEmbedding
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstBadPhysicalSource
+public import Boltzmann.Molecule.Section15ExactTruncationRootFinite
+public import Boltzmann.Molecule.Section15RootPaddingFull
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+public import Boltzmann.Molecule.Definition73MoleculeIsoInitialLinkFactor
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # The actual first bad source in its finite exact-root classes
@@ -21,6 +23,8 @@ are produced from the original root-padded word; they are not source-law
 premises. No Definition-5.11 identification, source marginal, class rate,
 geometric-flow equality, or legacy realization is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,7 +100,7 @@ private def placementOfExternal
        dsimp only at equal
        by_cases firstRoot : M.data.layers.IsRootLine first
        · by_cases secondRoot : M.data.layers.IsRootLine second
-         · rw [dif_pos firstRoot, dif_pos secondRoot] at equal
+         · rw [dite_eq_left firstRoot, dite_eq_left secondRoot] at equal
            apply M.labels.injective
            have namesFirst := rootIndex_label M s roots ⟨first, firstRoot⟩
            have namesSecond := rootIndex_label M s roots ⟨second, secondRoot⟩
@@ -106,20 +110,20 @@ private def placementOfExternal
            change (rootIndex M s roots ⟨first, firstRoot⟩).val =
              (rootIndex M s roots ⟨second, secondRoot⟩).val at values
            omega
-         · rw [dif_pos firstRoot, dif_neg secondRoot] at equal
+         · rw [dite_eq_left firstRoot, dite_eq_right secondRoot] at equal
            have values := congrArg Fin.val equal
            have small := (rootIndex M s roots ⟨first, firstRoot⟩).isLt
            change (rootIndex M s roots ⟨first, firstRoot⟩).val =
              s + (external ⟨second, secondRoot⟩).val at values
            omega
        · by_cases secondRoot : M.data.layers.IsRootLine second
-         · rw [dif_neg firstRoot, dif_pos secondRoot] at equal
+         · rw [dite_eq_right firstRoot, dite_eq_left secondRoot] at equal
            have values := congrArg Fin.val equal
            have small := (rootIndex M s roots ⟨second, secondRoot⟩).isLt
            change s + (external ⟨first, firstRoot⟩).val =
              (rootIndex M s roots ⟨second, secondRoot⟩).val at values
            omega
-         · rw [dif_neg firstRoot, dif_neg secondRoot] at equal
+         · rw [dite_eq_right firstRoot, dite_eq_right secondRoot] at equal
            have values := congrArg Fin.val equal
            change s + (external ⟨first, firstRoot⟩).val =
              s + (external ⟨second, secondRoot⟩).val at values
@@ -131,7 +135,7 @@ private def placementOfExternal
       change (if root : M.data.layers.IsRootLine line then
         Fin.castAdd n (rootIndex M s roots ⟨line, root⟩)
         else Fin.natAdd s (external ⟨line, root⟩)).val + 1 = M.labels line
-      rw [dif_pos root]
+      rw [dite_eq_left root]
       exact rootIndex_label M s roots ⟨line, root⟩⟩
 
 private def externalOfPlacement
@@ -170,7 +174,7 @@ def rootFixedPlacementEquivExternal
     · change (if root : M.data.layers.IsRootLine line then
         Fin.castAdd n (rootIndex M s roots ⟨line, root⟩)
       else Fin.natAdd s (externalOfPlacement M roots placement ⟨line, root⟩)) = placement.1 line
-      rw [dif_pos root]
+      rw [dite_eq_left root]
       apply Fin.ext
       have named := rootIndex_label M s roots ⟨line, root⟩
       have fixed := placement.2 line root
@@ -180,7 +184,7 @@ def rootFixedPlacementEquivExternal
     · change (if root : M.data.layers.IsRootLine line then
         Fin.castAdd n (rootIndex M s roots ⟨line, root⟩)
       else Fin.natAdd s (externalOfPlacement M roots placement ⟨line, root⟩)) = placement.1 line
-      rw [dif_neg root]
+      rw [dite_eq_right root]
       apply Fin.ext
       have lower := placement_nonroot_lower M roots placement ⟨line, root⟩
       change s ≤ (placement.1 line).val at lower
@@ -193,7 +197,7 @@ def rootFixedPlacementEquivExternal
     change (if root : M.data.layers.IsRootLine line.1 then
       Fin.castAdd n (rootIndex M s roots ⟨line.1, root⟩)
       else Fin.natAdd s (external ⟨line.1, root⟩)).val - s = (external line).val
-    rw [dif_neg line.2]
+    rw [dite_eq_right line.2]
     change s + (external line).val - s = (external line).val
     omega
 
@@ -358,7 +362,7 @@ theorem ae_firstLayer_physicalBadSource_exactRootCover
   convert moved using 1
   funext internal
   simp only [placement, Function.Embedding.trans_apply, Equiv.toEmbedding_apply,
-    labels, Equiv.symm_trans_apply, Equiv.symm_symm, Equiv.apply_symm_apply]
+    labels, Equiv.symm_trans_apply, Equiv.symm_symm]
   rfl
 
 end

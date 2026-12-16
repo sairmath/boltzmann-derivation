@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5TopologicalActualRestriction
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
-import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalActualRestriction
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+public import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
 
 /-!
 # Actual body events restrict to original complete components
@@ -15,6 +17,8 @@ on one full-input conull set before all compatible component restrictions.
 No local reduction, regularity, isolation or history-equality premise is
 assumed. The converse gluing and no-cross equivalence remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

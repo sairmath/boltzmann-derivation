@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOverlapVelocitySupport
-import Boltzmann.Estimates.SingletonVelocityCoordinates
-import Boltzmann.Molecule.ActualAngularVelocityRestriction
+module
+
+public import Boltzmann.Estimates.ActualOverlapVelocitySupport
+public import Boltzmann.Estimates.SingletonVelocityCoordinates
+public import Boltzmann.Molecule.ActualAngularVelocityRestriction
 
 /-!
 # A genuine singleton normal-O angular integral on its P9.9 velocity image
@@ -18,6 +20,8 @@ This is the singleton all-O application, not joint multiple-O volume closure,
 mixed-C support, a native kernel composition, or full P9.9/P8.18.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

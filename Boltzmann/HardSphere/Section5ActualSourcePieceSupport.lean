@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualSourcePieceBottom
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.Molecule.Section5ActualLayerReplayAE
+module
+
+public import Boltzmann.HardSphere.Section5ActualSourcePieceBottom
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.Molecule.Section5ActualLayerReplayAE
 
 /-!
 # Actual source-piece reduction supports on their prescribed AllO replays
@@ -12,6 +14,8 @@ collision-word branch at that fixed start. One original-initial conull set
 therefore precedes all whole reductions. Every original C/O atom time is
 retained. This proves the whole-to-piece support direction only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,7 +41,7 @@ private theorem configuration_restrict_quasiMeasurePreserving
     volume_measurePreserving_piCongrLeft (fun _ : Fin K => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : Fin K => PhasePoint d) index.symm ((split phases).1) (index particle)
   rw [Equiv.symm_apply_apply] at read

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceYAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceYAttachment
 
 /-!
 # Full upper components inject into original thin-U components
@@ -11,6 +13,8 @@ upper-layer component meeting a full upper component stays in that same
 component. The anchor map is injective on full components; no global
 no-splitting condition for non-full components is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

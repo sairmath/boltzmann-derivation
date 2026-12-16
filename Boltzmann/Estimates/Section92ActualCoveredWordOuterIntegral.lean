@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Estimates.Section92ActualWordVelocityImage
-import Boltzmann.Molecule.ActualMixedClockPartnerVolume
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Estimates.Section92ActualWordVelocityImage
+public import Boltzmann.Molecule.ActualMixedClockPartnerVolume
 
 /-!
 # Original end radii and the same complete word's outer integral
@@ -14,6 +16,8 @@ omitted clocks remain on their original carriers. This is an outer integral
 producer; no sharp cost absorption, tail or complete two-family rate is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -45,7 +49,7 @@ private theorem measurableSet_originalEndRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (originalEndRadiusSector (d := d) X) := by
   unfold originalEndRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -220,6 +224,7 @@ private theorem measurePreserving_wordPartnerCoordinates
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 private theorem actual_word_end_radius_outer_of_sector_bound
     (output : Output constants input) (leaf : Leaf output.word)
@@ -290,8 +295,8 @@ private theorem actual_word_end_radius_outer_of_sector_bound
     funext obs
     by_cases inside : ∀ edge : ↥source.molecule.data.incidence.endEdges,
         ‖(obs.2.1 edge.1).2‖ ≤ X edge
-    · simp only [radiusSectorTest, originalEndRadiusSector, Set.mem_setOf_eq, inside]
-    · simp only [radiusSectorTest, originalEndRadiusSector, Set.mem_setOf_eq, inside, if_false]
+    · simp only [radiusSectorTest, originalEndRadiusSector, Set.mem_ofPred_eq, inside]
+    · simp only [radiusSectorTest, originalEndRadiusSector, Set.mem_ofPred_eq, inside, ite_false]
   suffices normalized :
       (∫⁻ theta, F theta ∂selectedAngleMeasure (wordSpine output leaf no33B).2 d) ≤
         C * Ybound * volume (ActualProjectedClockDomain.projectedDomain

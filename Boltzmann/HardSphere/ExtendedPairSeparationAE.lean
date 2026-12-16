@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedPairSeparationNoThirdContact
-import Boltzmann.Molecule.BareExtendedEventThirdContactExclusion
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+module
+
+public import Boltzmann.HardSphere.ExtendedPairSeparationNoThirdContact
+public import Boltzmann.Molecule.BareExtendedEventThirdContactExclusion
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
 
 /-!
 # Original arbitrary-start E separation on one initial full-volume set
@@ -30,6 +32,8 @@ stronger external Alexander field, strict initial separation, original
 flow certificate, BFK bound or selected-history oracle is assumed.
 These are guarded AE conclusions, not assertions at every initial state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

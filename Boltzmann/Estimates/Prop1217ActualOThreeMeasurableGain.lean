@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
-import Boltzmann.Estimates.ActualOCompositeWeakEventGain
-import Boltzmann.Estimates.ActualFixedTopOCompositeWeakEventGain
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+public import Boltzmann.Estimates.ActualOCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualFixedTopOCompositeWeakEventGain
 
 /-!
 # Actual O Three legal-event gain for measurable bounded tests
@@ -13,6 +15,8 @@ gain for measurable tests with pointwise amplitude and original support.
 Both serial-pair exclusions and both forbidden external edges remain in
 the event. No arbitrary Borel essential-norm or whole-tree claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

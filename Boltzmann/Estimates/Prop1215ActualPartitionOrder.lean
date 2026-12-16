@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
 
 /-!
 # Actual thin order for the literal terminal upper/lower partition
@@ -7,6 +9,8 @@ The partition's set identities and absence of reverse parent bonds need
 only strict boundary order, Y inside the middle, and actual parent order.
 They do not require the stronger segment-zone clauses of Opt1Geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

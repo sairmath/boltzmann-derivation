@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.InitialGainErrorRepresentative
+module
+
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
 
 /-!
 # The gain-preserving target classes used by the actual source sums
@@ -9,6 +11,8 @@ targets below restrict this SAME relation to full qualified representatives
 with the original literal root labels. No integral is declared invariant
 merely by forming these quotients.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

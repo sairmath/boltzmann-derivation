@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEPaperPresentation
-import Boltzmann.HardSphere.Section5ActualAEPenrosePresentation
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPaperPresentation
+public import Boltzmann.HardSphere.Section5ActualAEPenrosePresentation
 
 /-!
 # Complete actual source weight on physical source presentations
@@ -10,6 +12,8 @@ invariance follows from the actual contact transport and existing exact
 forest/allowed-set maps. This is an initial-input AE identity; replacement
 inside raw output fibers requires the separately proved null-image laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

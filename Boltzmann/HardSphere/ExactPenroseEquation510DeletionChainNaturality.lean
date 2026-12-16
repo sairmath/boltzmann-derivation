@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterTargetLaws
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterTargetLaws
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # Cluster naturality along the complete deletion chain
@@ -13,6 +15,8 @@ ownership on the O-deleted target through the chain edge map.
 
 Everything here is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualVectorClockGluing
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualVectorClockGluing
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Signed actual vector-copy and clock gluing
@@ -21,6 +23,8 @@ tuple when only a joint fixed-parameter L1 premise is available.
 Empty carriers and signed clocks are retained. This is not a radial
 limit, a mixed-fixed conditional law, or the full Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,19 +56,19 @@ local notation "TF" => Definition73RealAtomTimes
 local notation "TX" => Definition73RealAtomTimes
   (MoleculeData.incidence (generalCutOutputData data wellFormed selection false))
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance untouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
+instance untouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance freeTimeVolume_sigmaFinite : SigmaFinite (volume : Measure TF) := by
+instance freeTimeVolume_sigmaFinite : SigmaFinite (volume : Measure TF) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixedTimeVolume_sigmaFinite : SigmaFinite (volume : Measure TX) := by
+instance fixedTimeVolume_sigmaFinite : SigmaFinite (volume : Measure TX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

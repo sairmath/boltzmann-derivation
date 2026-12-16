@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition92ActualFullPositionInnerAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullPositionInnerAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Original full-source external-position gain at any canonical slot
@@ -26,6 +28,8 @@ source L1 before the signed estimate. This is a finite original-source
 bound, not a logarithmic consumer, weighted or essential-supremum result,
 unrestricted Delta, or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -284,7 +288,7 @@ theorem fullRegularAssociated_bound_of_original_external_position_support
           _ ≤ R + R := add_le_add speed₁ speed₂
           _ = 2 * R := (two_mul R).symm
       rw [show box time omega v₁ v₂ x₁ = C by
-        simp only [box, if_pos ht, if_pos hv₁, if_pos hv₂, if_pos hx]]
+        simp only [box, ite_eq_left ht, ite_eq_left hv₁, ite_eq_left hv₂, ite_eq_left hx]]
       calc
         _ ≤ ENNReal.ofReal (2 * R) * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14TerminalPortLift
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+module
+
+public import Boltzmann.Molecule.Section14TerminalPortLift
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
 
 /-!
 # The selected free terminal retains the external-port exclusion
@@ -10,6 +12,8 @@ of the original whole state. The same literal port decoder and seriality
 reflection therefore preserve the exclusion needed by the Section 14
 external near-position gain. The fixed continuation is left arbitrary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

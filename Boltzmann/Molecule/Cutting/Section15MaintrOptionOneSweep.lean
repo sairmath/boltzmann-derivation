@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransProposition156
-import Boltzmann.Molecule.Cutting.Section15TransUpTerminal
-import Boltzmann.Molecule.Cutting.ToyTwoConnFour
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransProposition156
+public import Boltzmann.Molecule.Cutting.Section15TransUpTerminal
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFour
 
 /-!
 # MAINTR Option 1: structural counts for the central actual sweep
@@ -10,6 +12,8 @@ Proposition 15.10, pages 184--185. Only the elementary incidence shapes
 and the four count are asserted. No physical-goodness input or conclusion
 is used, and this is not the whole Proposition 15.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

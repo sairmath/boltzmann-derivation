@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionExactLayerAuxiliaryGraph
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerAuxiliaryGraph
 
 /-!
 # An actual deletion leaves an off-site layer's auxiliary graph unchanged
@@ -16,6 +18,8 @@ no graph/endpoint/target-forest premise. This is not an assertion about
 arbitrary edge relations, layer C-skeleton bonds, raw layer rank, or a
 multi-layer trace. No existing siteInLayer hypothesis is deleted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

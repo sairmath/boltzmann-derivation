@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.Data.Fintype.Perm
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # Proposition 7.5: all chronological schedules and the null tie boundary
@@ -24,6 +26,8 @@ Lebesgue nullity through a contact Dirac measure or a contact kernel.
 This still does not construct the state-dependent chronological composition
 of the `Delta_n` kernels and therefore does not prove Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -320,7 +324,7 @@ def Definition75TieCoordinate
     (first second : M.Atom) (atom : M.Atom) : Prop :=
   atom = first ∨ atom = second
 
-private instance definition75TieCoordinateDecidable
+instance definition75TieCoordinateDecidable
     (first second : M.Atom) :
     DecidablePred (Definition75TieCoordinate first second) := by
   unfold Definition75TieCoordinate
@@ -566,13 +570,10 @@ theorem definition73RealAssociatedTimeDomain_ae_eq_iUnion_layered
   have hInjective := definition75RealAtomTimes_injective_ae M
   filter_upwards [hInjective] with times hinjective
   apply propext
-  change times ∈ definition73RealAssociatedTimeDomain layers tau ↔
-    times ∈ ⋃ schedule : M.Definition73AtomLinearization,
-      definition75LayeredChronologicalTimeDomain layers tau schedule 0
   have hExact := Set.ext_iff.mp
     (definition73RealAssociatedTimeDomain_inter_noTie_eq_iUnion_layered
       layers tau lowestLayerPositive) times
-  simpa only [Set.mem_inter_iff, Set.mem_setOf_eq, hinjective, and_true]
+  simpa only [Set.mem_inter_iff, Set.mem_ofPred_eq, hinjective, and_true]
     using hExact
 
 end RawIncidence

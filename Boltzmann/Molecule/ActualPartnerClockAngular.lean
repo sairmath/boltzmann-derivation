@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Boltzmann.Molecule.Definition73OverlapClockKernel
+module
+
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
 
 /-!
 # The actual partner-phase and restored-clock angular law
@@ -11,6 +13,8 @@ proved position/sphere formula, retaining the complete partner/time test,
 one incoming flux and the original epsilon surface factor. It neither
 normalizes the remaining source nor asserts a complete native-word law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

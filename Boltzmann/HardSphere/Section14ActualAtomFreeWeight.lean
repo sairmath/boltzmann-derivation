@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualAtomFreeBody
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+module
+
+public import Boltzmann.HardSphere.Section14ActualAtomFreeBody
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
 
 /-!
 # The complete actual weight in the atom-free native row
@@ -9,6 +11,8 @@ line pairs prove the original signed ambient weight equals one AE.
 Complementary Fubini and the existing actual input locality then produce
 the native weight law. No ambient AE law is restricted to a zero slice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

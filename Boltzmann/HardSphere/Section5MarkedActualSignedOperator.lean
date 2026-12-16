@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5MarkedActualTerminal
-import Boltzmann.HardSphere.Section5MarkedActualOrderedContacts
-import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
-import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualTerminal
+public import Boltzmann.HardSphere.Section5MarkedActualOrderedContacts
+public import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
 
 /-!
 # Complete actual marked weights on the original raw operator
@@ -13,6 +15,8 @@ conull set before all densities. This is the actual regular retained term
 needed by the original error recurrence; it does not restrict the broad
 error carrier or assert the separate local-operator composition.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

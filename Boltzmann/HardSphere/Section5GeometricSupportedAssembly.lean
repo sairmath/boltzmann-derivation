@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricSupportHistory
-import Boltzmann.HardSphere.Section5GeometricSupportAssembly
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSupportHistory
+public import Boltzmann.HardSphere.Section5GeometricSupportAssembly
 
 /-!
 # Whole physical histories assembled from actual geometric piece supports
@@ -11,6 +13,8 @@ retains every original piece particle and both layer endpoints. It makes
 no claim that the assembled history obeys the whole geometric governing
 law or belongs to the whole selected geometric support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

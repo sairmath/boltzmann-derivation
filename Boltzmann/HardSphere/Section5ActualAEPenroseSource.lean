@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEPaperTimeChoice
-import Boltzmann.HardSphere.ExactPenroseEquation527CanonicalBoundary
-import Boltzmann.HardSphere.Section5PhysicalEquation525PaperSource
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPaperTimeChoice
+public import Boltzmann.HardSphere.ExactPenroseEquation527CanonicalBoundary
+public import Boltzmann.HardSphere.Section5PhysicalEquation525PaperSource
 
 /-!
 # Actual source with the original Penrose AL(F) multiplier
@@ -15,6 +17,8 @@ weight. Its nonzero support consumes the actual closed geometric history.
 No arbitrary replacement multiplier, external context builder or initial
 partition producer is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE
@@ -144,7 +148,7 @@ theorem allowedNoninteractionMultiplier_mem_Icc {s : ℕ} (s_le_N : s ≤ N) (tw
     unfold possibleOverlapNoninteractionFactor definition57PropositionIndicator
     split_ifs <;> norm_num
   exact ⟨Finset.prod_nonneg (fun overlap _ => (factor overlap).1),
-    Finset.prod_le_one (fun overlap _ => (factor overlap).1) (fun overlap _ => (factor overlap).2)⟩
+    Finset.prod_le_one₀ (fun overlap _ => (factor overlap).1) (fun overlap _ => (factor overlap).2)⟩
 
 variable {base Lambda Gamma tau}
 

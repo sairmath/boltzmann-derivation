@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Carrier
-import Boltzmann.HardSphere.RootedPenroseEquation526PairRealization
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525Carrier
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Carrier
+public import Boltzmann.HardSphere.RootedPenroseEquation526PairRealization
 
 /-!
 # Physical local split boundary from equation (5.25) to equation (5.26)
@@ -28,6 +30,8 @@ complete components cannot create them.  No unconditional realization,
 choice-independent map from created classes, injectivity, surjectivity, or
 bijection is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

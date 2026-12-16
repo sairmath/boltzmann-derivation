@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NextCutNativePins
-import Boltzmann.Estimates.Section14FirstCutInitialPins
-import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
+module
+
+public import Boltzmann.Estimates.Section14NextCutNativePins
+public import Boltzmann.Estimates.Section14FirstCutInitialPins
+public import Boltzmann.Molecule.Definition814TerminalFixedTopSpectator
 
 /-!
 # Actual continued standard tuple reads ALL target fixed coordinates
@@ -11,6 +13,8 @@ fixed TOPs use the original ALL-fixed chart and the same free anchor.
 All private readback/pin inputs are discharged by actual ancestors in
 public. This supplies physical14.28/P6.1/Theorem1 OWN remainder gluing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ private theorem live_read_of_pin
     firstCutLive data wf schedule last fixed live line =
       live (outputOldLine data wf selection false line) := by
   by_cases member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges
-  · simp only [firstCutLive, firstCutBottomReader, dif_pos member]
+  · simp only [firstCutLive, firstCutBottomReader, dite_eq_left member]
     exact pin member
   · obtain ⟨original, _, inherited⟩ := nonfixed_remainder_bottom_inherited
       data wf schedule last ((fixedPath).lineEnds.bottomEndOf line) member

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5Equation561OrderedFiberAction
-import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
-import Boltzmann.HardSphere.Definition514IndependentClassChoiceFinite
+module
+
+public import Boltzmann.HardSphere.Section5Equation561OrderedFiberAction
+public import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514IndependentClassChoiceFinite
 
 /-!
 # The literal nonconstant combinatorial sums behind (5.61)
@@ -24,6 +26,8 @@ carrier. The later-layer theorem uses the entire original marked carrier.
 The source-facing physical reassembly results separately prove coverage of
 actual physical creation targets and restrictions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

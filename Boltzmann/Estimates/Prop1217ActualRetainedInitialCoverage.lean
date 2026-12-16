@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129ActualClauseEight
-import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
+module
+
+public import Boltzmann.Estimates.Prop129ActualClauseEight
+public import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
 
 /-!
 # Actual initial-link coverage of the retained absent-lower lines
@@ -11,6 +13,8 @@ would persist into the same strict-lower region and violate retention.
 The actual Clause 8 count therefore bounds missing support by 2R. No
 claim that the selected line itself carries an initial link is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,12 +67,12 @@ theorem q1217_half_unlinked_subset_single (lowest : M.data.layers.bounds.ellLo =
   have larger := M.data.tr129connectedWithin_mono M.wellFormed layer subset connected
   rcases larger with initial | cycle | ⟨other, different, otherCrossing, joined⟩
   · exact unlinked (Finset.mem_filter.mpr ⟨retained, initial⟩)
-  · rw [q1217HalfNoneRetained, if_neg first] at retained
+  · rw [q1217HalfNoneRetained, ite_eq_right first] at retained
     apply (Finset.mem_sdiff.mp retained).2
     apply Finset.mem_filter.mpr
     refine ⟨selected, Or.inl ?_⟩
     rwa [region]
-  · rw [q1217HalfNoneRetained, if_neg first] at retained
+  · rw [q1217HalfNoneRetained, ite_eq_right first] at retained
     apply (Finset.mem_sdiff.mp retained).2
     apply Finset.mem_filter.mpr
     refine ⟨selected, Or.inr ⟨other, ?_, different, ?_⟩⟩

@@ -1,9 +1,11 @@
-import Boltzmann.Main.SameRepresentativeReservedGaussian
-import Boltzmann.Main.SameRepresentativeReservedNorm
-import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
-import Boltzmann.Estimates.SpatialIncrementNormPreliminary
-import Boltzmann.Main.InitialIncrementFreeTransport
-import Boltzmann.Estimates.ENNHalfSingularConversion
+module
+
+public import Boltzmann.Main.SameRepresentativeReservedGaussian
+public import Boltzmann.Main.SameRepresentativeReservedNorm
+public import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
+public import Boltzmann.Estimates.SpatialIncrementNormPreliminary
+public import Boltzmann.Main.InitialIncrementFreeTransport
+public import Boltzmann.Estimates.ENNHalfSingularConversion
 
 /-!
 # Uniform small-shift ordinary increment propagation for the same density
@@ -30,6 +32,8 @@ including zero, are retained. No increment norm bound, time integrability,
 Volterra comparison, desired gradient norm, full (A.5), or everywhere spatial
 differentiability is assumed. The literal cover remains explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

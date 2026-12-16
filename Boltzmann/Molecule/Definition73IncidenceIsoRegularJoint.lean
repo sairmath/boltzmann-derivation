@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73MoleculeIsoRegularEvent
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+module
+
+public import Boltzmann.Molecule.Definition73MoleculeIsoRegularEvent
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
 
 /-!
 # Exact zero-or-Dirac fibers and regular joint measures under actual isomorphism
@@ -19,6 +21,8 @@ or full Proposition 7.5/8.13. Both terminal factors come from the SAME
 original admissible value; independently chosen factors need a separate
 original-measure almost-everywhere bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

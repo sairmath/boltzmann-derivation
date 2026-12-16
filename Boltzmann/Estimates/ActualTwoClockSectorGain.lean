@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualTwoClockBoxGain
-import Boltzmann.Estimates.ActualClockSectorGain
+module
+
+public import Boltzmann.Estimates.ActualTwoClockBoxGain
+public import Boltzmann.Estimates.ActualClockSectorGain
 
 /-!
 # Two actual O clock gains in the SAME original capped spatial sector
@@ -14,6 +16,8 @@ No source is re-centered, initial-link factor duplicated or epsilon
 normalization reinserted. This is a two-clock capped-source consumer, not
 physical goodness, a counted sharp whole-word estimate or cap removal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

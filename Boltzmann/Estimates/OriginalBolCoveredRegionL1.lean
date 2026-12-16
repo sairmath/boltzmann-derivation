@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.BolToL1
+module
+
+public import Boltzmann.Estimates.BolToL1
 
 /-!
 # Corrected Bol-norm control of the lattice-covered region
@@ -9,6 +11,8 @@ with the radius-sqrt(d) ball volume in its quantitative coefficient.
 The separate all-dimensional coverage theorem shows that the uncovered
 region is empty for the corrected norm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

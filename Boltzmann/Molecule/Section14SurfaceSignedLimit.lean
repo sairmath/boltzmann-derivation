@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ZeroTreeInputSource
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceLimit
+module
+
+public import Boltzmann.Molecule.Section14ZeroTreeInputSource
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceLimit
 
 /-! # Equations (14.18) and (14.22): the literal signed surface source tends to its zero-radius source -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,21 +87,21 @@ theorem section14TreeSurfaceInputSource_limit (tau : PositiveLayerWidth) (time :
         fun epsilon : ℝ => (realized 0).2.toReal * ∏ edge, h edge ((realized epsilon).1.2.1 edge) := by
       funext epsilon
       change (realized epsilon).2.toReal * (if _ then _ else 0) = _
-      rw [if_pos inside]
+      rw [ite_eq_left inside]
       exact congrArg (fun flux : ℝ≥0∞ => flux.toReal * ∏ edge, h edge ((realized epsilon).1.2.1 edge))
         (same epsilon).2.2.2
     rw [equal]
     change Filter.Tendsto _ _ (nhds ((realized 0).2.toReal * (if _ then _ else 0)))
-    rw [if_pos inside]
+    rw [ite_eq_left inside]
     exact tendsto_const_nhds.mul productLimit
   · have equal : (fun epsilon : ℝ => M.section14TreeSurfaceInputSource uniqueRoot connected hasAtom
         allDescendants rhoZero schedule presentations epsilon tau time h rootPhase parameters) = fun _ => 0 := by
       funext epsilon
       change (realized epsilon).2.toReal * (if _ then _ else 0) = _
-      rw [if_neg inside, mul_zero]
+      rw [ite_eq_right inside, mul_zero]
     rw [equal]
     change Filter.Tendsto _ _ (nhds ((realized 0).2.toReal * (if _ then _ else 0)))
-    rw [if_neg inside, mul_zero]
+    rw [ite_eq_right inside, mul_zero]
     exact tendsto_const_nhds
 
 end

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentChronology
-import Boltzmann.Molecule.Cutting.ToyLayerComponentPriorShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentChronology
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentPriorShapes
 
 /-!
 # Original ordered outputs of native component DOWN
@@ -10,6 +12,8 @@ native execution after earlier deletions in other original components.
 Entrywise shape transport therefore gives actual ordered output counters.
 This does not assert that the ambient focus and anchor form a legal DOWN run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
-import Boltzmann.HardSphere.Trajectory
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentDecomposition
+public import Boltzmann.HardSphere.Trajectory
 
 /-!
 # Projected trajectories on canonical Definition 5.14 components
@@ -14,6 +16,8 @@ The construction is trajectory-level only: it does not construct a local
 governing oracle, a modified-dynamics certificate, or any flow or integral
 factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

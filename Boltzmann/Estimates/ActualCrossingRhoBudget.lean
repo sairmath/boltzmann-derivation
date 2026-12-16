@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualCrossLayerBondCount
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+module
+
+public import Boltzmann.Estimates.ActualCrossLayerBondCount
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
 
 /-!
 # The original crossing-bond budget in Definition 7.1
@@ -14,6 +16,8 @@ by a new enumeration, and no rank or multiplicity bound is assumed.
 The original labelled molecule, parallel bonds and empty lines are kept.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

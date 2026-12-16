@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RegularContactKernel
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactKernel
 
 /-!
 # Exact O incoming/outgoing joint adjoint with the original time fiber
@@ -15,6 +17,8 @@ dimensions, zero fibers, input measures and literal time windows remain.
 This is the local REGULAR contact law; no unrestricted Delta or global
 fixed-end disintegration is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

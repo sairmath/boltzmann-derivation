@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentProductMeasure
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentProductMeasure
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Integration of explicit component-local products
@@ -16,6 +18,8 @@ both actual product integrability and integrability on the original nonroot
 carrier before stating the integral formulas. No root coordinate is changed
 or integrated out. This is not (5.58), (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -172,11 +176,19 @@ theorem definition514_component_integrable_and_integral_factorization (d : ℕ)
     fun _ => sigmaFinite_nonroot_volume d _
   haveI : SigmaFinite (volume : Measure (∀ i : Definition514SingleRoot M Hprev,
       singleNonroot M Hprev d i)) := Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (residualNonroot M Hprev d)) :=
+    @instSFiniteOfSigmaFinite _ _ _ (sigmaFinite_nonroot_volume d _)
+  haveI : SFinite (volume : Measure (∀ i : Definition514SingleRoot M Hprev,
+      singleNonroot M Hprev d i)) :=
+    @instSFiniteOfSigmaFinite _ _ _ (Measure.pi.sigmaFinite _)
   let F := fun z : residualNonroot M Hprev d ×
       (∀ i : Definition514SingleRoot M Hprev, singleNonroot M Hprev d i) =>
     residualFactor z.1 * ∏ i, singleFactor i (z.2 i)
   have hF := hresidual.mul_prod (Integrable.fintype_prod_dep hsingle)
-  have hprod := integral_prod_mul (μ := volume) (ν := volume) residualFactor
+  have hprod := integral_prod_mul
+    (μ := (volume : Measure (residualNonroot M Hprev d)))
+    (ν := (volume : Measure (∀ i : Definition514SingleRoot M Hprev,
+      singleNonroot M Hprev d i))) residualFactor
     (fun s : ∀ i : Definition514SingleRoot M Hprev, singleNonroot M Hprev d i =>
       ∏ i, singleFactor i (s i))
   rw [integral_fintype_prod_volume_eq_prod] at hprod

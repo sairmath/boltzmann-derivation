@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
-import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
-import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
-import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Boltzmann.Statistical.ConfigurationAppendTonelli
-import Boltzmann.Statistical.GrandCanonicalFixedCardinality
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
+public import Boltzmann.HardSphere.Section4ActualPositiveCorrelation
+public import Boltzmann.HardSphere.Section5ActualNextResidualIntegrable
+public import Boltzmann.HardSphere.Section5ActualCausalOperatorSymmetry
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Boltzmann.Statistical.ConfigurationAppendTonelli
+public import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 
 /-!
 # The actual positive prior placement tail reaches the same current correlation
@@ -23,6 +25,8 @@ rate is a hypothesis. All physical clocks, measures and root spectators
 are retained. The bad-current cover and corrected whole-class readback
 are separate actual predecessors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ private theorem positiveTailHead_append {d q N : ℕ}
   exact appendConfiguration_castAdd current tail particle
 
 private theorem positiveTailHead_quasiMeasurePreserving (d q N : ℕ) :
-    Measure.QuasiMeasurePreserving (positiveTailHead (d := d) (q := q) (N := N)) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (positiveTailHead (d := d) (q := q) (N := N)) volume volume := by
   let chart := configurationAppendMeasurableEquiv d q N
   have read : positiveTailHead (d := d) (q := q) (N := N) = fun whole => (chart.symm whole).1 := by
     funext whole
@@ -367,7 +371,7 @@ private theorem actualPriorPlacement_mass_eq_prefixMass
     change ENNReal.ofReal |actualTruncatedInitialSector hd parameters.epsilon_positive
       parameters.Lambda parameters.Gamma parameters.tau.1 i f0 N (chart initial)| = _
     rw [configurationRelabelMeasurableEquiv_apply, same]
-  rw [actualPriorPrefixMass, dif_pos support, ← preimage]
+  rw [actualPriorPrefixMass, dite_eq_left support, ← preimage]
   change (∫⁻ initial in chart ⁻¹' prefixEvent, density initial) =
     ∫⁻ initial in prefixEvent, density initial
   calc
@@ -405,7 +409,7 @@ private theorem actualPriorPrefixMass_add
         {initial | (fun particle => initial (Fin.castAdd N particle)) ∈ event},
         ENNReal.ofReal |actualTruncatedInitialSector hd parameters.epsilon_positive
           parameters.Lambda parameters.Gamma parameters.tau.1 i f0 (q + N) initial| := by
-  rw [actualPriorPrefixMass, dif_pos (Nat.le_add_right q N)]
+  rw [actualPriorPrefixMass, dite_eq_left (Nat.le_add_right q N)]
   rfl
 
 /-- The entire original placement/tail series reads the SAME canonical

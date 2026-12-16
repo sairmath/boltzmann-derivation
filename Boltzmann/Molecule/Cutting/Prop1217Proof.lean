@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # Proposition 12.17: the initial link case and the weakly degenerate case
@@ -249,6 +251,8 @@ proved in this module.
     hypothesis `hobl` of `q1217_residual_complete_cutting` and
     `q1217_residual_reductionOne_conditions`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

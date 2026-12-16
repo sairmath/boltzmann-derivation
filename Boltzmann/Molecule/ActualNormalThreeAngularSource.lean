@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalThreeClockSource
-import Boltzmann.Molecule.ActualNormalThreeIncomingPair
-import Boltzmann.Molecule.ActualPartnerClockAngular
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeClockSource
+public import Boltzmann.Molecule.ActualNormalThreeIncomingPair
+public import Boltzmann.Molecule.ActualPartnerClockAngular
 
 /-!
 # The actual normal-three source with its original angular clock restored
@@ -13,6 +15,8 @@ the full original-state angular pairing. Both branch orders are handled by
 the actual clock's simultaneous-swap law, not a slot-alignment premise.
 Every old phase, signed clock, original event and future dependence remains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,7 +93,7 @@ private theorem measurable_expanded {source target : MoleculeData} {d : ℕ}
       fun _ : {edge : target.incidence.Edge //
         (edge = deletion.firstReplacement ∨ edge = deletion.secondReplacement) ∧
           target.incidence.edgeForm edge = .emptyEnd} => input.1) :=
-    measurable_pi_lambda _ fun _ => measurable_fst
+    Measurable.of_eval fun _ => measurable_fst
   exact (measurable_zeroExpansion deletion).comp
     ((deletedWholeStateEquiv deletion d).measurable.comp
       (measurable_snd.prodMk copies))

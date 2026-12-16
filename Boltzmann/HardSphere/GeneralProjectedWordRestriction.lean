@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.GeneralProjectedWordComponentClosure
-import Boltzmann.HardSphere.GeneralProjectedWordPorts
-import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionTargetIso
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordComponentClosure
+public import Boltzmann.HardSphere.GeneralProjectedWordPorts
+public import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionTargetIso
 
 /-!
 # Actual complete-component restriction of general projected collision words
@@ -25,6 +27,8 @@ and grid events; the common strict query excludes query-time collisions.
 Untouched lines and empty words are included. No no-grid, containment,
 orientation, local-oracle acceptance or associated-flow premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

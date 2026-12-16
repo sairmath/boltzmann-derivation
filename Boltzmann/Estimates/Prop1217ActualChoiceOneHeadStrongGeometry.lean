@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1217ActualPairAfterFixing
-import Boltzmann.Estimates.Prop1217ActualFreeAfterFixing
-import Boltzmann.Molecule.Cutting.GainBranches
-import Boltzmann.Molecule.Cutting.Prop125Choice3
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.ActualGeneralFreeFullness
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPairAfterFixing
+public import Boltzmann.Estimates.Prop1217ActualFreeAfterFixing
+public import Boltzmann.Molecule.Cutting.GainBranches
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
 
 /-!
 # One physical port witness for the actual Choice1 pair
@@ -21,6 +23,8 @@ degeneracy and Choice3. The certificate supplies the missing original
 physical input to the subsequent rebased-head and same-Q consumer; it
 does not assert a native head shape or an integral estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

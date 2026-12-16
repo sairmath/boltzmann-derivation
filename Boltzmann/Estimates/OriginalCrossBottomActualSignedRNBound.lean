@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalCrossBottomActualLogMarginalGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Estimates.OriginalCrossBottomActualLogMarginalGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # The actual original cross-bottom signed boundary RN logarithmic bound
@@ -22,6 +24,8 @@ No global source integrability, finite marginal mass, conditional source
 identity, ambient-AE input restriction or every-fixed physical-fiber
 identification is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -171,7 +175,7 @@ theorem measurable_and_eLpNorm_top_signed_rnDeriv_le_log
           (ENNReal.measurable_toReal.comp
             (Measure.measurable_rnDeriv negativeMarginal nativeVolume)))
   refine ⟨measurableRQ, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top measurableRQ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   filter_upwards [positiveGain, negativeGain] with fixed positiveAt negativeAt
   have positiveReal := ENNReal.toReal_mono ENNReal.ofReal_ne_top positiveAt

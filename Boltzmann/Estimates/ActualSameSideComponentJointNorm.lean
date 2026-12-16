@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
-import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
-import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
-import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+module
+
+public import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
+public import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
+public import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
+public import Boltzmann.Molecule.Definition93OutgoingOriginalFixedBottomVolume
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
 
 /-!
 # Same-side singleton components in original ALL-fixed coordinates
@@ -36,6 +38,8 @@ conjunct uses the existing positive-dimension/radius assembly hypotheses.
 There is no physical Delta, conditional uniqueness, singular ambient-AE
 trace, fixed-fiber profile limit, or whole Proposition9.1 assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -140,9 +144,10 @@ theorem exists_bottom_family_joint_law_and_sharp_norm
     · calc
         _ ≤ ENNReal.ofReal (lpNorm sharpQ ∞ rawAmbient) := by
           rw [eLpNorm_exponent_top]
-          apply eLpNormEssSup_le_of_ae_bound
-          exact Filter.Eventually.of_forall fun fixed => by
-            simpa only [Real.norm_eq_abs] using (facts.2.2.1 (chart fixed)).2
+          · apply eLpNormEssSup_le_of_ae_bound
+            exact Filter.Eventually.of_forall fun fixed => by
+              simpa only [Real.norm_eq_abs] using (facts.2.2.1 (chart fixed)).2
+          · exact (facts.2.1.comp chart.measurable).aestronglyMeasurable
         _ = eLpNorm sharpQ ∞ rawAmbient := ofReal_lpNorm facts.1
 
 /-- The actual top-fixed singleton component has the same native bound.
@@ -240,9 +245,10 @@ theorem exists_top_family_joint_law_and_sharp_norm
     · calc
         _ ≤ ENNReal.ofReal (lpNorm sharpQ ∞ rawAmbient) := by
           rw [eLpNorm_exponent_top]
-          apply eLpNormEssSup_le_of_ae_bound
-          exact Filter.Eventually.of_forall fun fixed => by
-            simpa only [Real.norm_eq_abs] using (facts.2.2.1 (chart fixed)).2
+          · apply eLpNormEssSup_le_of_ae_bound
+            exact Filter.Eventually.of_forall fun fixed => by
+              simpa only [Real.norm_eq_abs] using (facts.2.2.1 (chart fixed)).2
+          · exact (facts.2.1.comp chart.measurable).aestronglyMeasurable
         _ = eLpNorm sharpQ ∞ rawAmbient := ofReal_lpNorm facts.1
 
 end

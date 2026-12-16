@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215InitialGainSomeSourceBudget
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+module
+
+public import Boltzmann.Estimates.Prop1215InitialGainSomeSourceBudget
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 
 /-!
 # Corrected-source actual Option 2 weak branch at original full density
@@ -13,6 +15,8 @@ consumed here: its original decoration remains available exactly once.
 This is the some-lower weak branch, not the remaining nonweak branch or
 the full pre-deletion physical-source existence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

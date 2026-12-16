@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
 
 /-!
 # Actual completed uniform exception Runs on the original physical domain
@@ -15,6 +17,8 @@ uniform Choice1/Choice3 Run producer. An empty dense family pays the NEW
 bad count through its actual density inequality; an empty original
 support is kept as a separate branch and pays no counting conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

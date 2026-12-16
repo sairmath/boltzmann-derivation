@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LocalPortIncidenceEquiv
+module
+
+public import Boltzmann.Molecule.LocalPortIncidenceEquiv
 
 /-!
 # Complete original line equivalence derived from local port incidence
@@ -9,6 +11,8 @@ primitive maps induces a quotient equivalence. The original line-path
 certificates identify those quotients with the original line carriers,
 yielding the exact owner law without assuming a global line kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

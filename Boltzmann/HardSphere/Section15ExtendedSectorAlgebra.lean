@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15SectorTransport
+module
+
+public import Boltzmann.HardSphere.Section15SectorTransport
 
 /-!
 # Genuine E sector transport respects AE densities and is AE linear
@@ -10,6 +12,8 @@ AE absolute convergence of the literal E fibers. No old Definition-4.3
 context, total realization, integral-law premise or pointwise upgrade of
 an AE identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -61,9 +65,9 @@ theorem section15ExtendedSectorTransport_ae_add (query : ℝ≥0)
       density density.integrable).1
   filter_upwards [summable first, summable second] with output firstSum secondSum
   have firstNorm : Summable (fun initial : {initial // extended.flowMap query initial = output} =>
-      ‖first initial.1‖) := by simpa only [Set.mem_setOf_eq, Real.norm_eq_abs] using firstSum
+      ‖first initial.1‖) := by simpa only [Set.mem_ofPred_eq, Real.norm_eq_abs] using firstSum
   have secondNorm : Summable (fun initial : {initial // extended.flowMap query initial = output} =>
-      ‖second initial.1‖) := by simpa only [Set.mem_setOf_eq, Real.norm_eq_abs] using secondSum
+      ‖second initial.1‖) := by simpa only [Set.mem_ofPred_eq, Real.norm_eq_abs] using secondSum
   exact firstNorm.of_norm.tsum_add secondNorm.of_norm
 
 /-- AE subtraction is proved on the SAME raw fibers, not assumed as
@@ -84,9 +88,9 @@ theorem section15ExtendedSectorTransport_ae_sub (query : ℝ≥0)
       density density.integrable).1
   filter_upwards [summable first, summable second] with output firstSum secondSum
   have firstNorm : Summable (fun initial : {initial // extended.flowMap query initial = output} =>
-      ‖first initial.1‖) := by simpa only [Set.mem_setOf_eq, Real.norm_eq_abs] using firstSum
+      ‖first initial.1‖) := by simpa only [Set.mem_ofPred_eq, Real.norm_eq_abs] using firstSum
   have secondNorm : Summable (fun initial : {initial // extended.flowMap query initial = output} =>
-      ‖second initial.1‖) := by simpa only [Set.mem_setOf_eq, Real.norm_eq_abs] using secondSum
+      ‖second initial.1‖) := by simpa only [Set.mem_ofPred_eq, Real.norm_eq_abs] using secondSum
   exact firstNorm.of_norm.tsum_sub secondNorm.of_norm
 
 end

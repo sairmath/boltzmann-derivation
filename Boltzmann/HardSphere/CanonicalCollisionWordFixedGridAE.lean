@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
-import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
+public import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
 
 /-!
 # One fixed layer grid for all actual E/T finite histories almost everywhere
@@ -19,6 +21,8 @@ AE interchange, flow measurability, first-band oracle or numbered result
 is asserted. The real actual event tuple and original strict domain are
 unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

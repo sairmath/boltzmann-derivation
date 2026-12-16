@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Counting rooted plane trees with bounded child count
@@ -42,6 +44,8 @@ The source counts unlabeled trees, of which there are no more, so the bound
 transfers in the direction the source needs; that transfer is not formalized
 here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

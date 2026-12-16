@@ -1,4 +1,6 @@
-import Boltzmann.Kinetic.BolNorm
+module
+
+public import Boltzmann.Kinetic.BolNorm
 
 /-!
 # The mild (Duhamel) form of the Boltzmann equation
@@ -37,6 +39,8 @@ None of the three is hidden inside a proof.
 Nothing about existence, uniqueness, nonnegativity propagation, or mass
 conservation is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

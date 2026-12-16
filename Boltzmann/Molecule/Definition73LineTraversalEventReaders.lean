@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Exact event readers throughout an original particle-line traversal
@@ -18,6 +20,8 @@ that reader. The nonnegative-time result includes events at zero. These
 are path identities and limits, not collision, velocity-jump,
 admissibility, physical-indicator, or Proposition 7.5 conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ theorem definition73PhasePath_recorded_transition
               (rest.atom_mem_atoms_of_mem_transitions member))
         have hrest := ih member
         refine ⟨?_, ?_⟩
-        · simpa only [definition73PhasePath, if_neg (not_le_of_gt hbefore)] using hrest.1
+        · simpa only [definition73PhasePath, ite_eq_right (not_le_of_gt hbefore)] using hrest.1
         · have hsame :
               (LineTraversal.step serial parentVia rest).definition73PhasePath phases times
                 =ᶠ[𝓝[>] (times atom)] rest.definition73PhasePath phases times := by
@@ -93,7 +97,7 @@ theorem definition73PhasePath_recorded_transition
               (Ioi_mem_nhds hbefore)]
               with query hquery
             change times child < query at hquery
-            simp only [definition73PhasePath, if_neg (not_le_of_gt hquery)]
+            simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hquery)]
           exact hsame.trans hrest.2
 
 /-- An original serial pair at any listed atom reads the path once its

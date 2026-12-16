@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15NativeProvenance
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNative
-import Boltzmann.Molecule.Cutting.Section15StrongDegeneracy
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeProvenance
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNative
+public import Boltzmann.Molecule.Cutting.Section15StrongDegeneracy
 
 /-!
 # Definition 9.4 on actual C-only native components
@@ -19,6 +21,8 @@ Native classification requires one actual molecule component and the
 original NoTwo property; coarse two-atom bond existence alone is not
 promoted to the source seven-edge shape. No algorithm or count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

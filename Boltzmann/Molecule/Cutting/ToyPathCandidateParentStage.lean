@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
-import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventIndices
+public import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
 
 /-!
 # Strict native event-stage order along every original candidate parent edge
@@ -9,6 +11,8 @@ core group `g` has stage `g+1`, and the original isolated atom has stage 0.
 The proof classifies actual surviving source bonds and actual compression
 bonds. It neither assumes a dynamical time order nor replaces the molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

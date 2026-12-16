@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ExcludedOverlap
-import Boltzmann.Statistical.GrandCanonical
+module
+
+public import Boltzmann.Estimates.ExcludedOverlap
+public import Boltzmann.Statistical.GrandCanonical
 
 /-!
 # Factoring a close-pair integral into its two-particle part
@@ -28,6 +30,8 @@ The remaining two-particle integral is *not* estimated here.  Bounding it by
 the spatial density, which is what the standing bound (1.29) supplies; that is
 the analytic content and it stays a visible hypothesis.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -154,7 +158,7 @@ theorem lintegral_constraint_prod_eq {s : ℕ}
     (hG₁.comp measurable_fst).mul (hG₂.comp measurable_snd)
   have hmeasfun : Measurable fun (z : Boltzmann.Configuration d s)
       (k : Subtype (IsDistinguished i j)) ↦ z k.1 :=
-    measurable_pi_lambda _ fun k ↦ measurable_pi_apply (k : Fin s)
+    Measurable.of_eval fun k ↦ measurable_pi_apply (k : Fin s)
   have hset : MeasurableSet
       {z : Boltzmann.Configuration d s |
         (fun k : Subtype (IsDistinguished i j) ↦ z k.1) ∈ A} :=

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainFullSourceTarget
-import Boltzmann.HardSphere.Section5InitialGainFullSourceGeometricHistoryIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceTarget
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceGeometricHistoryIntegral
 
 /-!
 # The actual corrected PAPER sum in its finite whole-class image
@@ -10,6 +12,8 @@ decorated native whole already used in the history estimate. Reindexing
 this finite image has coefficient one; no weight is defined outside it,
 and no geometric isomorphism invariance or target coverage is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -25,10 +29,10 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
   {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 
-private instance sourceFinite : Finite (FullSource parameters ell H) := by
+instance sourceFinite : Finite (FullSource parameters ell H) := by
   letI := sourceChoice_finite (normalizedSections parameters) ell.1 H
   infer_instance
-private instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
+instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
 
 variable (terminalCap : H.card ≤ parameters.A ell.1)
 

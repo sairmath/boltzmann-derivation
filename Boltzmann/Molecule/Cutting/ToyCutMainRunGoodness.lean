@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # Definition 9.4 along the same actual macro-first run
@@ -13,6 +15,8 @@ position with the original legal run. The induction preserves original
 atom layers and port variables in the saved outer fixed remainder. No
 output support or goodness condition is assumed at a later state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,14 +72,14 @@ theorem ToyMainRun.toyCut_outputs_goodThirtyThree {M : RawIncidence}
       have ih' := ih (step.focus_subset hdis hf)
       simp only [List.map_cons, toyMainEntries, List.flatMap_cons]
       by_cases hempty : op.atoms = ∅
-      · simp only [if_pos hempty] at hlocal
+      · simp only [ite_eq_left hempty] at hlocal
         have hentries : op.entries st.up = [] := List.forall₂_nil_left_iff.mp hlocal
         have hremaining : st'.up.remaining = st.up.remaining := by
           simpa only [hempty, Finset.sdiff_empty] using step.remaining_eq
         rw [hremaining] at ih'
-        rw [hentries, List.nil_append, toyCutMainActionsReaders, if_pos hempty]
+        rw [hentries, List.nil_append, toyCutMainActionsReaders, ite_eq_left hempty]
         exact ih' data hdata stateMap reader hReader hLayer
-      · simp only [if_neg hempty] at hlocal
+      · simp only [ite_eq_right hempty] at hlocal
         rw [step.remaining_eq] at ih'
         let A := M.toyCutStateSelection st.up.remaining stateMap op.atoms
         have hlater := ih' (data.toyCutOutput hdata A false)
@@ -86,7 +90,7 @@ theorem ToyMainRun.toyCut_outputs_goodThirtyThree {M : RawIncidence}
             hC hdata op.atoms)
           (M.toyCutStateTransition_atomLayer st.up.remaining layers stateMap hC hdata
             hLayer op.atoms)
-        rw [toyCutMainActionsReaders, if_neg hempty]
+        rw [toyCutMainActionsReaders, ite_eq_right hempty]
         exact List.rel_append hlocal hlater
 
 end

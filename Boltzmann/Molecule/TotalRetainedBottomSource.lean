@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAllSelectedSource
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+module
+
+public import Boltzmann.Molecule.ActualAllSelectedSource
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
 
 /-!
 # Actual TOTAL free-output source at every retained bottom tuple
@@ -21,6 +23,8 @@ This endpoint is the FREE source of the actual TOTAL two-child consumer;
 the actual inherited-boundary square and empty FIXED integral are separate.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -41,7 +45,7 @@ local notation "A" => MoleculeData.incidence (generalCutOutputData data wf Finse
 
 attribute [local instance 2000] Fintype.ofFinite
 
-private instance phaseVolume_sigmaFinite {d : ℕ} :
+instance phaseVolume_sigmaFinite {d : ℕ} :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance

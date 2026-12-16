@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TwistNaturality
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.Molecule.Section14TwistNaturality
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Proposition 14.2: uniqueness of original atom transport in a rooted component
@@ -15,6 +17,8 @@ This supplies uniqueness of transport for the artificial order in the
 printed highest-atom choice. It does not itself construct an uncolored
 quotient selector, prove tree-family preservation or sum cancellation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

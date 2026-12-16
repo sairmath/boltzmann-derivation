@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
 
 /-!
 # The same original powers pay the Stage 2 large branch
@@ -7,6 +9,8 @@ For the original hundredth powers, the lower and upper full costs sum to
 at most cTwo inverse. The printed X1-free Stage 2 gain coefficient dominates
 the dimension cost using d*upsilon(d) <= 1. No branch count is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

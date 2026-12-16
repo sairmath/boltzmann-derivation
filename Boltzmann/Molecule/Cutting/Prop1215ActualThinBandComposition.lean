@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
 
 /-!
 # The actual thin interval supplies the outer band composition geometry
@@ -10,6 +12,8 @@ Generate that complementary branch once and combine it with the same
 supplied native band tally under the same original D. The band is the
 actual closed interval, not the smaller final Option 1 carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

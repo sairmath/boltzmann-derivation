@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalCutNativeTopFiber
-import Boltzmann.Molecule.Definition814TerminalFreeNativeBackwardLaw
-import Boltzmann.Molecule.Definition814TerminalNativeCutKernel
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutNativeTopFiber
+public import Boltzmann.Molecule.Definition814TerminalFreeNativeBackwardLaw
+public import Boltzmann.Molecule.Definition814TerminalNativeCutKernel
 
 /-!
 # Native measure composition for a terminal singleton all-C cut
@@ -21,6 +23,8 @@ Empty complementary carriers, empty fixed histories and signed clocks remain.
 This is the terminal singleton all-C backward regular-fiber result, not
 general Proposition 8.14, unrestricted Delta, or the printed epsilon scaling.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,12 +60,12 @@ private theorem measurable_parameter_lintegral
     infer_instance
   exact htest.lintegral_kernel_prod_right' (κ := shifted)
 
-private instance phaseVolume_sigmaFinite (d : ℕ) :
+instance phaseVolume_sigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance complementTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ}
+instance complementTopVolume_sigmaFinite {M : RawIncidence} {d : ℕ}
     (hpath : M.LinePathWellFormed) :
     SigmaFinite (volume : Measure (ComplementTopPhase d hpath)) := by
   rw [volume_pi]

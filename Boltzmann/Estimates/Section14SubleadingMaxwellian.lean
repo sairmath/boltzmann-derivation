@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14MaxwellianBalance
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.Section14MaxwellianBalance
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Subleading Maxwellian allocation at the actual Proposition 6.1 weight
@@ -14,6 +16,8 @@ No tree, rho-zero, fixed-root regularity or physical IN identity is assumed.
 Only the beta_ell output needed by (6.2) is asserted here; the stronger
 displayed intermediate-weight allocation is not used as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

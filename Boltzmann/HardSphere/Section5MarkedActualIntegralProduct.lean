@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeProduct
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # The actual marked nonroot integral product
@@ -15,6 +17,8 @@ This is the actual regular summand needed before the equation-(5.61) class
 reassembly. It requires neither a pointwise operator certificate at every
 root nor integrability on a prescribed exceptional root slice.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -131,6 +135,16 @@ theorem ae_markedActualEquation560_epsilonIntegral_factorization
         MoleculeNonrootConfiguration d
           (definition514CanonicalSingleEmptyMarkedComponent
             (marked split small Hprev previous) single).molecule.1.data)) := Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (MoleculeNonrootConfiguration d
+      (definition514CanonicalRetainedMarkedExactFAtRoot
+        (marked split small Hprev previous)).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (∀ single : Definition514SingleRoot (retained split small) Hprev,
+        MoleculeNonrootConfiguration d
+          (definition514CanonicalSingleEmptyMarkedComponent
+            (marked split small Hprev previous) single).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
   let labels := MoleculeDataIso.canonicalNormalizedLineLabeling (retained split small).1.data
   let splitChart := moleculeConfigurationSplitMeasurableEquiv d (retained split small).1.data labels
   have nativeL1 := integrable_markedActualNativeRetainedOperator split small roots hd positive tau f0 finite

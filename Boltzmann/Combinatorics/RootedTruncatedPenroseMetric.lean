@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 
 /-!
 # Metric preservation of the rooted Penrose forest
@@ -8,6 +10,8 @@ actually reached by an active root, its distance from that root in the
 selected graph is exactly its distance in the original graph `Cl_G`.  This is
 the metric invariant used by forbidden clauses (2), (3), and (6).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

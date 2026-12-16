@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
 
 /-!
 # No pair in an actual region prefix forces degree-three singletons
@@ -13,6 +15,8 @@ The argument follows the original Run's chain and head. It retains general
 C/O segments and the search for partners throughout the current lower layer;
 it assumes neither a detached region molecule nor a new execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

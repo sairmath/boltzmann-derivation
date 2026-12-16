@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section14ActualSingleCContact
-import Boltzmann.HardSphere.Section5TopologicalComponentHistory
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73AssembledFreeTail
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleCContact
+public import Boltzmann.HardSphere.Section5TopologicalComponentHistory
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73AssembledFreeTail
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
 
 /-!
 # The original sole-C state and its actual topological BODY
@@ -19,6 +21,8 @@ is then transported to the actual truncated subset trajectory.
 The event below is Definition 5.3's main topological condition. No ungated
 Footnote 7 clause, operator identity or prescribed reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -336,7 +340,7 @@ private theorem assembled_bottom_read {N ell d : ℕ}
       (M.wellFormed.lineEndWellFormed.bottomEndOf line).1 = .emptyEnd
   · exact M.wellFormed.linePathWellFormed.definition73LinePhasePath_of_empty
       line empty state.1 state.2 (query : ℝ)
-  · simp only [RawIncidence.LinePathWellFormed.definition73LinePhasePath, dif_neg empty]
+  · simp only [RawIncidence.LinePathWellFormed.definition73LinePhasePath, dite_eq_right empty]
     apply RawIncidence.LineTraversal.definition73PhasePath_of_le
     rw [local_time M one atom branches epsilon initial event]
     exact_mod_cast before
@@ -387,13 +391,13 @@ theorem actualSingleCAssembledTrajectory_line_read {N ell d : ℕ}
   rw [← branches.first_serial.2.2] at topFirst
   rw [← branches.second_serial.2.2] at topSecond
   by_cases before : query ≤ event
-  · rw [if_pos before, assembled_bottom_read M one atom branches epsilon initial event query before line]
+  · rw [ite_eq_left before, assembled_bottom_read M one atom branches epsilon initial event query before line]
     rcases two_line_cover two first second different line with rfl | rfl
     · rw [bottomFirst, local_bottom_phase M one atom branches epsilon initial event
         branches.bottomFirst branches.bottomFirst_mem]
     · rw [bottomSecond, local_bottom_phase M one atom branches epsilon initial event
         branches.bottomSecond branches.bottomSecond_mem]
-  · rw [if_neg before]
+  · rw [ite_eq_right before]
     have after : ∀ other,
         (actualSingleCLocalState M atom branches epsilon initial event).2 other < (query : ℝ) := by
       intro other
@@ -403,10 +407,10 @@ theorem actualSingleCAssembledTrajectory_line_read {N ell d : ℕ}
       M.wellFormed.linePathWellFormed.definition73AssembledTrajectory_top_of_gt_all
         Identity.equivFin _ _ query after line]
     rcases two_line_cover two first second different line with rfl | rfl
-    · rw [if_pos rfl, topFirst]
+    · rw [ite_eq_left rfl, topFirst]
       congr 1
       exact branches.updateOutgoingAllEdgePhase_apply_first M.wellFormed.linePathWellFormed _ _
-    · rw [if_neg different.symm, topSecond]
+    · rw [ite_eq_right different.symm, topSecond]
       congr 1
       exact branches.updateOutgoingAllEdgePhase_apply_second _ _
 

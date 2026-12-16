@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Proposition1210
-import Boltzmann.Molecule.Cutting.MultigraphCycle
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210
+public import Boltzmann.Molecule.Cutting.MultigraphCycle
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # The cycle `theta` of Proposition 12.10, obtained from cyclicity
@@ -146,6 +148,8 @@ no hypothesis beyond that record and the cyclicity of the component.
   molecule only under the printed forest sentence `p1210ForestTopIn` at the
   state reached, exactly as `p1210_exists_thirtyThreeA_of_ovCycle_on` does.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

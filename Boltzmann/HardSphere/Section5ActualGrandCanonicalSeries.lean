@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSectorSeriesBoundary
-import Boltzmann.HardSphere.Section5ActualInitialTailL1
+module
+
+public import Boltzmann.HardSphere.Section5ActualSectorSeriesBoundary
+public import Boltzmann.HardSphere.Section5ActualInitialTailL1
 
 /-!
 # Actual previous density closes the normalized series analytic boundary
@@ -10,6 +12,8 @@ actual grand-canonical bound supply every analytic premise. These results
 concern the original normalized sector series; the further identification
 with the nonconstant Penrose average in (5.34) is a separate step.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

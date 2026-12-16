@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoConnect
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
-import Boltzmann.Molecule.Section14CSkeletonEmbeddingGeometry
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.Molecule.ActualSkeletonRawRankBound
-import Boltzmann.Molecule.Definition83GeneralCutComponents
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoConnect
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
+public import Boltzmann.Molecule.Section14CSkeletonEmbeddingGeometry
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.Molecule.ActualSkeletonRawRankBound
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
 
 /-!
 # Choice 2 on one layer component: the standalone pieces (cc, P12.11)
@@ -34,6 +36,8 @@ private declaration is referenced.
 
 Nonclaims: no run, good, Four or count statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

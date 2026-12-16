@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
-import Boltzmann.Estimates.Prop97QualifiedGainLedger
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+public import Boltzmann.Estimates.Prop97QualifiedGainLedger
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
 
 /-!
 # Replay one actual old leaf on its already fixed physical cell
@@ -12,6 +14,8 @@ The resulting forced program has one case and produces the same literal
 output molecule. The original physical restriction is retained by the
 shared program-word constructor, not replaced by a larger support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

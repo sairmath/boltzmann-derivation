@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
 
 /-!
 # Actual source-indicator readback on the original AllO replay
@@ -20,6 +22,8 @@ supplied CertifiedMoleculePrescribedDynamics with this replay, remove the
 remaining cluster/joined-pair factors, or construct the physical source
 boundary. Those are separate from the support implication proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -174,7 +178,7 @@ theorem ae_definition510PhysicalCreatedIndicator_originalAllO_readback
       (Definition57ExactCertifiedOverlapOrderEvent truncated
         (definition510Equation525PhysicalCreatedTargetOneLayerMolecule target)
         (definition510Equation525PhysicalCreatedTargetExactAmbientRealization target) z0) = 0
-    simp only [definition57PropositionIndicator, if_neg absent, mul_zero]
+    simp only [definition57PropositionIndicator, ite_eq_right absent, mul_zero]
   obtain ⟨schedule⟩ := order
   have original : definition510PhysicalCreatedCanonicalInputEquiv target d z0 ∈
       definition73PhysicalLabeledReductionTimeSet target.1.data epsilon tau Identity.equivFin
@@ -298,7 +302,7 @@ theorem ae_definition510PhysicalCreatedIndicator_originalUnsigned_fibers
         (Definition57ExactCertifiedOverlapOrderEvent truncated M
           (definition510Equation525PhysicalCreatedTargetExactAmbientRealization target)
           (chart.symm initial)) = 0
-      simp only [definition57PropositionIndicator, if_neg absent, mul_zero]
+      simp only [definition57PropositionIndicator, ite_eq_right absent, mul_zero]
     obtain ⟨schedule⟩ := order
     exact ⟨schedule.reduction⟩
   have good : ∀ᵐ initial : Configuration d target.1.data.incidence.lineCount ∂volume,
@@ -366,7 +370,6 @@ theorem ae_definition510PhysicalCreatedIndicator_originalUnsigned_fibers
     funext initial
     by_cases active : initial ∈ support
     · simp only [Set.indicator_apply, Set.mem_inter_iff, active, true_and]
-      rfl
     · have zero : indicator (chart.symm initial) = 0 := not_not.mp active
       simp only [Set.indicator_apply, Set.mem_inter_iff, active, false_and,
         weighted, zero, zero_mul, ite_self]

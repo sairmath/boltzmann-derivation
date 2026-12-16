@@ -1,4 +1,6 @@
-import Boltzmann.Basic.Measure
+module
+
+public import Boltzmann.Basic.Measure
 
 /-!
 # Configuration concatenation and relabeling
@@ -8,6 +10,8 @@ from `s` retained phase points and `n` integrated phase points.  This file
 fixes that concatenation map.  It also records the independent permutation
 action on labeled configurations used to state density symmetry.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 
@@ -102,8 +106,9 @@ theorem measurable_relabelConfiguration {d N : ℕ} (σ : Equiv.Perm (Fin N)) :
 theorem measurePreserving_relabelConfiguration {d N : ℕ}
     (σ : Equiv.Perm (Fin N)) :
     MeasurePreserving (relabelConfiguration (d := d) σ) := by
-  refine (MeasureTheory.volume_measurePreserving_piCongrLeft
-    (fun _ : Fin N => Boltzmann.PhasePoint d) σ.symm).congr
+  refine (@MeasureTheory.volume_measurePreserving_piCongrLeft _ _ _ _
+    (fun _ : Fin N => Boltzmann.PhasePoint d) σ.symm (fun _ => inferInstance)
+    (fun _ => inferInstance)).congr
       (measurable_relabelConfiguration σ) ?_
   filter_upwards [] with z
   exact configurationRelabelMeasurableEquiv_apply σ z

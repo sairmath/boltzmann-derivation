@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LivePhaseShift
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Section14LivePhaseShift
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # The actual backward history under a common root phase translation
@@ -10,6 +12,8 @@ map identity at every supplied top configuration. The successor uses the
 proved C/O live-line law. This is needed to localize the original joint
 source limit at the single root before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

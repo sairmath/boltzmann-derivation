@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
 
 /-!
 # Paper-root physical source split before equation (5.39)
@@ -18,6 +20,8 @@ plus the unchanged actual ambient source series.  No coverage, full-flow
 construction, equation-(5.6) bridge, orbit equality, or post-`L1` conclusion
 is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

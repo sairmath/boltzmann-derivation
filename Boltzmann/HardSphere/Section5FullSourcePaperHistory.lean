@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
-import Boltzmann.HardSphere.Section5LiteralInitialForestIntegrable
-import Boltzmann.HardSphere.Section5FullSourceDeletion
-import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
+public import Boltzmann.HardSphere.Section5LiteralInitialForestIntegrable
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
+public import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # The genuine paper history of each original full regular source
@@ -22,6 +24,8 @@ at almost every literal root. This is not the unweighted geometric
 fullSourceWeight. Comparison with the structural geometric operator product
 and its whole-molecule positive majorant remains a separate readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,14 +85,14 @@ private theorem tree_piece_positive {parameters : Proposition325Parameters} :
       · have same : pieceAt (normalizedSections parameters) tree piece =
             pieceAt (normalizedSections parameters) tree.2
               ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩ := by
-          rw [pieceAt, dif_pos lower]
+          rw [pieceAt, dite_eq_left lower]
         apply (congrArg (fun M : LabeledMolecule =>
           ∀ line : M.data.incidence.Line, 1 ≤ M.labels line) same).mpr
         exact tree_piece_positive tree.2 previousPositive
           ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
       · have same : pieceAt (normalizedSections parameters) tree piece =
             (selector.choose tree.1.1).1 := by
-          rw [pieceAt, dif_neg lower]
+          rw [pieceAt, dite_eq_right lower]
         apply (congrArg (fun M : LabeledMolecule =>
           ∀ line : M.data.incidence.Line, 1 ≤ M.labels line) same).mpr
         intro line
@@ -125,14 +129,14 @@ private def History (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) → Type
       MoleculeNonrootConfiguration d ((source choice).pieces (nextPiece n bounded)).1.data ×
         History d n ((Nat.le_succ n).trans bounded)
 
-private instance historyMeasure (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
+instance historyMeasure (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
     MeasureSpace (History choice d n bounded)
   | 0, _ => inferInstanceAs (MeasureSpace PUnit.{1})
   | n + 1, bounded => by
       letI := historyMeasure d n ((Nat.le_succ n).trans bounded)
       exact Measure.prod.measureSpace
 
-private instance historySigmaFinite (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
+instance historySigmaFinite (d : ℕ) : (n : ℕ) → (bounded : n ≤ ell.1) →
     SigmaFinite (volume : Measure (History choice d n bounded))
   | 0, _ => by
       change SigmaFinite (Measure.dirac (PUnit.unit : PUnit.{1}))

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition53ComposedEdgeVirtualPhaseContact
-import Boltzmann.Molecule.Proposition104NoTwoOvSegments
+module
+
+public import Boltzmann.HardSphere.Definition53ComposedEdgeVirtualPhaseContact
+public import Boltzmann.Molecule.Proposition104NoTwoOvSegments
 
 /-!
 # Rigidity of actual Definition-5.3 edge-contact times
@@ -18,6 +20,8 @@ nondegeneracy premise, first-contact assumption or union-flow identity occurs.
 Source: Definition 5.3(3), Remark 5.4, and the Euclidean argument in
 Proposition 10.4(2), including its R^d scope and footnote 11.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

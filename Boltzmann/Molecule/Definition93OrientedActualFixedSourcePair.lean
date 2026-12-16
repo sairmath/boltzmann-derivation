@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93TwoFixedTopPairSeedSource
-import Boltzmann.Molecule.Definition93OrientedSharedFixedTupleReadback
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition93TwoFixedTopPairSeedSource
+public import Boltzmann.Molecule.Definition93OrientedSharedFixedTupleReadback
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # The actual anchored fixed-output source in its native pair coordinates
@@ -26,6 +28,8 @@ original no-empty geometry supplies the existing bottom-pair chart.
 No positivity, normalization, contact support, AE transfer, independent G
 sampling or original mixed-fixed source identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

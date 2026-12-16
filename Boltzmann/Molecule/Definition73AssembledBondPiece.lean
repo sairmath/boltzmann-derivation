@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73AssembledBondInterval
-import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledBondInterval
+public import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # The genuine maximal piece on an original assembled parent bond
@@ -31,6 +33,8 @@ is not inferred from the whole partial-order domain. No global regularity,
 maximal-piece equivalence, topological reduction, physical indicator or
 Proposition 7.5 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

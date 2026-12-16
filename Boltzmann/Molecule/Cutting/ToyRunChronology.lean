@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyMainCount
-import Boltzmann.Molecule.Cutting.ToyUpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainCount
+public import Boltzmann.Molecule.Cutting.ToyUpSigma
 
 /-!
 # Actual UP chronology and the existing refinement record
@@ -9,6 +11,8 @@ pre-cut remaining sets and cuts agrees with the existing refinement list.
 Only that projection is identified: refinement retains its initial focus
 and anchor, while a legal run may change those bookkeeping fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

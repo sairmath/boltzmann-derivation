@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+module
+
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
 
 /-!
 # The actual full regular source is its unique retained-top fiber
@@ -17,6 +19,8 @@ bottom and empty-line phases. No cut output is assumed full; no new
 measure, source identity premise, physical indicator or Delta claim is
 introduced. The positivity hypotheses remain those of backward assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

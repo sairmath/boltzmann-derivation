@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Boltzmann.Molecule.Section14SignedAngularClocks
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Molecule.Section14SignedAngularClocks
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Section 14: exact whole-clock Gaussian angular volume
@@ -10,6 +12,8 @@ tuple and all sphere/velocity pairs. Gaussian integration gives the
 literal unnormalized sphere/Gaussian mass at every original atom. The
 signed clock permutation retains every constraint of the original D.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

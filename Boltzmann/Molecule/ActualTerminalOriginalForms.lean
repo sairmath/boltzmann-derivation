@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalClassReflection
-import Boltzmann.Molecule.Definition818ActualCreatedEventOrigin
+module
+
+public import Boltzmann.Molecule.ActualTerminalClassReflection
+public import Boltzmann.Molecule.Definition818ActualCreatedEventOrigin
 
 /-!
 # Original bond identity of every actual copied terminal boundary
@@ -11,6 +13,8 @@ creation event's fixed reader with its actual earlier STAR label. The class
 of that bond is therefore the one given by C1986, not an arbitrary earlier
 class chosen from a phase equality on a singular support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -119,7 +123,7 @@ private theorem original_labels_eq {M : RawIncidence} (left right : M.Edge)
   change (definition73StarFixedPhaseMeasurableEquiv 1 M (star, fixed)) left =
     (definition73StarFixedPhaseMeasurableEquiv 1 M (star, fixed)) right at equal
   rw [readback] at equal
-  exact distinct (by simpa only [phases, if_pos rfl, if_neg (Ne.symm different)] using equal)
+  exact distinct (by simpa only [phases, ite_eq_left rfl, ite_eq_right (Ne.symm different)] using equal)
 
 /-- The existing original-coordinate reader uses the actual STAR label. -/
 theorem terminalOriginalEdge_star {data : MoleculeData} {wf : data.WellFormed}

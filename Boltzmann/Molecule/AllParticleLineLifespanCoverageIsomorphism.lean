@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Isomorphism invariance of all-particle-line lifespan coverage
@@ -8,6 +10,8 @@ The exact source and target line carriers remain related by
 `RawIncidenceIso.lineEquiv`; dependent physical layers are transported only
 through the explicit `bounds_eq` casts stored by `MoleculeDataIso`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

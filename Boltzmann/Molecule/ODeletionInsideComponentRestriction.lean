@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionInsideRestrictionCarriers
+module
+
+public import Boltzmann.Molecule.ODeletionInsideRestrictionCarriers
 
 /-!
 # An actual O-deletion inside a selected component restriction
@@ -14,6 +16,8 @@ commute exactly. The initial-link carrier retains BOTH ends in the union.
 No additional surgery, confluence, prescribed-flow or oracle premise is
 used. This is a one-step theorem, not a complete-deletion or flow square.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

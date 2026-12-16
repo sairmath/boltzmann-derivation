@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTopMolecule
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeLegacy
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopMolecule
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeLegacy
 
 /-!
 # Section 15 trees: the top layer as a base correspondence
@@ -26,6 +28,8 @@ forms of `N₂` are the legacy forms of the first piece `(whole M).piece Mℓ`.
 Nonclaims: nothing is said about the native source of Proposition 15.1, the
 class removal or a word; nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

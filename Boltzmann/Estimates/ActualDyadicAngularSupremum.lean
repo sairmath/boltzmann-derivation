@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualDyadicAngularConsumer
-import Boltzmann.Estimates.ActualEndDyadicSupremum
+module
+
+public import Boltzmann.Estimates.ActualDyadicAngularConsumer
+public import Boltzmann.Estimates.ActualEndDyadicSupremum
 
 /-!
 # The actual end-dyadic angular supremum consumer
@@ -16,6 +18,8 @@ the original dyadic index and every original signed clock is retained.
 This is the actual (9.69)->(9.71) supremum step in the existing singleton O
 scope, not the remaining operator-word bound or P8.18/P6.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

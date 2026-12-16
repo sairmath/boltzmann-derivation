@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
-import Boltzmann.Molecule.Cutting.ToyCutLayerData
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+public import Boltzmann.Molecule.Cutting.ToyCutLayerData
 
 /-!
 # Actual endpoint layers of the general cut
@@ -17,6 +19,8 @@ target empty edge is proved inherited before a new end's port is chosen.
 Layer well-formedness follows from original layers and actual new-parent to
 original nonempty-ancestor reflection. No output layer certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -135,7 +139,7 @@ theorem generalCutBottomLayer_retained (original : M.BottomEnd) :
   have inherited : ∃ old : M.BottomEnd,
       generalCutBottomEndEmbedding hpath hacyclic selection old =
         generalCutBottomEndEmbedding hpath hacyclic selection original := ⟨original, rfl⟩
-  rw [generalCutBottomLayer, dif_pos inherited]
+  rw [generalCutBottomLayer, dite_eq_left inherited]
   exact congrArg sourceLayers.startLayerOfBottomEnd
     ((generalCutBottomEndEmbedding hpath hacyclic selection).injective inherited.choose_spec)
 
@@ -147,7 +151,7 @@ theorem generalCutTopLayer_retained (original : M.TopEnd) :
   have inherited : ∃ old : M.TopEnd,
       generalCutTopEndEmbedding hpath hacyclic selection old =
         generalCutTopEndEmbedding hpath hacyclic selection original := ⟨original, rfl⟩
-  rw [generalCutTopLayer, dif_pos inherited]
+  rw [generalCutTopLayer, dite_eq_left inherited]
   exact congrArg sourceLayers.finishLayerOfTopEnd
     ((generalCutTopEndEmbedding hpath hacyclic selection).injective inherited.choose_spec)
 
@@ -159,7 +163,7 @@ theorem generalCutBottomLayer_new
     (atom : M.Atom)
     (incident : (generalCutIncidence hpath hacyclic selection).EdgeAtAtomOnSide atom .bottom edge.val) :
     generalCutBottomLayer hpath hacyclic selection sourceLayers edge = sourceLayers.atomLayer atom := by
-  rw [generalCutBottomLayer, dif_neg newEnd]
+  rw [generalCutBottomLayer, dite_eq_right newEnd]
   apply congrArg sourceLayers.atomLayer
   exact actual_end_port_atom_eq hpath hacyclic selection edge.val
     (((generalCutIncidence hpath hacyclic selection).isBottomEnd_iff edge.val).mp edge.property).1
@@ -175,7 +179,7 @@ theorem generalCutTopLayer_new
     (incident : (generalCutIncidence hpath hacyclic selection).EdgeAtAtomOnSide atom .top edge.val) :
     generalCutTopLayer hpath hacyclic selection sourceLayers edge =
       .physical (sourceLayers.atomLayer atom) := by
-  rw [generalCutTopLayer, dif_neg newEnd]
+  rw [generalCutTopLayer, dite_eq_right newEnd]
   apply congrArg FinishLayer.physical
   apply congrArg sourceLayers.atomLayer
   exact actual_end_port_atom_eq hpath hacyclic selection edge.val
@@ -285,7 +289,7 @@ theorem generalCutLayers_new_finish_ne_rootSentinel
     (generalCutLayers hpath hacyclic selection sourceLayers).finishLayerOfTopEnd edge ≠
       .rootSentinel := by
   unfold generalCutLayers
-  rw [RawIncidence.toyCutEndpointLayers_finishLayerOfTopEnd, generalCutTopLayer, dif_neg newEnd]
+  rw [RawIncidence.toyCutEndpointLayers_finishLayerOfTopEnd, generalCutTopLayer, dite_eq_right newEnd]
   intro impossible
   cases impossible
 

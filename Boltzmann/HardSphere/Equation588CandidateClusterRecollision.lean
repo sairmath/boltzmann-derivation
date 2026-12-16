@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateCSkeletonEquiv
-import Boltzmann.HardSphere.Equation588CandidateExactLayerEquiv
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateCSkeletonEquiv
+public import Boltzmann.HardSphere.Equation588CandidateExactLayerEquiv
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Exact candidate cluster recollision transport and source bounds
@@ -17,6 +19,8 @@ component counts. It proves recollision-number equality, after which the
 actual source representative certificate yields the Gamma bound at every
 candidate layer and cluster. No extra recollision or graph premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

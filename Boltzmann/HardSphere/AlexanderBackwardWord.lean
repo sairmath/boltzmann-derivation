@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderBackwardCollision
+module
+
+public import Boltzmann.HardSphere.AlexanderBackwardCollision
 
 /-!
 # Actual backward collision words and physical initial-state decoding
@@ -15,6 +17,8 @@ not assumed through an inverse certificate or inferred from cardinalities.
 Existence of these words from finite physical collision carriers is a
 separate constructive lemma, not an extra final-flow hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

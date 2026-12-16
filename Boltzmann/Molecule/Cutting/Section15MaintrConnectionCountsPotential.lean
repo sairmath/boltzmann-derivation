@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreInvariant
-import Boltzmann.Molecule.Cutting.ToyMainPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreInvariant
+public import Boltzmann.Molecule.Cutting.ToyMainPotential
 
 /-!
 # The actual MAINTR core lower-potential telescope
@@ -12,6 +14,8 @@ and an unsplit cross pair or final three-singleton preserves potential.
 The near-proper reference, degrees and forest restriction are derived
 along the actual run, not stored as count or gain assumptions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,10 +68,10 @@ theorem Section15MaintrCoreStep.lowerPotential
       exact ⟨⟨inS, fun equal => notBase (equal ▸ inA), different⟩, inA⟩
   cases step with
   | @upperSingle n _ lowest noThree =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false, sub_zero]
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false, sub_zero]
       rw [Finset.sdiff_singleton_eq_erase, eraseBase (outside lowest.1)]
       by_cases neighbor : ∃ m ∈ S ∩ A, M.BondAdjacent n m
-      · rw [if_pos neighbor]
+      · rw [ite_eq_left neighbor]
         obtain ⟨m, member, adjacent⟩ := neighbor
         have four : M.degreeIn S m = 4 := by
           rcases degrees m member with three | four
@@ -76,7 +80,7 @@ theorem Section15MaintrCoreStep.lowerPotential
         exact M.toy_lowerPotential_erase_external path acyclic allC noTwo Finset.inter_subset_left
           (Finset.mem_inter.mp lowest.1).1 (fun inA => outside lowest.1 (Finset.mem_inter.mp inA).2)
           member four adjacent (fun q hq edge => unique lowest.1 q hq m member edge adjacent)
-      · rw [if_neg neighbor, add_zero]
+      · rw [ite_eq_right neighbor, add_zero]
         apply M.toyLowerPotential_congr_state Finset.inter_subset_left
         · intro q member
           exact Finset.mem_erase.mpr
@@ -87,13 +91,13 @@ theorem Section15MaintrCoreStep.lowerPotential
               ⟨fun equal => outside lowest.1 (equal ▸ (Finset.mem_inter.mp member).2), (Finset.mem_inter.mp member).1⟩
           · exact fun edge => neighbor ⟨q, member, edge⟩
   | upperPair proper lowest member adjacent three =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false, add_zero, sub_zero]
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false, add_zero, sub_zero]
       rw [pairBase (outside lowest.1)]
       exact proper.lowerPotential_cross_pair path acyclic allC noTwo Finset.inter_subset_left
         degrees forest (fun inA => outside lowest.1 (Finset.mem_inter.mp inA).2) member three
         (fun q hq edge => unique lowest.1 q hq _ member edge adjacent)
   | @repair action _ legal =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false, if_true, add_zero]
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false, ite_true, add_zero]
       have base : (S \ action.atoms) ∩ A = (S ∩ A) \ action.atoms := by
         ext q
         simp only [Finset.mem_sdiff, Finset.mem_inter]
@@ -101,7 +105,7 @@ theorem Section15MaintrCoreStep.lowerPotential
       rw [base]
       exact legal.inter.lowerPotential_drop_one path acyclic allC noTwo near Finset.inter_subset_left forest
   | @finalSingle n proper _ member three =>
-      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, if_false, add_zero, sub_zero]
+      simp only [ToyMainAction.isLowerSingleChange, ToyMainAction.isLowerGreedy, ite_false, add_zero, sub_zero]
       have base : S.erase n ∩ A = (S ∩ A).erase n := by
         ext q
         simp only [Finset.mem_erase, Finset.mem_inter]

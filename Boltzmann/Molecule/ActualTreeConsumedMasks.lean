@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedMaskedProfiles
-import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
+module
+
+public import Boltzmann.Molecule.ActualNestedMaskedProfiles
+public import Boltzmann.Molecule.Definition818ActualTerminalLocalLaws
 
 /-!
 # Actual consumed masks through both children of the existing cut tree
@@ -15,6 +17,8 @@ including nonfull leaves, empty selections and atom-free components.
 No source measure, compact-limit substitution, unit mass of a masked
 profile, or Proposition 8.18 is inferred from this pointwise algebra.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Complete original coordinates recovered from the general assembled reduction
@@ -24,6 +26,8 @@ There is no assumed coordinate alignment, prescribed trajectory identity,
 physical-indicator equality, literal-minus input-weight identity or
 Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

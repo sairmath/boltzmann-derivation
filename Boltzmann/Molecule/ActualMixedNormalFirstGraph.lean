@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
-import Boltzmann.Molecule.ActualMixedNormalFirstDomination
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+public import Boltzmann.Molecule.ActualMixedNormalFirstDomination
 
 /-!
 # Keep the actual parameter graph when fixing normals first
@@ -11,6 +13,8 @@ Only independent angular variables move: no native kernel or supremum does.
 This is the fixed-normal integral consumer needed for the existing Y bound.
 It does not supply terminal F identification or a new velocity-image theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,8 +113,8 @@ theorem exists_original_le_normal_first_physicalFlux_graph
   have regroup := lintegral_named_unweighted_eq_normal_first
     selection choices full d epsilon H hH
   have result := (law d hd epsilon he Q hQ).trans_eq (renamed.trans
-    (by simpa only [H, good, Set.indicator_apply, Set.mem_setOf_eq] using regroup))
-  simpa only [H, good, physicalProduct, graph, Set.indicator_apply, Set.mem_setOf_eq] using result
+    (by simpa only [H, good, Set.indicator_apply, Set.mem_ofPred_eq] using regroup))
+  simpa only [H, good, physicalProduct, graph, Set.indicator_apply, Set.mem_ofPred_eq] using result
 
 end
 

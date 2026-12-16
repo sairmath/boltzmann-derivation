@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseCapacity
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseCapacity
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
 
 /-!
 # Uniqueness of the actual page-47 forbidden regime
@@ -16,6 +18,8 @@ coincide. In particular this applies to the regime selected from an arbitrary
 selection-range witness. No equality of boundaries or regimes is assumed,
 and no root deletion, carrier renaming, or algorithm transport is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

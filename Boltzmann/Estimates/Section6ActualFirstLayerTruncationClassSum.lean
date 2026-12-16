@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualFirstLayerExactRootCover
-import Boltzmann.Estimates.Section6ActualFirstLayerAmbientTail
-import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstLayerExactRootCover
+public import Boltzmann.Estimates.Section6ActualFirstLayerAmbientTail
+public import Boltzmann.Estimates.Section6ActualFullTruncationCorrelationBound
+public import Mathlib.Logic.Equiv.Fintype
 
 /-!
 # The original first-layer bad mass in its finite actual PLUS source classes
@@ -18,6 +20,8 @@ legacy geometric class norm. Every root spectator is retained. The factor two
 belongs to the previously proved original error-to-bad-mass estimate and is
 inserted only in the final actual signed-correlation consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -135,7 +139,7 @@ private theorem prefixMass_add {d q : ℕ} (epsilon : ℝ) (f0 : OneParticleProb
       ∫⁻ initial : Configuration d (q + N) in
         {initial | (fun particle => initial (Fin.castAdd N particle)) ∈ event},
         initialSectorDensity epsilon f0 initial := by
-  rw [prefixMass, dif_pos (Nat.le_add_right q N)]
+  rw [prefixMass, dite_eq_left (Nat.le_add_right q N)]
   rfl
 
 private def placementEvent {d N : ℕ} (parameters : Proposition325Parameters)
@@ -184,7 +188,7 @@ private theorem placement_mass_eq_prefixMass
         initialSectorDensity parameters.epsilon f0 initial := by
     rw [configurationRelabelMeasurableEquiv_apply]
     exact permutationInvariant_initialSectorDensity parameters.epsilon f0 permutation initial
-  rw [prefixMass, dif_pos support, ← preimage]
+  rw [prefixMass, dite_eq_left support, ← preimage]
   calc
     _ = ∫⁻ initial : Configuration d N in chart ⁻¹' event,
         initialSectorDensity parameters.epsilon f0 (chart initial) :=

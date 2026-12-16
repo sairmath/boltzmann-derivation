@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.MildSolution
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.MildSolution
 
 /-!
 # The standing bound of equation (1.29)
@@ -37,6 +39,8 @@ hypothesis weaker and hence every conditional statement using it stronger than
 the source's, which is the direction that must never happen silently.  So the
 summand is supplied by the caller instead of omitted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

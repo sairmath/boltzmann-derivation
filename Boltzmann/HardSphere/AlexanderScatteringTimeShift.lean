@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderScatteringCompletion
-import Boltzmann.HardSphere.AlexanderScatteringTailRealization
-import Boltzmann.HardSphere.AlexanderRealTimeOriginalUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringCompletion
+public import Boltzmann.HardSphere.AlexanderScatteringTailRealization
+public import Boltzmann.HardSphere.AlexanderRealTimeOriginalUniqueness
 
 /-!
 # Actual real-time shifts and enlargement of both scattering cuts
@@ -13,6 +15,8 @@ After any real time shift, a new positive integer window captures both
 tails. No countable-time invariance surrogate or new extension premise is
 used; arbitrary negative, zero and positive shifts remain in scope.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

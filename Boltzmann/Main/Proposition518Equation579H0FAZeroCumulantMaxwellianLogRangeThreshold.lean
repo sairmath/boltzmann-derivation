@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
+module
+
+public import Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
 
 /-!
 # Maxwellian canonical-`H0` actual-cumulant log-range threshold
@@ -59,6 +61,8 @@ majorant integral, give an epsilon-small excluded-overlap estimate, validate
 printed equation (5.81), prove complete equation (5.82), Proposition 5.18,
 the zero-time epsilon rate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

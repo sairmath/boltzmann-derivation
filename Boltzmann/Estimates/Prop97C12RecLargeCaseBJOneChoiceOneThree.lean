@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerJOneChoiceThreeActualCountsRun
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
-import Boltzmann.Estimates.Prop97ActualUniformChoiceOneGoodCount
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerJOneChoiceThreeActualCountsRun
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop97ActualSelectedLayerRootPaidCompletion
+public import Boltzmann.Estimates.Prop97ActualUniformChoiceOneGoodCount
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
 
 /-!
 # Choices 1 and 3 for `J_1` in Case B (cc, P12.11 / P12.5)
@@ -28,6 +30,8 @@ where `X` counts the selected components and `S` bounds the complement's `{4}`.
 Nonclaims: Choice 2, the comparison of the choices and every payment are
 outside this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

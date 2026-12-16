@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5PrescribedReplayNaturality
+module
+
+public import Boltzmann.Molecule.Section5PrescribedReplayNaturality
 
 /-!
 # A total causal view constructed from actual finite prescribed replay
@@ -14,6 +16,8 @@ This does not inhabit UniqueCMoleculePrefixReductionOracle: identification
 with the Footnote-6 relative geometric reduction remains separate, and its
 legacy zero-layer requirement is not silently replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

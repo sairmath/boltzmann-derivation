@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
 
 /-!
 # Terminal summand carriers inside a Definition 5.7 disjoint union
@@ -10,6 +12,8 @@ raw-incidence injection.  The construction is independent of source-deletion
 map coherence and therefore does not assert a complete exact-cluster
 reconstruction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

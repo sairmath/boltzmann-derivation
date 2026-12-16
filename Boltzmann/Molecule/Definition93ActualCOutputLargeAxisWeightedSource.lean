@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualCOutputLargeAxisGain
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputLargeAxisGain
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original one-fixed source weighted on a large-axis C contact event
@@ -22,6 +24,8 @@ measure of the event. The original signed interval and its full volume
 are retained. B may be infinite. This is not a two-atom cut identity,
 an essential-supremum transfer, a physical indicator or P9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -172,12 +176,12 @@ theorem lintegral_retainedFixedBottomKernel_C_output_large_axis_le
       (∃ t₂ : ℝ, ‖((input time w).1 (presentation.topEdgeAtSlot slot)).1 - z₇.1 +
         t₂ • (((input time w).1 (presentation.topEdgeAtSlot slot)).2 - z₇.2)‖ ≤ epsilon)
       at original
-    simpa only [time_read, second_read, top_read, second, event, Set.mem_setOf_eq]
+    simpa only [time_read, second_read, top_read, second, event, Set.mem_ofPred_eq]
       using original
   have hseed : Measurable seed :=
     measurable_definition73BottomSeed.comp
       ((bottomSplit d M).symm.measurable.comp
-        (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id)))
+        (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id)))
   have hF (time : ℝ) : Measurable (F time) := by
     have hsecond : Measurable (second time) := by dsimp only [second]; fun_prop
     have houtput : Measurable (fun w : HardSphere.CollisionNormal d × Velocity d =>

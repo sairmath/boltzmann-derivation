@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # Section 14: the original regular contact preserves relative speed
@@ -8,6 +10,8 @@ therefore its relative speed equals the incoming pair's speed. The O
 output is unchanged. This applies to the same literal raw contact state
 used by the existing fixed-top source support theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

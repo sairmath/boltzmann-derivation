@@ -1,5 +1,7 @@
-import Mathlib.Logic.Equiv.PartialEquiv
-import Mathlib.Data.Countable.Basic
+module
+
+public import Mathlib.Logic.Equiv.PartialEquiv
+public import Mathlib.Data.Countable.Basic
 
 /-!
 # Exact good-domain fibers as a sigma of genuine branch fibers
@@ -19,6 +21,8 @@ replacement of a full raw fiber by a good-domain fiber is asserted.
 Actual dynamical consumers must derive the partition and agreement and
 separately justify any removal of exceptional inputs by null images.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

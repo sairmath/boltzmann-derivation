@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
 
 /-!
 # Section 15 tree, file 9: the two source qualifications on `M°`
@@ -20,6 +22,8 @@ and are inherited by `M°` (target A4):
 
 Nonclaims: neither qualification is produced for `M` here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualEmptyContextStaticGain
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualEmptyContextStaticGain
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplitting
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 # Actual mixed 33 charges on an empty physical restriction
@@ -12,6 +14,8 @@ restriction therefore makes these actual components good. This supplies
 the static all-33 initial-charge injection and removes literal final bad
 33A indices without selecting a point, tally, profile or refiner.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

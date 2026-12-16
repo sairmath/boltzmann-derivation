@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootSegmentNoTwo
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentNoTwo
 
 /-!
 # Segments outside the root segment are unchanged
@@ -8,6 +10,8 @@ O-serial steps lift to the actual output, so ports on one segment outside
 the root segment remain connected there, with exactly the same atom set.
 This transports the earlier-cluster removed witness for the joining O-atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -25,7 +29,7 @@ private theorem unchanged_port_edge_eq {p q : M.Port}
   apply congrArg (edgeNaming root)
   have other : ¬ SplitAt root (M.portEdge q) := same ▸ notSplit
   unfold portTarget
-  rw [dif_neg notSplit, dif_neg other]
+  rw [dite_eq_right notSplit, dite_eq_right other]
   exact congrArg Sum.inl (Subtype.ext same)
 
 private theorem serial_ports_lift {atom : M.Atom} {lower upper : M.Edge}
@@ -103,7 +107,6 @@ theorem incidence_port_segmentIntact_iff_of_not_root {S : Finset M.Atom} (port :
   change ((incidence root).segmentAtoms ((incidence root).portEdge port) ⊆ S) ↔
     (M.segmentAtoms (M.portEdge port) ⊆ S)
   rw [incidence_port_segmentAtoms_eq_of_not_root root port outside]
-  rfl
 
 end
 end Boltzmann.Molecule.Section14RootSegment

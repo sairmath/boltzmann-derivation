@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4CausalSubsystemGate
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.HardSphere.Section4CausalSubsystemGate
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # Original closed prefixes of independently certified causal subsystems
@@ -17,6 +19,8 @@ empty subsystems, and original terminal collisions are included. It constructs
 no independent certificate, original-rule global cutoff certificate, legacy
 Definition53 migration, physical factorization, or complete Lemma 5.6 theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

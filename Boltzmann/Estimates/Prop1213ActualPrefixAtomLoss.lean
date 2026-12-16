@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+module
+
+public import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
 
 /-!
 # Actual physical atom loss is charged to the literal deletion steps
@@ -7,6 +9,8 @@ Each certified surgery identifies the retained original physical atoms
 with the target physical atoms. At most its one original O site is lost
 from a queried layer. Compose along the SAME actual deletion prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

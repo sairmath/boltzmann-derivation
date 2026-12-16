@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomStateUpdateBridge
-import Boltzmann.Molecule.Definition75SmallestAtomPhaseBridge
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomStateUpdateBridge
+public import Boltzmann.Molecule.Definition75SmallestAtomPhaseBridge
 
 /-!
 # Proposition 7.5: retained updates preserve the removed head boundary
@@ -20,6 +22,8 @@ The deletion certificate is still relative to the retagged source. No
 kernel mass, unit Dirac, Markov, chronological window, global associated
 Delta, physical indicator or complete (7.13)--(7.16) conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

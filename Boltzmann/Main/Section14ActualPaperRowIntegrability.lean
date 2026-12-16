@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ActualFNativePaperStep
-import Boltzmann.Molecule.Section14ActualInputIntegrability
+module
+
+public import Boltzmann.Estimates.Section14ActualFNativePaperStep
+public import Boltzmann.Molecule.Section14ActualInputIntegrability
 
 /-!
 # Signed integrability at the original native paper root
@@ -14,6 +16,8 @@ These are the signed measure prerequisites of the complete actual F
 class readback in I3. The input remains the same measurable integrable g
 supplied at strictly earlier layers of the native recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,14 @@
-import Boltzmann.Basic.PhaseSpace
+module
+
+public import Boltzmann.Basic.PhaseSpace
 
 /-!
 # Hard-sphere collision convention
 
 This file encodes the post-collisional velocities in paper equation (1.14).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

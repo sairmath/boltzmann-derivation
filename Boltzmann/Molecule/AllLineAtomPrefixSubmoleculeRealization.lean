@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # Actual original-bounds all-line prefix as a certified sub-molecule
@@ -25,6 +27,8 @@ original-bounds layer and initial-link completion; the realization does
 not add a shortened Footnote 6 convention, a governing atom-layer map,
 prefix associated reduction, history oracle or physical indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualConsumedResidualSlice
-import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
-import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+module
+
+public import Boltzmann.Molecule.ActualConsumedResidualSlice
+public import Boltzmann.Molecule.Definition73AlmostEverywhereCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactBottomBound
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
 
 /-!
 # Approximation on the actual complementary residual slice
@@ -30,6 +32,8 @@ atom and complementary vector carriers remain included.
 
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -48,7 +52,7 @@ variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFor
 local notation "R" => M.Atom → Definition73LocalPhaseTimeOutput d
 local notation "C" => ComplementResidual hpath presentations selection d
 
-private instance complementResidual_isAddHaar :
+instance complementResidual_isAddHaar :
     Measure.IsAddHaarMeasure (volume : Measure C) := by
   let V := {coordinate : M.Atom × Bool //
     coordinate ∉ ActualMaskedBranchRemainder.actualConsumedMask hpath presentations selection}
@@ -150,14 +154,14 @@ private theorem integrable_inverse_slice
         q (coordinates.symm (insertConsumedZero hpath presentations selection complement))
       else 0) ≠ 0 at nonzero
     by_cases member : insertConsumedZero hpath presentations selection complement ∈ coordinates.target
-    · rw [if_pos member] at nonzero
+    · rw [ite_eq_left member] at nonzero
       refine ⟨coordinates.symm (insertConsumedZero hpath presentations selection complement),
         subset_tsupport q (mul_ne_zero_iff.mp nonzero).2, ?_⟩
       change projectResidual hpath presentations selection
         (coordinates (coordinates.symm
           (insertConsumedZero hpath presentations selection complement))) = complement
       rw [coordinates.right_inv member, projectResidual_insertConsumedZero]
-    · exact False.elim (nonzero (by rw [if_neg member]))
+    · exact False.elim (nonzero (by rw [ite_eq_right member]))
   have onCompact : IntegrableOn slice compactSet (volume : Measure C) :=
     IntegrableOn.of_bound compactImage.measure_lt_top sliceMeasurable.aestronglyMeasurable
       bound (Filter.Eventually.of_forall fun complement =>

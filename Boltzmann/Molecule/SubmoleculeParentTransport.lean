@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # Original parent bonds survive a genuine induced realization
@@ -7,6 +9,8 @@ When both original endpoint atoms are retained, the actual oriented bond
 is internal and its mapped ports give the same parent relation in the
 target. No descendant closure of the selected set is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

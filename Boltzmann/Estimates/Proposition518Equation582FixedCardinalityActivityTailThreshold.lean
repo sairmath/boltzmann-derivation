@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
+module
+
+public import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 
 /-!
 # Nonempty threshold for the expanded equation-(5.82) activity tail
@@ -30,6 +32,8 @@ no sum--integral interchange, local-mass estimate, forest, cumulant,
 Proposition-5.18, zero-time estimate, or common paper smallness threshold.
 Consequently it is not a proof of equation (5.82) as a whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualHalfNoneFullProfileOutput
-import Boltzmann.Estimates.Prop97ActualSomeFinalOutput
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97ActualHalfNoneFullProfileOutput
+public import Boltzmann.Estimates.Prop97ActualSomeFinalOutput
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: the recollision-small branch (NONE and SOME)
@@ -19,6 +21,8 @@ certified/final producers, the NONE replacement Output and producer, and
 `actual_selected_all_layer_half_output_uniform_of_source_clauses`, with the
 same proofs and the trace conjunct `∀ β, (output.word.trace β).SplicesNoEmptyEnd`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

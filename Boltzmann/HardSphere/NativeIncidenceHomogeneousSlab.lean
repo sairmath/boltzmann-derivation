@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeOffsetHomogeneousSlice
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.HardSphere.NativeOffsetHomogeneousSlice
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Native incidence as an ordinary homogeneous slab integral
@@ -15,6 +17,8 @@ positive even when either side has infinite integral.
 This is the first half of an exact incidence/coarea transport, not the
 final radial density or a physical fixed-end source identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ theorem offsetMass_mul_incidence_eq_ambient_slab {d : ℕ}
       have slice := lintegral_homogeneous_offset_slice eta
         (F := fun z : Velocity d => F (eta, z))
         (hF.comp (measurable_const.prodMk measurable_id))
-      simpa only [G, Set.indicator_apply, Set.mem_setOf_eq] using slice.symm
+      simpa only [G, Set.indicator_apply, Set.mem_ofPred_eq] using slice.symm
     _ = _ := lintegral_lintegral_swap hG.aemeasurable
 
 end

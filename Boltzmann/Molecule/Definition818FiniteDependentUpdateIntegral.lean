@@ -1,4 +1,6 @@
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import Mathlib.Probability.Kernel.Composition.Prod
 
 /-!
 # Finite chronological integration of dependent coordinate updates
@@ -12,6 +14,8 @@ block composition in that order. No independence, permutation, Markov,
 unit-mass or probability premise is used. Repeated coordinates are allowed.
 This generic lemma does not assert any physical source or cut identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

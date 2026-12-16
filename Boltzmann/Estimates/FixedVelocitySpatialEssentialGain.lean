@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BolSpatialEssentialLocalization
-import Boltzmann.Estimates.FixedVelocityGainLocalization
+module
+
+public import Boltzmann.Estimates.BolSpatialEssentialLocalization
+public import Boltzmann.Estimates.FixedVelocityGainLocalization
 
 /-!
 # Actual fixed-velocity gain with spatially essential local factors
@@ -22,6 +24,8 @@ partner mass, one source factor A, and literal nearby radii are retained.
 No finite local lattice norm, temporal norm measurability, representative
 regularity, ordinary-norm equality, or propagation theorem is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

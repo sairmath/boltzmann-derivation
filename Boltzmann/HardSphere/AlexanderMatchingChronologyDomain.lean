@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderMatchingPositionContinuity
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingPositionContinuity
 
 /-!
 # The actual open geometric chronology domain for a matching
@@ -16,6 +18,8 @@ conclusions are then derived on the actual closed horizon. No original
 trajectory certificate or local-law realization is assumed or concluded.
 For an empty matching the tests still include every distinct pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,7 +62,7 @@ private theorem isOpen_matchingPairRootSet {d N m : ℕ} (ε T : ℝ)
       Set (Boltzmann.Configuration d N)) =
       ⋂ e, oneCollisionDomain ε T (M.left e) (M.right e) := by
     ext Z
-    simp only [mem_setOf_eq, mem_iInter]
+    simp only [mem_ofPred_eq, mem_iInter]
   rw [equal]
   exact isOpen_iInter_of_finite fun e =>
     isOpen_oneCollisionDomain ε T (M.left e) (M.right e)

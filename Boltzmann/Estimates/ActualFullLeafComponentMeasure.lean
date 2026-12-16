@@ -1,10 +1,12 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
-import Boltzmann.Molecule.Definition818ActualComponentNormalization
-import Boltzmann.Molecule.Definition818FinitePiDensity
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+public import Boltzmann.Molecule.Definition818ActualComponentNormalization
+public import Boltzmann.Molecule.Definition818FinitePiDensity
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
 
 /-!
 # Native canonical full-leaf measure on every actual complete component
@@ -19,6 +21,8 @@ No factorization, source matching, nonzero mass, or finite continuation is
 assumed. This is a joint measure identity, not an initial-link factorization,
 terminal classification, sharp bound, arbitrary fixed-end law or Delta claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -279,7 +283,8 @@ theorem map_normalized_actualSource_components
         actualSource (Part c) (partWf c) d epsilon) := by
   change (ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) •
       actualSource data wf d epsilon).map (stateChart data wf d) = _
-  rw [Measure.map_smul, map_actualSource_components]
+  rw [Measure.map_smul _ (stateChart data wf d).measurable.aemeasurable,
+    map_actualSource_components]
   letI : ∀ c : C, SigmaFinite (actualSource (Part c) (partWf c) d epsilon) := fun c =>
     (canonicalSchedule (partWf c)).sigmaFinite_definition73ScheduledRegularJointMeasure
       (partWf c).linePathWellFormed (canonicalFamily (partWf c)) epsilon

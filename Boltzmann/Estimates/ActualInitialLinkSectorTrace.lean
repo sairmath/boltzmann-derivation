@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualInitialLinkCompensation
-import Boltzmann.Estimates.ActualBottomSectorTrace
-import Boltzmann.Estimates.ActualCappedSectorConsumer
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Estimates.ActualInitialLinkCompensation
+public import Boltzmann.Estimates.ActualBottomSectorTrace
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The original initial-link factor stays inside the actual native trace
@@ -15,6 +17,8 @@ initial-link weight remains inside the SAME graph/event/clock trace.
 No link factorization, physical realization, tail bound or native sharp
 terminal estimate is assumed. UNCOMPILED ROOT draft.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -142,7 +146,7 @@ theorem sector_trace_le_coefficient_mul_initialLink_trace {d : ℕ}
         full choices theta
       intro obs
       by_cases onGraph : graph obs.2
-      · simp only [if_pos onGraph, linkTest]
+      · simp only [ite_eq_left onGraph, linkTest]
         by_cases inRadius : obs.2 ∈ radiusSector
         · simp only [Set.indicator_of_mem inRadius]
           by_cases member : chart.symm obs.2 ∈ event
@@ -152,21 +156,21 @@ theorem sector_trace_le_coefficient_mul_initialLink_trace {d : ℕ}
             · have both : chart.symm obs.2 ∈ event ∧ (chart.symm obs.2).2 ∈
                   definition73RealAssociatedTimeDomain data.layers ctx.parameters.tau :=
                 ⟨member, inTime⟩
-              simp only [if_pos both]
+              simp only [ite_eq_left both]
               exact (full_real_input_compensation_le_initialLink_mul_coefficient ctx data wf full lowest
                 labels initialLinks alpha gamma comparison obs.2 inRadius.2).trans_eq
                   (mul_comm _ _)
             · have vanishes : base (chart.symm obs.2) = 0 := by
                 dsimp only [base, chart]
                 rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
-                  if_neg inTime, ENNReal.ofReal_zero]
+                  ite_eq_right inTime, ENNReal.ofReal_zero]
               rw [vanishes, zero_mul]
               exact bot_le
           · rw [Set.indicator_of_notMem member, zero_mul]
             exact bot_le
         · rw [Set.indicator_of_notMem inRadius]
           exact bot_le
-      · simp only [if_neg onGraph]
+      · simp only [ite_eq_right onGraph]
         exact bot_le
     _ = _ := normalizedUnweightedTracePairing_const_mul selection d ctx.parameters.epsilon
       coefficient coefficientFinite full choices theta linkTest

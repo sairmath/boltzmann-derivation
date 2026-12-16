@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
-import Mathlib.Probability.Kernel.Composition.MeasureComp
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+public import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 /-!
 # Actual regular source and the ordered component-word laws
@@ -21,6 +23,8 @@ This is a regular-source identity, not the arbitrary-original-fixed-end
 operator, an independence theorem for the transported marginal, an
 unrestricted Delta construction, or Proposition 8.14 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

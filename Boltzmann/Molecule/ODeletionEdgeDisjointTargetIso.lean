@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionDisjointSiteTransport
+module
+
+public import Boltzmann.Molecule.ODeletionDisjointSiteTransport
 
 /-!
 # Exact comparison of edge-disjoint double O-deletions
@@ -10,6 +12,8 @@ isomorphic as molecule data and constructs a line-coherent terminal diamond
 from one terminal completion. It does not assert existence of the second
 deletion targets or of normalization.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -565,7 +569,7 @@ private def retainedAtomForDisjointSecondStep
     exact congrArg Subtype.val (deletion.atomEquiv.injective image_eq)⟩
 
 @[simp]
-private theorem retainedAtomForDisjointSecondStep_val
+theorem retainedAtomForDisjointSecondStep_val
     {source middle target : MoleculeData}
     (deletion : ODeletion source middle)
     (other : ODeletionSite source.incidence)
@@ -831,7 +835,7 @@ private noncomputable def ODeletionEdgeDisjointSecondSteps.finalEdgeEquiv
     (steps.compositeEdgeMap_sameKernel first second disjoint)
 
 @[simp]
-private theorem ODeletionEdgeDisjointSecondSteps.finalEdgeEquiv_composite_map
+theorem ODeletionEdgeDisjointSecondSteps.finalEdgeEquiv_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -869,7 +873,7 @@ private def ODeletionEdgeDisjointSecondSteps.finalPortEquiv
     (steps.rightCompositePortEquiv first second disjoint)
 
 @[simp]
-private theorem ODeletionEdgeDisjointSecondSteps.finalAtomEquiv_composite_map
+theorem ODeletionEdgeDisjointSecondSteps.finalAtomEquiv_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -882,7 +886,7 @@ private theorem ODeletionEdgeDisjointSecondSteps.finalAtomEquiv_composite_map
   simp [ODeletionEdgeDisjointSecondSteps.finalAtomEquiv]
 
 @[simp]
-private theorem ODeletionEdgeDisjointSecondSteps.finalPortEquiv_composite_map
+theorem ODeletionEdgeDisjointSecondSteps.finalPortEquiv_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -1045,7 +1049,7 @@ private def ODeletionEdgeDisjointSecondSteps.finalLinkEquiv
     (second.linkEquiv.trans steps.deleteFirst.linkEquiv)
 
 @[simp]
-private theorem ODeletionEdgeDisjointSecondSteps.finalLineEquiv_composite_map
+theorem ODeletionEdgeDisjointSecondSteps.finalLineEquiv_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -1058,7 +1062,7 @@ private theorem ODeletionEdgeDisjointSecondSteps.finalLineEquiv_composite_map
   simp [ODeletionEdgeDisjointSecondSteps.finalLineEquiv]
 
 @[simp]
-private theorem ODeletionEdgeDisjointSecondSteps.finalLinkEquiv_composite_map
+theorem ODeletionEdgeDisjointSecondSteps.finalLinkEquiv_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
     (second : ODeletion source secondTarget)
@@ -1314,7 +1318,7 @@ private noncomputable def
       steps.finalLineEquiv_composite_map first second disjoint]
 
 @[simp]
-private theorem
+theorem
     ODeletionEdgeDisjointSecondSteps.finalIncidenceIso_bottomEnd_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)
@@ -1340,7 +1344,7 @@ private theorem
     steps.finalEdgeEquiv_composite_map first second disjoint]
 
 @[simp]
-private theorem
+theorem
     ODeletionEdgeDisjointSecondSteps.finalIncidenceIso_topEnd_composite_map
     {source firstTarget secondTarget : MoleculeData}
     (first : ODeletion source firstTarget)

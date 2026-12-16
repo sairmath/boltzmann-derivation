@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeThinMarkedSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # Directions on the same selected literal complement
@@ -16,6 +18,8 @@ The auxiliary UD object below records a partition of the original atoms. It
 does not assert a forest or select another execution. The existing lower-cut
 lemma handles intact serial O paths between its parts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

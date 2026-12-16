@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseCounts
 
 /-!
 # The first atom and singleton saturation in Proposition 15.1 case (1)
@@ -15,6 +17,8 @@ apply to the rest of the exact same insertion order.
 This is a full-working-carrier result. It does not strengthen or close the
 printed Proposition-15.1 statement, which does not assume fullness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,7 +82,7 @@ theorem section15InitialCut_first_action
     (M.degreeIn_univ_eq_degree path acyclic m).trans
       ((M.forall_degree_eq_four_iff_isFull path acyclic top bottom).mpr full m)
   unfold section15GrowthCutAction
-  rw [if_neg (by rintro ⟨_, _, three⟩; omega)]
+  rw [ite_eq_right (by rintro ⟨_, _, three⟩; omega)]
 
 /-- Exact source order: the lowest atom first, then its recorded one-bond
 additions, with no relabeling or independent replacement execution. -/

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Estimates.Prop1217ClassifiedFamilyDenseLayer
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Estimates.Prop1217ClassifiedFamilyDenseLayer
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinement
 
 /-!
 # The original dense owned family on a whole actual physical cell
@@ -17,6 +19,8 @@ support owners and primitive directions are retained. Old good witnesses
 and charged positions restrict monotonically to this cell; no equality
 between the old and new bad counts is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,7 +94,7 @@ private theorem uniform_dense_layer
       rcases ha with rfl | rfl
       · rfl
       · exact same.symm
-    simpa only [tag, dif_pos nonempty] using (onLayer atom belongs).trans (onLayer _ chosen).symm
+    simpa only [tag, dite_eq_left nonempty] using (onLayer atom belongs).trans (onLayer _ chosen).symm
   have layers : Fintype.card (AtomLayer source.layers.bounds) ≤ L := by
     let encode (layer : AtomLayer source.layers.bounds) : Fin L := ⟨layer.val - 1, by
       have low := AtomLayer.lower_le layer
@@ -292,7 +296,7 @@ theorem q1217_actual_free_uniform_cell_dense_owned_pair_family
         A convex D mol R gain finished code i flags.1 flags.2
     refine ⟨decode n, decode n', (fun h => different (injective h)), ?_, layers,
       certificate, primitive⟩
-    simp only [carrier, Finset.image_insert, Finset.image_singleton]
+    rw [carrier, Finset.image_insert, Finset.image_singleton]
   have owned : ∀ pair ∈ pairs, ∀ a ∈ pair, a ∈ A := by
     intro pair member a belongs
     obtain ⟨i, _inBad, rfl⟩ := Finset.mem_image.mp member

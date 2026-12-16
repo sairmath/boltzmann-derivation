@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalAmbientEvents
-import Boltzmann.HardSphere.Section5CanonicalOwnedInteractions
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalAmbientEvents
+public import Boltzmann.HardSphere.Section5CanonicalOwnedInteractions
 
 /-!
 # Every original potential interaction across ambient sizes
@@ -8,6 +10,8 @@ The comparison includes arbitrary canonical owned edges, not only the
 selected O pairs. It therefore applies to the complete intrinsic retained
 AL-prime set without dropping absent or off-support factors.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14ActualCompletePointwiseNativeRecursion
-import Boltzmann.Main.Section14ActualFullSourceLeadingResidualContactCover
-import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
+module
+
+public import Boltzmann.Main.Section14ActualCompletePointwiseNativeRecursion
+public import Boltzmann.Main.Section14ActualFullSourceLeadingResidualContactCover
+public import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
 
 /-!
 # The same complete native recursion with a pointwise covered source residual
@@ -26,6 +28,8 @@ restriction, every-root numerical bound, or Bol-rate conclusion.
 
 Consumer: the own-root insertion/error estimates for this same complete G.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -121,7 +125,7 @@ private theorem correctOnNull_spec {X : Type*} [MeasurableSpace X]
   have outside := measure_eq_zero_iff_ae_notMem.mp hullNull
   have same : correctOnNull mu bad regular old =ᵐ[mu] old := by
     filter_upwards [outside] with state absent
-    exact if_neg absent
+    exact ite_eq_right absent
   exact ⟨Measurable.ite (measurableSet_toMeasurable mu bad) regularMeasurable oldMeasurable,
     oldIntegrable.congr same.symm, same⟩
 
@@ -184,39 +188,39 @@ theorem actualCompletePointwiseCoveredNativeDensity_spec {d : ℕ} (hd : 2 ≤ d
     have definitionRead : actualCompletePointwiseCoveredNativeDensity p current M two supported permutation
         hd schedule presentations g = correctOnNull mu bad (fun state => sign * Q state) old := by
       unfold actualCompletePointwiseCoveredNativeDensity
-      rw [if_pos leading]
+      rw [ite_eq_left leading]
     rw [definitionRead]
     refine ⟨corrected.1, corrected.2.1, corrected.2.2.trans oldAE, corrected.2.2, ?_, ?_, ?_, ?_⟩
     · intro state zero
       change Q state = 0 at zero
       change (if state ∈ hull then sign * Q state else old state) = 0
       by_cases inside : state ∈ hull
-      · rw [if_pos inside, zero, mul_zero]
-      · rw [if_neg inside]
+      · rw [ite_eq_left inside, zero, mul_zero]
+      · rw [ite_eq_right inside]
         exact oldZero state zero
     · intro state
       change |if state ∈ hull then sign * Q state else old state| ≤ |Q state|
       by_cases inside : state ∈ hull
-      · rw [if_pos inside, abs_mul]
+      · rw [ite_eq_left inside, abs_mul]
         have signAbs : |sign| = 1 := by
           simp only [sign, overlapAtomSign, abs_pow, abs_neg, abs_one, one_pow]
         rw [signAbs, one_mul]
-      · rw [if_neg inside]
+      · rw [ite_eq_right inside]
         exact oldAbs state
     · intro state
       change |(if state ∈ hull then sign * Q state else old state) - sign * Q state| ≤ _
       by_cases inside : state ∈ hull
-      · rw [if_pos inside, sub_self, abs_zero]
+      · rw [ite_eq_left inside, sub_self, abs_zero]
         exact abs_nonneg _
-      · rw [if_neg inside]
+      · rw [ite_eq_right inside]
         exact oldResidual state
     · intro state _ _ residual
       have outside : state ∉ hull := by
         intro inside
         apply residual
         change (if state ∈ hull then sign * Q state else old state) - sign * Q state = 0
-        rw [if_pos inside, sub_self]
-      have read : correctOnNull mu bad (fun state => sign * Q state) old state = old state := if_neg outside
+        rw [ite_eq_left inside, sub_self]
+      have read : correctOnNull mu bad (fun state => sign * Q state) old state = old state := ite_eq_right outside
       have nonzeroQ : Q state ≠ 0 := by
         intro zero
         apply residual
@@ -226,7 +230,7 @@ theorem actualCompletePointwiseCoveredNativeDensity_spec {d : ℕ} (hd : 2 ≤ d
       have domain : state.2 ∈ definition73RealAssociatedTimeDomain M.1.data.layers p.tau := by
         by_contra absent
         apply nonzeroQ
-        simp only [Q, MoleculeData.section14InputQ, if_neg absent]
+        simp only [Q, MoleculeData.section14InputQ, ite_eq_right absent]
       have mismatch : |actualMixedOrbitMask M two supported permutation hd p.epsilon_positive p.tau state - sign| ≠ 0 := by
         intro zero
         have sameSign := sub_eq_zero.mp (abs_eq_zero.mp zero)
@@ -246,7 +250,7 @@ theorem actualCompletePointwiseCoveredNativeDensity_spec {d : ℕ} (hd : 2 ≤ d
         exact outsideBad (Or.inl ⟨domain, mismatch, absent⟩)
       · by_contra tied
         exact outsideBad (Or.inr ⟨domain, tied⟩)
-  · simp only [actualCompletePointwiseCoveredNativeDensity, if_neg leading]
+  · simp only [actualCompletePointwiseCoveredNativeDensity, ite_eq_right leading]
     refine ⟨oldMeasurable, oldIntegrable, oldAE, Filter.EventuallyEq.rfl,
       oldZero, oldAbs, oldResidual, ?_⟩
     intro state rho cap _
@@ -462,20 +466,20 @@ theorem actualCompletePointwiseCoveredNativeClass_spec
             actualCompletePointwiseNativeClass cls two hd p.epsilon_positive p.tau g := by
           filter_upwards [each] with phase same
           unfold actualCompletePointwiseCoveredNativeClass actualCompletePointwiseNativeClass
-          simp only [dif_pos supported, dif_pos hasAtom, if_pos leading]
+          simp only [dite_eq_left supported, dite_eq_left hasAtom, ite_eq_left leading]
           apply congrArg (fun value : ℝ => value / ((definition537Definition511FParticleCount cls - 1).factorial : ℝ))
           exact Finset.sum_congr rfl (fun permutation _ => same permutation)
         have measurableClass : Measurable (actualCompletePointwiseCoveredNativeClass p current cls two hd g) := by
           unfold actualCompletePointwiseCoveredNativeClass
-          simp only [dif_pos supported, dif_pos hasAtom, if_pos leading]
+          simp only [dite_eq_left supported, dite_eq_left hasAtom, ite_eq_left leading]
           exact (Finset.measurable_fun_sum Finset.univ
             (fun permutation _ => (qualification permutation).1)).div_const _
         exact ⟨measurableClass, old.2.1.congr classAE.symm, classAE⟩
-      · simp only [actualCompletePointwiseCoveredNativeClass, dif_pos supported, dif_pos hasAtom, if_neg leading]
+      · simp only [actualCompletePointwiseCoveredNativeClass, dite_eq_left supported, dite_eq_left hasAtom, ite_eq_right leading]
         exact ⟨old.1, old.2.1, Filter.EventuallyEq.rfl⟩
-    · simp only [actualCompletePointwiseCoveredNativeClass, dif_pos supported, dif_neg hasAtom]
+    · simp only [actualCompletePointwiseCoveredNativeClass, dite_eq_left supported, dite_eq_right hasAtom]
       exact ⟨old.1, old.2.1, Filter.EventuallyEq.rfl⟩
-  · simp only [actualCompletePointwiseCoveredNativeClass, dif_neg supported]
+  · simp only [actualCompletePointwiseCoveredNativeClass, dite_eq_right supported]
     exact ⟨old.1, old.2.1, Filter.EventuallyEq.rfl⟩
 
 /-- The whole free term plus every original corrected class. -/
@@ -577,7 +581,7 @@ theorem actualCompletePointwiseCoveredNativeLayerFactors_recursion :
     change (if active : n + 1 ≤ p.L then
       qualifiedNext p hd two f0 finite n active (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite n)
       else actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite n).1 = _
-    rw [dif_pos bounded]
+    rw [dite_eq_left bounded]
     rfl
 
 /-- Genuine Meas/L1 and whole-volume identity with the original actual
@@ -612,7 +616,7 @@ theorem actualCompletePointwiseCoveredNativeLayerFactors_spec (ell : ℕ) (bound
           change (if active : n + 1 ≤ p.L then
             qualifiedNext p hd two f0 finite n active (actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite n)
             else actualCompletePointwiseCoveredNativeLayerFactors p hd two f0 finite n).1 =ᵐ[volume] _
-          rw [dif_pos nextBounded]
+          rw [dite_eq_left nextBounded]
           exact native
         have congruence := ae_actualNextLayerFactor_congr ⟨p.Lambda (n + 1), p.Gamma⟩ (n + 1)
           (two (n + 1) (by omega) nextBounded) hd p.epsilon_positive p.tau

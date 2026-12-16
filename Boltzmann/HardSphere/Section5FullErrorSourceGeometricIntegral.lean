@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorSourceGeometricProduct
-import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorSourceGeometricProduct
+public import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
 
 /-!
 # The original exceptional PAPER history and the same whole geometric Q
@@ -9,6 +11,8 @@ the existing structural piece coordinates. The prefix chart and its volume
 law are reused verbatim. All geometric comparisons precede the positive
 integral, which may be infinite.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

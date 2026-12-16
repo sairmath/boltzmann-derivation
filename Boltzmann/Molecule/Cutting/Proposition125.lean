@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Mono
-import Boltzmann.Molecule.Cutting.GainBranches
-import Boltzmann.Molecule.Cutting.Identity121
-import Boltzmann.Molecule.Cutting.Prop124Run
-import Boltzmann.Molecule.Cutting.PLExceptions
-import Boltzmann.Molecule.Cutting.ForestUnion
+module
+
+public import Boltzmann.Molecule.Cutting.Mono
+public import Boltzmann.Molecule.Cutting.GainBranches
+public import Boltzmann.Molecule.Cutting.Identity121
+public import Boltzmann.Molecule.Cutting.Prop124Run
+public import Boltzmann.Molecule.Cutting.PLExceptions
+public import Boltzmann.Molecule.Cutting.ForestUnion
 
 /-!
 # Proposition 12.5: the three cutting Choices
@@ -175,6 +177,8 @@ the degrees), and the identification of `stateBondCount` of `SigmaCount.lean` wi
 `bondNumberWithin` of Definition 3.13, so that (12.8) and (12.9) are proved
 separately rather than chained at the level of one molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

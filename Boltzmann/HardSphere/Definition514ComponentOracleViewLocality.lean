@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514HistoryLocalComponentRealization
+module
+
+public import Boltzmann.HardSphere.Definition514HistoryLocalComponentRealization
 
 /-!
 # Reduction-view locality sufficient for a genuine component flow
@@ -19,6 +21,8 @@ interface has no semantic theorem from which it can be derived.  Thus this
 file identifies a sharper source-facing obstruction; it does not assert
 unconditional component locality, equation (5.59), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

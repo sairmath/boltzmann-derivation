@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.FixedEndMarkRegularSource
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.FixedEndMarkRegularSource
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The original strict clock domain after fixing free endpoints
@@ -17,6 +19,8 @@ regular JOINT source equality. Both sides integrate ALL bottom phases;
 this is not a conditional-fiber or differently normalized operator claim.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,9 +40,9 @@ private theorem parent_iff {M : RawIncidence} (marks : Finset M.Edge)
   have bond (edge : M.Edge) :
       (M.withFixedEndMarks marks).edgeForm edge = .bond ↔ M.edgeForm edge = .bond := by
     by_cases member : edge ∈ marks
-    · simp only [RawIncidence.withFixedEndMarks, if_pos member, free edge member,
+    · simp only [RawIncidence.withFixedEndMarks, ite_eq_left member, free edge member,
         reduceCtorEq]
-    · simp only [RawIncidence.withFixedEndMarks, if_neg member]
+    · simp only [RawIncidence.withFixedEndMarks, ite_eq_right member]
   change (∃ edge, (M.withFixedEndMarks marks).edgeForm edge = .bond ∧
       M.EdgeAtAtomOnSide parent .bottom edge ∧ M.EdgeAtAtomOnSide child .top edge) ↔
     ∃ edge, M.edgeForm edge = .bond ∧

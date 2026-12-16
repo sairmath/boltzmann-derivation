@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.FixedEndMarkEndpoints
+module
+
+public import Boltzmann.Molecule.FixedEndMarkEndpoints
 
 /-!
 # Complete molecule-data recovery with retained fixed-boundary marks
@@ -20,6 +22,8 @@ inherited-label kernel. These are local marked reconstruction statements,
 not recovery from the unmarked cut, global quotient descent, trajectory
 realization, support identities, or the weighted equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

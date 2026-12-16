@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215ActualComponentMiddleEntry
-import Boltzmann.Estimates.Prop1215ActualMiddleSweepInvariant
-import Boltzmann.Estimates.Prop1215ActualIsolatedSegmentGuard
-import Boltzmann.Estimates.Prop1215ActualBoundaryInnerPrefix
+module
+
+public import Boltzmann.Estimates.Prop1215ActualComponentMiddleEntry
+public import Boltzmann.Estimates.Prop1215ActualMiddleSweepInvariant
+public import Boltzmann.Estimates.Prop1215ActualIsolatedSegmentGuard
+public import Boltzmann.Estimates.Prop1215ActualBoundaryInnerPrefix
 
 /-!
 # The same actual boundary prefix for a transported middle-component union
@@ -13,6 +15,8 @@ its full port freedom, degree four, terminality of all remaining atoms,
 chronology and original component costs. No new Y selection or output
 invariant certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

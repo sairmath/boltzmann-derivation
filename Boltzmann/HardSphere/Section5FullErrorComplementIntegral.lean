@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalComplementMass
-import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
-import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalComplementMass
+public import Boltzmann.HardSphere.Section5CanonicalPaperMarginal
+public import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
 
 /-!
 # Complementary T disappears from every full original error majorant
@@ -8,6 +10,8 @@ import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
 Use each error molecule's own full chronological paper operator. The
 absolute original density and whole error carrier remain unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

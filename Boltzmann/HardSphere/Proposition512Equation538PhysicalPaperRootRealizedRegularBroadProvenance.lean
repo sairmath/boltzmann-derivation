@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
 
 /-!
 # Broad regular provenance from the paper-root class-first boundary
@@ -19,6 +21,8 @@ aggregate covariance supplies the broad regular subset covariance, and the
 paper-root shifted product-norm summability transports to the generic
 ambient `(n,class)` product through the exact lower-bound shift.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -289,7 +293,7 @@ private theorem
         definition511Class k
   · let localOrbit := boundary.localOrbit definition511Class k supported
     rw [definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-      dif_pos supported]
+      dite_eq_left supported]
     change
       (definition48InverseFactorialReal q *
           definition48InverseFactorialReal k) *
@@ -311,7 +315,7 @@ private theorem
     ring
   · rw [
       definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-      dif_neg supported]
+      dite_eq_right supported]
     change
       (definition48InverseFactorialReal q *
           definition48InverseFactorialReal k) *
@@ -451,7 +455,7 @@ theorem regular_product_norm_summable
         data i family sources z definition511Class k
   · intro definition511Class n unsupported
     unfold definition537PhysicalRegularNormalizedIntegratedClassTerm
-    rw [dif_neg unsupported]
+    rw [dite_eq_right unsupported]
 
 private theorem realizedRegularPlacement_isEmpty_of_notSupport
     {d s : ℕ} {parameters : Definition48Parameters}

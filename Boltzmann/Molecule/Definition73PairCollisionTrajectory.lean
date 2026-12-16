@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OneCollisionTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionTrajectory
 
 /-!
 # One genuine collision at two specified labels of an arbitrary configuration
@@ -20,6 +22,8 @@ nonoverlap or extra collision-exclusion assumption is introduced.
 Global admissibility, maximal pieces, a prescribed governing gate, repeated
 collision splicing and physical-indicator identification are not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -61,7 +65,7 @@ theorem definition73PairCollisionTrajectory_second
     (hdistinct : first ≠ second) (time query : ℝ≥0) :
     definition73PairCollisionTrajectory epsilon initial first second time query second =
       definition73OneCollisionTrajectory epsilon (initial first, initial second) time query 1 := by
-  simp only [definition73PairCollisionTrajectory, if_neg hdistinct.symm, ite_true]
+  simp only [definition73PairCollisionTrajectory, ite_eq_right hdistinct.symm, ite_true]
 
 /-- Each actual bystander keeps its own initial phase and free-flight slope. -/
 theorem definition73PairCollisionTrajectory_of_ne
@@ -70,7 +74,7 @@ theorem definition73PairCollisionTrajectory_of_ne
     (hfirst : particle ≠ first) (hsecond : particle ≠ second) :
     definition73PairCollisionTrajectory epsilon initial first second time query particle =
       Kinetic.freeTransport (query : ℝ) (initial particle) := by
-  simp only [definition73PairCollisionTrajectory, if_neg hfirst, if_neg hsecond]
+  simp only [definition73PairCollisionTrajectory, ite_eq_right hfirst, ite_eq_right hsecond]
 
 /-- The complete initial configuration is retained, even for a zero-time
 collision whose path value is incoming. -/
@@ -110,7 +114,7 @@ theorem continuous_trajectoryPosition_definition73PairCollisionTrajectory
         epsilon (initial first, initial second) time 1
     · change Continuous (fun query : ℝ≥0 ↦
         (definition73PairCollisionTrajectory epsilon initial first second time query particle).1)
-      simp only [definition73PairCollisionTrajectory, if_neg hfirst, if_neg hsecond,
+      simp only [definition73PairCollisionTrajectory, ite_eq_right hfirst, ite_eq_right hsecond,
         Kinetic.freeTransport]
       fun_prop
 

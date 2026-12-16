@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588LiteralForestRepresentativeCoverage
-import Boltzmann.HardSphere.Equation571InitialForestNaturality
-import Boltzmann.HardSphere.Equation588InheritedKernelNaturality
-import Boltzmann.HardSphere.Equation587RegularSequenceTransport
+module
+
+public import Boltzmann.HardSphere.Equation588LiteralForestRepresentativeCoverage
+public import Boltzmann.HardSphere.Equation571InitialForestNaturality
+public import Boltzmann.HardSphere.Equation588InheritedKernelNaturality
+public import Boltzmann.HardSphere.Equation587RegularSequenceTransport
 
 /-!
 # Actual literal-forest input transport
@@ -16,6 +18,8 @@ comparison is in the original corrected fixed-root quotient. No descent
 under arbitrary root-only piece maps, multiplicity statement, weighted sum
 identity, or bijection with the printed source summation is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

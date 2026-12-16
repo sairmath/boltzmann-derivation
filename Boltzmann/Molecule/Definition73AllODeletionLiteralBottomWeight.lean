@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AllODeletionInitialLinkFactor
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionInitialLinkFactor
 
 /-!
 # The complete literal equation-(7.8) weight after all-O normalization
@@ -14,6 +16,8 @@ regularity follow from source data; target choices are not aligned by fiat.
 This remains the regular-only all-bottom theory, not unrestricted Delta,
 arbitrary fixed-end operators, physical acceptance or full Proposition 8.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

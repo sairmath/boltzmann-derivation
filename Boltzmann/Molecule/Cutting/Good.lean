@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Elementary
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Definition 9.4: normal, bad and good elementary molecules
@@ -162,6 +164,8 @@ must not be serial with `e1`.  That end is the free end `e` at `n`.  Both
 halves are required here: the printed `e'` non-serial with `e1`, and the
 `e` non-serial with `e1` of Proposition 9.2(1).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

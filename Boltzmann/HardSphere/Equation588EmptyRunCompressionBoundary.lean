@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Exact empty-run compression boundary for equation (5.88)
@@ -17,6 +19,8 @@ interface relation.  The maximal-gap and all-empty carriers are exact local
 compression data, not a global partition of every source edge and not the
 edge carrier of a merged molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -1627,7 +1631,7 @@ theorem equation588PushoutLineOccurrenceIndex_ordConnected :
       @Equation588PushoutLine parameters ell H
         sequence),
     Set.OrdConnected.{0}
-      (setOf.{0} fun (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) =>
+      (Set.ofPred.{0} fun (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) =>
         Exists.{1}
           fun
             (line :

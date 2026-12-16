@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
-import Mathlib.Data.Set.Finite.List
-import Mathlib.Data.Set.Finite.Lattice
+module
+
+public import Boltzmann.Molecule.AssociatedReductionPhysicalQueryCollisionWord
+public import Mathlib.Data.Set.Finite.List
+public import Mathlib.Data.Set.Finite.Lattice
 
 /-!
 # Finite physical predecessors of an actual fixed molecule reduction
@@ -24,6 +26,8 @@ fiber or of the collection of reduction certificates. The dimension is
 unrestricted; nonpositive epsilon has no actual reduction by its own
 positive-diameter field.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

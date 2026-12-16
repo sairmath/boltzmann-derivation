@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllSweep
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllCleanup
-import Boltzmann.Molecule.Cutting.ToyThreeCompPhaseSplit
-import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
-import Boltzmann.Molecule.Cutting.ToyThreeCompTrace
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllSweep
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllCleanup
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPhaseSplit
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
+public import Boltzmann.Molecule.Cutting.ToyThreeCompTrace
 
 /-!
 # Every actual two-mark core of 3COMPUP
@@ -13,6 +15,8 @@ actual runs. Their original choice, states, cuts and order are retained.
 The existing UP transport changes only empty-focus bookkeeping anchors;
 its ordered nonempty observations justify the exact source piece counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

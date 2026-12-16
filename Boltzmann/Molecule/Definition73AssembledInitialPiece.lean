@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledCollision
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCollision
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # The genuine initial maximal piece of an assembled particle line
@@ -26,6 +28,8 @@ explicit. No maximality, phase-alignment, velocity-jump, global
 admissibility, edge-to-piece equivalence, or Proposition 7.5 conclusion
 is assumed or silently substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem existsUnique_definition73AssembledInitialPiece
     change hpath.definition73AssembledTrajectory labels state.1 state.2 query
       (labels line) = _
     rw [hpath.definition73AssembledTrajectory_line]
-    simp only [definition73LinePhasePath, dif_neg hnonempty]
+    simp only [definition73LinePhasePath, dite_eq_right hnonempty]
     exact chosen.2.1.definition73PhasePath_of_le state.1 state.2 hchosenTime
   have collision := hpath.collisionAtPair_definition73AssembledTrajectory_of_injectiveTimes
     labels hepsilon state hinjective horder presentation hC hregular hzero

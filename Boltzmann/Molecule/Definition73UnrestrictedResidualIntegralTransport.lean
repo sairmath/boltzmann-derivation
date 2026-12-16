@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralResidualOrdinaryIntegral
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualOrdinaryIntegral
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Unrestricted ordinary printed-flux integral transport
@@ -34,6 +36,8 @@ singular nullity, physical indicator or unrestricted paper Delta identity.
 Every dimension, ordered phase, real clock, original bottom tuple, empty
 atom carrier and empty strict stratum remains included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -136,7 +140,7 @@ theorem integral_definition73LiteralResidual_printedFlux_eq_compactTest_unrestri
     change (if residual outputs ∈ residual '' stratum then
       density (coordinates.symm (residual outputs)) * q (coordinates.symm (residual outputs))
       else 0) = density outputs * q outputs
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have cancelDensity (outputs : M.Atom → Definition73LocalPhaseTimeOutput d)
       (strict : outputs ∈ stratum) :
       (jacobian outputs).toReal * density outputs = (flux outputs).toReal := by
@@ -183,7 +187,7 @@ theorem integral_definition73LiteralResidual_printedFlux_eq_compactTest_unrestri
       have zero : inverseTest target = 0 := by
         change (if target ∈ residual '' stratum then
           density (coordinates.symm target) * q (coordinates.symm target) else 0) = 0
-        exact if_neg outside
+        exact ite_eq_right outside
       rw [zero, mul_zero]
 
 end

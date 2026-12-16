@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
-import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
+public import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
 
 /-!
 # Original incoming mixed distinct-layer short-gap gain
@@ -30,6 +32,8 @@ are permitted, including zero and negative totalization. No source law,
 contact, profile measurability, L1 or AE premise is supplied. This does not
 assert an every-physical-fiber law, unrestricted Delta or full P9.3 gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

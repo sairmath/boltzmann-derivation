@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14TErrorZeroClassRate
-import Boltzmann.Molecule.Section14TErrorInputIntegral
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
-import Boltzmann.Kinetic.BolNorm
+module
+
+public import Boltzmann.Estimates.Section14TErrorZeroClassRate
+public import Boltzmann.Molecule.Section14TErrorInputIntegral
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedLaw
+public import Boltzmann.Kinetic.BolNorm
 
 /-!
 # `T^err` classes with a positive-`rho` source: the deletion comparison (node B6a)
@@ -40,6 +42,8 @@ mass by the source's at every root phase; when `rho(M') > 0` the source's own
 No rate, count or piece bound is proved or assumed here. The comparison needs a
 measurable density; the covered layer factors are measurable by construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

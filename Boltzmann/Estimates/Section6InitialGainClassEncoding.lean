@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6InitialGainPackedRecovery
-import Boltzmann.Estimates.Section6InitialGainSourceSize
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+module
+
+public import Boltzmann.Estimates.Section6InitialGainPackedRecovery
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
 
 /-!
 # Fixed physical size/rho classes enter the existing complete code union
@@ -13,6 +15,8 @@ Equal codes recover an initial-gain molecule isomorphism and hence equality
 in the original quotient. No old clause D, new source quotient, counting
 premise or geometric integral invariance is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

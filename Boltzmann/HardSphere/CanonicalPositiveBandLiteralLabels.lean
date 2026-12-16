@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CanonicalPositiveBandHistoryWitness
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.CanonicalPositiveBandHistoryWitness
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # Literal physical labels of the constructed canonical reductions
@@ -21,6 +23,8 @@ identification of labels for arbitrary reductions. No additional alignment,
 initial-phase separation, noGrid, terminal noncollision, uniqueness of
 molecule data, history oracle or zero-layer convention is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

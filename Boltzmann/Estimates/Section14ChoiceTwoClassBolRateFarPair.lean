@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
 
 /-!
 # The far pair step of the tally sided spine (node B5, statement)
@@ -23,6 +25,8 @@ end, and an O fixed end is never serial with the bond.
 
 Only the statement; the proof is a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

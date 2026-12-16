@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
-import Boltzmann.Molecule.Cutting.ToyLayerComponentConnected
-import Boltzmann.Molecule.Cutting.ToyLayerCutNoTwo
-import Boltzmann.Molecule.Cutting.ToyDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentConnected
+public import Boltzmann.Molecule.Cutting.ToyLayerCutNoTwo
+public import Boltzmann.Molecule.Cutting.ToyDown
 
 /-!
 # An actual complete DOWN execution in an original layer component
@@ -17,6 +19,8 @@ This is a run on the initial temporal component cut free. It does not
 identify an arbitrary later asymmetric cutting state with that initial
 component, or reset previously created fixed ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

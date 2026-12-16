@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
-import Boltzmann.HardSphere.Equation588CandidateLayerData
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
+public import Boltzmann.HardSphere.Equation588CandidateLayerData
 
 /-!
 # Implemented atom, port, and link transport under actual piecewise maps
@@ -19,6 +21,8 @@ require no interface compatibility, label law, kernel, forest, or root-family
 equality. Edge slots, redirected port edges, and full incidence naturality
 are handled separately; no coarse source-class descent or (5.88) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

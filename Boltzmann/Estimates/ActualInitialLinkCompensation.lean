@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualBottomGaussianCompensation
+module
+
+public import Boltzmann.Estimates.ActualBottomGaussianCompensation
 
 /-!
 # Actual Gaussian compensation with the original initial-link factor retained
@@ -14,6 +16,8 @@ physical goodCount, integral conclusion or sharp whole-word gain is assumed.
 Zero/infinite local weights and empty bottom carriers are allowed.
 UNCOMPILED scratch draft; ROOT is the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -131,7 +135,7 @@ theorem literal_bottomWeight_compensation_le_initialLink_mul_coefficient
         factor edge * ENNReal.ofReal (Real.exp (2 * gamma * ‖(bottom edge).2‖ ^ 2)) := by
       rw [exponentialProduct, Finset.prod_mul_distrib]
     _ ≤ link * ∏ edge : data.incidence.BottomEnd, weight edge :=
-      mul_le_mul' le_rfl (Finset.prod_le_prod' (fun edge _ => headBound edge))
+      mul_le_mul' le_rfl (Finset.prod_le_prod (fun edge _ => headBound edge))
     _ = ENNReal.ofReal (initialLinks.value
         (definition73BottomEndToNormalizedConfigurationMeasurableEquiv
           wf.lineEndWellFormed labels d bottom)) *
@@ -169,11 +173,11 @@ theorem literal_input_compensation_le_initialLink_mul_coefficient
     have bound := literal_bottomWeight_compensation_le_initialLink_mul_coefficient
       ctx data wf lowest labels initialLinks alpha
       (definition73BottomEndPhaseRestriction zEdges) gamma comparison inside
-    simpa only [associatedInputQMLiteralEquation78, if_pos inTime, energyEq,
+    simpa only [associatedInputQMLiteralEquation78, ite_eq_left inTime, energyEq,
       definition73LiteralEquation78BottomWeight,
       definition73NormalizedBottomEndConfiguration, definition73BottomEndPhaseRestriction,
       associatedInputQMLiteralEquation78Phase, Boltzmann.position, Boltzmann.velocity] using bound
-  · simp only [associatedInputQMLiteralEquation78, if_neg inTime,
+  · simp only [associatedInputQMLiteralEquation78, ite_eq_right inTime,
       ENNReal.ofReal_zero, zero_mul]
     exact bot_le
 

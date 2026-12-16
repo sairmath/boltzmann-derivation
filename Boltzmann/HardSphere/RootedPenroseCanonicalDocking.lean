@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
-import Boltzmann.HardSphere.RootedPenroseCreationDeletion
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+module
+
+public import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
+public import Boltzmann.HardSphere.RootedPenroseCreationDeletion
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
 
 /-!
 # The canonical carrier boundary at creation-trace molecules
@@ -22,6 +24,8 @@ created molecule.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

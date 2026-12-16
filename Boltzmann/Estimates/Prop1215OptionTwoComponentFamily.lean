@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixed
-import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixed
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
 
 /-!
 # Original Option 2 component executions with exact total Four cost G
@@ -11,6 +13,8 @@ records an actual original DOWN execution. Summing those constructed Four
 counters gives exactly original G. This is the component execution family;
 it does not yet claim a chronological whole-molecule concatenation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,8 +108,8 @@ theorem q1215_option2_actual_component_family
       refine ⟨d, members, ?_⟩
       change execution (piece c d) (if chosen c then 0 else 1) (¬ chosen c)
       have same : piece c d = generalCutOutputData core wfCore
-          (core.incidence.componentOfClass B d)ᶜ false := if_pos fixed
-      rw [same, if_pos fixed]
+          (core.incidence.componentOfClass B d)ᶜ false := ite_eq_left fixed
+      rw [same, ite_eq_left fixed]
       exact ⟨fin, t, p, T, run, finish, start, recorded, count, noB, no44,
         fun impossible => False.elim (impossible fixed)⟩
     · obtain ⟨d, members, _boundary, fin, T, run, finish, start, recorded, count, shapes⟩ :=
@@ -115,8 +119,8 @@ theorem q1215_option2_actual_component_family
       refine ⟨d, members, ?_⟩
       change execution (piece c d) (if chosen c then 0 else 1) (¬ chosen c)
       have same : piece c d = generalCutOutputData core wfCore
-          (core.incidence.componentOfClass B d) true := if_neg fixed
-      rw [same, if_neg fixed]
+          (core.incidence.componentOfClass B d) true := ite_eq_right fixed
+      rw [same, ite_eq_right fixed]
       exact ⟨fin, 0, 0, T, run, finish, start, recorded, count, noB, no44,
         fun _ => ⟨rfl, rfl, shapes⟩⟩
   choose d members fin t p T laws using each

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.AllODeletionNormalForm
-import Boltzmann.Molecule.ComponentRestrictionNaturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation510UniformFactorNaturality
+module
+
+public import Boltzmann.Molecule.AllODeletionNormalForm
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation510UniformFactorNaturality
 
 /-!
 # The canonical docking witness
@@ -21,6 +23,8 @@ and its particle line, and complete components are determined by those
 particle lines.  Thus no independent component-coherence premise is
 needed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

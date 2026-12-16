@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualLayerCutEnergyFrontier
-import Boltzmann.Molecule.LayerCutRawRelations
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Estimates.ActualLayerCutEnergyFrontier
+public import Boltzmann.Molecule.LayerCutRawRelations
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Ordered original velocities on the actual temporal layer cut
@@ -23,6 +25,8 @@ No momentum, source measure, layer qualification, global clock estimate or
 multilayer Gaussian conclusion is assumed or claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

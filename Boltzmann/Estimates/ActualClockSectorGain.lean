@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualUniformSpatialSectors
-import Boltzmann.Estimates.ActualNormalOExternalClockBox
+module
+
+public import Boltzmann.Estimates.ActualUniformSpatialSectors
+public import Boltzmann.Estimates.ActualNormalOExternalClockBox
 
 /-!
 # The actual normal-O clock gain on the SAME original capped sector
@@ -18,6 +20,8 @@ no arbitrary event measurability is required. This is one concrete clock
 branch, not a good-event classification, sharp whole-word product, cap
 removal, spatial covering or original high-velocity-tail estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

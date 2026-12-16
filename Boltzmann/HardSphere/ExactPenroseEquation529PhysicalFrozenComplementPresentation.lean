@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalSplitRetainedPresentation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529PhysicalSplitRetainedPresentation
 
 /-!
 # Equation-(5.29) presentations on frozen complementary fibers
@@ -12,6 +14,8 @@ This is an exact pointwise chart bridge for one supplied retained boundary.
 It does not identify a class-first `penroseBlock` with that boundary's
 ambient operator, and it makes no equation-(5.15), flow, or integral claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

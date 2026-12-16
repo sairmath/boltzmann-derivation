@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAEComposedAdmissibility
-import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
-import Boltzmann.HardSphere.Section5TopologicalInteractions
-import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEComposedAdmissibility
+public import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
+public import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
 
 /-!
 # The actual composed pair in the two original molecule coordinates
@@ -11,6 +13,8 @@ any event witness is chosen. Actual subset certificates provide global
 regularity. On BODY support, the already proved original atom-time
 separation gives disjoint velocity events on the entire closed window.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

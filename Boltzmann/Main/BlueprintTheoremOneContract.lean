@@ -1,10 +1,12 @@
-import Boltzmann.Main.TheoremOneClassicalStatement
-import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
-import Boltzmann.Estimates.BlueprintNativeLayerRecursion
-import Boltzmann.Estimates.BlueprintClassIntegralRateContract
-import Boltzmann.Estimates.Section6ActualResidualPaymentWidth
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.HardSphere.Section4OriginalEvolutionActualCorrelationReadback
+module
+
+public import Boltzmann.Main.TheoremOneClassicalStatement
+public import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+public import Boltzmann.Estimates.BlueprintNativeLayerRecursion
+public import Boltzmann.Estimates.BlueprintClassIntegralRateContract
+public import Boltzmann.Estimates.Section6ActualResidualPaymentWidth
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.HardSphere.Section4OriginalEvolutionActualCorrelationReadback
 
 /-!
 # I4: the actual-object, classical Theorem 1 conditional contract
@@ -41,6 +43,8 @@ certificate/object identity is assumed.
 The two consumer theorems below prove only assembly from the explicitly
 named obligations. They do not prove any missing estimate or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

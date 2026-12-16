@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointBoundaryPhase
-import Boltzmann.Molecule.Definition93OpposedCCBoundaryReadback
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointBoundaryPhase
+public import Boltzmann.Molecule.Definition93OpposedCCBoundaryReadback
 
 /-!
 # The original opposed C/C source with a joint fixed-boundary test
@@ -22,6 +24,8 @@ time-gap and real velocity powers remain unchanged. No finite-test,
 measurable-profile, alignment or source-law premise is supplied. This is
 an integrated joint-test identity, not an every-fixed conditional law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

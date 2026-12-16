@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedTerminalComponentPhysicalIso
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedTerminalComponentPhysicalIso
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
 
 /-!
 # Exact original-cluster identification of the terminal restriction
@@ -16,6 +18,8 @@ No nonempty-union assumption is added: a line representative is selected
 only when a genuine deleted cluster has already been supplied. Source-edge
 ancestry and prescribed-flow compatibility are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,9 +115,9 @@ theorem restrictedTerminalComponentSet_singleton_deletedCluster :
       fun _ _ heq => terminalRestriction.moleculeComponentEquivSelectedSource.injective
         (Subtype.ext heq)⟩
   change Finset.map decode
-      (({localDeletion.terminalComponentEquiv
+      (({(localDeletion.terminalComponentEquiv
         (localSource.data.incidence.deletedClusterOfLine
-          localSource.wellFormed.lineEndWellFormed line)} :
+          localSource.wellFormed.lineEndWellFormed line))} :
           Finset localTarget.incidence.MoleculeComponent).map
         terminalMap.toEmbedding) = _
   rw [Finset.map_singleton, Finset.map_singleton]

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingScatteringFlow
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingScatteringFlow
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
 
 /-!
 # Construction of the existing ordinary Alexander/BFK consumer input
@@ -16,6 +18,8 @@ fixed-parameter constructor. It does not postulate an external certificate.
 Collision-quotient smoothness is separate from this existing interface, and
 the source correspondence for prescribed/truncated dynamics is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

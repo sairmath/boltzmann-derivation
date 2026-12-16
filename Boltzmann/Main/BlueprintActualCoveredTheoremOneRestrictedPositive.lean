@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintActualCoveredThroughProducerRestrictedGamma
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromCandidateLeafSum
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredThroughProducerRestrictedGamma
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromCandidateLeafSum
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
 
 /-!
 # Theorem 1 from the contextual Proposition 6.1 piece-rates and a contextual P6.3
@@ -57,6 +59,8 @@ Neither the contextual P6.1 piece-rates nor any P6.3 producer is proved here;
 they remain the two inputs of Theorem 1 on this route. The published
 assemblies and heads are unchanged; this module is additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

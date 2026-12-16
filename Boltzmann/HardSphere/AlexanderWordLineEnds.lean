@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderWordLineCarriers
+module
+
+public import Boltzmann.HardSphere.AlexanderWordLineCarriers
 
 /-!
 # Actual unique endpoints of collision-word particle lines
@@ -8,6 +10,8 @@ original particle. A vacant particle keeps its own single empty edge, which
 is both ends. Endpoints are derived from the actual port-side laws, without
 assuming a line-end or path certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,7 +40,7 @@ theorem mem_endEdges_named_iff (e : Edge word) :
   by_cases empty : (visits word e.1).card = 0
   · have first : e.2.val = 0 := by have bound := e.2.isLt; omega
     simp [edgeForm, empty, first]
-  · simp only [edgeForm, if_neg empty]
+  · simp only [edgeForm, ite_eq_right empty]
     split_ifs <;> simp_all
 
 /-- A bottom port is strictly before its owner's final gap. -/

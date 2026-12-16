@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOneCollision
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollision
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Realizing a selected physical contact by the actual smooth branch
@@ -10,6 +12,8 @@ This module identifies those data with the explicit smaller-root formula and
 therefore with the actual local branch used in the null-set proof. The
 identity keeps the free-flight interval on each side of the event explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

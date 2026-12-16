@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132IncidenceForestCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132IncidenceForestCount
 
 /-!
 # Proposition 13.2: two original segment endpoints per lower M2 atom
@@ -8,6 +10,8 @@ segment labels. Restricting to atoms whose two endpoints lie in any given
 label family and applying the original incidence forest gives the actual
 internal-edge bound, without assuming the auxiliary graph is a forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510UniformCarrierFamily
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510UniformCarrierFamily
 
 /-!
 # Factorwise naturality of the uniform certified equation-(5.10) family
@@ -23,6 +25,8 @@ No inhabitant of the coherence boundary is asserted, and nothing in this
 file weakens the assembled naturality: the constructor only reorganizes the
 boundary fields across the three-summand index.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

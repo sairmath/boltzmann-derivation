@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
-import Boltzmann.HardSphere.Section5ActualAEInteractions
+module
+
+public import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
+public import Boltzmann.HardSphere.Section5ActualAEInteractions
 
 /-!
 # The actual component product in Lemma 5.6
@@ -11,6 +13,8 @@ the dynamics; this file identifies its native charts with the actual paper
 pair events and the full physical product. One initial conull set precedes
 all families, horizons, and queries. No total certificate family is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

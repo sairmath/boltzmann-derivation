@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LocalClockSource
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Section14LocalClockSource
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # The original live-line recursion under the Section 14 clock change
@@ -10,6 +12,8 @@ the existing forward and reverse live-line kernels, hence for the actual
 reverse step selected by the original atom kind. It supplies the recursion
 step for the every-fixed-root layer normalization in (14.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

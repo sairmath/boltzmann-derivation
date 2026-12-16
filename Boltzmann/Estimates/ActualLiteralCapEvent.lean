@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualOriginalEdgeEnergy
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73InputMeasurability
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Estimates.ActualOriginalEdgeEnergy
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73InputMeasurability
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # The actual localized literal source admits its original all-edge cap
@@ -19,6 +21,8 @@ There is no ambient-AE or unweighted-retained-word support assertion, no
 position localization, and no terminal classification or general cut claim.
 Real clocks, empty components, zero sources and infinite integrals remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -45,7 +49,7 @@ theorem measurableSet_fullAllEdgeVelocityCap {M : RawIncidence}
   let chart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
     (d := d) full
   change MeasurableSet {input | ∀ edge : M.Edge, ‖((chart input).1 edge).2‖ ≤ L}
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Mathlib.Probability.Kernel.Composition.Prod
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Mathlib.Probability.Kernel.Composition.Prod
+public import Mathlib.Probability.Kernel.WithDensity
 
 /-!
 # Definition 7.3: the actual radius-parametrized radial contact kernel
@@ -23,6 +25,8 @@ This module constructs no time-pullback identification, grazing correction,
 global associated Delta measure, or full Proposition 7.5 conclusion.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -37,7 +41,7 @@ private def parameterizedSphereKernel (d : ℕ) : Kernel ℝ (Velocity d) :=
   ((Kernel.id : Kernel ℝ ℝ) ×ₖ Kernel.const ℝ (HardSphere.collisionSphereMeasure d)).map
     (fun pair : ℝ × HardSphere.CollisionNormal d ↦ pair.1 • (pair.2 : Velocity d))
 
-private instance isFiniteKernel_parameterizedSphereKernel (d : ℕ) :
+instance isFiniteKernel_parameterizedSphereKernel (d : ℕ) :
     IsFiniteKernel (parameterizedSphereKernel d) := by
   unfold parameterizedSphereKernel
   infer_instance

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLoss
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLoss
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 
 /-!
 # The immediate SELECT cut on the same Stage 1 source
@@ -22,6 +24,8 @@ This result does not perform upper degree-two cleanup, produce a new Run
 or Tally for the SELECT cut, bound its Four cost, or complete Stage 3.
 No post-cut no-bottom or canonical premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

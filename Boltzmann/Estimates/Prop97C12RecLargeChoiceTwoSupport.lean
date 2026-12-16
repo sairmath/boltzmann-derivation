@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoChain
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoChain
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Choice 2 on the physical support of a deletion target (cc, P12.11)
@@ -29,6 +31,8 @@ Proposition 12.2(4) is read.
 
 Nonclaims: no word, leaf, inherited gain, numeric count or payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

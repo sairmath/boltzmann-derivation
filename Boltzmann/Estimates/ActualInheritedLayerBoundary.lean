@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
+module
+
+public import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
 
 /-!
 # Actual inherited incident ends across temporal layers
@@ -21,6 +23,8 @@ condition. The original filtered end sets are the carriers used by the
 existing incident-end cardinal and energy estimates.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

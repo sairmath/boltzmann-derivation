@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFullLowerBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFullLowerBudget
 
 /-!
 # Upper subset exclusions after detached cleanup
@@ -8,6 +10,8 @@ native bond injection identifies the boundary of each native subset with
 the boundary of that subset's literal original atom image. This transports
 both Stage 4 stopping conditions through the final detached lower cleanup.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

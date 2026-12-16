@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section15RootPaddingPhysicalReader
-import Boltzmann.Molecule.Section15RootPaddingTimeActual
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingPhysicalReader
+public import Boltzmann.Molecule.Section15RootPaddingTimeActual
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
 
 /-!
 # The same actual history supplies the padded component's contact state
@@ -18,6 +20,8 @@ This is valid for any actual finite modified history (in particular E).
 It is not a global E certificate for the added spectators, nor an
 identification with the selected molecule-prescribed flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

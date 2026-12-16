@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.HardSphere.AlexanderContactRegularity
-import Boltzmann.HardSphere.AlexanderSeparationContinuation
-import Boltzmann.HardSphere.AlexanderWellDefinedness
+module
+
+public import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.HardSphere.AlexanderContactRegularity
+public import Boltzmann.HardSphere.AlexanderSeparationContinuation
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
 
 /-!
 # Actual one-way separation for extended hard-sphere trajectories
@@ -13,6 +15,8 @@ it cannot enter the overlap region again. The local argument below uses
 the actual outgoing affine germ and the oriented hard-sphere reflection.
 Incoming values at a collision are not identified with outgoing values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

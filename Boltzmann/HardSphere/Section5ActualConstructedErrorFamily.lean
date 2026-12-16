@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+module
+
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
 
 /-!
 # The original errors of the actual constructed residual family
@@ -8,6 +10,8 @@ iteration and its unchanged second error. The actual state specification
 supplies every L1 and expansion premise of the existing two-error split.
 These are the error functions used by the final Chapter 5 family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,8 +89,8 @@ theorem actualConstructedErrors_spec
     | zero =>
         have impossible : 1 ≤ (0 : ℕ) := bounds.1
         omega
-    | succ n => simp only [actualLayerResidualFamily, dif_pos bounds.2, Nat.succ_sub_one]
-  simp only [actualConstructedFirstErrorFamily, actualConstructedSecondErrorFamily, dif_pos bounds]
+    | succ n => simp only [actualLayerResidualFamily, dite_eq_left bounds.2, Nat.succ_sub_one]
+  simp only [actualConstructedFirstErrorFamily, actualConstructedSecondErrorFamily, dite_eq_left bounds]
   refine ⟨split.1, split.2.1, ?_⟩
   filter_upwards [split.2.2.1] with head bounded
   rw [residualRead]
@@ -118,7 +122,7 @@ theorem exists_pos_actualConstructedSecondErrorFamily_L1_bound
   have result := bound parameters dimension sameL sameGamma small ell.1 bounds.2 s cap
     (two ell.1 bounds.1 bounds.2) f0 finite
     (actualLayerResidualFamily parameters hd two f0 (ell.1 - 1)) previous.2.2.2.1
-  simpa only [actualConstructedSecondErrorFamily, dif_pos bounds] using result.2
+  simpa only [actualConstructedSecondErrorFamily, dite_eq_left bounds] using result.2
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological.Section5ActualConstructedErrorFamily

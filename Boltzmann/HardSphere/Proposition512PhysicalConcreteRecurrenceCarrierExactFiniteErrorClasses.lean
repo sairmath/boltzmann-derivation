@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceConstructors
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceDynamicsConstructors
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceSectorConstructors
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceConstructors
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceDynamicsConstructors
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceSectorConstructors
 
 /-!
 # The carrier-exact recurrence routes without an upper-class summability premise
@@ -27,6 +29,8 @@ carried through verbatim, the Penrose family stays the carrier-exact artificial
 operator of equation (5.29), and each conclusion is the same boundary at the
 same arguments as the route it mirrors.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

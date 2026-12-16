@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCNativeSource
-import Boltzmann.Molecule.ActualNormalCNativeSource
-import Boltzmann.Molecule.ActualNormalCSchedule
+module
+
+public import Boltzmann.Molecule.ActualTopCNativeSource
+public import Boltzmann.Molecule.ActualNormalCNativeSource
+public import Boltzmann.Molecule.ActualNormalCSchedule
 
 /-!
 # Geometry-first actual normal-C native source factory
@@ -18,6 +20,8 @@ producer for a finite mixed consumer, not finite mixed closure itself.
 No ODeletion, reader/source/anchor equation, mass one, all-C assumption,
 new kernel representation or new compatibility record is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

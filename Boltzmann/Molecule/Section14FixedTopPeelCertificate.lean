@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # The peel certificate of a Section 14 sided spine (node B4)
@@ -38,6 +40,8 @@ Contents:
 
 No law and no estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

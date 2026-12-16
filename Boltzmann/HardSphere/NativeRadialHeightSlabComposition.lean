@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.NativePositiveOffsetRadialMass
-import Boltzmann.HardSphere.PositiveHeightReciprocalSubstitution
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.HardSphere.NativePositiveOffsetRadialMass
+public import Boltzmann.HardSphere.PositiveHeightReciprocalSubstitution
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Exact radial and native-height slab composition
@@ -20,6 +22,8 @@ The offset multiplier is proved finite by its original provider;
 J and every displayed integral may still be infinite. No conditional,
 prescribed-height, physical source, or extra integrability law is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

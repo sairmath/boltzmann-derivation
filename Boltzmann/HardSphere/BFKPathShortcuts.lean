@@ -1,7 +1,9 @@
-import Mathlib.Topology.MetricSpace.Pseudo.Basic
-import Mathlib.Analysis.Normed.Module.Basic
-import Mathlib.Algebra.BigOperators.Intervals
-import Mathlib.Tactic
+module
+
+public import Mathlib.Topology.MetricSpace.Pseudo.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Tactic
 
 /-!
 # Exact path shortcuts for the BFK counting argument
@@ -11,6 +13,8 @@ subpaths with their endpoint chords. A selected interval's endpoints remain
 mandatory waypoints. All lengths are sums of actual edge distances, and the
 time-index interval conditions are retained explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

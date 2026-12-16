@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeSphereExactHeightLaw
-import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
-import Mathlib.Topology.Order.Compact
+module
+
+public import Boltzmann.HardSphere.NativeSphereExactHeightLaw
+public import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+public import Mathlib.Topology.Order.Compact
 
 /-!
 # The actual native perpendicular-sphere profile at zero height
@@ -24,6 +26,8 @@ everywhere height disintegration at zero, a zero-offset incidence measure
 identity, or a physical conditional-source law. No such identity or
 integrability hypothesis is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem tendsto_lintegral_heightProfile_zero {d : ℕ} (n : CollisionNormal d)
   let K := (Submodule.span ℝ {(n : Velocity d)})ᗮ
   let S := Metric.sphere (0 : K) 1
   let sigma : Measure S := (volume : Measure K).toSphere
-  letI : IsFiniteMeasure sigma := by
+  let : IsFiniteMeasure sigma := by
     dsimp only [sigma]
     infer_instance
   have sectionContinuous : Continuous (fun omega : CollisionNormal d => F (omega, z)) :=

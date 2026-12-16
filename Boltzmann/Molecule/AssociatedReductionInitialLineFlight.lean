@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+module
+
+public import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
 
 /-!
 # Original initial line flight through a closed observation time
@@ -11,6 +13,8 @@ phase identify this flight with transport of the physical initial phase.
 Other lines may have arbitrary events; empty lines keep their full carrier.
 No free-flight, bottom-phase alignment or global admissibility is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

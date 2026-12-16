@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualForestBlockGaussian
-import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+module
+
+public import Boltzmann.Estimates.ActualForestBlockGaussian
+public import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 
 /-!
 # The original Gaussian product on the same alternating forest partition
@@ -25,6 +27,8 @@ law. Isolated empty edges are never charged to blocks and are retained by
 nonnegative enlargement in the final original-end Gaussian.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -273,7 +277,7 @@ theorem gaussian_product_on_same_partition
     exact (block_gaussian_on_original_ends data wellFormed forest entry
       (properties entry member) (boundaries entry member) presentations
       (fun _ => (0 : Velocity d)) (fun _ => by simp) halfPositive halfLeOne).1
-  have prefactorOne : 1 ≤ ∏ entry ∈ pieces, blockB entry := Finset.one_le_prod blockOne
+  have prefactorOne : 1 ≤ ∏ entry ∈ pieces, blockB entry := Finset.one_le_prod₀ blockOne
   refine ⟨prefactorOne, ?_⟩
   intro velocity localEnergy
   let blockEnergy := fun entry : Bool × Finset data.incidence.Atom =>
@@ -305,7 +309,7 @@ theorem gaussian_product_on_same_partition
           velocity ((presentations atom).bottomEdgeAtSlot 1)‖) := by
       rw [← Finset.prod_biUnion disjoint, cover]
     _ ≤ ∏ entry ∈ pieces, blockB entry * Real.exp ((gamma / 2) * blockEnergy entry) :=
-      Finset.prod_le_prod
+      Finset.prod_le_prod₀
         (fun entry _ => Finset.prod_nonneg (fun _ _ => add_nonneg zero_le_one (norm_nonneg _)))
         blockEstimate
     _ = (∏ entry ∈ pieces, blockB entry) *

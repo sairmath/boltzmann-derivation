@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14GraftRetainedCarriers
-import Boltzmann.Molecule.Section14RootChildMolecule
-import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+module
+
+public import Boltzmann.Molecule.Section14GraftRetainedCarriers
+public import Boltzmann.Molecule.Section14RootChildMolecule
+public import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
 
 /-! # Proposition 14.4: the actual recovered child and its original incidence readers -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

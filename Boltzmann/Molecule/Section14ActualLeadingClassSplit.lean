@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ActualLeadingFamily
+module
+
+public import Boltzmann.Molecule.Section14ActualLeadingFamily
 
 /-!
 # The original leading T classes split into the two printed tree families
@@ -10,6 +12,8 @@ uses the actual T component clause to produce connectedness, then decides
 the intrinsic root-descendant predicate. This is the class reindexing used
 before removing the non-descendant contribution in (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

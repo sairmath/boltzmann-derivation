@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualFullOneAtomBound
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition91ActualFullOneAtomBound
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # Original full-source gain from the first incoming position
@@ -25,6 +27,8 @@ no source or L1 premise is introduced, and no ambient essential bound is
 transferred to a singular measure. This covers only the first incoming
 external-position event, not all indices, unrestricted Delta, or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

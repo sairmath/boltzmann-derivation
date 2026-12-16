@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133IsolatedUpperRemainder
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133IsolatedUpperRemainder
 
 /-!
 # The same cleanup survivor state preserves canonical UD and upper cost
@@ -8,6 +10,8 @@ port forms give exact degrees, canonical fixed-end conditions and no degree
 two. If the entire original upper carrier survives, its full-component
 counter is unchanged. These are the laws supplied by actual Option 1 cleanup.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

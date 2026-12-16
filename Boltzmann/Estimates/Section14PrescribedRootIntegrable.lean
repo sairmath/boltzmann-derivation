@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14PrescribedRootEquation
+module
+
+public import Boltzmann.Estimates.Section14PrescribedRootEquation
 
 /-! # Proposition 14.4: the prescribed solution's actual joint root integral -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,12 +93,12 @@ theorem integrable_section14PrescribedGainLossIntegrand {d : ℕ} (density : Tim
       rw [abs_of_nonneg (mul_nonneg ENNReal.toReal_nonneg ENNReal.toReal_nonneg),
         abs_of_nonneg (mul_nonneg ENNReal.toReal_nonneg ENNReal.toReal_nonneg)] at triangle
       exact triangle.trans ((add_le_add (product .C) (product .O)).trans_eq (by ring))
-    simp only [Real.norm_eq_abs, section14PrescribedGainLossIntegrand, section14RootGaussianIntegrand, if_pos member,
+    simp only [Real.norm_eq_abs, section14PrescribedGainLossIntegrand, section14RootGaussianIntegrand, ite_eq_left member,
       abs_mul, abs_of_nonneg (collisionKernel_nonneg _ _ _)]
     exact (mul_le_mul_of_nonneg_left difference (collisionKernel_nonneg _ _ _)).trans_eq (by
       unfold collisionKernel HardSphere.collisionCoefficient
       ring)
-  · simp only [section14PrescribedGainLossIntegrand, section14RootGaussianIntegrand, if_neg member, norm_zero, mul_zero, le_refl]
+  · simp only [section14PrescribedGainLossIntegrand, section14RootGaussianIntegrand, ite_eq_right member, norm_zero, mul_zero, le_refl]
 
 /-- The prescribed actual mild solution has the same joint root-integral
 form as the actual series, with its joint integrability proved from the
@@ -121,8 +125,8 @@ theorem section14_prescribedSolution_eq_rootIntegral {d : ℕ} (tau : PositiveLa
   filter_upwards [integrable.prod_right_ae] with s slice
   rw [integral_prod_symm _ slice]
   by_cases inside : s ∈ Set.Ioo 0 time
-  · simp only [Set.indicator_of_mem inside, section14PrescribedGainLossIntegrand, if_pos inside]
-  · simp only [Set.indicator_of_notMem inside, section14PrescribedGainLossIntegrand, if_neg inside, integral_zero]
+  · simp only [Set.indicator_of_mem inside, section14PrescribedGainLossIntegrand, ite_eq_left inside]
+  · simp only [Set.indicator_of_notMem inside, section14PrescribedGainLossIntegrand, ite_eq_right inside, integral_zero]
 
 end
 end Boltzmann.Molecule

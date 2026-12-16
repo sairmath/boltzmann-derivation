@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNonserialCCActualSupport
-import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
-import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCActualSupport
+public import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
+public import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
 
 /-!
 # The SAME original branch test on the closed native velocity branch
@@ -27,6 +29,8 @@ not an added transformed-support premise. The original time windows,
 scalar-flux cutoffs and subsequent source integration remain separate.
 No source law, physical fixed-fiber identity or AE restriction is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -185,7 +189,7 @@ theorem decoded_branch_boundary_test_le_closed_branch
             else inner ℝ (n0 : Velocity d) (shared - initial.2) ≤ 0) ∧
           (if choice.2 then 0 < inner ℝ (n0 : Velocity d) (terminalVelocity - shared)
             else inner ℝ (n0 : Velocity d) (terminalVelocity - shared) ≤ 0) := by
-        simpa only [branch, rawHemisphereBranch, Set.mem_setOf_eq, firstRaw, lastRaw]
+        simpa only [branch, rawHemisphereBranch, Set.mem_ofPred_eq, firstRaw, lastRaw]
           using member
       have closedMember : shared ∈ s :=
         ⟨separation.2.1, separation.2.2,

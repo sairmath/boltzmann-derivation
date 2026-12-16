@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalIntervalTransition
-import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalIntervalTransition
+public import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
 
 /-!
 # Physical recognition and exact volume of literal interval transitions
@@ -16,6 +18,8 @@ quotient-volume comaps. A finite physical application constructs this
 interval interface from actual matching continuation; it cannot assume
 this interface in place of the needed physical construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,7 +115,6 @@ theorem OriginalIntervalTransition.source_ae_eq_preimage_target
     exact e.map_source source
   · intro target
     change alexanderCollisionQuotientRealTimeFlow hε (b - a) q ∈ e.target at target
-    change q ∈ e.source
     have actual := physical.symm.eq_quotientFlow_of_mem
       (alexanderCollisionQuotientRealTimeFlow hε (b - a) q) imageCore target
     have inverse : e.symm (alexanderCollisionQuotientRealTimeFlow hε (b - a) q) = q := by

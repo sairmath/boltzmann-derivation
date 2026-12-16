@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
 
 /-!
 # Exact saved fixed endpoint of original cut records
@@ -12,6 +14,8 @@ comparison with actual main actions retains the complete dependent reader
 pair and filters only genuine empty bookkeeping actions. This is an
 identity of actual endpoints, not merely equality of remaining atom sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,11 +89,11 @@ theorem section15TraceFixedEndpoint_eq_mainReaders (M : RawIncidence)
   | cons op rest ih =>
     by_cases empty : op.atoms = ∅
     · simp only [List.filter_cons, empty, ne_eq, not_true_eq_false, decide_false,
-        Bool.false_eq_true, if_false, toyCutMainActionsReaders]
+        Bool.false_eq_true, ite_false, toyCutMainActionsReaders]
       exact ih S current wf stateMap reader
-    · simp only [List.filter_cons, decide_eq_true empty, if_true,
+    · simp only [List.filter_cons, decide_eq_true empty, ite_true,
         section15GrowthOriginalRecords, section15TraceFixedEndpoint,
-        toyCutMainActionsReaders, if_neg empty]
+        toyCutMainActionsReaders, ite_eq_right empty]
       exact ih (S \ op.atoms)
         (current.toyCutOutput wf (M.toyCutStateSelection S stateMap op.atoms) false)
         (current.toyCutOutput_wellFormed wf (M.toyCutStateSelection S stateMap op.atoms) false)

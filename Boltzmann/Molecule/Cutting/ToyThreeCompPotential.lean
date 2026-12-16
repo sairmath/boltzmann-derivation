@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyComponentMerge
-import Boltzmann.Molecule.Cutting.ToyThreeClosure
+module
+
+public import Boltzmann.Molecule.Cutting.ToyComponentMerge
+public import Boltzmann.Molecule.Cutting.ToyThreeClosure
 
 /-!
 # Model II: retained components and insertion of new degree-three atoms
@@ -8,6 +10,8 @@ The retained family is the literal set of complement components having at
 least two degree-three atoms after the connected closure cut. Component
 counts are taken only after the actual carrier maps have been proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

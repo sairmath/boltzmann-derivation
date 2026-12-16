@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop122
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122
 
 /-!
 # Definition 8.16 and Remark 8.17: ordering the components after cutting
@@ -127,6 +129,8 @@ statement: when the highest atom `p1` of `A ∩ σ` is also the lowest atom `n-`
 conclusion the paper draws from the mapping -- that all the `ze` along `σ`
 coincide -- is insensitive to which port of `σ ∩ A` is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

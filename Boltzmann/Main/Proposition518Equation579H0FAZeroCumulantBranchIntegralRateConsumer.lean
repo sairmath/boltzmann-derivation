@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold
 
 /-!
 # Termwise integration of the canonical-`H0` `f^A(0)` cumulant majorant
@@ -47,6 +49,8 @@ combinatorial power bound is constructed.  The module proves neither equation
 zero-time correlation bound, or an epsilon threshold or rate from the paper
 data, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 
@@ -328,7 +332,7 @@ private theorem filteredBranchIntegrand_nonnegative
         (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F = H0
     · simp only [equation579H0FAZeroFilteredBranchIntegrand, hH0,
-        dif_pos, hretained]
+        dite_eq_left, hretained]
       exact retainedBranchIntegrand_nonnegative
         h316 sources H0 hH0 H1 F hretained z
     · simp [equation579H0FAZeroFilteredBranchIntegrand, hH0,
@@ -355,7 +359,7 @@ private theorem layerZeroMajorant_eq_sum_filteredBranches
   apply Finset.sum_congr rfl
   intro H0 hH0mem
   have hH0 : H0.1.Nonempty := (Finset.mem_filter.mp hH0mem).2
-  rw [equation579AllH0FAZeroCumulantMoleculeMajorant, dif_pos hH0]
+  rw [equation579AllH0FAZeroCumulantMoleculeMajorant, dite_eq_left hH0]
   unfold equation579H0FAZeroCumulantMoleculeMajorant
     equation579H0RetainedMoleculeInitialLinkFactorSum
   simp_rw [Finset.mul_sum]
@@ -435,7 +439,7 @@ private theorem lintegral_filteredBranch_le_boundTerm
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-  · rw [if_pos hretained]
+  · rw [ite_eq_left hretained]
     have heq :
         equation579H0FAZeroFilteredBranchIntegrand
             data sources H0 H1 F =
@@ -446,7 +450,7 @@ private theorem lintegral_filteredBranch_le_boundTerm
         hretained]
     rw [heq]
     exact certificate.branch_lintegral_le H0 hH0 H1 F hretained
-  · rw [if_neg hretained]
+  · rw [ite_eq_right hretained]
     simp [equation579H0FAZeroFilteredBranchIntegrand, hH0,
       hretained]
 

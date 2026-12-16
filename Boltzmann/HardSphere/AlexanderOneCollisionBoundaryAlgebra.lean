@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionRealization
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionRealization
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
 
 /-!
 # Raw contact-root algebra, including the zero backward root
@@ -16,6 +18,8 @@ identity needed to compare incoming and outgoing representatives of the same
 ordinary collision class.  No trajectory, quotient openness, or branch-domain
 membership is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

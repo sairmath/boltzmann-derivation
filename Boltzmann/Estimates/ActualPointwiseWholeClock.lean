@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFeedbackWholeClock
+module
+
+public import Boltzmann.Estimates.ActualFeedbackWholeClock
 
 /-!
 # Pointwise native-to-whole feedback clock recombination
@@ -17,6 +19,8 @@ the same throughout. No whole-clock conclusion or independence law is
 assumed, and empty retained or omitted atom carriers are allowed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

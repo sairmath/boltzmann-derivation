@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeBranchOrderFiber
-import Mathlib.Data.Finset.NatAntidiagonal
+module
+
+public import Boltzmann.Molecule.Section14TreeBranchOrderFiber
+public import Mathlib.Data.Finset.NatAntidiagonal
 
 /-! # Proposition 14.4: the actual class bijection organized by child orders -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

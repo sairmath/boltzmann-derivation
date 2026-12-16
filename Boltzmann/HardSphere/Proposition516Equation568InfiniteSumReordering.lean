@@ -1,6 +1,11 @@
-import Boltzmann.HardSphere.Proposition516Equation567ActualLabelAllocationCancellation
-import Mathlib.Data.Fintype.Option
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation567ActualLabelAllocationCancellation
+public import Mathlib.Data.Fintype.Option
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -125,7 +130,7 @@ theorem proposition516Equation568_finiteComponent_tsum_product_of_summable_norm
   have hP : P Component := by
     apply Fintype.induction_empty_option (P := P)
     · intro source target _ equivalence sourceLaw
-      letI : Fintype source := Fintype.ofEquiv target equivalence.symm
+      let : Fintype source := Fintype.ofEquiv target equivalence.symm
       intro Size term hsummable
       let choiceEquiv := Equiv.piCongrLeft Size equivalence
       let sourceTerm : ∀ component : source, Size (equivalence component) → ℝ :=

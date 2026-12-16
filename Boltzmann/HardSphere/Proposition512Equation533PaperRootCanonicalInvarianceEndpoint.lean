@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation533PaperRootConcreteMajorantEndpoint
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst
-import Boltzmann.HardSphere.Definition537OrderPreservingSourceInvariance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PaperRootConcreteMajorantEndpoint
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst
+public import Boltzmann.HardSphere.Definition537OrderPreservingSourceInvariance
 
 /-!
 # Equation (5.33) at one paper root from canonical data and the 5.7(2c) invariance
@@ -24,6 +26,8 @@ least as strong as the old one; every regular premise is carried through
 verbatim, and Proposition 5.12 is not made unconditional.  The invariance is
 still a visible named assumption and is not proved anywhere.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

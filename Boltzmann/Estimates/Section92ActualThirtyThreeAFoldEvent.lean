@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
-import Boltzmann.Molecule.ActualTopCNativeAngular
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEvent
+public import Boltzmann.Molecule.ActualTopCNativeAngular
 
 /-!
 # The canonical C `{3}` kept step with an event indicator
@@ -36,6 +38,8 @@ state-uniform bound `canonicalEventMass ≤ K` into HUB's per-node format.
 Nonclaims: no estimate of the event mass (the tube estimate), no choice of
 `E`, no whole-word fold or rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -786,7 +790,7 @@ theorem measurable_bottomChartChild {d : ℕ}
       definition73BottomSeed ((bottomSplit d (Fixed).incidence).symm
         (fixed, fun _ : ComplementBottomEdge (Fixed).incidence => partner theta))) :=
     measurable_definition73BottomSeed.comp ((bottomSplit d (Fixed).incidence).symm.measurable.comp
-      (measurable_const.prodMk (measurable_pi_lambda _ fun _ => hpartner)))
+      (measurable_const.prodMk (Measurable.of_eval fun _ => hpartner)))
   have houtput : Measurable (fun theta : ActualNormalThreeAngularChart.AngularVariables d =>
       (definition73SerialOutput ((Fixed).incidence.atomKind atom) epsilon
         (theta.1, (anchor, partner theta)), theta.1)) :=
@@ -832,7 +836,7 @@ theorem measurable_topChartChild {d : ℕ}
         (generalCutOutputData_wellFormed data wf S false).linePathWellFormed => partner theta)
   have htop : Measurable top :=
     (topSplit (generalCutOutputData_wellFormed data wf S false).linePathWellFormed).symm.measurable.comp
-      (measurable_const.prodMk (measurable_pi_lambda _ fun _ => hpartner))
+      (measurable_const.prodMk (Measurable.of_eval fun _ => hpartner))
   have hlines : Measurable (fun theta : ActualNormalThreeAngularChart.AngularVariables d =>
       Function.update (Function.update (top theta) owners.1 (output theta).1)
         owners.2 (output theta).2) := by fun_prop

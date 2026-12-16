@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.Cutting.ToyCutRawSerial
-import Boltzmann.Molecule.Section15ComponentQualification
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.Cutting.ToyCutRawSerial
+public import Boltzmann.Molecule.Section15ComponentQualification
 
 /-!
 # No repeated ov-segments in the actual marked free cut
@@ -16,6 +18,8 @@ Relining preserves all local serial pairs, and restriction to complete cut
 components preserves NoTwo without a C-only hypothesis.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
-import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapes
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ARepairNativeTree
+public import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapes
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
 
 /-!
 # Native classification of the constructed optional A-repair outputs
@@ -13,6 +15,8 @@ native NormalTwo. The FIRST good test uses the complete supplied native
 prior list, not the empty list. Input invariants exclude hidden empty-end
 components, and NoTwo is retained in the native qualification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeFreeSpine
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
+module
+
+public import Boltzmann.Molecule.ActualNativeFreeSpine
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
 
 /-!
 # Actual selected normal-three extraction through kept native spine nodes
@@ -18,6 +20,8 @@ telescoped away. Empty components and signed clocks remain in the same Q.
 This is arbitrary separated selection on the existing O free spine, not a
 new mixed normal prefix, general C/fixed-subtree coverage, or full (9.66).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -217,7 +221,7 @@ instance sFinite_selectedAngleMeasure (mask : Mask spine) (d : ℕ) :
   | sameSideTwo _ _ _ _ _ _ ih => exact ih
   | mixedTwo _ _ _ _ _ _ _ _ _ _ _ ih => exact ih
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

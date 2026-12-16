@@ -1,4 +1,6 @@
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Compose exact event transports without losing radial factors
@@ -13,6 +15,8 @@ radial factors with their original values; it is NOT assumed here.
 The two displayed local transport laws remain explicit inputs to this
 composition lemma, not unproved actual source laws or a paper endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
+module
+
+public import Boltzmann.Molecule.Section14FixedTopBottomPeelGeometry
 
 /-!
 # The parentless fixed cut at every top configuration
@@ -26,6 +28,8 @@ backward law at the leaf's copy phases (`bottomPeelFiber`); the order is the
 reverse of the cut order, which the assembly undoes by a Tonelli swap and the
 single-atom Liouville identity. Every fixed tuple is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,7 +82,7 @@ local notation "fixedPath" =>
 
 variable {d : ℕ}
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -201,7 +205,7 @@ def copyPhases (parentless : Parentless data site)
 
 theorem measurable_copyPhases (parentless : Parentless data site) :
     Measurable (copyPhases (d := d) data wf site parentless) :=
-  measurable_pi_lambda _ fun _ => (measurable_pi_apply _).comp measurable_fst
+  Measurable.of_eval fun _ => (measurable_pi_apply _).comp measurable_fst
 
 /-! ## Phases of the new tops and of the copies -/
 

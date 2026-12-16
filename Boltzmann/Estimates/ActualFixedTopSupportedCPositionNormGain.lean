@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCPositionNormGain
 
 /-!
 # Supported original C position tests and their SAME sharp own norm
@@ -23,6 +25,8 @@ is supplied. This is the position-supported continuous compact sharp-input
 subclass, not an O result, all alternatives of (9.14), arbitrary measurable
 physical Q, a profile law, unrestricted Delta or full P9.2/Section6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

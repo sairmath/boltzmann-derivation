@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalProfileSourceLimit
-import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
-import Boltzmann.Molecule.ActualTerminalNormalization
+module
+
+public import Boltzmann.Molecule.ActualTerminalProfileSourceLimit
+public import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
+public import Boltzmann.Molecule.ActualTerminalNormalization
 
 /-!
 # Independently normalized actual complete-terminal profile pairing
@@ -20,6 +22,8 @@ This is the compact-test normalized common-limit consumer, not an equality
 of positive-scale profiles with a singular source, indicator convergence,
 canonical native terminal-kernel alignment or full Proposition 8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

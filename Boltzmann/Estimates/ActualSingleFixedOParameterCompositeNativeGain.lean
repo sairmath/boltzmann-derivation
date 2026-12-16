@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Estimates.ActualFixedTopOCompositeFiberParameterNormGain
-import Boltzmann.Estimates.ActualOCompositeWeakEventGain
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Estimates.ActualFixedTopOCompositeFiberParameterNormGain
+public import Boltzmann.Estimates.ActualOCompositeWeakEventGain
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 
 /-!
 # Actual whole-{3} O components with native fixed-dependent parameters
@@ -40,6 +42,8 @@ ambient norm, including zero. No ambient-AE restriction to a singular
 source, physical Delta, arbitrary Borel trace, profile convergence or
 full Proposition9.2/Section6 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -198,6 +202,9 @@ theorem exists_actual_joint_kernel_and_parameter_composite_sharp_gain
         exact Filter.Eventually.of_forall fun fixed => by
           simpa only [Real.norm_eq_abs, Kernel.comap_apply] using
             (facts.2.2.1 (chart fixed)).2
+        exact Measurable.aestronglyMeasurable (by
+          simpa only [Function.comp_def, Kernel.comap_apply] using
+            facts.2.1.comp chart.measurable)
   · let chart := ActualSingleFixedNativeChart.fixedBottomChart
       atom presentations fixed_shape d
     let source := (retainedFixedBottomKernel (d := d) schedule presentations epsilon).comap
@@ -261,7 +268,7 @@ theorem exists_actual_joint_kernel_and_parameter_composite_sharp_gain
             have allowed := (support state original timeMember).2
             rw [readback] at allowed
             have member : state ∈ event := by
-              simpa only [event, ActualOCompositeWeakEvent.event, Set.mem_setOf_eq,
+              simpa only [event, ActualOCompositeWeakEvent.event, Set.mem_ofPred_eq,
                 ActualOCompositeWeakEvent.legalPair, externalOrder] using allowed
             exact Set.indicator_of_mem member sharpQ
           · have zero : sharpQ state = 0 := not_ne_iff.mp nonzero
@@ -286,7 +293,7 @@ theorem exists_actual_joint_kernel_and_parameter_composite_sharp_gain
       have bounded : eLpNorm output ∞
           (volume : Measure (Definition73FixedPhaseConfiguration d target.incidence)) ≤
             ENNReal.ofReal (gain * B) := by
-        rw [eLpNorm_exponent_top]
+        rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
         apply eLpNormEssSup_le_of_ae_bound
         exact Filter.Eventually.of_forall fun fixed => by
           simpa only [Real.norm_eq_abs] using (pointwise fixed).2

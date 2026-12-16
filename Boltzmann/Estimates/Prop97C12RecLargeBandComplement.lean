@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeTailComponentBudget
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Estimates.Prop1213ActualThinConvexity
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeTailComponentBudget
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Estimates.Prop1213ActualThinConvexity
 
 /-!
 # The complement of a marked union in a thin band (cc, P12.11 / P12.5)
@@ -35,6 +37,8 @@ selected components of a single original layer.
 
 Nonclaims: no Word, goodness or payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

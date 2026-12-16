@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ParameterizedSpatialDerivative
-import Boltzmann.Estimates.SpatialGradientAE
-import Boltzmann.Kinetic.IntervalClassicalSolution
+module
+
+public import Boltzmann.Estimates.ParameterizedSpatialDerivative
+public import Boltzmann.Estimates.SpatialGradientAE
+public import Boltzmann.Kinetic.IntervalClassicalSolution
 
 /-!
 # A same-density time-joint measurable spatial gradient field
@@ -21,6 +23,8 @@ everywhere differentiability, new density witness, gradient Bol-norm estimate,
 or differentiated collision/Duhamel equation. No claim is made about the
 gradient interpretation of the field at nondifferentiable spatial points.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

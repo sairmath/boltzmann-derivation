@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveComplete
 
 /-!
 # Equation (12.26) for the actual original Stage 5 branch
@@ -9,6 +11,8 @@ original layer full-component bounds imply the gain inequality, under the
 explicit constant hierarchy. The produced tally and physical lower Run
 are retained; no final good count, Four count or equation is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

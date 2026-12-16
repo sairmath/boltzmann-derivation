@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedUnionClassAllocation
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ActualNestedUnionClassAllocation
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # The actual child canonical class of a newly affected original class
@@ -15,6 +17,8 @@ classes retain their existing nested-chain treatment. No edge class is
 discarded globally, no original fixed phase is changed, and no chain-source
 measure identity or P8.18 conclusion is asserted by this finite geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

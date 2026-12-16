@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73PrintedVectorResidual
-import Mathlib.Topology.Algebra.Module.Determinant
+module
+
+public import Boltzmann.Molecule.Definition73PrintedVectorResidual
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # The exact linear phase block of the printed vector residual
@@ -24,6 +26,8 @@ Jacobian, claim ambient volume preservation for a radius map, or identify
 the global associated Delta product. Every real diameter and time, and
 every natural dimension including zero, are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

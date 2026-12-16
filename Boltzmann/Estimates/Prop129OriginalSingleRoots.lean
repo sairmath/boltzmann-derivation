@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop129ActualSingleRootBudget
-import Boltzmann.Estimates.Prop129ClosedPrefixCycles
-import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
-import Boltzmann.Molecule.Section10.ExactConnectionAlternative
+module
+
+public import Boltzmann.Estimates.Prop129ActualSingleRootBudget
+public import Boltzmann.Estimates.Prop129ClosedPrefixCycles
+public import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
+public import Boltzmann.Molecule.Section10.ExactConnectionAlternative
 
 /-!
 # Original exact F membership eliminates the original single-root term
@@ -12,6 +14,8 @@ conditions via the proved connection and component-cycle readers. Then
 the SAME actual O-prefix has at most two graph single roots per actual
 deleted atom. No original vanishing or exception count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

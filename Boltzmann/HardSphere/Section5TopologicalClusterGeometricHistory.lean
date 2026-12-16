@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5TopologicalDeletedReduction
-import Boltzmann.HardSphere.Section5PhysicalCreatedComponentCaps
-import Boltzmann.HardSphere.Section5TopologicalClusterSubsystem
-import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
-import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.HardSphere.Section5PhysicalCreatedClusterProductCoordinates
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalDeletedReduction
+public import Boltzmann.HardSphere.Section5PhysicalCreatedComponentCaps
+public import Boltzmann.HardSphere.Section5TopologicalClusterSubsystem
+public import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
+public import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.HardSphere.Section5PhysicalCreatedClusterProductCoordinates
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
 
 /-!
 # Closed geometric history on the original body cluster factor
@@ -17,6 +19,8 @@ cluster is an isolated actual T subsystem, where that gate produces the
 collision. Local uniqueness identifies the geometric path on CLOSED time.
 The full weight, O indexing and AL(F) factors are separate consumers.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -232,7 +236,7 @@ theorem ae_canonicalClusterSupport_geometric_history
     (chart : Definition51FullConfiguration d N → Configuration d M.molecule.data.incidence.lineCount)
     (chartLine : ∀ initial line, chart initial (Identity.equivFin line) =
       initial ⟨M.molecule.labels line, bounds line⟩)
-    (preserving : Measure.QuasiMeasurePreserving chart volume volume)
+    (preserving : MeasureTheory.QuasiMeasurePreserving chart volume volume)
     (caps : (deleted.target.incidence.lineCollisionGraph deleted.wellFormed.atomsHaveTwoBottomPorts).Section4ComponentCaps Lambda Gamma) :
     let boundary := definition57ExactCanonicalCarrierBoundary_of_labels M deleted bounds M.molecule.labels.injective
     ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,

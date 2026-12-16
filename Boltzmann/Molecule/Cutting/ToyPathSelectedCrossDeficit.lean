@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateTotalCrossDeficit
-import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateTotalCrossDeficit
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
 
 /-!
 # All original cross bonds at the actual successive layer choices
@@ -13,6 +15,8 @@ source-realization theorem; it changes no atom, edge, label, or scalar.
 This is an incidence conclusion, not a claim of nonzero physical operator
 contribution. It supplies no new upper atom on the counted root continuations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

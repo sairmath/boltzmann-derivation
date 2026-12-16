@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualSameSideTwoNativeSource
-import Boltzmann.Molecule.ActualNormalThreeNativeSource
-import Boltzmann.Molecule.ActualGeneralFreeFullness
-import Boltzmann.Molecule.ActualMixedTwoFactoryConsumer
-import Boltzmann.Molecule.Definition818ActualProfileCutTree
-import Mathlib.Probability.Kernel.Composition.Prod
+module
+
+public import Boltzmann.Molecule.ActualSameSideTwoNativeSource
+public import Boltzmann.Molecule.ActualNormalThreeNativeSource
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
+public import Boltzmann.Molecule.ActualMixedTwoFactoryConsumer
+public import Boltzmann.Molecule.Definition818ActualProfileCutTree
+public import Mathlib.Probability.Kernel.Composition.Prod
 
 /-!
 # Actual finite free-spine composition of native O fixed children
@@ -21,6 +23,8 @@ epsilon and tests. Measure.bind retains zero and infinite masses without a
 probability premise. This does not prove arbitrary canonical-word coverage,
 general C/fixed-child iteration, or full P8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -181,12 +185,12 @@ private def sideKernel (data : MoleculeData) (wf : data.WellFormed)
       (canonicalSchedule wf) presentations epsilon).comap
       (fun (fixed : Definition73FixedPhaseConfiguration d data.incidence)
         (edge : FixedBottomEdge data.incidence) => fixed ⟨edge.1.val, edge.property⟩)
-      (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+      (Measurable.of_eval fun _ => measurable_pi_apply _)
   | .top => (retainedFixedTopKernel (d := d) (canonicalSchedule wf) wf.linePathWellFormed
       presentations epsilon).comap
       (fun (fixed : Definition73FixedPhaseConfiguration d data.incidence)
         (edge : FixedTopEdge data.incidence) => fixed ⟨edge.1.val, edge.property⟩)
-      (measurable_pi_lambda _ fun _ => measurable_pi_apply _)
+      (Measurable.of_eval fun _ => measurable_pi_apply _)
 
 private theorem sideKernel_sfinite (data : MoleculeData) (wf : data.WellFormed)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)

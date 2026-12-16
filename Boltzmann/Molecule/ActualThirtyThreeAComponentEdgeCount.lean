@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
+module
+
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
 
 /-!
 # Seven original edges in an actual complete {33A} component
@@ -22,6 +24,8 @@ added. All unselected original components, including isolated empty
 edges, remain untouched. This is a structural premise-removal result,
 not an analytic estimate, cutting algorithm or physical Delta assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

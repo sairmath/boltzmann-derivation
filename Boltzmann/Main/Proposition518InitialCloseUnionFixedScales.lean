@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518InitialCapLog
-import Boltzmann.Main.Proposition518InitialCloseUnion
+module
+
+public import Boltzmann.Estimates.Proposition518InitialCapLog
+public import Boltzmann.Main.Proposition518InitialCloseUnion
 
 /-!
 # Fixed-scale A0-to-B0 initial close-union endpoint
@@ -29,6 +31,8 @@ not the inequality printed after equation (5.81), does not repair that
 inequality, and proves neither a forest or cumulant estimate, Proposition
 5.18, nor a zero-time correlation rate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CoherenceDerivation
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CoherenceDerivation
 
 /-!
 # Wiring the uniform equation-(5.10) family into the factorized realization
@@ -18,6 +20,8 @@ equation-(5.10) carrier boundaries, their ambient coherence, a global
 transport realizations, and their flow-map conjugacy.  No inhabitant of
 any of these is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

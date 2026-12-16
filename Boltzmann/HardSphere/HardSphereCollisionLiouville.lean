@@ -1,7 +1,9 @@
-import Boltzmann.Basic.Measure
-import Boltzmann.HardSphere.Collision
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Basic.Measure
+public import Boltzmann.HardSphere.Collision
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # The collision reflection preserves phase-space volume
@@ -18,6 +20,8 @@ full configuration is a skew product over the identity on positions and is
 again measure preserving.  This is the second building block of Liouville's
 theorem for the hard-sphere flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -163,7 +167,7 @@ theorem measurable_velocityReflection (i j : Fin N) (ω : Boltzmann.Velocity d) 
     have hproj : Measurable fun w : Fin N → Boltzmann.Velocity d => (w i, w j) :=
       (measurable_pi_apply i).prodMk (measurable_pi_apply j)
     exact (measurable_collisionMap_fixedNormal ω).comp hproj
-  refine measurable_pi_lambda _ fun k => ?_
+  refine Measurable.of_eval fun k => ?_
   unfold velocityReflection
   split_ifs
   · exact hpair.fst
@@ -210,7 +214,7 @@ theorem measurable_uncurry_velocityReflection (i j : Fin N)
       (((measurable_pi_apply i).comp measurable_snd).prodMk
         ((measurable_pi_apply j).comp measurable_snd)).prodMk (hnormal.comp measurable_fst)
     exact measurable_collisionMap.comp hproj
-  refine measurable_pi_lambda _ fun k => ?_
+  refine Measurable.of_eval fun k => ?_
   unfold velocityReflection
   dsimp only [Function.uncurry]
   split_ifs

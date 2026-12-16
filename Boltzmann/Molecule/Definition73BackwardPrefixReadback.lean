@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # Every actual backward fiber reads back its supplied live configuration
@@ -22,6 +24,8 @@ acceptance or fixed-bottom conditioning is assumed. The derived live marginal
 is a Dirac weighted by the ACTUAL backward-fiber mass, including zero and
 infinite mass; it is not asserted to be a probability measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -178,6 +182,14 @@ theorem backwardPrefixKernel_ae_live_readback
   induction count with
   | zero =>
     intro hcount top
+    letI : StandardBorelSpace (PhasePoint d) := inferInstance
+    letI : StandardBorelSpace (Definition73LocalPhaseTimeOutput d) :=
+      StandardBorelSpace.prod
+    letI : StandardBorelSpace (Definition73BottomEndPhaseConfiguration d M) :=
+      StandardBorelSpace.pi_countable
+    letI : StandardBorelSpace (Fin 0 → Definition73LocalPhaseTimeOutput d) :=
+      StandardBorelSpace.pi_countable
+    haveI : MeasurableSingletonClass (Definition73GrowingHistoryPrefix d M 0) := inferInstance
     rw [backwardPrefixKernel_zero, backwardPrefixZero, Kernel.deterministic_apply, ae_dirac_eq]
     exact actualZeroLive_backwardZeroHistory schedule hpath presentations hcount top
   | succ count ih =>

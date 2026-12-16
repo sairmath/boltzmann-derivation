@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
-import Boltzmann.Molecule.Definition93OrientedRecoveredInheritedBoundary
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
+public import Boltzmann.Molecule.Definition93OrientedRecoveredInheritedBoundary
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original velocity and time support for the distinct-layer incoming gain
@@ -26,6 +28,8 @@ This is a necessary support statement for the actual anchored regular
 source in the explicit oriented j=2 geometry, not an identity with the
 physical weak-contact indicator or a proof of all Proposition 9.3 cases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

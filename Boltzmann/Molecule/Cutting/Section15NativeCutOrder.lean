@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NativeProvenance
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeProvenance
 
 /-!
 # The literal free-before-fixed cut tree
@@ -9,6 +11,8 @@ both children. Leaf order is recursively free before fixed. This is not
 wall-clock scheduling order. The complete final fixed remainder remains
 the last leaf, even when a later theorem proves its component carrier empty.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -120,14 +124,13 @@ theorem section15NativeMainTree_leaves (M : RawIncidence) (allC : M.IsCMolecule)
   | nil => rw [section15NativeMainTree, Section15NativeCutTree.leaves, toyCutMainActionsReaders]; rfl
   | cons op rest =>
       by_cases empty : op.atoms = ∅
-      · rw [section15NativeMainTree, if_pos empty, toyCutMainActionsReaders, if_pos empty]
+      · rw [section15NativeMainTree, ite_eq_left empty, toyCutMainActionsReaders, ite_eq_left empty]
         exact M.section15NativeMainTree_leaves allC S data wf stateMap rest source d reader
-      · rw [section15NativeMainTree, if_neg empty, Section15NativeCutTree.leaves,
+      · rw [section15NativeMainTree, ite_eq_right empty, Section15NativeCutTree.leaves,
           MoleculeData.section15NativeExecutionTree_leaves]
         erw [section15NativeMainTree_leaves]
-        rw [toyCutMainActionsReaders, if_neg empty]
+        rw [toyCutMainActionsReaders, ite_eq_right empty]
         simp only [MoleculeData.toyCutMacroExecutionReaders, List.append_assoc]
-        rfl
 termination_by ops.length
 
 end RawIncidence

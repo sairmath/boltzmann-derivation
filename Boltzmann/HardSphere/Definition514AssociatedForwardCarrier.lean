@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ProjectedAssociatedAdmissibility
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedAssociatedAdmissibility
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 
 /-!
 # Forward restriction of associated segment and piece carriers
@@ -14,6 +16,8 @@ The construction retains atom-free singleton segments and works at arbitrary
 positive physical layers.  It neither converts through the ordinary
 layer-one reduction nor asserts any event, operator, or integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

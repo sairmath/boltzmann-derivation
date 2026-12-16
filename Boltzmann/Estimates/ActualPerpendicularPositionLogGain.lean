@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
-import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
+public import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original C second-output position support and logarithmic gain
@@ -28,6 +30,8 @@ No other fixed orientation, O case, ambient singular-AE transport,
 unrestricted Delta or complete P9.2 is asserted. An epsilon-dependent tau
 requires a separate uniform bound before selecting one threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

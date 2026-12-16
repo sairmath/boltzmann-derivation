@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.HistoryOracleFirstLayerObstruction
+module
+
+public import Boltzmann.HardSphere.HistoryOracleFirstLayerObstruction
 
 /-!
 # Corrected positive first-layer reduction readback
@@ -8,6 +10,8 @@ positive reduction before tau used the erroneous lower bound ell*tau.
 Those claims are retired. The actual reduction now has one physical layer
 at every positive first-band query, including histories with collisions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
-import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
+public import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
+public import Mathlib.Analysis.Calculus.ParametricIntegral
 
 /-!
 # Genuine spatial differentiation of the physical collision integral
@@ -28,6 +30,8 @@ parameterized integral theorem then supplies an ACTUAL HasFDerivAt of the
 physical collision operator. No integral derivative, integrability, Picard
 convergence, evolved everywhere derivative or full (A.5) is assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

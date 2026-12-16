@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
-import Boltzmann.Estimates.OriginalComponentAllSerialCasesSignedOutput
+module
+
+public import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
+public import Boltzmann.Estimates.OriginalComponentAllSerialCasesSignedOutput
 
 /-!
 # Actual component signed output restricted to the literal nondegenerate event
@@ -19,6 +21,8 @@ This estimates only the explicitly restricted test. It does not assert
 that an algorithm selects the event, discard its complementary branch,
 or provide a profile or prescribed physical-fiber identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

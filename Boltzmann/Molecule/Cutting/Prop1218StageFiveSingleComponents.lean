@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentUp
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentUp
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
 
 /-!
 # Actual single-three-component finishing in the fixed Stage 5 carrier
@@ -9,6 +11,8 @@ meet the original component hull. Run the proved component UP phases and
 repeat. Actual component monotonicity keeps all cuts in the original hull;
 no unrelated original component is included by changing the working state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

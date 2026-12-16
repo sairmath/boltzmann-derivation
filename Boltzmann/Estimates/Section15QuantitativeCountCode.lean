@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeCountReader
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountReader
 
 /-!
 # Section 15 count, step S3: a reduced code that pays only for `ρ'` and `κ`
@@ -35,6 +37,8 @@ Nonclaims: no cardinality bound is proved in this module; nothing about
 Proposition 6.3, equation (3.20) or FRONT's positive-layer carrier is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -396,7 +400,7 @@ theorem slotOf_of_mem (line : decorated.molecule.data.incidence.Line)
     (member : line ∈ decorated.molecule.data.layers.linesCrossingAt
       (source.geometry.physicalLayer (proposition72LastLayer ell))) :
     slotOf source line = slotIndex (topSlot source ⟨line, member⟩) :=
-  dif_pos member
+  dite_eq_left member
 
 theorem slotOf_injOn :
     Set.InjOn (slotOf source)
@@ -613,7 +617,7 @@ private theorem slotOf_relabel (D : InitialGainMolecule)
   · have member' : line ∉ (relabelLines D σ).molecule.data.layers.linesCrossingAt
         (relabeled.geometry.physicalLayer (proposition72LastLayer ell)) := member
     unfold slotOf
-    rw [dif_neg member', dif_neg member]
+    rw [dite_eq_right member', dite_eq_right member]
 
 /-- Slot indices read only the molecule data, never the labels: the
 canonical representative has the same ones. -/
@@ -737,7 +741,7 @@ theorem canonicalIndexPairing_isolated :
       (isoLines decorated).image fun line =>
         (slotOf source line, decorated.molecule.labels (canonicalPerm source line)) := by
   unfold canonicalIndexPairing
-  rw [dif_pos (isoIndices_card_eq source)]
+  rw [dite_eq_left (isoIndices_card_eq source)]
   ext pair
   constructor
   · intro member

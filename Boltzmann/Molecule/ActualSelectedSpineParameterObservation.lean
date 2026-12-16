@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedSpineParameterReader
-import Boltzmann.Molecule.ActualSelectedSpineFluxObservation
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineParameterReader
+public import Boltzmann.Molecule.ActualSelectedSpineFluxObservation
 
 /-!
 # The selected parameter tuple in the same actual flux observation
@@ -15,6 +17,8 @@ reader, universal normal-dependent test, unweighted support, or general
 mixed-C terminal selection is asserted. The graph-complement corollary
 is an integrated weighted identity with its surface scalar retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

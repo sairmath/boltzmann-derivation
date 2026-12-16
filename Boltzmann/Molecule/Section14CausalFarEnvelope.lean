@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The actual 33A event as a causal local envelope
@@ -9,6 +11,8 @@ explicit indicator has no later-terminal dependence. It can therefore be
 retained while later variables are integrated, and is the test supplied
 to the actual 33A native gain for (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ private theorem measurableSet_nativeEvent :
   have allSpatial : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       (terminalData tree terminal).incidence | ∀ edge,
         ‖(state.1 edge).1 - centers edge‖ ≤ radius ∧ ‖(state.1 edge).2‖ ≤ speed} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     exact MeasurableSet.iInter spatial
   have phaseGap : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d
       (terminalData tree terminal).incidence =>
@@ -64,9 +68,9 @@ private theorem measurableSet_nativeEvent :
       (terminalData tree terminal).incidence |
       (terminalData tree terminal).layers.atomLayer F ≠ (terminalData tree terminal).layers.atomLayer G} := by
     by_cases same : (terminalData tree terminal).layers.atomLayer F = (terminalData tree terminal).layers.atomLayer G
-    · simp only [same, ne_eq, not_true_eq_false, Set.setOf_false]
+    · simp only [same, ne_eq, not_true_eq_false, Set.ofPred_false]
       exact MeasurableSet.empty
-    · simp only [same, ne_eq, not_false_eq_true, Set.setOf_true]
+    · simp only [same, ne_eq, not_false_eq_true, Set.ofPred_true]
       exact MeasurableSet.univ
   exact (((measurableSet_definition73RealAssociatedTimeDomain _ _).preimage measurable_snd).inter allSpatial).inter
     (layers.union ((measurableSet_le measurable_const phaseGap).union (measurableSet_le measurable_const timeGap)))
@@ -123,7 +127,7 @@ theorem le_envelope
     (state : Definition73AllEdgeRealAssociatedVariables d data.incidence) :
     |q state| ≤ envelope tree d terminal tau centers radius speed epsilon upsilon F G first second state := by
   by_cases nonzero : q state ≠ 0
-  · rw [envelope, if_pos ⟨support state nonzero, far state nonzero⟩]
+  · rw [envelope, ite_eq_left ⟨support state nonzero, far state nonzero⟩]
     exact bound state
   · rw [not_not] at nonzero
     rw [nonzero, abs_zero]

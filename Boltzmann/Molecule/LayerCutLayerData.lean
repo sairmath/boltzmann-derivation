@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
 
 /-!
 # Actual singleton layer data of the temporal cut
@@ -13,6 +15,8 @@ The raw initial-link count remains arbitrary. No target initial-link
 endpoint data, full target molecule, source representative qualification,
 or reverse gluing correspondence is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

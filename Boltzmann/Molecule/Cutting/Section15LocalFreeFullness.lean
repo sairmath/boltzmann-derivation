@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
 
 /-!
 # Exact local fullness of an actual free cut
@@ -11,6 +13,8 @@ atoms have no original fixed end. Neither ambient fullness nor a modified
 edge-form carrier is assumed. This criterion does not reduce every
 non-full input of Proposition 15.1 to the full case.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

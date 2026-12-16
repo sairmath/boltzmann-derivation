@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.FreeFlight
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.OvSegment
+module
+
+public import Boltzmann.HardSphere.FreeFlight
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.OvSegment
 
 /-!
 # Topological reduction of admissible trajectories
@@ -42,6 +44,8 @@ not an equivalence, and no overlap-surjectivity field is present.  The
 remark's existence and uniqueness theorem for the C-molecule reduction is a
 later construction theorem, not part of the definition packaged here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

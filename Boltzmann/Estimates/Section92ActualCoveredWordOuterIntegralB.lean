@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
-import Boltzmann.Estimates.Section92ActualWordVelocityImageB
-import Boltzmann.Molecule.ActualMixedClockPartnerVolume
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
+public import Boltzmann.Estimates.Section92ActualWordVelocityImageB
+public import Boltzmann.Molecule.ActualMixedClockPartnerVolume
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Original end radii and the same complete extended word's outer integral
@@ -61,6 +63,8 @@ Nonclaims: no sharp cost absorption, no velocity tail, no complete
 two-family rate, no producer of `ThirtyThreeBNodeMass`, and no
 `NoThirtyThreeB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -429,7 +433,7 @@ private theorem measurableSet_originalEndRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (originalEndRadiusSector (d := d) X) := by
   unfold originalEndRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -612,6 +616,7 @@ private theorem measurePreserving_wordPartnerCoordinatesB
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 private theorem actual_word_end_radius_outer_of_sector_boundB
     (output : PerLeafCore constants input) (leaf : Leaf output.word)
@@ -689,8 +694,8 @@ private theorem actual_word_end_radius_outer_of_sector_boundB
     funext obs
     by_cases inside : ∀ edge : ↥source.molecule.data.incidence.endEdges,
         ‖(obs.2.1 edge.1).2‖ ≤ X edge
-    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside]
-    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside, if_false]
+    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside]
+    · simp only [radiusSectorTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside, ite_false]
   suffices normalized :
       (∫⁻ theta, F theta ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
         C * Ybound * volume (ActualProjectedClockDomain.projectedDomain

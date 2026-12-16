@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OvSegment
+module
+
+public import Boltzmann.Molecule.OvSegment
 
 /-!
 # Bottom-to-top order on particle-line edges
@@ -12,6 +14,8 @@ The `LinePathWellFormed` certificate is essential: its nodup traversal of the
 complete edge fiber proves acyclicity and comparability.  The separate
 one-edge empty-line alternative contributes the unique position zero.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

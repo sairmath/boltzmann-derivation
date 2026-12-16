@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEndpoints
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeNodup
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldAtomNodup
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeSet
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEndpoints
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeNodup
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldAtomNodup
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeSet
 
 /-!
 # Equation (5.88): bounded full-fold traversal certificate
@@ -20,6 +22,8 @@ data, or equation (5.88).
 
 No pointwise conclusion is inferred from a length or cardinality identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

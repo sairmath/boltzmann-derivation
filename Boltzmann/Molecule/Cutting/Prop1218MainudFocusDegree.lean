@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudHighestCycle
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudHighestCycle
 
 /-!
 # Frozen MAINUD focus geometry limits all later highest degrees
@@ -9,6 +11,8 @@ so the selected degree is at most three. A surviving anchor is necessarily
 the highest choice; after the first choice, no phase can spend a second
 anchor contribution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

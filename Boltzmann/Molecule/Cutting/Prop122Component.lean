@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.UpSigmaComponent
+module
+
+public import Boltzmann.Molecule.Cutting.UpSigmaComponent
 
 /-!
 # Proposition 12.2(3)–(4) on one cyclic component of a full molecule
@@ -18,6 +20,8 @@ equation (12.1) on `W` (`UpSigmaComponent`), the `{4}` count on `W`, and the
 splitting argument of `Prop122Four` with the creators of the two fixed ends of
 the first `{33A}` piece inside `W`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -265,7 +269,7 @@ theorem exists_fixingDataIn (M : RawIncidence) (hpath : M.LinePathWellFormed)
     omega
   have hnot33 : ¬ (A ⊆ W ∧ M.PieceIsThirtyThree stj.remaining A) := by
     intro h
-    rw [if_pos h] at hcount
+    rw [ite_eq_left h] at hcount
     omega
   have hno2j := hrun₁.noDegreeTwoIn_final M hpath hacyclic hreg htop hbottom h104 hW hinv₀ hmono₀
     hno2₀ hno33₁

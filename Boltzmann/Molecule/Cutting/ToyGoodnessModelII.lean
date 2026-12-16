@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
-import Boltzmann.Molecule.Cutting.ToyModelIIComplete
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+public import Boltzmann.Molecule.Cutting.ToyModelIIComplete
 
 /-!
 # Equation (11.9) with the literal goodness count
@@ -9,6 +11,8 @@ Their order and distinct carriers are unchanged. The lower support is read
 on the actual free-piece coordinates. All of the quantitative gain comes
 from the upper phase, so no additional lower goodness premise is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,8 +104,6 @@ theorem toy_equation1109_good_exists (M : RawIncidence)
         (M.toyFreePiece D).toyReverse.toyUpCount (M.toyFreePiece D).PieceIsFour lower +
           M.toyUpCount M.PieceIsFour (upper.map fun e => (e.1.up, e.2)) := by
       simp [toyModelIIOutputs, toyModelIIOutputFour, toyUpCount, List.filter_map, Function.comp_def]
-      apply congrArg₂ Nat.add <;> apply congrArg List.length <;> apply List.filter_congr <;>
-        intro entry _ <;> exact decide_eq_decide.mpr Iff.rfl
     rw [hfour, hlowerFour, hupperFour, Nat.add_zero]
   · have hupperCount := hupper.good_count_eq (Finset.empty_subset _) hgood
     have hle := M.toyModelIIOutputGoodThirtyThree_upper_le layers d epsilon support D lower upper

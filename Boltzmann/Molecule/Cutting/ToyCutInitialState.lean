@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
 
 /-! # The initial original-state correspondence
 
@@ -6,6 +8,8 @@ The initial fixed-state prototype enumerates every original atom and port
 and every incident edge. Its map back to the actual input is given by those
 original identities. Extra original empty edges remain in the actual input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

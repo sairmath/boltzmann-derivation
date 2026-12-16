@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
-import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.HardSphere.Definition53ComposedEdgeVirtualPhaseContact
-import Boltzmann.HardSphere.PenroseMolecules
+module
+
+public import Boltzmann.Molecule.IndependentRegularStateAtomContactNullity
+public import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.HardSphere.Definition53ComposedEdgeVirtualPhaseContact
+public import Boltzmann.HardSphere.PenroseMolecules
 
 /-!
 # Actual pair-composed edge pre-collisions are overlaps almost everywhere
@@ -20,6 +22,8 @@ discontinuities at that time. The existing exact pair-composed coordinate
 readers give a genuine overlap of the original displayed particle pair.
 No overlap, time separation, or velocity continuity is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

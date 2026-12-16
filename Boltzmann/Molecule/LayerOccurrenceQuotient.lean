@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerOccurrenceRelation
+module
+
+public import Boltzmann.Molecule.LayerOccurrenceRelation
 
 /-!
 # Complete arbitrary-target line recovery from the layer occurrence quotient
@@ -12,6 +14,8 @@ The exact F adapter uses its already stored all-line boundary. The literal
 label-kernel iff below is specific to this target's occurrence presentation,
 not to arbitrary equation-(5.87) source sequences or their kernels.
 -/
+
+@[expose] public section
 
 /-!
 Source: Definitions 3.1 and 3.18--3.20, printed pages 25--27 and

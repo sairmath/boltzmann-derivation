@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Definition511Bridge
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Definition511Bridge
 
 /-!
 # Strict retained fibers over Definition 5.11 toward equation (5.37)
@@ -21,6 +23,8 @@ claim about either projection.
 No identification with label subsets or molecule orbits, no label-placement
 cardinality, and no subset-term constancy is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

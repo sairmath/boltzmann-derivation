@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section14ActualSingleOInteraction
-import Boltzmann.HardSphere.Section5ActualEdgeContactMeasurability
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section14ActualSingleOInteraction
+public import Boltzmann.HardSphere.Section5ActualEdgeContactMeasurability
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
 
 /-!
 # Original single-O contacts in their actual physical input coordinates
@@ -14,6 +16,8 @@ gate producer then reads that interaction as the same closed-window
 physical contact event. Strict incoming contact and endpoint nullity are
 separate from this literal closed-window reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

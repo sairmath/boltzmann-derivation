@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeReconstructionIncidence
-import Boltzmann.Molecule.Section14TreeRawIsoExtension
+module
+
+public import Boltzmann.Molecule.Section14TreeReconstructionIncidence
+public import Boltzmann.Molecule.Section14TreeRawIsoExtension
 
 /-! # Proposition 14.4: actual original tree reconstruction and quotient injection -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

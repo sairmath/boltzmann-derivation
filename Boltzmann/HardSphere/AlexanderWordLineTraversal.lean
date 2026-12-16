@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderWordLineEnds
+module
+
+public import Boltzmann.HardSphere.AlexanderWordLineEnds
 
 /-!
 # Constructed complete paths of collision-word particle lines
@@ -8,6 +10,8 @@ edge and atom membership are proved by literal slot witnesses, and both
 lists are without repetitions. The empty-line case retains the particle's
 own empty edge. No path certificate or physical realization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

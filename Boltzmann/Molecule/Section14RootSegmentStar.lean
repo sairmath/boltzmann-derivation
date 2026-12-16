@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentLines
-import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentLines
+public import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 
 /-!
 # Original integration variables of the Section 14 root-segment split
@@ -10,6 +12,8 @@ an actual edge bijection, its native volume chart with unchanged clocks,
 and the unchanged integer-power prefactor of (7.6). It is the coordinate
 part of Point 4's source/output operator comparison, not that identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,13 +75,13 @@ def starEquiv : Definition73StarEdge M ≃ Definition73StarEdge (incidence root)
     · apply Subtype.ext
       change (starTarget root (starOriginal root ⟨_, star⟩)).val = _
       simp only [starOriginal, Equiv.symm_apply_apply, originalEdge, starTarget,
-        dif_neg original.property]
+        dite_eq_right original.property]
     · have bottom := (named_star_split root original side).mp star
       subst side
       apply Subtype.ext
       change (starTarget root (starOriginal root ⟨_, star⟩)).val = _
       simp only [starOriginal, Equiv.symm_apply_apply, originalEdge, starTarget,
-        dif_pos original.property]
+        dite_eq_left original.property]
 
 theorem star_card : (incidence root).starEdges.card = M.starEdges.card := by
   simpa only [fintypeCard_definition73StarEdge] using (Fintype.card_congr (starEquiv root)).symm

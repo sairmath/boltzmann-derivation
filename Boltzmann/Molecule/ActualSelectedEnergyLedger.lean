@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedSingletonSlots
-import Boltzmann.HardSphere.Collision
+module
+
+public import Boltzmann.Molecule.ActualSelectedSingletonSlots
+public import Boltzmann.HardSphere.Collision
 
 /-!
 # One simultaneous energy ledger for actual selected singletons
@@ -28,6 +30,8 @@ exploration cancellation, linear factorization or Proposition9.9 cover is
 asserted here. Velocity assignments may be arbitrary compatible terminal
 edge families; an actual original assignment is a later specialization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,9 +115,9 @@ theorem exists_selected_slots_and_energy_ledger
     rcases slots t with ⟨hSlot, fSlot, rSlot⟩
     rw [fSlot, hSlot, rSlot 0, rSlot 1]
     by_cases bottom : side t = .bottom
-    · simp only [if_pos bottom]
+    · simp only [ite_eq_left bottom]
       simpa only [add_comm] using localEnergy t
-    · simp only [if_neg bottom]
+    · simp only [ite_eq_right bottom]
       simpa only [add_comm] using (localEnergy t).symm
   calc
     (∑ t : ↥selected, ‖velocity t (F t).1‖ ^ 2) +

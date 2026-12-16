@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
-import Boltzmann.HardSphere.Section5RetainedOutputIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorOutputIntegrability
+public import Boltzmann.HardSphere.Section5RetainedOutputIntegrability
 
 /-!
 # Actual raw transfer L1 bounds for the original factorial tail series
@@ -9,6 +11,8 @@ premise. Exact positive-density integral laws then bound the original signed
 outputs. These bounds supply the norm majorants needed to reuse the actual
 Chapter 4 grand-canonical tail convergence.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

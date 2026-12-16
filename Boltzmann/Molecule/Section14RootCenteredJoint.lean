@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootCenteredPairings
+module
+
+public import Boltzmann.Molecule.Section14RootCenteredPairings
 
 /-!
 # Removing the root bump from the original joint pairings
@@ -8,6 +10,8 @@ phase volume. The same unit-mass root bump evaluates both original joint
 pairings at the prescribed root. No almost-everywhere boundary value is
 chosen. This supplies the joint-to-fixed-root step before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,11 +77,11 @@ theorem lintegral_centered_regular_joint {M : RawIncidence} {d : ℕ}
     _ = _ := by
       rw [lintegral_mul_const _ hbump.measurable.ennreal_ofReal, bumpMass, one_mul]
 
-private instance phaseVolume_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (d : ℕ) (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (d : ℕ) (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

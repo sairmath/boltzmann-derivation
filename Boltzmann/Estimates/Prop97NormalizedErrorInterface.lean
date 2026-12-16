@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!+# The error I2 contract for actual normalized candidates
 
@@ -15,6 +17,8 @@ candidate qualification and the original-whole-Q finite majorant.
 These declarations specify the requested interface. They supply neither
 normalization nor a class producer or uniform epsilon threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

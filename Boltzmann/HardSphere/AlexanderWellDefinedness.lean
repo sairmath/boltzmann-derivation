@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderGlobalConstruction
-import Boltzmann.HardSphere.AlexanderModifiedUniqueness
-import Boltzmann.HardSphere.AlexanderRegularRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderGlobalConstruction
+public import Boltzmann.HardSphere.AlexanderModifiedUniqueness
+public import Boltzmann.HardSphere.AlexanderRegularRealization
 
 /-!
 # Alexander well-definedness from actual hard-sphere trajectories
@@ -16,6 +18,8 @@ its history-reduction oracle. It proves dynamics for that exact supplied
 gate; it does not construct or validate the independent molecule-reduction
 oracle. This module proves Proposition 4.5(1), not all of Proposition 4.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

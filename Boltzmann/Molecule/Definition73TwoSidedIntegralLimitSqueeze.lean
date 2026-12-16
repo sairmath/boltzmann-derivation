@@ -1,4 +1,6 @@
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import Mathlib.Topology.Instances.Real.Lemmas
 
 /-!
 # A two-index cutoff squeeze for real integral limits
@@ -17,6 +19,8 @@ while the independent cutoff parameter is natural atTop. This abstract
 implication does not assert any source law or convergence of particular
 integrals: those hypotheses must be proved by the application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

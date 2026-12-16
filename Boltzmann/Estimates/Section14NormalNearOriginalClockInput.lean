@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14AllNormalOriginalInput
-import Boltzmann.Estimates.Section14NormalNearProjectedClockWord
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+module
+
+public import Boltzmann.Estimates.Section14AllNormalOriginalInput
+public import Boltzmann.Estimates.Section14NormalNearProjectedClockWord
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
 
 /-!
 # The SAME original supported input retains its selected near factors
@@ -11,6 +13,8 @@ causal near envelopes, then integrated on the SAME normal/near source
 word. Its original clock budget is retained with Two and selected-near
 atom labels omitted. Consumer: reserved near gains in14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -272,7 +276,7 @@ theorem section14_exactT_normal_near_original_clock_input
         exact bot_le
       · have originalClocks : state.2 ∈ definition73RealAssociatedTimeDomain data.layers tau := by
           by_contra outside
-          exact zero (by rw [MoleculeData.section14SubleadingInputQ, if_neg outside])
+          exact zero (by rw [MoleculeData.section14SubleadingInputQ, ite_eq_right outside])
         have maskOne : clockMask omitted state = 1 := Set.indicator_of_mem
           (show (fun atom : ↥((Finset.univ : Finset data.incidence.Atom) \ omitted) => state.2 atom.val) ∈
             ActualProjectedClockDomain.projectedDomain data.layers tau omitted from
@@ -429,7 +433,7 @@ theorem section14_exactT_normal_near_original_clock_input
     have aligned : assertion (two ∪ (∅ : Finset (TerminalComponent tree))) := by
       dsimp only [assertion, baseProductQ, clockMask]
       convert normalWord using 1 <;>
-        simp only [originalAtom, atom, Finset.notMem_empty, if_false, mul_one,
+        simp only [originalAtom, atom, Finset.notMem_empty, ite_false, mul_one,
           Finset.card_empty, pow_zero, one_mul, projectedDomain]
       all_goals with_unfolding_all rfl
     exact Eq.mp (congrArg assertion (Finset.union_empty two)) aligned

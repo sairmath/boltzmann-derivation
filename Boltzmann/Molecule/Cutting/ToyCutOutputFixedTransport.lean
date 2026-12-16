@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputFixed
-import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
-import Boltzmann.Molecule.Cutting.ToyCutIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFixed
+public import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+public import Boltzmann.Molecule.Cutting.ToyCutIncidence
 
 /-!
 # Current forms on the genuine fixed output
@@ -13,6 +15,8 @@ original `piecePortForm Aᶜ B` at its selected ports. The first free output
 is not an input to this second cut. This file proves local forms and
 shapes, not a complete multi-step molecule or link decomposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

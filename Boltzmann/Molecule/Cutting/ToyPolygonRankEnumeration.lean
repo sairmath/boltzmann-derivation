@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
-import Mathlib.Logic.Equiv.Fin.Rotate
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Explicit original-label enumeration for each polygon group
@@ -11,6 +13,8 @@ sorting. Its later identification with `Tuple.sort` requires the actual
 height and velocity inequalities. No equivalence is selected from matching
 cardinalities, and no physical rank assertion is made in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -60,14 +64,14 @@ theorem toyPolygonRankEnumeration_apply (m : ℕ) (group : Fin 4)
   unfold toyPolygonRankEnumeration
   dsimp only
   by_cases hgroup : group.val < 2
-  · rw [if_pos hgroup]
+  · rw [ite_eq_left hgroup]
     have hhalf : group.val / 2 = 0 := by omega
     rw [hhalf]
     simp only [toyPolygonBaseEnumeration, Equiv.coe_fn_mk]
     split_ifs <;> dsimp only
     · omega
     · rw [Nat.mod_eq_of_lt (show m + 1 + 0 + rank.val / 2 < 2 * m + 2 by omega)]
-  · rw [if_neg hgroup]
+  · rw [ite_eq_right hgroup]
     have hhalf : group.val / 2 = 1 := by omega
     rw [hhalf]
     rw [Equiv.trans_apply, finRotate_apply]
@@ -122,7 +126,7 @@ theorem toyPolygonRankEnumeration_odd_endpoints (m : ℕ) (hm : 2 ≤ m)
   · rw [toyPolygonRankEnumeration_apply]
     simp only [Fin.val_last]
     have hpar : (2 * m + 1) % 2 = group.val % 2 := by omega
-    rw [if_pos hpar]
+    rw [ite_eq_left hpar]
     omega
 
 end Boltzmann.Molecule

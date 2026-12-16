@@ -1,13 +1,15 @@
-import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
-import Boltzmann.Main.BlueprintActualZeroTimeForestSource
-import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
-import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
-import Boltzmann.HardSphere.Equation571InitialGainLinkForest
-import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
-import Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Molecule.Proposition325ParameterConstruction
+module
+
+public import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+public import Boltzmann.Main.BlueprintActualZeroTimeForestSource
+public import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+public import Boltzmann.HardSphere.Section5ActualInitialGainCumulantBound
+public import Boltzmann.HardSphere.Equation571InitialGainLinkForest
+public import Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
+public import Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Molecule.Proposition325ParameterConstruction
 
 /-!
 # The actual initial-series rate needed by I4
@@ -19,6 +21,8 @@ The finite expansion below integrates close factors with the existing
 ranked-forest theorem. No pointwise flow matching or Chapter 5 estimate is
 introduced as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -33,7 +37,7 @@ open scoped ENNReal NNReal BigOperators
 
 noncomputable section
 
-private instance zeroForestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
+instance zeroForestFintype (H : Finset ℕ) : Fintype (Equation571InitialGainForest H) :=
   Fintype.ofFinite _
 
 private def zeroClose {d : ℕ} (epsilon : ℝ) (left right : PhasePoint d) : ℝ≥0∞ :=
@@ -152,7 +156,7 @@ private theorem zeroInitialLink_le_near_add_far
       zeroClose epsilon left right + ENNReal.ofReal (initialLinkFarFactor d epsilon) := by
   rcases initialLinkDistanceFactor_satisfies_printed_relation boundary d epsilon
     (dist left.1 right.1) with ⟨near, equal⟩ | ⟨_, equal⟩
-  · rw [equal, ENNReal.ofReal_one, zeroClose, if_pos near]
+  · rw [equal, ENNReal.ofReal_one, zeroClose, ite_eq_left near]
     exact le_add_right le_rfl
   · rw [equal]
     exact le_add_left le_rfl
@@ -196,7 +200,7 @@ private theorem zeroInitialGainForest_lintegral_le
       ENNReal.ofReal_pow (initialLinkFarFactor_pos positive).le,
       ENNReal.ofReal_prod_of_nonneg (fun edge _ => (initialLinkDistanceFactor_pos (boundary edge) positive).le)]
     apply mul_le_mul' le_rfl
-    apply Finset.prod_le_prod'
+    apply Finset.prod_le_prod
     intro edge _
     rw [separation]
     exact zeroInitialLink_le_near_add_far positive (boundary edge) _ _
@@ -260,7 +264,7 @@ private theorem zeroNonemptyPowersetPolynomial_le
       intro selected included
       have notSelected : vertex ∉ selected :=
         fun member => absent ((Finset.mem_powerset.mp included) member)
-      rw [if_pos (Finset.insert_nonempty _ _), Finset.card_insert_of_notMem notSelected, pow_succ]
+      rw [ite_eq_left (Finset.insert_nonempty _ _), Finset.card_insert_of_notMem notSelected, pow_succ]
       exact mul_comm _ _
     rw [Finset.sum_powerset_insert absent, insertPart, Finset.card_insert_of_notMem absent]
     calc
@@ -413,12 +417,12 @@ private theorem zeroForestChoices_weighted_le (s : ℕ) (gain edge : ℝ≥0∞)
       targetWeight target ≤ gainWeight target.1 * edgeWeight target.2 +
         emptyGainWeight target.1 * nonemptyEdgeWeight target.2 := by
     by_cases hasGain : target.1.1.Nonempty
-    · simp only [targetWeight, hasGain, true_or, if_true, gainWeight, edgeWeight]
+    · simp only [targetWeight, hasGain, true_or, ite_true, gainWeight, edgeWeight]
       exact le_add_right le_rfl
     · have empty : target.1.1 = ∅ := Finset.not_nonempty_iff_eq_empty.mp hasGain
       simp only [targetWeight, empty, Finset.not_nonempty_empty, false_or,
-        Finset.card_empty, pow_zero, one_mul, gainWeight, if_false, emptyGainWeight,
-        if_true, nonemptyEdgeWeight, zero_mul, zero_add]
+        Finset.card_empty, pow_zero, one_mul, gainWeight, ite_false, emptyGainWeight,
+        ite_true, nonemptyEdgeWeight, zero_mul, zero_add]
       exact le_rfl
   have emptySum : (∑ selected, emptyGainWeight selected) = 1 := by
     let empty : labels.powerset := ⟨∅, by simp⟩
@@ -550,12 +554,12 @@ private theorem zeroForestMajorant_lintegral_le_weightedPolynomial
     apply Finset.sum_congr rfl
     intro H _
     by_cases nonempty : H.1.Nonempty
-    · simp only [nonempty, if_true, input, zeroGlobalForestInput, zeroTensor]
+    · simp only [nonempty, ite_true, input, zeroGlobalForestInput, zeroTensor]
       rw [Finset.mul_sum]
       apply Finset.sum_congr rfl
       intro forest _
       rfl
-    · simp only [nonempty, if_false, input, mul_zero, Finset.sum_const_zero]
+    · simp only [nonempty, ite_false, input, mul_zero, Finset.sum_const_zero]
   have termwise (choice : ZeroForestChoice s) :
       (∫⁻ z, input choice z) ≤
         if choice.1.1.Nonempty then
@@ -564,10 +568,10 @@ private theorem zeroForestMajorant_lintegral_le_weightedPolynomial
               ENNReal.ofReal (initialLinkFarFactor d epsilon)) ^ choice.2.pairs.card
         else 0 := by
     by_cases nonempty : choice.1.1.Nonempty
-    · simp only [input, nonempty, if_true]
+    · simp only [input, nonempty, ite_true]
       exact zeroInitialGainForest_lintegral_le positive dimension f0 spatial choice.2
         (zeroSubsetEmbedding choice.1) (fun _ => .near)
-    · simp only [input, nonempty, if_false, lintegral_zero]
+    · simp only [input, nonempty, ite_false, lintegral_zero]
       exact le_rfl
   calc
     _ = ∫⁻ z, ∑ choice : ZeroForestChoice s, input choice z := by

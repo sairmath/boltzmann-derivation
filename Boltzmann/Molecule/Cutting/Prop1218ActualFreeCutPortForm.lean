@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
 
 /-!
 # Actual selected free-cut port forms
@@ -12,6 +14,8 @@ The input can itself be an actual earlier cut output: its inherited ends
 already carry that history. This result does not identify standalone
 atom-free edges or transport a whole later operation sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

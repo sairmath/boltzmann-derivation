@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
-import Boltzmann.HardSphere.Section5FullRetainedExpansion
-import Boltzmann.HardSphere.Section5FullRetainedTailReindexing
+module
+
+public import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
+public import Boltzmann.HardSphere.Section5FullRetainedExpansion
+public import Boltzmann.HardSphere.Section5FullRetainedTailReindexing
 
 /-!
 # Legitimate integration of the actual complete retained expansion
@@ -14,6 +16,8 @@ bound, then the exact Definition-5.11 subset sums. The remaining producer
 of retained-term L1 and the infinite particle-number interchange are not
 asserted by this finite-sector consumer.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

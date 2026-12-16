@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73AssembledReductionRoundTrip
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
-import Boltzmann.Molecule.Definition75AllScheduleTimePartition
+module
+
+public import Boltzmann.Molecule.Definition73AssembledReductionRoundTrip
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+public import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 
 /-!
 # Exact actual-reduction bottom event on the no-tie domain
@@ -32,6 +34,8 @@ Existence of a trajectory with a reduction is not identification with the
 molecule-prescribed trajectory. This is neither that physical indicator
 nor the printed input-weight bridge, general O case, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

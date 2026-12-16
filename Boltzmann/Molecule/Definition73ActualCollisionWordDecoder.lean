@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CausalAtomDecoder
-import Boltzmann.Molecule.Definition317ActualChronologicalAtomReadiness
+module
+
+public import Boltzmann.Molecule.Definition317CausalAtomDecoder
+public import Boltzmann.Molecule.Definition317ActualChronologicalAtomReadiness
 
 /-!
 # Decode the actual intrinsic collision history into original atoms
@@ -26,6 +28,8 @@ zero and the empty atom/history carriers remain included. This establishes
 the finite causal decoder's actual-history correctness, not a replacement
 for the paper's semantic topological-reduction or governing oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

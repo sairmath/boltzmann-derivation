@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
-import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
-import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionTimeDomain
+module
+
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+public import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
+public import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionTimeDomain
 
 /-!
 # Genuine physical-initial genericity for every actual normalized reduction
@@ -29,6 +31,8 @@ or oracle identity, printed input-sign correction, or Proposition 7.5 is
 asserted. The physical O-event scalar corollary concerns precisely the
 original selected overlaps of each actual reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

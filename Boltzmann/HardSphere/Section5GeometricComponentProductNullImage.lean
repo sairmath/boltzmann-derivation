@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricComponentProduct
-import Boltzmann.HardSphere.Section5GeometricSourceNullImages
+module
+
+public import Boltzmann.HardSphere.Section5GeometricComponentProduct
+public import Boltzmann.HardSphere.Section5GeometricSourceNullImages
 
 /-!
 # Actual prescribed component products have null images
@@ -10,6 +12,8 @@ applies to each factor, including its stationary exceptional extension.
 Thus the product sends EVERY outer-null set to an outer-null set; no
 measurability, support or later integrability assumption is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

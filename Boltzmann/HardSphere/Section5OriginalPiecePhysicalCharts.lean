@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalPieceCutAllOHistory
-import Boltzmann.Molecule.Section5LayerCutPhysicalGate
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceCutAllOHistory
+public import Boltzmann.Molecule.Section5LayerCutPhysicalGate
 
 /-!
 # Exact particle charts from original pieces to the native C cut
@@ -12,6 +14,8 @@ with its ORIGINAL supplied labeling, using the literal count cast.
 No compatibility equation is assumed beyond the complete comparison's
 already proved line map. Empty lines and arbitrary original labels remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

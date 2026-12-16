@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
-import Boltzmann.Molecule.Cutting.SegmentCount
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
+public import Boltzmann.Molecule.Cutting.SegmentCount
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Section 15: literal bond transport through the actual cut-state map
@@ -12,6 +14,8 @@ literal bonds, since every target bond has a port and the port map is
 surjective. This proved fact, rather than an assumed source/target graph
 identification, supplies the actual macro graph transport needed by SELECT2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ActualFixedGoodPair
+module
+
+public import Boltzmann.Estimates.Section14ActualFixedGoodPair
 
 /-!
 # Pull the recorded original good pair through the actual fixed output
@@ -7,6 +9,8 @@ The exact remaining state and pair are lifted by the actual atom decoder.
 Existing shape and good-pair readers retain the original pair on the SAME
 image support. This is the recursive step used by the Section 14 far gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

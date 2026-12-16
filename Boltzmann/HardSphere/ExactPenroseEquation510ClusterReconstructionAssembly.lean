@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CMoleculeEdgeOnLine
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CMoleculeEdgeOnLine
 
 /-!
 # Conditional assembly of the canonical cluster reconstruction
@@ -17,6 +19,8 @@ Reconstructibility of every exact cluster follows conditionally, which is
 the first complete conditional inhabitant of the per-molecule
 equation-(5.10) carrier boundary layer.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

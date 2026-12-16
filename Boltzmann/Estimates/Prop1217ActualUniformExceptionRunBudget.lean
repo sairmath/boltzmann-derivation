@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
-import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
-import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
+public import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamily
+public import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
 
 /-!
 # SAME original family Runs on a whole physical cell
@@ -20,6 +22,8 @@ consumer reads the NEW corrected bad indices on its native cell and the
 literal original-state preimage of that cell. Empty original supports
 remain an explicit branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -232,7 +236,7 @@ theorem q1217_uniform_completed_original_family_choice13_run
       have hA : carrier c ∈ G := Finset.mem_image.mpr ⟨c, hc, rfl⟩
       have same : Classical.choose (owner (carrier c) hA) = c :=
         injective (Classical.choose_spec (owner (carrier c) hA)).2
-      simp only [Q, dif_pos hA, same]
+      simp only [Q, dite_eq_left hA, same]
     let f := fun A : Finset source.Atom => (Q A).fourCount
     let g := fun A : Finset source.Atom => ctx.goodCount ((Q A).steps.map piece)
     obtain ⟨three, threeStart, threeEnd, threeFour, threeCuts, threeRaw, threeNormal, credit⟩ :=

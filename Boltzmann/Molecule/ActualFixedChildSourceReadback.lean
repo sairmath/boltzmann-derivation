@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildSourceInsertion
+module
+
+public import Boltzmann.Molecule.ActualFixedChildSourceInsertion
 
 /-!
 # Actual first-fixed STAR readback after new-child source insertion
@@ -16,6 +18,8 @@ fixed ends are not integrated STAR coordinates; no independence claim for
 the full all-edge fixed-output tuple is made. This is the first-fixed reader,
 not yet the second-cut kernel or the full legal-operation induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -112,7 +116,7 @@ theorem measurable_fixedIndexReader (entry : FixedIndex data wf selection childS
             (⟨bond, notMember⟩ : CopyBond data wf selection second edgeClass)) :=
         (measurable_pi_apply _).comp
           ((measurable_pi_apply _).comp (measurable_fst.comp measurable_snd))
-      simpa only [fixedIndexReader, dif_pos nonempty] using hm
+      simpa only [fixedIndexReader, dite_eq_left nonempty] using hm
     · have hm : Measurable (fun inner : IX => inner.2.2
           (classEquiv data wf selection false childSelection
             (fixedRootClassEquiv data wf selection childSelection
@@ -122,7 +126,7 @@ theorem measurable_fixedIndexReader (entry : FixedIndex data wf selection childS
               (⟨edgeClass, nonempty⟩ : CZ)) bond)) :=
         (measurable_pi_apply _).comp
           ((measurable_pi_apply _).comp (measurable_snd.comp measurable_snd))
-      simpa only [fixedIndexReader, dif_neg nonempty] using hm
+      simpa only [fixedIndexReader, dite_eq_right nonempty] using hm
 
 theorem measurable_fixedStarReader : Measurable (fixedStarReader data wf selection childSelection d) :=
   measurable_pi_iff.mpr fun edge => measurable_fixedIndexReader data wf selection childSelection d
@@ -149,14 +153,14 @@ theorem fixedIndexReader_originalReader (free : BF) (inner : IX)
       rw [mem_firstFreeBonds, allocation]
       decide
     by_cases nonempty : (firstFreeBonds data wf selection second edgeClass).Nonempty
-    · simp only [fixedIndexReader, dif_pos nonempty]
+    · simp only [fixedIndexReader, dite_eq_left nonempty]
       change inner.2.1 (⟨edgeClass, nonempty⟩ : CP)
           (⟨bond, notMember⟩ : CopyBond data wf selection second edgeClass) =
         classJoin data wf selection second d
           (free.2, (inner.2.1,
             (retainedFamilyPhases data wf selection childSelection d).symm inner.2.2)) edgeClass bond
-      simp only [classJoin, dif_pos nonempty, dif_neg notMember]
-    · simp only [fixedIndexReader, dif_neg nonempty]
+      simp only [classJoin, dite_eq_left nonempty, dite_eq_right notMember]
+    · simp only [fixedIndexReader, dite_eq_right nonempty]
       change inner.2.2
           (classEquiv data wf selection false childSelection
             (fixedRootClassEquiv data wf selection childSelection (⟨edgeClass, nonempty⟩ : CZ)))
@@ -165,7 +169,7 @@ theorem fixedIndexReader_originalReader (free : BF) (inner : IX)
         classJoin data wf selection second d
           (free.2, (inner.2.1,
             (retainedFamilyPhases data wf selection childSelection d).symm inner.2.2)) edgeClass bond
-      rw [classJoin, dif_neg nonempty]
+      rw [classJoin, dite_eq_right nonempty]
       exact (retainedFamilyPhases_symm_apply data wf selection childSelection d inner.2.2
         ⟨edgeClass, nonempty⟩ bond).symm
 

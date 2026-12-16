@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49Support
+module
+
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49Support
 
 /-!
 # E-only equation (4.9) from actual finite histories and support (1.7)
@@ -19,6 +21,8 @@ uses the EXISTING semigroupData theorem: certificate time shift is proved,
 and uniqueness/forward invariance are the explicit external Alexander
 certificate fields. No semigroup or operator conclusion is a new axiom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,13 +115,13 @@ theorem section4_originalDensity_eq_extended_of_supportedOnNonoverlap
     fun initial => if initial ∈ extended.agreementDomain original then density initial else 0
   have restrictedSupported : extended.SupportedInAgreementDomainENNReal original restricted := by
     intro initial outside
-    simp only [restricted, if_neg outside]
+    simp only [restricted, ite_eq_right outside]
   have agree : density =ᵐ[volume] restricted := by
     filter_upwards [extended.ae_mem_agreementDomain original (ne_of_gt diameterPositive),
       measure_eq_zero_iff_ae_notMem.mp original.exceptional_null]
       with initial good outsideOriginal
     by_cases member : initial ∈ extended.agreementDomain original
-    · simp only [restricted, if_pos member]
+    · simp only [restricted, ite_eq_left member]
     · have valueZero : density initial = 0 := by
         by_contra nonzero
         apply member
@@ -125,7 +129,7 @@ theorem section4_originalDensity_eq_extended_of_supportedOnNonoverlap
         exact ⟨by
           by_contra overlap
           exact nonzero (supported initial overlap), outsideOriginal⟩
-      simp only [restricted, if_neg member, valueZero]
+      simp only [restricted, ite_eq_right member, valueZero]
   have originalAgree := Statistical.originalEvolvedSectorDensity_congr_ae original query agree
   have extendedAgree := extended.section4_flowOperatorENNReal_congr_ae_of_finiteCollisions
     dimensionPositive diameterPositive query (fun initial outside => finite initial outside query) agree

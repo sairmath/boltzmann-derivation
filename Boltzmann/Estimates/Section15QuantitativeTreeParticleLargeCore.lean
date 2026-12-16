@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeParticleLargeStatement
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootQualified
 
 /-!
 # Section 15 tree, file 12: the core clauses (R5-core, A3-core)
@@ -20,6 +22,8 @@ pages 31–32) and the proof of Proposition 6.3 (printed page 178).
 
 Nonclaims: no Proposition 9.7 output is produced or assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -200,7 +204,7 @@ theorem artificial_topClauseD_core (noIsolated : isoLines source = ∅) :
   by_cases bottom : (artificialRoot source selection.lines).molecule.data.layers.bounds.top =
       (artificialRoot source selection.lines).molecule.data.layers.bounds.bottom
   · -- `ℓ = 1`: the corrected bottom clause.
-    rw [if_pos bottom]
+    rw [ite_eq_left bottom]
     intro line crossing
     have crossingTop : line ∈ (artificialRoot source selection.lines).molecule.data.layers.linesCrossingAt
         (artificialRoot source selection.lines).molecule.data.layers.bounds.top := by
@@ -226,7 +230,7 @@ theorem artificial_topClauseD_core (noIsolated : isoLines source = ∅) :
         omega
       · exact support
   · -- `ℓ ≥ 2`: the previous layer `ℓ − 1`.
-    rw [if_neg bottom]
+    rw [ite_eq_right bottom]
     have notBottom : source.molecule.data.layers.bounds.ellLo <
         source.molecule.data.layers.bounds.ellHi := by
       have lower := AtomLayer.lower_le source.molecule.data.layers.bounds.top

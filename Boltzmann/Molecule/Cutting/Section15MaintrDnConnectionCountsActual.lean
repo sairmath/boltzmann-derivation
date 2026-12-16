@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCountsComponents
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsActual
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnConnectionCountsComponents
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCountsActual
 
 /-!
 # Original MAINTRDN pair lower bound on actual complete outputs
@@ -12,6 +14,8 @@ identifies each pair event with one actual thirty-three output. The
 printed `1/10` and `10^5` constants are unchanged. No actual reversed
 molecule, all-good premise, or final count bound is supplied as input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
-import Boltzmann.Molecule.DisjointUnionRestrictedPhysicalRecovery
-import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
+module
+
+public import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
+public import Boltzmann.Molecule.DisjointUnionRestrictedPhysicalRecovery
+public import Boltzmann.HardSphere.Definition514FiniteComponentAssembly
 
 /-!
 # Actual full component recovery in finite inverse assembly
@@ -19,6 +21,8 @@ and the exact component coproduct.  All five carriers, original layers,
 unordered initial links and physical labels are retained; no coherence
 property is assumed of an arbitrary assembly record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

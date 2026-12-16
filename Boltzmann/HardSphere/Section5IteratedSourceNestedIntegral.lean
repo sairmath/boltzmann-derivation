@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5GeometricNestedIntegral
+module
+
+public import Boltzmann.HardSphere.Section5GeometricNestedIntegral
 
 /-!
 # The two-step Fubini consumer in the original (5.87) recursion
@@ -9,6 +11,8 @@ boundaries, birth times, source root sets, both epsilon factors and both
 geometric support indicators remain in the joint kernel. It does not use
 later chapters or the pending reverse-support convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

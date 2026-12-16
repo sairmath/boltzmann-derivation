@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RegularUnionComponentRecovery
+module
+
+public import Boltzmann.HardSphere.Section5RegularUnionComponentRecovery
 
 /-!
 # Actual coverage of arbitrary full regular pairs
@@ -8,6 +10,8 @@ complement with the missing physical labels occur in the original actual
 pair carrier. Both coordinates are recovered by complete physical
 isomorphisms. No prior membership in the actual image is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

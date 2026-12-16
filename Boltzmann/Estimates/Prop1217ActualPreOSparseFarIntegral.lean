@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualPreOSparseFarSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPreOSparseFarSplitting
 
 /-!
 # Exact sparse/far integral partition on the original pre-O measure
@@ -10,6 +12,8 @@ exact signed/scaled summation. Every code is retained: an empty original
 cell has zero signed and scaled integral. Actual physical Q/support and
 the componentwise analytic bound still require downstream connection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

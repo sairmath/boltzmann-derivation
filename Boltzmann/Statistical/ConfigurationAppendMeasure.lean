@@ -1,6 +1,8 @@
-import Boltzmann.Statistical.ConfigurationAppend
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Statistical.ConfigurationAppend
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Concatenation of configurations preserves the product phase measure
@@ -15,6 +17,8 @@ equivalence between the pair of blocks and the combined configuration, and
 draws the Fubini consequence: an integrable `(s+n)`-particle function has an
 integrable `n`-particle tail at almost every retained configuration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -57,7 +61,7 @@ theorem measurePreserving_configurationAppendMeasurableEquiv (d s n : ℕ) :
         (volume : Measure (Boltzmann.Configuration d n)))
       (volume : Measure (Fin s ⊕ Fin n → Boltzmann.PhasePoint d)) := by
     convert measurePreserving_sumPiEquivProdPi_symm
-      (fun _ : Fin s ⊕ Fin n ↦ (volume : Measure (Boltzmann.PhasePoint d))) using 1 <;> rfl
+      (fun _ : Fin s ⊕ Fin n ↦ (volume : Measure (Boltzmann.PhasePoint d))) using 1
   have hcongr : MeasurePreserving
       (MeasurableEquiv.piCongrLeft (fun _ : Fin (s + n) ↦ Boltzmann.PhasePoint d) finSumFinEquiv)
       (volume : Measure (Fin s ⊕ Fin n → Boltzmann.PhasePoint d))

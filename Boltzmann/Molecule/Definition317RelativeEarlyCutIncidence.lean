@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAllLineCut
-import Boltzmann.Molecule.Definition317RelativeEarlyCutPhases
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAllLineCut
+public import Boltzmann.Molecule.Definition317RelativeEarlyCutPhases
 
 /-!
 # Exact all-line incidence and physical readers at actual early cuts
@@ -10,6 +12,8 @@ canonical cuts, including every synthetic empty line. Actual clocks and all
 atom-incident local phases commute through THESE SAME carrier maps.
 Initial links, complete layer data and phases on empty lines remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedRecoveredInheritedBoundary
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.Definition93OrientedRecoveredInheritedBoundary
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 
 /-!
 # The supplied original G boundary survives the actual G update
@@ -15,6 +17,8 @@ SAME original Q to an actual contact witness; no reader-image, contact,
 source-law, new-copy agreement or AE premise is used. The statement does
 not identify original mixed-fixed measures or a physical indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualZeroThinCount
-import Boltzmann.Molecule.ActualZeroComponentRootIncidence
+module
+
+public import Boltzmann.Estimates.ActualZeroThinCount
+public import Boltzmann.Molecule.ActualZeroComponentRootIncidence
 
 /-!
 # The original crossing root meets the same actual zero-thin class
@@ -16,6 +18,8 @@ once and keeps all its conclusions on the same target, trace and index.
 Empty-line components are preserved; only atom-bearing quotient classes
 are queried. Multi-layer assembly and exception counts remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderPrescribedHistoryPrefix
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixMaximalFlights
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedHistoryPrefix
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixMaximalFlights
 
 /-!
 # Constructed physical flight walks at every prescribed-history observation
@@ -19,6 +21,8 @@ edge/ov-segment with these pieces or exhaust the closure-only terminal
 germs, and it does not equate the concrete rule with the printed layered
 reduction oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

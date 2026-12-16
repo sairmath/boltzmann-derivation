@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCoreExactF
-import Boltzmann.Molecule.Cutting.ToyPathIsolatedExactF
-import Boltzmann.Molecule.Cutting.ToyPathDisjointRoots
-import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCoreExactF
+public import Boltzmann.Molecule.Cutting.ToyPathIsolatedExactF
+public import Boltzmann.Molecule.Cutting.ToyPathDisjointRoots
+public import Boltzmann.HardSphere.Definition57DisjointUnionODeletion
 
 /-!
 # The two original local pieces for the path construction
@@ -16,6 +18,8 @@ labels are roots, but upstairs they belong to actual empty lines, with no
 added atom or port. Positivity and exact F-membership are proved separately
 from these ordinary finite constructors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

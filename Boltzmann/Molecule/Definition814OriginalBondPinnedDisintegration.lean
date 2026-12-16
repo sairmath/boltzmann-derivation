@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
-import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
+module
+
+public import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
+public import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
 
 /-!
 # Exact disintegration of the original chain at any original bond
@@ -24,6 +26,8 @@ support equality and does not equate the lowest-C outgoing anchor with
 the paper's external bottom phase. A chosen original bond requires a
 nonempty carrier; no fictitious root is introduced for an empty segment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,10 +98,10 @@ theorem measurable_pinnedOrderedReader (pivot : Fin (n + 1)) :
   apply measurable_pi_iff.mpr
   intro index
   by_cases before : index.val ≤ pivot.val
-  · simpa only [pinnedOrderedReader, dif_pos before, Function.comp_def] using
+  · simpa only [pinnedOrderedReader, dite_eq_left before, Function.comp_def] using
       ((measurable_pi_apply (⟨pivot.val - index.val, by omega⟩ : Fin (pivot.val + 1))).comp
         measurable_fst)
-  · simpa only [pinnedOrderedReader, dif_neg before, Function.comp_def] using
+  · simpa only [pinnedOrderedReader, dite_eq_right before, Function.comp_def] using
       ((measurable_pi_apply
         (⟨index.val - pivot.val, by omega⟩ : Fin (n - pivot.val + 1))).comp measurable_snd)
 
@@ -106,7 +110,7 @@ any support or integration statement is invoked. -/
 theorem pinnedOrderedReader_pivot (pivot : Fin (n + 1))
     (branches : PinnedOrderedBranches n pivot d) :
     pinnedOrderedReader pivot branches pivot = branches.1 0 := by
-  simp only [pinnedOrderedReader, le_refl, dif_pos, Nat.sub_self]
+  simp only [pinnedOrderedReader, le_refl, dite_eq_left, Nat.sub_self]
   rfl
 
 /-- The same original order is retained on the earlier half of the chain. -/
@@ -114,7 +118,7 @@ theorem pinnedOrderedReader_left (pivot : Fin (n + 1))
     (branches : PinnedOrderedBranches n pivot d) (index : Fin (pivot.val + 1)) :
     pinnedOrderedReader pivot branches ⟨pivot.val - index.val, by omega⟩ =
       branches.1 index := by
-  rw [pinnedOrderedReader, dif_pos (Nat.sub_le _ _)]
+  rw [pinnedOrderedReader, dite_eq_left (Nat.sub_le _ _)]
   apply congrArg branches.1
   apply Fin.ext
   change pivot.val - (pivot.val - index.val) = index.val
@@ -129,7 +133,7 @@ theorem pinnedOrderedReader_right (pivot : Fin (n + 1))
       branches.2 index := by
   rw [pinnedOrderedReader]
   dsimp only [Fin.val_mk]
-  rw [dif_neg (by omega)]
+  rw [dite_eq_right (by omega)]
   apply congrArg branches.2
   apply Fin.ext
   change pivot.val + index.val - pivot.val = index.val

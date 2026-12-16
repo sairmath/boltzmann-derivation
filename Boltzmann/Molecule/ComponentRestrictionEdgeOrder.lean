@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionPrecedes
-import Boltzmann.Molecule.EdgeOrder
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionPrecedes
+public import Boltzmann.Molecule.EdgeOrder
 
 /-!
 # Exact edge order under complete-component restriction
@@ -15,6 +17,8 @@ The direction is the paper's `descendant < ancestor` convention (Definitions
 3.1--3.11 and Proposition 5.10, proof part 4, page 46). No labels, clocks,
 overlap-order assumptions, or additional restriction package are introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

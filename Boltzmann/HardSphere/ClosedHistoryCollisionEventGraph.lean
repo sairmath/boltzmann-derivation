@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # Closed collision-event graphs of equal histories without endpoint collisions
@@ -20,6 +22,8 @@ No admissibility, positive time, measure, E/T rule, history-reduction oracle,
 phase alignment or recollision-rank assertion is added. In particular the
 two endpoint exclusions are not inferred from equality of the histories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

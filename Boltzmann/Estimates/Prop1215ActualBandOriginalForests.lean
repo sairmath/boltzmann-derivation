@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandSourceForests
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandSourceForests
 
 /-!
 # Original forests and attachments on the unchanged actual free band
@@ -8,6 +10,8 @@ free-band setup and literal atom/bond readers. The proof needs only actual
 thin order, strict boundary order and original Y containment in the middle;
 it uses none of the all-port segment-zone clauses of Opt1Geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

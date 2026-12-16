@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section14ActualAtomFreeBody
+module
+
+public import Boltzmann.HardSphere.Section14ActualAtomFreeBody
 
 /-!
 # Actual BODY on the all-O physical source
@@ -14,6 +16,8 @@ This proves the BODY factor used in the all-O signed source. The
 ordered O-contact and allowed-pair factors remain separate original
 physical factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -82,7 +86,7 @@ theorem ae_actualAllO_clusterSupportIndicator
       (fun _ event => actualTopologicalMoleculeEvent_of_footnoteEvent hd positive event)
   filter_upwards [ae_all_iff.mpr each] with initial events
   unfold Section5ActualAE.Topological.clusterSupportIndicator
-  exact Finset.prod_eq_one (fun cluster _ => if_pos (events cluster))
+  exact Finset.prod_eq_one (fun cluster _ => ite_eq_left (events cluster))
 
 end
 end Boltzmann.HardSphere.Section14ActualAllOBody

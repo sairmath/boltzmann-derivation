@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MixedWordOriginalPairs
-import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
-import Boltzmann.HardSphere.Section5CreationChainBaseTransport
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordOriginalPairs
+public import Boltzmann.HardSphere.Section5CreationChainEdgePairReadback
+public import Boltzmann.HardSphere.Section5CreationChainBaseTransport
 
 /-!
 # Original creation trace of the actual mixed chronological word
@@ -10,6 +12,8 @@ without repetition. Transport its proved terminal physical isomorphism to
 the original base and apply the existing original trace constructor. The
 result retains the same mixed target up to physical isomorphism.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ChronologicalMixedWord

@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.ActualNormalOBoxTrace
-import Boltzmann.Estimates.ActualTerminalSpatialBox
-import Boltzmann.Estimates.ActualCBoxTrace
-import Boltzmann.Estimates.ActualCappedSectorConsumer
-import Boltzmann.Estimates.ActualSelectedCBoxTrace
-import Boltzmann.Estimates.ActualSelectedOBoxTrace
-import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
-import Boltzmann.Estimates.ActualMixedTwoBoxTrace
-import Boltzmann.Molecule.ActualTerminalNamedAngularSource
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Estimates.ActualNormalOBoxTrace
+public import Boltzmann.Estimates.ActualTerminalSpatialBox
+public import Boltzmann.Estimates.ActualCBoxTrace
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
+public import Boltzmann.Estimates.ActualSelectedCBoxTrace
+public import Boltzmann.Estimates.ActualSelectedOBoxTrace
+public import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
+public import Boltzmann.Estimates.ActualMixedTwoBoxTrace
+public import Boltzmann.Molecule.ActualTerminalNamedAngularSource
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Uniform spatial centers and the actual sum over original sectors
@@ -20,6 +22,8 @@ The original alpha-sector sum uses its actual earlier-P6.1 coefficients.
 This is capped coarse finiteness, not a physical partition equality or
 sharp epsilon/log gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,7 +114,7 @@ theorem exists_center_uniform_box_trace_bound
       have major := (ActualTerminalSpatialBox.leaf_box_unit_le_and_lt_top
         data wf full epsilon tau L center radius presentations event).1
       rw [bottom_box_volume_eq_zero data.incidence center radius L] at major
-      simpa only [bound, bottomBox, edgePositionBox, Set.mem_setOf_eq] using major
+      simpa only [bound, bottomBox, edgePositionBox, Set.mem_ofPred_eq] using major
   | normalKeep deletion shape free next ih =>
       intro full radius
       obtain ⟨bound, finite, uniform⟩ := ih

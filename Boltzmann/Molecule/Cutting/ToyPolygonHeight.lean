@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonTimes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonTimes
 
 /-!
 # Exact crossing heights and velocity sums on the original polygon labels
@@ -9,6 +11,8 @@ existing original-label result. The velocity sum is proportional to this
 same crossing height, with its precise signed coefficient. No height order,
 rank correspondence or separation of perturbed events is assumed or proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

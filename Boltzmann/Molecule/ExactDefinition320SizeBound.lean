@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.HardSphere.LayerCutRootConditions
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.HardSphere.LayerCutRootConditions
 
 /-!
 # Track B, gate B1: corrected-F bound on ALL raw particle lines
@@ -30,6 +32,8 @@ between bond connectivity through the layer atom set and equality of exact
 component owners is the already committed
 `Boltzmann.HardSphere.exactLayerComponentOfLine_eq_of_linesConnectedVia`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

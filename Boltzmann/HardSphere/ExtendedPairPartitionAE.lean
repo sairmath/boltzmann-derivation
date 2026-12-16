@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedPairTransitionTimes
-import Boltzmann.HardSphere.ExtendedSeparatedPairProfiles
-import Boltzmann.HardSphere.ExtendedPairSeparationAE
+module
+
+public import Boltzmann.HardSphere.ExtendedPairTransitionTimes
+public import Boltzmann.HardSphere.ExtendedSeparatedPairProfiles
+public import Boltzmann.HardSphere.ExtendedPairSeparationAE
 
 /-!
 # Actual finite E pair-transition partitions on one initial AE domain
@@ -30,6 +32,8 @@ certificate has at most N.choose 2 nonempty realized separated-pair
 profiles, and every actual collision lies in that finite carrier.
 The empty profile has no collision, including at time zero or a cut.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

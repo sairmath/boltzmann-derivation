@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
 
 /-!
 # A source forest stays a forest in the actual convex free selection
@@ -9,6 +11,8 @@ surjection. They bound native bonds and components while preserving the
 atom count. The original circuit-rank identity and nonnegativity then
 prove the native forest property directly from the original region forest.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

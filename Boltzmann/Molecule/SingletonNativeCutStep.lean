@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyNativeComposition
-import Boltzmann.Molecule.TerminalFreeCurrentBoundary
-import Boltzmann.Molecule.ActualTerminalNativeRecoveredSource
+module
+
+public import Boltzmann.Molecule.ActualEmptyNativeComposition
+public import Boltzmann.Molecule.TerminalFreeCurrentBoundary
+public import Boltzmann.Molecule.ActualTerminalNativeRecoveredSource
 
 /-!
 # Every actual selection on a singleton-or-zero retained source
@@ -11,6 +13,8 @@ FREE law; nonempty selection is derived to be the actual terminal singleton.
 Both sides use the SAME canonical output ranks, ordered ports and literal
 current copied top tuple. No step-law record or source premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

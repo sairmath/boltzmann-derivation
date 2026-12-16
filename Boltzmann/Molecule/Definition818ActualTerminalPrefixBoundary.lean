@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Actual terminal fixed parameters descend measurably to the earlier prefix
@@ -14,6 +16,8 @@ does not depend on this auxiliary choice. No future physical state is
 sampled, no fixed value is replaced, and no source or measure law is assumed.
 This is prefix descent, not a global flattened integration theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ theorem measurable_terminalPrefixRestrict
     {data : MoleculeData} {wellFormed : data.WellFormed}
     (tree : CutTree data wellFormed) (d : ℕ) (terminal : TerminalComponent tree) :
     Measurable (terminalPrefixRestrict tree d terminal) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro earlier
   exact measurable_pi_apply earlier.val
 
@@ -69,7 +73,7 @@ theorem terminalPrefixExtend_apply_before
     (earlierInputs : TerminalPrefixInputs tree d terminal) (earlier : TerminalComponent tree)
     (before : terminalEquivFin tree earlier < terminalEquivFin tree terminal) :
     terminalPrefixExtend tree d terminal earlierInputs earlier = earlierInputs ⟨earlier, before⟩ := by
-  simp only [terminalPrefixExtend, dif_pos before]
+  simp only [terminalPrefixExtend, dite_eq_left before]
 
 /-- No actual prefix coordinate is lost by extending and restricting. -/
 theorem terminalPrefixRestrict_extend
@@ -86,15 +90,15 @@ theorem measurable_terminalPrefixExtend
     {data : MoleculeData} {wellFormed : data.WellFormed}
     (tree : CutTree data wellFormed) (d : ℕ) (terminal : TerminalComponent tree) :
     Measurable (terminalPrefixExtend tree d terminal) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro part
   by_cases before : terminalEquivFin tree part < terminalEquivFin tree terminal
-  · simpa only [terminalPrefixExtend, dif_pos before] using
+  · simpa only [terminalPrefixExtend, dite_eq_left before] using
       (measurable_pi_apply (⟨part, before⟩ : {earlier : TerminalComponent tree //
         terminalEquivFin tree earlier < terminalEquivFin tree terminal}) :
         Measurable (fun earlierInputs : TerminalPrefixInputs tree d terminal =>
           earlierInputs ⟨part, before⟩))
-  · simpa only [terminalPrefixExtend, dif_neg before] using
+  · simpa only [terminalPrefixExtend, dite_eq_right before] using
       (measurable_const : Measurable (fun _ : TerminalPrefixInputs tree d terminal =>
         (0 : Definition73RealAssociatedVariables d (terminalData tree part).incidence)))
 

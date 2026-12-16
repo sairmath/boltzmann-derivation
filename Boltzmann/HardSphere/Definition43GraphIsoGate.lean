@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
+module
+
+public import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
 
 /-!
 # Definition 4.3's positive gate in a supplied exact graph representation
@@ -20,6 +22,8 @@ inferred from an aggregate equality. The same-component branch has no size
 test and keeps the integer threshold `(Gamma : Int) - 1`. No new gate
 predicate, endpoint exclusion, AE claim or selected-flow claim is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFirstCUnitKernel
-import Boltzmann.Molecule.ActualLastCUnitKernel
-import Boltzmann.Molecule.ActualMixedCommonScalar
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+module
+
+public import Boltzmann.Molecule.ActualFirstCUnitKernel
+public import Boltzmann.Molecule.ActualLastCUnitKernel
+public import Boltzmann.Molecule.ActualMixedCommonScalar
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
 
 /-!
 # Eliminate one actual kept C block while retaining the free clock/cap trace
@@ -13,6 +15,8 @@ zero. Monotonicity and finite-scalar homogeneity retain the complete next
 word, its choices, angles, current kernels and normalization factors.
 The remaining free indicator is never replaced by unrestricted leaf mass.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem collisionKeep_clock_cap_unit_bound
         measurable_snd
     · change MeasurableSet {original : Definition73AllEdgeRealAssociatedVariables d
         source.incidence | ∀ edge, ‖(original.1 edge).2‖ ≤ L}
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter fun edge => measurableSet_le
         (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
   have kernelBound (state : Definition73AllEdgeRealAssociatedVariables d (A).incidence) :

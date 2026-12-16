@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedComponentWordEdges
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedComponentWordEdges
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
 
 /-!
 # Complete ambient collision-word components of a general projection
@@ -22,6 +24,8 @@ whole-component carrier closure; it does not supply layer or initial-link
 transport, a full ComponentRestriction realization, a port equivalence,
 or independently evaluated local-oracle acceptance.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

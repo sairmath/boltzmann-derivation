@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeClosure
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeClosure
 
 /-!
 # Section 11: the local UP phases in 3COMPUP
@@ -12,6 +14,8 @@ marked atom in the region is also a lowest marked atom for the actual UP
 relation. This supplies the structural bridge to the existing algorithm,
 without replacing its degree or monotonicity conditions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

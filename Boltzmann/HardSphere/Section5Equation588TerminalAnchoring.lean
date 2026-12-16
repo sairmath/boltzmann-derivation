@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
-import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
-import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
+public import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
 
 /-!
 # Kernel-free labeling of the actual equation-(5.88) candidate
@@ -21,6 +23,8 @@ Section-15 exceptional sequence to the existing regular sequence engine;
 it does not duplicate or replace that engine. A coherent source quotient,
 weight transport and the summation identity are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ def terminalLabel (owner : Equation588PushoutLine sequence) : ℕ :=
 theorem terminalLabel_of_anchored
     {owner : Equation588PushoutLine sequence} (anchored : TerminalAnchored sequence owner) :
     terminalLabel sequence owner = equation588PushoutLineLabel sequence owner := by
-  rw [terminalLabel, if_pos anchored]
+  rw [terminalLabel, ite_eq_left anchored]
 
 theorem terminalLabel_le_bound_of_anchored
     {owner : Equation588PushoutLine sequence} (anchored : TerminalAnchored sequence owner) :
@@ -77,7 +81,7 @@ theorem terminalLabel_le_bound_of_anchored
 theorem bound_lt_terminalLabel_of_not_anchored
     {owner : Equation588PushoutLine sequence} (unanchored : ¬ TerminalAnchored sequence owner) :
     equation588TaggedLineLabelBound sequence < terminalLabel sequence owner := by
-  rw [terminalLabel, if_neg unanchored]
+  rw [terminalLabel, ite_eq_right unanchored]
   omega
 
 /-- The global embedding is constructed, not assumed as a label kernel. -/
@@ -86,7 +90,7 @@ theorem terminalLabel_injective : Function.Injective (terminalLabel sequence) :=
   by_cases firstAnchored : TerminalAnchored sequence first
   · by_cases secondAnchored : TerminalAnchored sequence second
     · apply terminalAnchored_label_injective sequence firstAnchored secondAnchored
-      simpa only [terminalLabel, if_pos firstAnchored, if_pos secondAnchored] using same
+      simpa only [terminalLabel, ite_eq_left firstAnchored, ite_eq_left secondAnchored] using same
     · have le := terminalLabel_le_bound_of_anchored sequence firstAnchored
       have gt := bound_lt_terminalLabel_of_not_anchored sequence secondAnchored
       omega
@@ -94,7 +98,7 @@ theorem terminalLabel_injective : Function.Injective (terminalLabel sequence) :=
     · have gt := bound_lt_terminalLabel_of_not_anchored sequence firstAnchored
       have le := terminalLabel_le_bound_of_anchored sequence secondAnchored
       omega
-    · simp only [terminalLabel, if_neg firstAnchored, if_neg secondAnchored] at same
+    · simp only [terminalLabel, ite_eq_right firstAnchored, ite_eq_right secondAnchored] at same
       apply (Fintype.equivFin (Equation588PushoutLine sequence)).injective
       apply Fin.ext
       omega

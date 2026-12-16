@@ -1,5 +1,7 @@
-import Mathlib.Data.Finset.Dedup
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Finset.Dedup
+public import Mathlib.Tactic
 
 /-!
 # Complete obstacle blocks in a finite collision word
@@ -11,6 +13,8 @@ provide the ordered complete-encounter pairs used in the geometric argument.
 The `+ 1` also retains the one-collision base case, which would be lost in a
 recurrence multiplying the empty-alphabet bound zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

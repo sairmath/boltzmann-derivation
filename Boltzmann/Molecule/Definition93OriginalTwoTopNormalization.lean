@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Literal original two-top normalization
@@ -17,6 +19,8 @@ No atom-kind, source, contact or cardinality equality is assumed. This
 is the scalar normalization of this literal diagram, not a counting
 algorithm or a claim about physical fibers/unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

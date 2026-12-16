@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # Proposition 7.5: the exact target bottom boundary after the head
@@ -19,6 +21,8 @@ are retained exactly. No removed-atom kernel equality is asserted. These
 are deterministic measurable coordinate identities, not a head-transition
 factorization, time-window identity, or physical-indicator recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem headTargetBottomBoundary_firstReplacement {d : ℕ}
     apply Subtype.ext
     exact input.toRetaggedSmallestOAtomRemovalInput.bottomEndEquiv_firstSourceBottomEnd
   rw [← hend, input.headTargetBottomBoundary_apply_originalBottomEndEquiv]
-  exact if_pos hfirst
+  exact ite_eq_left hfirst
 
 /-- The second actual replacement bottom end reads the second upper phase,
 including the case where the spliced end is empty. -/
@@ -112,7 +116,7 @@ theorem headTargetBottomBoundary_secondReplacement {d : ℕ}
   have hfirst : secondEnd.1 ≠ input.deletion.site.first.lower := by
     intro heq
     exact input.deletion.site.first_lower_ne_second_lower (heq.symm.trans hsecond)
-  rw [if_neg hfirst, if_pos hsecond]
+  rw [ite_eq_right hfirst, ite_eq_left hsecond]
 
 /-- Every other original bottom phase is unchanged under the actual map.
 No nonempty-end premise excludes original empty bottom coordinates. -/
@@ -125,7 +129,7 @@ theorem headTargetBottomBoundary_unchanged {d : ℕ}
     input.headTargetBottomBoundary bottom upper (input.originalBottomEndEquiv edge) =
       bottom edge := by
   rw [input.headTargetBottomBoundary_apply_originalBottomEndEquiv]
-  simp only [hfirst, hsecond, if_false]
+  simp only [hfirst, hsecond, ite_false]
 
 /-- Joint measurability in the original boundary and the two upper phases. -/
 theorem measurable_headTargetBottomBoundary (d : ℕ) :
@@ -133,17 +137,17 @@ theorem measurable_headTargetBottomBoundary (d : ℕ) :
       Definition73BottomEndPhaseConfiguration d source.incidence ×
         (PhasePoint d × PhasePoint d) ↦
       input.headTargetBottomBoundary pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro targetEnd
   by_cases hfirst : (input.originalBottomEndEquiv.symm targetEnd).1 =
       input.deletion.site.first.lower
-  · simp only [headTargetBottomBoundary, if_pos hfirst]
+  · simp only [headTargetBottomBoundary, ite_eq_left hfirst]
     fun_prop
   · by_cases hsecond : (input.originalBottomEndEquiv.symm targetEnd).1 =
         input.deletion.site.second.lower
-    · simp only [headTargetBottomBoundary, if_neg hfirst, if_pos hsecond]
+    · simp only [headTargetBottomBoundary, ite_eq_right hfirst, ite_eq_left hsecond]
       fun_prop
-    · simp only [headTargetBottomBoundary, if_neg hfirst, if_neg hsecond]
+    · simp only [headTargetBottomBoundary, ite_eq_right hfirst, ite_eq_right hsecond]
       fun_prop
 
 /-- Restricting the actual upper-representative transport to target bottom
@@ -162,15 +166,15 @@ theorem bottomEndPhaseRestriction_upperRepresentativePhaseTransport {d : ℕ}
       (input.originalBottomEndEquiv edge).1 = _
   rw [input.originalBottomEndEquiv_edge]
   by_cases hfirst : edge.1 = input.deletion.site.first.lower
-  · rw [if_pos hfirst, hfirst, input.deletion.edgeMap_first_lower,
+  · rw [ite_eq_left hfirst, hfirst, input.deletion.edgeMap_first_lower,
       input.deletion.upperRepresentativePhaseTransport_firstReplacement,
       input.firstUpperIntegrationEdge_val]
-  · rw [if_neg hfirst]
+  · rw [ite_eq_right hfirst]
     by_cases hsecond : edge.1 = input.deletion.site.second.lower
-    · rw [if_pos hsecond, hsecond, input.deletion.edgeMap_second_lower,
+    · rw [ite_eq_left hsecond, hsecond, input.deletion.edgeMap_second_lower,
         input.deletion.upperRepresentativePhaseTransport_secondReplacement,
         input.secondUpperIntegrationEdge_val]
-    · rw [if_neg hsecond]
+    · rw [ite_eq_right hsecond]
       exact input.deletion.upperRepresentativePhaseTransport_apply_edgeMap phases
         ⟨edge.1, hfirst, hsecond⟩
 

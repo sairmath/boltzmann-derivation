@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedS2Capture
-import Boltzmann.Molecule.Cutting.Prop1215OriginalYLine
-import Boltzmann.Molecule.Cutting.Prop1215OriginalPartnerCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedS2Capture
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalYLine
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalPartnerCleanup
 
 /-!
 # The original selected partner supplies a bond in the same cleanup
@@ -15,6 +17,8 @@ Neither branch fact is inferred from arbitrary S3 membership. Exceptional
 q-side endpoint transport, direct-thin-U and cycle/stem branches remain
 separate. No new cleanup, crossing, count or survival premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

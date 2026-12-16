@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperPairLowerGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperPairLowerGeometry
 
 /-!
 # The actual elementary prefix of MAINUD's upper/lower pair branch
@@ -8,6 +10,8 @@ has degree four, the elementary refinement records the lower Three first
 and the surviving upper Three second. The source geometry controls every
 intermediate lower degree, and the endpoint removes exactly the pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

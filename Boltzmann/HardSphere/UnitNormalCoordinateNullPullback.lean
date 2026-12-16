@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Scalar unit-normal coordinate null-set pullback at fixed incoming velocity
@@ -19,6 +21,8 @@ at every fixed incoming velocity. No velocity-pair AE statement is
 restricted to a fixed fiber, and no measurability of the predicate is
 needed beyond its AE hypothesis. There is no density or regularity premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyGoodness
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
-import Boltzmann.Molecule.Cutting.ToyMainGain
-import Boltzmann.Molecule.Cutting.ToyPlusGain
-import Boltzmann.Molecule.Cutting.ToyTwoConnResult
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodness
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+public import Boltzmann.Molecule.Cutting.ToyMainGain
+public import Boltzmann.Molecule.Cutting.ToyPlusGain
+public import Boltzmann.Molecule.Cutting.ToyTwoConnResult
 
 /-!
 # Good output counts for the actual toy executions
@@ -12,6 +14,8 @@ The Section 11.1 goodness simplification is the support-level predicate of
 then apply its pointwise goodness equivalence. The constants in (11.2),
 (11.6), and (11.17) are consequently bounds for actual good `{33}` outputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

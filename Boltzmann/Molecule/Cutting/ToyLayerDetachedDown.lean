@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
-import Boltzmann.Molecule.Cutting.ToyLayerDetachedCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
+public import Boltzmann.Molecule.Cutting.ToyLayerDetachedCount
 
 /-!
 # A family of actual DOWN executions on detached original components
@@ -16,6 +18,8 @@ free. It is not a single chronological execution of the whole macro cutting
 procedure; identifying such a procedure still requires transport of every
 original port state, without resetting previously created fixed ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

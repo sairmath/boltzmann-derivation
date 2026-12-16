@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
 
 /-!
 # Literal original bonds of the actual retained fixed output
@@ -8,6 +10,8 @@ whose entire original segment survives in the current state. Decode its
 literal two ports to embed native bond identities, preserving both
 oriented endpoints even when the original incidence has parallel edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

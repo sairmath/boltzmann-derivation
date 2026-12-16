@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73AssembledCollision
-import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
-import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledCollision
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryRegularity
+public import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # The genuine terminal maximal piece of an assembled particle line
@@ -28,6 +30,8 @@ last atom must be regular and C. Time injectivity and strict parent order
 remain explicit. No supplied maximality, jump, phase alignment, global
 admissibility, piece equivalence or Proposition 7.5 claim is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,7 +94,7 @@ theorem existsUnique_definition73AssembledTerminalPiece
     change hpath.definition73AssembledTrajectory labels state.1 state.2 query
       (labels line) = _
     rw [hpath.definition73AssembledTrajectory_line]
-    simp only [definition73LinePhasePath, dif_neg hnonempty]
+    simp only [definition73LinePhasePath, dite_eq_right hnonempty]
     apply chosen.2.1.definition73PhasePath_of_gt_all_atoms state.1 state.2 (query : ℝ)
     intro other member
     have ancestor := chosen.2.1.lastAtom_isAncestor_of_mem_atoms member

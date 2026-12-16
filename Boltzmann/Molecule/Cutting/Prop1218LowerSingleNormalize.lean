@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
 
 /-!
 # One full source-produced cycle of Definition 13.12(8)
@@ -9,6 +11,8 @@ their literal concatenation are retained. The complete cycle strictly
 decreases the carrier, ends proper, costs no Four, and allows general
 33A/33B output with the original reference fixed throughout its repair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem p1218_lower_single_normalize_exists
     · exact nShapes sa entry
   · change ((S, {n}) :: N.steps).countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0
     change N.steps.countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0 at nFour
-    simpa only [List.countP_cons, noFour, decide_false, Bool.false_eq_true, if_false, Nat.add_zero]
+    simpa only [List.countP_cons, noFour, decide_false, Bool.false_eq_true, ite_false, Nat.add_zero]
       using nFour
   · intro sa entry
     change sa ∈ (S, {n}) :: N.steps at entry

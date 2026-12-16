@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
 
 /-!
 # Explicit freshening equivalences for full pushout and implemented lines
@@ -20,6 +22,8 @@ carriers or finite enumerations. The required-label kernel remains a
 hypothesis. A line equivalence alone is not a merged molecule isomorphism,
 root-fiber enumeration, source-class coherence theorem, or (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem equation588FreshPushoutLineLabel_eq_old_of_required
         (equation588FreshPushoutLineEquiv sequence hkernel line) := by
   rw [equation588FreshPushoutLineLabel_eq_freshPushoutLabel]
   classical
-  rw [equation588FreshPushoutLabel, if_pos hrequired]
+  rw [equation588FreshPushoutLabel, ite_eq_left hrequired]
 
 /-- Transport between the actual implemented raw line identities crosses
 both registered quotient-to-Identity equivalences.  No equality of their

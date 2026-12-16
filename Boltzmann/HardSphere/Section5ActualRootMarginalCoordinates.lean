@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
-import Mathlib.MeasureTheory.Function.AEEqOfIntegral
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Section5ActualTruncatedMarginal
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 /-!
 # Original root marginal equals native nonroot-complement integration
@@ -13,6 +15,8 @@ same physical root variables. Fubini and uniqueness of L1 marginals then
 identify the two original integrals, without a supplied coordinate or
 operator coherence hypothesis or any normalization of nonroot labels.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

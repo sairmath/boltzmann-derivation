@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedExtension
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedExtension
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # Naturality of the unchecked (5.42) weight, with no integrability premise
@@ -16,6 +18,8 @@ naturality of the unchecked weight from one instance of equation (5.15)
 alone, so the pointwise integrability premises carried by the class-average
 descent modules are not needed for the invariance they use.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

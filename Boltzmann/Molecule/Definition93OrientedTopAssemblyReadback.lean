@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # Literal original-top readback after native pair assembly
@@ -20,6 +22,8 @@ measure identity, atom-kind restriction or positivity premise is used.
 The original fixed F bottom is not conditioned by this retained-TOP
 assembly. Singular source/cut composition remains a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

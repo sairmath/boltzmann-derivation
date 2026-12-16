@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateRemovalInput
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateRemovalInput
 
 /-!
 # Section 15: the page-178 removal identity at a regular qualified input
@@ -26,6 +28,8 @@ free-transported `L¹` norm per removed line, and pays its epsilon factor
 Nonclaims: no estimate is made; only `0 < ε` is used (the input supplies
 fullness, `ℓ_lo ≥ 1` and `d ≥ 2`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

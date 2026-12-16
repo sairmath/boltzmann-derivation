@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointWeightWindowBound
-import Boltzmann.Molecule.OriginalNonserialCCJointWeightJacobianBound
-import Boltzmann.Molecule.OriginalNonserialCCJointWeightClockGap
-import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointWeightWindowBound
+public import Boltzmann.Molecule.OriginalNonserialCCJointWeightJacobianBound
+public import Boltzmann.Molecule.OriginalNonserialCCJointWeightClockGap
+public import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
 
 /-!
 # The normalized actual nonserial joint density has a pointwise window bound
@@ -26,6 +28,8 @@ the native clock and speed factors. Both original signed clocks and the
 strict-positive/nonpositive raw branch are retained. This is a pointwise
 estimate, not a source law or an every-prescribed physical-fiber claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

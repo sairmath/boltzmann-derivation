@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
-import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
+module
+
+public import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
+public import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
 
 /-!
 # Numerical logarithmic bound for the exact original C-output coefficients
@@ -20,6 +22,8 @@ them from nonzero Q support. Native velocity volume and the unnormalized
 collision sphere are unchanged. No new geometry, source law, L1, epsilon
 normalization, physical Delta correspondence or P9.3 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -372,7 +376,7 @@ theorem original_C_output_distinct_layer_coefficient_toReal_le_log
   have shortRaised := short.trans (mul_le_mul_of_nonneg_left power_le
     (show 0 ≤ (collisionSphereMeasure d Set.univ).toReal * (2 : ℝ) ^ (d + 1) by
       positivity))
-  convert add_le_add shortRaised base using 1 <;> (first | rfl | ring)
+  convert add_le_add shortRaised base using 1 <;> ring
 
 end
 

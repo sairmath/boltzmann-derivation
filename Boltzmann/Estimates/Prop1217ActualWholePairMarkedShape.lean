@@ -1,5 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualMarkedPairAuxShape
-import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+module
+
+public import Boltzmann.Estimates.Prop1217ActualMarkedPairAuxShape
+public import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -211,7 +215,7 @@ theorem q1217_actual_whole_pair_marked_isThirtyThreeA
       (N.segmentIntact_univ _) (N.segmentIntact_univ _)).trans ?_
     change (if M.portEdge p ∈ marks then EdgeForm.nonemptyEnd .fixed
       else M.edgeForm (M.portEdge p)) = .bond
-    rw [if_neg notMarked]
+    rw [ite_eq_right notMarked]
     exact original
 
   have aux : N.PieceIsTwoAt (Finset.univ.erase F) {G} G :=
@@ -297,7 +301,7 @@ theorem q1217_actual_whole_pair_marked_isRegular
     have partnerFree : N.edgeForm (M.portEdge q) = .nonemptyEnd .free := by
       change (if M.portEdge q ∈ marks then EdgeForm.nonemptyEnd .fixed
         else M.edgeForm (M.portEdge q)) = .nonemptyEnd .free
-      rw [if_neg notMarked]
+      rw [ite_eq_right notMarked]
       exact actualPartner
     have pickedEdge : M.portEdge p ∈ marks := by
       rcases selected with rfl | rfl
@@ -306,7 +310,7 @@ theorem q1217_actual_whole_pair_marked_isRegular
     have fixed : N.edgeForm (M.portEdge p) = .nonemptyEnd .fixed := by
       change (if M.portEdge p ∈ marks then EdgeForm.nonemptyEnd .fixed
         else M.edgeForm (M.portEdge p)) = .nonemptyEnd .fixed
-      rw [if_pos pickedEdge]
+      rw [ite_eq_left pickedEdge]
     exact ⟨M.portEdge q, fixed, partnerFree,
       actual_serialPairAt_of_serialPortsAt N serial⟩
 

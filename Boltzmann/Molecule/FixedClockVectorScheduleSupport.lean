@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FixedClockVectorAtomKernel
-import Boltzmann.Molecule.Definition73ScheduledContactSupport
+module
+
+public import Boltzmann.Molecule.FixedClockVectorAtomKernel
+public import Boltzmann.Molecule.Definition73ScheduledContactSupport
 
 /-!
 # All original O copies on the exact fixed-clock vector schedule
@@ -22,6 +24,8 @@ not identify the whole Delta operator or an arbitrary fixed-end fiber,
 and it does not derive C normals, radial equations or strict contact.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

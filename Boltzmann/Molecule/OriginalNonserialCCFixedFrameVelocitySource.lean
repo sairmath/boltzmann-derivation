@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCFixedFrameSource
-import Boltzmann.Molecule.NativeTwoPartnerFixedFrameVelocityIntegral
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCFixedFrameSource
+public import Boltzmann.Molecule.NativeTwoPartnerFixedFrameVelocityIntegral
 
 /-!
 # The original nonserial source with terminal velocity before shared velocity
@@ -21,6 +23,8 @@ coefficients are extracted; the test and all integrals may be infinite.
 There is no hemisphere partition, support estimate, supplied source
 law or physical fixed-boundary conditional assertion in this identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

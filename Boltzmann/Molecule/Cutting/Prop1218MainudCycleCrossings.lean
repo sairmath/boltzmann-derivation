@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudRepairTraceCrossings
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudRepairTraceCrossings
 
 /-!
 # Crossing charge of the same actual MAINUD local cycle
@@ -10,6 +12,8 @@ branch retains the original exceptional anchor charge. The remainder is
 the same recorded lower repair trace. This does not remove the exceptional
 factor two or assert the original global five/one estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -95,7 +99,7 @@ theorem p1218_mainud_localTrace_crossing_charge
             rcases degree with pThree | pFour
             · have pair := p1218_pieceIsThirtyThree_of_ovAdjacent path regular near pThree three
               simp [front, pThree, pair]
-            · simp only [pFour, if_pos, mul_one]
+            · simp only [pFour, ite_eq_left, mul_one]
               omega
           change _ ≤ 4 * (front ++ rest).countP _ + _
           rw [List.countP_append]

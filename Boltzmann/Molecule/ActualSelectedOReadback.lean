@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.Molecule.ActualComplementCopiedFixed
+module
+
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.Molecule.ActualComplementCopiedFixed
 
 /-!
 # Pointwise selected-O readback from the restored ORIGINAL graph
@@ -17,6 +19,8 @@ matching-family premise is added. The actual old edge, extra phase and theta
 are unchanged. This is a pointwise coordinate lemma, not a selected trace,
 integrated angular, finite-mass or sharp (9.77) estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

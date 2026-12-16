@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.ActualNormalCStepAngular
-import Boltzmann.Molecule.ActualComplementPartnerReadback
-import Boltzmann.Molecule.ActualNormalCFreeReadback
-import Boltzmann.Molecule.ActualTopCFreeBottom
-import Boltzmann.Molecule.ActualTopCPostFirstLive
+module
+
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSpine
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.ActualNormalCStepAngular
+public import Boltzmann.Molecule.ActualComplementPartnerReadback
+public import Boltzmann.Molecule.ActualNormalCFreeReadback
+public import Boltzmann.Molecule.ActualTopCFreeBottom
+public import Boltzmann.Molecule.ActualTopCPostFirstLive
 
 /-!
 # The co-spine steps copy the empty-end coordinates (B chain)
@@ -68,6 +70,8 @@ coordinate and the statements would fail. Only the coordinates are treated:
 no measure, source or bound is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -100,8 +104,8 @@ theorem id_prod_map_apply_comm {X Y Z : Type*} [MeasurableSpace X] [MeasurableSp
     congr 1
     funext y
     exact hfg x y
-  · rw [Kernel.prod_of_not_isSFiniteKernel_right _ sFinite, Kernel.map_zero, Kernel.zero_apply,
-      Kernel.zero_apply, Measure.map_zero]
+  · rw [Kernel.prod_of_not_isSFiniteKernel_right _ sFinite, Kernel.map_zero, zero_apply,
+      zero_apply, Measure.map_zero]
 
 /-- The integral form of a kernel commutation. -/
 theorem lintegral_apply_of_comm {X Y : Type*} [MeasurableSpace X] [MeasurableSpace Y]

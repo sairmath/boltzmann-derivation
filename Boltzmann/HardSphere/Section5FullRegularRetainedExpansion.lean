@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
-import Boltzmann.HardSphere.Section5ActualRetainedComplementExpansion
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularRetainedCoverage
+public import Boltzmann.HardSphere.Section5ActualRetainedComplementExpansion
 
 /-!
 # The actual expansion sums over every full paper regular retained class
@@ -11,6 +13,8 @@ the operator. Exact coefficient-one reindexing consumes the existing
 complete complementary-flow collapse. The original error term and its
 actual-image majorant are retained explicitly.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -103,7 +107,7 @@ theorem ae_actualTruncatedOperator_eq_full_regular_complement_plus_error (ellPos
   apply actualRetainedImage_regular_sum_eq_full_regular_sum
   intro retained irregular
   unfold actualRetainedComplementRegularTerm
-  apply dif_neg
+  apply dite_eq_right
   intro regular
   apply irregular
   rw [← actualRetainedImageRepresentative_class two retained]

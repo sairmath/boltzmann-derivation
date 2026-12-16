@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualExceptionalLineSurvival
-import Boltzmann.Estimates.ActualFiniteLayerRefinement
+module
+
+public import Boltzmann.Estimates.ActualExceptionalLineSurvival
+public import Boltzmann.Estimates.ActualFiniteLayerRefinement
 
 /-!
 # Original per-layer line exceptions for a completed actual refinement
@@ -16,6 +18,8 @@ is assumed. The query need not occur in the list. Empty blocks, atom-free
 lines and repeated encounters with the same particle line are retained.
 The global thin-index consumer and Proposition 12.9(8) remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

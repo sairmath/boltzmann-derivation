@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section15CanonicalExtendedWord
-import Boltzmann.Molecule.Section15CausalWordHistoryCongruence
-import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
-import Boltzmann.Molecule.ActualOpenGapTerminalWord
+module
+
+public import Boltzmann.HardSphere.Section15CanonicalExtendedWord
+public import Boltzmann.Molecule.Section15CausalWordHistoryCongruence
+public import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
+public import Boltzmann.Molecule.ActualOpenGapTerminalWord
 
 /-!
 # Actual unordered identity of a matched E-word event
@@ -17,6 +19,8 @@ the actual outgoing limit transfers an explicitly supplied post-collision
 pre-collision exclusion to the original affine chart. Neither boundary
 genericity nor finiteness is asserted for arbitrary trajectories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

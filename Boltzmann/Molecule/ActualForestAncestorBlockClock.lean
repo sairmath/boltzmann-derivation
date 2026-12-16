@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualForestBlockClockTransport
-import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
+module
+
+public import Boltzmann.Molecule.ActualForestBlockClockTransport
+public import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
 
 /-!
 # Original projected clocks of a surviving ancestor block
@@ -26,6 +28,8 @@ multilayer assembly, source kernels and full Proposition9.8 remain outside
 this local clock estimate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

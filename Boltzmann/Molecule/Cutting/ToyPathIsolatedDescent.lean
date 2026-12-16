@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathIsolatedLayer
-import Boltzmann.Molecule.RootDescentLabels
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathIsolatedLayer
+public import Boltzmann.Molecule.RootDescentLabels
 
 /-!
 # The isolated original collision descends into the empty label set
@@ -9,6 +11,8 @@ Ports 16 and 17 give their actual incidence witnesses. Each root therefore
 connects through this same atom to the other distinct root; no bond is
 introduced in the one-atom component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

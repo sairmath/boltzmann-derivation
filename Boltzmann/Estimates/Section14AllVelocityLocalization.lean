@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14CompensatedMixedLocalization
-import Boltzmann.Estimates.Section14CompensatedMixedTails
-import Boltzmann.Estimates.Section14RegularizedLocalizationBound
+module
+
+public import Boltzmann.Estimates.Section14CompensatedMixedLocalization
+public import Boltzmann.Estimates.Section14CompensatedMixedTails
+public import Boltzmann.Estimates.Section14RegularizedLocalizationBound
 
 /-!
 # Joint all-velocity and all-bottom localization of the actual mixed input
@@ -11,6 +13,8 @@ every scale. The proved native velocity-tail bound and shared actual
 operator decomposition then give the complete untruncated input norm.
 Every original clock, bottom density and recovered edge remains present.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

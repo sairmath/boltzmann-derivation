@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalRegularSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
-import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalRegularSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
+public import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
 # Finite-summability provenance for regular equation-(5.39) orbits
@@ -15,6 +17,8 @@ post-`L1` premise and fill only the formerly explicit flattened-orbit
 summability fields.  The concrete source assembly already stores the generic
 global regular bridge itself, so it needs no third finite-summability adapter.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

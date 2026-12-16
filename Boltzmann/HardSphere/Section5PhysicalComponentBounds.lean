@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5PhysicalCreatedComponentCaps
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
-import Boltzmann.Molecule.ComponentRestrictionNaturality
-import Boltzmann.Molecule.DisjointUnionPhysicalCanonicalRecovery
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalCreatedComponentCaps
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
+public import Boltzmann.Molecule.DisjointUnionPhysicalCanonicalRecovery
 
 /-!
 # Original component bounds under restriction and complementary gluing
@@ -11,6 +13,8 @@ flattening. Both the particle-line count and the recollision number are
 preserved on the same complete component, including atom-free components.
 The final union theorem supplies the bounded C-base needed in (5.30).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

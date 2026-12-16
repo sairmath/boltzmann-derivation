@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualBadStrongClassification
-import Boltzmann.Estimates.Prop1217ActualFreeAfterFixing
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.ActualGeneralFreeFullness
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBadStrongClassification
+public import Boltzmann.Estimates.Prop1217ActualFreeAfterFixing
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
 
 /-!
 # Actual free-output bad pairs retain original strong degeneracy
@@ -13,6 +15,8 @@ Definition12.4 on the original source, not on an invented native geometry.
 This supplies the strong half of the source exceptional-pair classification;
 primitivity and the original large/small exception alternative are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

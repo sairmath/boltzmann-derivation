@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RunFreeReference
+module
+
+public import Boltzmann.Molecule.Section14RunFreeReference
 
 /-!
 # The literal prefix before a replayed first pair
@@ -7,6 +9,8 @@ Restrict the existing original run to its given prefix. The run's chain
 and head identify its exact remaining state with the following pair's
 state; no new cutting execution is selected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

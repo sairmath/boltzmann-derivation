@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoAE
-import Boltzmann.Molecule.Definition73ReductionExistenceIntegral
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoAE
+public import Boltzmann.Molecule.Definition73ReductionExistenceIntegral
 
 /-!
 # Repeated segment intersections have zero actual regular measure
@@ -19,6 +21,8 @@ physical assembly inputs. No no-repeat, time-injectivity, nongrazing,
 unit-fiber-mass or physical-indicator premise is assumed. Nonzero measure
 is needed only when extracting a static property of the molecule itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixRelativeRealization
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixRelativeRealization
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # The actual strict prefix throughout every positive Footnote-6 band
@@ -25,6 +27,8 @@ This constructs the actual candidate and its geometry, not a history oracle,
 arbitrary-candidate uniqueness, a zero-layer first-band reduction, or a
 fixed-root AE statement. A query collision remains outside the strict set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

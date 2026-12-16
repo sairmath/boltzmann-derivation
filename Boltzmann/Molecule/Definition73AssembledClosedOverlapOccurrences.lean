@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledOverlap
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.Definition73AssembledOverlap
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Original O-atoms embedded in actual closed overlap occurrences
@@ -26,6 +28,8 @@ An incidental overlap of another pair, or one not recorded by an original
 O-atom, need not lie in this image. No surjectivity onto all overlaps,
 closed-layer reduction or prescribed-dynamics identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

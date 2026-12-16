@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PenroseMolecules
-import Boltzmann.Molecule.DeletedClusterGraph
+module
+
+public import Boltzmann.HardSphere.PenroseMolecules
+public import Boltzmann.Molecule.DeletedClusterGraph
 
 /-!
 # Exact cluster bounds for paper Definition 5.7
@@ -24,6 +26,8 @@ cluster to their complete component, zero particles outside their own line,
 and circuit rank zero.  No identification with the legacy C-atom-only
 carrier is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -278,7 +282,8 @@ theorem definition57ExactBond_boundary_cards {M : RawIncidence}
 def definition57ExactBondLowerCAtom {M : RawIncidence}
     (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) : M.CAtom :=
   let segment := M.orientedCSkeletonEdge hpath bond.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide segment.firstEdge .top)).mp (by
     rw [(definition57ExactBond_boundary_cards hpath bond).1]
     omega))
 
@@ -286,7 +291,8 @@ def definition57ExactBondLowerCAtom {M : RawIncidence}
 def definition57ExactBondUpperCAtom {M : RawIncidence}
     (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) : M.CAtom :=
   let segment := M.orientedCSkeletonEdge hpath bond.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide segment.lastEdge .bottom)).mp (by
     rw [(definition57ExactBond_boundary_cards hpath bond).2]
     omega))
 
@@ -295,7 +301,9 @@ theorem definition57ExactBondLowerCAtom_mem {M : RawIncidence}
     let segment := M.orientedCSkeletonEdge hpath bond.1
     definition57ExactBondLowerCAtom hpath bond ∈
       M.cAtomsAtEdgeSide segment.firstEdge .top := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  intro segment
+  exact Classical.choose_spec
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide segment.firstEdge .top)).mp (by
     rw [(definition57ExactBond_boundary_cards hpath bond).1]
     omega))
 
@@ -304,7 +312,9 @@ theorem definition57ExactBondUpperCAtom_mem {M : RawIncidence}
     let segment := M.orientedCSkeletonEdge hpath bond.1
     definition57ExactBondUpperCAtom hpath bond ∈
       M.cAtomsAtEdgeSide segment.lastEdge .bottom := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  intro segment
+  exact Classical.choose_spec
+    ((Finset.card_pos (s := M.cAtomsAtEdgeSide segment.lastEdge .bottom)).mp (by
     rw [(definition57ExactBond_boundary_cards hpath bond).2]
     omega))
 
@@ -474,7 +484,7 @@ theorem definition57ExactComponentClusterNumber_eq_one_of_isCMolecule
     definition57_mem_exactClustersInComponent_iff]
   change M.data.incidence.deletedClusterToMoleculeComponent current =
       component ↔ current = cluster
-  exact hC.deletedClusterEquivMoleculeComponent.apply_eq_iff_eq_symm_apply
+  exact hC.deletedClusterEquivMoleculeComponent.eq_symm_apply.symm
 
 /-- The two per-cluster inequalities in Definition 5.7(3b), now quantified
 over every exact cluster, including empty-end clusters. -/

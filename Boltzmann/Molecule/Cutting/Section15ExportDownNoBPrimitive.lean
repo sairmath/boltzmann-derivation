@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ExportDownNoBBasic
-import Boltzmann.Molecule.Cutting.Section15CombinedPrimitiveSupportGain
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNoBBasic
+public import Boltzmann.Molecule.Cutting.Section15CombinedPrimitiveSupportGain
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
 
 /-!
 # Section 15 DOWN exports: the primitive branch has no `{33B}` leaf
@@ -32,6 +34,8 @@ which has no molecule component.
 Nonclaims: the `{33B}` separation, the other Section 15 branches and their
 dispatch are not treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

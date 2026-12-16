@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAEFlow
 
 /-!
 # Proposition 4.5(4) from a piecewise Liouville decomposition of the flow
@@ -21,6 +23,8 @@ integrable functions, and its integral is the integral of the input.  The
 decomposition itself is the Liouville content of Appendix A and is not
 constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -130,20 +134,20 @@ def fiberEquiv (z : Boltzmann.Configuration d N) :
     rintro (i | u)
     · have hnot : (P.map i.1).symm z ∉ realization.exceptional :=
         fun hmem => P.piece_subset i.1 i.2 hmem
-      simp only [dif_neg hnot]
+      simp only [dite_eq_right hnot]
       congr 1
       apply Subtype.ext
       exact P.piece_eq_of_mem (P.mem_pieceOf hnot) i.2
-    · simp only [dif_pos u.2]
+    · simp only [dite_eq_left u.2]
   right_inv := by
     intro z0
     by_cases h : z0.1 ∈ realization.exceptional
-    · simp only [dif_pos h]
+    · simp only [dite_eq_left h]
       apply Subtype.ext
       have := z0.2
       rw [mem_preimageSet_iff, realization.flowMap_of_mem t h] at this
       exact this.symm
-    · simp only [dif_neg h]
+    · simp only [dite_eq_right h]
       apply Subtype.ext
       show (P.map (P.pieceOf h)).symm z = z0.1
       have hz : (P.map (P.pieceOf h)) z0.1 = z := by

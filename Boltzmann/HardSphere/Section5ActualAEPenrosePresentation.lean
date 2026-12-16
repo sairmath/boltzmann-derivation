@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEInteractionPresentation
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
 
 /-!
 # Original actual Penrose factors on physical source presentations
@@ -18,6 +20,8 @@ is asserted by these factor theorems. Body consumers reuse the same physical
 component isomorphisms, line/edge readers and allowed-set transport; the
 original stronger factor statements and their proofs remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,8 +41,8 @@ private theorem componentSet_map {N ell : ℕ}
       (definition510BaseLabeledMolecule target))
     {edge : source.1.data.incidence.Edge} {edge' : target.1.data.incidence.Edge}
     (edgeMap : iso.dataIso.incidenceIso.edgeEquiv edge = edge') :
-    ({(definition55CanonicalIndexedComponentFamily source).componentEquiv
-      (definition510Equation527ComponentIndexOfEdge (definition55CanonicalIndexedComponentFamily source) edge)} :
+    ({((definition55CanonicalIndexedComponentFamily source).componentEquiv
+      (definition510Equation527ComponentIndexOfEdge (definition55CanonicalIndexedComponentFamily source) edge))} :
       Finset source.1.data.incidence.MoleculeComponent).map iso.exactComponentEquiv.toEmbedding =
     {(definition55CanonicalIndexedComponentFamily target).componentEquiv
       (definition510Equation527ComponentIndexOfEdge (definition55CanonicalIndexedComponentFamily target) edge')} := by

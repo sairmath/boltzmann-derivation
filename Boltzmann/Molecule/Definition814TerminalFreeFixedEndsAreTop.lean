@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
-import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputCarriers
+public import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
 
 /-!
 # Actual free-output fixed ends are inherited original fixed ends
@@ -19,6 +21,8 @@ This supplies a finite prerequisite for the top-only star/raw fiber
 inverse. It neither assumes a fixed-slice law nor restricts an ambient
 almost-everywhere identity to a singular slice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

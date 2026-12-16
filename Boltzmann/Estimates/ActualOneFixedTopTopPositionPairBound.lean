@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualOneFixedTopExternalPositionGain
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopExternalPositionGain
 
 /-!
 # Actual fixed-top top-position-pair source bound
@@ -25,6 +27,8 @@ fixed-speed, finite-source or input-L1 premise is supplied. This is not
 a duplicate own-norm result, a pair union, an ambient-AE restriction,
 unrestricted Delta or full Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

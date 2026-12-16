@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.InitialGainDecoration
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
-import Boltzmann.Molecule.Section10.InitialLinkRho
+module
+
+public import Boltzmann.Molecule.InitialGainDecoration
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
+public import Boltzmann.Molecule.Section10.InitialLinkRho
 
 /-!
 # The original H0 and rho on the corrected actual source
@@ -15,6 +17,8 @@ quantities, not the corrected s0 or rho. Their relation to the original
 corrected counts is proved here from actual disjoint bottom-end ownership.
 These identities are needed by the gain-preserving code count in Chapter 6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

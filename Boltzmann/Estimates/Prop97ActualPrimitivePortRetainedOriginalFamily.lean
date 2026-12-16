@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop97ActualPrimitivePortOriginalFamily
-import Boltzmann.Estimates.Prop97ActualPrefixRetainedWitnessTransport
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualPrimitivePortOriginalFamily
+public import Boltzmann.Estimates.Prop97ActualPrefixRetainedWitnessTransport
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 The SAME original E witness is read at the SAME old word's actual prefix.
@@ -13,6 +15,8 @@ The literal deleted-site ledger accounts for every discarded pair, once,
 and the retained pairs keep their fixed-port certificate on the actual
 leaf restriction. The cardinality output retains the actual deletion debt.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,7 +95,7 @@ private theorem deleted_atom_card
         exact (first.atomEquiv.symm atom).property equal
       change (insert first.site.atom ((q97ActualPrefixDeletedAtoms rest).image
         (fun atom => (first.atomEquiv.symm atom).val))).card = rest.stepCount + 1
-      rw [Finset.card_insert_eq_ite, if_neg absent,
+      rw [Finset.card_insert_eq_ite, ite_eq_right absent,
         Finset.card_image_of_injective _ injective, ih]
 
 /-- Literal target owners whose two retained original names belong to the
@@ -148,17 +152,17 @@ private theorem retained_family_card_and_loss
     intro pr
     by_cases first : pr.1 ∈ q97ActualPrefixDeletedAtoms trace
     · change (if pr.1 ∈ q97ActualPrefixDeletedAtoms trace then pr.1 else pr.2) ∈ _
-      rw [if_pos first]
+      rw [ite_eq_left first]
       exact Finset.mem_insert_self _ _
     · change (if pr.1 ∈ q97ActualPrefixDeletedAtoms trace then pr.1 else pr.2) ∈ _
-      rw [if_neg first]
+      rw [ite_eq_right first]
       exact Finset.mem_insert_of_mem (Finset.mem_singleton_self _)
   have maps : Set.MapsTo charge lost (q97ActualPrefixDeletedAtoms trace) := by
     intro pr member
     change charge pr ∈ q97ActualPrefixDeletedAtoms trace
     have missing := (Finset.mem_filter.mp member).2
     by_cases first : pr.1 ∈ q97ActualPrefixDeletedAtoms trace
-    · simpa only [charge, if_pos first] using first
+    · simpa only [charge, ite_eq_left first] using first
     · have firstSurvives : ∃ a : target.incidence.Atom,
           trace.retainedAtomEmbedding a = pr.1 := by
         by_contra absent
@@ -166,7 +170,7 @@ private theorem retained_family_card_and_loss
       have secondAbsent : ¬ ∃ b : target.incidence.Atom,
           trace.retainedAtomEmbedding b = pr.2 :=
         fun second => missing ⟨firstSurvives, second⟩
-      simpa only [charge, if_neg first] using
+      simpa only [charge, ite_eq_right first] using
         (deleted_atom_iff_not_retained trace pr.2).mpr secondAbsent
   have charge_injective : (lost : Set _).InjOn charge := by
     intro pr member other otherMember equal

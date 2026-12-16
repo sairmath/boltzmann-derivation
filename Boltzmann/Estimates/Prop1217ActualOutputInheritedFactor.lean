@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalFactor
-import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalFactor
+public import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Actual inherited cut-port links use original physical factors
@@ -14,6 +16,8 @@ and decode its retained link to the SAME original raw Link factor. The
 actual tally supplies both history fields; no contact, phase alignment,
 earlier-cut history or near-distance conclusion is assumed on the output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

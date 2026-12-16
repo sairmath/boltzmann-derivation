@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Definition514AssociatedRegularDomainFactorization
-import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedRegularDomainFactorization
+public import Boltzmann.HardSphere.Definition514AssociatedBottomCoordinates
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Actual regular bottom fibers over the original Definition 5.14 parts
@@ -27,6 +29,8 @@ existence, dynamics, oracle or compatibility premise is imposed. This is
 an equality of actual singular fixed-bottom measures, not a replacement
 by Lebesgue measure, a general fixed-end integral, or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

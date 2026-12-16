@@ -25,7 +25,9 @@ def generated_text() -> str:
     modules = source_modules()
     if not modules:
         raise RuntimeError("no Lean modules found below %s" % SOURCE_ROOT)
-    return "".join("import %s\n" % module for module in modules)
+    # The library uses the Lean module system: the umbrella is a module that
+    # re-exports every source module.
+    return "module\n\n" + "".join("public import %s\n" % module for module in modules)
 
 
 def check(expected: str) -> int:

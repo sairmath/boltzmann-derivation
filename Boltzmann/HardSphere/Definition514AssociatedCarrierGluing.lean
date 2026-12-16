@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514AmbientCarrierAlignment
-import Boltzmann.HardSphere.Definition514ProjectedCarrierPrimitives
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
-import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientCarrierAlignment
+public import Boltzmann.HardSphere.Definition514ProjectedCarrierPrimitives
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
+public import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
 
 /-!
 # Exact carrier gluing for Definition 5.14 associated labeled reductions
@@ -24,6 +26,8 @@ single-layer molecules its `ellLo = 1` field would make every layer `ell > 1`
 vacuous.  Thus this is a genuine reverse-gluing dependency, not equation
 (5.59), equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

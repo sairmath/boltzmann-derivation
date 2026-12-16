@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorTailMarginal
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation538PostL1Series
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533ActualErrorOrbit
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorTailMarginal
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation538PostL1Series
 
 /-!
 # The actual-error post-L1 series after equation (5.38)
@@ -33,6 +35,8 @@ by the total equation-(5.33) output-family type; it is not a covariance or a
 physical vanishing theorem for unsupported representatives.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -44,7 +48,7 @@ set_option maxRecDepth 10000
 
 noncomputable section
 
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+noncomputable instance moleculeNonrootVolume_sigmaFinite
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by
@@ -271,7 +275,7 @@ theorem definition538Equation517PostL1ActualOutput_of_normalized_noLinks
   funext configuration
   have support : Definition538Equation517ActualErrorPhysicalSupport M :=
     ⟨normalized, noLinks⟩
-  simp only [definition538Equation517PostL1ActualOutput, dif_pos support]
+  simp only [definition538Equation517PostL1ActualOutput, dite_eq_left support]
 
 theorem definition538Equation517PostL1ActualOutput_of_not_normalized
     {d s : ℕ} {parameters : Definition48Parameters}
@@ -289,7 +293,7 @@ theorem definition538Equation517PostL1ActualOutput_of_not_normalized
   have notSupport : ¬ Definition538Equation517ActualErrorPhysicalSupport M :=
     fun support ↦ notNormalized support.1
   simp only [definition538Equation517PostL1ActualOutput,
-    dif_neg notSupport, Pi.zero_apply]
+    dite_eq_right notSupport, Pi.zero_apply]
 
 theorem definition538Equation517PostL1ActualOutput_of_linkCount_ne_zero
     {d s : ℕ} {parameters : Definition48Parameters}
@@ -307,7 +311,7 @@ theorem definition538Equation517PostL1ActualOutput_of_linkCount_ne_zero
   have notSupport : ¬ Definition538Equation517ActualErrorPhysicalSupport M :=
     fun support ↦ hasLinks support.2
   simp only [definition538Equation517PostL1ActualOutput,
-    dif_neg notSupport, Pi.zero_apply]
+    dite_eq_right notSupport, Pi.zero_apply]
 
 /-! ## The distinct retained equation-(5.32) target -/
 

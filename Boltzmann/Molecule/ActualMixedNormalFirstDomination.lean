@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNamedAngularProduct
-import Boltzmann.Molecule.ActualUnweightedJointMeasurable
-import Boltzmann.Molecule.ActualUnweightedFluxDomination
+module
+
+public import Boltzmann.Molecule.ActualNamedAngularProduct
+public import Boltzmann.Molecule.ActualUnweightedJointMeasurable
+public import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 /-!
 # The same mixed retained word with actual named normals outermost
@@ -15,6 +17,8 @@ No measurability of an abstract remainder or new source law is assumed.
 This is an integral input toward (9.74), not a support/Y or volume estimate,
 an identification of chronological paper R, or arbitrary-tree coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,7 @@ theorem exists_original_le_normal_first_unweighted_physicalFlux
   have hProduct : Measurable physicalProduct :=
     measurable_originalProduct (selectedOriginalAtoms selection) presentations d epsilon
   have hRegular : MeasurableSet regular := by
-    simp only [regular, Set.setOf_forall]
+    simp only [regular, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   let W : ℝ≥0∞ × Raw → ℝ≥0∞ := fun obs =>

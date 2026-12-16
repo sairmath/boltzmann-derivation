@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutOccurrenceFibers
-import Boltzmann.HardSphere.LayerCutEmptyOccurrences
+module
+
+public import Boltzmann.HardSphere.LayerCutOccurrenceFibers
+public import Boltzmann.HardSphere.LayerCutEmptyOccurrences
 
 /-!
 # All-empty actual pushout lines are exactly original atom-free lines
@@ -15,6 +17,8 @@ Source: Definitions 3.1 and 3.18, printed pages 25--27 and 31, and the
 all-empty branch of the layer merge preceding (5.88), pages 57--58.
 No nonempty-line, no-empty-piece, edge-count or reassembly premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

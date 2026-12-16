@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Parent
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import Boltzmann.Molecule.Parent
+public import Mathlib.Order.Interval.Finset.Nat
 
 /-!
 # Molecule layers, lifespans, and root lines
@@ -14,6 +16,8 @@ Parent compatibility deliberately uses a non-strict inequality. Definition
 3.1(5c) permits a parent and child to lie in the same physical layer, so the
 parent reachability relation remains necessary to order such atoms.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

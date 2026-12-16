@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
-import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedWeightedSource
-import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisWeightedSource
+module
+
+public import Boltzmann.Molecule.Definition93ActualOContactSourceTransfer
+public import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedWeightedSource
+public import Boltzmann.Molecule.Definition93ActualIncomingHalfAxisWeightedSource
 
 /-!
 # Actual O second-output bounds at exact comparison thresholds
@@ -26,6 +28,8 @@ ambient-AE transfer, source law, integrability, extra fixed-speed bound or
 global half-axis premise is assumed. The forbidden O j=3 gain, mixed-fixed
 two-atom cutting identity (9.26) and full Proposition 9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

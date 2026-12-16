@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
 
 /-!
 # Stage 4 UP on the actual standalone fixed output
@@ -10,6 +12,8 @@ no-top condition on its actual fixed output. One terminating UP execution
 produces the complete tally with its exact ordered cuts and counters. The
 actual free complement is strictly smaller and remains separately available.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

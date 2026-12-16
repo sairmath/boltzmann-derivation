@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCounts
-import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakCounts
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
 
 /-!
 # Option 1: the exact two-plus-A count on actual output molecules
@@ -10,6 +12,8 @@ The selected original UP run is replayed position by position. Its sigma
 identity therefore counts the actual complete output molecules, including
 the original two-type and A-subtype, without an assumed output count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,11 +66,11 @@ theorem ToyUpRun.section15_actual_output_twos
       have fold : ops.foldl (fun S op => S \ op.atoms) st.remaining =
           (op :: ops).foldl (fun S op => S \ op.atoms) st.remaining := by
         simp only [List.foldl_cons, hop, Finset.sdiff_empty]
-      rw [toyCutMainActions, dif_pos hop]
+      rw [toyCutMainActions, dite_eq_left hop]
       rw [result_cast_outputs fold (congrArg M.ToyCutMainResult fold.symm)]
       simpa [empty] using ih' data wf stateMap
     · have hop : op.atoms ≠ ∅ := fun h => empty (atoms.symm.trans h)
-      have refinement : op.refinement = [C] := by simpa only [if_neg empty] using code.2
+      have refinement : op.refinement = [C] := by simpa only [ite_eq_right empty] using code.2
       have localShape := M.section15ClosureCut_actual_free_two st.remaining stateMap path allC wf op.atoms
         (by rw [atoms]; exact toyUpStep_cut_subset step inv)
       rw [toyUpStep_remaining_eq_sdiff step, ← atoms] at ih'
@@ -85,7 +89,7 @@ theorem ToyUpRun.section15_actual_output_twos
         simp only [inner, refinement, List.dropLast_singleton, List.map_nil,
           MoleculeData.toyCutMacroExecution_nil]
         exact List.Forall₂.cons localShape' List.Forall₂.nil
-      rw [toyCutMainActions, dif_neg hop]
+      rw [toyCutMainActions, dite_eq_right hop]
       simpa [empty, actualC, inner] using List.rel_append localOutput later
 
 theorem section15OptionOneCount_filter_nonempty

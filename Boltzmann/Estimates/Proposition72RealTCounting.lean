@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Proposition72TCodePowerBound
-import Boltzmann.Estimates.Section10RealScaleTSize
-import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
+module
+
+public import Boltzmann.Estimates.Proposition72TCodePowerBound
+public import Boltzmann.Estimates.Section10RealScaleTSize
+public import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
 
 /-!
 # Original real T class injection and quantitative count
@@ -11,6 +13,8 @@ and original real size bound supply the actual finite-code reader. Equal
 codes construct the original labeled isomorphism, proving an injection.
 The whole finite code count gives the final logarithmic-power bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

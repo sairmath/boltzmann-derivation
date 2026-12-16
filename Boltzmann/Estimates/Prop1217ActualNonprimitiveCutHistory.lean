@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Molecule.Cutting.Section12Lemma126
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Molecule.Cutting.Section12Lemma126
 
 /-!
 # Actual earlier history for the nonprimitive two-piece refinement
@@ -14,6 +16,8 @@ nonprimitive refinement. Producing such an intermediate atom from the
 nonprimitive original pair, and accounting for the remaining primitive
 exceptions, remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

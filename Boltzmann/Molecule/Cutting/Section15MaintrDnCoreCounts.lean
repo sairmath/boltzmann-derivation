@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
 
 /-!
 # Actual MAINTRDN core elementary outputs and zero-four count
@@ -9,6 +11,8 @@ from the actual original prefix. The same selected central replay emits
 the actual original complete molecules tested below. These statements
 concern atom shapes, not native empty-edge components or physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

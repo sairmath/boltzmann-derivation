@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Boundary convention independence for the actual empty-source weight
@@ -18,6 +20,8 @@ dimension zero. This is exclusively the genuine empty-edge source, not
 an ambient null-set restriction to a singular collision source. The
 epsilon normalization and the original star/time coordinates are kept.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

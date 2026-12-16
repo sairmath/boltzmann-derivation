@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RootedPenroseCreationDeletion
-import Boltzmann.HardSphere.RootedPenroseRetainedRerooting
-import Boltzmann.Molecule.ODeletionComponentRestrictionNormalization
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCreationDeletion
+public import Boltzmann.HardSphere.RootedPenroseRetainedRerooting
+public import Boltzmann.Molecule.ODeletionComponentRestrictionNormalization
 
 /-!
 # Complete O-deletion on the physical equation-(5.26) retained image
@@ -14,6 +16,8 @@ Thus the retained image used by equation (5.26) is completely O-deletable.
 This result is support-relative.  It does not assert that an arbitrary static
 exact-`F` representative lies in the equation-(5.26) image.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

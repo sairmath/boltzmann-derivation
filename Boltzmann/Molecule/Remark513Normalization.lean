@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Remark513OrbitAverage
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.Molecule.Remark513OrbitAverage
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Normalized representatives for Remark 5.13
@@ -18,6 +20,8 @@ equivalent to the original one through the identity data isomorphism.
 No Definition-5.7 dynamics, operator covariance, or descent to a
 Definition-5.11 quotient is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -159,7 +163,7 @@ def remark513NormalizedLabeling
       intro first second heq
       by_cases hfirst : M.data.layers.IsRootLine first
       · by_cases hsecond : M.data.layers.IsRootLine second
-        · simp only [dif_pos hfirst, dif_pos hsecond] at heq
+        · simp only [dite_eq_left hfirst, dite_eq_left hsecond] at heq
           exact M.labels.injective heq
         · have hfirstMem : M.labels first ∈ Finset.Icc 1 s := by
             rw [← hroot]
@@ -168,7 +172,7 @@ def remark513NormalizedLabeling
           have hsecondMem :=
             (remark513NonrootLineNormalizationEquiv M s hroot
               ⟨second, hsecond⟩).2
-          simp only [dif_pos hfirst, dif_neg hsecond] at heq
+          simp only [dite_eq_left hfirst, dite_eq_right hsecond] at heq
           rcases Finset.mem_Icc.mp hfirstMem with ⟨_, hfirstUpper⟩
           rcases Finset.mem_Icc.mp hsecondMem with ⟨hsecondLower, _⟩
           omega
@@ -180,11 +184,11 @@ def remark513NormalizedLabeling
             rw [← hroot]
             exact (M.labels.mem_rootLabelSet M.data.layers
               (M.labels second)).mpr ⟨second, hsecond, rfl⟩
-          simp only [dif_neg hfirst, dif_pos hsecond] at heq
+          simp only [dite_eq_right hfirst, dite_eq_left hsecond] at heq
           rcases Finset.mem_Icc.mp hfirstMem with ⟨hfirstLower, _⟩
           rcases Finset.mem_Icc.mp hsecondMem with ⟨_, hsecondUpper⟩
           omega
-        · simp only [dif_neg hfirst, dif_neg hsecond] at heq
+        · simp only [dite_eq_right hfirst, dite_eq_right hsecond] at heq
           have htarget :
               remark513NonrootLineNormalizationEquiv M s hroot
                   ⟨first, hfirst⟩ =

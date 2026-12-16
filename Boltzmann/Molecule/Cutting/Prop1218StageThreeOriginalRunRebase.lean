@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeOtherPartsIsolation
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeOtherPartsIsolation
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # Rebase an original Run after deletions in other SELECT parts
@@ -14,6 +16,8 @@ The input Run may contain any elementary shape, including FortyFour. No
 cut-containment or output-shape certificate is supplied by the caller.
 Whole-family composition and restricted-part Four bounds remain subsequent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

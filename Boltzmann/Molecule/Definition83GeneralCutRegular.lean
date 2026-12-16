@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
-import Boltzmann.Molecule.Cutting.CutRegular
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
+public import Boltzmann.Molecule.Cutting.CutRegular
 
 /-!
 # Lemma 8.5 for the actual endpoint-exact general-cut incidence
@@ -21,6 +23,8 @@ The proof uses actual serial-component relining and never identifies the
 new edge forms with the endpoint-insensitive legacy `portForm` convention.
 No output regularity, local simple-pair, or new incidence premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,8 +62,8 @@ theorem ordered_free_partner_of_fixed {q : ℕ}
   subst first
   rcases second with ⟨⟨atom, side⟩, valid⟩
   by_cases bounded : fixed.val.val < q
-  · simp only [fixedCopyPort, dif_pos bounded, Incidence.portAtom, bottomPort] at sameAtom
-    simp only [fixedCopyPort, dif_pos bounded, Incidence.portSide, bottomPort] at opposite
+  · simp only [fixedCopyPort, dite_eq_left bounded, Incidence.portAtom, bottomPort] at sameAtom
+    simp only [fixedCopyPort, dite_eq_left bounded, Incidence.portSide, bottomPort] at opposite
     subst atom
     cases side with
     | bottom => exact False.elim (opposite rfl)
@@ -69,8 +73,8 @@ theorem ordered_free_partner_of_fixed {q : ℕ}
           (Incidence.portEdge A nonempty (topPort fixed.val valid)) = _
         rw [portEdge_unselected_internal_top A nonempty fixed.val fixed.property valid bounded]
         rfl
-  · simp only [fixedCopyPort, dif_neg bounded, Incidence.portAtom, topPort] at sameAtom
-    simp only [fixedCopyPort, dif_neg bounded, Incidence.portSide, topPort] at opposite
+  · simp only [fixedCopyPort, dite_eq_right bounded, Incidence.portAtom, topPort] at sameAtom
+    simp only [fixedCopyPort, dite_eq_right bounded, Incidence.portSide, topPort] at opposite
     subst atom
     cases side with
     | bottom => exact False.elim (bounded valid)

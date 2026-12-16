@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.ActualFortyFourIncomingMixedStrongCloseGain
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # The original outgoing O/C slot-one strong-close gain
@@ -26,6 +28,8 @@ slot-one orientation, not a generic {33A} dispatch, physical Delta or the
 completed Proposition 9.3.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

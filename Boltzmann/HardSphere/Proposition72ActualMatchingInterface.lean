@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72MatchingGraphCoordinates
-import Boltzmann.HardSphere.LayerCutPushoutRecovery
+module
+
+public import Boltzmann.HardSphere.Proposition72MatchingGraphCoordinates
+public import Boltzmann.HardSphere.LayerCutPushoutRecovery
 
 /-!
 # The counted actual matching is the existing cut-sequence interface
@@ -9,6 +11,8 @@ carrier. The original matching's same-raw-line readback and injective
 original labels then identify its partner with the existing equation-(5.88)
 interface map. No compatibility square or reconstruction is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

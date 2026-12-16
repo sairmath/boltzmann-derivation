@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop133UpperNativeBudget
-import Boltzmann.Molecule.Cutting.Prop133FreeTallyNoExceptional
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133UpperNativeBudget
+public import Boltzmann.Molecule.Cutting.Prop133FreeTallyNoExceptional
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFullBudget
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
 
 /-!
 # Original actual free-upper UP for Proposition 13.3
@@ -12,6 +14,8 @@ Construct UP there once, charge its Four to original upper full components,
 and replay that exact tally on the original molecule with the lower layer
 retained. This is the actual free branch, not a fixed-boundary UP.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

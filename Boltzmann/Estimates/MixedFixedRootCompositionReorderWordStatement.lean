@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
-import Boltzmann.Molecule.MixedFixedRootCompositionBlocksOutput
-import Boltzmann.Molecule.ActualODeletionPrefixReaders
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
+public import Boltzmann.Molecule.MixedFixedRootCompositionBlocksOutput
+public import Boltzmann.Molecule.ActualODeletionPrefixReaders
 
 /-!
 # Equation (9.66) for an actual qualified word: interface
@@ -36,6 +38,8 @@ retained, with the selected normals outermost.
 Both are propositions; nothing here is assumed elsewhere. The absence of
 `{33B}` components is an explicit hypothesis (`NoThirtyThreeB`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

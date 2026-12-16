@@ -1,6 +1,8 @@
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.MeasureTheory.Function.JacobianOneDim
+module
+
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 /-!
 # Positive-radius scaling of the native homogeneous radial integral
@@ -19,6 +21,8 @@ for every natural d because its exponents are real, with no truncated
 subtraction; it does not assert a lower-dimensional physical formula,
 source law, or prescribed-height conditional identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

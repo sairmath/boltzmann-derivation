@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.TranslatedNormalSlabVolume
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.TranslatedNormalSlabVolume
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Actual ambient velocity slices of shifted position tubes
@@ -22,6 +24,8 @@ decomposition. Zero radii are allowed. These statements neither bound a
 shifted collision flux by h/abs time nor assert a source integral, time
 volume estimate, singular-AE transfer, or complete Proposition 9.2 gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

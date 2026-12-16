@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Classification
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import Boltzmann.Molecule.Classification
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Sigma
 
 /-!
 # Literal incidence of a chronological physical collision word
@@ -24,6 +26,8 @@ line-path, bond-arity or acyclicity certificates. There are no layers,
 initial links, trajectory phases, times, reduction or history oracle.
 The word is not silently identified with a closed collision history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

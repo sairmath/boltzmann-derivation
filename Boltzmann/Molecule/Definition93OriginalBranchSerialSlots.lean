@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Intrinsic serial relations and actual branch slots
@@ -13,6 +15,8 @@ and child fixed bottom1, the two serial flags are parentSlot=0 and
 childSlot=1. In particular the fourth slot pair is not silently identified
 with its reflected analytic case; no source covariance is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

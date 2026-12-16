@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588CandidateAtomLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateOccurringLineEquiv
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 The actual temporal cut of an arbitrary exact regular sequence's candidate
@@ -11,6 +13,8 @@ laws. No inherited label kernel, labeled candidate, edge equivalence, or
 cut-isomorphism premise is used. This is only a carrier and incidence step
 toward the other direction of the layer merge in equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15BadPrefixErrorHistory
+module
+
+public import Boltzmann.Molecule.Cutting.Section15BadPrefixErrorHistory
 
 /-!
 # The error-domain adapter to the actual first bad E prefix
@@ -15,6 +17,8 @@ first-band semantic obstruction (in particular for N = 2); this adapter
 does not construct or repair it and is not an unconditional closure claim.
 No AE fact, arbitrary error function or source/oracle equality is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

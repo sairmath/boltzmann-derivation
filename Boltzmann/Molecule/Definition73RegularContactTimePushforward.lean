@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RegularContactKernel
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactKernel
 
 /-!
 # Definition 7.3: the actual regular-contact time pushforward
@@ -19,6 +21,8 @@ added. The result identifies this existing restricted local kernel only;
 it does not construct the global associated Delta distribution or prove
 the physical-indicator recursion or complete Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

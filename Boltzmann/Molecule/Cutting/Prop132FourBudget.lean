@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
 
 /-!
 # The exact full-component charge of a 2CONNUP Four anchor
@@ -8,6 +10,8 @@ an atom of an original full component is removed, that component is not
 in this injection's image. The original 2CONNUP preferred-lowest rule
 implies that a degree-four anchor lies in such a full component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,7 +103,7 @@ theorem p132_four_anchor_full_component_drop
     M.proposition1217FullComponentNumber after + 1 ≤ M.proposition1217FullComponentNumber current := by
   have empty : ¬ (M.proposition132UpperCandidates current).Nonempty := by
     intro nonempty
-    rw [if_pos nonempty] at choice
+    rw [ite_eq_left nonempty] at choice
     have three := (Finset.mem_filter.mp choice.1).2
     omega
   have full : M.r106IsFullIn current.state (M.componentOfAtomIn current.upper ⟨n, upper⟩) := by

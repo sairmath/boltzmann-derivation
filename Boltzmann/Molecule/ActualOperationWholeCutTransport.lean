@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOperationWholeCuts
+module
+
+public import Boltzmann.Molecule.ActualOperationWholeCuts
 
 /-!
 # Current-coordinate transport for whole-molecule cuts
@@ -17,6 +19,8 @@ equality of both actual terminal measures with their common source measure.
 This module concerns cuts and current splitting cells only.  It does not
 identify a restored deletion observable with the paper's unchanged `Q`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

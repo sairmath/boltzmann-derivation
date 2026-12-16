@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualNormalOUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualNormalOUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # One actual normal-O step retains the pullback of CURRENT spatial boxes
@@ -20,6 +22,8 @@ the production local clock/cap bound controls the inside integral.
 Only the exact local scalar is proved finite. The next trace may be
 infinite; repeated transport and sharp whole-word estimates remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

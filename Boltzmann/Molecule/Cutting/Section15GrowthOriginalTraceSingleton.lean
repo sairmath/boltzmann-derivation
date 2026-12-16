@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePhases
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePhases
 
 /-!
 # Exact original singleton records for terminal growth and cleanup
@@ -9,6 +11,8 @@ closure cleanup. No global-lowest identification for mixed closure is
 asserted. Original liveness is proved from fresh growth or actual closure
 choices, not supplied by a final-output premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

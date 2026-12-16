@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MixedWordActualPhases
-import Boltzmann.Molecule.AssociatedReductionResidualContact
+module
+
+public import Boltzmann.HardSphere.Section5MixedWordActualPhases
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
 
 /-!
 # Original regular state of the actual mixed chronological word
@@ -10,6 +12,8 @@ reduction's regular-contact and serial-output equations. O events use the
 same actual ambient contact, its proved nongrazing sign, and the unchanged
 original prefix state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

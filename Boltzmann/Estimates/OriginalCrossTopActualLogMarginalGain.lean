@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopBoundaryMarginal
-import Boltzmann.Estimates.OriginalCrossTopNativeLogDensity
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopBoundaryMarginal
+public import Boltzmann.Estimates.OriginalCrossTopNativeLogDensity
 
 /-!
 # The actual original cross-top logarithmic marginal gain
@@ -24,6 +26,8 @@ integrability, or every-prescribed physical conditional-fiber premise is
 supplied. This is an absolute weighted marginal result, not a signed
 pairing or unrestricted Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

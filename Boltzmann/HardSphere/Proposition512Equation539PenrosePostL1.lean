@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PostL1Series
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PostL1Series
 
 /-!
 # Passing the post-L1 tail series through the Penrose operator
@@ -14,6 +16,8 @@ This file proves precisely that algebraic step.  It does not prove that the
 pre-L1 physical fiber expression has already become the post-L1 series; that
 series-level identification remains a separate equation-(5.38) obligation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

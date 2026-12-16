@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
-import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
-import Boltzmann.Molecule.Cutting.Elementary
-import Boltzmann.Molecule.Definition73AtomLinearization
+module
+
+public import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
+public import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
+public import Boltzmann.Molecule.Cutting.Elementary
+public import Boltzmann.Molecule.Definition73AtomLinearization
 
 /-!
 # Fullness and literal end carriers of an actual whole-{4} component
@@ -21,6 +23,8 @@ Other original components, including isolated empty edges, are retained.
 This supplies the structural premises of the existing full one-atom
 angular integral, without asserting its analytic bound or physical Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneShortenedTallyTransport
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneShortenedTallyTransport
 
 /-!
 # Literal nested-head readers on the actual current Choice1 source
@@ -20,6 +22,8 @@ from Prop1217ActualChoiceOneNormalRestCurrentTransport. The new proof is its
 factorization through the second actual free cut. This is the necessary
 reader dependency for recursively applying that module's final-Three budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,9 +164,9 @@ private theorem measurable_retained_head_reader
     (A S : Finset data.incidence.Atom) (inside : A ⊆ S) (d : ℕ) :
     Measurable (retained_head_reader data wf A S inside d) := by
   apply Measurable.prodMk
-  · exact measurable_pi_lambda _ fun edge =>
+  · exact Measurable.of_eval fun edge =>
       (measurable_pi_apply (retained_edge data wf A S inside edge)).comp measurable_fst
-  · exact measurable_pi_lambda _ fun atom =>
+  · exact Measurable.of_eval fun atom =>
       (measurable_pi_apply (retained_atom data wf A S inside atom)).comp measurable_snd
 
 private theorem retained_head_reader_of_regular
@@ -187,14 +191,14 @@ private theorem retained_head_reader_of_regular
       let currentEmpty := (freeCutEmptyOriginalEquiv data wf S).symm
         (freeCutEmptyOriginalEquiv data wf A headEmpty)
       change (freeReader data wf S d state).1 (retained_edge data wf A S inside edge) = _
-      rw [retained_edge, dif_pos empty]
+      rw [retained_edge, dite_eq_left empty]
       have first := actual_free_empty_phase data wf S state currentEmpty
       have second := actual_free_empty_phase data wf A state headEmpty
       rw [(freeCutEmptyOriginalEquiv data wf S).apply_symm_apply] at first
       exact first.trans second.symm
     · let port := incident_port data wf A edge empty
       change (freeReader data wf S d state).1 (retained_edge data wf A S inside edge) = _
-      rw [retained_edge, dif_neg empty]
+      rw [retained_edge, dite_eq_right empty]
       have first := actual_free_port_phase data wf S state currentDiagonal
         (retained_port data wf A S inside port)
       rw [retained_port_decode] at first
@@ -326,9 +330,9 @@ private def nested_reader (inside : H ⊆ U) (d : ℕ)
 private theorem measurable_nested_reader (inside : H ⊆ U) (d : ℕ) :
     Measurable (nested_reader data wf site n n' inside d) := by
   apply Measurable.prodMk
-  · exact measurable_pi_lambda _ fun edge =>
+  · exact Measurable.of_eval fun edge =>
       (measurable_pi_apply (nested_edge data wf site n n' inside edge)).comp measurable_fst
-  · exact measurable_pi_lambda _ fun atom =>
+  · exact Measurable.of_eval fun atom =>
       (measurable_pi_apply (nested_atom data wf site n n' inside atom)).comp measurable_snd
 
 private theorem nested_reader_of_current_regular
@@ -347,7 +351,7 @@ private theorem nested_reader_of_current_regular
     · change (freeReader Current CurrentWF HeadAtoms d state).1
         (nested_edge data wf site n n' inside edge) =
         state.1 (retained_edge data wf H U inside edge)
-      rw [nested_edge, dif_pos empty, retained_edge, dif_pos empty]
+      rw [nested_edge, dite_eq_left empty, retained_edge, dite_eq_left empty]
       have read := actual_free_empty_phase Current CurrentWF HeadAtoms state
         (nested_empty_equiv data wf site n n' ⟨edge, empty⟩)
       rw [nested_empty_decode] at read
@@ -355,7 +359,7 @@ private theorem nested_reader_of_current_regular
     · change (freeReader Current CurrentWF HeadAtoms d state).1
         (nested_edge data wf site n n' inside edge) =
         state.1 (retained_edge data wf H U inside edge)
-      rw [nested_edge, dif_neg empty, retained_edge, dif_neg empty]
+      rw [nested_edge, dite_eq_right empty, retained_edge, dite_eq_right empty]
       have read := actual_free_port_phase Current CurrentWF HeadAtoms state diagonal
         (nested_port data wf site n n' inside (incident_port data wf H edge empty))
       rw [nested_port_decode] at read
@@ -432,13 +436,13 @@ theorem q1217_actual_choice_one_nested_head_readers
     rw [nested_empty_decode, Equiv.apply_symm_apply]
   · intro state edge
     change state.1 (nested_edge data wf site n n' inside edge.val) = _
-    rw [nested_edge, dif_pos edge.property]
+    rw [nested_edge, dite_eq_left edge.property]
   · intro edge nonempty
     refine ⟨incident_port data wf H edge nonempty,
       incident_port_edge data wf H edge nonempty, ?_⟩
     intro state
     change state.1 (nested_edge data wf site n n' inside edge) = _
-    rw [nested_edge, dif_neg nonempty]
+    rw [nested_edge, dite_eq_right nonempty]
   · intro epsilon
     filter_upwards [(canonicalSchedule wf).ae_definition73ScheduledRegularJointMeasure_contact
       wf.linePathWellFormed (canonicalFamily wf) epsilon] with state contact

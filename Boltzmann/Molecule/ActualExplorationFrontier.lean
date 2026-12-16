@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.GeneralCutReachedFreeEndpoint
+module
+
+public import Boltzmann.Molecule.GeneralCutReachedFreeEndpoint
 
 /-!
 # Nonduplicating endpoint routing at one actual cut
@@ -26,6 +28,8 @@ be applied to the displayed original velocity labels. No contraction,
 per-output energy estimate, source law, terminal exclusion or Y-volume
 statement is assumed or claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

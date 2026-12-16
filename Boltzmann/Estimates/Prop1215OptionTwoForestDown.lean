@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
 
 /-!
 # The same original DOWN execution on an Option 2 tree
@@ -8,6 +10,8 @@ of Three/Four pieces. On a connected forest with at most one degree-three
 atom, derive those zero counters from Proposition 12.2, then serialize that
 same execution. No output count, terminal tally or chosen witness is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

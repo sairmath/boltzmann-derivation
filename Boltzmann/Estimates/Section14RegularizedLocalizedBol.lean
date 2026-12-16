@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RegularizedSpatialSupport
-import Boltzmann.Estimates.Section14SpatialBallBolBound
+module
+
+public import Boltzmann.Molecule.Section14RegularizedSpatialSupport
+public import Boltzmann.Estimates.Section14SpatialBallBolBound
 
 /-!
 # Point 2: the actual regularized Bol-zero norm reduces to its supremum
@@ -10,6 +12,8 @@ bounds Bol-zero by a polynomial spatial factor times the ordinary supremum
 over all root phases. No pointwise output bound is assumed. This is the
 localization reduction; the later subcase estimate is still required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

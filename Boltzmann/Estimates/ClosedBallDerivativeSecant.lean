@@ -1,6 +1,8 @@
-import Mathlib.Analysis.Calculus.FDeriv.Equiv
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Data.ENNReal.Real
+module
+
+public import Mathlib.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Data.ENNReal.Real
 
 /-!
 # Genuine derivative suprema on the original closed spatial cells
@@ -26,6 +28,8 @@ exception. No nontrivial-domain or positive-dimension assumption is made;
 the zero-dimensional singleton case is included. Positive radius is
 essential and no radius-zero assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

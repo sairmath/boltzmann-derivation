@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderGlobalConstruction
-import Boltzmann.HardSphere.Section15FiniteAECanonicalSelection
+module
+
+public import Boltzmann.HardSphere.AlexanderGlobalConstruction
+public import Boltzmann.HardSphere.Section15FiniteAECanonicalSelection
 
 /-!
 # The existing actual dynamics discharge finite canonical-selection existence
@@ -15,6 +17,8 @@ so a concrete finite certificate still proves its own point is good even
 when that point lies in a larger construction exceptional set. This does
 not identify any distinct governing properties or total legacy oracle.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

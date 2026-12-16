@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # The actual backward growing-prefix successor kernel
@@ -25,6 +27,8 @@ the actual-source graph induction and full recursive backward-prefix law
 are separate. No fixed-bottom source disintegration, physical acceptance,
 global source/cut equality or unrestricted Delta claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

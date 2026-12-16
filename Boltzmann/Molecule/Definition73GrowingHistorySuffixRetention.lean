@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistorySuffixFactorization
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
 
 /-!
 # Genuine suffixes retain the entire earlier growing history
@@ -22,6 +24,8 @@ natural dimension is allowed, including a zero-length suffix and the
 empty history. No contact regularity, physical acceptance, unrestricted
 Delta, or source/cut measure equality is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,8 @@ theorem ae_growingHistorySuffixKernel_truncate
   induction remaining with
   | zero =>
       intro hbound
-      rw [growingHistorySuffixKernel_zero, Kernel.id_apply]
+      rw [growingHistorySuffixKernel_zero]
+      erw [Kernel.id_apply]
       apply (ae_dirac_iff
         (measurableSet_eq_fun
           (measurable_definition73GrowingHistoryTruncation _) measurable_const)).mpr

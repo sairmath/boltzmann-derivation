@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.SimultaneousTerminalPresentations
-import Boltzmann.Molecule.ActualComplementZeroRowDecoder
+module
+
+public import Boltzmann.Molecule.SimultaneousTerminalPresentations
+public import Boltzmann.Molecule.ActualComplementZeroRowDecoder
 
 /-!
 # One original presentation family and the actual complementary-row partition
@@ -23,6 +25,8 @@ This is the finite input producer for C2043/C2044, not a new measure law,
 decoder transport, contact-limit theorem, or assumption record.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

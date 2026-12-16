@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixedSingleton
-import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
-import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalVFixedSingleton
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstFreeTree
+public import Boltzmann.Estimates.Prop1215OptionTwoOriginalG
 
 /-!
 # Every actual Option 2 component DOWN has only singleton pieces
@@ -11,6 +13,8 @@ Three/Four pieces with precisely one Four. All actual counted executions
 have zero Two and pair counters, and their actual Four sum is original G.
 This does not yet concatenate the component family in global chronology.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,8 +111,8 @@ theorem q1215_option2_actual_singleton_component_family
       refine ⟨d, members, ?_⟩
       change execution (piece c d) (if chosen c then 0 else 1) (chosen c)
       have same : piece c d = generalCutOutputData core wfCore
-          (core.incidence.componentOfClass B d)ᶜ false := if_pos fixed
-      rw [same, if_pos fixed]
+          (core.incidence.componentOfClass B d)ᶜ false := ite_eq_left fixed
+      rw [same, ite_eq_left fixed]
       exact ⟨fin, T, run, finish, start, recorded, count, noB, no44, shapes, fun _ => three⟩
     · obtain ⟨d, members, _boundary, fin, T, run, finish, start, recorded, count, shapes⟩ :=
         q1215_option2_first_free_component_down data wf regular noTwo full R empty ordered
@@ -117,8 +121,8 @@ theorem q1215_option2_actual_singleton_component_family
       refine ⟨d, members, ?_⟩
       change execution (piece c d) (if chosen c then 0 else 1) (chosen c)
       have same : piece c d = generalCutOutputData core wfCore
-          (core.incidence.componentOfClass B d) true := if_neg fixed
-      rw [same, if_neg fixed]
+          (core.incidence.componentOfClass B d) true := ite_eq_right fixed
+      rw [same, ite_eq_right fixed]
       exact ⟨fin, T, run, finish, start, recorded, count, noB, no44, shapes,
         fun impossible => False.elim (fixed impossible)⟩
   choose d members fin T laws using each

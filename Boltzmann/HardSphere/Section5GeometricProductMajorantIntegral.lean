@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricOperatorProductBound
-import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
+module
+
+public import Boltzmann.HardSphere.Section5GeometricOperatorProductBound
+public import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
 
 /-!
 # Original nonroot majorant for the geometric piece product
@@ -10,6 +12,8 @@ and fixes the same root. The nonnegative integral needs no finiteness or
 all-root integrability premise. Original T1 turns the original birth input
 into absolute Q, using the existing input theorem.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
@@ -115,7 +119,7 @@ theorem ae_root_geometricBirthProduct_lintegral_le_absoluteQ :
   have result := bound input nonnegative
   have inputs := fun initial => sourcePieceUnsignedBirthInput_comp_initialShear
     structural labels tau positive fA boundary initial
-  simpa only [input, inputs, geometricUnsignedIntegral] using result
+  simpa only [structural, input, inputs, geometricUnsignedIntegral] using result
 
 end
 end Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral

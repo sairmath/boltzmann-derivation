@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
-import Boltzmann.HardSphere.Proposition516Equation567LabelAllocationCount
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+public import Boltzmann.HardSphere.Proposition516Equation567LabelAllocationCount
 
 /-!
 # Actual label allocation for every independent component-class choice
@@ -19,6 +21,8 @@ or to construct a molecule isomorphism. The existing
 `definition514Equation561IndependentRHSRealizationOf` then applies directly
 to this RHS. No outer quotient inverse or Penrose factorization is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

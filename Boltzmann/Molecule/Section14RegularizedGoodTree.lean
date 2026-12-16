@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RegularizedGoodCount
-import Boltzmann.Molecule.Section14RecordedOperation
+module
+
+public import Boltzmann.Molecule.Section14RegularizedGoodCount
+public import Boltzmann.Molecule.Section14RecordedOperation
 
 /-!
 # The actual Section 14 first-pair two-branch operation tree
@@ -9,6 +11,8 @@ with exactly two subcases, only elementary outputs, no 33B/4/44, and at
 least one good output on each branch. The tree replays the same complete
 record used by the reference and good-count proofs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

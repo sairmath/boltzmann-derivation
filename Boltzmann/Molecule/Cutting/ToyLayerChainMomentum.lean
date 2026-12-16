@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
 
 /-!
 # The explicit chain reader fails local momentum conservation
@@ -13,6 +15,8 @@ The result concerns this particular reader and every presentation of each
 lower-chain atom `i < n`. It does not rule out another reader or trajectory for the chain,
 and it does not imply that the separately defined input Q vanishes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

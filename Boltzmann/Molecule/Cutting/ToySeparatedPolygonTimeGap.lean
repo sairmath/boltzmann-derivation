@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
+module
+
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
 
 /-!
 # Diameter-independent separation of the actual native event times
@@ -13,6 +15,8 @@ The perturbation bound is chosen after the size and layer width; the gap is
 chosen after that perturbation and before any later diameter. No index is
 chosen from a count and no collision-simplicity hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,7 +43,7 @@ private theorem finite_injective_gap {Index : Type*} [Finite Index] [Nonempty In
   obtain ⟨pair, hmin⟩ := Finite.exists_min gap
   refine ⟨gap pair, hpos pair, ?_⟩
   intro first second hne
-  simpa only [gap, if_neg hne] using hmin (first, second)
+  simpa only [gap, ite_eq_right hne] using hmin (first, second)
 
 /-- The literal native clock is injective throughout one fixed positive
 perturbation interval, proved using the actual collision occurrence map. -/

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
 
 /-!
 # Evaluate the same native pair tally using the original physical D
@@ -8,6 +10,8 @@ and the exact 33A count and excluding 33B/44. Apply original Reduction 1
 to these decoded original pieces. No native splitting data or native
 goodness equivalence is constructed or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

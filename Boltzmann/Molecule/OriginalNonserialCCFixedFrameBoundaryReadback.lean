@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
 
 /-!
 # Exact original ALL-fixed reader in the native terminal-position chart
@@ -18,6 +20,8 @@ No arbitrary raw-test unit bound, gap, hemisphere, positive radius or
 source/density law is assumed. This exact coordinate statement is not a
 measure pushforward or physical prescribed-fiber assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

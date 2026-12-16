@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopNormalization
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopSource
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopNormalization
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Evaluation of the original one-atom fixed-top source
@@ -24,6 +26,8 @@ All dimensions and real epsilon values are allowed. Pointwise test bounds
 are used; no ambient-AE restriction, grazing/weak-contact physical indicator,
 orientation retagging or general source/cut composition is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

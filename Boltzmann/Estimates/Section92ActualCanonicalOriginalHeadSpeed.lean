@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalThreeFrameReadback
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
 
 /-!
 # Original incoming speed at the actual canonical prefix
@@ -14,6 +16,8 @@ Consumer: HUB's original speed product in the same canonical primitive.
 The actual theta graph supplies regularity. No flux equality, frame
 alignment, new kernel or numerical payment is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

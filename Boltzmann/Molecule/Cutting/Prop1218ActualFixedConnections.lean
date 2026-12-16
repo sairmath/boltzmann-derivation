@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
 
 /-!
 # Actual retained UD connections and original post-cut goodness
@@ -8,6 +10,8 @@ UD endpoints and surviving lower paths. Native good connections are exactly
 the original post-cut good connections; neither arbitrary old ambient paths
 nor unchanged lower components are assumed after Stage 3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ResidualDiracCompactTransfer
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracCompactTransfer
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Nonfull joint coordinates retain every original fixed-end parameter
@@ -23,6 +25,8 @@ No pointwise fixed-parameter conditional density, locally finite fixed
 marginal, unrestricted Delta, or full Proposition 7.5 is asserted.
 Arbitrary real epsilon, natural dimensions and empty carriers remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

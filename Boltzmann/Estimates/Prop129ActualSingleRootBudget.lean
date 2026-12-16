@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129GraphSingleRootInsertion
-import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
+module
+
+public import Boltzmann.Estimates.Prop129GraphSingleRootInsertion
+public import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 
 /-!
 # Iterate the genuine two-root add-back bound on the actual O-prefix
@@ -12,6 +14,8 @@ twice the actual step count. Establishing that the original single set is
 empty from Proposition 10.4(9), and reading component cycles as original
 Definition 3.19 cycles, remain explicit subsequent obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

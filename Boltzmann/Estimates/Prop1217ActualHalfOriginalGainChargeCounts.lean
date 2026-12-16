@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHalfRetainedLinkedChargeCount
-import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
-import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfRetainedLinkedChargeCount
+public import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
+public import Boltzmann.Molecule.Cutting.InitialGainBottomCapacity
 
 /-!
 # Original unary gain charges on the same actual half tally
@@ -13,6 +15,8 @@ Four, or raw 33A. Three and Four are corrected good using that very mark.
 Two bottom marks per atom and at most two atoms per elementary piece give
 the derived unary step capacity four. The linked partner debt remains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

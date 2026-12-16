@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Topology.Maps.Proper.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Topology.Maps.Proper.Basic
 
 /-!
 # Simultaneous contacts of actual linear particle trajectories
@@ -13,6 +15,8 @@ then reduces a simultaneous-contact section to a finite union of contact
 spheres.  The existential real-time set is measurable because it is a
 countable union of projections with a compact time coordinate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -63,7 +67,7 @@ theorem finite_affineContactTimes_of_not_initialContact
     have hc : (affineContactPolynomial epsilon r u).eval 0 = 0 := by rw [h]; simp
     rw [affineContactPolynomial_eval, zero_smul, add_zero] at hc
     exact constant_ne hc
-  apply (Polynomial.finite_setOf_isRoot polynomial_ne).subset
+  apply (Polynomial.finite_setOfPred_isRoot polynomial_ne).subset
   intro t ht
   change (affineContactPolynomial epsilon r u).eval t = 0
   rw [affineContactPolynomial_eval, ht, sub_self]
@@ -98,7 +102,7 @@ theorem volume_linearContact_phaseFiber
       (Boltzmann.Kinetic.freeTransport t) ⁻¹'
         (Metric.sphere target epsilon ×ˢ (Set.univ : Set (Boltzmann.Velocity d))) := by
     ext first
-    simp only [LinearContactAt, Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [LinearContactAt, Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true, target]
   rw [hset]
   exact (Boltzmann.Kinetic.measurePreserving_freeTransport t).quasiMeasurePreserving.preimage_null
@@ -284,7 +288,7 @@ theorem volume_linearMultipleContactInitialSet
             LinearContactAt epsilon (z i) (z j) t ∧
               LinearContactAt epsilon (z k) (z l) t} := by
     ext z
-    simp only [linearMultipleContactInitialSet, Set.mem_setOf_eq, Set.mem_iUnion]
+    simp only [linearMultipleContactInitialSet, Set.mem_ofPred_eq, Set.mem_iUnion]
   rw [hset]
   apply measure_iUnion_null
   intro i
@@ -304,7 +308,7 @@ theorem volume_linearMultipleContactInitialSet
             LinearContactAt epsilon (z i) (z j) t ∧
               LinearContactAt epsilon (z k) (z l) t} = ∅ := by
       ext z
-      simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+      simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
       exact fun hz => valid ⟨hz.1, hz.2.1, hz.2.2.1⟩
     rw [hempty, measure_empty]
 

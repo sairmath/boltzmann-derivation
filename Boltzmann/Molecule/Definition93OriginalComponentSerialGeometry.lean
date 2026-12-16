@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalComponentThirtyThreeBFixedGeometry
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentThirtyThreeBFixedGeometry
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Definition93OriginalBranchSerialSlots
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Original complete-component geometry of printed Case 1
@@ -20,6 +22,8 @@ is assumed. No source, measure, reflected-time or physical-fiber assertion
 is made. The complete original fixed carrier and all original labels remain
 unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

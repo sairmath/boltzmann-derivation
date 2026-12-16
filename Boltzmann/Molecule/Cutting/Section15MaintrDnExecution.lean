@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCore
 
 /-!
 # Complete actual MAINTRDN Option 2 execution on original data
@@ -14,6 +16,8 @@ Full-carrier, NoTwo, connected-base and nonempty-lower hypotheses remain
 explicit. Extra marks are not yet physical Y1. This module proves actual
 execution and exhaustion, not Proposition 15.10's counts or goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderScatteringTailDomain
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringTailDomain
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
 
 /-!
 # Constructed original dynamics on an open scattering-tail cell
@@ -11,6 +13,8 @@ No existence, collision-finiteness or local-realization certificate is an
 input. Forward invariance here concerns this free-tail cell only; it is
 not full two-sided flow invariance or conull coverage by scattering charts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
-import Boltzmann.Combinatorics.FiniteMultigraph
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+public import Boltzmann.Combinatorics.FiniteMultigraph
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Size bounds for the per-class (14.28) summation (node B5)
@@ -22,6 +24,8 @@ molecule), Definition 7.1 (the quantity `rho` of (7.1)) and (1.32) (the caps
   (each block's first `{33A}` pair has its own first atom);
 * `cap_le_log_pow`: the caps `A_ell` are at most `|log eps|^{(100 d^2)^(L - ell)}`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

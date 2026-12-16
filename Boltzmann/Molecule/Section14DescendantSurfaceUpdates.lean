@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14DescendantAngularDraw
-import Boltzmann.Molecule.Definition73LiveLineRestriction
+module
+
+public import Boltzmann.Molecule.Section14DescendantAngularDraw
+public import Boltzmann.Molecule.Definition73LiveLineRestriction
 
 /-! # Proposition 14.4: original angular writes in actual child coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

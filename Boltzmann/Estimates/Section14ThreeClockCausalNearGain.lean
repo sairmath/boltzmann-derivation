@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ThreeClockNearFactory
-import Boltzmann.Estimates.Section14ThreeCausalNearGain
+module
+
+public import Boltzmann.Estimates.Section14ThreeClockNearFactory
+public import Boltzmann.Estimates.Section14ThreeCausalNearGain
 
 /-!
 # Same-source supported clock and causal near gains for an actual Three terminal
@@ -10,6 +12,8 @@ original position tests, port exclusions and the causal near envelope.
 The common final source is selected before either analytical test.
 Consumer: the mixed terminal word for14.28/P6.1/Theorem1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -1077,10 +1081,10 @@ private theorem clock_near_exponent_le (d : ℕ) (dimension : 2 ≤ d) (Cv : ℝ
   have sideBound : ((d : ℝ) + 1) * max 0 Cv + (if side = .top then 3 else 2) ≤
       ((d : ℝ) + 1) * max 0 Cv + 3 := by split_ifs <;> linarith
   by_cases kindC : kind = .C
-  · simp only [if_pos kindC]
+  · simp only [ite_eq_left kindC]
     have bound := max_le first (max_le inner sideBound)
     linarith
-  · simp only [if_neg kindC]
+  · simp only [ite_eq_right kindC]
     have bound := max_le first (max_le (by nlinarith : (1 : ℝ) ≤ ((d : ℝ) + 1) * max 0 Cv + 3)
         (by linarith : ((d : ℝ) + 1) * max 0 Cv + 2 ≤ ((d : ℝ) + 1) * max 0 Cv + 3))
     linarith

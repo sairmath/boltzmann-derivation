@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510SubdomainCoherence
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510SubdomainCoherence
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
 
 /-!
 # Factorized equation (5.29) and equation (5.15) on a subdomain
@@ -20,6 +22,8 @@ boundary, flow-map conjugacy, and `AL'(F)` factorwise naturality as explicit
 premises.  The full bounded domain discharges the deletion family in
 `ExactPenroseEquation529FullBoundedEquation515.lean`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

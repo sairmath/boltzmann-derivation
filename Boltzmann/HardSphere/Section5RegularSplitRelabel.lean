@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537TaggedCreationChainRelabel
-import Boltzmann.HardSphere.Section5RetainedPenroseOperatorRelabel
+module
+
+public import Boltzmann.HardSphere.Definition537TaggedCreationChainRelabel
+public import Boltzmann.HardSphere.Section5RetainedPenroseOperatorRelabel
 
 /-!
 # Original regular creation splits after nonroot relabeling
@@ -10,6 +12,8 @@ retain the exact bounded physical base, and use the independently recomputed
 regular selection forest. The existing canonical restriction then constructs
 a genuine target split, without a created-range invariance premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

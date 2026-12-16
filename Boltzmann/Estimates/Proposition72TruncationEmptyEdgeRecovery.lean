@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationBoundaryRecovery
-import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationBoundaryRecovery
+public import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
 
 /-!
 # Recover all original empty edges of the truncation molecule
@@ -9,6 +11,8 @@ atom-on-line incidence. Thus the complete recovered line map restricts to
 all original atom-free lines. The existing original path/end equivalence
 recovers their actual unique empty edges, including both endpoint roles.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

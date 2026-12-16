@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317FullHistoryAbsorption
-import Boltzmann.HardSphere.Section5ActualGeometricBoundary
+module
+
+public import Boltzmann.Molecule.Definition317FullHistoryAbsorption
+public import Boltzmann.HardSphere.Section5ActualGeometricBoundary
 
 /-!
 # Permanent geometric rejection after an actual original mixed history
@@ -10,6 +12,8 @@ closed window. The history after that window is arbitrary. All original
 C-events already inject into each later geometric witness, forcing a full
 all-O target and hence rejection of every next-pair gate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
-import Boltzmann.Estimates.WeightedLatticeDyadic
-import Boltzmann.Estimates.CollisionLocalizationCoefficient
+module
+
+public import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
+public import Boltzmann.Estimates.WeightedLatticeDyadic
+public import Boltzmann.Estimates.CollisionLocalizationCoefficient
 
 /-!
 # Uniformly localized actual spatial-essential collision estimates
@@ -18,6 +20,8 @@ assumed. The output retains arbitrary extended cell values. Removing
 the auxiliary weights requires the separately proved monotone limit and
 a uniform evolution estimate, not merely this collision estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

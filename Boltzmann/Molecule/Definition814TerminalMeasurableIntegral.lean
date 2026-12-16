@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
-import Boltzmann.Molecule.Definition73FullRetainedTopSource
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
-import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutStarTimeChart
+public import Boltzmann.Molecule.Definition73FullRetainedTopSource
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+public import Boltzmann.Molecule.Definition814TerminalNativeCutMeasure
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Original-test L1 equivalence for the actual terminal cut
@@ -20,6 +22,8 @@ fullness, positive dimension and radius. It does not prove the remaining
 physical-event identification, positive-time density estimates,
 unrestricted Delta or general Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentComponents
-import Boltzmann.Molecule.Section14RegularizedDown
-import Boltzmann.Molecule.Cutting.Prop122Down
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentComponents
+public import Boltzmann.Molecule.Section14RegularizedDown
+public import Boltzmann.Molecule.Cutting.Prop122Down
 
 /-!
 # Point 5: no four-piece in the actual regularized DOWN run
@@ -14,6 +16,8 @@ that theorem. Thus the complete physical-input run contains only 2, 3 and
 33A elementary pieces; all three forbidden types in (14.30) are absent.
 The good-piece lower bound remains a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

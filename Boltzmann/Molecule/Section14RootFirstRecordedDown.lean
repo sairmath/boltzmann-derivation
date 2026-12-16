@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootFirstDown
+module
+
+public import Boltzmann.Molecule.Section14RootFirstDown
 
 /-!
 # Complete positive-pair DOWN execution with the root cut first
@@ -9,6 +11,8 @@ this selected execution. Its chronological record begins with the literal
 root singleton, so a root-segment free reference is earlier than its first
 pair. This supplies the remaining initial-fixed-end case in Point 5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

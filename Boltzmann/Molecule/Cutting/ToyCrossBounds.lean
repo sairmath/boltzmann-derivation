@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCrossCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCrossCount
 
 /-!
 # Cross-bond charges of the local main operations
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, printed pages 104--107 and 113.
 The bounds charge actual original bond identities to distinct top ports.
 Internal lower bonds occupy top ports unavailable to upper/lower bonds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

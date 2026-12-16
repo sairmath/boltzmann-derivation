@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+module
+
+public import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
 
 /-!
 # Actual possible overlaps are separated from every original C clock
@@ -12,6 +14,8 @@ event on a third component. This is a pointwise consequence of the actual
 ambient reduction and contact regularity already produced from component
 BODY witnesses; there is no additional exceptional-set hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBPlus
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBPlus
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
 
 /-!
 # (9.23) on GAIN's own goodness restriction, at the actual PLUS observable
@@ -63,6 +65,8 @@ No estimate, no F^err assumption, no signed statement. The observable is the
 actual `plusTest input`; the cell test reads it on the regular original
 states only, which is the same integral (`fullRegular_plusRegularSet_indicator`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,7 +154,7 @@ theorem measurableSet_plusRegularSet (input : QualifiedSourceInput source family
   have all : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       source.molecule.data.incidence | ∀ atom, state ∈
         (input.presentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (input.presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact all.preimage (definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv

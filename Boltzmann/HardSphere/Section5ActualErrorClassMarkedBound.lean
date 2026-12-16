@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorNativeMarkedExpansion
-import Boltzmann.HardSphere.Section5ErrorMarkedPositivePhysical
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorNativeMarkedExpansion
+public import Boltzmann.HardSphere.Section5ErrorMarkedPositivePhysical
 
 /-!
 # The original error-class orbit consumes the previous marked expansion
@@ -16,6 +18,8 @@ keep their original zero branches. Input L1 and the previous (5.40) identity
 are the induction hypotheses; current output L1 and geometric measurability
 are not premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -256,9 +260,9 @@ theorem ae_actualErrorCorrelationClassTerm_markedBound
           (∑ permutation, marked permutation) = marked 1 at identity
         rw [anchor.nonrootLineNumber_eq_definition511ParticleCount_sub] at identity
         exact identity
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_pos full,
-        actualErrorClassMarkedPositiveRow, dif_pos present, dif_pos full,
-        actualErrorClassPropagatedAbsoluteResidual, dif_pos present, dif_pos full]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_left full,
+        actualErrorClassMarkedPositiveRow, dite_eq_left present, dite_eq_left full,
+        actualErrorClassPropagatedAbsoluteResidual, dite_eq_left present, dite_eq_left full]
       change ENNReal.ofReal (definition48InverseFactorialReal q * ∑ permutation, correlation permutation) ≤
         marked 1 + coefficient * ∑ permutation, remainder permutation
       rw [ENNReal.ofReal_mul (show 0 ≤ definition48InverseFactorialReal q from ENNReal.toReal_nonneg)]
@@ -272,13 +276,13 @@ theorem ae_actualErrorCorrelationClassTerm_markedBound
         _ = _ := by rw [average]
     · filter_upwards [] with head
       have notFull : ¬ (Classical.choice present).representative.1.data.IsFull := full
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_neg notFull,
-        actualErrorClassMarkedPositiveRow, dif_pos present, dif_neg notFull,
-        actualErrorClassPropagatedAbsoluteResidual, dif_pos present, dif_neg notFull]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassMarkedPositiveRow, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassPropagatedAbsoluteResidual, dite_eq_left present, dite_eq_right notFull]
       simp only [ENNReal.ofReal_zero, zero_add, le_refl]
   · filter_upwards [] with head
     simp only [actualErrorCorrelationClassTerm, actualErrorClassMarkedPositiveRow,
-      actualErrorClassPropagatedAbsoluteResidual, dif_neg present, ENNReal.ofReal_zero, zero_add, le_refl]
+      actualErrorClassPropagatedAbsoluteResidual, dite_eq_right present, ENNReal.ofReal_zero, zero_add, le_refl]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -409,9 +413,9 @@ theorem ae_actualErrorCorrelationClassTerm_paperMarkedBound
       let remainder (permutation : NonrootLinePermutation anchor.representative.1) :=
         ENNReal.ofReal (orbitNativeIntegral hd positive tau cls anchor full permutation
           (fun initial => |residual (orbitMolecule cls anchor full permutation).data.incidence.lineCount initial|) head)
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_pos full,
-        actualErrorClassPaperMarkedRow, dif_pos present, dif_pos full,
-        actualErrorClassPropagatedAbsoluteResidual, dif_pos present, dif_pos full]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_left full,
+        actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_left full,
+        actualErrorClassPropagatedAbsoluteResidual, dite_eq_left present, dite_eq_left full]
       change ENNReal.ofReal (definition48InverseFactorialReal q * ∑ permutation, correlation permutation) ≤
         coefficient * (∑ permutation, marked permutation) + coefficient * ∑ permutation, remainder permutation
       rw [ENNReal.ofReal_mul (show 0 ≤ definition48InverseFactorialReal q from ENNReal.toReal_nonneg)]
@@ -423,13 +427,13 @@ theorem ae_actualErrorCorrelationClassTerm_paperMarkedBound
         _ = _ := by rw [Finset.sum_add_distrib, mul_add]
     · filter_upwards [] with head
       have notFull : ¬ (Classical.choice present).representative.1.data.IsFull := full
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_neg notFull,
-        actualErrorClassPaperMarkedRow, dif_pos present, dif_neg notFull,
-        actualErrorClassPropagatedAbsoluteResidual, dif_pos present, dif_neg notFull]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassPropagatedAbsoluteResidual, dite_eq_left present, dite_eq_right notFull]
       simp only [ENNReal.ofReal_zero, zero_add, le_refl]
   · filter_upwards [] with head
     simp only [actualErrorCorrelationClassTerm, actualErrorClassPaperMarkedRow,
-      actualErrorClassPropagatedAbsoluteResidual, dif_neg present, ENNReal.ofReal_zero, zero_add, le_refl]
+      actualErrorClassPropagatedAbsoluteResidual, dite_eq_right present, ENNReal.ofReal_zero, zero_add, le_refl]
 
 end
 end Boltzmann.HardSphere.Section5ActualAE.Topological

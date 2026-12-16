@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
-import Boltzmann.Molecule.Cutting.ToyFreePiecePath
-import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+public import Boltzmann.Molecule.Cutting.ToyFreePiecePath
+public import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
 
 /-!
 # An existing free piece supplying one isolated lower collision
@@ -15,6 +17,8 @@ ordinary finite molecule with zero initial links, not a trajectory or an
 unconditional F-membership certificate. It can be supplied to the native
 disjoint-union construction after choosing labels disjoint from another source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

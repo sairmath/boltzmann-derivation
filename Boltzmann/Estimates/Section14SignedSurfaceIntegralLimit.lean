@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14SurfaceInputDomination
-import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.Estimates.Section14SurfaceInputDomination
+public import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-! # Equation (14.18): the actual signed finite-tree surface integrals converge at every root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

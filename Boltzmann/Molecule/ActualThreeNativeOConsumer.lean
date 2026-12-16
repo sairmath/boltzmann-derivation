@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
-import Boltzmann.Molecule.ActualOneFixedOPresentation
-import Boltzmann.Molecule.ActualAnchoredOAngularSource
+module
+
+public import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
+public import Boltzmann.Molecule.ActualOneFixedOPresentation
+public import Boltzmann.Molecule.ActualAnchoredOAngularSource
 
 /-!
 # Actual whole-{3} copy: the original source contains its native O operator
@@ -23,6 +25,8 @@ This inserts one actual terminal native O operator with its coupled rest.
 It is not a product of independent terminal kernels or full P8.18.
 Ignored uncompiled prototype; ROOT alone compiles and promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -210,11 +214,11 @@ theorem exists_originalSource_eq_native_oneFixed_O
                   ((anchor, partner), time)
               ∂HardSphere.collisionSphereMeasure d := by
     have source := angular (fun point => Q point.1) (hQ.comp measurable_fst)
-    simpa only [wholeSourceRest, actualOJointRest, orientOutput, if_pos rfl, if_true,
+    simpa only [wholeSourceRest, actualOJointRest, orientOutput, ite_eq_left rfl, ite_true,
       index, start, remaining, owners, D] using source
   cases side with
   | bottom =>
-      simp only [if_true] at fixedSlot starSlot
+      simp only [ite_true] at fixedSlot starSlot
       refine Or.inl ⟨fixedSlot, starSlot, ?_⟩
       intro Q hQ
       rw [originalAngular Q hQ]
@@ -249,7 +253,7 @@ theorem exists_originalSource_eq_native_oneFixed_O
       simpa only [wholeSourceRest, index, start, remaining, D,
         Function.comp_def] using insertion.symm
   | top =>
-      simp only [reduceCtorEq, if_false] at fixedSlot starSlot
+      simp only [reduceCtorEq, ite_false] at fixedSlot starSlot
       refine Or.inr ⟨fixedSlot, starSlot, ?_⟩
       intro Q hQ
       rw [originalAngular Q hQ]

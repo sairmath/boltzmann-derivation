@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814TerminalFixedSourceReconstruction
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedSourceReconstruction
 
 /-!
 # Pointwise retained-history recovery after actual spectator reconstruction
@@ -15,6 +17,8 @@ to actual fixed-history extension, not only an almost-everywhere inverse.
 No measure identity, positivity, fullness or fixed-end classification is
 assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutCollisionKernel
-import Boltzmann.Estimates.Section14FirstCutOverlapHistory
+module
+
+public import Boltzmann.Estimates.Section14FirstCutCollisionKernel
+public import Boltzmann.Estimates.Section14FirstCutOverlapHistory
 
 /-!
 # The pending original O inputs in the actual first-cut reverse step
@@ -12,6 +14,8 @@ The predicate must still be established and propagated by the physical
 backward-prefix source; this local exchange does not assume that source
 identity or claim whole14.28.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,7 +100,7 @@ private theorem live_read_of_pin
     firstCutLive data wf schedule last fixed live line =
       live (outputOldLine data wf selection false line) := by
   by_cases member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges
-  · simp only [firstCutLive, firstCutBottomReader, dif_pos member]
+  · simp only [firstCutLive, firstCutBottomReader, dite_eq_left member]
     exact pin member
   · obtain ⟨original, _, inherited⟩ := nonfixed_remainder_bottom_inherited
       data wf schedule last ((fixedPath).lineEnds.bottomEndOf line) member

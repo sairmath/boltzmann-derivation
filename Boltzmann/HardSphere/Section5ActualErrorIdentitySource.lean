@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
-import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualErrorSplit
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceInjection
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
+public import Boltzmann.HardSphere.Section5ActualFullErrorSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceInjection
 
 /-!
 # The actual identity error endpoint and its original full sources
@@ -13,6 +15,8 @@ The existing whole-cut recovery first recovers the original error class;
 fixed-terminal prefix faithfulness then recovers the entire source.
 No forward whole isomorphism or new splice is constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,10 +113,7 @@ private theorem source_roots (source : Source (s := s) two) (index : CumulantLay
       (sequence (ell := previousLayer two) (normalizedSections parameters) source.2.2.1).roots
         ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩ := by
   change (if bounded : index.1 ≤ ell.1 - 1 then _ else Finset.Icc 1 s) = _
-  rw [dif_pos lower]
-  exact congrArg
-    (sequence (ell := previousLayer two) (normalizedSections parameters) source.2.2.1).roots
-    (Subtype.ext rfl)
+  rw [dite_eq_left lower]
 
 variable {d : ℕ} (hd : 2 ≤ d) (compatible : parameters.DimensionCompatible d)
   (terminalCap : s ≤ parameters.A ell.1)
@@ -229,24 +230,24 @@ theorem actualIdentitySourceToErrorRootFiber_injective :
     Quotient.exact (congrArg Subtype.val equal)
   exact source_eq_of_wholeIso two first second (Classical.choice equivalent)
 
-private instance marksFintype (labels : Finset ℕ) : Fintype {H : Finset ℕ // H ⊆ labels} :=
+instance marksFintype (labels : Finset ℕ) : Fintype {H : Finset ℕ // H ⊆ labels} :=
   Fintype.subtype labels.powerset (fun _ => Finset.mem_powerset)
-private instance prefixFinite (H : Finset ℕ) : Finite (FullPrefix two H) := by
+instance prefixFinite (H : Finset ℕ) : Finite (FullPrefix two H) := by
   letI := sourceChoice_finite (normalizedSections parameters) (ell.1 - 1) H
   infer_instance
-private instance sourceFinite : Finite (Source (s := s) two) := by
+instance sourceFinite : Finite (Source (s := s) two) := by
   letI : Finite (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
   infer_instance
-private instance errorFinite : Finite
+instance errorFinite : Finite
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
-private instance errorFintype : Fintype
+instance errorFintype : Fintype
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := Fintype.ofFinite _
-private instance supportedFintype : Fintype (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
+instance supportedFintype : Fintype (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   Subtype.fintype (fun cls => ∃ present : Nonempty (Anchor cls),
     (Classical.choice present).representative.1.data.IsFull)
-private instance prefixFintype (H : Finset ℕ) : Fintype (FullPrefix two H) := Fintype.ofFinite _
-private instance sourceFintype : Fintype (Source (s := s) two) := Sigma.instFintype
-private instance targetFintype : Fintype
+instance prefixFintype (H : Finset ℕ) : Fintype (FullPrefix two H) := Fintype.ofFinite _
+instance sourceFintype : Fintype (Source (s := s) two) := Sigma.instFintype
+instance targetFintype : Fintype
     (ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s)) := Fintype.ofFinite _
 
 variable {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
@@ -277,7 +278,7 @@ private theorem target_read (source : Source (s := s) two) (head : Configuration
   have attained : ∃ selected : Source (s := s) two,
       actualIdentitySourceToErrorRootFiber two hd compatible terminalCap selected =
         actualIdentitySourceToErrorRootFiber two hd compatible terminalCap source := ⟨source, rfl⟩
-  rw [originalErrorTargetWholeGeometricMajorant, dif_pos attained]
+  rw [originalErrorTargetWholeGeometricMajorant, dite_eq_left attained]
   exact congrArg (fun selected => sourceWholeValue two hd positive tau fA boundaries selected head)
     (actualIdentitySourceToErrorRootFiber_injective two hd compatible terminalCap (Classical.choose_spec attained))
 
@@ -406,8 +407,8 @@ private theorem unsupported_paper_zero
   by_cases present : Nonempty (Anchor cls)
   · have notFull : ¬(Classical.choice present).representative.1.data.IsFull :=
       fun full => unsupported ⟨present, full⟩
-    rw [actualErrorClassPaperMarkedRow, dif_pos present, dif_neg notFull]
-  · rw [actualErrorClassPaperMarkedRow, dif_neg present]
+    rw [actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_right notFull]
+  · rw [actualErrorClassPaperMarkedRow, dite_eq_right present]
 
 include small prefixCap positiveCap f0 finite initialL1 prefixFactorL1 terminalFactorL1 inductionBound in
 /-- The original complete error PAPER class sum is bounded, with coefficient

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderOriginalJacobianComposition
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
-import Boltzmann.HardSphere.AlexanderOriginalZeroRecognition
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionDerivative
-import Boltzmann.HardSphere.AlexanderOriginalChronologyRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalJacobianComposition
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+public import Boltzmann.HardSphere.AlexanderOriginalZeroRecognition
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionDerivative
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyRecognition
 
 /-!
 # Unit Jacobian along an actual nonsimultaneous original trajectory
@@ -14,6 +16,8 @@ At a collision supremum the argument crosses a genuine one-collision
 cell; it never assumes that differentiability is closed under time limits.
 Only the two observation endpoints are required to be contact-free.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

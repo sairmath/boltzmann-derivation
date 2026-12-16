@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
 
 /-!
 # Unrestricted physical collision words send source-null sets to null sets
@@ -15,6 +17,8 @@ coordinates are retained. No measurability of the null set, global inverse
 identity, E-only contact gate, selected-flow partition or integral law is
 assumed. This is the unrestricted-word analogue of the gated E result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

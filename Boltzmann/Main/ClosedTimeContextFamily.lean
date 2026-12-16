@@ -1,5 +1,7 @@
-import Boltzmann.Main.PositiveTimeContextFamily
-import Boltzmann.Main.ZeroTimeCorrelationBoundary
+module
+
+public import Boltzmann.Main.PositiveTimeContextFamily
+public import Boltzmann.Main.ZeroTimeCorrelationBoundary
 
 /-!
 # Conditional closed-time context families
@@ -18,6 +20,8 @@ arbitrary external input of `MainStatementModel`.  It does not treat the
 degenerate horizon `T = 0`, choose `L` or `Cstar14`, or prove their allowed
 dependencies in Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

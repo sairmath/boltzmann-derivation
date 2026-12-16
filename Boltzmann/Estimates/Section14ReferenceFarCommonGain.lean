@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ReferenceFarGain
+module
+
+public import Boltzmann.Estimates.Section14ReferenceFarGain
 
 /-!
 # The actual 33A far gain in the common nonnegative integral form
@@ -9,6 +11,8 @@ lower integral finite before converting its real bound. The common log
 power matches the C/O near bounds for the selected terminal product in
 (14.28)/P6.1. No infinite mass is hidden by ENNReal.toReal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

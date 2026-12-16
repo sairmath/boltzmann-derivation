@@ -1,8 +1,10 @@
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Main.SpatialTranslationPropagation
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.MeasureTheory.Group.Measure
-import Mathlib.Topology.MetricSpace.Lipschitz
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Main.SpatialTranslationPropagation
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Topology.MetricSpace.Lipschitz
 
 /-!
 # Honest spatial Lipschitz representatives from essential translation bounds
@@ -24,6 +26,8 @@ exceptional set over all velocities, or measurable global selection of
 representatives is asserted. Ordinary Bol-norm propagation and (A.5) remain
 separate from these representation statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ theorem existsUnique_lipschitzRepresentative_of_ae_pair
         dist (F x) (F y) ≤ (K : ℝ) * (dist x z + dist y z)} := by
       rw [hfull]
       exact mem_univ y
-    simpa only [mem_setOf_eq, dist_self, add_zero] using hybound
+    simpa only [mem_ofPred_eq, dist_self, add_zero] using hybound
   obtain ⟨G, hG, heq⟩ := hLip.extend_real
   have hGF : G =ᵐ[μ] F := hS.mono fun x hx ↦ (heq hx).symm
   refine ⟨G, ⟨hG, hGF⟩, ?_⟩

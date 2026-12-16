@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.LayerCutConnections
-import Boltzmann.Molecule.LayerCutLabeledMolecule
-import Boltzmann.Molecule.LayerOccurrenceInterfaces
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.Molecule.LayerCutConnections
+public import Boltzmann.Molecule.LayerCutLabeledMolecule
+public import Boltzmann.Molecule.LayerOccurrenceInterfaces
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # Exact root descent of actual temporal cuts
@@ -19,6 +21,8 @@ page 49; and (5.87)--(5.88), pages 57--58, of locked arXiv:2408.07818v3.
 This is NOT transfer of ClauseDAt to a singleton cut, whose own bottom
 branch has a different meaning at non-bottom original layers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

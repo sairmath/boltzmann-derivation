@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFinalThinLocal
-import Boltzmann.Molecule.ActualLayerThinFiberTransport
+module
+
+public import Boltzmann.Estimates.ActualFinalThinLocal
+public import Boltzmann.Molecule.ActualLayerThinFiberTransport
 
 /-!
 # One global thin index on the SAME actual final molecule
@@ -18,6 +20,8 @@ No complete Refinement WellFormed, criterion, forest/count/order certificate
 or new target is assumed. Raw zero/root/line-exception and error top-layer laws remain
 separate. Atom-free lines remain in the actual molecules, without fake atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

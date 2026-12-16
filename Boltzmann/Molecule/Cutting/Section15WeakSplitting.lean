@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15WeakDegeneracy
-import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakDegeneracy
+public import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
 
 /-!
 # Section 15: the finite, measurable weak-degeneracy splitting
@@ -10,6 +12,8 @@ reader coordinates, with a unique cell at every point. Pullback by the
 existing full-molecule reader equivalence partitions the same input Q on
 its integrated carrier. Nothing is assumed about the support of Q.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem section15WeakCell_measurableSet (orientation : M.BondOrientationWellForm
   have cell : M.section15WeakCell orientation d epsilon profile =
       ⋂ test, {z | M.section15WeakProfile orientation d epsilon z test = profile test} := by
     ext z
-    simp only [section15WeakCell, Set.mem_setOf_eq, Set.mem_iInter, funext_iff]
+    simp only [section15WeakCell, Set.mem_ofPred_eq, Set.mem_iInter, funext_iff]
   rw [cell]
   apply MeasurableSet.iInter
   intro test

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.DisjointUnionPhysicalCanonicalRecovery
-import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
-import Boltzmann.Molecule.ComponentRestrictionNaturality
+module
+
+public import Boltzmann.Molecule.DisjointUnionPhysicalCanonicalRecovery
+public import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
+public import Boltzmann.Molecule.ComponentRestrictionNaturality
 
 /-!
 # Actual subcomponent recovery inside a disjoint union
@@ -16,6 +18,8 @@ All five carriers, layers, unordered initial links and physical labels are
 transported.  The original selections may be empty and may contain atom-free
 components.  No forest, root, component-count or alignment premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

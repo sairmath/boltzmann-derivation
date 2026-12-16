@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
 
 /-!
 # Actual local allowed-prime products on complete-component restrictions
@@ -21,6 +23,8 @@ edges and inherited order with an independently reconstructed physical
 component still requires the physical ancestry/order adapter. No flow,
 AE fiber, complete (5.14), (5.59), or weighted (5.88) identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

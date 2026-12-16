@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSource
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSource
 
 /-!
 # Definition 11.23: upper maximum from the actual source
@@ -10,6 +12,8 @@ retain their order and dependence: `C` is at least the number of physical
 layers, the lowest physical index is positive, and `C^ellHi * |H| < rho`.
 These are explicit sufficient versions of the comparisons on printed p. 122.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

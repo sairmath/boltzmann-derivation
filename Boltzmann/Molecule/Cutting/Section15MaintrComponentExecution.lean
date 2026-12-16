@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCut
-import Boltzmann.Molecule.Cutting.Section15MaintrComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCut
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponents
 
 /-!
 # Section 15: recorded actual componentwise SELECT2/cut-S/DOWN execution
@@ -17,6 +19,8 @@ The companion component specification proves that a complete disjoint
 component list remains intact until each member is processed. No equality
 with an independently chosen global SELECT2 run is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,21 +88,15 @@ def section15MaintrComponentExecute (M : RawIncidence)
       entries := entry :: later.entries
       outputs := step.outputs ++ later.outputs
       sweepRemainders := step.sweepRemainders ++ later.sweepRemainders
-      outputsWellFormed := by
-        intro output member
-        rcases List.mem_append.mp member with member | member
-        · exact step.outputsWellFormed output member
-        · exact later.outputsWellFormed output member
-      sweepRemaindersWellFormed := by
-        intro output member
-        rcases List.mem_append.mp member with member | member
-        · exact step.sweepRemaindersWellFormed output member
-        · exact later.sweepRemaindersWellFormed output member
-      sweepRemaindersAtomless := by
-        intro output member
-        rcases List.mem_append.mp member with member | member
-        · exact step.sweepRemaindersAtomless output member
-        · exact later.sweepRemaindersAtomless output member }
+      outputsWellFormed := fun output member =>
+        (List.mem_append.mp member).elim (step.outputsWellFormed output)
+          (later.outputsWellFormed output)
+      sweepRemaindersWellFormed := fun output member =>
+        (List.mem_append.mp member).elim (step.sweepRemaindersWellFormed output)
+          (later.sweepRemaindersWellFormed output)
+      sweepRemaindersAtomless := fun output member =>
+        (List.mem_append.mp member).elim (step.sweepRemaindersAtomless output)
+          (later.sweepRemaindersAtomless output) }
 termination_by components.length
 
 /-- Literal execution relation: every stage uses the actual preceding

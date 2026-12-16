@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Mathlib.Topology.Homeomorph.Lemmas
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Mathlib.Topology.Homeomorph.Lemmas
 
 /-!
 # Actual projected clock domain
@@ -18,6 +20,8 @@ measurable. It is not a fixed-omitted-clock fiber, and no measurable-image
 principle or marginal integral is assumed. No volume estimate is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.LocalPointwiseFreeFlightInterval
-import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
-import Boltzmann.Molecule.HistoryFreeContinuation
-import Mathlib.Analysis.Calculus.Deriv.Prod
-import Mathlib.Analysis.Calculus.Deriv.Mul
+module
+
+public import Boltzmann.HardSphere.LocalPointwiseFreeFlightInterval
+public import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
+public import Boltzmann.Molecule.HistoryFreeContinuation
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Cutoff free flight from a finite history and a strictly local equation
@@ -24,6 +26,8 @@ Global admissibility remains explicit in RegularTrajectoryOn. This does
 not assert a local-AdmissibleTrajectoryOn extension, a governing cutoff
 certificate, source compatibility, word realization or measurability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

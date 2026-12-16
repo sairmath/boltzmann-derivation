@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PhysicalGaussianDensityLimit
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDensityLimit
 
 /-!
 # Weighted geometric error to the actual measurable density limit
@@ -17,6 +19,8 @@ is retained too. No desired error or contraction bound is assumed, and no
 derivative convergence, fixed-point equation, ordinary Bol norm, or
 identification with another solution is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,9 +101,9 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit_rate
     hlimit initial hi initialBound
   let q : TimeDependentDensity d := fun t z => if t ∈ Icc 0 T then q0 t z else 0
   have hqeq (t : ℝ) (ht : t ∈ Icc 0 T) (z : PhasePoint d) : q t z = q0 t z :=
-    if_pos ht
+    ite_eq_left ht
   have hqjoint : Measurable (fun p : ℝ × PhasePoint d => q p.1 p.2) :=
-    hq0m.piecewise (measurableSet_Icc.preimage measurable_fst) measurable_const
+    Measurable.ite (measurableSet_Icc.preimage measurable_fst) hq0m measurable_const
   have hqfinite (t : ℝ) (z : PhasePoint d) : q t z ≠ ⊤ := by
     dsimp only [q]
     split_ifs
@@ -112,7 +116,7 @@ theorem exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit_rate
     exact hq0limit t (htimel t ht) z
   refine ⟨q, hqjoint, hqfinite, ?_, ?_, ?_, hqconv, ?_, ?_⟩
   · intro t ht z
-    exact if_neg ht
+    exact ite_eq_right ht
   · intro z
     rw [hqeq 0 ⟨le_rfl, hT.le⟩ z]
     exact hq0initial z

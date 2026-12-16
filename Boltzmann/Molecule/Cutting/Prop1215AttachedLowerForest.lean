@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215OneBoundaryLineOwner
-import Boltzmann.Molecule.Cutting.ForestUnion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215OneBoundaryLineOwner
+public import Boltzmann.Molecule.Cutting.ForestUnion
 
 /-!
 # Original lower components attached to one middle component
@@ -9,6 +11,8 @@ It is used only to exclude the case where every neighbour of a selected
 middle component has at most one boundary bond. It is not a replacement
 for either the original lower layer or the final lower part.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

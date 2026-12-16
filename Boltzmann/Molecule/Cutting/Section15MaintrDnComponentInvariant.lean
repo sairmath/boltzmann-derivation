@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnSelectedState
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnSelectedState
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
 
 /-!
 # Original current-state invariant for componentwise MAINTRDN selection
@@ -11,6 +13,8 @@ states and selections; the MAINTRDN executor emits its own literal UP
 outputs. Disconnected component separation preserves whole-current
 degrees. No conclusion-shaped properness or exhaustion field is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

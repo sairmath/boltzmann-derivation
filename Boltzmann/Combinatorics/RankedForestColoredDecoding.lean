@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RankedForestShapeCoordinates
-import Boltzmann.Combinatorics.RankedForestAddressIncidence
+module
+
+public import Boltzmann.Combinatorics.RankedForestShapeCoordinates
+public import Boltzmann.Combinatorics.RankedForestAddressIncidence
 
 /-!
 # Equal decorated forest codes recover a decoration-preserving actual isomorphism
@@ -10,6 +12,8 @@ can be compared without a supplied carrier correspondence. Equal codes
 transport their genuine nodes. The actual node equivalences then recover
 both the original edge incidence and every original vertex decoration.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,9 +113,9 @@ def coloredIsoOfCodeEq (second : G'.RankedForestCertificate)
     exact (second.shapeNodeEquiv secondSlots).apply_symm_apply _
   have addressMap (vertex : Vertex) :
       second.numericAddress secondSlots (vertices vertex) = certificate.numericAddress slots vertex := by
-    rw [← second.shapeNodeEquiv_numericAddress secondSlots Color secondDecoration,
-      nodeMap, SlotForestShape.SizedColored.nodeEquivOfEq_address,
-      certificate.shapeNodeEquiv_numericAddress slots Color firstDecoration]
+    rw [← second.shapeNodeEquiv_numericAddress secondSlots Color secondDecoration, nodeMap]
+    erw [SlotForestShape.SizedColored.nodeEquivOfEq_address]
+    rw [certificate.shapeNodeEquiv_numericAddress slots Color firstDecoration]
   let iso := certificate.isoOfParentEquiv second vertices (by
     intro parent child
     rw [certificate.edge_iff_numericAddress_child slots,

@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14TreeCoordinateIndependence
+module
+
+public import Boltzmann.Estimates.Section14TreeCoordinateIndependence
 
 /-! # Equation (14.20): the physical recurrence on the original tree quotient -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

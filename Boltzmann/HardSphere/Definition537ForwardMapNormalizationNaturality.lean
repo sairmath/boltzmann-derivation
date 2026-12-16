@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537CreatedClassNormalization
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
+module
+
+public import Boltzmann.HardSphere.Definition537CreatedClassNormalization
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardMap
 
 /-!
 # Naturality of the equation-(5.26) forward map for the ambient action
@@ -34,6 +36,8 @@ exists as soon as that invariance is supplied, and the transport then only has
 to produce, for each split, some split whose two projections are the normalized
 projections of the original.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

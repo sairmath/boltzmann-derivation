@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
-import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
+module
+
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomCutCarriers
+public import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
 
 /-!
 # Original fixed-boundary readback through the actual free output
@@ -18,6 +20,8 @@ pointwise transport for joint original boundary tests. It does not assert
 that arbitrary output states lie in the original-state image, identify a
 mixed-fixed source fiber, or remove any singular-measure premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

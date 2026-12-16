@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MeasurableSpatialRepresentative
+module
+
+public import Boltzmann.Estimates.MeasurableSpatialRepresentative
 
 /-!
 # Joint measurability of the same unmasked spatial representative
@@ -25,6 +27,8 @@ intersection of AE events, parameter continuity, finite norm, or desired
 measurability premise is introduced. The original exceptional spatial
 values are not identified with the specified continuous representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

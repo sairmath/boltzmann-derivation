@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
 
 /-!
 # Final-O-atom naturality for equation (5.25) source coherence
@@ -15,6 +17,8 @@ reconstructed possible overlaps is reduced to commutation of its two ordered
 base-edge ancestry slots.  Both reductions are equivalences; no endpoint
 information is discarded and no creation-witness transport is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

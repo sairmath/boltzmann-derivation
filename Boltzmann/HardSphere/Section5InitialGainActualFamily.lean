@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainActualLayerWholeBound
-import Boltzmann.HardSphere.Section5InitialGainActualErrorWholeBound
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainActualLayerWholeBound
+public import Boltzmann.HardSphere.Section5InitialGainActualErrorWholeBound
 
 /-!
 # One actual Chapter 5 family with the corrected initial gains
@@ -11,6 +13,8 @@ bound reuses the proved original empty-forest target. The finite residual
 family norm and its layer iteration are retained, including the empty
 sector. This package supplies the common inputs needed before Chapters 6/7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

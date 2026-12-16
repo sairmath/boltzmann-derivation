@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorCount
 
 /-!
 # The same complete MAINUD tally has the original component bounds
@@ -9,6 +11,8 @@ anchor count by the original full-upper and X1 ov-component budget in both
 the Four bound and the lower loss estimate, preserving the same literal
 execution and goodness under the prescribed original splitting data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

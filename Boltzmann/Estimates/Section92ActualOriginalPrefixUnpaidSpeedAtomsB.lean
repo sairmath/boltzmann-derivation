@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
-import Boltzmann.Estimates.Section92ActualSelectedAtomsB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+public import Boltzmann.Estimates.Section92ActualSelectedAtomsB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Selected atoms along the actual extended build prefix
@@ -18,6 +20,8 @@ Consumer: HUB's remaining-speed Gaussian recursion on the extended co-spine.
 The kept-head unpaid-speed packet (`actual_build_prefix_head_unpaid_speed_atoms`)
 of the original module is not mirrored here. No `NoThirtyThreeB` is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

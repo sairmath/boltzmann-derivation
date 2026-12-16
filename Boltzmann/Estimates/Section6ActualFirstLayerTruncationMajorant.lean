@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section6ActualFirstLayerTruncationIntegralSource
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
-import Boltzmann.Molecule.Remark513Normalization
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstLayerTruncationIntegralSource
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+public import Boltzmann.Molecule.Remark513Normalization
 
 /-!
 # Original first-layer truncation source normalization and class transport
@@ -24,6 +26,8 @@ class bound, or a Proposition-6.3 rate. The corrected initial-gain set is
 empty on this first-bad source; empty initial links do not remove nonempty
 isolated-gain weights.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

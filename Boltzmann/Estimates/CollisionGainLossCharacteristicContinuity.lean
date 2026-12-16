@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CollisionCharacteristicContinuity
-import Boltzmann.Estimates.FixedVelocityGaussianCollision
-import Boltzmann.Estimates.CollisionLossFrequencySpatialDerivative
+module
+
+public import Boltzmann.Estimates.CollisionCharacteristicContinuity
+public import Boltzmann.Estimates.FixedVelocityGaussianCollision
+public import Boltzmann.Estimates.CollisionLossFrequencySpatialDerivative
 
 /-!
 # Actual gain and loss-frequency continuity along characteristics
@@ -19,6 +21,8 @@ or desired coefficient time continuity is assumed. The physical
 coefficients are finite and nonnegative throughout the closed interval.
 This is not a spatial derivative or an iteration/convergence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

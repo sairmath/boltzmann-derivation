@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedChronologyWord
-import Boltzmann.HardSphere.AlexanderExtendedChronologyRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedChronologyWord
+public import Boltzmann.HardSphere.AlexanderExtendedChronologyRecognition
 
 /-!
 # Finite E chronology coverage from actual collision carriers
@@ -12,6 +14,8 @@ zero/one chronology blocks. Neither a finite-word witness nor a collision
 bound is a premise. Endpoint freeness and geometric pair uniqueness are
 explicit; their almost-everywhere discharge is a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

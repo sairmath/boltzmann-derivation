@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition516Equation568ActualInfiniteFactorization
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
-import Boltzmann.HardSphere.Remark513Definition511Average
+module
+
+public import Boltzmann.HardSphere.Proposition516Equation568ActualInfiniteFactorization
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+public import Boltzmann.HardSphere.Remark513Definition511Average
 
 /-!
 # Class-size recombination in equation (5.69)
@@ -12,6 +14,8 @@ eligibility predicate, through which a later caller can preserve the paper's
 previous-root containment and root-descent clauses.  Those concrete clauses
 and their descent to the quotient are not constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

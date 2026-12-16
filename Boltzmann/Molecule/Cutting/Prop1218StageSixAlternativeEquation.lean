@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCount
 
 /-!
 # An explicitly alternative proof of (12.26) for the native Stage 6 input
@@ -14,6 +16,8 @@ It does not prove original Proposition 13.13 or its printed intermediate
 (13.23), and does not assemble the earlier physical Stage 4 cuttings back
 into a tally on their original input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

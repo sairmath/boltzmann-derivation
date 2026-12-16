@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
-import Boltzmann.Molecule.ActualBothChildFamilySource
+module
+
+public import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
+public import Boltzmann.Molecule.ActualBothChildFamilySource
 
 /-!
 # Retained parent-fixed chains are the actual new fixed-child family
@@ -13,6 +15,8 @@ and the existing genuine child-chain transport give the actual measure
 identity with scalar one, including empty families and dimension zero.
 This is a retained-family substitution, not a whole source/operator law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

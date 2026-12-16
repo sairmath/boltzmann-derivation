@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutAtomComponents
+module
+
+public import Boltzmann.Molecule.LayerCutAtomComponents
 
 /-!
 # Exact Definition-3.19 intersections and connections in the temporal cut
@@ -10,6 +12,8 @@ with a specified component. Every direction retains its actual atom and
 port incidence witnesses; an isolated empty line remains nonintersecting.
 No reflexive line-component identity substitutes for an atom intersection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

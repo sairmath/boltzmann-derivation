@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.CompatibleCutVelocityImage
-import Boltzmann.Estimates.CompatibleSelectedContraction
-import Boltzmann.Molecule.ActualOverlapCompatibleSource
+module
+
+public import Boltzmann.Estimates.CompatibleCutVelocityImage
+public import Boltzmann.Estimates.CompatibleSelectedContraction
+public import Boltzmann.Molecule.ActualOverlapCompatibleSource
 
 /-!
 # Uniform actual velocity image with only original overlap copies
@@ -25,6 +27,8 @@ realization for the paper's bare associated-variable convention or exact
 vector-Dirac source is distinct. Arbitrary finite profile tuples need not
 satisfy them. This is not full legal-operation/physical-Q/Delta closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

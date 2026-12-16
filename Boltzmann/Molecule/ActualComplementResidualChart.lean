@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
-import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
-import Boltzmann.Molecule.ActualThreeComplementStrand
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.Definition814DiracCopyChain
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+public import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
+public import Boltzmann.Molecule.ActualThreeComplementStrand
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.Definition814DiracCopyChain
 
 /-!
 # The actual complementary O row has either no coordinate or one unit-volume residual
@@ -21,6 +23,8 @@ This finite-coordinate converse is proved below, not inferred from support.
 No regular-contact source change, common-profile limit, or kernel-composition
 law is asserted. The actual profile-integral consumer uses this source chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,7 +103,7 @@ private theorem nonsplit_test_read (target : data.incidence.Edge)
         rw [bond_class (wf := wf) c.val bond]
         exact c.property
       rw [← edgeEq, allEdgeReader_bond]
-      simp only [rootBlockReader, ActualTerminalClassFamily.rootPhases, if_neg different]
+      simp only [rootBlockReader, ActualTerminalClassFamily.rootPhases, ite_eq_right different]
   · let fixed : Definition73FixedEdge data.incidence :=
       ⟨edge, (data.incidence.not_mem_starEdges_iff_mem_fixedEndEdges edge).mp isStar⟩
     exact allEdgeReader_fixed tree 1 _ _ fixed
@@ -140,8 +144,8 @@ private theorem consumed_iff_root_zero
       rw [nonsplit_test_read tree edge notSplit p q,
         nonsplit_test_read tree edge notSplit p q] at equal
       rcases isEnd with rfl | rfl
-      · exact distinct (by simpa only [if_pos rfl, if_neg different.symm, ite_true] using equal.symm)
-      · exact distinct (by simpa only [if_pos rfl, if_neg different, ite_true] using equal)
+      · exact distinct (by simpa only [ite_eq_left rfl, ite_eq_right different.symm, ite_true] using equal.symm)
+      · exact distinct (by simpa only [ite_eq_left rfl, ite_eq_right different, ite_true] using equal)
     exact (mem_treeConsumedMask_iff_split tree presentations coordinate).mpr
       ⟨kind, (split _ (Or.inl rfl)).1, (split _ (Or.inr rfl)).1,
         (split _ (Or.inl rfl)).2⟩

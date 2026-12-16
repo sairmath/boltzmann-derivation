@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualMoleculeCoordinateReaders
-import Boltzmann.HardSphere.Section5MeasurableIncomingContactTime
-import Boltzmann.Molecule.Section5ActualPieceTimeCell
-import Boltzmann.HardSphere.Section5TopologicalInteractions
+module
+
+public import Boltzmann.HardSphere.Section5ActualMoleculeCoordinateReaders
+public import Boltzmann.HardSphere.Section5MeasurableIncomingContactTime
+public import Boltzmann.Molecule.Section5ActualPieceTimeCell
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
 
 /-!
 # Measurability of actual edge contact at a measurable query
@@ -12,6 +14,8 @@ Both complete edge carriers, the closed observation window and the
 non-strict incoming condition are retained. No reduction choice is assumed
 measurable, and the truncation guard remains a separate factor.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -99,10 +103,10 @@ theorem nullMeasurableSet_actualEdgePrecollisionAt
   let firstClock := fun initial atom => (firstTimes initial atom : ℝ)
   let secondClock := fun initial atom => (secondTimes initial atom : ℝ)
   have firstClockMeasurable : Measurable firstClock := by
-    exact measurable_pi_lambda _ (fun atom =>
+    exact Measurable.of_eval (fun atom =>
       ((measurable_pi_apply atom).comp firstTimesMeasurable).coe_nnreal_real)
   have secondClockMeasurable : Measurable secondClock := by
-    exact measurable_pi_lambda _ (fun atom =>
+    exact Measurable.of_eval (fun atom =>
       ((measurable_pi_apply atom).comp secondTimesMeasurable).coe_nnreal_real)
   let contact : Definition51FullConfiguration d N → Prop := fun initial =>
     query initial ≤ tau.1 ∧

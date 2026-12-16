@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
-import Boltzmann.HardSphere.Proposition72NumericalProfiles
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationFiniteLayers
+public import Boltzmann.HardSphere.Proposition72NumericalProfiles
 
 /-!
 # Zero rho in the original truncation family
@@ -10,6 +12,8 @@ all atoms are therefore at the exceptional top. The crossing, rank and
 initial-support coordinates vanish, and the existing full fixed-profile
 carrier has the required universal exponential bound even in this case.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -85,9 +89,9 @@ theorem atomProfile_eq_terminal_of_rho_zero :
     source.atomProfile = fun k => if k = proposition72LastLayer ell then M.data.incidence.atomCount else 0 := by
   funext k
   by_cases last : k = proposition72LastLayer ell
-  · rw [if_pos last, last]
+  · rw [ite_eq_left last, last]
     exact source.atomProfile_terminal_eq_total_of_rho_zero zero
-  · rw [if_neg last]
+  · rw [ite_eq_right last]
     apply source.atomProfile_lower_eq_zero_of_rho_zero zero k
     have bound := (Finset.mem_Icc.mp k.2).2
     have unequal : k.1 ≠ ell.1 := fun same => last (Subtype.ext same)

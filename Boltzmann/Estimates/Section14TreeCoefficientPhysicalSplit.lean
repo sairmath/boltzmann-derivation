@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14TreeClassPhysicalRecurrence
-import Boltzmann.Estimates.Section14ActualTreeSeries
-import Boltzmann.Molecule.Section14TreeOrderSplitSum
+module
+
+public import Boltzmann.Estimates.Section14TreeClassPhysicalRecurrence
+public import Boltzmann.Estimates.Section14ActualTreeSeries
+public import Boltzmann.Molecule.Section14TreeOrderSplitSum
 
 /-! # Proposition 14.4: the actual finite coefficient split into physical root integrals -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97PrimitivePortWordPreSplit
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 The literal original E witness produces a cardinality-preserving owner
@@ -14,6 +16,8 @@ before any state is read. The source-forest Choice1 executor below runs
 on the original molecule with the identity prefix; it does not claim that
 these original endpoints survived a different selected O-prefix.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -341,19 +345,19 @@ private theorem originalECellSplit_certified
     by_cases inside : state ∈ cell
     · refine ⟨0, ?_, ?_⟩
       · change state ∈ (if (0 : Fin 2) = 0 then cell else cellᶜ)
-        rw [if_pos rfl]
+        rw [ite_eq_left rfl]
         exact inside
       · intro side member
         by_contra different
         have absent : state ∉ cell := by
-          simpa only [if_neg different, Set.mem_compl_iff] using member
+          simpa only [ite_eq_right different, Set.mem_compl_iff] using member
         exact absent inside
     · refine ⟨1, by simpa using inside, ?_⟩
       intro side member
       have different : side ≠ 0 := by
         intro equal
         change state ∈ (if side = 0 then cell else cellᶜ) at member
-        rw [if_pos equal] at member
+        rw [ite_eq_left equal] at member
         exact inside member
       apply Fin.ext
       have bound := side.isLt
@@ -361,8 +365,8 @@ private theorem originalECellSplit_certified
       omega
   · intro side
     by_cases equal : side = 0
-    · simpa only [if_pos equal] using measurable
-    · simpa only [if_neg equal] using measurable.compl
+    · simpa only [ite_eq_left equal] using measurable
+    · simpa only [ite_eq_right equal] using measurable.compl
 
 /-- Reexecute the actual original Run on this literal original E cell.
 The word's target is original M and its trace is the actual identity;
@@ -391,10 +395,10 @@ def q97ActualOriginalPrimitivePortLayerWord
     | split side rest =>
       cases rest
       by_cases equal : side = 0
-      · simpa only [if_pos equal] using splitCertified_of_isCuttingSequence _
+      · simpa only [ite_eq_left equal] using splitCertified_of_isCuttingSequence _
           (OperationTree.ofCuts_isCuttingSequence source.molecule.data.incidence
             (Definition73RealAssociatedVariables d source.molecule.data.incidence) (R.steps.map Prod.snd) 0)
-      · simp only [if_neg equal, SplitCertified]
+      · simp only [ite_eq_right equal, SplitCertified]
 
 /-- The original-cell word executes this same produced Run, and every
 branch is legal. Its active output retains the exact recorded components
@@ -434,11 +438,11 @@ theorem q97_actual_original_primitive_port_layer_word_readback
         OperationTree.ofCuts source.molecule.data.incidence V (R.steps.map Prod.snd) 0
         else OperationTree.leaf), second.Legal (initialState source.molecule.data)
       by_cases equal : side = 0
-      · rw [if_pos equal]
+      · rw [ite_eq_left equal]
         intro second
         rw [forced second]
         exact legal
-      · rw [if_neg equal]
+      · rw [ite_eq_right equal]
         intro second
         cases second
         change True
@@ -454,7 +458,7 @@ theorem q97_actual_original_primitive_port_layer_word_readback
         R.steps.map (fun sa =>
           (CutComponent.remainderOf source.molecule.data.incidence sa.1).piece sa.2) ++
           CutMolecule.optional (CutComponent.remainderOf source.molecule.data.incidence R.remaining)
-    rw [if_pos rfl]
+    rw [ite_eq_left rfl]
     intro second
     rw [forced second]
     exact congrArg OperationTree.State.molecule same

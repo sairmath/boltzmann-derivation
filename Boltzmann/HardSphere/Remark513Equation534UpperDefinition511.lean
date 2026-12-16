@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
-import Boltzmann.HardSphere.Remark513Equation534OrbitSum
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
+public import Boltzmann.HardSphere.Remark513Equation534OrbitSum
 
 /-!
 # Equation-(5.34) consistency for the upper error term
@@ -17,6 +19,8 @@ realization naturality, density covariance, final-integral convergence, and
 outer summability hypotheses all remain explicit.  No Proposition-5.12 error
 decomposition or error inequality is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

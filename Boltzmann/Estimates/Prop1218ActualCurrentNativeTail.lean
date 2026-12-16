@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixOriginalPowers
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponentCount
 
 /-!
 # Both original gain branches on the same retained current/native state
@@ -11,6 +13,8 @@ The two original algorithms provide a tail with the same physical D and
 original (12.26). No additional cleanup or change of source is performed.
 The original remaining alternative and Reduction 1 remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

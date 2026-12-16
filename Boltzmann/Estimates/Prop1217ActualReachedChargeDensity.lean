@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualRetainedInitialCoverage
-import Boltzmann.Estimates.Prop1217ActualHalfReachedPartners
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRetainedInitialCoverage
+public import Boltzmann.Estimates.Prop1217ActualHalfReachedPartners
 
 /-!
 # Actual effective charges with all original exception losses accounted for
@@ -11,6 +13,8 @@ absent-lower stopping rule supplies retained density. All counts and pair
 maps are outputs on the SAME actual source. Distinct good-piece counting
 and absorption of these explicit losses remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

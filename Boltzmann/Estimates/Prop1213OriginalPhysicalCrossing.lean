@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualZeroFiber
-import Boltzmann.Molecule.Cutting.Remark105
+module
+
+public import Boltzmann.Estimates.Prop1213ActualZeroFiber
+public import Boltzmann.Molecule.Cutting.Remark105
 
 /-!
 # Original physical-layer crossing inputs from the genuine source class
@@ -10,6 +12,8 @@ original raw physical atom components. Actual line paths and parent-layer
 order derive the physical Remark 10.5 needed to count these components.
 No claim that an O-deletion target is itself ExactIsF is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

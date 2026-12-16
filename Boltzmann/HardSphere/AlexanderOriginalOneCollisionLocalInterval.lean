@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
-import Boltzmann.HardSphere.AlexanderOriginalChronologyComparison
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalInterval
+public import Boltzmann.HardSphere.AlexanderOriginalChronologyComparison
 
 /-!
 # Constructing a literal one-collision path on an open real interval
@@ -22,6 +24,8 @@ No global original existence or future regularity is assumed. Extension
 past the two free endpoints, finite-word gluing and matching simultaneous
 collision blocks remain separate constructive tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -54,7 +58,7 @@ theorem oneCollisionRealCandidate_eq_incoming
     {d N : ℕ} (ε : ℝ) (i j : Fin N) (Z : Boltzmann.Configuration d N)
     {t : ℝ} (before : t ≤ oneCollisionTime ε i j Z) :
     oneCollisionRealCandidate ε i j Z t = configurationFreeTransport t Z := by
-  simp only [oneCollisionRealCandidate, if_pos before]
+  simp only [oneCollisionRealCandidate, ite_eq_left before]
 
 /-- Exact outgoing formula, only at strictly later times. -/
 theorem oneCollisionRealCandidate_eq_outgoing
@@ -63,7 +67,7 @@ theorem oneCollisionRealCandidate_eq_outgoing
     oneCollisionRealCandidate ε i j Z t =
       configurationFreeTransport (t - oneCollisionTime ε i j Z)
         (oneCollisionRealCandidatePostState ε i j Z) := by
-  simp only [oneCollisionRealCandidate, if_neg (not_le.mpr after)]
+  simp only [oneCollisionRealCandidate, ite_eq_right (not_le.mpr after)]
 
 /-- At the root, the literal candidate is exactly the incoming contact state. -/
 theorem oneCollisionRealCandidate_at_root
@@ -195,8 +199,8 @@ private theorem candidate_position_continuous
   apply piecewise.congr
   intro t
   by_cases before : t ≤ oneCollisionTime ε i j Z
-  · simp only [id_eq, oneCollisionRealCandidate, if_pos before]
-  · simp only [id_eq, oneCollisionRealCandidate, if_neg before]
+  · simp only [id_eq, oneCollisionRealCandidate, ite_eq_left before]
+  · simp only [id_eq, oneCollisionRealCandidate, ite_eq_right before]
 
 private theorem candidate_velocity_leftContinuous
     {d N : ℕ} (ε : ℝ) (i j : Fin N) (Z : Boltzmann.Configuration d N)

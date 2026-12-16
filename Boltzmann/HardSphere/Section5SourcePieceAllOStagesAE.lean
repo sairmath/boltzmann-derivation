@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5SourcePieceAllOStages
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceAllOStages
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Original-volume conull pullback through actual source-piece prefixes
@@ -11,6 +13,8 @@ through a selected replay, including an untouched complementary particle
 configuration. This is applied to the full ordered source-piece updates.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -19,7 +23,7 @@ open Classical Boltzmann.Molecule MeasureTheory MeasureTheory.Measure Set
 open scoped NNReal
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -44,7 +48,7 @@ private theorem ae_replay_prod_preserves
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have whole := MeasureTheory.QuasiMeasurePreserving.prodMap
       (branchPreserving.mono_right absolutelyContinuous_restrict)
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have pulled := whole.ae almost
     rw [restrict_prod_eq_prod_univ] at pulled
     have sourceMeasurable := (definition73PhysicalCollisionWordBranch_measurableData
@@ -179,7 +183,7 @@ private theorem layer_on_line
         (pieceLabels (deleted.deletion.lineEquiv line)) := by
   have occurs := (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece line).2
   simp only [pieceLayerMap, Equiv.symm_apply_apply]
-  erw [dif_pos occurs]
+  erw [dite_eq_left occurs]
   have original : (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm
       ⟨equation588PieceLineToCandidateRaw sequence piece line, occurs⟩ = line :=
     (equation588PieceLineEquivCandidateLinesOccurringAt sequence piece).symm_apply_apply line
@@ -277,7 +281,7 @@ private theorem configuration_restrict_quasiMeasurePreserving
     volume_measurePreserving_piCongrLeft (fun _ : Fin K => PhasePoint d) index.symm
   have projected := quasiMeasurePreserving_fst.comp splitPreserving.quasiMeasurePreserving
   have result := renamePreserving.quasiMeasurePreserving.comp projected
-  convert result using 1 <;> try rfl
+  convert result using 1
   funext phases particle
   have read := MeasurableEquiv.piCongrLeft_apply_apply (β := fun _ : Fin K => PhasePoint d) index.symm ((split phases).1) (index particle)
   rw [Equiv.symm_apply_apply] at read

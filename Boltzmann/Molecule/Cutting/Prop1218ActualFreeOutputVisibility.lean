@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
-import Boltzmann.Molecule.Definition83GeneralCutComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
+public import Boltzmann.Molecule.Definition83GeneralCutComponents
 
 /-!
 # Visibility in the actual standalone free output
@@ -9,6 +11,8 @@ Every intermediate edge is retained by its proved component membership.
 Applied to the constructed free output, this gives exact visibility through
 the literal port and atom decoders, after actual free-cut contraction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

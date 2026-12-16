@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordSelect
 
 /-!
 # Definition 9.4 dispatch on the actual refined word
@@ -15,6 +17,8 @@ They do not replace the actual port/phase reader, provide an integral rate,
 or extend the current co-spine construction to `{33B}`. No C-only estimate
 is applied to an O component. Base blocks and empty ends are not removed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

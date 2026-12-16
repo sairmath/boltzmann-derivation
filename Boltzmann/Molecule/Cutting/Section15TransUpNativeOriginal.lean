@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceShapes
-import Boltzmann.Molecule.Cutting.Section15TransUpCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceShapes
+public import Boltzmann.Molecule.Cutting.Section15TransUpCounts
 
 /-!
 # Original-incidence records extracted from actual TRANSUP
@@ -11,6 +13,8 @@ unreversed actual replay. The elementary and exceptional-shape facts are
 derived from the original source invariants, not final count assumptions.
 No physical molecule, layer, reader or support is reversed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

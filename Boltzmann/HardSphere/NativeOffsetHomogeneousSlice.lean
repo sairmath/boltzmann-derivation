@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # A native positive-offset homogeneous slice
@@ -19,6 +21,8 @@ volume, not ambient volume restricted to a hyperplane. An actual unit
 normal suffices for every natural dimension; no dimension-two premise is
 needed for this elementary native-volume identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -129,7 +133,7 @@ theorem lintegral_homogeneous_offset_slice {d : ℕ}
     _ = ∫⁻ t : ℝ, ∫⁻ sigma : K,
         if t ∈ Ioo 1 2 then
           F (t⁻¹ • (t • (eta : Velocity d) + (sigma : Velocity d))) else 0 := by
-      simpa only [H, Set.indicator_apply, Set.mem_setOf_eq,
+      simpa only [H, Set.indicator_apply, Set.mem_ofPred_eq,
         NativeNormalPerpendicularCoordinates.normalPerpendicularChart_symm_fst,
         sub_zero, zero_add] using native
     _ = ∫⁻ t : ℝ in Ioo 1 2, ∫⁻ sigma : K,
@@ -138,8 +142,8 @@ theorem lintegral_homogeneous_offset_slice {d : ℕ}
       apply lintegral_congr
       intro t
       by_cases ht : t ∈ Ioo (1 : ℝ) 2
-      · simp only [if_pos ht, Set.indicator_of_mem ht]
-      · simp only [if_neg ht, Set.indicator_of_notMem ht, lintegral_zero]
+      · simp only [ite_eq_left ht, Set.indicator_of_mem ht]
+      · simp only [ite_eq_right ht, Set.indicator_of_notMem ht, lintegral_zero]
     _ = ∫⁻ t : ℝ in Ioo 1 2, ENNReal.ofReal (t ^ (d - 1)) *
         ∫⁻ sigma : K, F ((eta : Velocity d) + (sigma : Velocity d)) := by
       apply setLIntegral_congr_fun measurableSet_Ioo

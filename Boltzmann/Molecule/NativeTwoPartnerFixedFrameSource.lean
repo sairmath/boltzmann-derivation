@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NativePositionResidualReadback
-import Boltzmann.HardSphere.NativePerpendicularSphereProfile
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.NativePositionResidualReadback
+public import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Complete two-partner tests on fixed native reference spheres
@@ -25,6 +27,8 @@ four disjoint hemisphere partition, the subsequent clock/flux Tonelli
 reordering and native velocity shear are not asserted here. In
 particular no physical fixed-boundary conditional law is identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

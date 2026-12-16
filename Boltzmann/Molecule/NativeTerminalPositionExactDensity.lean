@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NativeTerminalPositionMarginal
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionMarginal
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Exact weighted terminal-position density on an actual residual branch
@@ -20,6 +22,8 @@ fixed-parameter native-volume identity. It does not assert joint inverse
 measurability in outer parameters, a physical prescribed-boundary source,
 or a singular-fiber/Dirac identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -57,21 +61,21 @@ private theorem weighted_scaled_branch
   classical
   have derivativeWithin : ∀ v ∈ s, HasFDerivWithinAt f (fderiv ℝ f v) s v :=
     fun v hv => (derivative v hv).hasFDerivWithinAt
-  have residualEmbedding : MeasurableEmbedding (s.restrict f) :=
+  have residualEmbedding : MeasurableEmbedding (s.domRestrict f) :=
     measurableEmbedding_of_fderivWithin hs derivativeWithin injective
   have scalarEmbedding : MeasurableEmbedding (fun z : Velocity d => clock • z) :=
     measurableEmbedding_const_smul₀ gap
-  have positionEmbedding : MeasurableEmbedding (s.restrict phi) := by
-    have same : s.restrict phi = (fun z : Velocity d => clock • z) ∘ s.restrict f := by
+  have positionEmbedding : MeasurableEmbedding (s.domRestrict phi) := by
+    have same : s.domRestrict phi = (fun z : Velocity d => clock • z) ∘ s.domRestrict f := by
       funext v
       exact positionReadback v
     rw [same]
     exact scalarEmbedding.comp residualEmbedding
   have imageMeasurable : MeasurableSet (phi '' s) := by
-    rw [← Set.range_restrict]
+    rw [← Set.range_domRestrict]
     exact positionEmbedding.measurableSet_range
   have residualImageMeasurable : MeasurableSet (f '' s) := by
-    rw [← Set.range_restrict]
+    rw [← Set.range_domRestrict]
     exact residualEmbedding.measurableSet_range
   obtain ⟨inverse, inverseMeasurable, inverseEq⟩ :=
     positionEmbedding.exists_measurable_extend

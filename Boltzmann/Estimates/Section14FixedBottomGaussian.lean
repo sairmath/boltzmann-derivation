@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SupportedTerminalInput
+module
+
+public import Boltzmann.Estimates.Section14SupportedTerminalInput
 
 /-!
 # The precise fixed-bottom Gaussian cost of the supported original factor
@@ -9,6 +11,8 @@ makes the complete supported original factor bounded by one. This is the
 amplitude consumed by the actual33A normal/far native estimates for14.28.
 The cost remains explicit; it is not discarded or paid by a log cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,9 +95,9 @@ private theorem measurable_energy (data : MoleculeData) (d : ℕ) :
   apply Finset.measurable_sum
   intro edge _
   by_cases bottom : edge.val ∈ data.incidence.bottomEndEdges
-  · simp only [bottom, if_true]
+  · simp only [bottom, ite_true]
     fun_prop
-  · simp only [bottom, if_false]
+  · simp only [bottom, ite_false]
     exact measurable_const
 
 theorem measurable_factor (data : MoleculeData)
@@ -102,7 +106,7 @@ theorem measurable_factor (data : MoleculeData)
     Measurable (dampedFactor (d := d) data p tau epsilon weight) := by
   have contact : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
       ∀ atom, state ∈ (p atom).definition73RegularContactStateSet epsilon} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom => (p atom).measurableSet_definition73RegularContactStateSet epsilon
   have amplitude : Measurable (Section14NormalizedTerminalAmplitude.amplitude (d := d) data p weight) := by
     unfold Section14NormalizedTerminalAmplitude.amplitude
@@ -145,7 +149,7 @@ theorem factor_bound (data : MoleculeData) (path : data.incidence.LinePathWellFo
     have denominator : 1 ≤ (∏ atom : data.incidence.Atom,
         ((1 : ℝ) + ‖(state.1 ((p atom).bottomEdgeAtSlot 0)).2 -
           (state.1 ((p atom).bottomEdgeAtSlot 1)).2‖)) := by
-      apply Finset.one_le_prod
+      apply Finset.one_le_prod₀
       intro atom _
       exact le_add_of_nonneg_right (norm_nonneg ((state.1 ((p atom).bottomEdgeAtSlot 0)).2 -
         (state.1 ((p atom).bottomEdgeAtSlot 1)).2))

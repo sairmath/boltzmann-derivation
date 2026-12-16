@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerBearingLineTraversals
-import Boltzmann.Molecule.LineTraversalRestriction
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.LayerBearingLineTraversals
+public import Boltzmann.Molecule.LineTraversalRestriction
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Exact arbitrary-target same-layer source paths
@@ -14,6 +16,8 @@ The arbitrary-target consumer supplies the complete original path from
 the original molecule certificate. No target path, complete cut molecule,
 or reverse equation-(5.88) preimage is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

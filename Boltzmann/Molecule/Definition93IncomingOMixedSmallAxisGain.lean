@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedReflectedSmallAxis
-import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedReflectedSmallAxis
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Boltzmann.HardSphere.SmallSpeedPowerCoefficient
 
 /-!
 # Original incoming mixed small-axis gain, with literal slot coefficients
@@ -34,6 +36,8 @@ source law, profile measurability, alignment, AE, L1, selected output-speed
 or individual fixed-speed bound is supplied. No original-domain reversal,
 retained-TOP retagging or physical conditional-fiber identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -398,9 +402,9 @@ theorem lintegral_backward_density_small_axis_le
             by simpa only [Metric.mem_closedBall, dist_zero_right] using speed⟩
         have majorant := lintegral_le_const_mul_of_support mu event (integrand s) c₀
           (normal_pointwise firstSlot s) supported
-        simpa only [K, if_pos firstSlot, event_volume] using majorant
+        simpa only [K, ite_eq_left firstSlot, event_volume] using majorant
       · have secondSlot : slot = 1 := Fin.eq_one_of_ne_zero slot firstSlot
-        simp only [K, if_neg firstSlot]
+        simp only [K, ite_eq_right firstSlot]
         calc
           _ = ∫⁻ omega : HardSphere.CollisionNormal d,
               ∫⁻ v : Velocity d, integrand s (omega, v)
@@ -476,8 +480,8 @@ theorem lintegral_backward_density_small_axis_le
         ENNReal.ofReal (2 * R) * ENNReal.ofReal (2 * (3 + T)) ^ (d - 1) *
         ENNReal.ofReal (tau.1 : ℝ)
   by_cases firstSlot : slot = 0
-  · rw [if_pos firstSlot]
-    simp only [K, if_pos firstSlot] at intermediate
+  · rw [ite_eq_left firstSlot]
+    simp only [K, ite_eq_left firstSlot] at intermediate
     have delta_le : delta ≤ (3 + T) * epsilon ^ upsilon :=
       HardSphere.SmallSpeedPowerCoefficient.small_speed_radius_le
         epsilon upsilon T he heOne hupsilon hT
@@ -490,8 +494,8 @@ theorem lintegral_backward_density_small_axis_le
           rw [ENNReal.ofReal_mul (show 0 ≤ 3 + T by positivity), mul_comm]
     exact intermediate.trans
       (mul_le_mul' (mul_le_mul' (mul_le_mul' deltaPower le_rfl) le_rfl) le_rfl)
-  · rw [if_neg firstSlot]
-    simp only [K, if_neg firstSlot] at intermediate
+  · rw [ite_eq_right firstSlot]
+    simp only [K, ite_eq_right firstSlot] at intermediate
     have secondSlot : slot = 1 := Fin.eq_one_of_ne_zero slot firstSlot
     have realPower :=
       HardSphere.SmallSpeedPowerCoefficient.small_speed_transverse_power_le

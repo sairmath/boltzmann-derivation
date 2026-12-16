@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
-import Boltzmann.Estimates.Prop97ActualFixedTallySparseStopping
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
+public import Boltzmann.Estimates.Prop97ActualFixedTallySparseStopping
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
 
 /-!
 # The actual sparse stopping backend for the selected physical tally
@@ -12,6 +14,8 @@ allowed raw shapes give the small initial inventory; each sparse cell
 then receives one certified refinement and one final fixed-port profile.
 The tally is fixed before these continuations and is never chosen again.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -506,8 +510,8 @@ theorem actual_leaf_fixed_tally_sparse_stopping_of_source_forests
       obtain ⟨legal, native, nativeLegal, cells, cuts⟩ := branches branch
       refine ⟨legal, native, nativeLegal, cells, ?_⟩
       by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
-      · simpa only [N, if_pos nonempty] using cuts
-      · simpa only [N, if_neg nonempty] using cuts
+      · simpa only [N, ite_eq_left nonempty] using cuts
+      · simpa only [N, ite_eq_right nonempty] using cuts
 
 
 

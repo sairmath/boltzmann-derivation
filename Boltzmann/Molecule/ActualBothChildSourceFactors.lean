@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTreeConsumedMasks
-import Boltzmann.Molecule.OriginalUnionStarSource
-import Boltzmann.Molecule.ActualBothChildConsumedUnion
+module
+
+public import Boltzmann.Molecule.ActualTreeConsumedMasks
+public import Boltzmann.Molecule.OriginalUnionStarSource
+public import Boltzmann.Molecule.ActualBothChildConsumedUnion
 
 /-!
 # Literal source factors after cutting either actual child
@@ -12,6 +14,8 @@ radial factor and incoming flux is retained once with the SAME joint Q.
 For the fixed child only scalar multiplication is reordered; no dependent
 kernel integration order, source equality, or profile limit is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,8 +60,7 @@ private theorem chosen_profiles (data : MoleculeData) (wf : data.WellFormed)
         simp only [childMaskLift, Finset.image_empty, Finset.union_empty] at aligned
         refine aligned.trans ?_
         simp only [maskedResidualProfiles, maskedVectorCoordinateProfile,
-          Finset.notMem_empty, and_false, if_false]
-        rfl
+          Finset.notMem_empty, and_false, ite_false]
   | true =>
       have both := masked_profiles_both_children data wf selection parent mask ∅ vectors radial
       constructor
@@ -68,8 +71,7 @@ private theorem chosen_profiles (data : MoleculeData) (wf : data.WellFormed)
         simp only [childMaskLift, Finset.image_empty, Finset.union_empty] at aligned
         refine aligned.trans ?_
         simp only [maskedResidualProfiles, maskedVectorCoordinateProfile,
-          Finset.notMem_empty, and_false, if_false]
-        rfl
+          Finset.notMem_empty, and_false, ite_false]
 
 variable (data : MoleculeData) (wf : data.WellFormed)
   (selection : Finset data.incidence.Atom) (side : Bool)

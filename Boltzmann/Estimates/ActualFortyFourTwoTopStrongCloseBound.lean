@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
-import Boltzmann.Estimates.OriginalTwoTopStrongCloseJointBound
-import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
-import Boltzmann.Molecule.FixedEndMarkNormalization
+module
+
+public import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
+public import Boltzmann.Estimates.OriginalTwoTopStrongCloseJointBound
+public import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
+public import Boltzmann.Molecule.FixedEndMarkNormalization
 
 /-!
 # The original whole-{44} two-top strong-close joint bound
@@ -29,6 +31,8 @@ the original JOINT estimate in this two-top orientation, not a physical
 Delta identification or the completed {44} estimate in every orientation.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,8 +106,8 @@ theorem integrable_and_abs_original_jointIntegral_le_marked_pair_volume
     change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else data.incidence.edgeForm edge) =
       .bond ↔ data.incidence.edgeForm edge = .bond
     by_cases member : edge ∈ marks
-    · simp only [if_pos member, free edge member, reduceCtorEq]
-    · simp only [if_neg member]
+    · simp only [ite_eq_left member, free edge member, reduceCtorEq]
+    · simp only [ite_eq_right member]
   have markedBond : marked.incidence.edgeForm bond = .bond :=
     (bondIff bond).mpr bondForm
   have markedUnique : ∀ edge : marked.incidence.Edge,
@@ -115,8 +119,8 @@ theorem integrable_and_abs_original_jointIntegral_le_marked_pair_volume
     change (if edge ∈ marks then EdgeForm.nonemptyEnd .fixed else data.incidence.edgeForm edge) ≠
       .emptyEnd
     by_cases member : edge ∈ marks
-    · simp only [if_pos member, ne_eq, reduceCtorEq, not_false_eq_true]
-    · simpa only [if_neg member] using noEmpty edge
+    · simp only [ite_eq_left member, ne_eq, reduceCtorEq, not_false_eq_true]
+    · simpa only [ite_eq_right member] using noEmpty edge
   have markedSupport : ∀ state, Q state ≠ 0 →
       state.2 ∈ definition73RealAssociatedTimeDomain marked.layers tau ∧
       ‖(state.1 ((markedPresentations F).topEdgeAtSlot 0)).2‖ ≤ Rv ∧

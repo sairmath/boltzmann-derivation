@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
 
 /-!
 # Further measurable restriction of a genuine physical open-gap word
@@ -20,6 +22,8 @@ The additional gate need not be a selected-flow support or a priority
 piece. No support identification, branch partition, trajectory existence,
 global physical volume law or transport integral identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

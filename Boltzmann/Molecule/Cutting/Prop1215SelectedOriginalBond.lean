@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215SelectedComponentLower
-import Boltzmann.Molecule.Cutting.Prop1215SelectedLineCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedComponentLower
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedLineCrossing
 
 /-!
 # Every original S3 line supplies an original upper-to-lower bond
@@ -11,6 +13,8 @@ original bond into the lower layer. Thus the candidate has the original
 printed line attachment, without assuming an entry-path or a bond witness.
 This is the source candidate, not yet its post-cleanup lower survival.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
-import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
 
 /-!
 # Actual reduction on the original candidate particle carrier
@@ -14,6 +16,8 @@ This is an actual topological-reduction realization. It does not assert
 that a prescribed flow selected elsewhere equals this trajectory, or that
 a chosen density or operator contribution is nonzero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

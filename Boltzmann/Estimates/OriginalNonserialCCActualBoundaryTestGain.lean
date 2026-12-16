@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCActualLogMarginalGain
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCActualLogMarginalGain
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Original nonserial C/C signed boundary-test logarithmic gain
@@ -22,6 +24,8 @@ exponent 4*Cstar+1. This is a signed regular-source boundary-pairing bound,
 not unrestricted Delta identification or the full arbitrary-input
 physical operator assertion of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

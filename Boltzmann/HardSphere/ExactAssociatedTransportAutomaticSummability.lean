@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
-import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
-import Mathlib.Topology.Algebra.InfiniteSum.Basic
+module
+
+public import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
+public import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
+public import Mathlib.Topology.Algebra.InfiniteSum.Basic
 
 /-!
 # Automatic summability of exact certificate-supported associated transport
@@ -23,6 +25,8 @@ not construct the universal rawSummable field of a transport realization,
 prove an ungated raw/PAPER operator claim, or construct prescribed dynamics.
 The supplied dynamics and its prescription certificate are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

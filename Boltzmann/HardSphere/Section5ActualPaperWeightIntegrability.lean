@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualInteractionMeasurability
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
-import Boltzmann.HardSphere.Section5ActualBodyWeightedIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5ActualInteractionMeasurability
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+public import Boltzmann.HardSphere.Section5ActualBodyWeightedIntegrability
 
 /-!
 # Measurability and input integrability of the complete actual paper weight
@@ -12,6 +14,8 @@ proves measurability and L1 input weighting for all three factors of (5.10).
 This does not assert an infinite-sector interchange or the remaining
 whole-to-piece reverse support theorem.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -37,7 +41,7 @@ theorem exists_measurable_actualPaperOverlapTimes
       (boundary.joinedPair (indexing.joinedPair atom)).firstEdge
       (boundary.joinedPair (indexing.joinedPair atom)).secondEdge
   choose queries measurableQueries reads using individual
-  refine ⟨fun initial atom => queries atom initial, measurable_pi_lambda _ measurableQueries, ?_⟩
+  refine ⟨fun initial atom => queries atom initial, Measurable.of_eval measurableQueries, ?_⟩
   filter_upwards [ae_all_iff.mpr reads] with initial reads
   intro times
   funext atom
@@ -56,7 +60,7 @@ theorem nullMeasurableSet_actualPaperOrderedContactEvent
     exists_measurable_actualPaperOverlapTimes M boundary hd positive Lambda Gamma tau indexing
   have order : MeasurableSet {initial | Definition57OverlapOrderEvent M (reader initial)} := by
     unfold Definition57OverlapOrderEvent
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro first
     apply MeasurableSet.iInter
@@ -70,7 +74,7 @@ theorem nullMeasurableSet_actualPaperOrderedContactEvent
     · simp only [precedes, Set.iInter_false, MeasurableSet.univ]
   have pairs : NullMeasurableSet {initial | ∀ pair,
       JoinedPairInteractionEvent M boundary hd positive Lambda Gamma tau.1 initial pair} volume := by
-    simpa only [Set.setOf_forall] using NullMeasurableSet.iInter
+    simpa only [Set.ofPred_forall] using NullMeasurableSet.iInter
       (fun pair => nullMeasurableSet_actualJoinedPairInteraction M boundary hd positive Lambda Gamma capPositive tau pair)
   apply (pairs.inter order.nullMeasurableSet).congr
   filter_upwards [reads] with initial reads
@@ -99,7 +103,7 @@ theorem aemeasurable_actualPaperWeight
       (paperOrderedContactEvent M boundary hd positive Lambda Gamma tau.1 indexing initial)) volume := by
     convert (aemeasurable_const : AEMeasurable (fun _ : Definition51FullConfiguration d N => (1 : ℝ)) volume).indicator₀ event using 1
     funext initial
-    simp only [Set.indicator_apply, Set.mem_setOf_eq, definition57PropositionIndicator]
+    simp only [Set.indicator_apply, Set.mem_ofPred_eq, definition57PropositionIndicator]
   apply ((aemeasurable_clusterSupportIndicator M boundary hd positive Lambda Gamma capPositive tau).mul indicator).congr
   filter_upwards [ae_paperWeight_eq_body_mul_orderedContact M boundary hd positive Lambda Gamma tau.1 indexing]
     with initial same

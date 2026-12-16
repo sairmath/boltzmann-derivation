@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5PairComposedChart
+module
+
+public import Boltzmann.HardSphere.Section5PairComposedChart
 
 /-!
 # Genuine timed interactions across different ambient particle carriers
@@ -8,6 +10,8 @@ The exact composed union chart preserves their original full edge pieces,
 precollision clocks and raw truncation Boolean. No interaction or contact
 identity is assumed at the final actual AE endpoint.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

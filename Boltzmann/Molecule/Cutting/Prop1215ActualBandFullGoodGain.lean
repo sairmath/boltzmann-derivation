@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodCount
 
 /-!
 # The same whole band composition preserves its full physical good count
@@ -9,6 +11,8 @@ original D and exact Four/source cost are unchanged. In addition to its
 raw pair gain, transport every physical good band step, including Good3
 and Good4, and count that same original prefix inside the same whole T.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CollisionPolarLogBound
-import Boltzmann.HardSphere.NormalAffineTubeJointVolume
-import Boltzmann.HardSphere.PerpendicularAffineTubeJointVolume
+module
+
+public import Boltzmann.HardSphere.CollisionPolarLogBound
+public import Boltzmann.HardSphere.NormalAffineTubeJointVolume
+public import Boltzmann.HardSphere.PerpendicularAffineTubeJointVolume
 
 /-!
 # Native joint affine-tube volumes with logarithmic angular cost
@@ -18,6 +20,8 @@ The auxiliary cutoff may be chosen independently of the tube radius;
 This proves a native product-volume bound, not the two-atom source cut
 identity, physical indicator, essential-supremum or P9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

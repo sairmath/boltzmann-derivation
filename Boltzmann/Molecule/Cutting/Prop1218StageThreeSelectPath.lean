@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
-import Mathlib.Data.Nat.Find
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+public import Mathlib.Data.Nat.Find
 
 /-!
 # Current-state paths for one shortest SELECT merge
@@ -16,6 +18,8 @@ suffix. Hence at most three new atoms suffice when the path length is at
 most four. These are the path ingredients for a single merge, not yet the
 finite SELECT iteration or its cutting and segment-loss conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

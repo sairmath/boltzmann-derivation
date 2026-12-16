@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorSourceTarget
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryIntegral
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorSourceTarget
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryIntegral
 
 /-!
 # The actual exceptional error in its finite gain-preserving whole image
@@ -11,6 +13,8 @@ and the proved source injection reindexes this sum once per attained class.
 Weights are defined only on this true finite image using its unique source;
 no coordinate-invariance assertion or extension outside the image is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -42,19 +46,19 @@ private theorem anchor_full (cls : SupportedClass (parameters := parameters) (el
 private abbrev terminal (cls : SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   (fullErrorRetainedOneLayer (identityRetained cls)).molecule
 
-private instance errorFinite : Finite
+instance errorFinite : Finite
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
-private instance errorFintype : Fintype
+instance errorFintype : Fintype
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := Fintype.ofFinite _
-private instance supportedFintype : Fintype (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
+instance supportedFintype : Fintype (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   Subtype.fintype (fun cls => ∃ present : Nonempty (Anchor cls),
     (Classical.choice present).representative.1.data.IsFull)
-private instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
+instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
   letI := sourceChoice_finite (normalizedSections parameters) (ell.1 - 1) H
   infer_instance
-private instance prefixFintype (H : Finset ℕ) : Fintype (FullSource parameters (prefixLayer two) H) :=
+instance prefixFintype (H : Finset ℕ) : Fintype (FullSource parameters (prefixLayer two) H) :=
   Fintype.ofFinite _
-private instance sourceFintype : Fintype (Source (s := s) two) := Sigma.instFintype
+instance sourceFintype : Fintype (Source (s := s) two) := Sigma.instFintype
 
 private def sourceForImage
     (target : ↥(identitySourceTargetImage (s := s) two hd compatible terminalRootCap)) : Source (s := s) two :=
@@ -173,7 +177,7 @@ private theorem supported_row_read
       ∑ H : {H : Finset ℕ // H ∈ (terminal cls).labels.labelSet.powerset},
         ∑ source : FullSource parameters (prefixLayer two) H.1,
           sourceRow two hd positive tau fA boundaries ⟨cls, H, source⟩ head := by
-  rw [actualErrorClassPrefixSourceRow, dif_pos (present cls), dif_pos (anchor_full cls)]
+  rw [actualErrorClassPrefixSourceRow, dite_eq_left (present cls), dite_eq_left (anchor_full cls)]
   rfl
 
 private theorem unsupported_row_zero
@@ -184,8 +188,8 @@ private theorem unsupported_row_zero
   by_cases present : Nonempty (Anchor cls)
   · have notFull : ¬(Classical.choice present).representative.1.data.IsFull :=
       fun full => unsupported ⟨present, full⟩
-    rw [actualErrorClassPrefixSourceRow, dif_pos present, dif_neg notFull]
-  · rw [actualErrorClassPrefixSourceRow, dif_neg present]
+    rw [actualErrorClassPrefixSourceRow, dite_eq_left present, dite_eq_right notFull]
+  · rw [actualErrorClassPrefixSourceRow, dite_eq_right present]
 
 private theorem class_sum_eq_source_sum (head : Configuration d s) :
     (∑' cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s,

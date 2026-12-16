@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalScaleFormula
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalScaleFormula
 
 /-!
 # Growth of the exact Section 15 scale step
@@ -8,6 +10,8 @@ All statements are pure numerical lemmas. In particular the connection
 count application must separately supply the actual Proposition15.2 bound;
 no physical history or good-molecule statement is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

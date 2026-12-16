@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeClassSum
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeClassSum
 
 /-! # Equation (14.18): the empty input and positive-order original tree classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

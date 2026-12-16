@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
+module
+
+public import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 
 /-!
 # Deterministic consumption of the original physical collision word
@@ -14,6 +16,8 @@ uses nor changes the legacy zeroLayer_empty oracle. The first-band layer
 annotation ambiguity in Footnote 6, and identification of a selected
 history oracle with this computation, remain separate source obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,7 @@ theorem section15PrescribedWordStep_of_enabled (wf : data.WellFormed)
     (intersects : NormalizedParticlePairIntersectsAtAtom data labels pair atom) :
     section15PrescribedWordStep labels completed pair = some (insert atom completed) := by
   have gate : MoleculePrescribedGate data labels completed pair := ⟨atom, enabled, intersects⟩
-  rw [section15PrescribedWordStep, dif_pos gate]
+  rw [section15PrescribedWordStep, dite_eq_left gate]
   have equal := wf.eq_of_enabledNextCollisionAtom_same_pair labels completed pair
     gate.choose atom gate.choose_spec.1 enabled gate.choose_spec.2 intersects
   rw [equal]

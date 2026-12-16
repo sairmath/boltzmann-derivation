@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeeds
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeeds
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # Original-D goodness after removal of the actual current weak seeds
@@ -10,6 +12,8 @@ seeds. Prove zero weak degeneracies only on that actual two-atom piece,
 then use the original physical goodness theorem with the same D. No
 zero count on all raw remaining lower pairs or phase transport is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

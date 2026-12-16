@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateMissing
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
-import Boltzmann.Molecule.Cutting.ToyPathCrossingBound
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateMissing
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
+public import Boltzmann.Molecule.Cutting.ToyPathCrossingBound
 
 /-!
 # Exact paired-bond deficit in the actual two-piece candidate
@@ -16,6 +18,8 @@ This finite conclusion uses the constructed exact representative sequence.
 It is not a physical-support realization and does not assert the generic
 Proposition-10.4 hypotheses or refute the complete physical statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

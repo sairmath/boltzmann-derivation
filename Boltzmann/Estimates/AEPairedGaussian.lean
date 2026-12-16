@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
-import Boltzmann.HardSphere.CollisionMeasure
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
+public import Boltzmann.HardSphere.CollisionMeasure
 
 /-!
 # Same-position almost-everywhere Gaussian bounds for velocity pairs
@@ -20,6 +22,8 @@ conclusion for each normal. No uncountable intersection of full-measure sets
 is used. No density measurability or positivity assumption is needed for
 these almost-everywhere implications; no integral finiteness is concluded.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

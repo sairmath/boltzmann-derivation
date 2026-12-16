@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualWholePairMarkedShape
-import Boltzmann.Molecule.Prop1217ActualPairComponentSeven
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAUniqueBond
+module
+
+public import Boltzmann.Estimates.Prop1217ActualWholePairMarkedShape
+public import Boltzmann.Molecule.Prop1217ActualPairComponentSeven
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAUniqueBond
 
 /-!
 # The literal original pair required by the SAME-Q strong-close consumer
@@ -22,6 +24,8 @@ No complete marked/unmarked MoleculeData equality, target shape, target
 regularity, seven-edge, unique-bond or integral-success premise is supplied.
 Empty source spectators are retained outside this one complete component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -365,8 +369,8 @@ private theorem marked_bond_iff
       rcases Finset.mem_insert.mp member with firstEq | lastMember
       · exact firstEq.symm ▸ firstFree
       · exact (Finset.mem_singleton.mp lastMember).symm ▸ lastFree
-    simp only [RawIncidence.withFixedEndMarks, if_pos member, free, reduceCtorEq]
-  · simp only [RawIncidence.withFixedEndMarks, if_neg member]
+    simp only [RawIncidence.withFixedEndMarks, ite_eq_left member, free, reduceCtorEq]
+  · simp only [RawIncidence.withFixedEndMarks, ite_eq_right member]
 
 /-- Produce the ORIGINAL canonical pair and its exact selected-end marking
 for the SAME-Q strong-close backend. All successful native geometry is

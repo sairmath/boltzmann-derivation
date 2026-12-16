@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RootFreeReference
+module
+
+public import Boltzmann.Molecule.Section14RootFreeReference
 
 /-!
 # The first root free reference lies on a singleton output segment
@@ -7,6 +9,8 @@ The original root fixed port is retained. Its serial free reference is on
 that same output segment, which meets only the root atom by regularity.
 Consequently it cannot be serial with a reference seeing a later atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,7 +45,7 @@ theorem incidence_root_free_reference_local {M : RawIncidence}
       rw [atRoot, rootForm] at bond
       cases bond
     unfold portTarget
-    rw [dif_neg notSplit]
+    rw [dite_eq_right notSplit]
     change M.edgeForm (M.portEdge rootPort) = .nonemptyEnd .fixed
     rw [atRoot, rootForm]
   have serial : (incidence root).SerialAt (M.portAtom rootPort)

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section5ActualLayerReplayAE
-import Boltzmann.Molecule.Section5ActualLifespanShears
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+module
+
+public import Boltzmann.Molecule.Section5ActualLayerReplayAE
+public import Boltzmann.Molecule.Section5ActualLifespanShears
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 
 /-!
 # The actual ordered layer-flow composition with the literal outer shears
@@ -19,6 +21,8 @@ not inferred from the weaker atom-only lifespan law. This module retains
 the C-only actual source boundary and does not identify mixed sources,
 sharp-D operator sums or the unresolved Footnote-6 geometric oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -155,7 +159,7 @@ private theorem composition_of_actual_layers
         rw [current]
       change nativeLayerMap r.moleculeWellFormed r.lineParticleEquiv layer (labels layer)
         r.dimension_at_least_two r.epsilon_pos tau (state index.1) (r.lineParticleEquiv line) = _
-      simp only [nativeLayerMap, Equiv.symm_apply_apply, dif_pos occurs]
+      simp only [nativeLayerMap, Equiv.symm_apply_apply, dite_eq_left occurs]
       rw [inputs, selected layer tau.1 le_rfl,
         MoleculeData.Section5LayerCutGoverning.particleEmbedding_apply_line]
       change gamma (tau.1 + ((layer.1 - data.layers.bounds.ellLo : ℕ) : ℝ≥0) * tau.1)
@@ -170,7 +174,7 @@ private theorem composition_of_actual_layers
       rw [current, Nat.cast_add, Nat.cast_one, add_mul, one_mul, add_comm]
     · change nativeLayerMap r.moleculeWellFormed r.lineParticleEquiv layer (labels layer)
         r.dimension_at_least_two r.epsilon_pos tau (state index.1) (r.lineParticleEquiv line) = _
-      simp only [nativeLayerMap, Equiv.symm_apply_apply, dif_neg occurs]
+      simp only [nativeLayerMap, Equiv.symm_apply_apply, dite_eq_right occurs]
       change gamma ((frontierIndex data (r.lineParticleEquiv.symm (r.lineParticleEquiv line)) index.1 : ℕ) * tau.1)
         (r.lineParticleEquiv line) = _
       simp only [state, Equiv.symm_apply_apply, frontierIndex_outside lowest index line occurs]

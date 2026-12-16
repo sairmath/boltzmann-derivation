@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnShapes
-import Boltzmann.Molecule.Cutting.ToyTwoConnResult
-import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
-import Boltzmann.Molecule.Cutting.ToyCutExecutionC
-import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
-import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnShapes
+public import Boltzmann.Molecule.Cutting.ToyTwoConnResult
+public import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyCutExecutionC
+public import Boltzmann.Molecule.Cutting.ToyCutMainEmptyLinks
+public import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
 
 /-!
 # Model III counts on the same actual two-phase outputs
@@ -15,6 +17,8 @@ no molecule. Shape equivalences hold at each original nonempty record before
 counts are transferred. No new executor, run, output certificate or Model I
 legality assertion is introduced. The original model retains NoTwo explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

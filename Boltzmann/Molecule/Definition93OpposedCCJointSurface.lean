@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.Definition73SerialTwoContactTopOrder
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.Definition73SerialTwoContactTopOrder
 
 /-!
 # The whole original opposed C/C source on two dependent contact surfaces
@@ -21,6 +23,8 @@ No finite-test, L1, contact, alignment, source-law or measurable-profile
 premise is added. This is not an every-fixed mixed conditional law,
 an angular/output-velocity substitution, or a physical Delta limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

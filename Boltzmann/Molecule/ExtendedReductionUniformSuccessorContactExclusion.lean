@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedReductionSuccessorContactExclusion
-import Boltzmann.Molecule.ExtendedReductionUniformEventThirdContactExclusion
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionSuccessorContactExclusion
+public import Boltzmann.Molecule.ExtendedReductionUniformEventThirdContactExclusion
 
 /-!
 # Uniform actual successor-endpoint exclusion, with genericity derived
@@ -22,6 +24,8 @@ their terminal-event outgoing limits. It does not identify incoming and
 outgoing full phases, cover arbitrary unrepresented histories, assert a
 measurable selected flow, or prove global separation or recursive matching.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

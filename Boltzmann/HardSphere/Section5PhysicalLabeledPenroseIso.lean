@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PhysicalRestrictionCarrierIso
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
-import Boltzmann.Combinatorics.RootedPenroseCarrierChosenRegime
+module
+
+public import Boltzmann.HardSphere.PhysicalRestrictionCarrierIso
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
+public import Boltzmann.Combinatorics.RootedPenroseCarrierChosenRegime
 
 /-!
 # Physical Penrose carriers on proper labeled C-bases
@@ -10,6 +12,8 @@ physical label set is a proper subset. Construct its primitive carrier
 isomorphism directly from a complete physical molecule isomorphism. The
 four order coordinates and external root labels remain the literal ones.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

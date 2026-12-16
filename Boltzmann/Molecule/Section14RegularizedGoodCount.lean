@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootFirstPair
-import Boltzmann.Molecule.Section14RootFirstGoodCount
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+module
+
+public import Boltzmann.Molecule.Section14RootFirstPair
+public import Boltzmann.Molecule.Section14RootFirstGoodCount
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
 
 /-!
 # Actual positive-rho regularized input has a good piece in both subcases
@@ -10,6 +12,8 @@ root-first execution and its first 33A. Both reference ends and their
 copied regular-contact phases are produced on that very execution.
 Definition 9.4 gives a positive good count in each of the two subcases.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

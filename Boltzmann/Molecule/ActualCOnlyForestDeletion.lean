@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.Molecule.Section15FeedbackVertexForest
-import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.Molecule.Section15FeedbackVertexForest
+public import Boltzmann.Molecule.Cutting.Section15Select2RankEmbedding
 
 /-!
 # C-only feedback deletion in an actual layer cluster
@@ -23,6 +25,8 @@ one of these surviving C-skeletons, using Definition 3.20's auxiliary
 cluster-graph condition, is a separate remaining implication.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

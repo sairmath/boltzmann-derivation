@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftEndReaders
+module
+
+public import Boltzmann.Molecule.Section14GraftEndReaders
 
 /-! # Proposition 14.4: original parent incidence and the new parentless root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

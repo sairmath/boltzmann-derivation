@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalClusterProductReduction
-import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalClusterProductReduction
+public import Boltzmann.HardSphere.ExactPenroseEquation510TotalPaperIndicator
 
 /-!
 # The literal total paper support produces the original mixed reduction
@@ -10,6 +12,8 @@ proved single physical-input AE set these produce a complete reduction of
 the SAME actual cluster product to the ORIGINAL mixed molecule. No certified
 full-union trajectory, flow equality or support comparison is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,7 @@ theorem definition57ExactTotalPaperIndicatorProduct_support
   · let times := Classical.choice realized
     have productNonzero : definition57ExactPaperIndicatorProductAtRealization
         truncated M boundary times ≠ 0 := by
-      simpa only [definition57ExactTotalPaperIndicatorProduct, dif_pos realized] using supported
+      simpa only [definition57ExactTotalPaperIndicatorProduct, dite_eq_left realized] using supported
     refine ⟨times, ?_, ?_⟩
     · intro cluster
       by_contra absent
@@ -57,7 +61,7 @@ theorem definition57ExactTotalPaperIndicatorProduct_support
       exact productNonzero (by
         simp only [definition57ExactPaperIndicatorProductAtRealization, factorZero, mul_zero])
   · exact False.elim (supported (by
-      simp only [definition57ExactTotalPaperIndicatorProduct, dif_neg realized]))
+      simp only [definition57ExactTotalPaperIndicatorProduct, dite_eq_right realized]))
 
 /-- On one original physical-input AE set, the EXISTING literal total
 paper multiplier implies an actual original mixed reduction of the SAME

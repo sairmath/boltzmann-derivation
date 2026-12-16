@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
-import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
-import Boltzmann.Molecule.Cutting.Good
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
+public import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
+public import Boltzmann.Molecule.Cutting.Good
 
 /-!
 # The actual joint weight retains the original clock separation
@@ -18,6 +20,8 @@ complete terminal decoder are unchanged. No fixed-shape, atom-kind,
 dimension, positive-radius or small-epsilon premise is required for this
 pointwise clock implication. No source or physical-fiber law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

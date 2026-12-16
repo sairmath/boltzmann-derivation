@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTwoNormalThreeAngular
-import Boltzmann.Molecule.ActualNormalThreeNormalization
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualTwoNormalThreeAngular
+public import Boltzmann.Molecule.ActualNormalThreeNormalization
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Original literal input after two actual normal-three angular cuts
@@ -13,6 +15,8 @@ Applying actual original/free normalization twice turns the two surface
 scalars into the SAME remaining free-output epsilon factor.
 This is a two-cut instance, not arbitrary-tree or full (9.66) coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

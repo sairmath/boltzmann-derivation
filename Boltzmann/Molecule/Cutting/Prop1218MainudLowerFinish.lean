@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLowerNoFull
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLowerNoFull
 
 /-!
 # The genuine degree-three-only lower finish in MAINUD (8)
@@ -8,6 +10,8 @@ full-lower connection condition forces its full-component budget to zero,
 so every Four branch is impossible. Its chronological trace consequently
 contains only actual degree-three singletons and original lower repairs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

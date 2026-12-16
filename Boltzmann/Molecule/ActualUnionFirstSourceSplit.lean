@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedUnionClassAllocation
-import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
+module
+
+public import Boltzmann.Molecule.ActualNestedUnionClassAllocation
+public import Boltzmann.Molecule.Definition814ActualStarVectorMeasureGluing
 
 /-!
 # The original union source split at its first actual cut
@@ -22,6 +24,8 @@ This is the FIRST split of the full union vector source, not iteration of
 the old one-cut source. Child FF/FX canonical output alignment, radial and
 printed-flux source composition, and the whole nested operator are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -170,7 +174,7 @@ theorem freeChainProduct_eq_root_map :
         (_ : FirstFreeBond data wf first child edgeClass) => root)
       (fun _ => (measurable_pi_iff.mpr fun _ => measurable_id).aemeasurable)).symm
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -256,11 +260,11 @@ def untouchedSplit : U ≃ᵐ (UF × UX) :=
   MeasurableEquiv.piEquivPiSubtypeProd (fun _ : Untouched => PhasePoint d)
     (fun edge => sideOf edge = true)
 
-private instance freeUntouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UF) := by
+instance freeUntouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UF) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixedUntouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
+instance fixedUntouchedVolume_sigmaFinite : SigmaFinite (volume : Measure UX) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

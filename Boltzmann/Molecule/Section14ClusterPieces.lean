@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterJoinOrder
+module
+
+public import Boltzmann.Molecule.Section14ClusterJoinOrder
 
 /-!
 # The actual Choice 2 atom pieces, with one joining O-atom each
@@ -9,6 +11,8 @@ clusters. These pieces partition the original atoms. The first cluster
 has no assigned O-atom and every other cluster has exactly its unique
 joining O-atom. Empty clusters remain in the indexing set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,11 +78,11 @@ private theorem oOwner_iff (atom : M.data.incidence.OAtom) (cluster : M.data.inc
   constructor
   · intro owner
     by_cases forward : rank M member (first M atom) < rank M member (second M atom)
-    · have later : second M atom = cluster := by simpa only [oOwner, if_pos forward] using owner
+    · have later : second M atom = cluster := by simpa only [oOwner, ite_eq_left forward] using owner
       refine ⟨first M atom, ?_, later ▸ forward⟩
       change Sym2.mk (first M atom) (second M atom) = Sym2.mk cluster (first M atom)
       exact Sym2.eq_iff.mpr (Or.inr ⟨rfl, later⟩)
-    · have later : first M atom = cluster := by simpa only [oOwner, if_neg forward] using owner
+    · have later : first M atom = cluster := by simpa only [oOwner, ite_eq_right forward] using owner
       refine ⟨second M atom, ?_, ?_⟩
       · change Sym2.mk (first M atom) (second M atom) = Sym2.mk cluster (second M atom)
         exact Sym2.eq_iff.mpr (Or.inl ⟨later, rfl⟩)
@@ -88,10 +92,10 @@ private theorem oOwner_iff (atom : M.data.incidence.OAtom) (cluster : M.data.inc
     rcases Sym2.eq_iff.mp joined with ⟨left, right⟩ | ⟨left, right⟩
     · have backward : ¬ rank M member (first M atom) < rank M member (second M atom) := by
         rw [left, right]; omega
-      simpa only [oOwner, if_neg backward] using left
+      simpa only [oOwner, ite_eq_right backward] using left
     · have forward : rank M member (first M atom) < rank M member (second M atom) := by
         rw [left, right]; exact order
-      simpa only [oOwner, if_pos forward] using right
+      simpa only [oOwner, ite_eq_left forward] using right
 
 /-- The assigned cluster is joined by this O-atom to a strictly earlier
 cluster. This exposes the already proved ordering witness for actual cuts. -/
@@ -134,12 +138,12 @@ def piece (cluster : M.data.incidence.DeletedCluster) : Finset M.data.incidence.
 private theorem c_member (atom : M.data.incidence.CAtom) (cluster : M.data.incidence.DeletedCluster) :
     atom.val ∈ piece M member cluster ↔
       M.data.incidence.deletedClusterOfCAtom M.wellFormed.atomsHaveTwoBottomPorts atom = cluster := by
-  simp only [piece, Finset.mem_filter, Finset.mem_univ, true_and, atomOwner, dif_pos atom.property]
+  simp only [piece, Finset.mem_filter, Finset.mem_univ, true_and, atomOwner, dite_eq_left atom.property]
 
 private theorem o_member (atom : M.data.incidence.OAtom) (cluster : M.data.incidence.DeletedCluster) :
     atom.val ∈ piece M member cluster ↔ oOwner M member atom = cluster := by
   have notC : M.data.incidence.atomKind atom.val ≠ .C := by rw [atom.property]; decide
-  simp only [piece, Finset.mem_filter, Finset.mem_univ, true_and, atomOwner, dif_neg notC]
+  simp only [piece, Finset.mem_filter, Finset.mem_univ, true_and, atomOwner, dite_eq_right notC]
 
 /-- The actual cluster pieces cover every original atom exactly once and
 retain exactly the original C-cluster fibers. -/
@@ -161,14 +165,14 @@ theorem piece_o_count (cluster : M.data.incidence.DeletedCluster) :
     ((piece M member cluster).filter fun atom => M.data.incidence.atomKind atom = .O).card =
       if cluster = definition57ExactClusterOfLine M (M.section14RootLine member.2.2.2.1) then 0 else 1 := by
   by_cases root : cluster = definition57ExactClusterOfLine M (M.section14RootLine member.2.2.2.1)
-  · rw [if_pos root]
+  · rw [ite_eq_left root]
     apply Finset.card_eq_zero.mpr
     apply Finset.eq_empty_iff_forall_notMem.mpr
     intro atom inFilter
     obtain ⟨inside, kind⟩ := Finset.mem_filter.mp inFilter
     exact (oOwner_fibers M member).1 ⟨atom, kind⟩
       (((o_member M member ⟨atom, kind⟩ cluster).mp inside).trans root)
-  · rw [if_neg root]
+  · rw [ite_eq_right root]
     obtain ⟨atom, owner, unique⟩ := (oOwner_fibers M member).2 cluster root
     apply Finset.card_eq_one.mpr
     refine ⟨atom.val, ?_⟩

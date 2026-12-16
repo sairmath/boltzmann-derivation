@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14NormalizedInputDifferenceRate
-import Boltzmann.Estimates.Section14SameRepresentativeInput
-import Boltzmann.Estimates.Section14ActualScaleDiameter
+module
+
+public import Boltzmann.Estimates.Section14NormalizedInputDifferenceRate
+public import Boltzmann.Estimates.Section14SameRepresentativeInput
+public import Boltzmann.Estimates.Section14ActualScaleDiameter
 
 /-! # P14.5 for the same genuine solution and the literal real paper cutoff -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,8 +88,8 @@ theorem section14_exists_sameRepresentative_fullInput_diameter_rate
           then ∏ edge : B.data.incidence.BottomEnd, input (state.1 edge.val) else 0) := by
     funext state
     by_cases member : state.2 ∈ definition73RealAssociatedTimeDomain B.data.layers tau
-    · rw [if_pos ⟨member,finalClock state.2 member⟩, if_pos member]
-    · rw [if_neg (not_and.mpr (fun h => (member h).elim)), if_neg member]
+    · rw [ite_eq_left ⟨member,finalClock state.2 member⟩, ite_eq_left member]
+    · rw [ite_eq_right (not_and.mpr (fun h => (member h).elim)), ite_eq_right member]
   dsimp only [B] at whole
   simpa only [whole] using raw
 

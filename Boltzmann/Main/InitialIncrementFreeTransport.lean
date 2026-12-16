@@ -1,5 +1,7 @@
-import Boltzmann.Main.ReservedWeightFreeTransport
-import Boltzmann.Estimates.InitialLocalIncrementNorm
+module
+
+public import Boltzmann.Main.ReservedWeightFreeTransport
+public import Boltzmann.Estimates.InitialLocalIncrementNorm
 
 /-!
 # The actual initial increment's free-transport norm
@@ -22,6 +24,8 @@ summed over cells and no continuity of the initial derivative is assumed.
 This is only the genuine free term for increment evolution, not an evolved
 increment estimate, full gradient propagation, (A.5), or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ theorem bolNorm_reserved_freeTransport_le
       (theoremOneDecreasingWeight_properties hbeta hT).1 hr ht.2 hdecay f
     apply hfree.trans
     apply mul_le_mul' _ le_rfl
-    simp only [theoremOneFreeTransportCoefficient, hTzero, if_false]
+    simp only [theoremOneFreeTransportCoefficient, hTzero, ite_false]
     exact le_add_left le_rfl
 
 /-- The true initial spatial increment has a uniformly O(shift) transported

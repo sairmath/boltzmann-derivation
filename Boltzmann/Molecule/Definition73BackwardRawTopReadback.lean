@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Every constructed backward raw fiber retains its original top phases
@@ -16,6 +18,8 @@ facts allow subsequent simultaneous fixed-TOP fibers to be constructed.
 They do not give mixed fixed-bottom/top disintegration, every-input regular
 contact support, unrestricted Delta or the full Proposition 8.14 operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,7 +43,7 @@ def originalTopReader (hpath : M.LinePathWellFormed)
 
 theorem measurable_originalTopReader (hpath : M.LinePathWellFormed) :
     Measurable (originalTopReader (d := d) hpath) := by
-  exact measurable_pi_lambda _ fun line =>
+  exact Measurable.of_eval fun line =>
     (measurable_pi_apply (hpath.lineEnds.topEndOf line).1).comp measurable_fst
 
 /-- EVERY supplied terminal top configuration is read back under its

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudRepairPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudRepairPotential
 
 /-!
 # The original potential telescopes along the same actual lower execution
@@ -8,6 +10,8 @@ singleton of MAINUD (8) preserves the quantity. Reading the given traces
 therefore identifies the original lower-entry potential exactly with the
 33 count in their complete recorded elementary list. No run is reselected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ theorem p1218_mainud_lowerTrace_potential_eq_thirtyThree
         have two := M.card_eq_two_of_pieceIsThirtyThree pair
         omega
       simp only [List.countP_append, List.countP_cons, Nat.cast_add,
-        if_neg (show ¬ decide (M.PieceIsThirtyThree S {n}) = true by simpa using notPair)]
+        ite_eq_right (show ¬ decide (M.PieceIsThirtyThree S {n}) = true by simpa using notPair)]
       omega
 
 end Boltzmann.Molecule.RawIncidence

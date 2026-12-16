@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
 
 /-!
 # Literal free/fixed block charts for actual earlier-terminal prefixes
@@ -13,6 +15,8 @@ case its anchor is reconstructed from the same supplied complete free
 tuple. No independent boundary, atom-only index, omitted empty component,
 measure law, probability normalization, or integration interchange is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,14 +74,14 @@ def prefixCutFreeEquiv (d : ℕ) (terminal : TerminalComponent free) :
     funext earlier
     rfl
   measurable_toFun := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro earlier
     exact measurable_pi_apply (⟨Sum.inl earlier.val, earlier.property⟩ :
       {part : TerminalComponent (.cut selection free fixed) //
         terminalEquivFin (.cut selection free fixed) part <
           terminalEquivFin (.cut selection free fixed) (Sum.inl terminal)})
   measurable_invFun := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     rintro ⟨part, before⟩
     cases part with
     | inl part => exact measurable_pi_apply (⟨part, before⟩ :
@@ -136,14 +140,14 @@ def prefixCutFixedEquiv (d : ℕ) (terminal : TerminalComponent fixed) :
       rfl
   measurable_toFun := by
     apply Measurable.prodMk
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro part
       exact measurable_pi_apply
         (⟨Sum.inl part, free_before_fixed selection free fixed part terminal⟩ :
           {earlier : TerminalComponent (.cut selection free fixed) //
             terminalEquivFin (.cut selection free fixed) earlier <
               terminalEquivFin (.cut selection free fixed) (Sum.inr terminal)})
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro earlier
       exact measurable_pi_apply (⟨Sum.inr earlier.val,
         (inr_before_iff selection free fixed earlier.val terminal).mpr earlier.property⟩ :
@@ -151,7 +155,7 @@ def prefixCutFixedEquiv (d : ℕ) (terminal : TerminalComponent fixed) :
             terminalEquivFin (.cut selection free fixed) part <
               terminalEquivFin (.cut selection free fixed) (Sum.inr terminal)})
   measurable_invFun := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     rintro ⟨part, before⟩
     cases part with
     | inl part => exact (measurable_pi_apply part).comp measurable_fst

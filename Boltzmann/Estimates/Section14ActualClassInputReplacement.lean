@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SignedTreeInputReplacement
-import Boltzmann.Estimates.Section14ActualClassDiameterRate
+module
+
+public import Boltzmann.Estimates.Section14SignedTreeInputReplacement
+public import Boltzmann.Estimates.Section14ActualClassDiameterRate
 
 /-! # Equation (14.13): input replacement over the actual original tree classes -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

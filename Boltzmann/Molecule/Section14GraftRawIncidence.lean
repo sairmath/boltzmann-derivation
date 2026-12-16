@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14GraftBranchCarriers
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import Boltzmann.Molecule.Section14GraftBranchCarriers
+public import Mathlib.Data.Fintype.Sigma
 
 /-! # Proposition 14.4: literal root graft on two original tree branches
 
@@ -7,6 +9,8 @@ Add one C/O root and its four ports, retain both original branch carriers,
 and add the two root top edges. The two incoming branch particles stay
 distinct. No well-formedness or surjectivity certificate is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

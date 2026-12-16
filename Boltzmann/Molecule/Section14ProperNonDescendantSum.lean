@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RegularNonDescendantSum
+module
+
+public import Boltzmann.Molecule.Section14RegularNonDescendantSum
 
 /-!
 # The actual fixed-root non-descendant family in (14.4)
@@ -9,6 +11,8 @@ preserves this condition. Thus the actual regular integral sum cancels
 over this precise family, with one summand per original class. This is
 the non-descendant part needed when reindexing the leading T sum in (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

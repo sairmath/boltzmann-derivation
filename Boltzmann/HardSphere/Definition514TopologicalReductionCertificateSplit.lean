@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AmbientSummableIndicatorFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientSummableIndicatorFactorization
 
 /-!
 # Certificate-level split of the Definition-5.14 reduction proposition
@@ -22,6 +24,8 @@ fields still have to be transported.  This is an exact decomposition of the
 remaining semantic obstruction, not equation (5.59), equation (5.60), or
 Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

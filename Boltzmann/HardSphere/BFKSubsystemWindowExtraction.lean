@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKSubsystemFlight
-import Boltzmann.HardSphere.BFKSignedCollisionChain
+module
+
+public import Boltzmann.HardSphere.BFKSubsystemFlight
+public import Boltzmann.HardSphere.BFKSignedCollisionChain
 
 /-!
 # Physical extraction from an isolated finite-window subsystem
@@ -11,6 +13,8 @@ connected, so closed, open and either half-open interval are covered without
 changing endpoint conventions. Only cross-boundary collisions IN the chosen
 window are excluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem exists_subsystemPhysicalPath {d N : ℕ} {ε : ℝ} {γ : RawTrajectory 
     by_cases hk : k < s.card
     · rw [time_eq k hk]
       exact s.orderEmbOfFin_mem rfl ⟨k, hk⟩
-    · simp only [time, dif_neg hk]
+    · simp only [time, dite_eq_right hk]
       exact s.orderEmbOfFin_mem rfl ⟨0, positive⟩
   choose first second normal collision using fun k => (member k).2
   have gap (k : ℕ) (hk : k + 1 < s.card) (i : Fin S.card) :

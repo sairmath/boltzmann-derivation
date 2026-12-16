@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PenroseOperatorBridge
+module
+
+public import Boltzmann.HardSphere.PenroseOperatorBridge
 
 /-!
 # Nonnegative series through the unsigned associated operator
@@ -16,6 +18,8 @@ preimage-first order, after which nonnegative product summability justifies
 exchanging the two sums.  No continuity of an arbitrary `Module.End` and no
 additional analytic boundary are assumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

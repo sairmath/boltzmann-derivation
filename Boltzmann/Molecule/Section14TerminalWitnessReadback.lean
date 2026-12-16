@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalAtomPartition
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # Literal terminal labels for the Section 14 goodness witnesses
@@ -9,6 +11,8 @@ the same actual cut tree and complete-component restrictions. These are
 the labels needed to transport Definition 9.4's witnesses to the local
 estimates in (14.28). No native measure identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

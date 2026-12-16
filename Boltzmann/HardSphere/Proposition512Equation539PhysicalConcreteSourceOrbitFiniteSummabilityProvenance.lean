@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitAssembly
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorFiniteSummabilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitAssembly
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalGlobalActualErrorFiniteSummabilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance
 
 /-!
 # Concrete source-orbit assembly from finite class orbits
@@ -15,6 +17,8 @@ and the actual branch retains its source-tail-marginal bridge for every error
 class, physical support, and tail count.  No summability premise is added or
 stored separately by this constructor.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

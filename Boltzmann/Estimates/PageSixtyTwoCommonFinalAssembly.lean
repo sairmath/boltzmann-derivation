@@ -1,15 +1,17 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwo
-import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
-import Boltzmann.Estimates.PageSixtyTwoCorrelationError
-import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
-import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.GrandCanonical
-import Boltzmann.Statistical.SymmetricDensity
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwo
+public import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+public import Boltzmann.Estimates.PageSixtyTwoCorrelationError
+public import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
+public import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.GrandCanonical
+public import Boltzmann.Statistical.SymmetricDensity
 
 /-!
 # Representation-neutral final page-62 assembly
@@ -59,6 +61,8 @@ extension, analytic-input-record or closed-time-capstone migration, or
 aggregate-to-termwise implication, and proves neither Proposition 5.18 nor
 Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

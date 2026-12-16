@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateCrossingRootEquiv
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
 
 /-!
 # Definition 3.20(1b) for the equation-(5.88) candidate
@@ -17,6 +19,8 @@ representation bridge then quantifies over every physical candidate layer.
 No inherited-label kernel, cluster transport, or additional condition on
 the supplied sequence is required for this clause.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

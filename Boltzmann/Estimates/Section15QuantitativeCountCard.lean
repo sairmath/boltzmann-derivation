@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeCountCode
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountCode
 
 /-!
 # Section 15 count, step S4: cardinality of the reduced carrier
@@ -24,6 +26,8 @@ explicit numerical hypotheses on `q`.
 Nonclaims: no statement about Proposition 6.3, equation (3.20) or FRONT's
 carrier; the class-level count is assembled in the next module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -166,7 +170,7 @@ theorem kappaRoots_card_le
       ∏ k ∈ Finset.univ.erase (proposition72LastLayer ell), P ^ s k := by
     rw [Nat.card_pi, Finset.prod_subtype (p := fun k => k ≠ proposition72LastLayer ell)
       (Finset.univ.erase (proposition72LastLayer ell)) (fun k => by simp) (fun k => P ^ s k)]
-    exact Finset.prod_le_prod' fun k _ =>
+    exact Finset.prod_le_prod fun k _ =>
       proposition72RootSubsetChoices_card_le _ _ _ (codes.1 k.1).lines_card_le
   have topCount := proposition72RootSubsetChoices_card_le
     (codes.1 (proposition72LastLayer ell)).realized
@@ -196,7 +200,7 @@ theorem kappaCodeData_card_le :
     apply Nat.mul_le_mul (kappaRoots_card_le ell m R s P topEmpty codes)
     apply Nat.mul_le_mul
     · rw [Nat.card_pi]
-      apply Finset.prod_le_prod'
+      apply Finset.prod_le_prod
       intro boundary _
       exact (proposition72MatchingGraphChoices_card_le _ _ _).trans
         (Nat.pow_le_pow_left (Nat.mul_le_mul
@@ -306,7 +310,7 @@ private theorem product_power_budget {ι : Type*} (S : Finset ι)
     (∏ k ∈ S, factor k) ≤ q ^ (exponent * budget) := by
   calc
     (∏ k ∈ S, factor k) ≤ ∏ k ∈ S, q ^ (exponent * weight k) :=
-      Finset.prod_le_prod nonnegative individual
+      Finset.prod_le_prod₀ nonnegative individual
     _ = q ^ (exponent * ∑ k ∈ S, weight k) := by
       rw [Finset.prod_pow_eq_pow_sum, Finset.mul_sum]
     _ ≤ _ := pow_le_pow_right₀ large (Nat.mul_le_mul_left _ total)

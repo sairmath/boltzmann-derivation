@@ -1,6 +1,8 @@
-import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
-import Boltzmann.Main.Proposition61CoveredSubleadingPieceRates
-import Boltzmann.Main.Proposition61ActualCoveredLayerInduction
+module
+
+public import Boltzmann.Main.Section14CoveredSameRepresentativeStandingBound
+public import Boltzmann.Main.Proposition61CoveredSubleadingPieceRates
+public import Boltzmann.Main.Proposition61ActualCoveredLayerInduction
 
 /-!
 # The actual covered Proposition 6.1 closure modulo the two piece-rates
@@ -29,6 +31,8 @@ leading comparison's own; the two piece-rates are the only remaining
 obligations (upstream RATE). No numerical rate, no tail and no
 Proposition 6.1 closure is claimed without them.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

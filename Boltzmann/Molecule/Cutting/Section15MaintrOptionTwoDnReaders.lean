@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoFullReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoFullReaders
 
 /-!
 # Complete actual MAINTRDN Option 2 with indexed common-source readers
@@ -8,6 +10,8 @@ lower-seed preprocessing, componentwise UP, original-data core replay,
 free lower DOWN, and direct upper UP all retain their ordered readers.
 The actual complete input and all output data remain unreversed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,7 +82,6 @@ theorem section15MaintrDnOptionTwoReadResult_forget :
   dsimp only [Section15MacroSweepResult.dataFields]
   rw [section15Read_macro_transport_finish_outputs,
     section15Read_macro_transport_finish_residuals, section15Read_macro_transport_finish_remainder]
-  rfl
 
 end
 end Boltzmann.Molecule.MoleculeData

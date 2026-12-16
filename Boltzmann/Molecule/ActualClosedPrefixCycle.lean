@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualClosedPrefixConnection
-import Boltzmann.Molecule.ActualPrefixBondGraph
-import Boltzmann.Molecule.ActualPrefixLineGraph
-import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
-import Boltzmann.Molecule.ActualThinComponentOwner
+module
+
+public import Boltzmann.Molecule.ActualClosedPrefixConnection
+public import Boltzmann.Molecule.ActualPrefixBondGraph
+public import Boltzmann.Molecule.ActualPrefixLineGraph
+public import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
+public import Boltzmann.Molecule.ActualThinComponentOwner
 
 /-!
 # The PARTICULAR actual closed-prefix component carries the original cycle
@@ -14,6 +16,8 @@ line graph. Component subgraphs are compared before circuit rank is used.
 Every original line remains present. Positive rank supplies an actual
 incident selected atom; no anchor is chosen on an atom-free line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.Molecule.TrajectoryPieceTransport
+module
+
+public import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.Molecule.TrajectoryPieceTransport
 
 /-!
 # Retained original C-atom and physical-pair coordinates
@@ -22,6 +24,8 @@ terminal C-target; deleted O-descendants are not silently treated as already
 completed in the source. No regularity, whole-domain, fullness, positive-band,
 history, oracle or future-trajectory premise is required here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

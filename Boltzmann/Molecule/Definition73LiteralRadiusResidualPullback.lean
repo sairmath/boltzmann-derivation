@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
-import Boltzmann.Molecule.Definition73PrintedResidualDirac
-import Mathlib.Analysis.Calculus.FDeriv.Add
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
+public import Boltzmann.Molecule.Definition73PrintedResidualDirac
+public import Mathlib.Analysis.Calculus.FDeriv.Add
 
 /-!
 # Literal radius-minus-epsilon residual pullback
@@ -30,6 +32,8 @@ real diameters, dimensions and empty atom cases are retained. No chronological,
 physical, grazing, endpoint, arbitrary fixed-end, or full-paper Delta claim
 is made, and no new volume or measure normalization is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,15 +90,15 @@ theorem comap_dirac_definition73FixedBottomLiteralPrintedResidual
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) :
     (Measure.dirac (fun _ : M.Atom ↦ (0 : Definition73LocalPhaseTimeOutput d))).comap
-        ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+        ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
           (definition73FixedBottomLiteralPrintedResidual hpath presentations epsilon bottom)) =
       (Measure.dirac (fun _ : M.Atom ↦ ((0 : PhasePoint d × PhasePoint d), epsilon))).comap
-        ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+        ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
           (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)) := by
   let translation := definition73PrintedHistoryRadiusResidualMeasurableEquiv
     (M := M) (d := d) epsilon
   let original :=
-    (definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+    (definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
       (definition73FixedBottomPrintedResidual hpath presentations epsilon bottom)
   have horiginal : MeasurableEmbedding original :=
     measurableEmbedding_definition73FixedBottomPrintedResidual
@@ -129,7 +133,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_literal_pullback
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom →
           (M.Atom → Definition73LocalPhaseTimeOutput d))
         (((Measure.dirac (fun _ : M.Atom ↦ (0 : Definition73LocalPhaseTimeOutput d))).comap
-          ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+          ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
             (definition73FixedBottomLiteralPrintedResidual
               hpath presentations epsilon bottom))).withDensity
           (fun outputs ↦

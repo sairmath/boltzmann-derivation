@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFamilyRun
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeRestrictedFour
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFamilyRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeRestrictedFour
 
 /-!
 # Stage 3: the sharp Four bound for the original SELECT-family Run
@@ -10,6 +12,8 @@ seed through the genuine merge trace. A positive Four counter excludes
 all degree-three seeds, so disjoint positive parts inject into Y minus Z.
 The same original Run therefore has at most Y.card Fours.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

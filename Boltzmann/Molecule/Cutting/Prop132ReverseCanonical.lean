@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
-import Boltzmann.Molecule.Cutting.ToyReverseComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
+public import Boltzmann.Molecule.Cutting.ToyReverseComponents
 
 /-!
 # Original canonical UD geometry under general C/O reversal
@@ -9,6 +11,8 @@ Actual bond identities, undirected components, circuit ranks and degrees
 are preserved. The two C fixed-end conditions exchange as required by
 the original definition of canonical UD.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,7 +62,7 @@ private theorem c_form (S : Finset M.Atom) (p : M.Port)
   unfold portForm
   rw [M.toyReverse_segmentIntact]
   change (if _ then M.edgeForm (M.portEdge p) else if M.atomKind (M.portAtom p) = AtomKind.C then _ else _) = _
-  simp only [kind, if_true]
+  simp only [kind, ite_true]
 
 /-- The original lower no-C-bottom condition becomes no-C-top on the
 same atom carrier under direction reversal. -/

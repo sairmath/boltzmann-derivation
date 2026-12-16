@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
 
 /-!
 # A measurable good-step profile for one fixed actual cutting
@@ -10,6 +12,8 @@ have more steps than atoms. Each cell fixes all pointwise goodness truth
 values and the actual good count. This does not yet choose uniform
 Definition 9.4 existential witnesses on an entire cell.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -38,7 +42,7 @@ theorem q1217_actual_good_profile_cell_measurable {M : RawIncidence} {d : ℕ}
         M.IsGoodPiece step.val.1 step.val.2
           (q1217_actual_tally_splittingData (q1217PhysicalStateData D state) T)} := by
     ext state
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, q1217ActualGoodProfile,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, q1217ActualGoodProfile,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]
@@ -66,7 +70,7 @@ theorem q1217_actual_good_splitting_measurable {M : RawIncidence} {d : ℕ}
   have cell := q1217_actual_good_profile_cell_measurable D T ((Fintype.equivFin _).symm code)
   convert cell using 1
   ext state
-  exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply
+  exact (Fintype.equivFin _).eq_symm_apply.symm
 
 /-- The actual run laws give the exponential atom cost of the good-step
 classifier; no arbitrary all-tally family is enumerated. -/

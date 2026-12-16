@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+module
+
+public import Boltzmann.HardSphere.BFKRealTimeCollisionBound
 
 /-!
 # Real-time event uniqueness from the integer-starting suffixes
@@ -9,6 +11,8 @@ the ordered labels, normal and incoming endpoint values, so unordered-pair
 uniqueness on these suffixes implies uniqueness on the whole real line.
 No cardinality argument or extra physical certificate is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

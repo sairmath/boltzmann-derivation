@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97QualifiedGainLedger
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
-import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
-import Boltzmann.Estimates.Prop1217ActualWholeTallyGainCapacity
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop97WordRealization
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
-import Mathlib.Data.Finset.Card
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97QualifiedGainLedger
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+public import Boltzmann.Estimates.Prop97ActualWholeRecollisionRhoBudget
+public import Boltzmann.Estimates.Prop1217ActualWholeTallyGainCapacity
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop97WordRealization
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+public import Mathlib.Data.Finset.Card
 
 /-!
 # The actual gain-dominant producer from the shared source clauses
@@ -22,6 +24,8 @@ classification, the once-gain ledger and the root/EMPTY count. This proves
 the gain-dominant subbranch of that shared target, with no desired budget
 or invented family membership premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

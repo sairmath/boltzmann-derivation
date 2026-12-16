@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreCountsShapes
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsTerminal
-import Boltzmann.Molecule.Cutting.Section15TransUpTerminal
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreCountsShapes
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsTerminal
+public import Boltzmann.Molecule.Cutting.Section15TransUpTerminal
 
 /-!
 # Original MAINTRDN terminal boundary invariants and actual outputs
@@ -12,6 +14,8 @@ same saved ORIGINAL data: lower free-DOWN, then direct upper-UP.
 No terminal shape, output correspondence or physical goodness is assumed.
 These are complete-output atom shapes, not native empty-end counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

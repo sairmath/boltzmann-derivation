@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14CausalNearEnvelope
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+module
+
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
 
 /-!
 # The genuine leaf terminal reads its original complete component
@@ -12,6 +14,8 @@ reuses the proved component pullback/gluing square, retaining every phase
 and signed clock. It introduces neither a source law nor a fixed-fiber AE
 premise. The chronological prefix and B carrier will consume this reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

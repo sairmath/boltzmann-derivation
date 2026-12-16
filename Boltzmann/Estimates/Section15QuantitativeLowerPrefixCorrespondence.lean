@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixTransport
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerCut
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixTransport
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerCut
 
 /-!
 # Section 15, Case 1: every layer cut of `M<ℓ` is isomorphic to that of `M`
@@ -23,6 +25,8 @@ its restricted ports.
 
 Nonclaims: no clause of Definition 3.20 is stated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

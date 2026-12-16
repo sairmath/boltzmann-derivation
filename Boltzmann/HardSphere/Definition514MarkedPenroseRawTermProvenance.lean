@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseWeightFactorization
 
 /-!
 # Raw-term provenance for marked Penrose component averages
@@ -26,6 +28,8 @@ explicit field of the pointwise provenance package.  No unconditional claim
 that the normalized orbit average equals one selected representative term,
 and no claim of equation (5.61), is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -469,7 +473,7 @@ theorem definition514CanonicalSingleComponentClassAverage_eq_actualOrbitAverage
         epsilon fA cumulant z := by
   rw [definition514CanonicalMarkedEquation569ComponentClassAverage_some]
   rw [definition514CanonicalMarkedEquation569ComponentClasses_some]
-  simp only [if_pos]
+  simp only [ite_eq_left]
   change definition511FRemark513Average parameters ell 1
       provenance.rawTerm provenance.physicalInvariant
       (definition514CanonicalSingleDefinition511TClass marked root) = _
@@ -515,7 +519,7 @@ noncomputable def definition514MarkedRootConfigurationLabelEquiv
     funext label
     apply congrArg labelConfiguration
     apply Subtype.ext
-    rw [Equiv.apply_symm_apply]
+    simp only [Equiv.apply_symm_apply]
 
 /-- The explicit root-label chart is inverse to the equation-(5.42) pullback
 from literal root labels. -/

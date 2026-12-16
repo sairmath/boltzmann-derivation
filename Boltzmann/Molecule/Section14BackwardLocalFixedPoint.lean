@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ReverseLiveContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73ReverseLiveContactSupport
 
 /-!
 # Exact reverse mass at an actual Section 14 contact
@@ -10,6 +12,8 @@ as the Dirac measure at the original incoming state and signed time.
 This is the local step of the needed backward-prefix fixed-point proof.
 No new kernel or desired whole source/output equality is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

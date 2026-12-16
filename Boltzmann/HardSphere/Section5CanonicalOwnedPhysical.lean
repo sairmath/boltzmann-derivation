@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalOwnedInteractions
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPresentation
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOwnedInteractions
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPresentation
 
 /-!
 # Actual interaction of arbitrary owned edges under physical isomorphism
@@ -8,6 +10,8 @@ Canonical reconstruction already preserves every owned deleted edge. Read
 that existing theorem at the two actual edges of an arbitrary potential
 pair, including pairs outside the O-atom index.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

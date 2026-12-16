@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCShiftedSuffix
-import Mathlib.Probability.Kernel.Composition.CompMap
+module
+
+public import Boltzmann.Molecule.ActualTopCShiftedSuffix
+public import Mathlib.Probability.Kernel.Composition.CompMap
 
 /-!
 # Actual first-C complete suffix through the same free child
@@ -15,6 +17,8 @@ kernel itself before applying C2271's shifted actual append-fiber bridge.
 No compatibility or source equality is a premise. All future contact mass,
 mixed C/O steps, empty lines, signed times, and the complete test remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

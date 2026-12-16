@@ -1,5 +1,7 @@
-import Mathlib
-import Boltzmann.Basic.Definition16Sequences
+module
+
+public import Mathlib
+public import Boltzmann.Basic.Definition16Sequences
 
 /-!
 # M0 candidate interface for paper Theorem 1
@@ -15,6 +17,8 @@ old `concreteMainStatementModel` are compatibility interfaces, not that target.
 Neither the general paper solution class nor Theorem 1 itself is frozen or
 proved by introducing the repaired target.
 -/
+
+@[expose] public section
 
 namespace Boltzmann
 

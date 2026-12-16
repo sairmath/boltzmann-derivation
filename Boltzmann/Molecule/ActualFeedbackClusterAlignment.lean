@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCOnlyForestDeletion
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.ActualCOnlyForestDeletion
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Actual single-layer feedback selection and raw deleted-cluster budgets
@@ -27,6 +29,8 @@ Original-cycle reflection and the resulting original NoBondCycle result
 remain separate from this cluster-budget assembly.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ private theorem edgeLayerOwner_of_incident_C
   let line := data.exactLayerLineOfAtomOnLine h layer atom.1.1 atom.2
     (data.incidence.lineOfEdge edge) onLine
   have occurs : data.incidence.lineOfEdge edge ∈ data.layers.linesOccurringAt layer := line.2
-  rw [edgeLayerOwner, dif_pos occurs]
+  rw [edgeLayerOwner, dite_eq_left occurs]
   exact congrArg some (data.exactLayerClusterOfLine_eq_clusterOfCAtom h layer atom
     (data.incidence.lineOfEdge edge) onLine)
 

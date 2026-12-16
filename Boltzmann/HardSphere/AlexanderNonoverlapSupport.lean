@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
-import Boltzmann.HardSphere.AlexanderOneCollisionVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
+public import Boltzmann.HardSphere.AlexanderOneCollisionVolume
 
 /-!
 # Full support of actual nonoverlap volume
@@ -13,6 +15,8 @@ This supplies the density consequence of a conull finite-window domain. It
 does not make an arbitrary conull set open or residual, and it does not
 construct the still-required collision quotient charts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
-import Boltzmann.HardSphere.Section5TopologicalAllowedRelabel
-import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
+public import Boltzmann.HardSphere.Section5TopologicalAllowedRelabel
+public import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
 
 /-!
 # The complete actual retained Penrose operator under nonroot relabeling
@@ -10,6 +12,8 @@ relabelled on their own physical particle subset. Every original AL-prime
 factor is recomputed on the relabelled full base and its actual selected
 forest. No weight, factor or raw-fiber covariance is supplied as a premise.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

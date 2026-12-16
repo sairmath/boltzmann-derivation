@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1215ThinSelectedGoodBondCore
-import Boltzmann.Estimates.Prop1215OriginalSelectorFreePrefix
-import Boltzmann.Estimates.Prop1215OriginalSelectorStrongCleanup
-import Boltzmann.Estimates.Prop1215OriginalSelectorCountedCleanup
-import Boltzmann.Estimates.Prop1215ActualBoundaryGoodBondSurvival
-import Boltzmann.Estimates.Prop1215ActualBoundaryGoodDensity
-import Boltzmann.Estimates.Prop1215OriginalSelectionDenseCleanup
+module
+
+public import Boltzmann.Estimates.Prop1215ThinSelectedGoodBondCore
+public import Boltzmann.Estimates.Prop1215OriginalSelectorFreePrefix
+public import Boltzmann.Estimates.Prop1215OriginalSelectorStrongCleanup
+public import Boltzmann.Estimates.Prop1215OriginalSelectorCountedCleanup
+public import Boltzmann.Estimates.Prop1215ActualBoundaryGoodBondSurvival
+public import Boltzmann.Estimates.Prop1215ActualBoundaryGoodDensity
+public import Boltzmann.Estimates.Prop1215OriginalSelectionDenseCleanup
 
 /-!
 # The actual Option 1 cleanup from the thin counting inputs
@@ -15,6 +17,8 @@ attachment is an explicit geometric input, supplied by the actual half Y
 lemma at the caller. The original S3 family from the thin counting core
 survives this same cleanup with its printed eight-tenths density.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

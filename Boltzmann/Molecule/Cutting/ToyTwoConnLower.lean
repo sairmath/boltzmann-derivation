@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnOrder
-import Boltzmann.Molecule.Cutting.ToyComponentCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnOrder
+public import Boltzmann.Molecule.Cutting.ToyComponentCount
 
 /-!
 # Model III: lower-phase state invariant
@@ -9,6 +11,8 @@ tree, this controls each surviving lower degree. Upper atoms already removed
 have no surviving lower child, so the lower degree comparison restores them
 explicitly before applying the existing connected-cut theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

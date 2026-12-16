@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14DownFixedCreator
+module
+
+public import Boltzmann.Molecule.Section14DownFixedCreator
 
 /-!
 # Actual paper input supplies a chronological free-end creator
@@ -7,6 +9,8 @@ The first-pair trace and its new fixed port are produced from the original
 physical input. Locate a prior three-piece and the exact free port whose
 ov-segment supplies that fixed port. No creator is assumed as input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

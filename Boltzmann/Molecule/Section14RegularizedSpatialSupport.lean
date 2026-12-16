@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentRecoveredSource
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.Section14OriginalTreeSpatialSupport
 
 /-!
 # Original spatial localization on the actual regularized Section 14 law
@@ -11,6 +13,8 @@ to that integral, retaining the original strict D and velocity cutoff.
 The original support theorem requires no tree or recollision-zero premise;
 none is added here. The later pointwise cutting estimate remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
-import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedMeasure
 
 /-!
 # Whole-domain time injectivity for the actual full regular associated measure
@@ -23,6 +25,8 @@ lowest layer, nonnegative-time substitution, probability normalization,
 physical-indicator equality, grazing removal, governing/flow oracle,
 Proposition 7.5 or Theorem 1 conclusion is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

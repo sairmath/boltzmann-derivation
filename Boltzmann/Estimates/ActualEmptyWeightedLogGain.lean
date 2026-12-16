@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
-import Boltzmann.Estimates.ActualSupportLogPowers
+module
+
+public import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
 
 /-!
 # The original empty-end near/far logarithmic gain
@@ -27,6 +29,8 @@ equivalence of the overlapping boundary clauses in the printed weight,
 ambient-to-collision AE transfer, unrestricted Delta, or complete
 Proposition 9.2 or Section 6 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

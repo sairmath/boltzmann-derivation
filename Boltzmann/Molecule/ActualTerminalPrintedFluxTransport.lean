@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalResidualTransport
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Boltzmann.Molecule.ActualTerminalResidualTransport
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Printed-flux transport for the actual complete-tree complement
@@ -14,6 +16,8 @@ for the SAME test, not an added or asserted universal integrability fact.
 This supplies the actual joint-profile consumer. It does not assert a
 separately fixed classical conditional kernel or complete P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,7 +55,7 @@ private theorem radial_integral_and_integrable (epsilon : ℝ)
   let mu : Measure Z := volume
   let subtypeMeasure : Measure stratum :=
     Measure.comap (Subtype.val : stratum → Z) (mu.withDensity jacobian)
-  let forward : stratum → Z := stratum.restrict residual
+  let forward : stratum → Z := stratum.domRestrict residual
   have measurableStratum : MeasurableSet stratum :=
     measurableSet_strictStratum tree schedule presentations bottom
   have measurableResidual : Measurable residual :=
@@ -184,7 +188,7 @@ theorem integral_and_integrable_tree_printedFlux
       ((definition73FixedBottomRadialJacobianProduct wf.linePathWellFormed presentations bottom output)⁻¹ *
         definition73FixedBottomPrintedFluxProduct wf.linePathWellFormed presentations epsilon bottom output).toReal *
         q output else 0) = density z * q (decoded z)
-    rw [if_pos member, inverse]
+    rw [ite_eq_left member, inverse]
   have cancelDensity (z : Z) (strict : z ∈ stratum) :
       (jacobian z).toReal * density z = (flux z).toReal := by
     have positiveFinite := definition73FixedBottomRadialJacobianProduct_pos_ne_top
@@ -227,7 +231,7 @@ theorem integral_and_integrable_tree_printedFlux
         ((definition73FixedBottomRadialJacobianProduct wf.linePathWellFormed presentations bottom output)⁻¹ *
           definition73FixedBottomPrintedFluxProduct wf.linePathWellFormed presentations epsilon bottom output).toReal *
           q output else 0) = 0
-      exact if_neg notFullImage
+      exact ite_eq_right notFullImage
     exact mul_eq_zero_of_right (kernel r) zero
   have transport := radial_integral_and_integrable tree schedule presentations
     epsilon bottom target

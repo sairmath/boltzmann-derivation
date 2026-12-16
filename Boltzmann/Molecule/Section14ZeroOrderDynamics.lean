@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ZeroOrderCarriers
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
+module
+
+public import Boltzmann.Molecule.Section14ZeroOrderCarriers
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
 
 /-!
 # The original prescribed flow of a zero-order leading molecule
@@ -12,6 +14,8 @@ transport. Its actual flow fiber has exactly one element, namely inverse
 free transport. These are the physical flow facts needed for the zero-order
 input in (14.6), without changing the original prescription predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

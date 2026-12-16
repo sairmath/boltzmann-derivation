@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Definition511Average
-import Boltzmann.Molecule.Remark513NormalizedOrbit
+module
+
+public import Boltzmann.HardSphere.Remark513Definition511Average
+public import Boltzmann.Molecule.Remark513NormalizedOrbit
 
 /-!
 # Per-class orbit factor in equations (5.65)--(5.66)
@@ -16,6 +18,8 @@ in both (5.65) and (5.66).  It does not yet enumerate disjoint allocations
 of an ambient non-root label set among components, multiply the identities
 over a component family, or prove (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BolToL1
-import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
-import Boltzmann.Main.ConcreteModel
+module
+
+public import Boltzmann.Estimates.BolToL1
+public import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+public import Boltzmann.Main.ConcreteModel
 
 /-!
 # Conditional initial close-union bound for the Proposition-5.18 route
@@ -34,6 +36,8 @@ accepts that fixed logarithmic power and the resulting cardinality comparison
 explicitly.  It proves neither Proposition 5.18 nor a cumulant, forest,
 zero-time correlation, or `ZeroTimeCorrelationBound` estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

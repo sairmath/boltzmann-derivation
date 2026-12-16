@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToySortedRods
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedRods
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # Free flight between actual affine ghost crossings
@@ -12,6 +14,8 @@ permutation-constancy assumption. Consequently the concrete sorted-rank path
 satisfies the original free-flight and piecewise-affine trajectory predicates.
 No collision admissibility or associated molecule reduction is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

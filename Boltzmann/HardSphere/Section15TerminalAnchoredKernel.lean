@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15TerminalAnchoredSequence
+module
+
+public import Boltzmann.HardSphere.Section15TerminalAnchoredSequence
 
 /-!
 # The constructed exceptional sequence has the exact real label kernel
@@ -16,6 +18,8 @@ terminal physical names stay fixed. This resolves the structural kernel
 obligation after explicit lower-boundary reindexing, not its integral or
 summation-index transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

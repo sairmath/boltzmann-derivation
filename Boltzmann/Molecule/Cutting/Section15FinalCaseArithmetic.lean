@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmeticConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmeticConstants
 
 /-!
 # Pure numerical checks for the final four cases of Proposition 15.1
@@ -9,6 +11,8 @@ integer dimension. No symbol denotes a native classification, output
 count, physical trajectory, or assumed cutting conclusion. These scalar
 implications do not construct the operation sequence or close15.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

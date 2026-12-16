@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BolLocalizationShift
-import Boltzmann.Estimates.CollisionDisplacementTail
-import Boltzmann.Estimates.DyadicDisplacementShell
+module
+
+public import Boltzmann.Estimates.BolLocalizationShift
+public import Boltzmann.Estimates.CollisionDisplacementTail
+public import Boltzmann.Estimates.DyadicDisplacementShell
 
 /-!
 # Actual one-density collision-kernel localization
@@ -21,6 +23,8 @@ The base displacement shell contributes the explicit factor exp(theta),
 where theta = c/(8*T), cancelling its dyadic n=0 Gaussian. Positive shells
 use the actual fixed-shell Gaussian tail with that same theta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

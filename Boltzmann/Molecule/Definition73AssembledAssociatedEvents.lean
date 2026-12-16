@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLocalDomain
-import Boltzmann.Molecule.Definition73AssembledCollisionOccurrences
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLocalDomain
+public import Boltzmann.Molecule.Definition73AssembledCollisionOccurrences
 
 /-!
 # Actual associated atom events of the inverse-clock assembled trajectory
@@ -26,6 +28,8 @@ a prescribed governing rule, a physical indicator, the printed minus
 input-weight bridge, or Proposition 7.5. No positivity of the lowest layer
 or dimension bound is needed for this event-carrier construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

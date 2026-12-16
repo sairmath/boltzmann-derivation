@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualGlobalThinAssembly
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Estimates.ActualGlobalThinAssembly
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # Actual selected O deletion supplies the thin-band source on its SAME target
@@ -12,6 +14,8 @@ parent-convexity fact needed by the outer Option 1 composition. The empty
 further-deletion set names the already constructed N; it is not an erasure
 model for the original molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

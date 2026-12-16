@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72TruncationPrimitiveRecovery
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationPrimitiveRecovery
 
 /-!
 # Original truncation line and port incidence recovery
@@ -8,6 +10,8 @@ shown to commute on their ORIGINAL raw owners. The proof reuses the exact
 finite cut names and every local raw-incidence square; it does not infer
 edge identity from a line identity or from a total cardinality.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818TerminalPeelingIntegral
+module
+
+public import Boltzmann.Molecule.Definition818TerminalPeelingIntegral
 
 /-!
 # Exhaustion of the actual terminal-peeling remainder
@@ -20,6 +22,8 @@ This is exhaustion for the constructed terminal-peeling sequence only,
 not arbitrary selected-set cutting or all of Proposition 8.18. The count
 theorem itself needs neither all-C nor a fixed-end orientation hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ theorem terminalPeelingRemainder_succ (fuel : ℕ)
         (generalCutOutputData data wellFormed {schedule.atomAt last} false)
         (generalCutOutputData_wellFormed data wellFormed {schedule.atomAt last} false)
         (terminalOutputSchedule data wellFormed schedule last false) := by
-  rw [terminalPeelingRemainder, dif_pos nonempty]
+  rw [terminalPeelingRemainder, dite_eq_left nonempty]
 
 /-- Empty input preserves its entire actual data and schedule for every
 fuel, including all empty lines; only cutting has stopped. -/
@@ -82,7 +86,7 @@ theorem terminalPeelingRemainder_of_empty (fuel : ℕ)
   | zero => rfl
   | succ fuel =>
       have notNonempty : ¬ 0 < data.incidence.atomCount := by omega
-      rw [terminalPeelingRemainder, dif_neg notNonempty]
+      rw [terminalPeelingRemainder, dite_eq_right notNonempty]
 
 /-- Exact atom count of the constructed actual remainder, proved using
 the genuine finite carrier of every next fixed output. -/
@@ -98,7 +102,7 @@ theorem terminalPeelingRemainder_atomCount (fuel : ℕ) :
   | succ fuel inductionHypothesis =>
       intro data wellFormed schedule
       by_cases nonempty : 0 < data.incidence.atomCount
-      · rw [terminalPeelingRemainder, dif_pos nonempty]
+      · rw [terminalPeelingRemainder, dite_eq_left nonempty]
         let last : Fin data.incidence.atomCount :=
           ⟨data.incidence.atomCount - 1, by omega⟩
         have hlast : last.val + 1 = data.incidence.atomCount := by
@@ -111,7 +115,7 @@ theorem terminalPeelingRemainder_atomCount (fuel : ℕ) :
         rw [inductionHypothesis, terminalFixed_atomCount data wellFormed schedule last hlast]
         dsimp only [last]
         omega
-      · rw [terminalPeelingRemainder, dif_neg nonempty]
+      · rw [terminalPeelingRemainder, dite_eq_right nonempty]
         change data.incidence.atomCount = data.incidence.atomCount - (fuel + 1)
         omega
 
@@ -179,8 +183,8 @@ theorem terminalPeelingIntegral_remainder_transition {d : ℕ} (fuel : ℕ)
               (terminalFreeFixedTop data wellFormed schedule last hlast fixed)) := by
   dsimp only
   constructor
-  · rw [terminalPeelingRemainder, dif_pos nonempty]
-  · rw [terminalPeelingIntegral, dif_pos nonempty]
+  · rw [terminalPeelingRemainder, dite_eq_left nonempty]
+  · rw [terminalPeelingIntegral, dite_eq_left nonempty]
 
 end
 

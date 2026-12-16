@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorMarkedHistoryIntegral
-import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorMarkedHistoryIntegral
+public import Boltzmann.HardSphere.Section5FullSourcePaperHistoryGeometricReadback
 
 /-!
 # The actual exceptional terminal consumes its original regular PAPER history
@@ -13,6 +15,8 @@ retains every original nonroot coordinate and may be infinite.
 This is the necessary joint terminal step. Identification with the appended
 structural whole-Q product is a separate coordinate readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -146,7 +150,7 @@ private def previousRead (input : Configuration d (M retained).data.incidence.li
   fun label => input ((((M retained).labels.linesLabeledByEquiv previous included).symm label).1.val)
 
 private theorem previousRead_quasiMeasurePreserving :
-    Measure.QuasiMeasurePreserving (previousRead (d := d) retained previous included) volume volume := by
+    MeasureTheory.QuasiMeasurePreserving (previousRead (d := d) retained previous included) volume volume := by
   let selected := fun k : Fin (M retained).data.incidence.lineCount => (M retained).labels ⟨k⟩ ∈ previous
   let names : {label : ℕ // label ∈ previous} ≃ {k : Fin (M retained).data.incidence.lineCount // selected k} :=
     { toFun := fun label => ⟨(((M retained).labels.linesLabeledByEquiv previous included).symm label).1.val,
@@ -168,7 +172,7 @@ private theorem previousRead_quasiMeasurePreserving :
       ((volume : Measure Selected).prod (volume : Measure Rest)) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Fin (M retained).data.incidence.lineCount => PhasePoint d)
-      (fun _ => (volume : Measure (PhasePoint d))) selected using 1 <;> rfl
+      (fun _ => (volume : Measure (PhasePoint d))) selected using 1
   let chart : Selected ≃ᵐ LabelConfiguration d previous :=
     MeasurableEquiv.piCongrLeft (fun _ : {label : ℕ // label ∈ previous} => PhasePoint d) names.symm
   have chartMP : MeasurePreserving chart := volume_measurePreserving_piCongrLeft _ names.symm
@@ -243,7 +247,7 @@ private theorem terminal_native_comparison :
       geometric (previousRead retained previous included input.1, input.2)
   have inputRead := MeasureTheory.QuasiMeasurePreserving.prodMap
     (previousRead_quasiMeasurePreserving (d := d) retained previous included)
-    (Measure.QuasiMeasurePreserving.id (volume : Measure R))
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
   have inputGood := inputRead.ae
     ((prior_comparison two retained previous included choice full hd positive tau fA boundary).mono (fun _ read => read.2))
   have null : volume ((fun input : Configuration d (M retained).data.incidence.lineCount × R =>
@@ -370,7 +374,7 @@ theorem fullErrorSourcePreviousRead_quasiMeasurePreserving
       (parameters := parameters.definition57ParametersAt ell))
     (H : Finset ℕ)
     (included : H ⊆ (fullErrorRetainedOneLayer retained).molecule.labels.labelSet) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun input : Configuration d (fullErrorRetainedOneLayer retained).molecule.data.incidence.lineCount =>
         fun label : {label : ℕ // label ∈ H} =>
           input ((((fullErrorRetainedOneLayer retained).molecule.labels.linesLabeledByEquiv H included).symm label).1.val))

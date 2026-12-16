@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 
 /-!
 # Section 13.5: an unbroken good UD connection stays good
@@ -30,6 +32,8 @@ broken connections to cut atoms remain separate obligations.  This file
 proves retention and its finite-set count; it does not prove Proposition
 12.18 or remove a consumer's `hobl`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

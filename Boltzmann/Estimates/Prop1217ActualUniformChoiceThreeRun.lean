@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformStrongPairPorts
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceThreeRun
 
 /-!
 # Choice3 on one entire original physical cell
@@ -10,6 +12,8 @@ whole image. Run the existing arbitrary-support Choice3 algorithm and
 replay its SAME tally on the original component. The completed selected
 layer provides the original Gamma loss for this literal Run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -460,10 +464,10 @@ private theorem up_components {M : RawIncidence} (T : M.proposition1217Tally)
       obtain ⟨st, A⟩ := entry
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty rest, List.map_cons,
-          upRunPieces, if_neg empty, ih]
+          upRunPieces, ite_eq_right empty, ih]
 
 
 private theorem uniform_component_numeric

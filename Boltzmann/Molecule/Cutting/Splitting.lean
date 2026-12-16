@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Cut
+module
+
+public import Boltzmann.Molecule.Cutting.Cut
 
 /-!
 # Definitions 8.9 and 8.10: splitting into sub-cases and operation sequences
@@ -83,6 +85,8 @@ sequence, a cutting sequence included; `IsCuttingSequence` therefore conjoins
 the ordering condition with the absence of splittings, and the absence of
 splittings alone does not imply it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

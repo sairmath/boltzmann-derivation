@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Finite numerical caps in the exact source family
@@ -9,6 +11,8 @@ existing actual layer, component and cluster functions, including every
 line-based cluster. It does not assert any structural clause or a toy
 cutting conclusion from those numerical caps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

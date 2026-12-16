@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
-import Boltzmann.Molecule.InitialGainTruncationRepresentative
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalStatement
+public import Boltzmann.Molecule.InitialGainTruncationRepresentative
 
 /-!
 # Section 15 tree, file 9: the actual truncation predicate as the literal pair
@@ -18,6 +20,8 @@ which produce main's predicate, use them.
 Nonclaims: the bridge is a restatement; nothing about the removal is proved
 here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

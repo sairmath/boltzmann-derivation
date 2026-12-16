@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeCounts
-import Mathlib.Data.List.NodupEquivFin
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeCounts
+public import Mathlib.Data.List.NodupEquivFin
 
 /-!
 # Same-reader weak-good counts under ordered insertion and support restriction
@@ -12,6 +14,8 @@ applies when actual component-empty residual leaves are inserted at their
 correct positions in a cut tree; their emptiness is not needed for this
 lower-bound monotonicity itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

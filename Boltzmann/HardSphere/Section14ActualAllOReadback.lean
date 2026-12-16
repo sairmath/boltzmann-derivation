@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.HardSphere.ParticleInitialFreeFlight
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
-import Boltzmann.HardSphere.AlexanderSignedTransfer
-import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.HardSphere.ParticleInitialFreeFlight
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
+public import Boltzmann.HardSphere.AlexanderSignedTransfer
+public import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # The genuine all-O geometric source in native coordinates
@@ -19,6 +21,8 @@ Both forward-null image laws then identify the actual output raw fiber
 before every signed input. This is the all-O source used by the signed
 native marginal; its complete physical multiplier is retained there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

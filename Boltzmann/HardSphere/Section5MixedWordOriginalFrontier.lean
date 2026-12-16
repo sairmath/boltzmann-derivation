@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5MixedChronologicalPrefix
-import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
-import Boltzmann.Molecule.Definition73ScheduledFrontierInput
+module
+
+public import Boltzmann.HardSphere.Section5MixedChronologicalPrefix
+public import Boltzmann.Molecule.AssociatedReductionStrictPastFrontierReader
+public import Boltzmann.Molecule.Definition73ScheduledFrontierInput
 
 /-!
 # The original C frontier supplies every mixed-prefix state
@@ -10,6 +12,8 @@ tuple therefore uses the existing scheduled frontier of the original
 actual reduction, including its original absolute clock. C events use
 the original serial update; O events leave this tuple unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

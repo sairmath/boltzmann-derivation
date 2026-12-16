@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalPhysicalFluxSource
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
+module
+
+public import Boltzmann.Molecule.ActualTerminalPhysicalFluxSource
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
 
 /-!
 # Original physical flux dominates the same unweighted retained trace input
@@ -12,6 +14,8 @@ regular-contact indicator. No zero-density sector is cancelled or assigned
 an unweighted source equality. Current kept kernels and epsilon factors
 retain their existing order, and only selected angles are terminal-named.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -185,7 +189,7 @@ theorem exists_original_le_terminal_unweighted_physicalFlux
   have hProduct : Measurable physicalProduct :=
     measurable_originalProduct (selectedOriginalAtoms selection) presentations d epsilon
   have hRegular : MeasurableSet regular := by
-    simp only [regular, Set.setOf_forall]
+    simp only [regular, Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
   let good : Set (ℝ≥0∞ × Raw) :=

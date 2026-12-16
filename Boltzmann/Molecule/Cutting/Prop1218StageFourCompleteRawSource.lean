@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
-import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedRawCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedRawCleanup
 
 /-!
 # Source-generated Stage 4 and detached cleanup without phase premises
@@ -10,6 +12,8 @@ Definition 13.12 geometry and numerical (13.20) bounds. Original-D piece
 goodness can be proved after literal replay; no replacement D or native
 weak-count-zero assumption enters this geometric execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

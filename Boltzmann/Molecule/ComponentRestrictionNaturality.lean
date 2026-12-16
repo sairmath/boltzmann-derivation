@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
 
 /-!
 # Naturality of canonical complete-component restrictions
@@ -16,6 +18,8 @@ canonical naming equivalences.  It preserves every primitive incidence
 field, atom and line layers, unordered initial-link endpoints, and every
 physical particle label.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Isomorphisms of finite undirected multigraphs
@@ -9,6 +11,8 @@ appropriate carrier-exact notion of isomorphism: equivalences on vertices
 and edge identities whose endpoint maps commute.  Parallel edges and loops
 are therefore preserved rather than collapsed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

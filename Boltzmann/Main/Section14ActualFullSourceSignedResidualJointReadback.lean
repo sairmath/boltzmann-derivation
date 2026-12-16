@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualFullSourceSignedRegularJointReadback
-import Boltzmann.Main.Section14ActualFullSourceLeadingResidualJointMajorant
+module
+
+public import Boltzmann.Main.Section14ActualFullSourceSignedRegularJointReadback
+public import Boltzmann.Main.Section14ActualFullSourceLeadingResidualJointMajorant
 
 /-!
 # The genuine signed residual of each original full-F permutation slot
@@ -16,6 +18,8 @@ with the original epsilon factor outside once. The leading class consumer
 then uses the proved contact majorant before paying its error-class budget;
 no orbit constancy, second average, or vanishing residual is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

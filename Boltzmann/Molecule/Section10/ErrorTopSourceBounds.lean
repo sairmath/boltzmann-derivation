@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutFQualification
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+module
+
+public import Boltzmann.HardSphere.LayerCutFQualification
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 
 /-!
 # The error top-layer bounds from the actual single-layer source
@@ -22,6 +24,8 @@ bare Definition-3.20 error membership supplies one. No core predicate is
 changed, and no trajectory certificate or numerical bound is taken as a
 new hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

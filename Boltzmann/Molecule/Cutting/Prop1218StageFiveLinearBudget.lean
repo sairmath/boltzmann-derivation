@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemoteCapacity
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCensus
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePositivePair
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoContactBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemoteCapacity
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCensus
+public import Boltzmann.Molecule.Cutting.Prop1218StageFivePositivePair
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoContactBudget
 
 /-!
 # Aggregate actual pair bound for the original upper region
@@ -11,6 +13,8 @@ the original good-component count by twice the actual 33A count plus four.
 The positive branch and the linear branch both refer to the same given
 upper Run. Contacts, capacity and numerical budgets are derived internally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

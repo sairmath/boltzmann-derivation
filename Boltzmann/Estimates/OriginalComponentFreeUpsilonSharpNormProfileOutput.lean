@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OriginalComponentFreeUpsilonAllSerialCasesSignedOutput
-import Boltzmann.Molecule.Definition73OriginalTwoAtomSharpBoundaryProfileLimit
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Estimates.OriginalComponentFreeUpsilonAllSerialCasesSignedOutput
+public import Boltzmann.Molecule.Definition73OriginalTwoAtomSharpBoundaryProfileLimit
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Original component own-norm profile output at every printed exponent
@@ -25,6 +27,8 @@ No ambient-AE restriction to a singular measure is used. No supplied
 source/density/nullity/profile premise, arbitrary discontinuous-input
 profile theorem, every-fixed physical trace or full P9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

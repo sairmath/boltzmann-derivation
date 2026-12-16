@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # The initial-link majorant of a qualified PLUS source
@@ -37,6 +39,8 @@ Every statement holds for `0 < ε ≤ 1`; no constant depends on the link set.
 No goodness reading, no node transfer and no integral bound is proved here:
 the majorant is a pointwise statement about the source's link factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -180,7 +184,7 @@ theorem le_linkMajorant_of_relation {epsilon : ℝ} (positive : 0 < epsilon) (sm
     value ≤ linkMajorant d epsilon separation := by
   rcases relation with ⟨close, rfl⟩ | ⟨_, rfl⟩
   · unfold linkMajorant
-    rw [if_pos (close.trans (epsilon_le_nearThreshold positive small))]
+    rw [ite_eq_left (close.trans (epsilon_le_nearThreshold positive small))]
   · rw [farFactor_eq_farThreshold]
     exact farThreshold_le_linkMajorant positive small separation
 
@@ -196,10 +200,10 @@ private theorem prod_univ_le_prod_subset {ι : Type*} [Fintype ι] (f g : ι →
         (Finset.prod_sdiff (Finset.subset_univ A)).symm
     _ ≤ 1 * ∏ i ∈ A, f i :=
         mul_le_mul_of_nonneg_right
-          (Finset.prod_le_one (fun i _ => nonneg i) (fun i _ => le_one i))
+          (Finset.prod_le_one₀ (fun i _ => nonneg i) (fun i _ => le_one i))
           (Finset.prod_nonneg fun i _ => nonneg i)
     _ = ∏ i ∈ A, f i := one_mul _
-    _ ≤ ∏ i ∈ A, g i := Finset.prod_le_prod (fun i _ => nonneg i) dominated
+    _ ≤ ∏ i ∈ A, g i := Finset.prod_le_prod₀ (fun i _ => nonneg i) dominated
 
 /-- **The link factor of a qualified source is at most the product of the
 majorants of any set of its links**, in both families. The links outside `A`

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessInvariant
-import Boltzmann.Molecule.Cutting.Section15Select2RankMonotone
-import Boltzmann.Molecule.Section15ClosureRankUpper
-import Boltzmann.Molecule.Cutting.SegmentCount
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessInvariant
+public import Boltzmann.Molecule.Cutting.Section15Select2RankMonotone
+public import Boltzmann.Molecule.Section15ClosureRankUpper
+public import Boltzmann.Molecule.Cutting.SegmentCount
 
 /-!
 # Section 15: the genuine top-bond charge for preprocessing
@@ -14,6 +16,8 @@ ports of `Z₀` inject into internal bonds of `Z₀` or the two bottom ports per
 original seed atom. Original induced rank monotonicity gives the printed
 bound `|Z₀| ≤ ρ(A) + 2|X₀⁺(A)|` without assuming that bound or parent closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

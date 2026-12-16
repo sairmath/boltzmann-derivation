@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessOriginalSplit
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCost
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessOriginalSplit
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCost
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 
 /-!
 # Paying the original primitive-port pre-split count
@@ -16,6 +18,8 @@ original corrected rho and the same C12. The threshold is fixed before
 the epsilon-bearing parameter record, and the zero-atom source is handled
 from its genuine port count. This pays this pre-split, not the whole word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

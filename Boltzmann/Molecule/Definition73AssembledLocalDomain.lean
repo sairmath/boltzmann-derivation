@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledAdmissibility
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.Molecule.Definition73AssembledAdmissibility
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Original-domain assembly in the actual local associated clock
@@ -27,6 +29,8 @@ time-domain invariance, maximal-piece equivalence, prescribed governing
 rule, physical indicator, input-weight identification or Proposition 7.5
 claim is made. All original labels, edges and empty lines are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72RealTruncationCounting
-import Boltzmann.Molecule.FiniteEnumerationOfFinite
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationCounting
+public import Boltzmann.Molecule.FiniteEnumerationOfFinite
 
 /-!
 # Finite original real truncation root fibers without fixing size and rho
@@ -9,6 +11,8 @@ entire literal-root quotient injects into the finite bounded union of the
 already proved original fixed-size/rho fibers. No rounded strict trigger,
 legacy natural-cap family or new raw-data encoding is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

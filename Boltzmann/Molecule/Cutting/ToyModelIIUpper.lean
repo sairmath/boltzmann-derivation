@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCrossEffects
-import Boltzmann.Molecule.Cutting.ToyMainElementary
-import Boltzmann.Molecule.Cutting.ToyThreeCompOne
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCrossEffects
+public import Boltzmann.Molecule.Cutting.ToyMainElementary
+public import Boltzmann.Molecule.Cutting.ToyThreeCompOne
 
 /-!
 # Model II: the upper carrier after the initial free cut of the lower layer
@@ -9,6 +11,8 @@ The original crossing atoms are exactly the degree-three atoms in the
 remaining upper carrier. Each crossing atom has one actual lower neighbor;
 removing all other lower atoms leaves its degree unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

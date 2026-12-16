@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
-import Boltzmann.Molecule.ActualNormalCCarriers
-import Boltzmann.Molecule.ActualNormalThreeFixedFamily
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
-import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeed
+public import Boltzmann.Molecule.ActualNormalCCarriers
+public import Boltzmann.Molecule.ActualNormalThreeFixedFamily
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.MixedFixedRootCompositionDisjoint
+public import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Original bottom energy along the actual guarded prefix
@@ -21,6 +23,8 @@ head/state HEq transports it through the original guarded prefix.
 Consumer: HUB's same-original-Q Gaussian payment on the actual suffix.
 The original state, physical epsilon and prefix guard are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

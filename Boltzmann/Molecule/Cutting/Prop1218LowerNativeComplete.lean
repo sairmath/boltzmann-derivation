@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeFinish
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeFinish
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeBudget
 
 /-!
 # Original source budget and physical data for the actual complete free MD
@@ -9,6 +11,8 @@ The literal component injection pays every actual Four from the original
 lower full-component number at U.state. The same prescribed physical D
 proves goodness of every actual 33B; the actual 44 count is zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

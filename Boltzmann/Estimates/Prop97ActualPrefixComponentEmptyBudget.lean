@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.ActualRefiningPrefixCount
-import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.Cutting.Prop123Components
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.ActualRefiningPrefixCount
+public import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.Cutting.Prop123Components
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Original complete-component and EMPTY budget for an actual deletion prefix
@@ -19,6 +21,8 @@ original qualified family, never from the current target.
 This is the original-root predecessor for the UP Four/EMPTY ledger. It does
 not bound fragments of an arbitrary later free cut or complete Proposition 9.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,7 +114,7 @@ private theorem edgeTag_incidence (data : MoleculeData) (wf : data.WellFormed)
   obtain ⟨port, _, _, attached⟩ := (data.incidence.edgeAtAtomOnSide_iff _ _ _).mp incidence
   have nonempty := (data.incidence.edge_ne_emptyEnd_iff_exists_port
     wf.linePathWellFormed edge).mpr ⟨port, attached⟩
-  simp only [edgeTag, dif_neg nonempty]
+  simp only [edgeTag, dite_eq_right nonempty]
   exact congrArg Sum.inl
     (incident_atoms_same data wf (edgePort_incidence data wf edge nonempty) incidence)
 
@@ -148,7 +152,7 @@ private def completeComponentEquiv (data : MoleculeData) (wf : data.WellFormed) 
           (data.incidence.bottomPortPair wf.atomsHaveTwoBottomPorts atom.1).first_mem)
     | inr edge =>
         change edgeTag data wf edge.1 = Sum.inr edge
-        simp only [edgeTag, dif_pos ((data.incidence.mem_emptyEndEdges edge.1).mp edge.2)]
+        simp only [edgeTag, dite_eq_left ((data.incidence.mem_emptyEndEdges edge.1).mp edge.2)]
   right_inv component := by
     refine Quotient.inductionOn component ?_
     intro edge
@@ -157,8 +161,8 @@ private def completeComponentEquiv (data : MoleculeData) (wf : data.WellFormed) 
       | Sum.inr empty => data.incidence.moleculeComponentOfEdge empty.1) =
         data.incidence.moleculeComponentOfEdge edge
     by_cases empty : data.incidence.edgeForm edge = .emptyEnd
-    · simp only [edgeTag, dif_pos empty]
-    · simp only [edgeTag, dif_neg empty]
+    · simp only [edgeTag, dite_eq_left empty]
+    · simp only [edgeTag, dite_eq_right empty]
       exact (data.incidence.moleculeComponentOfEdge_eq_componentOfAtom_of_incidence
         wf.atomsHaveTwoBottomPorts _ _ edge (edgePort_incidence data wf edge empty)).symm
 

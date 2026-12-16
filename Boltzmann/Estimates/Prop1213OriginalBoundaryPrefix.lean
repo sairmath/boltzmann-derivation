@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213OriginalBoundarySource
-import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalBoundarySource
+public import Boltzmann.Estimates.Prop1218ActualPrefixLinkReader
 
 /-!
 # Original H0 and full Definition 7.1 rho through the same actual O-prefix
@@ -9,6 +11,8 @@ identity. Their line reader is the SAME surgery line equivalence used for
 positive physical crossings. Thus H0, the full boundary family and the
 original rho including s0 transport exactly, without a replacement source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

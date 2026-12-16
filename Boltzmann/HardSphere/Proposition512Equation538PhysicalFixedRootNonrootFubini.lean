@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
 
 /-!
 # Fixed-root physical non-root Fubini for equation (5.38)
@@ -28,6 +30,8 @@ operator coherence with the selected sector, and integrability of the
 source integrand.  None of those facts, and no coverage or full-flow premise,
 is inferred here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCCrossBottomJointAngular
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCCrossBottomJointAngular
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # The original cross-bottom C/C normalization in the actual whole source
@@ -18,6 +20,8 @@ This is the normalized whole-source identity, not a prescribed mixed-fixed
 trace or physical Delta law. Nonnegative tests and their integrals may
 be infinite; the cancellation involves only finite positive radius factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

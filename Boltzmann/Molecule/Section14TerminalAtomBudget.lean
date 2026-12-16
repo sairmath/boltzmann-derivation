@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # Actual Section 14 terminals have atoms and are counted by original atoms
@@ -12,6 +14,8 @@ atom. The actual atom-partition equivalence gives an injection back into
 the original atom carrier. Consumer: unselected-terminal factors in
 (14.28)/P6.1; no empty-phase volume is normalized or silently omitted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

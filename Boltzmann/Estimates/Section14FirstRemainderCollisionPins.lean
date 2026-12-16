@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutAllFixedSource
-import Boltzmann.Estimates.Section14FirstCutComplementVolume
-import Boltzmann.Estimates.Section14FirstCutFrozenLines
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Estimates.Section14FirstCutAllFixedSource
+public import Boltzmann.Estimates.Section14FirstCutComplementVolume
+public import Boltzmann.Estimates.Section14FirstCutFrozenLines
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # The concrete first remainder retains its fixed-bottom input at a C step
@@ -14,6 +16,8 @@ therefore avoid these pure-O fixed-bottom fragments. This is the necessary
 source pin for the continued physical 14.28 cut, with the original signed
 clock and all unmodified live coordinates retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ private theorem measurableSet_step_fixed_bottom
     MeasurableSet {step : ℝ × Definition73LinePhaseConfiguration d (R) |
       ∀ edge : Definition73FixedEdge (R), (R).IsBottomEnd edge.val →
         step.2 ((R).lineOfEdge edge.val) = fixed edge} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply MeasurableSet.iInter

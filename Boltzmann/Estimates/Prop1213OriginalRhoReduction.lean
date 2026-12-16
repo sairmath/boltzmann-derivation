@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
 
 /-!
 # Reduction 1 on the existing full original rho, including s0
@@ -9,6 +11,8 @@ reduction implies this one, but no converse is asserted. At boundary zero
 the printed (12.23) exponent is zero; its exact arithmetic scope is stated
 explicitly instead of reusing an invalid positive-only geometric sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

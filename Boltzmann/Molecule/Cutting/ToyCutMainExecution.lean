@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMacro
-import Boltzmann.Molecule.Cutting.ToyCutStateTransition
-import Boltzmann.Molecule.Cutting.ToyCutInitialState
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMacro
+public import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+public import Boltzmann.Molecule.Cutting.ToyCutInitialState
 
 /-!
 # Actual macro-first execution along original main actions
@@ -12,6 +14,8 @@ remainder. The returned final correspondence identifies the actual final
 atoms with the original surviving carrier. This does not yet prove the
 shape or goodness of every emitted molecule or the Model I filter counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -53,11 +57,8 @@ def toyCutMainActions (M : RawIncidence) (hC : M.IsCMolecule)
       let later := M.toyCutMainActions hC (S \ op.atoms) branch.2 branchWF.2 nextMap rest
       { outputs := branch.1 ++ later.outputs
         remainder := later.remainder
-        outputsWellFormed := by
-          intro output hm
-          rcases List.mem_append.mp hm with hm | hm
-          · exact branchWF.1 output hm
-          · exact later.outputsWellFormed output hm
+        outputsWellFormed := fun output hm =>
+          (List.mem_append.mp hm).elim (branchWF.1 output) (later.outputsWellFormed output)
         remainderWellFormed := later.remainderWellFormed
         stateMap := later.stateMap }
 termination_by ops.length

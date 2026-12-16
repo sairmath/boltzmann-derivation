@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+module
+
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
 
 /-!
 # Finite integral of the canonical-`H0` `f^A(0)` cumulant majorant
@@ -48,6 +50,8 @@ not prove equation (5.71), complete equation (5.82), Proposition 5.18, a
 zero-time epsilon rate, or Theorem 1.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Main
 
 open Boltzmann.Combinatorics Boltzmann.Estimates Boltzmann.Kinetic
@@ -81,7 +85,7 @@ private theorem equation579InitialLinkFactor_le_one
     (z : Boltzmann.Configuration d molecule.incidence.lineCount) :
     initialLinkFactor wellFormed labels boundary epsilon z ≤ 1 := by
   unfold initialLinkFactor
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro link _
     exact (initialLinkDistanceFactor_pos (boundary link) hepsilon).le
   · intro link _
@@ -174,7 +178,7 @@ private theorem
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     exact equation579InitialLinkFactor_le_one
       (family H1 F hH0).moleculeWellFormed
       (family H1 F hH0).labels (family H1 F hH0).boundary
@@ -208,7 +212,7 @@ theorem
   apply Finset.sum_le_sum
   intro H0 hH0
   have hnonempty : H0.1.Nonempty := (Finset.mem_filter.mp hH0).2
-  rw [equation579AllH0FAZeroCumulantMoleculeMajorant, dif_pos hnonempty]
+  rw [equation579AllH0FAZeroCumulantMoleculeMajorant, dite_eq_left hnonempty]
   unfold equation579H0FAZeroCumulantMoleculeMajorant
     equation579H0FAZeroRealTensor
   rw [← mul_assoc,

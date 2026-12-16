@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # Actual temporal cut line carriers and both exact adjacency relations
@@ -10,6 +12,8 @@ Both whole-layer adjacency and retained-C adjacency are reflected and
 preserved through actual named atoms and original AtomOnLine witnesses.
 No F qualification, component equivalence or target certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

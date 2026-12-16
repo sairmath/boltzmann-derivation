@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualAtomFreeWeight
-import Boltzmann.HardSphere.Section14ActualAtomFreeReadback
+module
+
+public import Boltzmann.HardSphere.Section14ActualAtomFreeWeight
+public import Boltzmann.HardSphere.Section14ActualAtomFreeReadback
 
 /-!
 # The complete actual atom-free native operator
@@ -9,6 +11,8 @@ the output conull readback has been proved for every input. The native
 weight law is then pulled back by the measure-preserving inverse free
 shear. This is the operator producer used by the zero-atom orbit row.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualUnreachedInitialLines
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUnreachedInitialLines
 
 /-!
 # Pay the literal linked-partner debt on the same actual prefix
@@ -14,6 +16,8 @@ give the exact total component growth. Summing over all physical layers
 charges each actual O deletion once. No top Clause D, complete ExactIsF
 membership, endpoint budget, tally, or physical splitting data is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

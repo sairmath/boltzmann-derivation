@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93CrossTopReflectedReadbacks
-import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
-import Boltzmann.Molecule.Definition93ActualCrossBottomZetaSeparation
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+module
+
+public import Boltzmann.Molecule.Definition93CrossTopReflectedReadbacks
+public import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
+public import Boltzmann.Molecule.Definition93ActualCrossBottomZetaSeparation
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
 
 /-!
 # SAME original cross-top support on the reflected native incidence fiber
@@ -26,6 +28,8 @@ There is no transformed support, contact/AE, source-law, finiteness,
 conditional-fiber or gain premise. Arbitrary signed clocks, real upsilon
 and real R are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

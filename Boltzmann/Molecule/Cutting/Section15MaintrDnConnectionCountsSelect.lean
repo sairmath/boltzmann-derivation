@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCore
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCore
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCounts
 
 /-!
 # Exact original selected-union size for MAINTRDN
@@ -10,6 +12,8 @@ are counted. Only the control degree-two cleanup is reversed. No equality
 of independently chosen SELECT2 outputs, final size bound, or physical Y1
 is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

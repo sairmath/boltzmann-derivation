@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentFixedPartition
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentFixedPartition
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
 
 /-!
 # Literal retained original fixed edges through actual cut trees
@@ -20,6 +22,8 @@ premise is used. This is retained-edge routing, not a specified new-copy
 creation theorem, the singleton-lowest-C printed-bottom identification,
 or a native singular composition law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

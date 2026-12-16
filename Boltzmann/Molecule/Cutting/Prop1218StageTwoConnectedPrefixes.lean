@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSelectionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSelectionGraph
 
 /-!
 # Induction through connected finite prefixes
@@ -13,6 +15,8 @@ proposition. It constructs no molecule execution or cutting trace. Its
 intended application computes a whole-state endpoint potential through
 virtual singleton deletions without replacing the original execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

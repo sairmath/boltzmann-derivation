@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualComponentTwoAndBond
-import Boltzmann.Estimates.Prop1217ActualComponentSingletonShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualComponentTwoAndBond
+public import Boltzmann.Estimates.Prop1217ActualComponentSingletonShapes
 
 /-!
 # Construct the actual complete component of a ThirtyThreeA leaf
@@ -11,6 +13,8 @@ retains them all. Its whole paired shape, including the intermediate Two
 erase, is then constructed from exact component readers. Empty source
 components remain untouched outside that chosen atom-bearing component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

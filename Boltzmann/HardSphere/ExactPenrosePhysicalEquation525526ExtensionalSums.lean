@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSums
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSums
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Sums
 
 /-!
 # Paper-facing composite strict reindexing for equations (5.25)--(5.26)
@@ -13,6 +15,8 @@ Both bijection boundaries and both term-compatibility obligations remain
 explicit.  The result precedes the later Definition-3.3 quotient and
 non-root-label averaging.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

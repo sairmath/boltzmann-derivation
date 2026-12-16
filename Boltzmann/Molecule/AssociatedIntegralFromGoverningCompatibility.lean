@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
-import Boltzmann.Molecule.AssociatedIntegralConvergenceNaturality
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
+public import Boltzmann.Molecule.AssociatedIntegralConvergenceNaturality
 
 /-!
 # Actual associated integrals from governing compatibility and target uniqueness
@@ -20,6 +22,8 @@ stored charts, all-point target well-definedness and source convergence
 remain explicit inputs. This does not construct physical oracle compatibility
 or uniqueness, infer all-point facts from AE facts, or prove weighted (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

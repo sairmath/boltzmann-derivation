@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73DisjointTwoStepLiveInputs
-import Boltzmann.Molecule.Definition73GrowingLiveKernelSquare
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition73DisjointTwoStepLiveInputs
+public import Boltzmann.Molecule.Definition73GrowingLiveKernelSquare
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Actual two-output law at a fixed growing-history input
@@ -24,6 +26,8 @@ phases and earlier time slots remain in the growing carrier. No contact,
 regularity, chronological order, time injectivity, dimension/radius sign,
 normalization, absolute continuity, time-nullity or physical claim is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndBound
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndBound
 
 /-!
 # A near/far weighted bound on the actual single-empty-end source
@@ -22,6 +24,8 @@ original inverse epsilon factor for every real epsilon and every natural
 dimension. There is no ambient-AE transfer to a collision source, no
 logarithmic corollary, and no complete Proposition 9.2 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -125,7 +129,7 @@ theorem lintegral_integrable_and_abs_associatedIntegral_le
     fun phase => chart.symm (seed phase)
   have seedMeasurable : Measurable seed :=
     measurable_definition73BottomSeed.comp
-      (measurable_pi_lambda _ (fun _ => measurable_id))
+      (Measurable.of_eval (fun _ => measurable_id))
   have decodeMeasurable : Measurable decode := chart.symm.measurable.comp seedMeasurable
   have sourceMap : mu = (volume : Measure (PhasePoint d)).map decode := by
     calc
@@ -168,7 +172,7 @@ theorem lintegral_integrable_and_abs_associatedIntegral_le
       · have closeNorm : ‖phase.1 - externalCenter‖ ≤ nearRadius := by
           simpa only [near, Metric.mem_closedBall, dist_eq_norm] using close
         have weightedRead : weighted (decode phase) = Q (decode phase) := by
-          simp only [weighted, W, readback, if_pos closeNorm, one_mul]
+          simp only [weighted, W, readback, ite_eq_left closeNorm, one_mul]
         have insideNear : phase ∈ nearBox := ⟨close, supported.2⟩
         have insideSupport : phase ∈ supportBox := supported
         rw [weightedRead]
@@ -181,7 +185,7 @@ theorem lintegral_integrable_and_abs_associatedIntegral_le
       · have farNorm : ¬‖phase.1 - externalCenter‖ ≤ nearRadius := by
           simpa only [near, Metric.mem_closedBall, dist_eq_norm] using close
         have weightedRead : weighted (decode phase) = farWeight * Q (decode phase) := by
-          simp only [weighted, W, readback, if_neg farNorm]
+          simp only [weighted, W, readback, ite_eq_right farNorm]
         have outsideNear : phase ∉ nearBox := fun inside => close inside.1
         have insideSupport : phase ∈ supportBox := supported
         rw [weightedRead, abs_mul, abs_of_nonneg ha]

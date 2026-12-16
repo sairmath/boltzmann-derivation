@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132TwoConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132TwoConnections
 
 /-!
 # Definition 13.1(1): actual finite crowded-segment preprocessing
@@ -9,6 +11,8 @@ cut. The relation records that segment, that atom and the actual successive
 states. Cardinal descent constructs a terminal trace; no terminal bound is
 an input. The real threshold permits the paper's exact A = 32*upsilon^(-2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionInitialGain
-import Boltzmann.Molecule.Cutting.InitialGainAllocation
-import Boltzmann.Estimates.Prop1217ActualInheritedSupportEntry
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionInitialGain
+public import Boltzmann.Molecule.Cutting.InitialGainAllocation
+public import Boltzmann.Estimates.Prop1217ActualInheritedSupportEntry
 
 /-!
 # Initial gains on the actual Proposition 12.17 free/fixed cut
@@ -12,6 +14,8 @@ no mark. The physical phase reader is the existing reader of the very same
 inherited end. This is scalar and identity transport, not an assumed
 integral bound or a replacement for the remaining support-count producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation587OriginalBoundaryIndependence
-import Boltzmann.HardSphere.Equation587OriginalRecursiveWeightNaturality
-import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
-import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalBoundaryIndependence
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveWeightNaturality
+public import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
+public import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
 
 /-!
 # Full original section and fiber naturality with fixed boundary families
@@ -12,6 +14,8 @@ Thus the existing whole source sums and complete actual fiber weights are
 AE independent of representative sections, with no per-choice convention
 left in the statement. Every original preimage and coefficient is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

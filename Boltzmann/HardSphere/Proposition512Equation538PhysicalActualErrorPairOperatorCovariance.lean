@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel
 
 /-!
 # Pair-operator covariance below actual-error normalization
@@ -17,6 +19,8 @@ residual: this module does not prove the covariance itself.  In particular,
 no aggregate equality is used to infer a termwise statement, and no
 independent equivalence of discarded-complement fibers is assumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

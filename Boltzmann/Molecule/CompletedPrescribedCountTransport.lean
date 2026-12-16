@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
 
 /-!
 # Exact particle-count transport of complete prescribed geometry
@@ -9,6 +11,8 @@ every event clock and maximal piece retains its original physical owner.
 The equality is later derived from the actual source-piece line carrier.
 No target geometry, history equality or choice of relabeling is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
-import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordClosedReduction
+public import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # A genuine prescribed history witness at an exact positive grid endpoint
@@ -26,6 +28,8 @@ no separate zero-time construction, nongrid witness, whole-molecule uniqueness, 
 source-measurability or almost-everywhere assertion.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -43,7 +47,7 @@ private theorem canonicalGrid_prescribedLayerTimeWindow
       layerTimeWindow tau layer := by
   rw [associatedTransportTime_eq_reductionHorizon_of_ellLo_eq_one firstLayer]
   by_cases earlier : layer.1 < data.layers.bounds.ellHi
-  · simp only [prescribedLayerTimeWindow, earlier, if_pos]
+  · simp only [prescribedLayerTimeWindow, earlier, ite_eq_left]
   · have last : layer.1 = data.layers.bounds.ellHi :=
       le_antisymm (AtomLayer.le_upper layer) (le_of_not_gt earlier)
     simp only [prescribedLayerTimeWindow,

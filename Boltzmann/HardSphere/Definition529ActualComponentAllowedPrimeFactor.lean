@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
-import Boltzmann.HardSphere.SameLabelPairInteractionExistence
-import Boltzmann.HardSphere.ReductionWitnessComparison
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentEndpointPresentation
+public import Boltzmann.HardSphere.SameLabelPairInteractionExistence
+public import Boltzmann.HardSphere.ReductionWitnessComparison
 
 /-!
 # Actual owner-local factors of the original allowed-prime indices
@@ -22,6 +24,8 @@ not construct an independently selected local AL-prime boundary, identify
 the certified overlap-order factor, prescribe a local flow, or prove a full
 operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -229,9 +233,9 @@ private theorem actualAllowedInteraction_exists_context
     by_cases hfirst : realization.allowedPrimeFirstClusterEvent index z0
     · by_cases hsecond : realization.allowedPrimeSecondClusterEvent index z0
       · refine ⟨realization.interactionContext z0 index hfirst hsecond, ?_⟩
-        simpa only [allowedPrimeInteraction, dif_pos hfirst, dif_pos hsecond] using interaction
-      · simp only [allowedPrimeInteraction, dif_pos hfirst, dif_neg hsecond] at interaction
-    · simp only [allowedPrimeInteraction, dif_neg hfirst] at interaction
+        simpa only [allowedPrimeInteraction, dite_eq_left hfirst, dite_eq_left hsecond] using interaction
+      · simp only [allowedPrimeInteraction, dite_eq_left hfirst, dite_eq_right hsecond] at interaction
+    · simp only [allowedPrimeInteraction, dite_eq_right hfirst] at interaction
   · rintro ⟨context, interaction⟩
     have hfirst : realization.allowedPrimeFirstClusterEvent index z0 :=
       ⟨context.firstReduction⟩
@@ -241,7 +245,7 @@ private theorem actualAllowedInteraction_exists_context
       (definition57FixedInteractionContext_edgeInteraction_iff context
         (realization.interactionContext z0 index hfirst hsecond)
         (OriginalPair).firstEdge (OriginalPair).secondEdge).mp interaction
-    simpa only [allowedPrimeInteraction, dif_pos hfirst, dif_pos hsecond]
+    simpa only [allowedPrimeInteraction, dite_eq_left hfirst, dite_eq_left hsecond]
       using selectedInteraction
 
 private theorem actualAllowedPair_interaction_transport

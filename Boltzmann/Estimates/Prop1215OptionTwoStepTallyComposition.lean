@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualCutNoExceptional
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentStep
+module
+
+public import Boltzmann.Estimates.Prop1215ActualCutNoExceptional
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentStep
 
 /-!
 # Compose one actual Option 2 component with its exact retained output
@@ -9,6 +11,8 @@ free decision the component itself is replayed first. The supplied native
 component and retained-output tallies give one original complete tally,
 with additive Four cost and no exceptional pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

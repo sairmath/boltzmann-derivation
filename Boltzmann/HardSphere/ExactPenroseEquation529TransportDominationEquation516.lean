@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529TransportDomination
-import Boltzmann.HardSphere.Lemma59Equation516
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529TransportDomination
+public import Boltzmann.HardSphere.Lemma59Equation516
 
 /-!
 # Equation (5.12) with the right-hand side of (5.16)
@@ -18,6 +20,8 @@ The paper identifies that right-hand side with `1_M`.  That identification is
 the only step separating this statement from the printed (5.12); it is not
 made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

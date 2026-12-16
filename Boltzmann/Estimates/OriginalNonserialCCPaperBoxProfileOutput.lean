@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalNonserialCCSharpNormProfileOutput
-import Boltzmann.Molecule.OriginalSharpCompactExtension
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCSharpNormProfileOutput
+public import Boltzmann.Molecule.OriginalSharpCompactExtension
 
 /-!
 # Original paper-box sharp profile output with its own input norm
@@ -22,6 +24,8 @@ Only the strict-time indicator may be discontinuous; arbitrary physical
 input/profile limits, every-fixed fibers and unrestricted Delta remain
 outside this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCyclePaths
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCyclePaths
 
 /-!
 # Closing a cycle across two disjoint layer regions
@@ -9,6 +11,8 @@ on the distinct second line. These paths avoid the first bond by either
 layer separation or original line ownership, so they close a cycle in its
 actual ambient component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

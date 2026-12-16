@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualFourComponentFullCarriers
-import Boltzmann.Molecule.FixedEndMarkEndpoints
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualFourComponentFullCarriers
+public import Boltzmann.Molecule.FixedEndMarkEndpoints
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # The actual whole-{44} fixed carrier after marking the two free ends
@@ -19,6 +21,8 @@ This is a carrier/volume theorem. Admissibility of the selected free ends,
 the marked {33A} shape, singular-source disintegration and the inner
 estimate are separate. No arbitrary singular fiber is inferred here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
-import Boltzmann.Molecule.Definition93ActualThirtyThreeAWeightedMarginalAC
-import Mathlib.Probability.Kernel.Disintegration.Integral
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeAWeightedMarginalAC
+public import Mathlib.Probability.Kernel.Disintegration.Integral
+public import Mathlib.Probability.Kernel.WithDensity
 
 /-!
 # A genuine ALL-fixed joint kernel for an actual complete 33A component
@@ -18,6 +20,8 @@ infinities are removed only on proved native-volume null sets for FINITE
 summands. This is the actual component's integrated native joint law; it
 does not identify a correlated ancestor boundary or a canonical fixed tail.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

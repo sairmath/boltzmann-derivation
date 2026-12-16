@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14PaperOrderCutoff
+module
+
+public import Boltzmann.Estimates.Section14PaperOrderCutoff
 
 /-! # P14.5: the actual real cutoff absorbs the original geometric tail -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

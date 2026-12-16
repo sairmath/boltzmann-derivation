@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomIntegrationEdges
-import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomIntegrationEdges
+public import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
 
 /-!
 # Proposition 7.5: retained-port phase readers after smallest-O deletion
@@ -17,6 +19,8 @@ any target atom presentation. They do not assert that an arbitrary chosen
 source presentation equals that transported presentation, identify atom
 kernels, transport physical trajectories, or prove (7.13)--(7.16).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
-import Boltzmann.HardSphere.Section5PhysicalCreatedCarrierConstruction
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
-import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
+module
+
+public import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
+public import Boltzmann.HardSphere.Section5PhysicalCreatedCarrierConstruction
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+public import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 
 /-!
 # Original component caps of a physically created source's C target
@@ -13,6 +15,8 @@ C target with that base. The caps therefore hold for the canonical target
 before any trajectories or support are chosen. Original particle counts,
 parallel collision edges and integer recollision ranks are retained.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.BolLocalizationMultiplicity
-import Boltzmann.Estimates.DyadicGaussianSummability
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
-import Mathlib.Topology.Algebra.InfiniteSum.NatInt
+module
+
+public import Boltzmann.Estimates.BolLocalizationMultiplicity
+public import Boltzmann.Estimates.DyadicGaussianSummability
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 
 /-!
 # Auxiliary exponentially weighted lattice localization
@@ -17,6 +19,8 @@ weighted convolution bound with their actual finite multiplicity. There
 is no covering, density regularity, time evolution, or unweighted-sum
 finiteness premise in these statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

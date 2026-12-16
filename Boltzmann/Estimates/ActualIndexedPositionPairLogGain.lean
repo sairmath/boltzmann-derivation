@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualPositionPairLogGain
-import Boltzmann.Estimates.ActualCPositionPairLogGain
-import Boltzmann.Estimates.ActualOCrossPositionPairLogGain
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import Boltzmann.Estimates.ActualPositionPairLogGain
+public import Boltzmann.Estimates.ActualCPositionPairLogGain
+public import Boltzmann.Estimates.ActualOCrossPositionPairLogGain
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Canonically indexed original position-pair logarithmic gain
@@ -28,6 +30,8 @@ literal one-fixed-bottom setting with the existing bottom-shape premise;
 other fixed orientations, ambient essential-supremum transfer,
 unrestricted Delta and complete Proposition 9.2 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

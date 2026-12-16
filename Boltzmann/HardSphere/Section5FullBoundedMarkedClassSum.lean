@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
-import Boltzmann.HardSphere.Definition514MarkedOrbitSumNaturalityLocal
+module
+
+public import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
+public import Boltzmann.HardSphere.Definition514MarkedOrbitSumNaturalityLocal
 
 /-!
 # The full-bounded weights on the original marked class carrier
@@ -17,6 +19,8 @@ absolute weights are supported on full classes. It introduces no claim that
 the physical recurrence has already been identified with this family, no
 iteration formula, and no equality with the multi-layer exact-F sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

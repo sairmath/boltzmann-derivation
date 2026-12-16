@@ -1,5 +1,7 @@
-import Boltzmann.Main.AllVelocitySpatialRepresentative
-import Boltzmann.Estimates.MeasurableSpatialRepresentative
+module
+
+public import Boltzmann.Main.AllVelocitySpatialRepresentative
+public import Boltzmann.Estimates.MeasurableSpatialRepresentative
 
 /-!
 # Joint measurability of the all-velocity spatial representative
@@ -20,6 +22,8 @@ assertion is imposed, and no product-AE event replaces the individual
 slice equalities. The original exceptional point values are not identified.
 No density equation, ordinary norm bound, or propagation is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

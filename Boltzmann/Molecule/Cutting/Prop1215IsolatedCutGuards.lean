@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedGeometry
-import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
 
 /-!
 # The isolated cut supplies both guards for the closing sweep
@@ -11,6 +13,8 @@ isolated too. Thus removing the isolated selection creates no new bottom
 fixed end at a surviving lower atom. The upper-or-Y zone is disjoint from
 the isolated selection, and its source segment closure preserves noTop.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

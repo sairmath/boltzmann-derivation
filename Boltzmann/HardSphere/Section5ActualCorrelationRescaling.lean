@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedActualCorrelationSeries
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
+module
+
+public import Boltzmann.HardSphere.Section5RetainedActualCorrelationSeries
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
 
 /-!
 # The exact original epsilon factor after the actual tail-series collapse
@@ -8,6 +10,8 @@ Reuse the paper-root physical isomorphism and the existing scalar
 prefactor identity. The actual regular and full chronological error
 series therefore carry exactly the associated-integral factor of (5.32).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

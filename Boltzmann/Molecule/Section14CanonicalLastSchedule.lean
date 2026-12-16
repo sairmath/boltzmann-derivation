@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CanonicalShapeTransport
-import Boltzmann.Molecule.Section14LastAtomSchedule
+module
+
+public import Boltzmann.Molecule.Section14CanonicalShapeTransport
+public import Boltzmann.Molecule.Section14LastAtomSchedule
 
 /-!
 # Proposition 14.2: an isomorphism-natural last-atom schedule
@@ -11,6 +13,8 @@ for corresponding original atoms. Thus schedule indices commute with
 original root-label isomorphisms and remain unchanged by C/O twists.
 No schedule equality or representation-independent integral is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

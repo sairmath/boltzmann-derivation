@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Exact all-edge regular-state transport under incidence isomorphism
@@ -14,6 +16,8 @@ The associated-integral conclusions are regular-only and integrate all
 bottom ends. No unrestricted Delta, physical-prescription or full
 Proposition 7.5 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,7 +143,7 @@ theorem mem_definition73RegularContactStateSet_transport_iff
       state ∈ presentation.definition73RegularContactStateSet epsilon := by
   have phases := iso.definition73TransportAtomBranchPresentation_phasePairs presentation state
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, phases.1, phases.2,
+    Set.mem_ofPred_eq, phases.1, phases.2,
     iso.definition73RealStateMeasurableEquiv_time, iso.atomKind_map]
 
 /-- Any independently chosen genuine target presentation family defines

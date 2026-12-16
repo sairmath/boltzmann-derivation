@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Estimates.Section14TerminalThreeReadback
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Estimates.Section14TerminalThreeReadback
 
 /-!
 # Native Three bounds for the original reassembled Section 14 input
@@ -11,6 +13,8 @@ this terminal. Integrability, signed bounds and normalized absolute lower
 integral bounds are transferred to that original input. No complete
 ancestor-source cut composition is assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualDenseOwnedChargeFamily
-import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
+module
+
+public import Boltzmann.Estimates.Prop1217ActualDenseOwnedChargeFamily
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneHeadStrongGeometry
 
 /-!
 # The singleton dense family with linked original physical ports
@@ -15,6 +17,8 @@ additional field is the necessary input to the actual Choice1 physical
 pair consumer; the existing Choice3 port input follows from its public
 projection. No general restriction or integral conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

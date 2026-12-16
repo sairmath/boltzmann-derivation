@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 
 /-!
 # Terminal-to-initial particle-cap range for Proposition 5.18
@@ -26,6 +28,8 @@ prove the logarithmic range or a Proposition-5.18 cumulant estimate; identify
 `H` with a particular `Q0`, `H0`, or `H1` from the paper's expansion; or
 establish any forest, analytic, correlation, or zero-time bound.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

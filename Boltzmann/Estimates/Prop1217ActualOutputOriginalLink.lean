@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
 
 /-!
 # Actual free or fixed internal links read their exact original identity
@@ -10,6 +12,8 @@ such a native link through that restriction, keeping its same original
 unordered endpoint pair and physical phase pair. No new link identity,
 replacement coordinate, regularity or near-distance premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

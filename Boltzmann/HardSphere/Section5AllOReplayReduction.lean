@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5AssembledReplayIdentification
-import Boltzmann.Molecule.AssociatedReductionClosedHistoryTransport
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
-import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
-import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AssembledReplayIdentification
+public import Boltzmann.Molecule.AssociatedReductionClosedHistoryTransport
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+public import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralBottomWeight
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionIntegral
 
 /-!
 # The original mixed reduction on the actual all-O selected replay
@@ -24,6 +26,8 @@ conull set before all original time events for actual mixed reduction
 support. No fixed-end integral, geometric Footnote-6 oracle identity or
 full Proposition 3.25 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

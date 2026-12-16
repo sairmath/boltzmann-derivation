@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # Original degrees and Two shape for actual later standalone pieces
@@ -10,6 +12,8 @@ singleton also retains the original shape: the C-fixed-side condition is
 transported through the proved actual port correspondence and later
 C-fixed law, while original regularity handles the O condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

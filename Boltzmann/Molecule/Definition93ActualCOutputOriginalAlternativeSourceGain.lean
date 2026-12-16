@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedWeightedSource
-import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisWeightedSource
-import Boltzmann.Molecule.Definition93ActualSmallAxisFirstSerialSourceGain
-import Boltzmann.Molecule.Definition93ActualSmallAxisCrossSourceGain
+module
+
+public import Boltzmann.Molecule.Definition93ActualCOutputScaledHighSpeedWeightedSource
+public import Boltzmann.Molecule.Definition93ActualCOutputHalfAxisWeightedSource
+public import Boltzmann.Molecule.Definition93ActualSmallAxisFirstSerialSourceGain
+public import Boltzmann.Molecule.Definition93ActualSmallAxisCrossSourceGain
 
 /-!
 # Original clock-alternative assembly for either actual C output
@@ -35,6 +37,8 @@ Realizing the original second-clock witness, the native mixed-fixed cut
 (9.26), physical indicators, essential bounds and unrestricted Delta
 remain separate. This is not a closure of Proposition 9.3 or Section 6.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

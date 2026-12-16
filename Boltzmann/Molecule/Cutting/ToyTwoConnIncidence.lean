@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnRun
-import Boltzmann.Molecule.Cutting.ToyGreedy
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnRun
+public import Boltzmann.Molecule.Cutting.ToyGreedy
 
 /-!
 # Model III: exact local pair formation and two-parent incidence bound
@@ -9,6 +11,8 @@ from the actual `ToyTwoConnStep`; no output shape is assumed. Distinct lower
 neighbors come from the two original cross-bond identities and the explicit
 `NoTwoOvSegments` premise. The factor two comes from the actual top ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

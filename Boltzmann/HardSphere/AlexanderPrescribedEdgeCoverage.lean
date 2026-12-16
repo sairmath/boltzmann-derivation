@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedEdgeIntervals
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedEdgeIntervals
 
 /-!
 # Actual pointwise exhaustion by named incoming edge pieces
@@ -9,6 +11,8 @@ Conversely every named edge piece has an ACTUAL time in the closed window;
 the proof does not replace this by closure-only contact at the terminal time.
 Shared-time maximality then exhausts precisely the incoming piece carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

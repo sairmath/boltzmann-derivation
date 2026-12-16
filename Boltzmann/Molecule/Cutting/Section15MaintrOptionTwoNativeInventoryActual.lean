@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryQualification
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryQualification
 
 /-!
 # Type-enforced native inventories for actual Option 2
@@ -9,6 +11,8 @@ internal inputs. Attachment is a source transversal condition; the final
 normalized constructors derive it, rather than assuming output goodness.
 This module does not claim the complete original Proposition 15.10.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

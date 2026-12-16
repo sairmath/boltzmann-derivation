@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814OriginalVectorChart
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
-import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
+module
+
+public import Boltzmann.Molecule.Definition814OriginalVectorChart
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
 
 /-!
 # Actual component-star allocation of the original vector-chain blocks
@@ -21,6 +23,8 @@ conditional fixed-end density, or complete Proposition 8.14 is asserted.
 The singleton-lowest anchor is the existing actual original-bond anchor;
 its separate printed external-bottom comparison is not changed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

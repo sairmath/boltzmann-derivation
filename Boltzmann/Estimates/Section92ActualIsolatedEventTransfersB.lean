@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualEventTransfersB
-import Boltzmann.Estimates.Section92ActualIsolatedGoodEventMass
-import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
+module
+
+public import Boltzmann.Estimates.Section92ActualEventTransfersB
+public import Boltzmann.Estimates.Section92ActualIsolatedGoodEventMass
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBLeafTimeDomainB
 
 /-!
 # Isolated good `{4}`, good `{44}` and bad `{4}` node transfers
@@ -73,6 +75,8 @@ The isolated event transfer `actual_prefix_isolated_event_transferB` of
 No goodness classification of the actual node, no whole (9.78) rate, no
 (9.54) absorption, no Proposition 9.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -425,7 +429,7 @@ theorem covered_speed_gaussian_actual_prefix_piece_boxB
   have boxed := covered_speed_gaussian_actual_prefix_position_boxB p hd two f0 finite output
     leaf select noTwo choices orientations schedule theta tau_same beta betaPositive q ell before
       highest T horizon Bq BqNonnegative solutionBound alpha Cv n bound _ scalar parent nonzero'
-  simp only [boxEvent, Set.mem_setOf_eq]
+  simp only [boxEvent, Set.mem_ofPred_eq]
   refine ⟨domain, fun edge => ⟨?_, ?_⟩⟩
   · rw [isolated_piece_phaseB _ _ _ unaffected]
     exact (boxed _).trans (radiusBound _)

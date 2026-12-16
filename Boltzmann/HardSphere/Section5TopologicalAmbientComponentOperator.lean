@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalComponentGluing
-import Boltzmann.HardSphere.Section5ActualComponentOperator
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalComponentGluing
+public import Boltzmann.HardSphere.Section5ActualComponentOperator
 
 /-!
 # Original ambient BODY operator equals the actual component operator
@@ -11,6 +13,8 @@ finite fibers derive absolute summability on both sides. One output conull
 set precedes every real density. No integrability, summability or operator
 identity is assumed; all raw predecessors and exceptional extensions stay.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

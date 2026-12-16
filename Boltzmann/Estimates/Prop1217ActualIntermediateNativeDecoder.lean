@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeRestMass
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeRestMass
 
 /-!
 # A measurable exact decoder for the actual intermediate native source
@@ -13,6 +15,8 @@ frontier. On valid inputs the kernel is unit Dirac at that genuine state;
 failed fibers stay zero. The off-source default is merely a total value
 for the decoder and contributes no source measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem q1217_actual_intermediate_native_decoder
   have decode_spec {live : Definition73LinePhaseConfiguration d M} (witness : valid live) :
       (∀ atom, decode live ∈ (p atom).definition73RegularContactStateSet epsilon) ∧
         frontier (decode live) = live := by
-    simpa only [decode, dif_pos witness] using witness.choose_spec
+    simpa only [decode, dite_eq_left witness] using witness.choose_spec
   have valid_source {live : Definition73LinePhaseConfiguration d M} (witness : valid live) :
       source live = Measure.dirac (decode live) := by
     have facts := decode_spec witness
@@ -91,7 +95,7 @@ theorem q1217_actual_intermediate_native_decoder
           simp [same, Measure.dirac_apply' _ hstates, member]
       · have zero := invalid_source witness
         by_cases member : (0 : Definition73AllEdgeRealAssociatedVariables d M) ∈ states <;>
-          simp [zero, decode, dif_neg witness, member]
+          simp [zero, decode, dite_eq_right witness, member]
     rw [preimage]
     exact hmass.union hoff
   refine ⟨decode, hdecode, ?_, ?_, ?_⟩

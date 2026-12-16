@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalDistributionRealization
-import Boltzmann.Molecule.ActualOrderedLiteralIntegral
+module
+
+public import Boltzmann.Molecule.ActualTerminalDistributionRealization
+public import Boltzmann.Molecule.ActualOrderedLiteralIntegral
 
 /-!
 # Actual whole-tree cutting of the literal Q_M indicator
@@ -16,6 +18,8 @@ This is the actual regular-source cutting/distributional consumer, not a
 proof of prescribed physical acceptance, canonical native-terminal kernel
 alignment or the full legal-operation estimate in Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

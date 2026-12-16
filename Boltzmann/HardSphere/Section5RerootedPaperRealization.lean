@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OriginalRerootedEvents
-import Boltzmann.HardSphere.Section5TracePaperPairSupport
+module
+
+public import Boltzmann.HardSphere.Section5OriginalRerootedEvents
+public import Boltzmann.HardSphere.Section5TracePaperPairSupport
 
 /-!
 # Original paper time realizations under fixed rerooting
@@ -8,6 +10,8 @@ Original overlap tags are read from the same lower-edge pair and cumulative
 edge map. The existing trace docking then transports each joined-pair contact
 with exactly its original O time. This retains the literal paper order.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualFullTruncationBadMass
-import Boltzmann.Statistical.ConfigurationAppendTonelli
-import Mathlib.Analysis.Normed.Group.InfiniteSum
+module
+
+public import Boltzmann.Estimates.Section6ActualFullTruncationBadMass
+public import Boltzmann.Statistical.ConfigurationAppendTonelli
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
 
 /-!
 # The original actual truncation correlation controlled by physical bad mass
@@ -12,6 +14,8 @@ proved actual sector bound to the original correlation L1 norm. Original
 sector integrability is proved from the same initial law and dynamics.
 No summability of the bad masses or numerical molecular rate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

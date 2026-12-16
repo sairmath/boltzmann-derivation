@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingLinearContactTube
-import Boltzmann.Molecule.Definition93AffineAxisTimePowerGain
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingLinearContactTube
+public import Boltzmann.Molecule.Definition93AffineAxisTimePowerGain
 
 /-!
 # Native incoming-contact time volume at high relative speed
@@ -21,6 +23,8 @@ angular integration, Tonelli interchange, event-measurability premise,
 source law or full Proposition 9.3 conclusion is introduced. This is the
 incoming j=2 branch, legal for both C and O, not a change of atom kind.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

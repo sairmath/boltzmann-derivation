@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeJointKernel
-import Boltzmann.Estimates.IncomingOMixedScaledUniformLogGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+module
+
+public import Boltzmann.Estimates.Prop1217ActualIncomingMixedNativeJointKernel
+public import Boltzmann.Estimates.IncomingOMixedScaledUniformLogGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
 
 /-!
 # Pointwise gains for the explicit opposite mixed C/O native kernel
@@ -15,6 +17,8 @@ All original fixed flags, phases, signed clocks, D support and complete
 logarithmic exponent remain literal. No ambient-AE restriction to another
 boundary distribution or arbitrary recursive-tail source law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

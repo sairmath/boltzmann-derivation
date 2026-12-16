@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
+module
+
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
 
 /-!
 # Proposition 7.5: the smallest-O-atom deletion boundary
@@ -31,6 +33,8 @@ boundary.  It does not cover deletion of a C-atom, construct an inherited
 target schedule, reindex the remaining time coordinates, compare trajectory
 indicators, prove equations (7.13)/(7.15), or prove Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

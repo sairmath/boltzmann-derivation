@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.CollisionDensityDifference
-import Boltzmann.Kinetic.BolNorm
+module
+
+public import Boltzmann.Kinetic.CollisionDensityDifference
+public import Boltzmann.Kinetic.BolNorm
 
 /-!
 # Weighted four-term comparison of two actual collision densities
@@ -21,6 +23,8 @@ difference bounds may be infinite. No finite norm, mixed-product
 integrability, termwise assertion from an aggregate, derivative, velocity
 continuity, source equivalence or assumed comparison conclusion is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,7 +138,8 @@ theorem maxwellianWeight_mul_collisionDensityDifferenceMajorant_le
       have hs := mul_le_mul' (le_refl (ENNReal.ofReal (collisionKernel v v₁ ω)))
         (add_le_add (add_le_add (add_le_add h₁ h₂) h₃) h₄)
       rw [ENNReal.ofReal_mul (collisionKernel_nonneg v v₁ ω)]
-      convert hs using 1 <;> first | rfl | ring
+      convert hs using 1
+      ring
 
 end
 

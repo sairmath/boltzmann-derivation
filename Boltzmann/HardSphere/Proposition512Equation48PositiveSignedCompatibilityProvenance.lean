@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TruncatedCorrelation
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelation
 
 /-!
 # Definition 4.8 positive/signed compatibility provenance
@@ -14,6 +16,8 @@ iterates constructs the full grand-canonical positive/signed compatibility
 boundary from `Definition48GrandCanonicalDynamics` itself.  No decomposition,
 correlation analytic, real-correlation, or Section-5 conclusion is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

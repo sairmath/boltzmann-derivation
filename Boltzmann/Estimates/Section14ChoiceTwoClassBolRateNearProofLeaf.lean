@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
-import Boltzmann.Molecule.Section14ThreePortExclusions
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
+module
+
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
+public import Boltzmann.Molecule.Section14ThreePortExclusions
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Estimates.Section92ActualThirtyThreeATubeVolumeUniform
 
 /-!
 # The near gain of a sided `{3}` leaf (helper of the proof of `TallyNearStatement`)
@@ -29,6 +31,8 @@ nonnegative on regular contact), the radius of the localization is absorbed in t
 position exponent `Cx` of the factory, and the factory's log exponent is at most
 `(d+1) max 0 Cv + 3` for `d ≥ 2`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem supportedFactor_mem_unit (L : MoleculeData) (hpath : L.incidence.LinePat
     have product : (1 : ℝ) ≤ ∏ atom : L.incidence.Atom,
         ((1 : ℝ) + ‖(state.1 ((family atom).bottomEdgeAtSlot 0)).2 -
           (state.1 ((family atom).bottomEdgeAtSlot 1)).2‖) := by
-      have bound := Finset.prod_le_prod (s := (Finset.univ : Finset L.incidence.Atom))
+      have bound := Finset.prod_le_prod₀ (s := (Finset.univ : Finset L.incidence.Atom))
         (f := fun _ => (1 : ℝ))
         (g := fun atom => (1 : ℝ) + ‖(state.1 ((family atom).bottomEdgeAtSlot 0)).2 -
           (state.1 ((family atom).bottomEdgeAtSlot 1)).2‖)
@@ -303,7 +307,7 @@ theorem section14_leaf_near_gain
       change Section14SupportedTerminalAmplitude.factor target family tau epsilon (beta / 8) y *
         loc.indicator (fun _ => (1 : ℝ)) y = 0
       unfold Section14SupportedTerminalAmplitude.factor
-      rw [if_neg fails, zero_mul]
+      rw [ite_eq_right fails, zero_mul]
     refine ⟨condition.1, fun edge => ⟨?_, ?_⟩⟩
     · rw [radiusPower]
       exact (located edge).1.trans (le_max_left _ _)

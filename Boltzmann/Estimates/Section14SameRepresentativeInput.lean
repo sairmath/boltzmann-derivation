@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SameRepresentativeLayer
-import Mathlib.Analysis.Calculus.Gradient.Basic
+module
+
+public import Boltzmann.Estimates.Section14SameRepresentativeLayer
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-! # The same genuine representative supplies the literal P14.5 input -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

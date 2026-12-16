@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
 
 /-!
 # Ambient measurability of the fixed-`n` equation-(5.79) coefficient
@@ -27,6 +29,8 @@ restricted configuration, construct a forest or cumulant expansion, or prove
 Proposition 5.18.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Molecule Boltzmann.Statistical MeasureTheory Metric
@@ -37,7 +41,7 @@ noncomputable section
 set_option autoImplicit false
 set_option warningAsError true
 
-private noncomputable instance configuration_volume_sigmaFinite
+noncomputable instance configuration_volume_sigmaFinite
     {d n : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d n)) := by
   change SigmaFinite (Measure.pi
@@ -49,7 +53,7 @@ private theorem measurable_restrictPaperConfiguration
     {d s : ℕ} (H : PaperLabelSubset s) :
     Measurable (restrictPaperConfiguration (d := d) H) := by
   unfold restrictPaperConfiguration
-  exact measurable_pi_lambda _ fun label ↦
+  exact Measurable.of_eval fun label ↦
     measurable_pi_apply
       (⟨label.1, (Finset.mem_powerset.mp H.2) label.2⟩ :
         PaperParticleLabel s)
@@ -144,7 +148,7 @@ private theorem measurable_equation579PaperExternalIndicator
   unfold equation579PaperExternalIndicator
   exact (measurable_retainedPairwiseNonoverlapIndicator
       (d := d) (P := Equation580RetainedLabel H1) epsilon).comp (by
-        apply measurable_pi_lambda
+        apply Measurable.of_eval
         intro p
         exact measurable_position_restrictPaperConfiguration H1 p) |>.mul
     (measurable_equation579PaperRetainedComplementNonoverlapIndicator
@@ -176,11 +180,11 @@ private theorem measurable_equation579FixedNTailCoverageIntegrand_joint
           Boltzmann.position
             (zz.2 (equation580TailLabelEquivFin s n tailLabel))))) := by
     apply Measurable.prodMk
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro p
       exact (measurable_position_restrictPaperConfiguration H1 p).comp
         measurable_fst
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro q
       unfold Boltzmann.position
       exact measurable_fst.comp

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalFiberMarginal
-import Boltzmann.HardSphere.Section5RetainedWeightInputLocality
-import Boltzmann.HardSphere.Section5ActualPenroseInputIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalFiberMarginal
+public import Boltzmann.HardSphere.Section5RetainedWeightInputLocality
+public import Boltzmann.HardSphere.Section5ActualPenroseInputIntegrability
 
 /-!
 # The complete retained Penrose operator outside complementary integration
@@ -10,6 +12,8 @@ The original raw operator is retained on the left. Actual null images and
 joint L1 justify the AE fiber and Fubini steps; no output-integrability or
 commutation boundary is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

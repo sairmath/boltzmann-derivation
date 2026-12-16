@@ -1,8 +1,10 @@
-import Mathlib.Topology.Connected.Clopen
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.ContinuousOn
-import Mathlib.Tactic
+module
+
+public import Mathlib.Topology.Connected.Clopen
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.ContinuousOn
+public import Mathlib.Tactic
 
 /-!
 # Local-to-global joint continuity for a genuine real action
@@ -24,6 +26,8 @@ proves joint continuity everywhere.
 No continuity or homeomorphism property of the fixed-time maps is assumed.
 The state space need not be Hausdorff, second countable, or locally compact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

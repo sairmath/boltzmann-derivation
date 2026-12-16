@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588MaximalEmptyGapIndex
+module
+
+public import Boltzmann.HardSphere.Equation588MaximalEmptyGapIndex
 
 /-!
 # Global edge-slot carrier for equation (5.88)
@@ -25,6 +27,8 @@ here.  No total source-port redirection and no `RawIncidence` are constructed.
 In particular, this file makes no edge-arity, line-path, layer, link, or
 molecule-well-formedness claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

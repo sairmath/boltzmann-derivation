@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
-import Boltzmann.Molecule.ActualContactClockBoundary
-import Boltzmann.Molecule.Definition93OpposedCCJointSurface
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
+public import Boltzmann.Molecule.ActualContactClockBoundary
+public import Boltzmann.Molecule.Definition93OpposedCCJointSurface
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Positive gap boundaries of the actual original two-contact joint source
@@ -20,6 +22,8 @@ infinite remaining mass. No finite source, fixed shape, time domain,
 support, profile, splitting-selection or every-fixed-fiber premise or
 conclusion is introduced. Original fixed labels remain joint variables.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

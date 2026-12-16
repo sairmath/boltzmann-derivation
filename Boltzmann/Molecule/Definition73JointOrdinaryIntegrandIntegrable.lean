@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73LiteralResidualWeightedIntegrable
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
-import Boltzmann.Molecule.Definition73CompactBottomIntegralBound
-import Boltzmann.Molecule.Definition73JointOrdinaryIntegrandAEMeasurable
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualWeightedIntegrable
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+public import Boltzmann.Molecule.Definition73CompactBottomIntegralBound
+public import Boltzmann.Molecule.Definition73JointOrdinaryIntegrandAEMeasurable
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Genuine joint L1 for the original ordinary residual approximants
@@ -30,6 +32,8 @@ strict-support cutoff, nonempty carrier, physical-indicator or complete
 paper Delta assertion. Empty bottom and atom carriers are retained, and
 no original finite-carrier or volume instance is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

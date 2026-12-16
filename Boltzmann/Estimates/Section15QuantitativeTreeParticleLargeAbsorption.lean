@@ -1,5 +1,7 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Section 15 tree, file 12: the particle-large absorption (pure ℝ)
@@ -27,6 +29,8 @@ Proof: `Λ ≥ A^{20}` gives `m ≥ 12A³`; with `ℓ = |log ε| ≤ 2A` and
 Nonclaims: no class rate, time integration or choice of constants is made
 here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

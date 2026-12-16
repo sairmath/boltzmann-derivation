@@ -1,6 +1,8 @@
-import Boltzmann.Kinetic.BolNorm
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
-import Mathlib.MeasureTheory.Integral.Lebesgue.Add
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 /-!
 # A genuine Fatou bridge for the literal ordinary Bol norm
@@ -22,6 +24,8 @@ is an exact norm-limit implication, not a proof that a particular
 difference quotient converges to a derivative or that a canonical
 limsup field at nondifferentiability points is the actual gradient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

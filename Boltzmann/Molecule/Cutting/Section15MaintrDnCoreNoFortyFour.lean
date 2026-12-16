@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
 
 /-!
 # Forty-four exclusion on actual MAINTRDN local outputs
@@ -10,6 +12,8 @@ use original shape transport; a greedy triple's first actual inner free
 output has one original atom, and its second actual fixed output is
 thirty-three. Both original decoders and all ordered outputs are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem section15MaintrDnCoreStep_actual_noFortyFour
           rw [M.section15MaintrCore_selection_card S stateMap {r} rInside, Finset.card_singleton] at card
           have actualPair := paired
           simp only [ToyMainAction.atoms, ToyGreedyAction.atoms, Finset.insert_ne_empty,
-            if_false, ToyMainAction.refinement, ToyGreedyAction.refinement,
+            ite_false, ToyMainAction.refinement, ToyGreedyAction.refinement,
             List.dropLast_cons_cons, List.dropLast_singleton, List.map_cons, List.map_nil,
             MoleculeData.toyCutMacroExecution_singleton, ToyMainAction.entries, toyRefinementEntries,
             List.forall₂_cons] at actualPair
@@ -148,7 +152,7 @@ theorem section15MaintrDnCoreRun_actual_actions_noFortyFour
       have rest := later (data.toyCutMacroExecution wf selected inner).2
         (data.toyCutMacroExecution_wellFormed wf selected inner).2
         (M.toyCutStateTransition S stateMap allC wf original.atoms)
-      rw [section15MaintrDnOriginalActions, List.map_cons, toyCutMainActions, dif_neg nonempty]
+      rw [section15MaintrDnOriginalActions, List.map_cons, toyCutMainActions, dite_eq_right nonempty]
       intro output member
       rcases List.mem_append.mp member with first | last
       · exact head output first

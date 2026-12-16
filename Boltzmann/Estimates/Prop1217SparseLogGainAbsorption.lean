@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseLogFamilyCost
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseLogFamilyCost
 
 /-!
 # One small-epsilon threshold absorbs every full-rho sparse-family cost
@@ -9,6 +11,8 @@ The elementary bound log L <= 2 sqrt L gives the required exponential
 payment. Zero rho is included, and the retained gain is arbitrary. This
 scalar statement does not assume a final integral or a final cost bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

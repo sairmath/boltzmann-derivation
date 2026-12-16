@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedRawReadback
 
 /-!
 # One actual O contact and one original mixed-boundary support state
@@ -21,6 +23,8 @@ alignment/L1, radius positivity or dimension positivity is assumed.
 This is a necessary witness for the actual regular inner fiber, not a
 physical unrestricted Delta identity or an analytic bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

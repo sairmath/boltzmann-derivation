@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526BijectionBoundary
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526BijectionBoundary
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
 
 /-!
 # Canonical fixed-trace physical split for equation (5.26)
@@ -20,6 +22,8 @@ It does not prove that a schedule or trace exists, compare different traces,
 cover either quotient carrier, or establish the global equation-(5.26)
 bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

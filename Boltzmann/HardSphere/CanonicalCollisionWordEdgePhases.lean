@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
-import Boltzmann.HardSphere.CanonicalCollisionLinePhasePersistence
-import Boltzmann.Molecule.FiniteTouchRank
+module
+
+public import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
+public import Boltzmann.HardSphere.CanonicalCollisionLinePhasePersistence
+public import Boltzmann.Molecule.FiniteTouchRank
 
 /-!
 # Genuine phases on the actual collision word's gap edges
@@ -20,6 +22,8 @@ This module constructs phases and proves port readers only. It does not
 claim an assembled global trajectory equality, layer data, a maximal-piece
 bijection, a prescribed reduction or measurable event-code selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,7 +101,7 @@ theorem strictPastCollisionWordGapPhase_top
       (physicalCollisionWordParticipant regular.strictPastCollisionOrderedPairs event slot))
     event (participant_mem_touches certificate regular event slot)
   unfold strictPastCollisionWordGapPhase
-  simp only [physicalCollisionWordPortEdge, dif_neg positive, Nat.add_sub_cancel]
+  simp only [physicalCollisionWordPortEdge, dite_eq_right positive, Nat.add_sub_cancel]
   unfold physicalCollisionWordRank
   erw [decoded]
 
@@ -139,7 +143,6 @@ private theorem touches_iff_participating_line
       _ ↔ particle = (regular.strictPastCollisionOrderedPair index).1.1 := by
         erw [regular.strictPastCollisionWordLineLabeling_naming,
           regular.strictPastCollisionLinePair_first_label]
-        rfl
       _ ↔ _ := eq_comm
   have second :
       physicalCollisionWordLineEquivIdentity regular.strictPastCollisionOrderedPairs particle =
@@ -154,7 +157,6 @@ private theorem touches_iff_participating_line
       _ ↔ particle = (regular.strictPastCollisionOrderedPair index).1.2 := by
         erw [regular.strictPastCollisionWordLineLabeling_naming,
           regular.strictPastCollisionLinePair_second_label]
-        rfl
       _ ↔ _ := eq_comm
   erw [first, second]
   simp only [physicalCollisionWordTouches, Finset.mem_filter, Finset.mem_univ, true_and,
@@ -255,7 +257,7 @@ theorem strictPastCollisionWordGapPhase_bottom
     have zeroOriginal : physicalCollisionWordRank regular.strictPastCollisionOrderedPairs event slot = 0 :=
       zeroRank
     simpa only [strictPastCollisionWordGapPhase, physicalCollisionWordPortEdge,
-      Nat.add_zero, dif_pos zeroOriginal] using actualInitial.symm
+      Nat.add_zero, dite_eq_left zeroOriginal] using actualInitial.symm
   · have rankPositive : 0 < rank := Nat.pos_of_ne_zero zeroRank
     have rankBound : rank < touches.card :=
       physicalCollisionWordRank_lt_touchCount regular.strictPastCollisionOrderedPairs event slot
@@ -274,7 +276,7 @@ theorem strictPastCollisionWordGapPhase_bottom
     have nonzeroOriginal : physicalCollisionWordRank regular.strictPastCollisionOrderedPairs event slot ≠ 0 :=
       zeroRank
     unfold strictPastCollisionWordGapPhase
-    simp only [physicalCollisionWordPortEdge, Nat.add_zero, dif_neg nonzeroOriginal]
+    simp only [physicalCollisionWordPortEdge, Nat.add_zero, dite_eq_right nonzeroOriginal]
     exact persistence.symm
 
 /-- Literal bottom-port phase reader, without any supplied phase alignment. -/

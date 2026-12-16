@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnExecution
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
 
 /-!
 # Actual MAINTRDN preprocessing output shapes and lower-seed four budget
@@ -11,6 +13,8 @@ Reversal proves only their original elementary shape and same-side
 conditions. Actual original cut maps identify every emitted output.
 The original XMinusZero cardinality bounds fours; cleanup adds none.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,7 +41,10 @@ theorem section15MaintrDnDegreeTwoRun_actual_shapes_count
       ¬ output.incidence.PieceIsFortyFour Finset.univ Finset.univ) ∧
     section15ActualOutputCount (fun R => R.PieceIsFour Finset.univ Finset.univ) outputs = 0 := by
   induction run using @Section15MaintrDegreeTwoRun.rec M.toyReverse A generalizing data with
-  | nil => simp [toyCutMainActions, section15ActualOutputCount]
+  | nil =>
+      dsimp only
+      rw [List.map_nil, toyCutMainActions]
+      simp [section15ActualOutputCount]
   | @cons S T n cuts member degree tail ih =>
       have reversed := M.toyReverse.section15MaintrPreprocess_two_shape
         (M.toyReverse_linePath path) (M.toyReverse_parentAcyclic acyclic) allC noBottom member degree
@@ -56,16 +63,17 @@ theorem section15MaintrDnDegreeTwoRun_actual_shapes_count
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition S stateMap allC wf {n})
       dsimp only
-      rw [List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append]
+      rw [List.dropLast_singleton, List.map_nil]
       refine ⟨?_, ?_⟩
       · intro output member
         rcases List.mem_cons.mp member with rfl | member
         · exact head
         · exact later.1 output member
-      · simpa only [section15ActualOutputCount, List.filter_cons, decide_eq_false headNoFour,
-          Bool.false_eq_true, ↓reduceIte] using later.2
+      · simpa only [selected, section15ActualOutputCount, List.filter_cons,
+          decide_eq_false headNoFour, Bool.false_eq_true, ↓reduceIte] using later.2
 
 private theorem seed_then_cleanup
     (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic) (allC : M.IsCMolecule)
@@ -134,7 +142,7 @@ private theorem seed_then_cleanup
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition S stateMap allC wf {n})
       dsimp only
-      rw [List.cons_append, List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.cons_append, List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append]
       refine ⟨?_, ?_⟩

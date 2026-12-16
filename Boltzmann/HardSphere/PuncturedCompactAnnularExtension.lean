@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Topology.ContinuousMap.CompactlySupported
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 /-!
 # Compact tests on the punctured paired space have genuine annular extensions
@@ -13,6 +15,8 @@ an assumed ambient representative. Compactness derives a positive excluded
 velocity radius. No measure identity, regularity, or integrability premise
 is introduced, and no arbitrary measurable test identity is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderTruncatedOneRecognition
-import Boltzmann.HardSphere.AlexanderOriginalZeroChart
-import Boltzmann.HardSphere.AlexanderRegularFibers
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedOneRecognition
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChart
+public import Boltzmann.HardSphere.AlexanderRegularFibers
 
 /-!
 # Finite physical truncated chronologies with explicit evolving history
@@ -10,6 +12,8 @@ Recursive sources test the phase AND the updated complete earlier word.
 Physical recognition advances an absolute clock in the same certificate;
 there is no time-shifted truncated certificate or semigroup assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualOriginalNoTwoSource
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1218ActualOriginalNoTwoSource
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
 
 /-!
 # Same whole equation with splitting data read from the original molecule
@@ -12,6 +14,8 @@ constructed source, selector and chronological/numerical contracts remain.
 Current transported Reduction 1, the remaining alternative and source
 geometry are still explicit; this is not whole original Proposition 12.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

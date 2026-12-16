@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
-import Boltzmann.Molecule.ExactDefinition320
-import Boltzmann.Molecule.Cutting.ToyLineCycle
+module
+
+public import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
+public import Boltzmann.Molecule.ExactDefinition320
+public import Boltzmann.Molecule.Cutting.ToyLineCycle
 
 /-!
 # Exact F root alternatives on closed prefixes with arbitrary initial support
@@ -11,6 +13,8 @@ The cycle branch uses an original bond with a path avoiding that same bond.
 The initial-link branch retains actual initial-link incidence. The closed
 prefix contains the regular top layer; no fictitious successor is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,7 +117,7 @@ private theorem closedPrefix_roots_alternative
       have hlocalUpper := data.layers.regularClosedPrefixAtoms_contains_layer hcurrentUpper
       have hclause := hD current hcurrentUpper
       by_cases hbottom : current = data.layers.bounds.bottom
-      · rw [Definition320ClauseDAt, if_pos hbottom] at hclause
+      · rw [Definition320ClauseDAt, ite_eq_left hbottom] at hclause
         rcases hclause line (hbottom ▸ hline) with ⟨other, ho, hne, hconn⟩ | ⟨linked, hlink, hconn⟩ | hlink
         · exact Or.inl ⟨other, hbottom.symm ▸ ho, hne,
             data.incidence.toy_linesConnectedVia_mono hlocalCurrent (hbottom.symm ▸ hconn)⟩
@@ -121,7 +125,7 @@ private theorem closedPrefix_roots_alternative
             (data.incidence.toy_linesConnectedVia_mono hlocalUpper (hbottom.symm ▸ hconn)), hlink⟩)
         · exact Or.inr (Or.inr
             (data.lineHasInitialLink_implies_formsInitialLinkWithin hdata _ line hlink))
-      · rw [Definition320ClauseDAt, if_neg hbottom] at hclause
+      · rw [Definition320ClauseDAt, ite_eq_right hbottom] at hclause
         obtain ⟨previous, hprevious, hclause⟩ := hclause
         rcases hclause line hline with hother | hold
         · obtain ⟨other, ho, hne, hconn⟩ := hother

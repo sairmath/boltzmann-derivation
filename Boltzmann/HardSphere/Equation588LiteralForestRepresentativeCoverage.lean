@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.LayerCutLiteralForestSourceInput
+module
+
+public import Boltzmann.HardSphere.LayerCutLiteralForestSourceInput
 
 /-!
 # Representative-input coverage of every corrected fixed-root class
@@ -22,6 +24,8 @@ pages 57--58. Surjectivity here concerns only this displayed representative
 input map, not coarse source-quotient descent, injectivity, a bijection,
 finite enumeration, a weight identity, or the full equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

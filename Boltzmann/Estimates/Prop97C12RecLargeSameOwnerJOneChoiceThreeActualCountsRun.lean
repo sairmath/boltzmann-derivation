@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerJOnePositiveClusterRank
-import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
-import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
-import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
-import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Molecule.ActualODeletionNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeFrameWord
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerJOnePositiveClusterRank
+public import Boltzmann.Estimates.Prop1217ActualUniformChoiceThreeRun
+public import Boltzmann.Estimates.Prop1217OriginalComponentRankBudget
+public import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
+public import Boltzmann.Estimates.Prop1217SelectedOriginalChoiceThreeAssembly
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputs
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Molecule.ActualODeletionNoTwo
 
 /-!
 # Choice3 on the same owner J1 fibers and physical cell
@@ -21,6 +23,8 @@ program, with the literal physical restriction and optional remainder.
 
 This module supplies counts and Runs, not fees, a gain comparison or Output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,10 +50,10 @@ private theorem jOne_up_components {M : RawIncidence} (T : M.proposition1217Tall
       obtain ⟨st, A⟩ := entry
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty rest, List.map_cons,
-          upRunPieces, if_neg empty, ih]
+          upRunPieces, ite_eq_right empty, ih]
 
 private theorem jOne_native_choice_three
     (N : LabeledMolecule) (regular : N.data.incidence.IsRegular)
@@ -519,7 +523,7 @@ theorem c12_recLarge_same_owner_jOne_choiceThree_actual_counts_run_of_facts
     have present : carrier c.val ∈ G := Finset.mem_image.mpr ⟨c.val, c.property, rfl⟩
     have same : Classical.choose (ownerOf (carrier c.val) present) = c :=
       selectedCarrierInjective (Classical.choose_spec (ownerOf (carrier c.val) present))
-    simp only [Q, dif_pos present, same]
+    simp only [Q, dite_eq_left present, same]
   let f := fun A : Finset N.data.incidence.Atom => (Q A).fourCount
   let g := fun A : Finset N.data.incidence.Atom => originalCtx.goodCount ((Q A).steps.map piece)
   have selectFamily := q1217_original_layer_selected_selectFamily N.data N.wellFormed targetOne selected

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOffLayerComponentRank
-import Boltzmann.Estimates.ActualRefiningOriginalLayerBudget
+module
+
+public import Boltzmann.Molecule.ActualOffLayerComponentRank
+public import Boltzmann.Estimates.ActualRefiningOriginalLayerBudget
 
 /-!
 # A SAME refining prefix preserves every other actual layer's component cap
@@ -16,6 +18,8 @@ No new target, arbitrary cap error, successful block, forest or fullness
 premise is introduced. Empty prefixes and empty-line components remain.
 Final per-member finite-layer assembly and thin indices are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

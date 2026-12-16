@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NativeSphereHeightCoordinates
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.NativeSphereHeightCoordinates
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Native unit-sphere slope coordinates
@@ -18,6 +20,8 @@ the perpendicular sphere is the native two-point S0.
 The subsequent slope-to-height substitution and any prescribed-height
 trace or collision-source identification are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ private theorem cone_positive_smul {d : ℕ} (H : CollisionNormal d → ℝ≥0�
   have member : r • (omega : Velocity d) ∈ ({0}ᶜ : Set (Velocity d)) := by
     simpa only [Set.mem_compl_iff, Set.mem_singleton_iff] using
       smul_ne_zero hr.ne' nonzero
-  rw [coneLift, dif_pos member]
+  rw [coneLift, dite_eq_left member]
   congr 1
   apply Subtype.ext
   simp only [homeomorphUnitSphereProd_apply_fst_coe, norm_smul,
@@ -191,8 +195,8 @@ theorem lintegral_sphere_eq_slope
   let σ : Measure S := (volume : Measure P).toSphere
   have radialZero : μr = Measure.volumeIoiPow 0 := by
     simp [μr, Measure.volumeIoiPow]
-  letI : SigmaFinite μr := by rw [radialZero]; infer_instance
-  letI : IsFiniteMeasure σ := by dsimp only [σ]; infer_instance
+  let : SigmaFinite μr := by rw [radialZero]; infer_instance
+  let : IsFiniteMeasure σ := by dsimp only [σ]; infer_instance
   let G : Velocity d → ℝ≥0∞ := (Metric.ball 0 1).indicator (coneLift H)
   have hG : Measurable G := measurable_cone hH
   let A : (ℝ × S) × Ioi (0 : ℝ) → ℝ≥0∞ := fun p =>

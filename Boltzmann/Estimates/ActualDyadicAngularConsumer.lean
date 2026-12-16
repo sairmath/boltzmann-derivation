@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualAllEndGaussianAngular
-import Boltzmann.Estimates.ActualEndDyadicGaussian
+module
+
+public import Boltzmann.Estimates.ActualAllEndGaussianAngular
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
 
 /-!
 # Dyadic localization on the actual original source
@@ -17,6 +19,8 @@ scope. The dyadic family is an upper-bound enlargement, not equality with
 a rounded finite cap. No (9.77), P8.18 or P6.2 closure is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,7 +56,7 @@ private def localized {d : ℕ} (M : RawIncidence) (gamma : ℝ)
 
 private theorem measurable_dyadicDomain {d : ℕ} (M : RawIncidence)
     (n : ↥M.endEdges → ℕ) : MeasurableSet (dyadicDomain (d := d) M n) := by
-  simp only [dyadicDomain, setOf_forall]
+  simp only [dyadicDomain, ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

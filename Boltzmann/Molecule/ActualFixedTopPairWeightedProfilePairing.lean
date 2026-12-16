@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualFixedTopPositionPairBoundary
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualFixedTopPositionPairBoundary
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Original pair-position weighted sharp-profile pairing
@@ -29,6 +31,8 @@ fullness, upper-upsilon, gain threshold or source-L1 premise is added.
 This is not every-fixed profile convergence, a weighted analytic gain,
 an arbitrary Borel trace, or a full physical-operation identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

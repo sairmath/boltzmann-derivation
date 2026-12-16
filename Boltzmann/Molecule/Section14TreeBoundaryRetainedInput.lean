@@ -1,9 +1,13 @@
-import Boltzmann.Molecule.Section14TreeFamilyBoundaryIso
-import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
-import Boltzmann.Molecule.Section14TreeTimeInputTransport
-import Boltzmann.Molecule.RetainedTopIsoSource
+module
+
+public import Boltzmann.Molecule.Section14TreeFamilyBoundaryIso
+public import Boltzmann.Molecule.Section14RootBoundaryFiniteCoordinates
+public import Boltzmann.Molecule.Section14TreeTimeInputTransport
+public import Boltzmann.Molecule.RetainedTopIsoSource
 
 /-! # Proposition 14.4: actual inherited coordinates survive the proper root-boundary convention -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

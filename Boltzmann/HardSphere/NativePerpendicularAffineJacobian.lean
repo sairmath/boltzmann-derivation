@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
-import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The native perpendicular affine Jacobian for the two original clocks
@@ -21,6 +23,8 @@ the same joint test are retained. No contact-source, sphere-height,
 singular-fiber, or coarea identity is asserted. An actual unit normal
 handles every natural dimension, including a zero-dimensional complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,7 +70,8 @@ theorem map_affine_volume {d : ℕ} (eta : CollisionNormal d)
     _ = Measure.map (fun residual : K => b + residual)
         (Measure.map (fun sigma : K => gap • sigma) volume) :=
       (Measure.map_map translation.measurable (measurable_const_smul gap)).symm
-    _ = c • volume := by rw [scaleLaw, Measure.map_smul, translation.map_eq]
+    _ = c • volume := by
+      rw [scaleLaw, Measure.map_smul _ translation.measurable.aemeasurable, translation.map_eq]
 
 /-- Change of variables for the SAME measurable test of both the original
 perpendicular coordinate and its affine residual. The lower integrals may

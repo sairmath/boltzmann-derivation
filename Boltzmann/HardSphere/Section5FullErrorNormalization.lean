@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
-import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
-import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOperatorRelabel
+public import Boltzmann.HardSphere.Section5FullErrorRetainedOperator
+public import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
 
 /-!
 # Nonroot normalization of the complete full error quotient
@@ -10,6 +12,8 @@ and the same full ends. The actual own unsigned operator is independent of
 representative and complete deletion choices. Its normalization law has the
 original physical input and output pullbacks and one output AE domain.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

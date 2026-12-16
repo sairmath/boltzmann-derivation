@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.InitialLinkForestMajorant
-import Boltzmann.Molecule.Section10.InitialLinkPhysicalFactor
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkForestMajorant
+public import Boltzmann.Molecule.Section10.InitialLinkPhysicalFactor
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Proposition 10.1 on the original molecule and configuration
@@ -17,6 +19,8 @@ are retained. Exact regular or error F membership supplies the former.
 The logarithmic smallness and counting theorems are separate quantitative
 interfaces; this file does not assume or prove the Proposition 7.2 count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

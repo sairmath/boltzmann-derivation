@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualGoodBondSurvival
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualGoodBondSurvival
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCanonical
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
 
 /-!
 # Original S3 density in good connections of the same cleanup
@@ -10,6 +12,8 @@ actual cleanup's UD connections. The supplied strong current-component
 alternative makes these very connections good. Their finite image has
 exactly original S3's cardinality and inherits its original rhoThird bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

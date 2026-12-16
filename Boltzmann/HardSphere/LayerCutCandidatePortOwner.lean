@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
-import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
+module
+
+public import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
+public import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
 
 /-!
 # Actual candidate port owners recover their exact original raw lines
@@ -14,6 +16,8 @@ Source: Definitions 3.1 and 3.18, printed pages 25--27 and 31--32, and the
 literal merge (5.87)--(5.88), pages 57--58. The empty-edge owner branch is
 separate because an actual empty edge has no port.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

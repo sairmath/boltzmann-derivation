@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularStateFixedPoint
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+module
+
+public import Boltzmann.Molecule.Definition73RegularStateFixedPoint
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
 
 /-!
 # Every actual regular stopped prefix is its exact Dirac history
@@ -22,6 +24,8 @@ regularity, time ordering, time injectivity, whole domain D, positive
 radius or dimension, fullness, physical reduction or prescribed dynamics
 is assumed. This is not a projection of a completed future composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

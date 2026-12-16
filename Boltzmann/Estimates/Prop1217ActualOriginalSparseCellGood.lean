@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualOriginalWitnessGood
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
-import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOriginalWitnessGood
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCells
+public import Boltzmann.Molecule.Definition83GeneralCutOutputRegular
 
 /-!
 # Actual sparse cells carry genuine Definition 9.4 goodness
@@ -11,6 +13,8 @@ context.  Original pre-deletion links and layers produce the metadata;
 original current regularity produces output regularity.  Only the SAME
 step's geometric shape exclusions remain to be supplied by its cutting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

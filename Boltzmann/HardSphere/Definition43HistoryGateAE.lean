@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition43HistoryWitnessGateInvariant
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+module
+
+public import Boltzmann.HardSphere.Definition43HistoryWitnessGateInvariant
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
 
 /-!
 # Fixed-query AE invariance of the existing semantic history gate
@@ -22,6 +24,8 @@ admissible history, a reduction witness or a selected candidate. There is
 no oracle, full molecule isomorphism, layer-index identification,
 selected-map measurability, all-times null set or integral-law claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

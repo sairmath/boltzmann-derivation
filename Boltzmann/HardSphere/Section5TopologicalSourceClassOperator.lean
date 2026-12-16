@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricWeightedLinearOperator
-import Boltzmann.HardSphere.Section5ActualAEGeometricOperatorPresentation
+module
+
+public import Boltzmann.HardSphere.Section5GeometricWeightedLinearOperator
+public import Boltzmann.HardSphere.Section5ActualAEGeometricOperatorPresentation
 
 /-!
 # Concrete body operators on the existing physical source quotient
@@ -11,6 +13,8 @@ original representative hold on one output conull set before all densities.
 The original raw sum remains absolutely summable there. No pointwise
 representative invariance or new source relation is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

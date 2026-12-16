@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompTrace
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompTrace
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
 
 /-!
 # Section 11: removal of a component containing one marked atom
@@ -8,6 +10,8 @@ Definition 11.17(5) is realized by the same proved active-region UP sweep.
 The selected region is an actual induced component; its closure is itself,
 and all other components retain their degrees on their original carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

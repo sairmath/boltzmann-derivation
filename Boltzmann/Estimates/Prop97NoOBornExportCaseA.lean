@@ -1,5 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
-import Boltzmann.Estimates.Prop97NoOBornExportBase
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+import all Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
+public import Boltzmann.Estimates.Prop97NoOBornExportBase
 
 /-!
 # The no-O-born trace export: Case A of Proposition 12.11 (Choice 2)
@@ -15,6 +18,8 @@ prefix, which splices no empty end. Twin of
 the same proof and the trace conjunct `∀ β, (output.word.trace β).SplicesNoEmptyEnd`.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -23,8 +28,6 @@ namespace Boltzmann.HardSphere.Proposition97Qualified.NoOBorn
 open Classical Boltzmann.Molecule Boltzmann.Molecule.RawIncidence
 open scoped BigOperators
 
-open private same_owner_original_upper_sum_le
-  from Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoOutput
 
 noncomputable section
 attribute [local instance] Classical.propDecidable Classical.decEq

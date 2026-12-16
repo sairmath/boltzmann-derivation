@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionEventMeasurableBranch
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 
 /-!
 # Measurability of actual E collision counts at a fixed query
@@ -13,6 +15,8 @@ identifies it with the actual strict-past count almost everywhere.
 Fixed-time collision nullity then handles the closed interval, including
 query zero. No measurable collision-word choice is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -135,7 +139,7 @@ theorem ae_extendedClosedCollisionCount_eq_strictPast
     change time < query
     apply lt_of_le_of_ne ht.2
     intro equal
-    subst time
+    obtain rfl := NNReal.coe_injective equal
     exact atQuery ht.1
   · exact fun ht => ht.1
 

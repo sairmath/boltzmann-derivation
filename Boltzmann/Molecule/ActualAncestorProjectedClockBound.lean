@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualAncestorClockVolume
-import Boltzmann.Molecule.ActualProjectedClockBound
+module
+
+public import Boltzmann.Molecule.ActualAncestorClockVolume
+public import Boltzmann.Molecule.ActualProjectedClockBound
 
 /-!
 # The original ancestor projected clock bound
@@ -24,6 +26,8 @@ carriers and equal endpoints. This is not a forest decomposition, source
 law, physical Delta assertion or complete Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

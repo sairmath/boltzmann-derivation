@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215ActualBoundaryCountedSeed
-import Boltzmann.Molecule.Cutting.Prop1215ThreeB
+module
+
+public import Boltzmann.Estimates.Prop1215ActualBoundaryCountedSeed
+public import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 
 /-!
 # Original G is bounded by both lower component counts after boundary traces
@@ -11,6 +13,8 @@ path inside thin-D. A separate injection supplies the ambient component
 count. Both bounds concern the same supplied cleanup and its unchanged lower carrier.
 No Opt1Geometry or surviving-seed premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

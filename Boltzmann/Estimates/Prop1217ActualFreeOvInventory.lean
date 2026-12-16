@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualFreeOvGoodPreservation
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeOvGoodPreservation
 
 /-!
 # Elementary and Four inventory of the actual cross-O refinement
@@ -8,6 +10,8 @@ actual singleton Three and remainder Two. Hence Four count is unchanged,
 and every old elementary component remains elementary. No inventory of
 the target cutting is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

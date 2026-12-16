@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 
 /-!
 # The actual none-branch losses follow from the original selection hierarchy
@@ -9,6 +11,8 @@ recollisions by 1/C6 times rhoThird, using the very same thin hierarchy
 already required to construct the original selector. Hence the actual
 2 nextU + 4 R loss is at most 8/C6 times rhoThird. No loss bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

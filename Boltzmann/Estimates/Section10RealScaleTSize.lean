@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.RealScaleTSource
-import Boltzmann.Estimates.Section10RealScaleSize
-import Boltzmann.HardSphere.ExactDefinition320TFinite
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleTSource
+public import Boltzmann.Estimates.Section10RealScaleSize
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
 
 /-!
 # Original real-scale T size bounds from the existing exact-T carrier bounds
@@ -10,6 +12,8 @@ complete raw atom and line bounds are reused unchanged. Only the original
 real-scale comparisons are applied; no enumeration or counting result is
 an input, and the original singleton interval and carriers are preserved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

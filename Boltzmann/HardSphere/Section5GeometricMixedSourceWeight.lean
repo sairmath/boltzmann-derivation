@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition322MixedEndDecoration
-import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
+module
+
+public import Boltzmann.HardSphere.Definition322MixedEndDecoration
+public import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
 
 /-!
 # Actual mixed source steps and complete end-retagged source evaluation
@@ -11,6 +13,8 @@ chains and pieces are freely retagged together. Actual cut/source step
 naturality also holds for mixed pieces under their original inherited
 physical labels; no source class or multiplicity is discarded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,7 +120,7 @@ theorem iteratedSourceWeight_freeEndRetag
   induction n with
   | zero => rfl
   | succ n ih =>
-      simp only [iteratedSourceWeight, if_true, Bool.false_eq_true, if_false]
+      simp only [iteratedSourceWeight, ite_true, Bool.false_eq_true, ite_false]
       rw [ih (by omega)]
       exact sourceStep_freeMolecule _ _ _ _ _ _ _ _ _ _ _
 

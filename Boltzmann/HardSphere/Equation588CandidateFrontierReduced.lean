@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
-import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRepresentativeFrontier
+public import Boltzmann.HardSphere.Equation588CandidateClusterRecollision
 
 /-!
 # The equation-(5.88) candidate frontier, with the recollision caps discharged
@@ -33,6 +35,8 @@ initial-link label support.
 This is not equation (5.88), quotient coherence, reverse coverage, injectivity
 of the gluing map, or a summation or integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

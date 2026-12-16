@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # The rooted and truncated Penrose selection
@@ -23,6 +25,8 @@ the paper's destructive step-by-step presentation, the forest theorem, and
 the interval-fiber characterization (5.20) remain separate proof targets;
 they are not assumed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNonserialCCTimeDomainBoundary
-import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
 
 /-!
 # The original nonserial sharp-domain profile limit
@@ -21,6 +23,8 @@ pointwise profile limit at every prescribed fixed tuple.
 C1376 reuses the already proved diagonal_any_slots, exported without changing
 its statement or proof; this draft does not edit that source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

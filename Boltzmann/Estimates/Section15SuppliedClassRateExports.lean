@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeAssemblyStatement
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
-import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeAssemblyStatement
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+public import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
 
 /-!
 # Section 15 supplied class rate: the exported DOWN branch (named hypothesis)
@@ -32,6 +34,8 @@ named hypothesis:
 Nonclaims: the exported DOWN statement is NOT proved here (it is the DOWN export node); nothing
 about a rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

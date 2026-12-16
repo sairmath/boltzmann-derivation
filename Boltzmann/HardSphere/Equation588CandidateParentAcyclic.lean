@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceTraversalLift
 
 /-!
 # Equation (5.88): candidate parent acyclicity
@@ -20,6 +22,8 @@ This module proves only raw parent acyclicity.  It does not construct layer or
 initial-link data, a molecule package, a corrected Definition-3.20
 representative, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -326,8 +330,7 @@ theorem equation588CandidateParentLex_wellFounded :
   · change WellFounded ((· > ·) :
       PositiveCumulantLayerIndex ell.1 →
         PositiveCumulantLayerIndex ell.1 → Prop)
-    exact @IsWellFounded.wf
-      (PositiveCumulantLayerIndex ell.1) (· > ·) inferInstance
+    exact Finite.to_wellFoundedGT (α := PositiveCumulantLayerIndex ell.1)
   · intro piece
     exact (sequence.pieces piece).1.wellFormed.parentAcyclic.wellFounded_parent
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Connections
-import Boltzmann.Molecule.Cutting.RefinedLayers
+module
+
+public import Boltzmann.Molecule.Connections
+public import Boltzmann.Molecule.Cutting.RefinedLayers
 
 /-!
 # Section 12.1-12.3: the preliminary gain branches
@@ -124,6 +126,8 @@ Sections 7-9, not available in this combinatorial development.  The two
 printed reductions between the estimates (9.51), (12.2) and (12.7) are
 proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

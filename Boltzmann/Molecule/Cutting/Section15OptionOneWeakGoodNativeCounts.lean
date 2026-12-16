@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodCounts
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodReadRun
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodCounts
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodReadRun
 
 /-!
 # Chronological weak-good counts in the same actual reader list
@@ -10,6 +12,8 @@ exactly the retained original prefix; witnesses never use a later output.
 The counting injection uses the proved disjoint original cuts, not output
 shape uniqueness or a supplied good-output count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

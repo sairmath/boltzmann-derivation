@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCNativeFactory
-import Boltzmann.Molecule.ActualNormalCWeightedSupport
-import Boltzmann.Molecule.ActualTopCWeightedReadback
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeFactory
+public import Boltzmann.Molecule.ActualNormalCWeightedSupport
+public import Boltzmann.Molecule.ActualTopCWeightedReadback
 
 /-!
 # Actual normal-C joint free/original angular readback
@@ -15,6 +17,8 @@ schedule before dimension, radius and the joint observation. The top branch
 uses the existing genuine C restoration, including its scattering and sign;
 no O-style identity or new compatibility premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

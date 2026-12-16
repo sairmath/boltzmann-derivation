@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalOrdinaryQuotientContinuity
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOrdinaryQuotientContinuity
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
 
 /-!
 # Genuine real-time trajectories in the ordinary collision quotient
@@ -15,6 +17,8 @@ contacts. Matching is derived from the literal original laws, not assumed
 as a no-simultaneity certificate. No smooth atlas or residual good domain
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

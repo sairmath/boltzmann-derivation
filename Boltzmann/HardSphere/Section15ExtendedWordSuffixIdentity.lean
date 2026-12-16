@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ExtendedWordHeadIdentity
+module
+
+public import Boltzmann.HardSphere.Section15ExtendedWordHeadIdentity
 
 /-!
 # Every admitted E suffix has the SAME original unordered event sequence
@@ -13,6 +15,8 @@ The actual finite E certificate and pointwise outgoing boundary exclusion
 are explicit. Their AE application is separate. No global word converse,
 bad-domain identification, molecular integral or error estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

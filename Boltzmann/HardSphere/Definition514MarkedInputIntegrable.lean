@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Integrability of the tensor input `f^A ⊗ E_H` of equation (5.42)
@@ -16,6 +18,8 @@ when `f^A` and `E_H` are; Fubini gives integrability of the input.  With
 CYCLE 341 this discharges the tensor-input hypothesis of the (5.42)
 integrability.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -79,7 +83,8 @@ theorem measurePreserving_definition514MarkedSplit :
   convert measurePreserving_piEquivPiSubtypeProd
     (α := fun _ : Fin marked.molecule.1.data.incidence.lineCount => Boltzmann.PhasePoint d)
     (fun _ => (volume : Measure (Boltzmann.PhasePoint d))) (Definition514IsMarkedIndex marked)
-    using 1 <;> rfl
+    using 1
+  rfl
 
 /-- The cumulant factor as a function of the marked coordinates. -/
 def definition514MarkedCumulantFactor (EH : Definition514MarkedLabelConfiguration d marked → ℝ)
@@ -110,9 +115,9 @@ theorem definition514MarkedEquation542Input_eq_split
     Fintype.prod_equiv Identity.equivFin _ _ (fun line => rfl)
   rw [hlines, ← Fintype.prod_subtype_mul_prod_subtype (Definition514IsMarkedIndex marked) h]
   have hmarked : (∏ k : {k // Definition514IsMarkedIndex marked k}, h k.1) = 1 :=
-    Finset.prod_eq_one fun k _ => if_pos k.2
+    Finset.prod_eq_one fun k _ => ite_eq_left k.2
   rw [hmarked, one_mul]
-  exact Finset.prod_congr rfl fun k _ => if_neg k.2
+  exact Finset.prod_congr rfl fun k _ => ite_eq_right k.2
 
 /-- **The tensor input `f^A ⊗ E_H` is integrable** when `f^A` and `E_H` are. -/
 theorem definition514MarkedEquation542Input_integrable

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
+module
+
+public import Boltzmann.HardSphere.Section5ErrorMarkedPermutationAverage
 
 /-!
 # The original error permutation average of positive marked integrals
@@ -16,6 +18,8 @@ assumed, and no sum is moved through a geometric lintegral. The actual
 residual keeps its own original permutation average elsewhere.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -26,7 +30,7 @@ open Section5ErrorMarkedPermutationAverage Definition322323GeometricDynamicsInte
 open scoped BigOperators NNReal ENNReal
 noncomputable section
 
-private instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
+instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
     Fintype {previous : Finset ℕ // previous ⊆ labels.labelSet} :=
   Fintype.subtype labels.labelSet.powerset (fun _ => Finset.mem_powerset)
 

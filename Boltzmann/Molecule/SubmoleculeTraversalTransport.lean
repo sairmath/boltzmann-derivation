@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Submolecule
-import Boltzmann.Molecule.LineTraversalTransport
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.Submolecule
+public import Boltzmann.Molecule.LineTraversalTransport
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # Exact original traversal transport through an induced realization
@@ -10,6 +12,8 @@ retained target edge, including its oriented endpoint ports. A selected
 original traversal therefore transports constructor by constructor, with
 its exact ordered edge and atom lists and both nodup certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,9 +106,9 @@ theorem exists_mapped_traversal
       (realization.edgeEquiv ⟨edge, meets⟩).1
     else (realization.edgeEquiv ⟨incoming, edgesMeet incoming walk.incoming_mem_edges⟩).1
   have atomRead (atom : ambient.incidence.Atom) (member : atom ∈ selected) :
-      atomMap atom = realization.atomEquiv ⟨atom, member⟩ := by simp only [atomMap, dif_pos member]
+      atomMap atom = realization.atomEquiv ⟨atom, member⟩ := by simp only [atomMap, dite_eq_left member]
   have edgeRead (edge : ambient.incidence.Edge) (meets : EdgeMeetsAtomSubmolecule ambient selected edge) :
-      edgeMap edge = (realization.edgeEquiv ⟨edge, meets⟩).1 := by simp only [edgeMap, dif_pos meets]
+      edgeMap edge = (realization.edgeEquiv ⟨edge, meets⟩).1 := by simp only [edgeMap, dite_eq_left meets]
   have serialMap : ∀ lower atom upper, (lower, atom, upper) ∈ walk.transitions →
       target.incidence.SerialAt (atomMap atom) (edgeMap lower) (edgeMap upper) := by
     intro lower atom upper member

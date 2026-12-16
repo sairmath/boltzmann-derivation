@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainRemainder
-import Boltzmann.Molecule.Cutting.ToyLayerFSource
-import Boltzmann.Molecule.Cutting.ToyCutLinkPartition
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainRemainder
+public import Boltzmann.Molecule.Cutting.ToyLayerFSource
+public import Boltzmann.Molecule.Cutting.ToyCutLinkPartition
 
 /-!
 # Exact source inputs exclude empty edges and links throughout actual cuts
@@ -12,6 +14,8 @@ both. A complete supplied original run consequently has no complete
 component in its actual final remainder. No general Proposition 10.4
 statement, shape count, or goodness hypothesis is proved or substituted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

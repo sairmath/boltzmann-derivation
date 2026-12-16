@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RetainedIntrinsicForest
-import Boltzmann.HardSphere.Section5PhysicalLabeledPenroseIso
+module
+
+public import Boltzmann.HardSphere.Section5RetainedIntrinsicForest
+public import Boltzmann.HardSphere.Section5PhysicalLabeledPenroseIso
 
 /-!
 # The retained terminal and its selected forest depend only on the retained molecule
@@ -9,6 +11,8 @@ molecules to their C-terminals. The exact O-pair characterization then
 transports the constructed selection forests, without relating either
 discarded component or original full-base presentation.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

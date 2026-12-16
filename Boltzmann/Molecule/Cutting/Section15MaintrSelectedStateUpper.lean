@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreInvariant
 
 /-!
 # Section 15: upper-to-base uniqueness after actual preprocessing
@@ -9,6 +11,8 @@ the original removed set `X₀⁺(A)`. Thus a surviving upper atom has at most
 one original base neighbor, even before SELECT2 removes further atoms.
 This argument retains the two original witnessing bond identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

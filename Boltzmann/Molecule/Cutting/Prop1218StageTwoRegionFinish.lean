@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionLoop
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerReplay
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSingleComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionLoop
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
 
 /-!
 # Consuming the actual A-loop endpoint in the single-component DOWN stage
@@ -18,6 +20,8 @@ or canonicality is claimed. Detached replay uses the existing exact
 CutComponent identities, without claiming a native RawIncidence or an
 endpoint identification for generalCutOutputData.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

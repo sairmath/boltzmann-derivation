@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97Section15CapsProducer
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Prop97Section15CapsProducer
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Section 15 exports: the Chapter 15 caps Outputs keep the lower no-weak export
@@ -38,6 +40,8 @@ keeps the `Output` and its export:
 Nonclaims: there is no new producer. Nothing is asserted about the relayering
 from the carrier `M°^{+j}` to `M°`, the Section 9.2 rate or Proposition 6.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

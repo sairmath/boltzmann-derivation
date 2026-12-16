@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderLinearExceptionalTopology
-import Boltzmann.HardSphere.AlexanderLocalWordTopology
-import Boltzmann.HardSphere.AlexanderConcreteRegularSet
-import Mathlib.MeasureTheory.Measure.OpenPos
-import Mathlib.Topology.Baire.Lemmas
+module
+
+public import Boltzmann.HardSphere.AlexanderLinearExceptionalTopology
+public import Boltzmann.HardSphere.AlexanderLocalWordTopology
+public import Boltzmann.HardSphere.AlexanderConcreteRegularSet
+public import Mathlib.MeasureTheory.Measure.OpenPos
+public import Mathlib.Topology.Baire.Lemmas
 
 /-!
 # The actual dynamical exceptional set is meagre
@@ -18,6 +20,8 @@ These are statements about the existing ambient exceptional set. They
 do not identify its complement with the actual past-complete invariant
 carrier, nor assert residuality in the ordinary collision quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

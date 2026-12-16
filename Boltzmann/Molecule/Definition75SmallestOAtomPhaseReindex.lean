@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomIntegrationEdges
-import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomIntegrationEdges
+public import Boltzmann.Molecule.Definition75UpperRepresentativePhaseTransport
 
 /-!
 # Proposition 7.5: exact phase-volume split at the smallest O atom
@@ -18,6 +20,8 @@ The final Tonelli identity concerns ordinary nonnegative phase integrals.
 It does not factor singular atom kernels or establish the physical indicator
 recursion. No conclusion of (7.13)--(7.16) or Proposition 7.5 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

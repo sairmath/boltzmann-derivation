@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryContinuation
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryReaderIdentity
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryContinuation
 
 /-!
 # Genuine componentwise Option 2 cut trees
@@ -10,6 +12,8 @@ atomless residual is retained at that actual position. The continuation
 equality includes the complete dependent coordinate reader, not merely
 the molecule data. No native qualification or goodness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

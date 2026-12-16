@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationEmptyLinks
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationEmptyLinks
 
 /-!
 # Structural conditions on both outputs of a second actual cut
@@ -8,6 +10,8 @@ particular, all original empty ends were already assigned to the first free
 output, so neither second output has an empty edge. This fact does not
 require the original molecule to have no empty edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

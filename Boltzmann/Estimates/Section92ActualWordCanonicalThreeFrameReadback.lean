@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThreeDispatch
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+module
+
+public import Boltzmann.Estimates.Section92ActualWordCanonicalGoodThreeDispatch
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordShapes
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
 
 /-!
 # Actual free-build frames for original C-three readback
@@ -14,6 +16,8 @@ chronological earlier atoms and original ports remain attached to that run.
 The required canonical fixed-port and same-tree phase consumers are built
 on these literal frames; other component types keep their own dispatch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -519,7 +523,7 @@ private theorem three_reverse_split {M : RawIncidence} (select : ℕ → Bool)
   have component : refineComponent (select i) i X =
       [⟨{site}, .three, select i, i⟩] := by
     unfold refineComponent
-    rw [if_neg (not_two_of_three three), if_pos three, atoms]
+    rw [ite_eq_right (not_two_of_three three), ite_eq_left three, atoms]
   unfold refinePlan
   conv_lhs => rw [split_at lookup]
   rw [refinePlanFrom_append]
@@ -988,7 +992,7 @@ private theorem original_three_peel {target : MoleculeData} (wf : target.WellFor
   change ∃ shape, threeNode R ⟨{site}, .three, false, i⟩ rest valid disjoint image = _
   unfold threeNode
   dsimp only
-  rw [dif_pos kindR]
+  rw [dite_eq_left kindR]
   exact ⟨_, rfl⟩
 
 private theorem normalC_continuation (data : MoleculeData) (wf : data.WellFormed)
@@ -1271,9 +1275,9 @@ theorem actual_unselected_c_three_frame_fixed_slot (output : Output constants in
   · intro atom
     dsimp only
     rcases geometry with top | bottom
-    · rw [if_neg (by rw [top.1]; decide)]
+    · rw [ite_eq_right (by rw [top.1]; decide)]
       exact top.2.2.1 atom
-    · rw [if_pos bottom.1]
+    · rw [ite_eq_left bottom.1]
       exact bottom.2.2.1 atom
   · intro dimension state regular
     obtain ⟨frameRegular, framePorts, frameTimes⟩ :=

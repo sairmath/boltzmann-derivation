@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.Section5PenroseOrderedNaturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525AllowedFactorNaturality
+module
+
+public import Boltzmann.Combinatorics.Section5PenroseOrderedNaturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherence
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525AllowedFactorNaturality
 
 /-!
 # Actual Penrose allowed-set transport for physical source presentations
@@ -13,6 +15,8 @@ from those source data, not included as an additional interface premise.
 This remains the physical-label-preserving source relation, not arbitrary
 Definition-3.3 naturality of the artificial Penrose operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

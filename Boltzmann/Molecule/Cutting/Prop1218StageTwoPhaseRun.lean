@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseDegree
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseShapes
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseMono
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseDegree
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseShapes
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseMono
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseCleanup
 
 /-!
 # One complete fixed-focus lower sweep and its cleanup
@@ -18,6 +20,8 @@ outputs in the sweep. Cleanup consists of Two outputs. The counters are
 computed on the same literal step list, without an assumed execution,
 termination, elementary-output, or gain certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

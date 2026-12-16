@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeDownProducer
-import Boltzmann.Estimates.Section15ExportDownSeparated
-import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeDownProducer
+public import Boltzmann.Estimates.Section15ExportDownSeparated
+public import Boltzmann.Estimates.Section92ActualOBornEmptyEnds
 
 /-!
 # Section 15 DOWN exports: the DOWN branch output with the per-leaf facts
@@ -29,6 +31,8 @@ facts are added on every leaf:
 Nonclaims: the strong native conclusion is a premise here; the actual DOWN
 branch is assembled in `Section15ExportDownStatement`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

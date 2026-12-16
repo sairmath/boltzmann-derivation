@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BFKCollisionInduction
-import Boltzmann.HardSphere.CollisionBounds
+module
+
+public import Boltzmann.HardSphere.BFKCollisionInduction
+public import Boltzmann.HardSphere.CollisionBounds
 
 /-!
 # Comparison with the paper's explicit BFK collision bound
@@ -9,6 +11,8 @@ The complete-encounter geometry yields fewer than
 The finite-alphabet recurrence for `choose N 2` possible pairs then lies below
 the explicit bound already recorded in `CollisionBounds`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

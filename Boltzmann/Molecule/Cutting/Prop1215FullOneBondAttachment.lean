@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # Full one-bond components have unique forest attachment
@@ -11,6 +13,8 @@ boundary set, whose cardinality is exactly one by the definition of the
 added part. This proves the structural forest attachment condition from
 the actual definition, without assuming a merge count or uniqueness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

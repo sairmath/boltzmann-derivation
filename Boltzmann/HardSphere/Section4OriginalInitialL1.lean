@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Boltzmann.Statistical.ConfigurationAppendTonelli
+module
+
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Boltzmann.Statistical.ConfigurationAppendTonelli
 
 /-!
 # The actual initial law (1.7) supplies the sector and factorial L1 bounds
@@ -11,6 +13,8 @@ majorant for each sector mass. Summing with the original tail weight 1/n!
 at particle number s+n gives a finite exponential majorant. These are
 initial-law results, independent of any supplied dynamics or final bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixEventIncidence
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixEventIncidence
 
 /-!
 # Complete chronological event schedules on actual prefix particle lines
@@ -13,6 +15,8 @@ path or particle-event exhaustion certificate is added as a premise.
 Vacant particles have no earlier collision, including at time zero. This
 does not rule out a collision exactly at the incoming observation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

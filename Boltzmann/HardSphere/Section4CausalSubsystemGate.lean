@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section4ActualHistoryGate
-import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
+module
+
+public import Boltzmann.HardSphere.Section4ActualHistoryGate
+public import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
 
 /-!
 # Concrete causal gates under an isolated literal subsystem restriction
@@ -16,6 +18,8 @@ flow equality, full-graph isomorphism, or physical operator factorization is
 asserted. Query zero, empty subsystems, and source terminal collisions remain
 within the stated scope. This is the gate-locality step toward Lemma 5.6 part 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

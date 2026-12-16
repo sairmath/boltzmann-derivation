@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
 
 /-!
 # Definition 7.3 serial geometry under an exact clock-origin change
@@ -22,6 +24,8 @@ mass, physical-indicator covariance, or source/input-Q equality is claimed.
 The negative free-transport shift here changes the clock origin and does
 not resolve the separate literal input-sign issue in equation (7.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

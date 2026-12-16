@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualTrimmedIntervals
+module
+
+public import Boltzmann.Estimates.Prop1213ActualTrimmedIntervals
 
 /-!
 # Actual PL ascent for closed bands and the original Y complement
@@ -8,6 +10,8 @@ interval, run the same recursion, and restore the excluded top physical
 layer through the existing component injection. The original Y is a union
 of whole middle components, so the same ascent restricts to its complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

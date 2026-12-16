@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalBody
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalBody
 
 /-!
 # The retained actual partial product on the original geometric components
@@ -7,6 +9,8 @@ The full restricted-cluster isomorphism identifies the actual particle sets.
 The existing component history comparison is applied only to retained BODY
 events. Discarded component events are never assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -129,7 +133,7 @@ theorem ae_retainedCanonical_partialProduct_eq_sourceGeometric :
       exact selected (same ▸ (retainedCanonicalClusterIndexEquiv split cluster).2)
     change ambientComposedPartialFlowMap hd positive parameters.Lambda parameters.Gamma subsets query initial label =
       foldProduct hd positive tau family query (sourceRetainedComponentIndices split.source).toList initial label
-    rw [ambientComposedPartialFlowMap, dif_neg inactive]
+    rw [ambientComposedPartialFlowMap, dite_eq_right inactive]
     exact (fold_outside hd positive tau family query _ initial index
       (by simpa only [Finset.mem_toList] using selected) label member).symm
 

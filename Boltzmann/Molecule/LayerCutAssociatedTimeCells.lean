@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutAssociatedState
-import Boltzmann.Molecule.LayerCutRawRelations
+module
+
+public import Boltzmann.Molecule.LayerCutAssociatedState
+public import Boltzmann.Molecule.LayerCutRawRelations
 
 /-!
 # Original edge time cells on a closed physical layer
@@ -11,6 +13,8 @@ no extra restriction there, by parent-layer monotonicity and the original
 strict time domain. Grid endpoints are included; event-time inequalities
 keep their original strict/non-strict directions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

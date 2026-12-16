@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
-import Boltzmann.Molecule.AssociatedReductionUniformFrontierThirdLineNullity
+module
+
+public import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
+public import Boltzmann.Molecule.AssociatedReductionUniformFrontierThirdLineNullity
 
 /-!
 # Generic third-contact exclusion for bare finite E histories
@@ -23,6 +25,8 @@ separation, new Alexander input or molecule-reduction existence is assumed.
 This is a finite-history event exclusion, not global trajectory existence,
 an all-pair separation theorem or a selected-flow integral law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

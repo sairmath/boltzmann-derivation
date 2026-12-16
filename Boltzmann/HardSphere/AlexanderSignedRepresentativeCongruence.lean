@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderSignedFiberPartition
+module
+
+public import Boltzmann.HardSphere.AlexanderSignedFiberPartition
 
 /-!
 # Source-exact comparison of signed fiber operators
@@ -9,6 +11,8 @@ null images. The equivalence below then retains each source point and its
 true target equality. Support restrictions are explicit, not a conflation
 of ambient volume with volume on the nonoverlap carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

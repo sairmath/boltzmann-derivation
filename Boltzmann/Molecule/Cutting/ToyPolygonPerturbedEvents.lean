@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationSimplicity
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
-import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationSimplicity
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
+public import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
 
 /-!
 # Actual original-pair event simplicity in the perturbed polygon window
@@ -12,6 +14,8 @@ by an actual native pair. Equal perturbed times force the same native index
 and hence the same unordered original labels. The argument uses literal
 pair identities, not a count of events or a supplied simplicity premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

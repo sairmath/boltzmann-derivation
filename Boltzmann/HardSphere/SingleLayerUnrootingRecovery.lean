@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.SingleLayerRerootingRecovery
+module
+
+public import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 
 /-!
 # Exact recovery after unrooting a single-layer molecule
@@ -13,6 +15,8 @@ set recovers the complete physical labeled-molecule structure.
 The theorem is local to one molecule.  It constructs no disjoint union with a
 discarded molecule and makes no pair-coverage or recombination claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

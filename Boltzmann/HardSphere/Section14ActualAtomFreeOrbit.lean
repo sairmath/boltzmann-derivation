@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section14ActualAtomFreeOperator
-import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
+module
+
+public import Boltzmann.HardSphere.Section14ActualAtomFreeOperator
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitScalar
 
 /-!
 # The actual zero-atom tensor row
@@ -9,6 +11,8 @@ geometry. The native output conull set is pulled back through the genuine
 one-particle coordinate isomorphism before the empty nonroot integral is
 evaluated. The original epsilon factor is proved to be one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

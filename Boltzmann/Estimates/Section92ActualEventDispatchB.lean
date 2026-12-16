@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
-import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
-import Boltzmann.Estimates.Section92ActualEventSectorB
-import Boltzmann.Estimates.Section92ActualPerLeafRateB
-import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeMassB
-import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixBlockReaderB
+public import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
+public import Boltzmann.Estimates.Section92ActualEventSectorB
+public import Boltzmann.Estimates.Section92ActualPerLeafRateB
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeMassB
+public import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
 
 /-!
 # The per-leaf event cost of the extended fold, dispatched by the plan block
@@ -75,6 +77,8 @@ shape certificate, whose regularity after fixing is not a clause of
 Definition 9.4(3d). No terminal cost and no rate is proved here.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -130,7 +134,7 @@ theorem nodeGaussianCostB_ofKept (R : FreeRemainder target)
       PeelNodeB.ofKept selection step = PeelNodeB.ofKept selection' step' :=
     ⟨selection, step, rfl⟩
   unfold nodeGaussianCostB
-  rw [dif_pos kept]
+  rw [dite_eq_left kept]
   obtain ⟨same, sameStep⟩ := peelNodeB_ofKept_injective
     (Classical.choose_spec (Classical.choose_spec kept))
   exact keptGaussianCostB_congr R same step _ sameStep epsilon gamma a b center radius
@@ -149,8 +153,8 @@ theorem nodeGaussianCostB_of_selected (R : FreeRemainder target)
     (M cap : ℝ) :
     nodeGaussianCostB R node epsilon gamma a b center radius M cap = 1 := by
   unfold nodeGaussianCostB
-  rw [dif_neg (fun ⟨selection, step, same⟩ => notKept selection step same),
-    if_neg (fun ⟨selection, leaf, same⟩ => notThirtyThree selection leaf same)]
+  rw [dite_eq_right (fun ⟨selection, step, same⟩ => notKept selection step same),
+    ite_eq_right (fun ⟨selection, leaf, same⟩ => notThirtyThree selection leaf same)]
 
 /-- The fold cost of a `{33B}` node is `M · exp (2 γ cap²)`. -/
 theorem nodeGaussianCostB_thirtyThreeB (R : FreeRemainder target)
@@ -164,9 +168,9 @@ theorem nodeGaussianCostB_thirtyThreeB (R : FreeRemainder target)
         epsilon gamma a b center radius M cap =
       ENNReal.ofReal M * ENNReal.ofReal (Real.exp (gamma * (2 * cap ^ 2))) := by
   unfold nodeGaussianCostB
-  rw [dif_neg (fun ⟨selection', step, same⟩ =>
+  rw [dite_eq_right (fun ⟨selection', step, same⟩ =>
       ofKept_ne_thirtyThreeBB selection' step selection leaf same.symm),
-    if_pos ⟨selection, leaf, rfl⟩]
+    ite_eq_left ⟨selection, leaf, rfl⟩]
 
 /-- The kept cost of a kept `{2}` leaf is `1`. -/
 theorem keptGaussianCostB_of_two (R : FreeRemainder target)
@@ -243,7 +247,7 @@ theorem actualPrefixGaussianStepCostB_eq_node (output : PerLeafCore constants in
           (actualPrefixSourceEdgeB p output leaf select noTwo n edge)),
     fun atom => by ring, ?_⟩
   unfold actualPrefixGaussianStepCostB
-  rw [dif_pos more]
+  rw [dite_eq_left more]
 
 /-- The literal step cost at a `{2}` block is `1`. -/
 theorem literal_cost_of_twoB (output : PerLeafCore constants input)
@@ -750,29 +754,29 @@ theorem eventCostB_transferB
     (nodeMass alpha choices orientations schedule theta) n more
   unfold blockEventCostB
   by_cases three : B.tag = .three ∧ B.select = false
-  · rw [if_pos three]
+  · rw [ite_eq_left three]
     by_cases pair : BlockThirtyThreeAB output leaf B
-    · rw [if_pos pair]
+    · rw [ite_eq_left pair]
       by_cases good : BlockGoodB output leaf B
-      · rw [if_pos good]
+      · rw [ite_eq_left good]
         exact thirtyThreeA alpha choices orientations schedule theta n more B block three.1
           three.2 pair good
-      · rw [if_neg good]
+      · rw [ite_eq_right good]
         exact literal
-    · rw [if_neg pair]
+    · rw [ite_eq_right pair]
       by_cases good : BlockGoodB output leaf B
-      · rw [if_pos good]
+      · rw [ite_eq_left good]
         by_cases near : BlockTimesNearB output leaf B
-        · rw [if_pos near]
+        · rw [ite_eq_left near]
           exact timesNear_block_transferB p hd two f0 finite output leaf select noTwo choices
             orientations schedule theta tau_same beta betaPositive gamma gammaPositive q ell
             before highest T horizon Bq BqNonnegative solutionBound alpha Cv n more B block
             three.1 three.2 pair near
-        · rw [if_neg near]
+        · rw [ite_eq_right near]
           by_cases gain : BlockGainMarkedB output leaf B
-          · rw [if_pos gain]
+          · rw [ite_eq_left gain]
             exact literal
-          · rw [if_neg gain]
+          · rw [ite_eq_right gain]
             by_cases pairNear : BlockPairNearB output leaf B
             · exact PrefixNodeTransferB.mono p hd two f0 finite
                 (goodThree_pair_transferB p hd two f0 finite output leaf select noTwo choices
@@ -784,25 +788,25 @@ theorem eventCostB_transferB
                     ENNReal.ofReal_ne_top (collisionLocalizationMass_ne_top gammaPositive))⟩)
             · exact goodThree alpha choices orientations schedule theta n more B block three.1
                 three.2 pair good near gain pairNear
-      · rw [if_neg good]
+      · rw [ite_eq_right good]
         exact literal
-  · rw [if_neg three]
+  · rw [ite_eq_right three]
     by_cases isolated : B.tag = .isolated
-    · rw [if_pos isolated]
+    · rw [ite_eq_left isolated]
       by_cases four : BlockFourB output leaf B
-      · rw [if_pos four]
+      · rw [ite_eq_left four]
         by_cases goodFree : BlockGoodB output leaf B ∧ ¬ BlockGainMarkedB output leaf B
-        · rw [if_pos goodFree]
+        · rw [ite_eq_left goodFree]
           exact goodFour alpha choices orientations schedule theta n more B block isolated four
             goodFree.1 goodFree.2
-        · rw [if_neg goodFree]
+        · rw [ite_eq_right goodFree]
           exact badFour_block_transferB p hd two f0 finite output leaf select noTwo choices
             orientations schedule theta tau_same beta betaPositive gamma gammaPositive.le q ell
             before highest T horizon Bq BqNonnegative solutionBound alpha Cv n more B block
             isolated four smallFour Cx radiusBound
-      · rw [if_neg four]
+      · rw [ite_eq_right four]
         exact fortyFour alpha choices orientations schedule theta n more B block isolated four
-    · rw [if_neg isolated]
+    · rw [ite_eq_right isolated]
       exact literal
 
 end Transfers
@@ -1087,7 +1091,7 @@ theorem blockGainWeightB_le_far (output : PerLeafCore constants input) (leaf : L
     blockGainWeightB output leaf B ≤ epsilon ^ RawIncidence.upsilon d := by
   obtain ⟨X, lookup, marked⟩ := gain
   unfold blockGainWeightB componentGainWeightCore
-  rw [if_neg notTwo, lookup]
+  rw [ite_eq_right notTwo, lookup]
   simp only [Option.elim_some]
   unfold InitialGainAllocation.weight
   have nonempty := (InitialGainAllocation.hasGainAt_iff_nonempty _ _).mp marked
@@ -1107,7 +1111,7 @@ theorem componentFactorCore_of_threeB (output : PerLeafCore constants input)
         then epsilon ^ RawIncidence.upsilon d else 1) := by
   classical
   simp only [componentFactorCore, lookup, RawIncidence.GoodnessContext.IsBad]
-  rw [if_neg (not_isFour_of_isThreeB three), mul_one]
+  rw [ite_eq_right (not_isFour_of_isThreeB three), mul_one]
 
 end BlockFactors
 
@@ -1147,7 +1151,7 @@ theorem eventCostB_unitB (output : PerLeafCore constants input) (leaf : Leaf out
     have notIsolated : ¬ B.tag = .isolated := by
       rw [two]
       decide
-    rw [if_neg notThree, if_neg notIsolated]
+    rw [ite_eq_right notThree, ite_eq_right notIsolated]
     exact (literal_cost_of_twoB p output leaf select noTwo gamma (fun _ => 0) Cv M n more B block
       two).le
   · have notThree : ¬ (B.tag = .three ∧ B.select = false) := fun h => by
@@ -1156,7 +1160,7 @@ theorem eventCostB_unitB (output : PerLeafCore constants input) (leaf : Leaf out
     have notIsolated : ¬ B.tag = .isolated := by
       rw [three]
       decide
-    rw [if_neg notThree, if_neg notIsolated]
+    rw [ite_eq_right notThree, ite_eq_right notIsolated]
     exact (literal_cost_of_selectedB p output leaf select noTwo gamma (fun _ => 0) Cv M n more B
       block three selected).le
 
@@ -1240,10 +1244,10 @@ theorem eventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf out
   have notTwo : B.tag ≠ .two := fun h => notUnit (Or.inl h)
   unfold blockEventCostB
   by_cases three : B.tag = .three ∧ B.select = false
-  · rw [if_pos three, three_block_factorB_unselected output leaf three.1 three.2]
+  · rw [ite_eq_left three, three_block_factorB_unselected output leaf three.1 three.2]
     obtain ⟨-, shape⟩ := refineComponentB_three inX three.1
     by_cases pair : BlockThirtyThreeAB output leaf B
-    · rw [if_pos pair]
+    · rw [ite_eq_left pair]
       have pairX : X.IsThirtyThreeA := by
         obtain ⟨X', lookup', h⟩ := pair
         rw [same X' lookup'] at h
@@ -1256,17 +1260,17 @@ theorem eventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf out
           obtain ⟨X', lookup', h⟩ := good
           rw [same X' lookup'] at h
           exact h
-        rw [if_pos good, if_pos goodX]
+        rw [ite_eq_left good, ite_eq_left goodX]
         exact weighted_finishB (thirtyThreeA_cost_leB gamma0Positive logOne positive k_tube
           k_local) (weight_le_one_mulB wOne) (by linarith) c_pair logOne le_rfl
       · have notGoodX : ¬ InitialGainGoodness.Component.IsGood (inheritedGain output.word leaf)
             (goodnessContext input output.word leaf)
             ((outputMolecule output.word leaf).take B.source) X := fun h => good ⟨X, lookup, h⟩
-        rw [if_neg good, if_neg notGoodX, literal_cost_of_threeB p output leaf select noTwo _
+        rw [ite_eq_right good, ite_eq_right notGoodX, literal_cost_of_threeB p output leaf select noTwo _
           (fun _ => 0) Cv _ n more B block three.1 three.2]
         exact weighted_finishB (literalThree_cost_leB gamma0Positive logOne tauNonneg)
           (weight_le_one_mulB wOne) tauLocal c_tau logOne k_local
-    · rw [if_neg pair]
+    · rw [ite_eq_right pair]
       have threeX : X.IsThree := by
         rcases shape with ⟨h, -⟩ | ⟨h, -⟩
         · exact h
@@ -1279,37 +1283,37 @@ theorem eventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf out
           obtain ⟨X', lookup', h⟩ := good
           rw [same X' lookup'] at h
           exact h
-        rw [if_pos good, if_pos goodX]
+        rw [ite_eq_left good, ite_eq_left goodX]
         by_cases near : BlockTimesNearB output leaf B
-        · rw [if_pos near]
+        · rw [ite_eq_left near]
           exact weighted_finishB (timesNear_cost_leB gamma0Positive logOne positive)
             (weight_le_one_mulB wOne) (by linarith) c_near logOne k_local
-        · rw [if_neg near]
+        · rw [ite_eq_right near]
           by_cases gain : BlockGainMarkedB output leaf B
-          · rw [if_pos gain, literal_cost_of_threeB p output leaf select noTwo _ (fun _ => 0) Cv _
+          · rw [ite_eq_left gain, literal_cost_of_threeB p output leaf select noTwo _ (fun _ => 0) Cv _
               n more B block three.1 three.2]
             have weight := weight_le_far_mulB (g := 1)
               (blockGainWeightB_le_far output leaf positive small B notTwo gain) far
             rw [mul_one] at weight
             exact weighted_finishB (literalThree_cost_leB gamma0Positive logOne tauNonneg) weight
               tauLocal c_tau logOne k_local
-          · rw [if_neg gain]
+          · rw [ite_eq_right gain]
             exact weighted_finishB (goodThreeOther_cost_leB gamma0Positive logOne positive
               tauNonneg k_good k_local) (weight_le_one_mulB wOne) (by linarith) c_good logOne
               le_rfl
       · have notGoodX : ¬ InitialGainGoodness.Component.IsGood (inheritedGain output.word leaf)
             (goodnessContext input output.word leaf)
             ((outputMolecule output.word leaf).take B.source) X := fun h => good ⟨X, lookup, h⟩
-        rw [if_neg good, if_neg notGoodX, literal_cost_of_threeB p output leaf select noTwo _
+        rw [ite_eq_right good, ite_eq_right notGoodX, literal_cost_of_threeB p output leaf select noTwo _
           (fun _ => 0) Cv _ n more B block three.1 three.2]
         exact weighted_finishB (literalThree_cost_leB gamma0Positive logOne tauNonneg)
           (weight_le_one_mulB wOne) tauLocal c_tau logOne k_local
-  · rw [if_neg three]
+  · rw [ite_eq_right three]
     by_cases isolated : B.tag = .isolated
-    · rw [if_pos isolated]
+    · rw [ite_eq_left isolated]
       obtain ⟨shapes, -⟩ := refineComponentB_isolated inX isolated
       by_cases four : BlockFourB output leaf B
-      · rw [if_pos four, isolated_block_factorB output leaf isolated]
+      · rw [ite_eq_left four, isolated_block_factorB output leaf isolated]
         have fourX : X.IsFour := by
           obtain ⟨X', lookup', h⟩ := four
           rw [same X' lookup'] at h
@@ -1322,12 +1326,12 @@ theorem eventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf out
             obtain ⟨X', lookup', h⟩ := goodFree.1
             rw [same X' lookup'] at h
             exact h
-          rw [if_pos goodFree, if_pos goodX]
+          rw [ite_eq_left goodFree, ite_eq_left goodX]
           exact weighted_finishB (a := 1) (K := goodFourLogExponent d Cx Cv)
             (g := p.epsilon ^ RawIncidence.upsilon d * p.epsilon ^ (-((d : ℝ) - 1)))
             (le_of_eq (by unfold goodFourCostB; congr 1; ring)) (weight_le_one_mulB wOne)
             zero_le_one c_one logOne k_goodFour
-        · rw [if_neg goodFree]
+        · rw [ite_eq_right goodFree]
           by_cases gain : BlockGainMarkedB output leaf B
           · have goodX : InitialGainGoodness.Component.IsGood (inheritedGain output.word leaf)
                 (goodnessContext input output.word leaf)
@@ -1335,7 +1339,7 @@ theorem eventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf out
               obtain ⟨X', lookup', marked⟩ := gain
               rw [same X' lookup'] at marked
               exact Or.inr ⟨Or.inr fourX, marked⟩
-            rw [if_pos goodX]
+            rw [ite_eq_left goodX]
             exact weighted_finishB (a := 1) (K := fourLogExponent d Cx Cv)
               (g := p.epsilon ^ (-((d : ℝ) - 1)))
               (le_of_eq (by unfold badFourCostB; congr 1; ring))
@@ -1345,19 +1349,19 @@ theorem eventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf out
                 (inheritedGain output.word leaf) (goodnessContext input output.word leaf)
                 ((outputMolecule output.word leaf).take B.source) X :=
               fun h => goodFree ⟨⟨X, lookup, h⟩, gain⟩
-            rw [if_neg notGoodX, one_mul]
+            rw [ite_eq_right notGoodX, one_mul]
             exact weighted_finishB (a := 1) (K := fourLogExponent d Cx Cv)
               (g := p.epsilon ^ (-((d : ℝ) - 1)))
               (le_of_eq (by unfold badFourCostB; congr 1; ring)) (weight_le_one_mulB wOne)
               zero_le_one c_one logOne k_four
-      · rw [if_neg four]
+      · rw [ite_eq_right four]
         have fortyFourX : X.IsFortyFour := shapes.resolve_left (fun h => four ⟨X, lookup, h⟩)
         rw [isolated_block_factorB_of_fortyFour_classified output leaf lookup fortyFourX isolated]
         exact weighted_finishB (a := 1) (K := goodFortyFourLogExponent d Cx Cv)
           (g := p.epsilon ^ RawIncidence.upsilon d)
           (le_of_eq (by unfold fortyFourCostB; congr 1; ring)) (weight_le_one_mulB wOne)
           zero_le_one c_one logOne k_fortyFour
-    · rw [if_neg isolated]
+    · rw [ite_eq_right isolated]
       have tag : B.tag = .thirtyThreeB := by
         cases hB : B.tag with
         | two => exact absurd hB notTwo

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
+module
+
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
 
 /-!
 # The original velocity rescaling in Proposition 9.8
@@ -17,6 +19,8 @@ momentum, fixed-end erasure, source law or target conservation premise is
 used. This scalar transport alone does not assert Proposition 9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -101,7 +105,7 @@ theorem scaling_preserves_original_inputs_and_product
       _ ≤ ∏ atom : M.Atom, a⁻¹ *
           (1 + ‖scaled ((presentations atom).bottomEdgeAtSlot 0) -
             scaled ((presentations atom).bottomEdgeAtSlot 1)‖) :=
-        Finset.prod_le_prod (fun atom _ => add_nonneg zero_le_one (norm_nonneg _))
+        Finset.prod_le_prod₀ (fun atom _ => add_nonneg zero_le_one (norm_nonneg _))
           (fun atom _ => factorBound atom)
       _ = _ := by
         rw [Finset.prod_mul_distrib]

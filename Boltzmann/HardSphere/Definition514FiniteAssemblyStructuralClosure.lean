@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514DisjointUnionExactForest
-import Boltzmann.HardSphere.Definition514DisjointUnionExactBounds
-import Boltzmann.HardSphere.Definition514DisjointUnionExactClusterBounds
+module
+
+public import Boltzmann.HardSphere.Definition514DisjointUnionExactForest
+public import Boltzmann.HardSphere.Definition514DisjointUnionExactBounds
+public import Boltzmann.HardSphere.Definition514DisjointUnionExactClusterBounds
 
 /-!
 # Unconditional exact structural closure of the actual finite assembly
@@ -19,6 +21,8 @@ an exact Definition-5.7 representative at the original root set Q.
 Canonical decoder recovery and physical Penrose factorization remain
 separate; no equation-(5.61) summation identity is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileOwners
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop1217RefinementTreeComposition
-import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeMarkedProfileOwners
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop1217RefinementTreeComposition
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
 
 /-!
 # The same actual Case B owner tree, installed on the original carrier
@@ -17,6 +19,8 @@ complement. No old physical Word or UP program is appended and run again.
 No OriginalPhase, OriginalGood or TwoGood existential selector is called.
 This does not yet assemble a whole Word or prove the final TwoGood payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

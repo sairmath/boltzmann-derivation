@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerData
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
-import Boltzmann.HardSphere.Equation588CandidateLineEndWellFormed
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerData
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+public import Boltzmann.HardSphere.Equation588CandidateLineEndWellFormed
 
 /-!
 # Equation (5.88) candidate initial-link data
@@ -17,6 +19,8 @@ that carrier by the nonempty traversal occurrences and makes no cardinality
 inference.  This module does not yet package `MoleculeData`, a well-formed
 merged molecule, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

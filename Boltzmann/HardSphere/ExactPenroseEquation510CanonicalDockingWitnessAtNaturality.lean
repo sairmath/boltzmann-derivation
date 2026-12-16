@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510EndpointLocalDocking
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510EndpointLocalDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalReconstructionEdgeNaturality
 
 /-!
 # Naturality of endpoint-local canonical docking witnesses
@@ -15,6 +17,8 @@ Every declaration is indexed only by the supplied source and target deletions,
 label bounds, and endpoint boundaries.  No deletion family over all molecules,
 bounded coherence, event equivalence, or dynamics premise is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -262,7 +266,6 @@ theorem Definition57ExactCanonicalDockingWitnessAt.reconstructionDataIso_targetL
   convert hread using 1
   · unfold Definition57ExactCanonicalDockingWitnessAt.reconstructionDataIso
     rfl
-  · rfl
 
 set_option maxHeartbeats 1000000 in
 /-- The source line represented by a reconstructed target line is exactly

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
 
 /-!
 # Section 15 tree, file 11: transport from `M°^{+j}` back to `M°` (statements)
@@ -37,6 +39,8 @@ Chapter 15 constants, all fixed before `ε`.
 Nonclaims: nothing is proved here; GAIN's producer is a premise of the
 target, as in `ArtificialRootTransport`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

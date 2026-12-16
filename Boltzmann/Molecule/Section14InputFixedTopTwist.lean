@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TwistFixedTopIntegral
-import Boltzmann.Molecule.Section14InputWholeRawTwist
+module
+
+public import Boltzmann.Molecule.Section14TwistFixedTopIntegral
+public import Boltzmann.Molecule.Section14InputWholeRawTwist
 
 /-!
 # Proposition 14.2: the literal signed input in actual fixed-top fibers
@@ -16,6 +18,8 @@ The conclusion is almost everywhere in the original fixed-top volume,
 for this input g. It concerns the existing regular kernel and does not
 claim a pointwise physical-root operator identity or class-sum closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,12 +93,12 @@ private theorem restoreOtherEdges_measurable {d : ℕ} {M : RawIncidence} {atom 
     Measurable (restoreOtherEdges (d := d) p) := by
   unfold restoreOtherEdges
   apply Measurable.prodMk _ measurable_snd
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   by_cases outside : edge ∉ p.outgoingEdgeSupport
-  · simp only [dif_pos outside]
+  · simp only [dite_eq_left outside]
     exact (measurable_pi_apply _).comp measurable_fst
-  · simp only [dif_neg outside]
+  · simp only [dite_eq_right outside]
     exact measurable_const
 
 namespace MoleculeData
@@ -135,7 +139,7 @@ theorem section14InputQ_ae_fixedTop_integral_twist_eq {d : ℕ} (data : Molecule
         simpa only [p.topEdgeAtSlot_zero, ← first] using edge.2
       · apply p.not_isBottomEnd_topEdgeAtSlot path 1
         simpa only [p.topEdgeAtSlot_one, ← second] using edge.2
-    exact dif_pos outside
+    exact dite_eq_left outside
   filter_upwards [ae_fixedTop_integral_eq schedule path presentations current noParent
     integrated hd positive test measurableTest] with fixed equal
   have originalTest : (fun state : Definition73AllEdgeRealAssociatedVariables d data.incidence =>

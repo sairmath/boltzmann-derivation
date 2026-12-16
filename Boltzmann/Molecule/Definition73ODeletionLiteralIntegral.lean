@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ODeletionLiteralBottomWeight
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
-import Boltzmann.Molecule.Definition73ODeletionFullRegularDomination
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionLiteralBottomWeight
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73LiteralRegularIntegrabilityEquivalence
+public import Boltzmann.Molecule.Definition73ODeletionFullRegularDomination
 
 /-!
 # Actual literal-Q regular deletion: events, lower integrals and L1
@@ -33,6 +35,8 @@ These are regular-only all-bottom integrals, not unrestricted Delta,
 arbitrary fixed-end disintegration, physical prescribed-history acceptance
 or full Proposition 8.13. Positive-time target L1 itself is not constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

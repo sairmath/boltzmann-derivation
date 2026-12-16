@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedFullKernelSource
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.ActualNestedFullKernelSource
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Signed transport of the actual independent full FF/FX laws
@@ -17,6 +19,8 @@ the original/native profile theorem and the appropriate Fubini application.
 Empty root groups, empty bond complements and d = 0 are retained.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,12 +48,12 @@ local notation "NFX" => FXBlock data wf first child d
 local notation "FF" => FullFreeBlock data wf first child d
 local notation "FX" => FullFixedBlock data wf first child d
 
-private instance freeRootMeasureSpace : MeasureSpace NFF :=
+instance freeRootMeasureSpace : MeasureSpace NFF :=
   Measure.prod.measureSpace
     (α := SecondFree data wf first child → PhasePoint d)
     (β := CP → PhasePoint d)
 
-private instance fixedRootMeasureSpace : MeasureSpace NFX :=
+instance fixedRootMeasureSpace : MeasureSpace NFX :=
   Measure.prod.measureSpace
     (α := SecondFixed data wf first child → PhasePoint d)
     (β := CZ → PhasePoint d)
@@ -118,7 +122,7 @@ theorem measurableEmbedding_fullFreeReader :
   refine MeasurableEmbedding.of_measurable_inverse reader ?_ recover
     (freeRootRecover_reader data wf first child d)
   rw [rangeDescription]
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun bond => ?_
   have leftClass : Measurable (fun free : FF =>
       (fullFreeReader data wf first child d (freeRootRecover data wf first child d free)).2
@@ -155,7 +159,7 @@ theorem measurableEmbedding_fullFixedReader (free : FF) :
   refine MeasurableEmbedding.of_measurable_inverse reader ?_ recover
     (fixedRootRecover_reader data wf first child d free)
   rw [rangeDescription]
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun bond => ?_
   have leftClass : Measurable (fun fixed : FX =>
       (fullFixedReader data wf first child d free (fixedRootRecover data wf first child d fixed)).2

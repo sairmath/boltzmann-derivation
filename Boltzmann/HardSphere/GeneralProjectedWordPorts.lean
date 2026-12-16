@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
 
 /-!
 # Exact raw ports of general projected collision words
@@ -26,6 +28,8 @@ identify the original O-containing owner with a BASE restriction, construct
 layer or initial-link data, or prove local-oracle acceptance or flow
 factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCSourceSuffix
-import Boltzmann.Molecule.ActualNormalCPhaseSplit
+module
+
+public import Boltzmann.Molecule.ActualTopCSourceSuffix
+public import Boltzmann.Molecule.ActualNormalCPhaseSplit
 
 /-!
 # The actual top-C free bottom is constant on its own backward fiber
@@ -17,6 +19,8 @@ No ambient AE restriction, compatibility premise, future mass-one law or
 assumed source identity is used. This is preparation for the top-C angular
 consumer of (9.65)--(9.66), not its final native/raw-source assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -173,8 +177,7 @@ private theorem measurable_liveIntegral
       ∫⁻ history, Q (ActualTopCSourceSuffix.restore source wf site schedule first presentations
         pair.2 history) ∂future pair) :=
     htest.lintegral_kernel_prod_right' (κ := future)
-  simpa only [future, freePrefix, backward, Kernel.comap_apply] using
-    (inner.lintegral_kernel_prod_right' (κ := backward))
+  exact inner.lintegral_kernel_prod_right' (κ := backward)
 
 /-- Concrete native missing-phase/free-bottom source consumer. Both exact
 volume changes have scalar one; backward and future contact masses are

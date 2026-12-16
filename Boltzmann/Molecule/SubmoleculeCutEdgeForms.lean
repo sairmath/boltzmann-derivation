@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.SubmoleculeCutCarriers
-import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+module
+
+public import Boltzmann.Molecule.SubmoleculeCutCarriers
+public import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
 
 /-!
 # Induced edge forms commute with a further atom cut
@@ -10,6 +12,8 @@ uses every original port and the literal internal/crossing/inherited cases.
 In particular an already cut bond remains free; inherited fixed ends do
 not become free. No initial-link or full-molecule isomorphism is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

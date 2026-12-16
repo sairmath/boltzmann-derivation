@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.Algebra.Order.Archimedean.Basic
+module
+
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Exact dyadic cover of incoming displacement
@@ -16,6 +18,8 @@ displacement, with both literal characteristic displacement bounds.
 No equality of all-natural and dyadic sums, lattice cover, density estimate,
 pointwise upgrade, or Bol-norm propagation is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

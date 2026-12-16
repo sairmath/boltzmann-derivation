@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualConnectedBlockSize
-import Boltzmann.Molecule.ActualAlternatingForestPartition
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Estimates.ActualConnectedBlockSize
+public import Boltzmann.Molecule.ActualAlternatingForestPartition
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Actual feedback blocks retain their original layer component
@@ -26,6 +28,8 @@ component with an atom block. The real-power corollary bounds each native
 block by the explicit source cap, not the total number of original atoms.
 No clock, measure, prefactor or complete Proposition9.8 claim is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

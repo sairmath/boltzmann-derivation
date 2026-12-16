@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCrossCapacity
-import Boltzmann.Molecule.Cutting.ToyLayerSelectedQuantitative
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCrossCapacity
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectedQuantitative
 
 /-!
 # Quantitative boundary size at the unchanged source layer choices
@@ -10,6 +12,8 @@ comparable boundary and component scales used by the toy models. This is
 an additional quantitative interface; it does not assert the missing
 unit-coefficient paired-bond conclusion of Proposition 11.24.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

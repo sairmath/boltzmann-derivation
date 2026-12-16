@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutLayerData
-import Boltzmann.Molecule.Labeling
+module
+
+public import Boltzmann.Molecule.LayerCutLayerData
+public import Boltzmann.Molecule.Labeling
 
 /-!
 # Exact lifespan and root-carrier bridges for actual temporal layers
@@ -13,6 +15,8 @@ Actual local root identities are explicitly equivalent to the ORIGINAL
 crossing-line subtype. The equivalence uses fixed line naming and its
 inverse, not external labels or only a cardinality coincidence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,11 +45,11 @@ theorem layerCutLayerData_finishLayer_index_naming (data : MoleculeData)
     ((data.layers.mem_linesOccurringAt layer line.1).mp line.2)
   rw [data.layerCutLayerData_finishLayer_naming]
   by_cases crossing : data.layers.LineCrossesAt line.1 layer
-  · rw [if_pos crossing]
+  · rw [ite_eq_left crossing]
     change layer.1 + 1 = min (data.layers.finishLayer line.1).endpointIndex (layer.1 + 1)
     exact (min_eq_right
       ((data.layers.lineCrossesAt_iff_endpointIndex line.1 layer).mp crossing).2).symm
-  · rw [if_neg crossing]
+  · rw [ite_eq_right crossing]
     change layer.1 = min (data.layers.finishLayer line.1).endpointIndex (layer.1 + 1)
     have notBeyond : ¬ layer.1 + 1 ≤ (data.layers.finishLayer line.1).endpointIndex := by
       intro beyond

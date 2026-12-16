@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SingleLayerRerooting
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.SingleLayerRerooting
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Recovery boundary for single-layer rerooting
@@ -14,6 +16,8 @@ The final section names the additional condition under which the existing
 root-label set is the full physical label set.  This condition is kept as an
 explicit hypothesis; no source carrier is asserted to satisfy it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -82,11 +86,11 @@ theorem definition57RerootLayerData_finishLayer_eq_of_singleLayer
   · have hmem :
         M.labels line ∈ M.labels.rootLabelSet M.data.layers :=
       (definition57Label_mem_rootLabelSet_iff_isRootLine M line).mpr hroot
-    rw [if_pos hmem, hroot]
+    rw [ite_eq_left hmem, hroot]
   · have hnotMem :
         M.labels line ∉ M.labels.rootLabelSet M.data.layers := by
       simpa only [definition57Label_mem_rootLabelSet_iff_isRootLine] using hroot
-    rw [if_neg hnotMem]
+    rw [ite_eq_right hnotMem]
     exact
       (definition57FinishLayer_eq_top_of_singleLayer_of_not_isRootLine
         M hsingle line hroot).symm
@@ -109,7 +113,6 @@ def definition57RerootMoleculeDataIsoOfSingleLayer
       FinishLayer.exactCode (M.data.layers.finishLayer line)
     rw [definition57RerootLayerData_finishLayer_eq_of_singleLayer
       M hsingle rootLabels hrootLabels line]
-    rfl
   linkEnds_map link := by
     exact (MoleculeDataIso.refl M.data).linkEnds_map link
 

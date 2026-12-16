@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentOracleViewLocality
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentOracleViewLocality
 
 /-!
 # Semantic reduction restriction as the exact component-flow frontier
@@ -16,6 +18,8 @@ abstract oracle: its relation has no semantic soundness/completeness theorem.
 This is therefore the exact unresolved Remark-3.9 boundary, not an assumption
 silently advertised as equation (5.59) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

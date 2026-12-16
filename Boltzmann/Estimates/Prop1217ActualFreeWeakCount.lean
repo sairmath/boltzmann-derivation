@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFreeWeakAtoms
-import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeWeakAtoms
+public import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
 
 /-!
 # Exact original weak-degeneracy count in a retained free region
@@ -8,6 +10,8 @@ The literal atom and unordered-pair images are bijections between the
 original Definition 12.16 sets and their actual convex free-output sets.
 The physical data, region, all pairs and numerical count remain the same.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

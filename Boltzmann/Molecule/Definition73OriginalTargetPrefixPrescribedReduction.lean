@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordReduction
-import Boltzmann.Molecule.AssociatedPrescribedRelayer
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixWordReduction
+public import Boltzmann.Molecule.AssociatedPrescribedRelayer
 
 /-!
 # The actual original-prefix word has a genuine prescribed reduction
@@ -27,6 +29,8 @@ a physical prescription-indicator identity. Initial links and layers of the
 candidate are those of the exact prescribed-word constructor, not an
 assertion that the whole original source is isomorphic to that word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

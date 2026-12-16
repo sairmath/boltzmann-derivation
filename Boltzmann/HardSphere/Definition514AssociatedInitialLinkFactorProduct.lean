@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514InitialLinkProductPartition
-import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
+module
+
+public import Boltzmann.HardSphere.Definition514InitialLinkProductPartition
+public import Boltzmann.Molecule.ComponentRestrictionInitialLinkFactor
 
 /-!
 # Actual initial-link factors with the complete cross-part remainder
@@ -25,6 +27,8 @@ prescribed-flow or independent-observable factorization is assumed.
 For positive epsilon at most one, the explicit cross-part remainder is
 proved positive and at most one; it is never declared identically one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,7 +106,7 @@ theorem definition514CrossPartInitialLinkFactor_mem_Ioc
   · apply Finset.prod_pos
     intro link _
     exact initialLinkDistanceFactor_pos (boundary link.1) hepsilon
-  · apply Finset.prod_le_one
+  · apply Finset.prod_le_one₀
     · intro link _
       exact (initialLinkDistanceFactor_pos (boundary link.1) hepsilon).le
     · intro link _

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
 
 /-!
 # Locality of the canonical-`H0` selected and weighted majorants
@@ -53,6 +55,8 @@ made.  The module does not construct molecule data, `L1`, an endpoint forest,
 or the complete `L1 union L2`; prove full signed (5.79), the complete displayed
 (5.82), Proposition 5.18, the zero-time bound, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -293,7 +297,7 @@ theorem equation579H0RestrictedSelectedMajorant_factorsThrough
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     rw [equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct
         H0 H1 F hH0 z parameters.epsilon,
       equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct
@@ -374,7 +378,7 @@ theorem equation579H0RestrictedWeightedSelectedMajorant_factorsThrough
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
+  · simp only [hH0, ite_true]
     rw [equation579UnorderedPenroseWeightedSelectedProduct_eq_h0WeightedSelectedProduct
         H0 H1 F hH0 (boundary H1 F) z parameters.epsilon,
       equation579UnorderedPenroseWeightedSelectedProduct_eq_h0WeightedSelectedProduct

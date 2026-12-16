@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionContactSelector
-import Mathlib.Dynamics.Ergodic.MeasurePreserving
+module
+
+public import Boltzmann.Molecule.ActualCollisionContactSelector
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 
 /-!
 # Actual collision preserves volume between its exact contact domains
@@ -23,6 +25,8 @@ between that target domain and the original domain is assumed. This is
 one actual contact branch, not a selected-flow decomposition, an infinite
 collision statement, an associated-operator L1 law, or a Penrose identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

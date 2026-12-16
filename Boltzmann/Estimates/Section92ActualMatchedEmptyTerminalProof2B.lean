@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProofB
-import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB
-import Boltzmann.Estimates.Section92ActualEmptyEndFactorB
+module
+
+public import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalProofB
+public import Boltzmann.Estimates.Section92ActualMatchedEmptyTerminalStatementB
+public import Boltzmann.Estimates.Section92ActualEmptyEndFactorB
 
 /-!
 # The terminal integration of the matched empty ends at witness choices: proof
@@ -62,6 +64,8 @@ Nothing beyond `MatchedEmptyTerminalWTargetB` is claimed; in particular
 `MatchedEmptyTerminalB` (for every weight `H ≤ 1`) is not proved.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -113,25 +117,25 @@ theorem substSetB_congr {M : RawIncidence} {p q : M.Edge → Prop} {hp : Decidab
     @substSetB d M p hp s ζ = @substSetB d M q hq s ζ := by
   refine Prod.ext (funext fun e => ?_) rfl
   by_cases h : p e
-  · simp only [if_pos h, if_pos ((same e).mp h)]
-  · simp only [if_neg h, if_neg (fun hq' => h ((same e).mpr hq'))]
+  · simp only [ite_eq_left h, ite_eq_left ((same e).mp h)]
+  · simp only [ite_eq_right h, ite_eq_right (fun hq' => h ((same e).mpr hq'))]
 
 /-- The substitution is jointly measurable in the state and the values. -/
 theorem measurable_substSetB_prod (M : RawIncidence) (p : M.Edge → Prop) [DecidablePred p] :
     Measurable (fun q : Definition73AllEdgeRealAssociatedVariables d M × (M.Edge → PhasePoint d) =>
       substSetB M p q.1 q.2) := by
-  refine Measurable.prodMk (measurable_pi_lambda _ fun e => ?_) measurable_fst.snd
+  refine Measurable.prodMk (Measurable.of_eval fun e => ?_) measurable_fst.snd
   by_cases pe : p e
   · have read : (fun q : Definition73AllEdgeRealAssociatedVariables d M ×
         (M.Edge → PhasePoint d) => if p e then q.2 e else q.1.1 e) = fun q => q.2 e :=
-      funext fun _ => if_pos pe
+      funext fun _ => ite_eq_left pe
     change Measurable (fun q : Definition73AllEdgeRealAssociatedVariables d M ×
       (M.Edge → PhasePoint d) => if p e then q.2 e else q.1.1 e)
     rw [read]
     exact (measurable_pi_apply e).comp measurable_snd
   · have read : (fun q : Definition73AllEdgeRealAssociatedVariables d M ×
         (M.Edge → PhasePoint d) => if p e then q.2 e else q.1.1 e) = fun q => q.1.1 e :=
-      funext fun _ => if_neg pe
+      funext fun _ => ite_eq_right pe
     change Measurable (fun q : Definition73AllEdgeRealAssociatedVariables d M ×
       (M.Edge → PhasePoint d) => if p e then q.2 e else q.1.1 e)
     rw [read]
@@ -299,16 +303,16 @@ theorem cell_indicator_substSetB (output : PerLeafCore constants input) (leaf : 
       (output.word.trace leaf.1).exists_emptyEnd_preimage splices e (hP e pe)
     exact ⟨e₀, empty, image⟩
   have agree := prefixContactExpansion_agree (output.word.trace leaf.1) epsilon P preimage
-    presentations (substSetB _ P original ζ) original rfl (fun e notP => if_neg notP)
+    presentations (substSetB _ P original ζ) original rfl (fun e notP => ite_eq_right notP)
   have member : x' ∈ allEdgeCellCore output leaf ↔ x ∈ allEdgeCellCore output leaf := by
     convert cellInvariant x'.1 x using 2
     refine Prod.ext (funext fun f => ?_) agree.1
     by_cases empty : source.molecule.data.incidence.edgeForm f = .emptyEnd
-    · exact (if_pos empty).symm
-    · refine Eq.trans ?_ (if_neg empty).symm
+    · exact (ite_eq_left empty).symm
+    · refine Eq.trans ?_ (ite_eq_right empty).symm
       rw [x'Def, xDef, ActualODeletionContactReconstruction.prefixContactExpansion_phase,
         ActualODeletionContactReconstruction.prefixContactExpansion_phase]
-      refine if_neg fun pe => empty ?_
+      refine ite_eq_right fun pe => empty ?_
       exact (output.word.trace leaf.1).edgeForm_emptyEnd_of_edgeMap splices f (hP _ pe)
   by_cases inside : x ∈ allEdgeCellCore output leaf
   · rw [Set.indicator_of_mem inside, Set.indicator_of_mem (member.mpr inside)]
@@ -343,11 +347,11 @@ theorem ledgerWeight_substSetB (output : PerLeafCore constants input) (leaf : Le
   rw [show (substSetB _ P original ζ).1
       ((output.word.trace leaf.1).edgeMap (linkFirstB source.molecule.data l).1) =
         original.1 ((output.word.trace leaf.1).edgeMap (linkFirstB source.molecule.data l).1) from
-      if_neg fun pe => firstNE (hP _ pe),
+      ite_eq_right fun pe => firstNE (hP _ pe),
     show (substSetB _ P original ζ).1
       ((output.word.trace leaf.1).edgeMap (linkSecondB source.molecule.data l).1) =
         original.1 ((output.word.trace leaf.1).edgeMap (linkSecondB source.molecule.data l).1) from
-      if_neg fun pe => secondNE (hP _ pe)]
+      ite_eq_right fun pe => secondNE (hP _ pe)]
 
 /-- The matched link of a bottom end depends only on the bottom end. -/
 theorem matchedLinkB_congr (output : PerLeafCore constants input) (leaf : Leaf output.word)
@@ -507,19 +511,19 @@ def freeValuesB (output : PerLeafCore constants input) (leaf : Leaf output.word)
 theorem measurable_freeValuesB (output : PerLeafCore constants input) (leaf : Leaf output.word)
     (select : ℕ → Bool) (noTwo : source.molecule.data.incidence.NoTwoOvSegments) :
     Measurable (freeValuesB (d := d) output leaf select noTwo) := by
-  refine measurable_pi_lambda _ fun t => ?_
+  refine Measurable.of_eval fun t => ?_
   by_cases h : (output.word.target leaf.1).incidence.edgeForm t = .emptyEnd
   · have read : (fun free : Definition73AllEdgeRealAssociatedVariables d
         (terminalFreeB output leaf select noTwo).incidence =>
           freeValuesB output leaf select noTwo free t) =
         fun free => free.1 (terminalEmptyEdgeOfTargetB output leaf select noTwo t h) :=
-      funext fun _ => dif_pos h
+      funext fun _ => dite_eq_left h
     rw [read]
     exact (measurable_pi_apply _).comp measurable_fst
   · have read : (fun free : Definition73AllEdgeRealAssociatedVariables d
         (terminalFreeB output leaf select noTwo).incidence =>
           freeValuesB output leaf select noTwo free t) = fun _ => 0 :=
-      funext fun _ => dif_neg h
+      funext fun _ => dite_eq_right h
     rw [read]
     exact measurable_const
 
@@ -532,7 +536,7 @@ theorem freeValuesB_freeTargetEdgeB (output : PerLeafCore constants input)
     freeValuesB output leaf select noTwo free (freeTargetEdgeB output leaf select noTwo i) =
       free.1 i.1 := by
   unfold freeValuesB
-  rw [dif_pos (freeTargetEdgeB_emptyEnd output leaf select noTwo i)]
+  rw [dite_eq_left (freeTargetEdgeB_emptyEnd output leaf select noTwo i)]
   exact congrArg (fun j : (terminalFreeB output leaf select noTwo).incidence.BottomEnd =>
     free.1 j.1) (freeIndexB_freeTargetEdgeB output leaf select noTwo i _)
 
@@ -546,7 +550,7 @@ theorem freeValuesB_of_emptyEnd (output : PerLeafCore constants input)
     freeValuesB output leaf select noTwo free t =
       free.1 (freeIndexB output leaf select noTwo t empty).1 := by
   unfold freeValuesB
-  rw [dif_pos empty]
+  rw [dite_eq_left empty]
   rfl
 
 /-- A total partner: the matched partner of a bottom end that is not a root,
@@ -694,7 +698,7 @@ theorem prod_matchedLinks_eqB (output : PerLeafCore constants input) (leaf : Lea
     congrArg Subtype.val bottom
   rw [edge, bottom]
   unfold partnerB
-  rw [dif_pos hb]
+  rw [dite_eq_left hb]
   exact linkFactorB_eq_matched output leaf hb matched state
 
 end TerminalFree
@@ -743,12 +747,12 @@ theorem emptyEndFactorB_mem_box (output : PerLeafCore constants input) (leaf : L
     z ∈ edgeBox (emptyEndCenterB output leaf alpha b) (|Real.log p.epsilon| ^ Cx)
       (|Real.log p.epsilon| ^ Cv) := by
   unfold emptyEndFactorB at nonzero
-  rw [dif_pos b.2] at nonzero
+  rw [dite_eq_left b.2] at nonzero
   set b₀ := (q1218_actual_prefix_bottomEndEquiv (output.word.trace leaf.1)).symm ⟨b.1, b.2⟩
     with b₀Def
   have condition : bottomEndConditionB p hd two f0 finite input alpha Cv b₀ z := by
     by_contra fails
-    rw [if_neg fails, zero_mul] at nonzero
+    rw [ite_eq_right fails, zero_mul] at nonzero
     exact nonzero rfl
   obtain ⟨cap, cell, -, -⟩ := condition
   refine ⟨?_, ?_⟩
@@ -891,7 +895,7 @@ theorem speedGaussian_mul_weight_substSetB (output : PerLeafCore constants input
         Cv e (ζ e) :=
     Finset.prod_congr rfl fun e member => by
       rw [show (substSetB _ P original ζ).1 e = ζ e from
-        if_pos ((hPiff e).mpr (Finset.mem_filter.mp member).2)]
+        ite_eq_left ((hPiff e).mpr (Finset.mem_filter.mp member).2)]
   rw [rest, values]
   ring
 
@@ -934,10 +938,10 @@ theorem freeParentB_rank (output : PerLeafCore constants input) (leaf : Leaf out
     freeRankB output leaf select noTwo j < freeRankB output leaf select noTwo i := by
   unfold freeParentB at parent
   by_cases hm : MatchedFreeB output leaf select noTwo i
-  · rw [if_pos hm] at parent
+  · rw [ite_eq_left hm] at parent
     by_cases hp : (output.word.target leaf.1).incidence.edgeForm
         (partnerB output leaf (freeTargetBottomB output leaf select noTwo i)).1 = .emptyEnd
-    · rw [dif_pos hp] at parent
+    · rw [dite_eq_left hp] at parent
       have jEq : j = freeIndexB output leaf select noTwo _ hp :=
         (Option.some_injective _ parent).symm
       have bottom : freeTargetBottomB output leaf select noTwo j =
@@ -947,7 +951,7 @@ theorem freeParentB_rank (output : PerLeafCore constants input) (leaf : Leaf out
       have partnerEq : partnerB output leaf (freeTargetBottomB output leaf select noTwo i) =
           matchedPartnerB output leaf (freeTargetBottomB output leaf select noTwo i) hm := by
         unfold partnerB
-        rw [dif_pos hm]
+        rw [dite_eq_left hm]
       have sameRoot : rootB output leaf
             (matchedPartnerB output leaf (freeTargetBottomB output leaf select noTwo i) hm) =
           rootB output leaf (freeTargetBottomB output leaf select noTwo i) :=
@@ -956,9 +960,9 @@ theorem freeParentB_rank (output : PerLeafCore constants input) (leaf : Leaf out
       unfold freeRankB
       rw [bottom, partnerEq, sameRoot]
       exact matchedPartnerB_closer output leaf _ hm
-    · rw [dif_neg hp] at parent
+    · rw [dite_eq_right hp] at parent
       cases parent
-  · rw [if_neg hm] at parent
+  · rw [ite_eq_right hm] at parent
     cases parent
 
 end Forest
@@ -1017,11 +1021,11 @@ theorem measurable_freeFactorB (output : PerLeafCore constants input) (leaf : Le
       (if MatchedFreeB output leaf select noTwo i then
         ENNReal.ofReal (linkMajorant d epsilon (dist point.1.1 point.2.1)) else 1))
   by_cases hm : MatchedFreeB output leaf select noTwo i
-  · simp only [if_pos hm]
+  · simp only [ite_eq_left hm]
     exact ((measurable_one.indicator (measurableSet_edgeBox _ _ _)).comp measurable_fst).mul
       (ENNReal.measurable_ofReal.comp ((measurable_linkMajorant d epsilon).comp
         ((measurable_fst.comp measurable_fst).dist (measurable_fst.comp measurable_snd))))
-  · simp only [if_neg hm, mul_one]
+  · simp only [ite_eq_right hm, mul_one]
     exact (measurable_one.indicator (measurableSet_edgeBox _ _ _)).comp measurable_fst
 
 /-- **One free bottom end integrates to its cost**, uniformly in its partner. -/
@@ -1034,9 +1038,9 @@ theorem lintegral_freeFactorB_le (output : PerLeafCore constants input) (leaf : 
       freeCostB (epsilon := epsilon) output leaf select noTwo rX rV i := by
   unfold freeFactorB freeCostB freeBoxB
   by_cases hm : MatchedFreeB output leaf select noTwo i
-  · simp only [if_pos hm]
+  · simp only [ite_eq_left hm]
     exact empty_end_link_integral_le d hd positive small _ w.1 rXOne rV
-  · simp only [if_neg hm, mul_one, one_mul]
+  · simp only [ite_eq_right hm, mul_one, one_mul]
     rw [lintegral_indicator_one (measurableSet_edgeBox _ _ _), volume_edgeBox]
 
 /-- The product of the costs. -/
@@ -1097,7 +1101,7 @@ theorem free_integrand_le (output : PerLeafCore constants input) (leaf : Leaf ou
           (freeExternalB output leaf select noTwo original) x i) := by
   rw [prod_targetEmpty_eqB output leaf select noTwo, prod_matchedLinks_eqB output leaf select noTwo,
     Finset.prod_filter, ← Finset.prod_mul_distrib, ← Finset.prod_mul_distrib]
-  refine Finset.prod_le_prod' fun i _ => ?_
+  refine Finset.prod_le_prod fun i _ => ?_
   have value : freeValuesB output leaf select noTwo (definition73BottomSeed x)
       (freeTargetEdgeB output leaf select noTwo i) = x i := by
     rw [freeValuesB_freeTargetEdgeB, definition73BottomSeed_bottom]
@@ -1111,7 +1115,7 @@ theorem free_integrand_le (output : PerLeafCore constants input) (leaf : Leaf ou
           (parentValueB (freeParentB output leaf select noTwo)
             (freeExternalB output leaf select noTwo original) x i).1)) else 1) := by
     by_cases hm : MatchedFreeB output leaf select noTwo i
-    · rw [if_pos hm, if_pos hm]
+    · rw [ite_eq_left hm, ite_eq_left hm]
       unfold edgeLinkMajorantB
       have selfRead : (substSetB _ P original (freeValuesB output leaf select noTwo
           (definition73BottomSeed x))).1 (freeTargetEdgeB output leaf select noTwo i) = x i := by
@@ -1119,28 +1123,28 @@ theorem free_integrand_le (output : PerLeafCore constants input) (leaf : Leaf ou
             (definition73BottomSeed x))).1 (freeTargetEdgeB output leaf select noTwo i) =
             freeValuesB output leaf select noTwo (definition73BottomSeed x)
               (freeTargetEdgeB output leaf select noTwo i) from
-          if_pos ((hPiff _).mpr (freeTargetEdgeB_emptyEnd output leaf select noTwo i)), value]
+          ite_eq_left ((hPiff _).mpr (freeTargetEdgeB_emptyEnd output leaf select noTwo i)), value]
       have partnerRead : (substSetB _ P original (freeValuesB output leaf select noTwo
           (definition73BottomSeed x))).1
             (partnerB output leaf (freeTargetBottomB output leaf select noTwo i)).1 =
           parentValueB (freeParentB output leaf select noTwo)
             (freeExternalB output leaf select noTwo original) x i := by
         unfold parentValueB freeParentB
-        rw [if_pos hm]
+        rw [ite_eq_left hm]
         by_cases hp : (output.word.target leaf.1).incidence.edgeForm
             (partnerB output leaf (freeTargetBottomB output leaf select noTwo i)).1 = .emptyEnd
-        · rw [dif_pos hp, Option.elim_some]
+        · rw [dite_eq_left hp, Option.elim_some]
           rw [show (substSetB _ P original (freeValuesB output leaf select noTwo
               (definition73BottomSeed x))).1
                 (partnerB output leaf (freeTargetBottomB output leaf select noTwo i)).1 =
               freeValuesB output leaf select noTwo (definition73BottomSeed x)
                 (partnerB output leaf (freeTargetBottomB output leaf select noTwo i)).1 from
-            if_pos ((hPiff _).mpr hp), freeValuesB_of_emptyEnd output leaf select noTwo _ _ hp,
+            ite_eq_left ((hPiff _).mpr hp), freeValuesB_of_emptyEnd output leaf select noTwo _ _ hp,
             definition73BottomSeed_bottom]
-        · rw [dif_neg hp, Option.elim_none]
-          exact if_neg (fun pe => hp ((hPiff _).mp pe))
+        · rw [dite_eq_right hp, Option.elim_none]
+          exact ite_eq_right (fun pe => hp ((hPiff _).mp pe))
       rw [selfRead, partnerRead]
-    · rw [if_neg hm, if_neg hm]
+    · rw [ite_eq_right hm, ite_eq_right hm]
   rw [value, linkPart]
   calc emptyEndFactorB p hd two f0 finite output leaf beta alpha Cv
         (freeTargetEdgeB output leaf select noTwo i) (x i) *
@@ -1343,10 +1347,10 @@ theorem recover_eq_substSetB (output : PerLeafCore constants input) (leaf : Leaf
           (terminalRemainderB output leaf select noTwo).full, isolated] at phase
         exact phase.symm
       exact read.trans ((freeValuesB_of_emptyEnd output leaf select noTwo free _
-        targetEmpty).symm.trans (if_pos pe).symm)
+        targetEmpty).symm.trans (ite_eq_left pe).symm)
     · have notEmpty : (terminalRemainderB output leaf select noTwo).data.incidence.edgeForm e ≠
           .emptyEnd := fun empty => pe ((hPiff _).mpr (reader.2 e empty))
-      refine Eq.trans ?_ (if_neg pe).symm
+      refine Eq.trans ?_ (ite_eq_right pe).symm
       exact recoverOriginalCutPair_fst_congr_of_ne _ _ ∅ free free₀ child
         (fun f nonempty => absurd (terminal_free_emptyEndB output leaf select noTwo f) nonempty)
         e notEmpty
@@ -1609,7 +1613,7 @@ theorem terminal_free_lift_le (output : PerLeafCore constants input) (leaf : Lea
           RawIncidence.GoodnessContext.emptyEndCount (output.word.target leaf.1).incidence *
         (2 * RawIncidence.farThreshold d p.epsilon) ^ (matchedLinksB output leaf).card) ≠ ⊤ :=
     ENNReal.mul_ne_top (ne_top_of_le_ne_top ENNReal.one_ne_top
-      (Finset.prod_le_one' fun i _ => supLeOne i)) ENNReal.ofReal_ne_top
+      (Finset.prod_le_one fun i _ => supLeOne i)) ENNReal.ofReal_ne_top
   -- the suprema against the inventory: no factor is divided out
   have supBound : (∏ i : (terminalFreeB output leaf select noTwo).incidence.BottomEnd,
       ⨆ z, emptyEndFactorB p hd two f0 finite output leaf beta alpha Cv
@@ -1650,7 +1654,7 @@ theorem terminal_free_lift_le (output : PerLeafCore constants input) (leaf : Lea
             (freeTargetEdgeB output leaf select noTwo i) (ξ i) :=
       Finset.prod_congr rfl fun i _ => by
         rw [show ζ (freeTargetEdgeB output leaf select noTwo i) = ξ i from
-          (dif_pos (freeTargetEdgeB_emptyEnd output leaf select noTwo i)).trans
+          (dite_eq_left (freeTargetEdgeB_emptyEnd output leaf select noTwo i)).trans
             (congrArg ξ (freeIndexB_freeTargetEdgeB output leaf select noTwo i _))]
     have integrand : (fun (_ : ℝ≥0∞) original =>
         coveredSpeedGaussianGraphRestoredTestB p hd two f0 finite output leaf select noTwo choices

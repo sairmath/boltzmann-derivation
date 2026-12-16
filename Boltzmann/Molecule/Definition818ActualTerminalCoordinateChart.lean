@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
 
 /-!
 # Literal associated coordinates of all actual terminal components
@@ -19,6 +21,8 @@ fixed-end orientation, dimension-positivity or epsilon hypotheses here.
 Copied fixed parameters are not extra integrated coordinates. Their
 causal readers and dependent ordered evaluation remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

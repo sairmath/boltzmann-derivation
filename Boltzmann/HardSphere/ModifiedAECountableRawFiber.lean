@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Mathlib.Data.Set.Countable
+module
+
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Mathlib.Data.Set.Countable
 
 /-!
 # Every raw fiber of selected finite modified histories is countable
@@ -18,6 +20,8 @@ finiteness on the selected good histories is required; there is no global
 collision bound, fiber finiteness, convergence of fiber sums, measurable
 selection or governing-dependent partition conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,7 +101,7 @@ theorem countable_rawFiber_of_finiteCollisions
       exact reader.symm.trans reaches
     · apply Or.inr
       have fallback : realization.flowMap query initial = initial := by
-        simp only [flowMap, flowMapWithFallback, dif_neg outside]
+        simp only [flowMap, flowMapWithFallback, dite_eq_right outside]
       exact fallback.symm.trans reaches
   exact fiberCountable.to_subtype
 

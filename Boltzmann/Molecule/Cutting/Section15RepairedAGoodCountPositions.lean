@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15RepairedATrace
+module
+
+public import Boltzmann.Molecule.Cutting.Section15RepairedATrace
 
 /-!
 # Literal block boundaries in the constructed A-repair trace
@@ -8,6 +10,8 @@ one nonempty actual output block. Its first leaf is located at the sum
 of the lengths of the preceding blocks. These offsets strictly increase,
 even when different output occurrences have equal molecule data/readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

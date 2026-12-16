@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryAccounting
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventory
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCountsActual
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryAccounting
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventory
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCountsActual
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsActual
 
 /-!
 # Deriving native Option 2 qualification from actual source invariants
@@ -12,6 +14,8 @@ NoTwo. Elementary emitted leaves therefore contain exactly one ACTUAL
 native component; retained atomless residuals contain none. These are
 derived classifications, not supplied output-qualification hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

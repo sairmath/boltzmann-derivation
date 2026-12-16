@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97ClassSizeBounds
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
+module
+
+public import Boltzmann.Estimates.Prop97ClassSizeBounds
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Estimates.Section15QuantitativeTreeArtificialRootStatement
 
 /-!
 # Section 15 artificial-root carrier atom bound
@@ -11,6 +13,8 @@ cap 2 Gamma. The positive-layer recurrence gives the exponent B15 without
 changing parameters or epsilon. This is a raw carrier bound, not an Output
 producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,14 +127,14 @@ private theorem artificial_exact_atom_bound
           (if k = ell.1 then 3 * parameters.Lambda ell.1 + 2 else parameters.A k) ≤
             5 * parameters.A k * parameters.Lambda k := by
         by_cases top : k = ell.1
-        · rw [if_pos top, ← top]
+        · rw [ite_eq_left top, ← top]
           calc
             3 * parameters.Lambda k + 2 ≤ 5 * parameters.Lambda k := by omega
             _ ≤ 5 * parameters.Lambda k * parameters.A k := by
               simpa only [Nat.mul_one] using
                 (Nat.mul_le_mul_left (5 * parameters.Lambda k) positiveA)
             _ = 5 * parameters.A k * parameters.Lambda k := by ring
-        · rw [if_neg top]
+        · rw [ite_eq_right top]
           calc
             parameters.A k = parameters.A k * 1 := (Nat.mul_one _).symm
             _ ≤ parameters.A k * (5 * parameters.Lambda k) :=
@@ -140,9 +144,9 @@ private theorem artificial_exact_atom_bound
           (if k = ell.1 then 3 * parameters.Lambda ell.1 + 1 else parameters.Lambda k) ≤
             4 * parameters.Lambda k := by
         by_cases top : k = ell.1
-        · rw [if_pos top, ← top]
+        · rw [ite_eq_left top, ← top]
           omega
-        · rw [if_neg top]
+        · rw [ite_eq_right top]
           omega
       calc
         (if k = ell.1 then 3 * parameters.Lambda ell.1 + 2 else parameters.A k) *

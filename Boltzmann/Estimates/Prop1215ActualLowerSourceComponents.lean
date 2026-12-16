@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualPartitionOrder
+module
+
+public import Boltzmann.Estimates.Prop1215ActualPartitionOrder
 
 /-!
 # Original lower-component readers for the actual terminal partition
@@ -9,6 +11,8 @@ and its original thin-layer component has an upper-or-Y attachment.
 The lower partition is also closed under its surviving thin-layer bond
 components. These facts use the literal partition and no segment zones.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
-import Boltzmann.Estimates.Prop1213ActualHalfWitnessBudget
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Boltzmann.Estimates.Prop97ActualFreeSparseCaseCost
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBound
+public import Boltzmann.Estimates.Prop1213ActualHalfWitnessBudget
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Boltzmann.Estimates.Prop97ActualFreeSparseCaseCost
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
 
 /-!
 # Paying the actual sparse classifier and its free continuation
@@ -22,6 +24,8 @@ record.  The atom-empty source has a genuine one-case classifier.  This
 pays one sparse/free/profile stage, not an entire operation word, an E
 pre-split, a gain lower bound, or an analytic estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

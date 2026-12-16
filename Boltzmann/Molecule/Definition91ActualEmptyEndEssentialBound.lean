@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
-import Boltzmann.Molecule.Definition91ActualEmptyEndBound
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
+public import Boltzmann.Molecule.Definition91ActualEmptyEndBound
 
 /-!
 # Ambient almost-everywhere bounds for the actual single-empty-end source
@@ -19,6 +21,8 @@ the existing signed associated functional bound. No L1/source-law premise,
 positive epsilon, positive dimension, positive radii, ambient-to-collision
 AE transfer, or logarithmic coefficient-one simplification is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

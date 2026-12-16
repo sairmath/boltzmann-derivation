@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
-import Boltzmann.HardSphere.Proposition512Equation537SubsetNormalization
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+public import Boltzmann.HardSphere.Proposition512Equation537SubsetNormalization
 
 /-!
 # Strict physical retained-label subsets in equation (5.37)
@@ -18,6 +20,8 @@ corresponding `powersetCard` family.
 No equivalence with normalized molecule orbits, constancy of operator terms,
 or collapse of a finite subset sum is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

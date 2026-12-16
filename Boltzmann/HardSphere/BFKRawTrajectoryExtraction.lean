@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.BFKTrajectoryNormalization
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Data.Finset.Sort
+module
+
+public import Boltzmann.HardSphere.BFKTrajectoryNormalization
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Extraction of actual finite collision paths
@@ -12,6 +14,8 @@ position continuity and incoming velocity left continuity. Their outgoing
 right limits then identify the next piece's velocity with the actual pair
 collision update.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -166,7 +170,7 @@ private theorem assemble_physical_collision_chain {N d : ℕ} {ε : ℝ}
     by_cases hk0 : k = 0
     · simp [duration, hk0]
     · by_cases hkn : k < n
-      · simp only [duration, if_neg hk0, if_pos hkn]
+      · simp only [duration, ite_eq_right hk0, ite_eq_left hkn]
         exact hgap (k - 1) (by omega)
       · simp [duration, hk0, hkn]
   have hstep (k : ℕ) (hk : k ≤ n) :
@@ -182,7 +186,7 @@ private theorem assemble_physical_collision_chain {N d : ℕ} {ε : ℝ}
           rw [← hksucc]
           exact hpos (k - 1) hkpred
         rw [hpos k hkn, hpk, hvel k hkn]
-        simp only [duration, if_neg hk0, if_pos hkn]
+        simp only [duration, ite_eq_right hk0, ite_eq_left hkn]
         simpa only [hksucc] using hflight (k - 1) (by omega)
       · have he : k = n := by omega
         subst k
@@ -237,7 +241,7 @@ theorem exists_physicalFiniteTrajectory_of_regular {d N : ℕ} {ε : ℝ}
     by_cases hk : k < s.card
     · rw [hevent k hk]
       exact s.orderEmbOfFin_mem rfl ⟨k, hk⟩
-    · simp only [event, dif_neg hk]
+    · simp only [event, dite_eq_right hk]
       exact s.orderEmbOfFin_mem rfl ⟨0, hn⟩
   have hcol (k : ℕ) : CollisionAt ε γ (event k) :=
     (regular.mem_collisionTimeFinset.mp (hmem k)).1

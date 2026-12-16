@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14SelectedNativeIntegration
-import Boltzmann.Estimates.Section14SelectedCausalGainFamily
-import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Boltzmann.Molecule.Section14SelectedNativeIntegration
+public import Boltzmann.Estimates.Section14SelectedCausalGainFamily
+public import Boltzmann.Estimates.Section14PhysicalTerminalGainCount
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Genuine ordered integration of the actual selected native gain family
@@ -12,6 +14,8 @@ selected dependent-kernel integral, with all unselected coordinates still
 parameters. Identifying this operator with the corresponding part of the
 whole ancestor source remains separate. Consumer: (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

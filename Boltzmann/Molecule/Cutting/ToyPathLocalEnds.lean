@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathLocalIncidence
-import Boltzmann.Molecule.Cutting.ToyPathCoreEnds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLocalIncidence
+public import Boltzmann.Molecule.Cutting.ToyPathCoreEnds
 
 /-!
 # Matched original end atoms of the two native path pieces
@@ -10,6 +12,8 @@ identifies that same core rank in the lower native union. The original
 core first/last-end theorem then distinguishes two matched lines from
 their ordered pair of actual source atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

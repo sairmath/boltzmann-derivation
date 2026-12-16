@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section10.RealScaleSource
+module
+
+public import Boltzmann.Molecule.Section10.RealScaleSource
 
 /-!
 # The literal real-scale single-layer T source
@@ -9,6 +11,8 @@ and real cardinality comparisons. The unchanged exact-T predicate receives
 only a proved one-way ceiling inclusion, evaluated after the real scales.
 No size, rho, coding, reconstruction or counting conclusion is a field.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

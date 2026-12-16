@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudUpperClassification
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudUpperClassification
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
 
 /-!
 # Complete actual MAINUD: original 33B location and goodness under the same D
@@ -9,6 +11,8 @@ lower finish identify every 33B piece inside the original lower carrier.
 The already proved zero-weak-source theorem then makes these very same
 pieces good for any prescribed original splitting data satisfying it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

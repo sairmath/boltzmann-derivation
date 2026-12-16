@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOption1CompleteGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOption1CompleteGain
 
 /-!
 # Whole-molecule (12.11) after the actual Option 1 source completion
@@ -9,6 +11,8 @@ supplied chronological whole-molecule prefix, paying the printed Option 1
 Four budget and density/constants convention. This consumer retains the
 prefix's structural and budget hypotheses pending its actual producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

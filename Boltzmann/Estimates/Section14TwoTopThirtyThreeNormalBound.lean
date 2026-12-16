@@ -1,11 +1,13 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
-import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
-import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
-import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
-import Boltzmann.Estimates.OriginalTwoTopCrudeSourceBound
-import Boltzmann.Estimates.OriginalTwoTopSerialCrudeSourceBound
-import Boltzmann.Estimates.OriginalTwoTopOCrudeSourceBound
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopScaledUniformLogGain
+public import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
+public import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
+public import Boltzmann.Estimates.Definition93OriginalThirtyThreeCommonThreshold
+public import Boltzmann.Estimates.OriginalTwoTopCrudeSourceBound
+public import Boltzmann.Estimates.OriginalTwoTopSerialCrudeSourceBound
+public import Boltzmann.Estimates.OriginalTwoTopOCrudeSourceBound
 
 /-!
 # The SAME explicit two-top 33A source has normal and good bounds
@@ -16,6 +18,8 @@ regular O case retain their genuine full joint law and explicit kernel
 identity. Normal tests need no good event or epsilon smallness.
 Consumer: the actual selected/unselected 33A factors in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

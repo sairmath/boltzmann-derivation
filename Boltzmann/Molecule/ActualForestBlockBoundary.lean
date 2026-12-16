@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualForestSingleAttachment
-import Boltzmann.Molecule.Cutting.ToyRelativeSelection
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
-import Boltzmann.Molecule.Cutting.Down
+module
+
+public import Boltzmann.Molecule.ActualForestSingleAttachment
+public import Boltzmann.Molecule.Cutting.ToyRelativeSelection
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
+public import Boltzmann.Molecule.Cutting.Down
 
 /-!
 # Original oriented boundaries in the alternating forest peel
@@ -29,6 +31,8 @@ global boundary invariant still have to be constructed; this file proves
 the concrete local direction and inherited-attachment discharge steps.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

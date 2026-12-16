@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FirstTieScheduledPrefix
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition73FirstTieScheduledPrefix
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Finite actual-schedule coverage of the whole-domain tie event
@@ -19,6 +21,8 @@ state, no times are perturbed, and no original line or edge is removed.
 The final measure theorem is explicitly conditional on nullity of each
 adjacent event; it does not prove that analytic premise or global nullity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem definition73WholeDomainTieStateSet_eq_iUnion_scheduledAdjacent
         ⋃ first : Fin M.atomCount, ⋃ second : Fin M.atomCount,
           definition73ScheduledAdjacentTieStateSet layers tau schedule first second := by
   ext state
-  simp only [Set.mem_setOf_eq, Set.mem_iUnion]
+  simp only [Set.mem_ofPred_eq, Set.mem_iUnion]
   constructor
   · rintro ⟨hD, notInjective⟩
     obtain ⟨schedule, _, first, second, adjacent, tied, _, _⟩ :=

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ClusterCConnectivity
-import Boltzmann.Molecule.Cutting.Prop125Choice3
+module
+
+public import Boltzmann.Molecule.Section14ClusterCConnectivity
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
 
 /-!
 # C-skeleton edge identities for the Choice 2 rank comparison
@@ -9,6 +11,8 @@ Native ov-adjacency between C-atoms supplies a literal C-skeleton bond.
 These are the two inputs for embedding an original cyclic cluster into
 its actual standalone free output without forgetting parallel edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

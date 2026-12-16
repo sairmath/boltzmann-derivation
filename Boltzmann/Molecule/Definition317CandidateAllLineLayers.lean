@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # All-line temporal completion of an auxiliary geometric candidate
@@ -16,6 +18,8 @@ has different lifespan/root data; no data isomorphism or equality with the
 paper's source-piece carrier is asserted. Restricting this full carrier to
 the genuine source piece remains a separate construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

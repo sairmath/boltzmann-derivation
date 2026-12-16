@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Prop1217SourceChoiceThreeActualFree
-import Boltzmann.Estimates.Prop1217OriginalPrimitivePairComponent
-import Boltzmann.Estimates.Prop1217ActualFreePhysicalSegmentConstant
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+module
+
+public import Boltzmann.Estimates.Prop1217SourceChoiceThreeActualFree
+public import Boltzmann.Estimates.Prop1217OriginalPrimitivePairComponent
+public import Boltzmann.Estimates.Prop1217ActualFreePhysicalSegmentConstant
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -22,10 +26,10 @@ private theorem up_components {M : RawIncidence} (T : M.proposition1217Tally)
       obtain ⟨st, A⟩ := entry
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty rest, List.map_cons,
-          upRunPieces, if_neg empty, ih]
+          upRunPieces, ite_eq_right empty, ih]
 
 /-- The actual free output of an original restricted-layer component
 runs Choice3 with the original physical pair evidence. Its contextual gain,

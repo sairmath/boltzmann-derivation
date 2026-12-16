@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132PairRetention
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132PairRetention
 
 /-!
 # The actual lower degree and prescribed pair trigger
@@ -9,6 +11,8 @@ atom on a previously broken segment acquires one. Either source therefore
 gives current degree exactly three, and the original pair rule must take
 a 33A branch when the current upper degree is also three.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

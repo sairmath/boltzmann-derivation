@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ContactTubeHalfThresholdGain
-import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
+module
+
+public import Boltzmann.HardSphere.ContactTubeHalfThresholdGain
+public import Boltzmann.Molecule.Definition93ActualCOutputContactLogVolume
 
 /-!
 # Actual contact volume at the exact half-axis threshold
@@ -14,6 +16,8 @@ unchanged polar width. The proved C918 coefficient retains sixteen in the tube
 term and the unchanged ball term. No event measurability, source law, time
 rescaling or full P9.3 is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

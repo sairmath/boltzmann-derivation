@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition57OneLayerDisjointUnionRealization
-import Boltzmann.HardSphere.ExactPenroseEquation510
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.Definition57OneLayerDisjointUnionRealization
+public import Boltzmann.HardSphere.ExactPenroseEquation510
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Exact all-O-deleted clusters of a genuine one-layer disjoint union
@@ -19,6 +21,8 @@ reuse source Definition-5.3 cluster reconstructions.  Such a reconstruction
 contains line, C-atom, deleted-edge, and oriented-order data, so equality of
 cluster quotients alone is not enough.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

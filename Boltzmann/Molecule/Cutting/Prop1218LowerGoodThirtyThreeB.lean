@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop122Three
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop122Three
 
 /-!
 # The physical goodness consumer in Stages 5 and 6
@@ -12,6 +14,8 @@ Regularity and the no-two-ov-segments property imply that both atoms of a
 `{33B}` piece are C-atoms; the ambient molecule may contain O-atoms. The
 same physical splitting data is used throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PrescribedCollisionEventGraph
-import Boltzmann.Molecule.StrictPrefixCollisionLocality
+module
+
+public import Boltzmann.HardSphere.PrescribedCollisionEventGraph
+public import Boltzmann.Molecule.StrictPrefixCollisionLocality
 
 /-!
 # The actual strictly-past physical collision-event graph
@@ -22,6 +24,8 @@ oracle assumption is used. Separate finite instances describe the same
 strict carriers, not counted replacements. This does not equate strict and
 closed event graphs or assert any terminal event, flow or AE claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

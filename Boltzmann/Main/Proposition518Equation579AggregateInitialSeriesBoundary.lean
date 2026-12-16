@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget
-import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
+module
+
+public import Boltzmann.Main.Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget
+public import Boltzmann.Main.Proposition518Equation579LayerZeroAggregateFiniteAlgebra
 
 /-!
 # Aggregate initial-series boundary for equation (5.79)
@@ -55,6 +57,8 @@ normalization.  The restriction `1 <= s` supplies no empty-carrier result.
 It also proves neither the unconditional full equation (5.79), equations
 (5.81) or (5.82), Proposition 5.18, a zero-time bound or rate, nor Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73Equation78PlusIntegral
-import Boltzmann.Molecule.Definition73Equation78PlusInitialWeight
-import Boltzmann.HardSphere.Section5ReplayLiteralRawFiberIntegral
+module
+
+public import Boltzmann.Molecule.Definition73Equation78PlusIntegral
+public import Boltzmann.Molecule.Definition73Equation78PlusInitialWeight
+public import Boltzmann.HardSphere.Section5ReplayLiteralRawFiberIntegral
 
 /-!
 # Approved equation (7.8) plus integrals on the existing replay support
@@ -14,6 +16,8 @@ All original factors, labels, time domains, support indicators and raw
 preimages remain. The results concern full C molecules and the same regular
 associated functional, not an unrestricted Delta or geometric 3.17 identity.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

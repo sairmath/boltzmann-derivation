@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14TreeClassInputIntegral
-import Boltzmann.Molecule.Section14TreeClassRootSplit
+module
+
+public import Boltzmann.Estimates.Section14TreeClassInputIntegral
+public import Boltzmann.Molecule.Section14TreeClassRootSplit
 
 /-! # Proposition 14.4: the actual input attached to an original branch class -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

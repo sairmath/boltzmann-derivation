@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 
 /-!
 # Original prior witness coordinates are fixed by the SAME actual prefix
@@ -12,6 +14,8 @@ clock and every owned-port phase. This is the exact parameter constancy
 needed for the time and external-position events, not independence of
 terminal measures or a native fixed-continuation source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

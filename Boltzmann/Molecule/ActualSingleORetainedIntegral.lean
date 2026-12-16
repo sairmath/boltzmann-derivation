@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSingleOInputReadback
-import Boltzmann.Molecule.Section14FirstLayerPhysicalRoot
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualSingleOInputReadback
+public import Boltzmann.Molecule.Section14FirstLayerPhysicalRoot
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # The genuine signed single-O retained input integral
@@ -15,6 +17,8 @@ and the bound by the two absolute input factors. Only then is signed
 composition-product integration used. The original O sign belongs to the
 physical consumer and is not inserted into this nonnegative kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ private theorem integral_singleOInput_fiber
     by_cases inside : time ∈ window
     · have event : singleOIncomingWindowContact data schedule one epsilon tau (orderedPair other) :=
         ⟨time, inside, incoming, radius⟩
-      simpa only [if_pos event, Set.indicator_of_mem inside] using read
+      simpa only [ite_eq_left event, Set.indicator_of_mem inside] using read
     · have absent : ¬singleOIncomingWindowContact data schedule one epsilon tau (orderedPair other) := by
         rintro ⟨candidate, candidateInside, candidateIncoming, candidateRadius⟩
         have same : candidate = time :=
@@ -103,12 +107,12 @@ private theorem integral_singleOInput_fiber
             ((orderedPair other).1.2 - (orderedPair other).2.2)).injOn
             candidateIncoming incoming (candidateRadius.trans radius.symm)
         exact inside (same ▸ candidateInside)
-      simpa only [if_neg absent, Set.indicator_of_notMem inside, zero_mul] using read
+      simpa only [ite_eq_right absent, Set.indicator_of_notMem inside, zero_mul] using read
   · have absent : ¬singleOIncomingWindowContact data schedule one epsilon tau (orderedPair other) := by
       rintro ⟨time, _inside, incoming, radius⟩
       exact contact ⟨time, incoming, radius⟩
     rw [definition73RegularContactKernel_eq_zero .O epsilon (orderedPair other) contact]
-    simp only [integral_zero_measure, if_neg absent, zero_mul]
+    simp only [integral_zero_measure, ite_eq_right absent, zero_mul]
 
 private theorem integrable_singleOInput_joint
     {d : ℕ} (data : MoleculeData)
@@ -200,9 +204,9 @@ private theorem integrable_singleOInput_joint
         epsilon tau (fun phase => |g phase|) other
     rw [value]
     by_cases event : singleOIncomingWindowContact data schedule one epsilon tau (orderedPair other)
-    · simp only [if_pos event, one_mul]
+    · simp only [ite_eq_left event, one_mul]
       exact le_of_eq (pairFactors other)
-    · simp only [if_neg event, zero_mul]
+    · simp only [ite_eq_right event, zero_mul]
       exact mul_nonneg (abs_nonneg _) (abs_nonneg _)
 
 section SlotZero

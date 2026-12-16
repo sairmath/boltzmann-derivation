@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredPortPhases
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredPortPhases
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Original mixed histories fix actual phases at anchored atom ports
@@ -10,6 +12,8 @@ atom on an anchored line has the SAME original local-clock edge phase,
 including both sides and the atom's other line. No future piece-carrier
 agreement or full layer-cut isomorphism is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

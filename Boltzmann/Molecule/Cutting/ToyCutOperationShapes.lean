@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
-import Boltzmann.Molecule.Cutting.ToyCutOutputFreeTransport
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
-import Boltzmann.Molecule.Cutting.ToyRefinementDegree
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFreeTransport
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+public import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 
 /-!
 # Whole free-output shapes of an actual cut
@@ -12,6 +14,8 @@ original shape read by `PieceIsElementary univ A` or
 its new serial lines; its atomic shape follows from the explicit incidence
 embedding and the existing current-state free-piece identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

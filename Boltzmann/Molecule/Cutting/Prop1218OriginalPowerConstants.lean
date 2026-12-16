@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Good
-import Mathlib.Tactic
+module
+
+public import Boltzmann.Molecule.Cutting.Good
+public import Mathlib.Tactic
 
 /-!
 # Original power choices supply the Stage 4 scalar constants
@@ -15,6 +17,8 @@ the entire hierarchy or the molecule/source hypotheses of Proposition 12.18.
 The square in the gain is `(upsilon d) ^ 2`, with the same positive
 `upsilon` already used by the actual Stage 4/5 consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudLowerPotential
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudLowerPotential
 
 /-!
 # The original lower potential and its actual degree-three singleton step
@@ -8,6 +10,8 @@ components in the whole surviving lower state. Source properness supplies
 the degree-four boundary of the singleton selected in MAINUD (8), and the
 proved geometric balances show that the potential is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

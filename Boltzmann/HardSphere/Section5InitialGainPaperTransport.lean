@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.HardSphere.Section5MarkedPaperStepHistory
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # Transporting the existing initial gain through the actual PAPER step
@@ -11,6 +13,8 @@ All physical marked coordinates, weights, epsilon prefactors and flow fibers
 are retained. This is used by the corrected initial-forest history, not a new
 integral backend or a cumulant-majorant assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

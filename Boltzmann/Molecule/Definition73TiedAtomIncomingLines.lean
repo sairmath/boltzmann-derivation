@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73EdgeTimeCells
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 
 /-!
 # Distinct equal-time atoms have four distinct incoming particle lines
@@ -23,6 +25,8 @@ may belong to the same collision component. No time injectivity, phase,
 regularity, atom-kind, fullness, dimension or sign premise is assumed,
 and no singular time-tie nullity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

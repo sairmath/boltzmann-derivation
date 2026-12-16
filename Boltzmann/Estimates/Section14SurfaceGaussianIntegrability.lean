@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
-import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeUniformGaussian
+public import Boltzmann.Estimates.Section14OriginalTreeSurfaceIntegral
 
 /-! # Equations (14.18)--(14.22): an integrable diameter-independent majorant on the original angular source -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -16,7 +20,6 @@ private theorem sum_bottom (N : RawIncidence) (f : N.Edge → ℝ) :
   refine (Finset.sum_congr ?_ (fun _ _ => rfl)).trans (Finset.sum_coe_sort N.bottomEndEdges f)
   ext edge
   simp only [Finset.mem_univ]
-  exact iff_of_true trivial (@Finset.mem_univ (↥N.bottomEndEdges) (Finset.Subtype.fintype N.bottomEndEdges) edge)
 
 private theorem terminal_bottom {N : RawIncidence} {d : ℕ}
     (schedule : N.Definition73AtomLinearization) (path : N.LinePathWellFormed)

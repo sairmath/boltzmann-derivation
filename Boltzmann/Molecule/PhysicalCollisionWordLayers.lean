@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.PhysicalCollisionWordLinePath
-import Boltzmann.Molecule.PhysicalCollisionWordParentOrder
-import Boltzmann.Molecule.AssociatedTransport
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordLinePath
+public import Boltzmann.Molecule.PhysicalCollisionWordParentOrder
+public import Boltzmann.Molecule.AssociatedTransport
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-!
 # Closed layers and full molecule data of a physical collision word
@@ -19,6 +21,8 @@ the closed window theorem is NOT membership in Definition 7.3's strict time
 domain. No trajectory reduction, history oracle, or almost-everywhere claim
 is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

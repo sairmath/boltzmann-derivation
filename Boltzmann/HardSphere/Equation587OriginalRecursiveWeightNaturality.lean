@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
-import Boltzmann.HardSphere.Equation587OriginalChoiceWeight
-import Boltzmann.HardSphere.Equation587OriginalClassDeletion
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
+public import Boltzmann.HardSphere.Equation587OriginalChoiceWeight
+public import Boltzmann.HardSphere.Equation587OriginalClassDeletion
 
 /-!
 # Complete original recursive weight transport with actual leaf conventions
@@ -10,6 +12,8 @@ Transport the original leaf convention through the actual forest edge map,
 then read both sides as the existing original weight. A finite reindexing
 retains every original source choice and its coefficient one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

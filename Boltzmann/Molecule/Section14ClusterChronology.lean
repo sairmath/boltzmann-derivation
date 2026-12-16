@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterSegmentOrder
+module
+
+public import Boltzmann.Molecule.Section14ClusterSegmentOrder
 
 /-!
 # Choice 2's actual rank states form one complete chronology
@@ -8,6 +10,8 @@ finite rank interval. The state after rank k consists exactly of atoms
 assigned rank at least k. Removing its cluster piece gives rank k+1,
 including when the root cluster has no atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

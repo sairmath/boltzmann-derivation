@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Actual null frontiers of the original finite phase boxes
@@ -17,6 +19,8 @@ the existing homeomorphism and pushforward measure. It is not an ambient
 AE restriction to a singular source. No physical splitting-cell support,
 relative-phase boundary nullity or unrestricted Delta claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem original_phase_box_frontier_eq_zero
       (Metric.closedBall (centers edge) R)).trans
         (Set.preimage_mono Metric.frontier_closedBall_subset_sphere)
     apply measure_mono_null (by
-      simpa only [position, Set.preimage_setOf_eq, Metric.closedBall, Metric.sphere,
+      simpa only [position, Set.preimage_ofPred_eq, Metric.closedBall, Metric.sphere,
         dist_eq_norm] using subset)
     exact originalEdge_position_sphere_eq_zero schedule hpath presentations hd he edge
       (centers edge) R
@@ -83,7 +87,7 @@ theorem original_phase_box_frontier_eq_zero
       (Metric.closedBall (0 : Velocity d) R)).trans
         (Set.preimage_mono Metric.frontier_closedBall_subset_sphere)
     apply measure_mono_null (by
-      simpa only [velocity, Set.preimage_setOf_eq, Metric.closedBall, Metric.sphere,
+      simpa only [velocity, Set.preimage_ofPred_eq, Metric.closedBall, Metric.sphere,
         dist_eq_norm, sub_zero] using subset)
     simpa only [sub_zero] using
       originalEdge_velocity_sphere_eq_zero schedule hpath presentations hd he edge 0 R
@@ -93,7 +97,7 @@ theorem original_phase_box_frontier_eq_zero
       (union_subset_union inter_subset_left inter_subset_right))
       (measure_union_null (posNull edge) (velNull edge))
   simpa only [Finset.mem_univ, Set.iInter_true, Set.mem_iInter, Set.mem_inter_iff,
-    Set.setOf_forall, position, velocity, Set.inter_setOf_eq_sep, Set.mem_setOf_eq] using
+    Set.ofPred_forall, position, velocity, Set.inter_ofPred_eq_sep, Set.mem_ofPred_eq] using
     finiteIntersection_frontier_null measure Finset.univ
       (fun edge => position edge ∩ velocity edge) (fun edge _ => jointNull edge)
 

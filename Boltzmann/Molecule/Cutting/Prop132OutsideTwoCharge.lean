@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperLoopPendingCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperLoopPendingCharge
 
 /-!
 # Original P2 charged to the same complete actual upper Run
@@ -8,6 +10,8 @@ its actual empty-upper end. Their literal completion counts telescope.
 The crowded-terminal threshold and actual chargeable-label loss bound
 therefore pay P2 with the same Run's Four and 33A counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

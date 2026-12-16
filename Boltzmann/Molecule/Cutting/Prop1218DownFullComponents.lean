@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop122Down
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop122Down
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # Full-component budget along the same native DOWN trace
@@ -9,6 +11,8 @@ At such a step, the output atom lies in an untouched original full bond
 component. Removing that atom consumes the component's identity, so the
 finite budget decreases along the same trace, including disconnected inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

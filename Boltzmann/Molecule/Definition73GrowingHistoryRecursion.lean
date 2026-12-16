@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryStepKernel
-import Mathlib.Data.List.TakeDrop
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryStepKernel
+public import Mathlib.Data.List.TakeDrop
 
 /-!
 # Independent finite recursion on growing output histories
@@ -22,6 +24,8 @@ No completed-future marginal is asserted, and zero fibers are not normalized.
 No Markov, chronology, physical realization, independent output product,
 global Delta identification, or joint-measure assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualSelectedYBoundaryPrefix
-import Boltzmann.Estimates.Prop1215ActualPartitionForests
-import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
+module
+
+public import Boltzmann.Estimates.Prop1215ActualSelectedYBoundaryPrefix
+public import Boltzmann.Estimates.Prop1215ActualPartitionForests
+public import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
 
 /-!
 # An actual selector produces a canonical boundary-prefix terminal
@@ -12,6 +14,8 @@ produce a canonical literal terminal partition, preserving every trace,
 chronological block, original source cost and Y invariant of the prefix.
 No Opt1Geometry, assumed Y forest, or assumed Y attachment is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

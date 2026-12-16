@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # Proposition 15.2: actual bottom-boundary edges control participating lines
@@ -13,6 +15,8 @@ boundary under the original ownership map is exactly the participating set.
 This counting statement needs no collision-count theorem and no AE input.
 The later identification with actual physical collision histories is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

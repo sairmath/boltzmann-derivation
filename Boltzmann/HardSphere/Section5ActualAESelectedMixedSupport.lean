@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAEMixedReduction
-import Boltzmann.HardSphere.Section5ActualAESourceNullImage
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEMixedReduction
+public import Boltzmann.HardSphere.Section5ActualAESourceNullImage
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
 
 /-!
 # Actual paper/source support on the original selected mixed trajectory
@@ -12,6 +14,8 @@ One shared transport proof handles both body and stronger-event consumers.
 The actual physical input chart preserves volume and all original line names.
 No original mixed indicator is assumed, and no underlying dynamics is rebuilt.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

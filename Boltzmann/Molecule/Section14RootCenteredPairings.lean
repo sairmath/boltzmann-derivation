@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootCenteredTest
-import Boltzmann.Molecule.Section14RootSourceShift
-import Boltzmann.Molecule.Section14RetainedPhaseShift
+module
+
+public import Boltzmann.Molecule.Section14RootCenteredTest
+public import Boltzmann.Molecule.Section14RootSourceShift
+public import Boltzmann.Molecule.Section14RetainedPhaseShift
 
 /-!
 # The SAME root-centered test in the original profile and retained sources
@@ -11,6 +13,8 @@ arbitrary. The coefficient is the same root bump, and the full original Q
 is retained. These are the two fiber identities required to localize the
 joint limit before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

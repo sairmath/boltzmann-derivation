@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814OriginalBondPinnedDisintegration
-import Boltzmann.Molecule.Definition73RegularContactKernel
+module
+
+public import Boltzmann.Molecule.Definition814OriginalBondPinnedDisintegration
+public import Boltzmann.Molecule.Definition73RegularContactKernel
 
 /-!
 # Actual regular-contact endpoint coupled to the original pinned chain
@@ -20,6 +22,8 @@ literal time-window endpoints. This is local REGULAR contact, not the
 unrestricted Delta, a global shared-state construction, or the identification
 of a C outgoing branch with an external raw bottom phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

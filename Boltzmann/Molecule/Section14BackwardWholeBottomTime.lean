@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardLastTwist
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+module
+
+public import Boltzmann.Molecule.Section14BackwardLastTwist
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
 
 /-!
 # Proposition 14.2: the full raw backward law for bottom/time tests
@@ -10,6 +12,8 @@ test, so the actual full backward recursion inherits the two-free-top
 identity with every complementary original line fixed pointwise. The last
 index is the actual whole atom count, not a truncated-history surrogate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

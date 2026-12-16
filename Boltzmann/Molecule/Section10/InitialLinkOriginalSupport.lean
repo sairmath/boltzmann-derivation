@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation571CanonicalInitialForest
+module
+
+public import Boltzmann.HardSphere.Equation571CanonicalInitialForest
 
 /-!
 # Genuine initial-link support and the singleton obstruction
@@ -9,6 +11,8 @@ forest uses every original link identity and its actual physical labels.
 Loop exclusion and the impossibility of singleton support follow from that
 actual forest, not from an extra support restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

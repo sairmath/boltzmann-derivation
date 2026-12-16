@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ThinSelectionCountingCore
+module
+
+public import Boltzmann.Estimates.Prop1215ThinSelectionCountingCore
 
 /-!
 # Actual half selection supplies the thin combinatorial inputs
@@ -7,6 +9,8 @@ The same positive physical boundary and actual selected lines supply every
 (12.24)-(12.25) field used in S1/S2/S3 counting. The lower choice, upper
 fiber, selected lines, boundary lines and rhoThird are all unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

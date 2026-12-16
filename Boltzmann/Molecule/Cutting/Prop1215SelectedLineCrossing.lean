@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
 
 /-!
 # The original same-line lower-to-upper crossing bond
@@ -9,6 +11,8 @@ between the two layers. The step is an original bond on that same line,
 with its original child and parent endpoints. The empty actual deletion
 view and original thin order prevent a missing intermediate atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

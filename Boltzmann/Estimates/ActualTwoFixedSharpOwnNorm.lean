@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
-import Boltzmann.Molecule.Definition91ActualTwoFixedTopEvaluation
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+module
+
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
+public import Boltzmann.Molecule.Definition91ActualTwoFixedTopEvaluation
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 
 /-!
 # Same-side original two-fixed sources use the SAME sharp test's own norm
@@ -26,6 +28,8 @@ assumed identified by definition. All natural dimensions and real epsilon
 are retained. No physical Delta, grazing-contact, whole Proposition9.1,
 general cutting or pointwise profile-limit assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem bottom_measurable_integrable_and_native_norm_le
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   calc
     _ ≤ ENNReal.ofReal (lpNorm sharpQ ∞ rawAmbient) := by
-      rw [eLpNorm_exponent_top]
+      rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
       apply eLpNormEssSup_le_of_ae_bound
       exact Filter.Eventually.of_forall fun fixed => by
         simpa only [Real.norm_eq_abs] using (pointwise fixed).2
@@ -140,7 +144,7 @@ theorem top_measurable_integrable_and_native_norm_le
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   calc
     _ ≤ ENNReal.ofReal (lpNorm sharpQ ∞ rawAmbient) := by
-      rw [eLpNorm_exponent_top]
+      rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
       apply eLpNormEssSup_le_of_ae_bound
       exact Filter.Eventually.of_forall fun fixed => by
         simpa only [Real.norm_eq_abs] using (pointwise fixed).2

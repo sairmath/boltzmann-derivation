@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Collision atoms at the outer boundaries of maximal oriented ov-segments
@@ -14,6 +16,8 @@ possible.  There are no time, phase, contact, or all-C assumptions.  The
 existing maximal-oriented-segment equivalence supplies the maximality proof
 when these results are applied to a maximal edge class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule.RawIncidence.OvSegment
 

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopReversedSource
-import Boltzmann.Molecule.Definition93CrossTopReflectedReadbacks
-import Boltzmann.Molecule.Definition93SerialContactNativeBoundarySource
-import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
-import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopReversedSource
+public import Boltzmann.Molecule.Definition93CrossTopReflectedReadbacks
+public import Boltzmann.Molecule.Definition93SerialContactNativeBoundarySource
+public import Boltzmann.Molecule.Definition93ActualCrossBottomIncidenceFiber
+public import Boltzmann.Molecule.Definition93IncomingOMixedNormalization
 
 /-!
 # The original cross-top source with its literal native fixed-boundary test
@@ -26,6 +28,8 @@ measurable-profile, finite-mass, positive reflected-domain or physical
 fixed-fiber premise. This is a weighted whole-source identity, not a
 marginal or Radon--Nikodym theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -224,7 +228,7 @@ theorem exists_swapped_presentation_and_normalized_lintegral_joint_fixed_boundar
   intro alpha
   dsimp only
   by_cases radial : epsilon < ‖pair.2.1 - pair.1.1 + timeF • (pair.2.2 - pair.1.2)‖
-  · simp only [if_pos radial]
+  · simp only [ite_eq_left radial]
     let zeta := pair.2.1 - pair.1.1 + timeF • (pair.2.2 - pair.1.2)
     apply congrArg (fun value : ℝ≥0∞ =>
       (ENNReal.ofReal (|timeF - timeG| ^ (d - 1)))⁻¹ * value)
@@ -268,7 +272,7 @@ theorem exists_swapped_presentation_and_normalized_lintegral_joint_fixed_boundar
       exhaustive presentations bond bondForm uniqueBond firstBond fixed_shape noEmpty schedule
       swapped (sameAway F different) exchanged swappedSecondBond jointF jointG sharing
     exact congrArg (fun fixed => H (fixed, state)) fixedRead
-  · simp only [if_neg radial]
+  · simp only [ite_eq_right radial]
 
 end
 

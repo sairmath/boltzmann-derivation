@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation525526
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation525526
 
 /-!
 # Local equation-(5.26) pair realized by one certified Penrose trace
@@ -15,6 +17,8 @@ complement.  The construction does not assert that restriction realizations
 exist canonically or that these local pairs assemble into the global
 equation-(5.26) bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

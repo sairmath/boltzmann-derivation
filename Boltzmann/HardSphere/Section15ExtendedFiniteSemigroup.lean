@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
-import Boltzmann.HardSphere.ExtendedCertificateRestart
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
-import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
+module
+
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+public import Boltzmann.HardSphere.ExtendedCertificateRestart
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+public import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
 
 /-!
 # E semigroup from actual finite histories, with no semigroup input
@@ -14,6 +16,8 @@ set. Proved finite-history uniqueness identifies it with the selected
 continuation. One initial AE set works for all continuation times after
 this fixed restart; no common AE set for all restart times is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -42,7 +46,7 @@ theorem ExtendedDynamicsCertificate.section15_restart_finite
   · apply (certificate.collisionAt_iff_exists_precollisional (time + start)).mpr
     exact ⟨first, second, normal, collision.precollisional⟩
   · change time + start ≤ query + start
-    simpa only [add_comm] using add_le_add_right member.2 start
+    simpa only [add_comm] using add_le_add_right (show time ≤ query from member.2) start
 
 namespace ModifiedDynamicsAERealization
 

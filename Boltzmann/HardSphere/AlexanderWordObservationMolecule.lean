@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderWordLineTraversal
-import Boltzmann.HardSphere.AlexanderWordChronologicalEvents
-import Boltzmann.HardSphere.AlexanderObservationLayers
+module
+
+public import Boltzmann.HardSphere.AlexanderWordLineTraversal
+public import Boltzmann.HardSphere.AlexanderWordChronologicalEvents
+public import Boltzmann.HardSphere.AlexanderObservationLayers
 
 /-!
 # Actual event-layered molecules constructed from a collision word
@@ -12,6 +14,8 @@ count. All physical particles start in layer one and finish at the root
 sentinel. The link carrier is explicitly empty, not a claim of uniqueness
 of arbitrary initial links. No ambient source molecule or parse is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

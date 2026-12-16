@@ -1,15 +1,17 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranchFold
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClock
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSpine
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAssembly
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKindsProof
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNearProof
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarPairProof
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNumericsProof
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateBranchDominationProof
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateOmittedCountProof
-import Boltzmann.Molecule.Section14FixedTopOSiteLaw
-import Boltzmann.Molecule.Section14FixedTopSpineFlatProof
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyBranchFold
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClock
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateSpine
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAssembly
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKindsProof
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNearProof
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarPairProof
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNumericsProof
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateBranchDominationProof
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateOmittedCountProof
+public import Boltzmann.Molecule.Section14FixedTopOSiteLaw
+public import Boltzmann.Molecule.Section14FixedTopSpineFlatProof
 
 /-!
 # The per-piece (14.28) bound (node B5)
@@ -38,6 +40,8 @@ Locked arXiv:2408.07818v3, Section 14.3 Points 1--5, (14.28) and (14.30)
   (`pieceRateNumericsStatement_holds`), the speed cap `S` being
   `|log eps|^{Cv}` with `Cv = log S / log |log eps|`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

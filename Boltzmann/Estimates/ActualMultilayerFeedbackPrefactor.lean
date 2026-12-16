@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualLayerFeedbackPrefactor
-import Boltzmann.Estimates.ActualLayerBoundaryWeightSum
-import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
+module
+
+public import Boltzmann.Estimates.ActualLayerFeedbackPrefactor
+public import Boltzmann.Estimates.ActualLayerBoundaryWeightSum
+public import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
 
 /-!
 # One constructed feedback prefactor on the whole original molecule
@@ -21,6 +23,8 @@ Its comparison with Definition7.1 rho and the final Gaussian absorption
 are separate consumers, not assumed here. This does not claim full P9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -143,7 +147,7 @@ theorem exists_multilayer_feedback_prefactor
     _ ≤ ∏ layer : AtomLayer data.layers.bounds,
         ((1 + 2 * V) ^ (removed layer).card * coefficient layer *
           Real.exp (c * (1 + 8 * (rho : ℝ)) * boundary layer)) :=
-      Finset.prod_le_prod (fun layer _ => Finset.prod_nonneg fun atom _ => by
+      Finset.prod_le_prod₀ (fun layer _ => Finset.prod_nonneg fun atom _ => by
         dsimp only [incoming]
         positivity) (fun layer _ => perLayer layer)
     _ = (1 + 2 * V) ^ (∑ layer : AtomLayer data.layers.bounds, (removed layer).card) *

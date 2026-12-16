@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance
 
 /-!
 # Actual-error class-first boundary from retained-operator conjugacy
@@ -18,6 +20,8 @@ admissible tail subsets.  Those remain explicit inputs.  In particular, no
 infinite tail-count interchange or unsigned replacement of a signed norm is
 introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

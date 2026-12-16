@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818TerminalCutSplitting
-import Boltzmann.HardSphere.Definition57InitialLiteralRegularIntegrability
+module
+
+public import Boltzmann.Molecule.Definition818TerminalCutSplitting
+public import Boltzmann.HardSphere.Definition57InitialLiteralRegularIntegrability
 
 /-!
 # Actual initial literal-input subcases after one terminal cut
@@ -14,6 +16,8 @@ output fullness is assumed. This is the initial-source terminal singleton
 all-C case, not a positive-time estimate, general operation sequence,
 unrestricted Delta, physical-event identity or full Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

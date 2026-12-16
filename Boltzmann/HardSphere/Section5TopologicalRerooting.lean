@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalBounded
-import Boltzmann.HardSphere.SingleLayerRerooting
-import Boltzmann.HardSphere.RootedPenroseMolecule
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation52
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalBounded
+public import Boltzmann.HardSphere.SingleLayerRerooting
+public import Boltzmann.HardSphere.RootedPenroseMolecule
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation52
 
 /-!
 # Actual Definition-5.3 body events under the existing physical rerooting
@@ -13,6 +15,8 @@ certificate therefore transports in both directions pointwise. Existing
 canonical bounded existence then supplies every fixed external root set on
 the same original input conull set, without summing over root markings.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderWordAtomPorts
+module
+
+public import Boltzmann.HardSphere.AlexanderWordAtomPorts
 
 /-!
 # Exact bond and end ports of the collision-word incidence
@@ -7,6 +9,8 @@ The explicit adjacent-visit gap carrier gives one port on each side of an
 internal bond, one port at a nonempty end, and none at a vacant particle's
 empty end. No edge or atom arity certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,7 +41,7 @@ theorem edgeForm_bond_iff (edge : Edge word) :
     have nonzero : (visits word edge.1).card ≠ 0 := ne_of_gt (positive.trans before)
     have internal : ¬ (edge.2.val = 0 ∨ edge.2.val = (visits word edge.1).card) :=
       fun endpoint => endpoint.elim (ne_of_gt positive) (ne_of_lt before)
-    simp only [edgeForm, if_neg nonzero, if_neg internal]
+    simp only [edgeForm, ite_eq_right nonzero, ite_eq_right internal]
 
 /-- Empty edges are precisely the distinct zero-visit particle slots. -/
 theorem edgeForm_empty_iff (edge : Edge word) :

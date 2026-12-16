@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomRetainedPhaseReaders
-import Boltzmann.Molecule.Definition75RetainedAtomPresentation
-import Boltzmann.Molecule.Definition75SmallestOAtomTimeReindex
-import Boltzmann.Molecule.Definition75WindowedAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomRetainedPhaseReaders
+public import Boltzmann.Molecule.Definition75RetainedAtomPresentation
+public import Boltzmann.Molecule.Definition75SmallestOAtomTimeReindex
+public import Boltzmann.Molecule.Definition75WindowedAtomStateKernel
 
 /-!
 # Proposition 7.5: exact retained local kernel transport
@@ -21,6 +23,8 @@ preservation for that projection, transport a complete state-update kernel,
 factor a product of singular distributions, or prove the physical indicator
 recursion, equations (7.13)--(7.16), or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedObservationReduction
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedObservationReduction
 
 /-!
 # Actual fixed-grid Definition 3.8 C-reduction candidates
@@ -14,6 +16,8 @@ the concrete parsed prescribed dynamics on positive layer counts; it does
 not prove uniqueness of all completions, the zero-layer alternative, or
 identification with the old unresolved governing-rule oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

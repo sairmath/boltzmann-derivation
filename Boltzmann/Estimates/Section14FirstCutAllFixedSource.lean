@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutFixedLines
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Estimates.Section14FirstCutFixedLines
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # The actual first remainder's source with ALL fixed inputs retained
@@ -17,6 +19,8 @@ uses the SAME actual regular remainder measure and keeps every signed
 clock. This is the necessary fixed-child source for the 14.28 physical
 cut word, not yet equality with the original root's whole cut image.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,21 +98,21 @@ theorem allFixedSplit_apply (top : Definition73LinePhaseConfiguration d (Fixed))
     exact congrArg top val
   · rfl
 
-private instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance other_sigmaFinite :
+instance other_sigmaFinite :
     SigmaFinite (volume : Measure (OtherPhase (d := d) data wf schedule last)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance fixed_sigmaFinite :
+instance fixed_sigmaFinite :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d (Fixed))) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance line_sigmaFinite :
+instance line_sigmaFinite :
     SigmaFinite (volume : Measure (Definition73LinePhaseConfiguration d (Fixed))) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -144,7 +148,7 @@ def allFixedKernel
       (Kernel.id ×ₖ Kernel.const (Definition73FixedPhaseConfiguration d (Fixed))
         (volume : Measure (OtherPhase (d := d) data wf schedule last)))
 
-private instance kernel_sfinite
+instance kernel_sfinite
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
     IsSFiniteKernel (allFixedKernel (d := d) data wf schedule last hlast fixedAreTop presentations epsilon) := by
   letI := isSFiniteKernel_backwardRegularStateKernel (d := d)
@@ -156,7 +160,7 @@ private def fixedReader (state : Definition73AllEdgeRealAssociatedVariables d (F
     Definition73FixedPhaseConfiguration d (Fixed) := fun edge => state.1 edge.val
 
 private theorem measurable_fixedReader : Measurable (fixedReader (d := d) data wf schedule last) :=
-  measurable_pi_lambda _ fun edge => (measurable_pi_apply edge.val).comp measurable_fst
+  Measurable.of_eval fun edge => (measurable_pi_apply edge.val).comp measurable_fst
 
 private theorem ae_backward_readback
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily)
@@ -200,7 +204,7 @@ theorem all_fixed_remainder_source_readback
         ∀ atom : (Fixed).Atom, state ∈ (fixedP presentations atom).definition73RegularContactStateSet epsilon)} := by
     have hc : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d (Fixed) |
         ∀ atom : (Fixed).Atom, state ∈ (fixedP presentations atom).definition73RegularContactStateSet epsilon} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter fun atom =>
         (fixedP presentations atom).measurableSet_definition73RegularContactStateSet epsilon
     have hr : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d (Fixed) |

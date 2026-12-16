@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedTopSlotOneSource
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSlotOneSource
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # The retained single-O measure in its original fixed-top coordinates
@@ -15,6 +17,8 @@ exchange signed integrals or assert integrability of an arbitrary input.
 For the I3 physical signed marginal, integrability of the actual
 section14InputQ and the physical event comparison remain separate steps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ theorem measurable_singleORetainedRawDecode
   have topMeasurable : Measurable top :=
     (topSplit hpath).symm.measurable.comp
       (measurable_const.prodMk
-        (measurable_pi_lambda (fun other _ => other) (fun _ => measurable_id)))
+        (Measurable.of_eval (f := fun other _ => other) (fun _ => measurable_id)))
   have firstUpdate : Measurable (fun point :
       PhasePoint d × (ℝ × (PhasePoint d × PhasePoint d)) =>
       Function.update (top point.1) owners.1 point.2.2.1) :=

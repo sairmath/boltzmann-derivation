@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
 
 /-!
 # Replay the actual fixed branch as an original complete tally
@@ -9,6 +11,8 @@ has been exhausted. Preserve its exact chronological list and Four count;
 its absence of 33B and 44 is proved again on the original decoded pieces.
 This supplies the remaining branch needed for actual-cut concatenation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

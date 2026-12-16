@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15PhysicalBadWordError
-import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
-import Boltzmann.HardSphere.TruncatedCorrelation
+module
+
+public import Boltzmann.HardSphere.Section15PhysicalBadWordError
+public import Boltzmann.HardSphere.Section15PhysicalSectorAgreement
+public import Boltzmann.HardSphere.TruncatedCorrelation
 
 /-!
 # Actual AE-selected transport of the original integrable sector density
@@ -17,6 +19,8 @@ Linearity is ONLY AE in the original output variable; no pointwise equality
 of density bundles is inferred from AE summability. No total-realization
 Definition48SectorDynamics or grand-canonical error is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

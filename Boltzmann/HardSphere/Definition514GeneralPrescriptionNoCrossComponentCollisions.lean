@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionAtomLineTransport
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # No cross-component collisions for the general molecule prescription
@@ -23,6 +25,8 @@ construct a context, reduction oracle, or dynamics certificate. No oracle
 restriction law, trajectory restriction identity, flow conjugacy, or full
 Penrose factorization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
-import Boltzmann.HardSphere.Section15QuantitativeBFKWindow
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
+public import Boltzmann.HardSphere.Section15QuantitativeBFKWindow
 
 /-!
 # The Proposition 15.1 partition without the subsystem BFK premise
@@ -16,6 +18,8 @@ unchanged. The fullness, native connectedness, same-E realization, rank
 window and large-`Γ` qualifications remain explicit; this is still not the
 unrestricted Proposition 15.1 and is not consumed by Proposition 6.3 yet.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

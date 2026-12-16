@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition73OvSegmentTimeCells
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCells
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Actual free flight on the entire original ov-segment time cell
@@ -26,6 +28,8 @@ No C-only, time injectivity, nonnegative atom time, positive diameter,
 dimension bound, phase alignment or prescribed-dynamics assumption is used.
 No full associated reduction or Proposition 7.5 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

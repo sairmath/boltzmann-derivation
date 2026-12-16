@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualIncomingVelocityLogGain
-import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
-import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
-import Boltzmann.Estimates.ActualCrossVelocityLogGain
-import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
-import Boltzmann.Estimates.ActualRemainingVelocityLogGain
+module
+
+public import Boltzmann.Estimates.ActualIncomingVelocityLogGain
+public import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
+public import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
+public import Boltzmann.Estimates.ActualCrossVelocityLogGain
+public import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
+public import Boltzmann.Estimates.ActualRemainingVelocityLogGain
 
 /-!
 # The literal six-pair weak-velocity union on the actual one-atom source
@@ -24,6 +26,8 @@ handled by the full maximum of the three actual exponents.
 No component geometry, edge-coverage, reflected fixed orientation,
 ambient-norm trace, arbitrary Delta or full-paper result is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

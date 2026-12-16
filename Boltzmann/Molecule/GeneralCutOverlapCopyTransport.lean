@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
+module
+
+public import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Definition812GeneralCutAnchoredIntegral
 
 /-!
 # Original O-copy equations through one actual anchored cut
@@ -17,6 +19,8 @@ equation, normal, source measure or child-diagonal premise is used.
 The all-O-copy hypothesis is explicit: it is not asserted for arbitrary
 velocities, finite profiles, or a current-selection-only vector measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

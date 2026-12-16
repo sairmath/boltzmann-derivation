@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.DisjointUnionComponents
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientComponentConfigurationSupports
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.DisjointUnionComponents
 
 /-!
 # Actual finite prefix-view restriction behind Definition 5.14
@@ -16,6 +18,8 @@ certificate, identify independently selected component flows, or prove
 physical Penrose factorization, (5.59), or Proposition 5.16. In particular,
 the outside-ambient branch must not be confused with an empty completed set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

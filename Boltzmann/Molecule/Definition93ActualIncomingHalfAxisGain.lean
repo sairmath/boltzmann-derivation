@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ContactTubeHalfThresholdGain
-import Boltzmann.Molecule.Definition93ActualIncomingContactTubeVolume
+module
+
+public import Boltzmann.HardSphere.ContactTubeHalfThresholdGain
+public import Boltzmann.Molecule.Definition93ActualIncomingContactTubeVolume
 
 /-!
 # Actual contact volume at the exact half-axis threshold
@@ -14,6 +16,8 @@ and the explicit transverse coefficient becomes eight. The actual dimension
 restriction and real power remain unchanged. No event measurability, source
 law, time rescaling or full P9.3 is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledEdgePiece
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.Molecule.Definition73AssembledEdgePiece
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Actual original-edge and maximal-segment equivalences with assembled pieces
@@ -27,6 +29,8 @@ pieces. Side-germ incidences and the remaining topological-reduction
 fields are separate obligations; no physical-indicator, prescribed
 dynamics or Proposition 7.5 conclusion is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

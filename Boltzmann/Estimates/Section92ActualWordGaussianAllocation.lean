@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
-import Boltzmann.Estimates.Section14TerminalGaussianAllocation
-import Boltzmann.Estimates.ActualWholeEndEnergyBalance
-import Boltzmann.Molecule.ActualRegularLocalEnergy
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordTransport
+public import Boltzmann.Estimates.Section14TerminalGaussianAllocation
+public import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
 
 /-!
 # The original Gaussian budget on the actual word's complete refined tree
@@ -19,6 +21,8 @@ law, an allocation of positive all-end energies, or the full word rate.
 The current co-spine is the published No33B branch; the actual 33B word
 extension still needs its qualified producer. No alternate kernel is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

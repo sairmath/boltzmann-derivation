@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218FullComponents
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocess
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218FullComponents
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocess
 
 /-!
 # Section 13.5, Stage 1: degree-two cleanup on the actual partition
@@ -21,6 +23,8 @@ The finite cleanup trace and its termination are the already existing
 `Section15MaintrDegreeTwoRun`; no second execution relation is introduced.
 The selected two-connection prefix and its charging estimates are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

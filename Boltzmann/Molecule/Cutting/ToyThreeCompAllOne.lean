@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllSweep
-import Boltzmann.Molecule.Cutting.ToyThreeCompCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllSweep
+public import Boltzmann.Molecule.Cutting.ToyThreeCompCleanup
 
 /-!
 # Definition 11.17(5): every complete one-mark component sweep
@@ -10,6 +12,8 @@ identifies the remaining atoms exactly, so component and degree transport
 retain original atom identities. No execution is selected by an existence
 theorem and no output property is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

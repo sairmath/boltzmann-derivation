@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeInjectivity
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeInjectivity
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # The original nonserial two-atom source avoids the strict time boundary
@@ -23,6 +25,8 @@ fixed-end shape, source law or supplied nullity is a premise. Only positive
 dimension and radius are used. No physical Delta limit, arbitrary fixed
 fiber assertion or sharp-domain profile convergence is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
-import Boltzmann.Molecule.Cutting.ToyCutMainReaders
-import Boltzmann.Molecule.Cutting.ToyCutStateLayers
-import Boltzmann.Molecule.Cutting.ToyCutStateReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaders
+public import Boltzmann.Molecule.Cutting.ToyCutStateLayers
+public import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 
 /-!
 # Weak goodness on the same actual MAINTRUP core outputs
@@ -18,6 +20,8 @@ identities are explicit structural inputs here. Their derivation through
 the complete preprocessing/componentwise prefix is NOT asserted by this
 module. No physical goodness or output-correspondence conclusion is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,7 +138,7 @@ theorem Section15MaintrCoreStep.actual_weak_goodThirtyThreeB
       (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
     have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op
       (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
-    rw [if_neg step.atoms_nonempty.ne_empty] at paired shapes
+    rw [ite_eq_right step.atoms_nonempty.ne_empty] at paired shapes
     rw [← forgotten] at shapes
     have shapePairs := List.forall₂_map_left_iff.mp shapes
     apply paired_good paired (shapePairs.imp (fun _ _ h => h.2.2))

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
-import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGap
 
 /-!
 # Genuine incoming representatives of the ordinary collision quotient
@@ -15,6 +17,8 @@ their physical nonoverlap and reflected right-limit laws. Thus quotient
 equality of two such ordinary incoming states recovers the actual labeled
 configuration, with all disjoint simultaneous contact edges retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

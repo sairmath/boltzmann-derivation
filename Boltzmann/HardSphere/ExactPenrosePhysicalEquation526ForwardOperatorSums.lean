@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517Series
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardSums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517Series
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardSums
 
 /-!
 # Forward operator sums for physical equation (5.26)
@@ -14,6 +16,8 @@ This is the operator-valued counterpart of the scalar forward-fiber theorem.
 It does not prove injectivity of the forward map and does not assert pair
 coverage or a global equation-(5.26) bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

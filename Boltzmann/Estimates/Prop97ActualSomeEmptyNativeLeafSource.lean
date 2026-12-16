@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12CertifiedOutput
-import Boltzmann.Estimates.Prop97ActualSomeMixedLeafProgramWord
-import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeCutSourceIso
-import Boltzmann.Estimates.Prop1217ActualFreePairShapes
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
+module
+
+public import Boltzmann.Estimates.Prop97C12CertifiedOutput
+public import Boltzmann.Estimates.Prop97ActualSomeMixedLeafProgramWord
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneWholeCutSourceIso
+public import Boltzmann.Estimates.Prop1217ActualFreePairShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
 
 /-!
 The actual empty-support SOME slot executes its already selected whole
@@ -11,6 +13,8 @@ universal free-output atom decoder. Its legal cutting branch has the same
 indexed pieces and all tree cells. The native physical restriction is
 empty, so its lower certificate follows without selecting a physical datum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -208,7 +212,8 @@ private theorem pullback_cut_list {M N : RawIncidence} {V W : Type}
       have back : (A.map e.symm.toEmbedding).map e.toEmbedding = A := by
         ext a
         simp only [Finset.mem_map_equiv, Equiv.symm_symm, Equiv.apply_symm_apply]
-      simp only [List.map_cons, OperationTree.branchOfCuts, Branch.cutList]
+      rw [List.map_cons]
+      simp only [OperationTree.branchOfCuts, Branch.cutList, List.map_cons]
       rw [back, pullback_cut_list e rest (k + 1)]
 
 private theorem cutting_cells {M : RawIncidence} {V : Type} :
@@ -284,7 +289,8 @@ theorem q97_actual_some_empty_native_leaf_source
       (CutComponent.remainderOf F.incidence (wholePull data wf sa.1)).piece (wholePull data wf sa.2)
     have nativeAt : (q1217TallyComponents nativeT)[i]? = some Y := by
       simp only [q1217TallyComponents, nativeT, wholePullTally, List.map_map,
-        List.getElem?_map, atStep, Option.map_some, Y, Function.comp_apply]
+        List.getElem?_map]
+      rw [atStep]
       rfl
     have originalKind : data.incidence.PieceIsThirtyThreeB sa.1 sa.2 := by
       apply (CutComponent.piece_remainderOf_isThirtyThreeB_iff data.incidence

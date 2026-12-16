@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
-import Boltzmann.Estimates.ActualForestGaussianProduct
+module
+
+public import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
+public import Boltzmann.Estimates.ActualForestGaussianProduct
 
 /-!
 # Literal subquadratic velocity product on the actual forest blocks
@@ -24,6 +26,8 @@ before dimension and velocities, with no supplied partition or analytic
 bound. Recollision deletion and the multilayer assembly remain separate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -457,7 +461,7 @@ theorem subquadratic_product_on_same_partition
           velocity ((presentations atom).bottomEdgeAtSlot 1)‖) := by
       rw [← Finset.prod_biUnion disjoint, cover]
     _ ≤ ∏ entry ∈ pieces, blockB entry * Real.exp (c * blockWeight entry) :=
-      Finset.prod_le_prod
+      Finset.prod_le_prod₀
         (fun entry _ => Finset.prod_nonneg (fun _ _ => add_nonneg zero_le_one (norm_nonneg _)))
         blockEstimate
     _ = (∏ entry ∈ pieces, blockB entry) *

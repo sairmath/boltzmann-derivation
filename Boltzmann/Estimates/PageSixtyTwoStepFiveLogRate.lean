@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 
 /-!
 # Legacy page-62 Step-5 logarithmic endpoint after scalar-owner migration
@@ -34,6 +36,8 @@ Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
 Its two lexical imports directly own the moved scalar absorber and the
 unchanged legacy Step-5 budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

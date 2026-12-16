@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514CrossSlotInitialLinkWitness
-import Boltzmann.HardSphere.Definition514MarkedInitialLinkCoverageInvariance
-import Boltzmann.HardSphere.Definition514AssembledInitialLinkCoverage
-import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
+module
+
+public import Boltzmann.HardSphere.Definition514CrossSlotInitialLinkWitness
+public import Boltzmann.HardSphere.Definition514MarkedInitialLinkCoverageInvariance
+public import Boltzmann.HardSphere.Definition514AssembledInitialLinkCoverage
+public import Boltzmann.HardSphere.Definition514OuterClassChoiceSection
 
 /-!
 # First-layer noninjectivity of the current unrestricted marked decoder
@@ -26,6 +28,8 @@ not concern the separate physical zero-link carrier, the physical H0
 incident-line requirement, or layers other than one. No weighted identity
 or operator nonimplication is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

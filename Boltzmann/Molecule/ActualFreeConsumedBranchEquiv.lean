@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNestedConsumedMask
-import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
+module
+
+public import Boltzmann.Molecule.ActualNestedConsumedMask
+public import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
 
 /-!
 # Literal inherited consumed rows in the actual free output
@@ -10,6 +12,8 @@ decoder. We do not apply another consumed mask to the child. Its selected
 internal original neighbors keep their original Bool. The endpoint square
 uses the actual selected-predecessor incidence, including the top boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -157,13 +161,13 @@ theorem neighbor_ports {N : RawIncidence} (path : N.LinePathWellFormed)
         (lowerBond segment index).val.val := by
     have lower : branchBottomEdge p row = (lowerBond segment index).val.val := spec.2.1
     cases branch : row.2 <;>
-      simpa only [branchBottomEdge, branch, Bool.false_eq_true, if_false, if_true] using lower
+      simpa only [branchBottomEdge, branch, Bool.false_eq_true, ite_false, ite_true] using lower
   have topOriginal : N.portEdge
       (if row.2 then (p row.1).topSecond else (p row.1).topFirst) =
         (upperBond segment index).val.val := by
     have upper : branchTopEdge p row = (upperBond segment index).val.val := spec.2.2
     cases branch : row.2 <;>
-      simpa only [branchTopEdge, branch, Bool.false_eq_true, if_false, if_true] using upper
+      simpa only [branchTopEdge, branch, Bool.false_eq_true, ite_false, ite_true] using upper
   constructor
   · apply path.eq_port_of_same_edge_on_side _ bottomSide
       (orderedOriginalBondPortEquiv_side path segment _)
@@ -222,7 +226,7 @@ private theorem selected_top_output {q : ℕ} (selected : Finset (Fin (q + 1)))
     rw [Incidence.portEdge_anchor_top]
     simp only [selectedUpperOutput, ↓reduceDIte]
   · rw [Incidence.portEdge_selected_top selected nonempty i member positive atAnchor]
-    simp only [selectedUpperOutput, dif_neg atAnchor]
+    simp only [selectedUpperOutput, dite_eq_right atAnchor]
 
 private theorem ordered_port_readback
     (c : AffectedOriginalClass hp selection)

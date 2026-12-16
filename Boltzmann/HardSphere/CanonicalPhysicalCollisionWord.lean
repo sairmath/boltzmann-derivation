@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CanonicalModifiedCollisionWord
+module
+
+public import Boltzmann.HardSphere.CanonicalModifiedCollisionWord
 
 /-!
 # The realized canonical word in the original physical labels
@@ -18,6 +20,8 @@ The incoming query value does not execute a query-time collision.
 No terminal exclusion, molecule reduction, governing-source converse,
 oracle, measurable event selection, flow partition or AE claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

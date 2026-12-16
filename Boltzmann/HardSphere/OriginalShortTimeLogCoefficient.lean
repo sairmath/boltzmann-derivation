@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AffineTubeLogCoefficient
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.HardSphere.AffineTubeLogCoefficient
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The original distinct-layer short-window coefficient
@@ -16,6 +18,8 @@ window width or epsilon gain is inserted into this coefficient estimate;
 the actual source theorem supplies those separately. The arbitrary real
 exponent, native measures and physical dimension are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

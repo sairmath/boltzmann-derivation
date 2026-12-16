@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterLineBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterLineBridge
 
 /-!
 # Discharge of the bottom-end transport boundary
@@ -13,6 +15,8 @@ every complete deletion.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

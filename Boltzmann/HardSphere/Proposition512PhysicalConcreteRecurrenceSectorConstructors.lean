@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrence
-import Boltzmann.HardSphere.Proposition512Equation515BoundedSectorBridge
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrence
+public import Boltzmann.HardSphere.Proposition512Equation515BoundedSectorBridge
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
 
 /-!
 # Exact-sector equation-(5.29) constructors for Proposition 5.12
@@ -19,6 +21,8 @@ assumed.  The source assembly, preceding-density covariance, regular
 integrability, and upper-orbit naturality, integrability, and summability
 premises remain explicit inputs.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

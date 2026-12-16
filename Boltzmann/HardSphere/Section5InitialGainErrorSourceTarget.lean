@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.HardSphere.Section5InitialGainErrorSourceFaithfulness
-import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+module
+
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.HardSphere.Section5InitialGainErrorSourceFaithfulness
+public import Boltzmann.HardSphere.Section5InitialGainErrorPaperBound
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
 
 /-!
 # The actual corrected error sources inject with coefficient one
@@ -14,6 +16,8 @@ class, and the gain-preserving fixed-terminal recovery then determines
 the entire previous set and prefix. No quotient representative is assigned
 a coordinate weight here, and no target estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -214,13 +218,13 @@ theorem identitySourceToRootClass_injective :
     Quotient.exact equal
   exact source_eq_of_decoratedIso two first second (Classical.choice equivalent)
 
-private instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
+instance prefixFinite (H : Finset ℕ) : Finite (FullSource parameters (prefixLayer two) H) := by
   letI := sourceChoice_finite (normalizedSections parameters) (ell.1 - 1) H
   infer_instance
-private instance sourceFinite : Finite (Source (s := s) two) := by
+instance sourceFinite : Finite (Source (s := s) two) := by
   letI : Finite (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
   infer_instance
-private instance sourceFintype : Fintype (Source (s := s) two) := Fintype.ofFinite _
+instance sourceFintype : Fintype (Source (s := s) two) := Fintype.ofFinite _
 
 /-- The finite image of precisely the actual supported error sources. -/
 def identitySourceTargetImage :

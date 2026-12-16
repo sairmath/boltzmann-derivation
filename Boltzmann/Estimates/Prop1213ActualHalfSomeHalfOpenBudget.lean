@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
-import Boltzmann.Estimates.Prop1213HalfSomeOriginalBoundary
-import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
+module
+
+public import Boltzmann.Estimates.Prop1213HalfOriginalNumericInputs
+public import Boltzmann.Estimates.Prop1213HalfSomeOriginalBoundary
+public import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
 
 /-!
 # Corrected half-selector source budget for the actual present-lower band
@@ -10,6 +12,8 @@ literal selected interval. The present half selector itself supplies the
 physical predecessor, lower location and avoidance readers. Original
 full-rho bookkeeping pays its four source terms, without a legacy selector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

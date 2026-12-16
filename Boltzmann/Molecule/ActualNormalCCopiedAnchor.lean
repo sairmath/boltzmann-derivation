@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualNormalCNativeState
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Prop125Choice3
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+module
+
+public import Boltzmann.Molecule.ActualNormalCNativeState
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 
 /-!
 # The copied first bottom is the actual free top anchor on its own source
@@ -19,6 +21,8 @@ carriers. Empty components are untouched. This is the missing density
 alignment for the native one-fixed-bottom angular kernel, not an arbitrary
 fixed-fiber theorem or a replacement source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -202,7 +206,7 @@ private theorem anchor_same_top
           (affectedHighestSelected_mem hp ha S edgeClass)]
         unfold affectedAnchorOutput
         dsimp only [index, segment] at down
-        rw [dif_pos down]
+        rw [dite_eq_left down]
       have oldRead := (output_port_edge_read source wf site true port).trans
         (congrArg (Whole).portEdge original)
       let r := generalCutOutputRealization source wf S true
@@ -227,7 +231,7 @@ private theorem anchor_same_top
         rw [anchorRead, boundaryRead]
         unfold affectedAnchorOutput
         dsimp only [index, segment] at down
-        rw [dif_neg down]
+        rw [dite_eq_right down]
       exact equal ▸ (Free).sameMaximalOvSegment_refl boundary
   have topRead : boundary = ((freePath).lineEnds.topEndOf ((Free).lineOfEdge boundary)).val :=
     congrArg Subtype.val ((freePath).lineEnds.topEndOf_lineOfEdge ⟨boundary, boundaryTop⟩).symm
@@ -336,7 +340,7 @@ private theorem first_copy_geometry
     exact (((Fixed).mem_bottomPortsAt atom p.bottomFirst).mp p.bottomFirst_mem).2
   have below : copy.val.val < (bondEdgesHighToLow segment).length := by
     by_contra notBelow
-    have impossible := facts.2.2.2.trans (if_neg notBelow)
+    have impossible := facts.2.2.2.trans (ite_eq_right notBelow)
     rw [side] at impossible
     cases impossible
   have atSite : (M).portAtom port = site := by

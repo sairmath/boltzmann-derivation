@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15ClassCoverageSupply
-import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
+module
+
+public import Boltzmann.Estimates.Section15ClassCoverageSupply
+public import Boltzmann.Estimates.Section6ActualZeroPriorLayerTruncationClassReadback
 
 /-!
 # Section 15 class coverage: the first layer (zero prior)
@@ -43,6 +45,8 @@ whole-class PLUS.
 Nonclaims: no bound of a whole-class PLUS is proved, and nothing about
 Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -119,7 +123,7 @@ def topEmbeddingOfSingleLayer {X : RawIncidence} {data : MoleculeData}
   edge_has_port := hport
   atomKind_map a := μ.atomKind_map a
   edgeForm_map p := by
-    rw [if_neg (not_toyCutCrosses_of_singleLayer single _)]
+    rw [ite_eq_right (not_toyCutCrosses_of_singleLayer single _)]
     change X.edgeForm (X.portEdge p) = data.incidence.edgeForm (data.incidence.portEdge (μ.portEquiv p))
     rw [μ.portEdge_map, μ.edgeForm_map]
 
@@ -270,7 +274,7 @@ theorem ae_firstLayer_physicalBadSource_provenanceCover
   convert moved using 1
   funext internal
   simp only [placement, Function.Embedding.trans_apply, Equiv.toEmbedding_apply,
-    labels, Equiv.symm_trans_apply, Equiv.symm_symm, Equiv.apply_symm_apply]
+    labels, Equiv.symm_trans_apply, Equiv.symm_symm]
   rfl
 
 /-! ## The first-layer bad mass over the attained classes -/
@@ -325,7 +329,7 @@ private theorem prefixMass_add {d q : ℕ} (epsilon : ℝ) (f0 : OneParticleProb
       ∫⁻ initial : Configuration d (q + N) in
         {initial | (fun particle => initial (Fin.castAdd N particle)) ∈ event},
         initialSectorDensity epsilon f0 initial := by
-  rw [prefixMass, dif_pos (Nat.le_add_right q N)]
+  rw [prefixMass, dite_eq_left (Nat.le_add_right q N)]
   rfl
 
 private def placementEvent {d N : ℕ} (parameters : Proposition325Parameters)
@@ -370,7 +374,7 @@ private theorem placement_mass_eq_prefixMass
         initialSectorDensity parameters.epsilon f0 initial := by
     rw [configurationRelabelMeasurableEquiv_apply]
     exact permutationInvariant_initialSectorDensity parameters.epsilon f0 permutation initial
-  rw [prefixMass, dif_pos support, ← preimage]
+  rw [prefixMass, dite_eq_left support, ← preimage]
   calc
     _ = ∫⁻ initial : Configuration d N in chart ⁻¹' event,
         initialSectorDensity parameters.epsilon f0 (chart initial) :=

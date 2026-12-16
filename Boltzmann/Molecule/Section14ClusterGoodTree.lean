@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14GoodCountConcatenation
-import Boltzmann.Molecule.Section14RecordedOperation
-import Boltzmann.Molecule.Cutting.Prop123Tree
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Molecule.Section14GoodCountConcatenation
+public import Boltzmann.Molecule.Section14RecordedOperation
+public import Boltzmann.Molecule.Cutting.Prop123Tree
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Joint cyclic-cluster splitting gives the sum of original good gains
@@ -11,6 +13,8 @@ the original support to one subcase for each cyclic cluster. The proved
 support monotonicity and chronological concatenation retain one good
 position per distinct cluster rank in the same final component list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

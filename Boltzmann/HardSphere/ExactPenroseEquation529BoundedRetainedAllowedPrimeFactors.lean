@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
-import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529BoundedFactorizedWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
 
 /-!
 # Bounded retained `AL'(F)` factors for equation (5.29)
@@ -30,6 +32,8 @@ This closes only the bounded `AL'(F)` factor frontier.  It does not identify
 the retained data's separately supplied truncated dynamics or associated
 transport with a global equation-(5.29) presentation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

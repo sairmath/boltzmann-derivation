@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalSourcePresentation
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalSourcePresentation
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # The complete body multiplier and weight on created targets
@@ -14,6 +16,8 @@ weight and COMPLETE AL product. Every source forgetting to that same literal
 target has exactly this weight at every input, without a dynamics boundary.
 General presentation invariance remains AE; it is not promoted to pointwise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

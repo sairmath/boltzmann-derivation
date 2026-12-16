@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition73NativeContactSurfaceAngular
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # Positive clock-gap levels under the actual single-contact surface law
@@ -12,6 +14,8 @@ unnormalized sphere remain unchanged; no finite velocity or clock tail
 is imposed. This is a single-contact measure statement, not a two-contact
 law or an assertion about every prescribed physical boundary fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -61,7 +65,7 @@ theorem surfaceParameterMeasure_clock_level_eq_zero
         have zeroAt (omega : HardSphere.CollisionNormal d) :
             H (u, (time, epsilon • (omega : Velocity d))) = 0 := by
           have outside : (u, (time, epsilon • (omega : Velocity d))) ∉ level := by
-            simpa only [level, Set.mem_setOf_eq, slotSurfaceDecoder,
+            simpa only [level, Set.mem_ofPred_eq, slotSurfaceDecoder,
               orientJoint_time, surfaceDecoder_time] using outsideTime
           exact Set.indicator_of_notMem outside _
         simp only [zeroAt, mul_zero, lintegral_zero]

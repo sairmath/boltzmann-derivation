@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualVelocityImageVolume
+module
+
+public import Boltzmann.Estimates.ActualVelocityImageVolume
 
 /-!
 # Measurable velocity images on the compatible-contraction input carrier
@@ -16,6 +18,8 @@ bad or empty terminal is discarded, and no equality with the paper's
 untagged input union is asserted. Both Euclidean dimensions may be zero.
 This adapter does not assume or prove actual-source compatibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

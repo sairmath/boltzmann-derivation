@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Exact free continuation on an original line with no selected atom
@@ -25,6 +27,8 @@ clock, horizon, supplied phase alignment or chosen-walk agreement is used.
 This does not assign target layers or links, shorten a source band, identify
 a history oracle, or assert an associated reduction or prescribed dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,14 +108,14 @@ theorem allLineAtomPrefixLinePhasePath_freeContinuation_of_nonintersecting
       have omitted : chosen.1 ∉ selected := fun member ↦ noAtoms ⟨chosen.1, member, onLine⟩
       have terminalBefore : terminal ≤ state.2 chosen.1 :=
         le_of_not_gt (fun strict ↦ omitted ((selection chosen.1).mpr strict))
-      rw [RawIncidence.LinePathWellFormed.definition73LinePhasePath, dif_neg empty]
+      rw [RawIncidence.LinePathWellFormed.definition73LinePhasePath, dite_eq_right empty]
       exact chosen.2.1.definition73PhasePath_of_le state.1 state.2 (before.trans terminalBefore)
   funext query
   rw [data.allLineAtomPrefixLinePhasePath_of_nonintersecting
     hWF selected hclosed state line noAtoms query]
   by_cases before : query ≤ terminal
-  · rw [if_pos before, sourceBefore query before]
-  · rw [if_neg before, sourceBefore terminal le_rfl, ← Kinetic.freeTransport_add]
+  · rw [ite_eq_left before, sourceBefore query before]
+  · rw [ite_eq_right before, sourceBefore terminal le_rfl, ← Kinetic.freeTransport_add]
     congr 1
     ring
 

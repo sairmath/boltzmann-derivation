@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Transport of the whole-molecule trajectory along a relabeling
@@ -18,6 +20,8 @@ permutation, so the conjugacy needs no docking data.
 Everything here is proved from relabel covariance alone; no boundary is
 consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

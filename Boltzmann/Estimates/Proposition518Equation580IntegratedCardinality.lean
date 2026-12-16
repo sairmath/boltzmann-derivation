@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation580CardinalityRegroup
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580CardinalityRegroup
 
 /-!
 # Integrated cardinality slices of the equation-(5.80) candidate
@@ -30,6 +32,8 @@ not connect these slices to (5.82), construct `H1` or its cutoff, identify
 `f_A(0)` with the supplied density, or prove Proposition 5.18 or a zero-time
 rate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -63,7 +67,7 @@ private theorem measurable_equation580PaperCandidateSubsetProduct
               (zTail (equation580TailLabelEquivFin s n tailLabel)))
             (Boltzmann.position
               (restrictPaperConfiguration H1 z retainedLabel)) ≤ epsilon}
-    simp only [Set.setOf_exists]
+    simp only [Set.ofPred_exists]
     exact MeasurableSet.iUnion fun retainedLabel ↦ by
       unfold Boltzmann.position
       measurability

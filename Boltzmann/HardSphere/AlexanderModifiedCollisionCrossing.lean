@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderModifiedLocalUniqueness
-import Boltzmann.HardSphere.CollisionQuotient
-import Mathlib.Analysis.Calculus.Deriv.Inverse
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import Boltzmann.HardSphere.AlexanderModifiedLocalUniqueness
+public import Boltzmann.HardSphere.CollisionQuotient
+public import Mathlib.Analysis.Calculus.Deriv.Inverse
+public import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Crossing actual and disabled ordinary contacts in modified dynamics
@@ -12,6 +14,8 @@ source pointwise differential equation and its nonzero normal derivative.
 Neither argument assumes that an arbitrary comparison trajectory has
 locally finite collision sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

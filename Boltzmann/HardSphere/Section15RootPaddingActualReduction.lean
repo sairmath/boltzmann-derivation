@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15RootPaddingActualState
-import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
+module
+
+public import Boltzmann.HardSphere.Section15RootPaddingActualState
+public import Boltzmann.Molecule.Definition73AssembledGeneralReductionRoundTrip
 
 /-!
 # An actual original associated reduction of the padded component state
@@ -16,6 +18,8 @@ asserted to be the unrestricted E trajectory of the padded system.
 Identification with the selected molecule-prescribed flow, hence its
 physical reduction indicator, remains a separate governing-law step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

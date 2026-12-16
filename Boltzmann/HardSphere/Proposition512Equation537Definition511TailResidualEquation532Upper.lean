@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
 
 /-!
 # The equation-(5.32) upper term on residual tail-placement fibers
@@ -24,6 +26,8 @@ module does not identify the upper term with the signed error term, prove the
 Proposition-5.12 recurrence-error inequality, or assert factorial cardinality
 of a nonfaithful strict residual fiber.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

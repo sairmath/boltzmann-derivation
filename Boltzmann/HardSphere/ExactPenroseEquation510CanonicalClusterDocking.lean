@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitness
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitness
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
 
 /-!
 # Canonical cluster docking
@@ -18,6 +20,8 @@ canonical carrier family.  The per-relabeling canonical docking witness
 remains an explicit premise; in particular, no unconditional all-O
 confluence inhabitant is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -138,7 +142,6 @@ theorem Definition57ExactCanonicalDockingWitness.reconstructionDataIso_targetLin
   convert hread using 1
   · unfold Definition57ExactCanonicalDockingWitness.reconstructionDataIso
     rfl
-  · rfl
 
 set_option maxHeartbeats 1000000 in
 /-- The physical source line selected by the reconstructed carrier

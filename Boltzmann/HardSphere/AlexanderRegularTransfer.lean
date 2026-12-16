@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedSemigroup
-import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedSemigroup
+public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 /-!
 # Exact nonnegative fiber-summing operators on regular realizations
@@ -16,6 +18,8 @@ measurability, signed-series integrability, or integral-preservation
 statement in Proposition 4.5(4), nor transfer this pointwise fiber operator
 to another raw representative merely from almost-everywhere equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

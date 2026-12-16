@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.Cutting.ToyPathCompressionExists
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.Cutting.ToyPathCompressionExists
 
 /-!
 # Original candidate line labels as actual trajectory particles
@@ -11,6 +13,8 @@ carrier. Surjectivity uses membership of each specified positive label,
 not equality of carrier sizes. Original source-line and compression-edge
 readers retain their exact labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

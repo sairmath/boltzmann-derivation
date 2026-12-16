@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordFullAssemblyB
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Boltzmann.Estimates.Section6InitialGainSourceSize
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordFullAssemblyB
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Boltzmann.Estimates.Section6InitialGainSourceSize
 
 /-!
 # A crude a priori bound for the velocity tail of the covered PLUS payload
@@ -79,6 +81,8 @@ at least half of it plus one. No capped-sector, (9.75), (9.81) or word-rate stat
 comparison of the cap's `|log ε|` powers in the leaf sum with the paper's budget, and no
 producer of FullAssemblyB's sector constants are given here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -363,7 +367,7 @@ theorem coveredWeightedPlusPayload_le_bottomEndMajorant
     _ ≤ ENNReal.ofReal (source.gain.factor d p.epsilon) *
           ∏ edge : source.molecule.data.incidence.BottomEnd,
             bottomEndMajorant p hd two f0 finite input beta q edge (raw.1 edge.val) := by
-      refine mul_le_mul' le_rfl (Finset.prod_le_prod' fun edge _ => ?_)
+      refine mul_le_mul' le_rfl (Finset.prod_le_prod fun edge _ => ?_)
       exact le_cellGaussianMajorant _ _ _ _ _ (cells edge)
 
 /-- **The crude integral of the weighted payload.** Against the scheduled regular joint measure
@@ -397,7 +401,7 @@ theorem lintegral_coveredWeightedPlusPayload_le
         ∫⁻ z, bottomEndMajorant p hd two f0 finite input beta q edge z) ≤
         ∏ _edge : source.molecule.data.incidence.BottomEnd,
           ENNReal.ofReal (Bq + 1) * cellGaussianConstant d (beta / 5) := by
-      refine Finset.prod_le_prod' fun edge _ => ?_
+      refine Finset.prod_le_prod fun edge _ => ?_
       refine (lintegral_cellGaussianMajorant_le _ _ _).trans (mul_le_mul' ?_ le_rfl)
       exact (covered_layer_lattice_source_envelope p hd two f0 finite beta betaPositive q ell
         before _ (bottom_layer_earlier p input ell highest edge) Bq BqNonnegative T horizon

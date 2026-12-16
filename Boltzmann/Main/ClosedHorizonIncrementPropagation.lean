@@ -1,4 +1,6 @@
-import Boltzmann.Main.SameRepresentativeIncrementPropagation
+module
+
+public import Boltzmann.Main.SameRepresentativeIncrementPropagation
 
 /-!
 # Closed-horizon and final-weight actual increment propagation
@@ -20,6 +22,8 @@ closed cells, all velocities and source hypotheses are unchanged.
 No everywhere differentiability, differentiated equation, actual gradient
 norm, full (A.5), or Theorem 1 is claimed by these increment statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -45,7 +49,7 @@ theorem initialIncrementCoefficient_le_theoremOneSpatialIncrementBolCoefficient_
   have heq : theoremOneSpatialIncrementBolCoefficient beta 0 A B₀ d =
       ENNReal.ofReal (2 * F.toReal) := by
     simp only [F, theoremOneSpatialIncrementBolCoefficient, theoremOneFreeTransportCoefficient,
-      if_true, one_mul, mul_zero, Real.exp_zero, mul_one]
+      ite_true, one_mul, mul_zero, Real.exp_zero, mul_one]
   rw [heq]
   change F ≤ _
   calc

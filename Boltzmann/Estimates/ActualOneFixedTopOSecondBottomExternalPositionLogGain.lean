@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopOSecondBottomExternalPositionBound
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopOSecondBottomExternalPositionBound
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual O second-bottom external-position logarithmic gains at fixed TOP0
@@ -29,6 +31,8 @@ additional logarithm. No fixed-speed, source-finiteness, L1 or own-norm
 premise is added. No other index, C transfer, ambient-AE trace, physical
 operator identity or full Proposition9.2/Section6 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

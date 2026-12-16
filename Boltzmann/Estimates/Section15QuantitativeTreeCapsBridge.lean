@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97Section15Caps
-import Boltzmann.Estimates.Section15QuantitativeTreeInterface
+module
+
+public import Boltzmann.Estimates.Prop97Section15Caps
+public import Boltzmann.Estimates.Section15QuantitativeTreeInterface
 
 /-!
 # Section 15 tree: GAIN's frozen caps are the artificial-root caps
@@ -16,6 +18,8 @@ qualification for GAIN's `section15Caps`, and a producer stated by GAIN for
 
 Nonclaims: no Proposition 9.7 producer for these caps is supplied here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

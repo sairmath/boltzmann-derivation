@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFullKernelSignedTransport
-import Boltzmann.Molecule.ActualNestedNativeRootTransport
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualFullKernelSignedTransport
+public import Boltzmann.Molecule.ActualNestedNativeRootTransport
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Full ordered FF/FX/first-fixed pairing on the original joint source
@@ -19,6 +21,8 @@ assumed. Empty coordinate groups and d = 0 are retained. Particular profile
 applications must discharge the explicit original Integrable test premise.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,29 +56,29 @@ local notation "NB" => NativeBlock data wf first child d
 local notation "NI" => NativeInput data wf first child d
 local notation "OI" => OriginalInput data wf first child d
 
-private instance freeRootMeasureSpace : MeasureSpace NFF :=
+instance freeRootMeasureSpace : MeasureSpace NFF :=
   Measure.prod.measureSpace
     (α := SecondFree data wf first child → PhasePoint d)
     (β := FreeRootClass data wf first child → PhasePoint d)
 
-private instance fixedRootMeasureSpace : MeasureSpace NFX :=
+instance fixedRootMeasureSpace : MeasureSpace NFX :=
   Measure.prod.measureSpace
     (α := SecondFixed data wf first child → PhasePoint d)
     (β := FixedRootClass data wf first child → PhasePoint d)
 
-private instance nativeBlockMeasureSpace : MeasureSpace NB :=
+instance nativeBlockMeasureSpace : MeasureSpace NB :=
   Measure.prod.measureSpace (α := NFF × NFX) (β := UX)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance timeVolume_sigmaFinite : SigmaFinite (volume : Measure Times) := by
+instance timeVolume_sigmaFinite : SigmaFinite (volume : Measure Times) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 

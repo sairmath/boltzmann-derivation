@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBOutput
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # (9.23) along the actual extended build prefix, at every `{33B}` node
@@ -68,6 +70,8 @@ Nothing is claimed off the regular states; the prefix guard is the one of
 `actualPrefixB`. No measure, kernel, mass bound or estimate is stated, and no
 existing statement is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

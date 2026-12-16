@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93DistinctLayerShortTime
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93DistinctLayerShortTime
 
 /-!
 # Original two-fixed-top O distinct-layer short-gap gain
@@ -27,6 +29,8 @@ There is no supplied contact, source law, time window, profile
 measurability, L1 or AE premise, and no unrestricted Delta or full
 Proposition 9.3 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -174,7 +178,7 @@ theorem lintegral_retainedFixedTopKernel_distinct_layer_short_le
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualComplementProfileIntegral
-import Boltzmann.Molecule.ActualComplementZeroRowPrefix
+module
+
+public import Boltzmann.Molecule.ActualComplementProfileIntegral
+public import Boltzmann.Molecule.ActualComplementZeroRowPrefix
 
 /-!
 # Simultaneous actual complementary rows on ONE original ROOT source
@@ -21,6 +23,8 @@ restarting C2041 on an incorrectly identified consumed mask. It does not
 pass any contact limit or identify the remaining native singular execution.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,10 +74,10 @@ private theorem extract_true_rows
       have absent := unmarked atom member
       simp only [maskedResidualProfiles, maskedVectorCoordinateProfile, after,
         Finset.mem_union, noFalse, hasTrue, or_false, overlap, true_and,
-        absent, member, or_true, if_true, if_false, mul_one]
+        absent, member, or_true, ite_true, ite_false, mul_one]
       ac_rfl
     · simp only [maskedResidualProfiles, maskedVectorCoordinateProfile, after,
-        Finset.mem_union, noFalse, hasTrue, or_false, member, if_false, one_mul]
+        Finset.mem_union, noFalse, hasTrue, or_false, member, ite_false, one_mul]
   have product :
       (∏ atom : M.Atom, maskedResidualProfiles mask vectors radial atom (residual atom)) =
         (∏ atom ∈ atoms, vectors atom true (residual atom).1.2) *

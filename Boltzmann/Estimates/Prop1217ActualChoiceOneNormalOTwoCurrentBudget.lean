@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalORestBudget
-import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
-import Boltzmann.Molecule.ActualMixedTwoUnitKernel
-import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalORestBudget
+public import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
+public import Boltzmann.Molecule.ActualMixedTwoUnitKernel
+public import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
 
 /-!
 # CURRENT O-Two joint source and arbitrary retained head budget
@@ -26,6 +28,8 @@ source identity input, independent pair source or successful budget input
 is introduced. This does not identify an arbitrary tail run with a
 co-singleton elimination order or add a 33A nested-reader transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,7 +114,7 @@ private theorem two_measurable_clock_cap_unit (data : MoleculeData) (d : ℕ)
       measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       data.incidence | ∀ edge, ‖(state.1 edge).2‖ ≤ L}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le
       (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
 

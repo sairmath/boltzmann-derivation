@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
-import Boltzmann.Molecule.ActualCutTreeRegularContact
-import Boltzmann.Molecule.Definition73RawPresentationIndependence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTwoNativeBoundaryMass
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
+public import Boltzmann.Molecule.Definition73RawPresentationIndependence
 
 /-!
 # A true Two terminal kernel on its actual correlated ancestor boundary
@@ -18,6 +20,8 @@ The test may couple all past, current, future and empty-edge coordinates.
 This is an exact Two compatibility result, not a factorization of the
 remaining fixed subtree or a source law for Three/Four/33A terminals.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

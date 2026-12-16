@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
-import Boltzmann.Molecule.Cutting.Prop1218WeakSeedGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
+public import Boltzmann.Molecule.Cutting.Prop1218WeakSeedGoodness
 
 /-!
 # Same-original-D goodness after literal retained-output replay
@@ -10,6 +12,8 @@ Every original 33B has a native 33B witness on the same list, so native lower
 location decodes literally. The earlier current weak-seed exclusion then
 proves original-D goodness. Reduction 1 covers the original 33A pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

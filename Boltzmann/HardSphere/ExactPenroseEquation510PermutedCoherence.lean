@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CoherenceAudit
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CoherenceAudit
 
 /-!
 # Permutation-conjugated ambient coherence
@@ -18,6 +20,8 @@ shared ambient configuration.
 The chart computation and the equation-(5.29) wiring at this weaker
 boundary are staged work.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

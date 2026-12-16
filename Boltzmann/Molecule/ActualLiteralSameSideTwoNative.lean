@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualSameSideTwoNativeSource
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.ActualSameSideTwoNativeSource
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Literal original input through an actual same-side elementary-two O node
@@ -14,6 +16,8 @@ The geometry is chosen before dimension, epsilon and all literal inputs.
 No event descent, source matching, kernel-mass or fixed-child normalization
 premise is supplied. This is one actual node, not full remaining-word coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

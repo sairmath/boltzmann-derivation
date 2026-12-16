@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.EntryExit
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Prop1215Counting
-import Boltzmann.Molecule.Cutting.Remark106
+module
+
+public import Boltzmann.Molecule.Cutting.EntryExit
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Prop1215Counting
+public import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # Proposition 12.15(3c): the two UD connections and the quarter density
@@ -771,6 +773,8 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
     execution inputs. Conditional positivity is distinct from such a
     construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

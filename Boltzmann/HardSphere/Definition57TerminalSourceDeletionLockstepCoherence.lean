@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
 
 /-!
 # Lockstep terminal source-deletion coherence
@@ -17,6 +19,8 @@ pre-existing legacy source-deletion coherence propositions
 `Definition57LeftTerminalSummandSourceDeletionCoherence` and
 `Definition57RightTerminalSummandSourceDeletionCoherence`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

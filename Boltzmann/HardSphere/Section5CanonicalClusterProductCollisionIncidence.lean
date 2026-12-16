@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseCanonicalClusterSideIncidence
-import Boltzmann.HardSphere.Section5PhysicalClusterProductPieces
-import Boltzmann.HardSphere.Section5PhysicalClusterProductCollisions
+module
+
+public import Boltzmann.HardSphere.ExactPenroseCanonicalClusterSideIncidence
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductPieces
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductCollisions
 
 /-!
 # Original C-side incidences of the actual canonical cluster product
@@ -11,6 +13,8 @@ product collision correspondence keeps every original C clock. Complete
 cluster paths and piece carriers then transfer both the original approach
 and actual collision participation. No C-side law is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

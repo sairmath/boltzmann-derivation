@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeClassBijection
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeClassBijection
 
 /-! # Proposition 14.4: multiplicity-one reindexing of the actual original tree-class sum -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

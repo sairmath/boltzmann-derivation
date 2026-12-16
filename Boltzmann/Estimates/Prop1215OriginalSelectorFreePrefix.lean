@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualFreeComponentCanonicalPrefix
-import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
-import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
+module
+
+public import Boltzmann.Estimates.Prop1215ActualFreeComponentCanonicalPrefix
+public import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
+public import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
 
 /-!
 # Original selector produces the canonical actual free-band prefix
@@ -12,6 +14,8 @@ prefix with the unchanged original-Y preimage. Retain every exact original
 cost, chronological block, Y invariant and terminal canonical/attachment
 conclusion, with no Opt1Geometry or output Y reselection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

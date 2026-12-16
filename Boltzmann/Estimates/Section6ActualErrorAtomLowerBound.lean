@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping
-import Boltzmann.Molecule.ODeletionExactLayerSeparation
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+module
+
+public import Boltzmann.Estimates.Section6InitialGainImageIntegralGrouping
+public import Boltzmann.Molecule.ODeletionExactLayerSeparation
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 
 /-!
 # The exact atom lower bound of the actual exceptional source
@@ -10,6 +12,8 @@ auxiliary O-graph connects these clusters, so Lambda is at most the number
 of original atoms plus one. The original non-strict error threshold is
 retained; no extra atom or strengthened error condition is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

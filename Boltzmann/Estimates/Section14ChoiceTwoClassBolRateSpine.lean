@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
-import Boltzmann.Estimates.Section14RegularizedLocalizedBol
-import Boltzmann.Molecule.Section14ChoiceTwoSpineComposition
-import Boltzmann.Molecule.Section14FixedTopSpineFlat
-import Boltzmann.Molecule.Section14FixedTopRegularizedPeel
-import Boltzmann.Molecule.Section14RootSegmentStar
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+public import Boltzmann.Estimates.Section14RegularizedLocalizedBol
+public import Boltzmann.Molecule.Section14ChoiceTwoSpineComposition
+public import Boltzmann.Molecule.Section14FixedTopSpineFlat
+public import Boltzmann.Molecule.Section14FixedTopRegularizedPeel
+public import Boltzmann.Molecule.Section14RootSegmentStar
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateCore
 
 /-!
 # The regularized density as ordered integrals over the branches (node B5)
@@ -21,6 +23,8 @@ sided spine of the Point 4 regularized molecule, of the weighted branch tests
 O-site step law, and the flat ordered form needs F1
 (`SidedSpineFlatStatement`); both are explicit hypotheses here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

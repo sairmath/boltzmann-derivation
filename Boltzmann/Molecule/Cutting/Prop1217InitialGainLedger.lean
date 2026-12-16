@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.InitialGainAllocation
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.InitialGainAllocation
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Original gain payments along the actual Proposition 12.17 tally
@@ -10,6 +12,8 @@ original port; empty ends remain separate. The exact original scalar
 factors over this same tally. No new tally, fibre bound, good count or
 analytic premise is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

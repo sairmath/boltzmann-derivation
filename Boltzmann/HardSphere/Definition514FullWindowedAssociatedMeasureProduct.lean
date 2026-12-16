@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
-import Boltzmann.HardSphere.Definition514FullRegularAssociatedMeasureProduct
-import Boltzmann.Molecule.Definition73FullRegularAssociatedSigmaFinite
-import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514FullAssociatedCoordinates
+public import Boltzmann.HardSphere.Definition514FullRegularAssociatedMeasureProduct
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedSigmaFinite
+public import Boltzmann.HardSphere.Definition514AssociatedTimeDomainFactorization
 
 /-!
 # Exact strict time restriction of the original full associated product
@@ -28,6 +30,8 @@ flux weight, time-order sector, nonnegative-time conversion, physical
 indicator, unrestricted Delta identification or general fixed-end integral
 is introduced. Fullness is never inferred from the general F predicate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

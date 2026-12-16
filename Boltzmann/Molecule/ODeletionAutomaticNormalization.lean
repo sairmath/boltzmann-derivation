@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionAtSiteExistence
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.ODeletionAtSiteExistence
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Automatic O-deletion normalization for full molecules
@@ -25,6 +27,8 @@ therefore cannot be removed through the present splice API: it supplies
 splice admissibility, is preserved by each deletion, and supports recursion
 on the strictly decreasing number of O-atoms.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

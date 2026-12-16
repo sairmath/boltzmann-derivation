@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
-import Boltzmann.Estimates.Prop1218ThinActualWholeGain
-import Boltzmann.Estimates.Prop1213OriginalHalfYForest
-import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
-import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Molecule.Cutting.Prop133NativePairGain
-import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSource
+public import Boltzmann.Estimates.Prop1218ThinActualWholeGain
+public import Boltzmann.Estimates.Prop1213OriginalHalfYForest
+public import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
+public import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Molecule.Cutting.Prop133NativePairGain
+public import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
 
 /-!
 # Genuine bounded-error SOME-lower nonweak band
@@ -23,6 +25,8 @@ Every actual 33B step additionally retains the original weak-seed exclusion
 of all weak atoms and weak pairs on that literal piece at the SAME physical
 datum. No nondegeneracy of a subsequently cut target is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

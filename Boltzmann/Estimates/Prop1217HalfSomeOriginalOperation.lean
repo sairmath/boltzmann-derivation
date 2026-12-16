@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217HalfSomeOriginalCombinatorialCore
-import Boltzmann.Estimates.Prop1213HalfUniformOriginalConstants
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
+module
+
+public import Boltzmann.Estimates.Prop1217HalfSomeOriginalCombinatorialCore
+public import Boltzmann.Estimates.Prop1213HalfUniformOriginalConstants
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
 
 /-!
 # The original O-prefix followed by the same actual some-lower cutting
@@ -16,6 +18,8 @@ this exact O-prefix and runs to its recorded final components.
 There is no weak-count case or RemainingAlternative premise. The original
 physical Reduction 1 on the current N remains the standing reduction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

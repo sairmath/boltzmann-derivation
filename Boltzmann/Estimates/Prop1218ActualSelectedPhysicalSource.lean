@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualIdentifiedPhysicalSource
-import Boltzmann.Estimates.Prop1213ActualChosenLayers
+module
+
+public import Boltzmann.Estimates.Prop1218ActualIdentifiedPhysicalSource
+public import Boltzmann.Estimates.Prop1213ActualChosenLayers
 
 /-!
 # Original cutoff, actual refinement and constructed physical whole source
@@ -14,6 +16,8 @@ a selector or either chosen-layer membership. It still distinguishes the
 some/none branch and retains the unproved source geometry and physical
 Reduction 1/remaining-alternative conditions explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

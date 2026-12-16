@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyTwoConnIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnIncidence
 
 /-!
 # Model III: grouping actual lower-neighbor witnesses
@@ -9,6 +11,8 @@ which original 2-connections already have a lower neighbor in an actual
 `{33}` output. It is not asserted to equal all 2-connections without proof
 of the remaining degree-witness step of the algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,12 +113,12 @@ theorem ToyTwoConnRun.covered_card_le_two_mul_count
       rw [← M.toyTwoConnCovered_cons] at hsplit
       have hhead := step.covered_card_le_two hpath htop orientation hdisjoint hinv
       by_cases h33 : M.PieceIsThirtyThree st.up.remaining A
-      · simp only [List.map_cons, toyUpCount_cons, h33, if_true]
+      · simp only [List.map_cons, toyUpCount_cons, h33, ite_true]
         omega
       · have hempty : M.toyTwoConnCovered orientation U D [(st, A)] = ∅ := by
           simp [toyTwoConnCovered, h33]
         rw [hempty, Finset.card_empty] at hsplit
-        simp only [List.map_cons, toyUpCount_cons, h33, if_false]
+        simp only [List.map_cons, toyUpCount_cons, h33, ite_false]
         omega
 
 end Boltzmann.Molecule.RawIncidence

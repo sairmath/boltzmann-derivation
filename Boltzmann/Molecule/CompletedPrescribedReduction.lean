@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedPrescribedRelayer
-import Boltzmann.Molecule.Clusters
+module
+
+public import Boltzmann.Molecule.AssociatedPrescribedRelayer
+public import Boltzmann.Molecule.Clusters
 
 /-!
 # Complete prescribed geometry with the author-corrected positive band
@@ -10,6 +12,8 @@ pieces, side incidence, particle ownership and closed event windows are
 unchanged. The historical `Completed` API is retained to reuse these
 constructions; it no longer extends a different printed-band convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

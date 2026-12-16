@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LinePath
+module
+
+public import Boltzmann.Molecule.LinePath
 
 /-!
 # Actual boundary atoms and ancestor order in a line traversal
@@ -13,6 +15,8 @@ original parent bonds and include equality at the appropriate boundary.
 No well-formedness, acyclicity, atom or edge nodup, layer data, target
 certificate, or endpoint end-form assumption is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

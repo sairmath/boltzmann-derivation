@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
-import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
-import Boltzmann.HardSphere.Definition514MarkedInitialLinkCoverage
+module
+
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+public import Boltzmann.HardSphere.Definition514CoveredOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514MarkedInitialLinkCoverage
 
 /-!
 # The layer-one piece of the equation-(5.88) source is link-covered
@@ -29,6 +31,8 @@ applies to the classes these layer-one pieces generate, without any layer
 hypothesis.  Nothing here constructs the pregluing datum itself, proves
 Proposition 5.18, or claims the multi-layer equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

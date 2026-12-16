@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderReductionLineParticles
-import Mathlib.Order.Interval.Set.OrdConnectedComponent
+module
+
+public import Boltzmann.HardSphere.AlexanderReductionLineParticles
+public import Mathlib.Order.Interval.Set.OrdConnectedComponent
 
 /-!
 # Every physical particle is represented by a reduction line
@@ -16,6 +18,8 @@ maximal-piece existence or surjectivity premise is added to the reduction.
 Injectivity, endpoint commutation and source bond-rank comparison are separate
 obligations; equal cardinalities are not used to identify lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

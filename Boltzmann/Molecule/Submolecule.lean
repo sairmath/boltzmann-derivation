@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.CMoleculeReduction
+module
+
+public import Boltzmann.Molecule.CMoleculeReduction
 
 /-!
 # Certified induced sub-molecules
@@ -35,6 +37,8 @@ the split particle-line paths.  Empty-line allocation and layer/link
 compatibility are separate construction obligations rather than unprinted
 consequences of Definition 8.1(3).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

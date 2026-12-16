@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.OriginalFlow
+module
+
+public import Boltzmann.HardSphere.OriginalFlow
 
 /-!
 # Integrating the actual pointwise free-flight law on one open interval
@@ -20,6 +22,8 @@ are excluded; their continuity and any cutoff derivative remain separate
 obligations. The positive-length premise marks the intended interval but
 is not needed by the analytic core, which also covers an empty interval.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

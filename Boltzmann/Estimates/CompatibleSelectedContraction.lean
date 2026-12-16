@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSelectedEnergyLedger
-import Boltzmann.Molecule.ActualSelectedInputRoute
-import Boltzmann.Estimates.InjectiveEnergyCancellation
-import Boltzmann.Molecule.CompatibleRouteLinearSpace
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+module
+
+public import Boltzmann.Molecule.ActualSelectedEnergyLedger
+public import Boltzmann.Molecule.ActualSelectedInputRoute
+public import Boltzmann.Estimates.InjectiveEnergyCancellation
+public import Boltzmann.Molecule.CompatibleRouteLinearSpace
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 
 /-!
 # One contraction for compatible actual selected velocity readings
@@ -27,6 +29,8 @@ with actual source readback may be used without identifying two separately
 chosen existential witnesses. Source membership and the final measurable
 Y set are separate consumers; neither is assumed or claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

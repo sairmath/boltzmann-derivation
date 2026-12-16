@@ -1,5 +1,7 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Boltzmann.Molecule.Definition320
+module
+
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # The multiplicative step of Proposition 7.2's size bound
@@ -46,6 +48,8 @@ Proving those fibres finite needs exactly the size bound this step feeds:
 bounded counts make the underlying incidence data range over finitely many
 possibilities.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

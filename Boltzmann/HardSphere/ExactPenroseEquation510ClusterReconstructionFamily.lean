@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionAssembly
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionAssembly
 
 /-!
 # The conditional canonical cluster reconstruction family
@@ -12,6 +14,8 @@ of every exact cluster follows.
 
 Everything except the bundled named hypotheses is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

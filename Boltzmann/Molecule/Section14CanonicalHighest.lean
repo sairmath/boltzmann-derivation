@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CanonicalAtomOrder
+module
+
+public import Boltzmann.Molecule.Section14CanonicalAtomOrder
 
 /-!
 # Proposition 14.2: the highest outsider is natural on original representatives
@@ -10,6 +12,8 @@ a C/O twist and is carried to the chosen atom by every root-label isomorphism
 of a rooted connected molecule. The root atom is transported explicitly;
 this does not introduce a pointed quotient or change class multiplicities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

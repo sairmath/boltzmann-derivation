@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Actual incidence coverage in a source line traversal
@@ -13,6 +15,8 @@ The traversal may be a proper part of the full original line. Neither
 equality with the complete edgesOfLine fiber, atom valence, layer data,
 aggregate counts, nor a target molecule is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

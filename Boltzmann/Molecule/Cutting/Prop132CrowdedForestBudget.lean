@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
 
 /-!
 # Proposition 13.2: equation (13.2) for the same actual crowded execution
@@ -9,6 +11,8 @@ using the original lower incidence forest yields both lower bounds for P1.
 All sets come from the same trace; no degree sum or boundary budget is an
 input. The original real threshold is retained without rounding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

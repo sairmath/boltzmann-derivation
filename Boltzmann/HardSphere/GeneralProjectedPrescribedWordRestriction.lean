@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedWordRestriction
-import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordRestriction
+public import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
 
 /-!
 # Actual projected-word restriction on a positive prescribed band
@@ -24,6 +26,8 @@ words. No separate zero-time construction, independent local-oracle
 compatibility, semantic reduction acceptance or original O-owner/word
 identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

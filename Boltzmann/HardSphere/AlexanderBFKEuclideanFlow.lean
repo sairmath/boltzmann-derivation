@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderRealTimeBFK
-import Boltzmann.HardSphere.AlexanderCompletedMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderRealTimeBFK
+public import Boltzmann.HardSphere.AlexanderCompletedMeasure
 
 /-!
 # Source-level Euclidean Alexander/BFK flow conclusion
@@ -18,6 +20,8 @@ be a physical trajectory. This is the finite equal-mass equal-radius
 R^d specialization, not reflecting-wall, unequal-mass or infinite-system
 scope, and it makes no collision-quotient topological claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

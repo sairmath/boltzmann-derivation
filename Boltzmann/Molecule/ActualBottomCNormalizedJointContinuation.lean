@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
-import Boltzmann.Molecule.ActualBottomCFlatTerminalConsumer
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
+public import Boltzmann.Molecule.ActualBottomCFlatTerminalConsumer
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Actual bottom-C normalized continuation of a complete joint test
@@ -17,6 +19,8 @@ word. No source, support, boundary-matching or continuation-measurability
 premise is introduced. Original free empty components and signed clocks
 remain. This is the local C-LAST source, not general mixed/P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

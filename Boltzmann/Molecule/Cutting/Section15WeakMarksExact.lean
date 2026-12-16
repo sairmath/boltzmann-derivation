@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15WeakGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakGoodness
 
 /-!
 # Exact geometric meaning of the weak-degeneracy marks
@@ -11,6 +13,8 @@ ov-adjacency; this last source identification is proved separately below.
 Empty inconsistent profiles are allowed as zero input branches, not assumed
 to be physically realizable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

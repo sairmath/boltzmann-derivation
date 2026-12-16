@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
-import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
-import Boltzmann.Basic.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.IndependentGrowingPrefixNullAvoidance
+public import Boltzmann.Molecule.Definition73EveryEdgeGrowingFrontier
+public import Boltzmann.Basic.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Independent actual edges avoid contact at a fixed clock
@@ -13,6 +15,8 @@ fixes one bottom exceptional set before either regular state is chosen.
 The clock is fixed before the AE quantifier; no recorded clocks are
 declared independent of their own histories.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -32,7 +36,7 @@ private theorem phase_contact_null
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -105,7 +109,7 @@ theorem ae_definition73IndependentRegularStates_no_edge_contact_at_fixed_time
   intro firstState secondState firstBoundary secondBoundary firstRegular secondRegular
   have avoided := avoids firstState secondState firstBoundary secondBoundary
     (fun atom _ => firstRegular atom) (fun atom _ => secondRegular atom)
-  dsimp only [bad, Set.mem_setOf_eq] at avoided
+  dsimp only [bad, Set.mem_ofPred_eq] at avoided
   rw [firstRead, secondRead] at avoided
   exact avoided
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5Equation588InitialForestWeight
+module
+
+public import Boltzmann.HardSphere.Section5Equation588InitialForestWeight
 
 /-!
 # The literal initial-forest weight of the actual structural splice
@@ -17,6 +19,8 @@ weight module. The native splice maps below are the existing structural
 engine's maps; no given target isomorphism or weight identity is assumed.
 This is an input-factor identity, not flow composition or a sum estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,7 +47,7 @@ private def firstPieceConfiguration {d : ℕ}
   fun label => z (nativeLabels (equation588FirstPieceLineToCandidateRaw sequence
     (firstLabels.symm label)))
 
-@[simp] private theorem firstPieceConfiguration_apply {d : ℕ}
+@[simp] theorem firstPieceConfiguration_apply {d : ℕ}
     (firstLabels : NormalizedLineLabeling
       (sequence.pieces (equation588FirstPositiveLayer ell)).1.data.incidence)
     (nativeLabels : NormalizedLineLabeling (equation588CandidateRawIncidence sequence))

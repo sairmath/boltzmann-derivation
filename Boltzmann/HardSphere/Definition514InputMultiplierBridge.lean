@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ConfigurationInputFactorization
-import Boltzmann.HardSphere.Definition514LocalizedOperatorFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ConfigurationInputFactorization
+public import Boltzmann.HardSphere.Definition514LocalizedOperatorFactorization
 
 /-!
 # Exact input-multiplier bridge on the Definition 5.14 ambient carrier
@@ -18,6 +20,8 @@ literal tensor.  Component operators remain arbitrary linear operators: no
 operator is identified with a physical flow or Penrose operator, and this
 file does not prove (5.58), (5.59), (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

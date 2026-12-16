@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
-import Mathlib.Probability.Kernel.Composition.Lemmas
+module
+
+public import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
+public import Mathlib.Probability.Kernel.Composition.Lemmas
 
 /-!
 # Joint live-volume domination for two independent stopped prefixes
@@ -26,6 +28,8 @@ and a trajectory evolved on their union, or any almost-everywhere contact
 claim. Those applications require their genuine coordinate and phase
 readers separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

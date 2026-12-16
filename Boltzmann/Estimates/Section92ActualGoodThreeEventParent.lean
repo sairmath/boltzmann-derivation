@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualGoodThreeEventChart
-import Boltzmann.Estimates.Section92ActualThirtyThreeANodeCost
+module
+
+public import Boltzmann.Estimates.Section92ActualGoodThreeEventChart
+public import Boltzmann.Estimates.Section92ActualThirtyThreeANodeCost
 
 /-!
 # Good-`{3}` parent events at the fold's C and O `{3}` steps
@@ -52,6 +54,8 @@ Nonclaims: no fold, no choice of the Definition 9.4 witnesses or their
 transport to the step's parent molecule, no TimesNear branch, no splitting of
 the fold integrand's link factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

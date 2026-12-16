@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # Original Definition 5.14 atom-flux factorization
@@ -24,6 +26,8 @@ The two products are proved separately. No contact condition identifies
 radial and printed flux off contact; no dynamics, local semantic oracle,
 global Jacobian, measure/integral factorization or Proposition 7.5 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

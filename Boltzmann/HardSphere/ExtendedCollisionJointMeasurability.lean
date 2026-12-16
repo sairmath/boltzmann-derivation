@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedCollisionJointHistory
-import Boltzmann.HardSphere.ExtendedCollisionJointReconstruction
-import Boltzmann.HardSphere.ExtendedCollisionJointEndpoint
+module
+
+public import Boltzmann.HardSphere.ExtendedCollisionJointHistory
+public import Boltzmann.HardSphere.ExtendedCollisionJointReconstruction
+public import Boltzmann.HardSphere.ExtendedCollisionJointEndpoint
 
 /-!
 # Joint AE measurability of actual E collision histories
@@ -19,6 +21,8 @@ then gives the actual strict-past count. No measurable word choice is an
 input. These are strict-past histories, including the empty history at zero;
 closed-count endpoints are treated separately by product-nullity and Fubini.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,7 @@ theorem exists_measurable_joint_extendedActualCollisionEventSequence
       (events : ℕ → Option (ℝ × DistinctParticlePair N)) (rank : ℕ) =>
     collisionEventBefore query (events rank)
   apply exists_measurable_joint_of_integer_reconstruction volume history truncate
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro rank
     exact (measurable_collisionEventBefore N).comp
       (measurable_fst.prodMk ((measurable_pi_apply rank).comp measurable_snd))
@@ -118,7 +122,7 @@ theorem aemeasurable_joint_extendedActualCollisionTimeSequence
     AEMeasurable (fun p : ℝ≥0 × Configuration d N =>
       fun rank : ℕ => input.extendedActualCollisionTimeCode p.1 rank p.2)
       (volume.prod volume) :=
-  aemeasurable_pi_lambda _ (fun rank =>
+  AEMeasurable.of_eval (fun rank =>
     input.aemeasurable_joint_extendedActualCollisionTimeCode rank)
 
 /-- All actual original unordered pairs form a jointly AE measurable sequence. -/
@@ -127,7 +131,7 @@ theorem aemeasurable_joint_extendedActualCollisionPairSequence
     AEMeasurable (fun p : ℝ≥0 × Configuration d N =>
       fun rank : ℕ => input.extendedActualCollisionPairCode p.1 rank p.2)
       (volume.prod volume) :=
-  aemeasurable_pi_lambda _ (fun rank =>
+  AEMeasurable.of_eval (fun rank =>
     input.aemeasurable_joint_extendedActualCollisionPairCode rank)
 
 /-- The actual strict-past collision count is jointly AE measurable. It is

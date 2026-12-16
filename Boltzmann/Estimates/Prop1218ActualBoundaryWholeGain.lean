@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualBoundaryCompleteBand
-import Boltzmann.Estimates.Prop1215ActualWholeNumericComposition
+module
+
+public import Boltzmann.Estimates.Prop1218ActualBoundaryCompleteBand
+public import Boltzmann.Estimates.Prop1215ActualWholeNumericComposition
 
 /-!
 # The actual boundary construction completes the same current molecule
@@ -11,6 +13,8 @@ D, and the two actual numerical Four budgets yield total loss 40 C5^-1
 rhoThird. No Opt1Geometry is assumed. The original current-N Reduction 1
 and the remaining alternative still appear explicitly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

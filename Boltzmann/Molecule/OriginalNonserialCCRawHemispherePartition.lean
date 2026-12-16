@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
-import Boltzmann.HardSphere.NativeEquatorHemispherePartition
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
+public import Boltzmann.HardSphere.NativeEquatorHemispherePartition
 
 /-!
 # Four disjoint hemispheres of the original nonserial C/C raw state
@@ -27,6 +29,8 @@ No support, contact, clock gap, alignment or source-law premise is added.
 The fixed-reference sphere transport and physical boundary gain remain
 separate; no conditional fiber law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

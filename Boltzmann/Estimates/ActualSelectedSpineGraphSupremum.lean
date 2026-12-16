@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineGraphDyadic
-import Boltzmann.Estimates.ActualEndDyadicSupremum
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineGraphDyadic
+public import Boltzmann.Estimates.ActualEndDyadicSupremum
 
 /-!
 # Dyadic supremum retaining the same actual parameter graph
@@ -15,6 +17,8 @@ constant and exact gamma/8 to gamma/16 coefficients are retained. G stays
 inside every trace. Actual T/Y domain and native-gain consumers, and mixed-C
 coverage, remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

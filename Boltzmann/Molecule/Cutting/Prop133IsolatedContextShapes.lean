@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop133DetachedUpperTerminal
-import Boltzmann.Molecule.Cutting.UpRunSequence
-import Boltzmann.Molecule.Cutting.Definition94Toy
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DetachedUpperTerminal
+public import Boltzmann.Molecule.Cutting.UpRunSequence
+public import Boltzmann.Molecule.Cutting.Definition94Toy
 
 /-!
 # Exact elementary shapes with the untouched isolated complement retained
@@ -9,6 +11,8 @@ A cut inside a segment-closed carrier has exactly the same port geometry
 when the disjoint untouched complement is retained in its recorded state.
 This supplies literal chronological replay of the preprocessing UP tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPrescribedReduction
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixLayerCriterion
-import Boltzmann.Molecule.GoverningSoundness
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPrescribedReduction
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixLayerCriterion
+public import Boltzmann.Molecule.GoverningSoundness
 
 /-!
 # The actual prescribed prefix candidate realizes the original relative view
@@ -30,6 +32,8 @@ This does not select or validate a history oracle, solve the zero-layer
 first band, identify the original unrestricted future, or assert a full
 molecule-data isomorphism preserving original links and line lifetimes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

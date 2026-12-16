@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14BackwardPhaseShift
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
-import Boltzmann.Molecule.Section14RootPhaseShift
+module
+
+public import Boltzmann.Molecule.Section14BackwardPhaseShift
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+public import Boltzmann.Molecule.Section14RootPhaseShift
 
 /-!
 # The original backward source under a common root phase translation
@@ -10,6 +12,8 @@ retaining all recorded clocks. The backward-history identity therefore
 transports the complete original raw-state source at every top tuple.
 This is required for the fixed-root localization before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

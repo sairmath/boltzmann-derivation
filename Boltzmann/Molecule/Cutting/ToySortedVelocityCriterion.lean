@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToySortedRightLimit
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedRightLimit
 
 /-!
 # Exact velocity discontinuities from the two actual sorting permutations
@@ -9,6 +11,8 @@ spatial direction is nonzero, continuity is equivalent to retaining the
 same original ghost label. This is a pointwise criterion on every actual
 physical rank and is valid at time zero as well as positive times.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

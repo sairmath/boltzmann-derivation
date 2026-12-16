@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition57TerminalSummandCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition57TerminalSummandCarrierGluing
 
 /-!
 # Primitive structure interface for terminal cluster carriers
@@ -8,6 +10,8 @@ carried by a deleted-cluster equivalence into four small certificates.  The
 split preserves every carrier and every quantified law while avoiding one
 pathological thirty-field dependent record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

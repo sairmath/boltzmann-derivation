@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionOverlapPair
-import Boltzmann.Molecule.AssociatedReductionSerialOutput
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.AssociatedReductionOverlapPair
+public import Boltzmann.Molecule.AssociatedReductionSerialOutput
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # Actual associated-reduction contact and serial constraints
@@ -31,6 +33,8 @@ realization theorem, strict chronological domain membership, a physical
 indicator equivalence, or construction of the global associated Delta.
 The trajectory itself is evaluated only at its original LOCAL time.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

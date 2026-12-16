@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
-import Boltzmann.Molecule.Cutting.Lemma126
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+module
+
+public import Boltzmann.Estimates.Prop1217ActualGoodEventMeasurability
+public import Boltzmann.Molecule.Cutting.Lemma126
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
 
 /-!
 # Literal weak-event cells for one actual nonweak tally
@@ -17,6 +19,8 @@ reference tally's actual ThirtyThreeB exclusions transfer to its entire
 cell after attaching that SAME tally's literal history. No tally is
 selected here, and no source, integral or final budget is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -170,7 +174,7 @@ private theorem weak_atom_marks_cell_measurable {M : RawIncidence} {d : ℕ}
       ⋂ atom : M.Atom, {state | atom ∈ selected ↔
         M.definition1216WeaklyDegenerateAtom (q1217PhysicalStateData D state) atom} := by
     ext state
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, weakAtomMarks,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, weakAtomMarks,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]
@@ -191,7 +195,7 @@ private theorem weak_port_marks_cell_measurable {M : RawIncidence} {d : ℕ}
       ⋂ port : M.Port, {state | port ∈ selected ↔
         weakPortEvent (q1217PhysicalStateData D state) port} := by
     ext state
-    simp only [Set.mem_setOf_eq, Set.mem_iInter, Finset.ext_iff, weakPortMarks,
+    simp only [Set.mem_ofPred_eq, Set.mem_iInter, Finset.ext_iff, weakPortMarks,
       Finset.mem_filter, Finset.mem_univ, true_and]
     exact forall_congr' (fun _ => iff_comm)
   rw [description]
@@ -238,7 +242,7 @@ private theorem weak_splitting_measurable {M : RawIncidence} {d : ℕ}
   have cell := weak_profile_cell_measurable D ((Fintype.equivFin _).symm code)
   convert cell using 1
   ext state
-  exact (Fintype.equivFin _).apply_eq_iff_eq_symm_apply
+  exact (Fintype.equivFin _).eq_symm_apply.symm
 
 private theorem weak_splitting_numCases (M : RawIncidence)
     (top : M.AtomsHaveTwoTopPorts) (bottom : M.AtomsHaveTwoBottomPorts)

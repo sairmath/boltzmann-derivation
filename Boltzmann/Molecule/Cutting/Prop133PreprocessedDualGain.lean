@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133DetachedUpperPreprocessing
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133DetachedUpperPreprocessing
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Original 2CONNDN gain after the actual detached-upper preprocessing
@@ -9,6 +11,8 @@ Append its actual complete 2CONNDN tally to the literal detached UP prefix,
 using the same original physical D throughout. The source M2 and lower
 component identities and the prefix full-component budget give (13.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualComplementProductProfile
-import Boltzmann.Molecule.Definition814MaskedVectorRemainder
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Molecule.ActualComplementProductProfile
+public import Boltzmann.Molecule.Definition814MaskedVectorRemainder
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Actual masked local profiles are the native complementary tensor profile
@@ -23,6 +25,8 @@ consumed branches, empty masks, empty atom carriers and dimension zero are
 retained. The printed incoming flux appears once per original atom; this
 algebra alone asserts no integral identity or profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

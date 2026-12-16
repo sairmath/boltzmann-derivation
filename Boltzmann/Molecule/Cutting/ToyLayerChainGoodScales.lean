@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainSize
-import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainSize
+public import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
 
 /-!
 # Fixed scales with size bounds and nonempty reader goodness
@@ -15,6 +17,8 @@ epsilon. This statement does not identify it with physical kernel support,
 assert collision-compatible phases or a physical trajectory, or prove a
 counterexample to the full physical paper statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

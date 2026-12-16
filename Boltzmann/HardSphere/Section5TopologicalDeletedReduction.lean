@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5TopologicalClusterGeometry
-import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalClusterGeometry
+public import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # The actual supported cluster product reduces to its genuine all-O C target
@@ -12,6 +14,8 @@ no O-event obligation. Thus the actual first cluster factor already supplies
 the reduction needed for the prescribed flow; this does not identify it
 with the complete three-factor paper weight.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

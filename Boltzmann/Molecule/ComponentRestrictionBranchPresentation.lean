@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # Literal branch presentations through complete component restriction
@@ -22,6 +24,8 @@ no phase/port alignment hypothesis and no contact assumption. In particular
 the construction applies to original mixed C/O molecule data. It does not
 assert a global state equivalence, measure identity or associated integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

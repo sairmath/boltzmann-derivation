@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Molecule.Cutting.CutComponent
 
 /-!
 # Definitions 8.9, 8.10, 8.11 and 8.16: operation sequences on components
@@ -54,6 +56,8 @@ molecule obtained after all deletions.  This module therefore covers the
 cutting-and-splitting part of an operation sequence; it makes no claim about
 Definition 8.1 or Definition 8.12.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -145,10 +149,10 @@ def optional (C : M.CutComponent) : M.CutMolecule :=
   if C.atoms = ∅ then [] else [C]
 
 theorem optional_of_ne (C : M.CutComponent) (h : C.atoms ≠ ∅) : optional C = [C] := by
-  unfold optional; rw [if_neg h]
+  unfold optional; rw [ite_eq_right h]
 
 theorem optional_of_eq (C : M.CutComponent) (h : C.atoms = ∅) : optional C = [] := by
-  unfold optional; rw [if_pos h]
+  unfold optional; rw [ite_eq_left h]
 
 /-- **Definition 8.3 at one component.**  The component at position `i` is
 replaced, in place, by its free piece followed by its fixed remainder; a side

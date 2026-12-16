@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineTraversalEndFibers
+module
+
+public import Boltzmann.Molecule.LineTraversalEndFibers
 
 /-!
 # Actual line-path certificates from exact traversal alternatives
@@ -15,6 +17,8 @@ Together with the supplied edge arities and bond orientation this gives
 the actual LinePathWellFormed structure. No line-end or path certificate
 is assumed in the input, and no new boundary structure is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

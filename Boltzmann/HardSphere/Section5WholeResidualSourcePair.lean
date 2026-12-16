@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualResidualCurrentLayer
-import Boltzmann.HardSphere.Section5GeometricSourceStages
+module
+
+public import Boltzmann.HardSphere.Section5ActualResidualCurrentLayer
+public import Boltzmann.HardSphere.Section5GeometricSourceStages
 
 /-!
 # Whole geometric residuals use an actual original source-piece pair
@@ -11,6 +13,8 @@ counts and transported through the actual O-deletion; the original
 occurring-line equivalence then supplies the source particles. No complete
 geometric candidate on the piece is assumed or constructed by this result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

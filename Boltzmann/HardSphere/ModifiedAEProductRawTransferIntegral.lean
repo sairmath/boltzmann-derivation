@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
-import Boltzmann.Molecule.RawFiberPartitionProductTransferIntegral
-import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
+module
+
+public import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
+public import Boltzmann.Molecule.RawFiberPartitionProductTransferIntegral
+public import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 
 /-!
 # Actual finite-history transfer with complementary coordinates
@@ -10,6 +12,8 @@ all branch data. The product lift retains arbitrary joint signed densities.
 Actual-map measurability and finite histories remain explicit at this generic
 interface; the actual truncated-flow consumer discharges them separately.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.ModifiedDynamicsAERealization

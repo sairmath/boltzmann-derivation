@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15RootPadding
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Section15RootPadding
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # The two exact clocks of the one-layer padded source
@@ -15,6 +17,8 @@ local clock and strict ordering are preserved by the actual coproduct
 inclusion. This module proves time-domain transport, not a physical
 reduction indicator or the exceptional lower-layer temporal splice.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,10 +50,10 @@ theorem section15RootPadding_finishIndex (line : (Padded).data.incidence.Line) :
     ((Padded).data.layers.finishLayer line).endpointIndex =
       if (Padded).labels line ∈ H then ell + 1 else ell := by
   by_cases root : (Padded).labels line ∈ H
-  · rw [if_pos root]
+  · rw [ite_eq_left root]
     exact ((Padded).data.layers.isRootLine_iff_endpointIndex line).mp
       ((section15RootPadding_root_iff M ell H noLinks line).mpr root)
-  · rw [if_neg root]
+  · rw [ite_eq_right root]
     cases finish : (Padded).data.layers.finishLayer line with
     | physical layer =>
         exact Nat.le_antisymm (AtomLayer.le_upper layer) (AtomLayer.lower_le layer)

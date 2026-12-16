@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
-import Boltzmann.Combinatorics.EmptyMultigraphComponents
-import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
+module
+
+public import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
+public import Boltzmann.Combinatorics.EmptyMultigraphComponents
+public import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
 
 /-!
 # The original Definition 4.3 gate when the actual event carrier is empty
@@ -21,6 +23,8 @@ terminal exclusion is derived from its actual empty event certificate.
 This does not identify molecule data, layer indices or constructors,
 construct any reduction, or assert all-times/AE-measurability facts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ theorem definition43OrderedClusterGate_positive_iff_zeroLayer_of_noCollisionOccu
       Definition43CMoleculePrefixView.componentParticleLineNumber,
       Definition43CMoleculePrefixView.componentRecollisionNumber,
       Definition43SameComponentRecollisionThreshold,
-      Definition43DistinctComponentRecollisionThreshold] <;> rfl
+      Definition43DistinctComponentRecollisionThreshold]
 
 /-- Mixed zero/positive history comparison uses genuine event emptiness.
 The positive trajectory's terminal exclusion is retained explicitly; the

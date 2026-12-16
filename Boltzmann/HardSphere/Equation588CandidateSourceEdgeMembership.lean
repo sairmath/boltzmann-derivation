@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeCollision
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeCollision
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
 
 /-!
 # Equation (5.88): exact candidate source-segment edge membership
@@ -14,6 +16,8 @@ No finset cardinality is used.  This file does not prove cross-piece
 disjointness, splice nodup, final owner-fiber coverage, `LinePathWellFormed`,
 or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

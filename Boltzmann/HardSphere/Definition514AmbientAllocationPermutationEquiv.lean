@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedOrbitProductReindexing
 
 /-!
 # Constructive ambient-permutation decomposition for equation (5.61)
@@ -30,6 +32,8 @@ equivalence stored in the realization.  These charts make the inverse map
 from allocation-and-component permutations completely explicit.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -54,13 +58,13 @@ private def c635FinsetSubtypeEquivOfEq {s t : Finset ℕ} (h : s = t) :
   right_inv value := Subtype.ext rfl
 
 @[simp]
-private theorem c635FinsetSubtypeEquivOfEq_apply_val
+theorem c635FinsetSubtypeEquivOfEq_apply_val
     {s t : Finset ℕ} (h : s = t) (value : {value : ℕ // value ∈ s}) :
     (c635FinsetSubtypeEquivOfEq h value).1 = value.1 :=
   rfl
 
 @[simp]
-private theorem c635FinsetSubtypeEquivOfEq_symm_apply_val
+theorem c635FinsetSubtypeEquivOfEq_symm_apply_val
     {s t : Finset ℕ} (h : s = t) (value : {value : ℕ // value ∈ t}) :
     ((c635FinsetSubtypeEquivOfEq h).symm value).1 = value.1 :=
   rfl
@@ -170,7 +174,7 @@ private def c635AllocationFamilyEquiv
       c635AllocationFamilyInclusion_surjective rhs allocation⟩).symm
 
 @[simp]
-private theorem c635AllocationFamilyEquiv_symm_apply_val
+theorem c635AllocationFamilyEquiv_symm_apply_val
     (rhs : Definition514Equation561IndependentRHS parameters ell Q)
     (allocation : Definition514Equation561AllocationCarrier rhs)
     (entry : Σ part : Definition514Equation561Component rhs.classChoice,
@@ -353,7 +357,7 @@ private def c635RealizedComponentPermutationEquiv
       ).molecule.1
 
 @[simp]
-private theorem c635RealizedComponentPermutationEquiv_one
+theorem c635RealizedComponentPermutationEquiv_one
     {rhs : Definition514Equation561IndependentRHS parameters ell Q}
     (realization : Definition514Equation561IndependentRHSRealization rhs)
     (part : Definition514Equation561Component rhs.classChoice) :
@@ -376,7 +380,7 @@ private theorem c635PermCongr_one_apply {Source Target : Type*}
 /-- The canonical representation bridge sends the packaged root-stabilizer
 identity to the plain nonroot-line identity. -/
 @[simp]
-private theorem c635NonrootLinePermutationEquiv_one (M : LabeledMolecule) :
+theorem c635NonrootLinePermutationEquiv_one (M : LabeledMolecule) :
     NonrootLinePermutation.equivPermNonrootLine M
         (1 : NonrootLinePermutation M) =
       1 := by
@@ -900,7 +904,7 @@ private def c635TransportedReferenceBlockEquiv
 /-- The preceding restriction applies the original subtype permutation to
 the literal label value. -/
 @[simp]
-private theorem c635TransportedReferenceBlockEquiv_apply_val
+theorem c635TransportedReferenceBlockEquiv_apply_val
     (rhs : Definition514Equation561IndependentRHS parameters ell Q)
     (sigma : Equiv.Perm
       {value : ℕ // value ∈ rhs.ambientNonrootLabels})
@@ -1092,7 +1096,7 @@ def definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
 /-- Decoding the constructed forward image recovers the original ambient
 permutation literally. -/
 @[simp]
-private theorem definition514Equation561ConstructedAmbientAllocatedPermutationEquiv_decode
+theorem definition514Equation561ConstructedAmbientAllocatedPermutationEquiv_decode
     {rhs : Definition514Equation561IndependentRHS parameters ell Q}
     {realization : Definition514Equation561IndependentRHSRealization rhs}
     (reconstruction :

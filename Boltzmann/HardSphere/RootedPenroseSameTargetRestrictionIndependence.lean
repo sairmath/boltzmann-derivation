@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
+module
+
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526RestrictionChoiceIndependence
 
 /-!
 # Canonical restriction independence on a fixed target
@@ -19,6 +21,8 @@ This is a same-target theorem.  It does not transport restrictions across a
 physical isomorphism between distinct target presentations, and hence does
 not yet establish quotient-level split naturality.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

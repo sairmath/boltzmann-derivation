@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeTailComponentBudget
-import Boltzmann.Estimates.Prop97ActualRecLargeCyclicSeeds
-import Boltzmann.Estimates.Prop97ActualHalfNoneCombinationConstants
-import Boltzmann.Estimates.Section6InitialGainProfile
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeTailComponentBudget
+public import Boltzmann.Estimates.Prop97ActualRecLargeCyclicSeeds
+public import Boltzmann.Estimates.Prop97ActualHalfNoneCombinationConstants
+public import Boltzmann.Estimates.Section6InitialGainProfile
 
 /-!
 # Genuine recLarge top payment and thin marked count selection
@@ -12,6 +14,8 @@ top component count; the actual marked count at the bottom is then split
 into the printed small/large alternatives. No target count, htop or
 successful physical execution is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

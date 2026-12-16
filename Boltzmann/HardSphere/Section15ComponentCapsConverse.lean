@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15CausalCollisionCaps
+module
+
+public import Boltzmann.HardSphere.Section15CausalCollisionCaps
 
 /-!
 # Exact converse of the particle-line insertion rule
@@ -15,6 +17,8 @@ listed event gate. These graph statements assert neither a word's physical
 admission nor an E/T equality, measurable error domain, global realization
 or equation (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

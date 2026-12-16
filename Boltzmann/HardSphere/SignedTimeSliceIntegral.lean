@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.SignedTimeDyadicCover
-import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.SignedTimeDyadicCover
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 /-!
 # Signed-time integration of translated velocity-slice bounds
@@ -12,6 +14,8 @@ The original real time interval is retained, with no bound on its location.
 Zero time is included in the near region, and negative times are not erased.
 No physical source estimate or unrestricted Delta identity is assumed proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

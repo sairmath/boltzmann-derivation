@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftConnectivity
-import Boltzmann.Molecule.Section14GraftRecollision
+module
+
+public import Boltzmann.Molecule.Section14GraftConnectivity
+public import Boltzmann.Molecule.Section14GraftRecollision
 
 /-! # Proposition 14.4: an actual original tree for every ordered child-class pair -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

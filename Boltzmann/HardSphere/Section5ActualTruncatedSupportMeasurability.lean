@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ClosedHistoryMeasurability
-import Boltzmann.HardSphere.Section5ReplayLiteralRawFiberIntegral
-import Boltzmann.Molecule.Section5ActualAllOLayerReplay
-import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
+module
+
+public import Boltzmann.HardSphere.Section5ClosedHistoryMeasurability
+public import Boltzmann.HardSphere.Section5ReplayLiteralRawFiberIntegral
+public import Boltzmann.Molecule.Section5ActualAllOLayerReplay
+public import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
 
 /-!
 # Actual C-reduction support of the truncated dynamics
@@ -12,6 +14,8 @@ This identifies the actual support with a null-measurable event. Terminal
 contact exclusion and closed-history transport are existing dynamical results;
 no geometric prescription or unproved support-measurability input is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.MoleculeData.WellFormed

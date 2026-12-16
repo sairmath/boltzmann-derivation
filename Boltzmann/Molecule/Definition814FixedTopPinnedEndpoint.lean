@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73CollisionJointReversal
-import Boltzmann.Molecule.Definition814EndpointRegularPinnedChain
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
+public import Boltzmann.Molecule.Definition814EndpointRegularPinnedChain
 
 /-!
 # True fixed-top regular C disintegration with the original pinned bonds
@@ -23,6 +25,8 @@ Zero reverse-contact fibers remain zero, not artificially normalized. This
 is local regular C disintegration, not an O reversal, mixed original fixed
 inputs, the unrestricted Delta product, or global Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

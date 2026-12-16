@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingEquiv
-import Boltzmann.HardSphere.AlexanderRealTimeQuotientContinuity
+module
+
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingEquiv
+public import Boltzmann.HardSphere.AlexanderRealTimeQuotientContinuity
 
 /-!
 # The actual invariant original flow on its genuine quotient image
@@ -16,6 +18,8 @@ continuous in the quotient-image subtype topology. No initial-data
 continuity, homeomorphism with a Euclidean incoming slice, smooth atlas,
 residual good set, or nonsimultaneity certificate is asserted or assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

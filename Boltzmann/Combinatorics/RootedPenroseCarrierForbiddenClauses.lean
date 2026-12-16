@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseCarrierRegions
-import Boltzmann.Combinatorics.RootedPenroseCarrierLeaders
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseCarrierRegions
+public import Boltzmann.Combinatorics.RootedPenroseCarrierLeaders
 
 /-!
 # Exact forbidden clauses (1)--(4) under ordered carrier renaming
@@ -20,6 +22,8 @@ This is full-carrier renaming, not deletion of roots or components. No
 clause-alignment premise, Case-2 boundary, selected-set, forbidden-set,
 AL-prime, or physical multiplier/operator conclusion is assumed or proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

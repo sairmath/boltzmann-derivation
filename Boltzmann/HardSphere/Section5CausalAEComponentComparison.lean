@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CausalPairSubsystemNoCross
-import Boltzmann.HardSphere.AlexanderWellDefinedness
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
-import Boltzmann.HardSphere.ClusterExpansion
+module
+
+public import Boltzmann.HardSphere.Section5CausalPairSubsystemNoCross
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+public import Boltzmann.HardSphere.ClusterExpansion
 
 /-!
 # Causal component trajectories on a common conull initial domain
@@ -13,6 +15,8 @@ The proof supplies genuine certificates and finite histories internally.
 Legacy total-certificate families, molecule events and weighted identities
 remain separate interfaces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,7 +50,7 @@ private theorem causalAE_allCanonicalInitials_good
       (volume_alexanderDynamicalExceptionalSet
         (d := d) (N := M) hepsilon)
   have projectedQMP (lambda : Definition51ParticleSubset N) :
-      Measure.QuasiMeasurePreserving
+      MeasureTheory.QuasiMeasurePreserving
         (fun z : Definition51FullConfiguration d N =>
           definition51SubsetConfigurationEquiv d lambda
             (definition51RestrictConfiguration lambda z))

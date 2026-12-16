@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualNormalOBoxTrace
-import Boltzmann.Estimates.ActualTerminalSpatialBox
-import Boltzmann.Estimates.ActualCBoxTrace
-import Boltzmann.Estimates.ActualCappedSectorConsumer
-import Boltzmann.Estimates.ActualSelectedCBoxTrace
-import Boltzmann.Estimates.ActualSelectedOBoxTrace
+module
+
+public import Boltzmann.Estimates.ActualNormalOBoxTrace
+public import Boltzmann.Estimates.ActualTerminalSpatialBox
+public import Boltzmann.Estimates.ActualCBoxTrace
+public import Boltzmann.Estimates.ActualCappedSectorConsumer
+public import Boltzmann.Estimates.ActualSelectedCBoxTrace
+public import Boltzmann.Estimates.ActualSelectedOBoxTrace
 
 /-!
 # Finite actual normal C/O words with selected and kept steps
@@ -19,6 +21,8 @@ assumed. Special two-end O constructors are excluded by an explicit syntax
 predicate; its physical producer, integrated angular estimates, sharp
 (9.77), uncapped coverage/tails and P6.2/Theorem1 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem normalWord_box_trace_lt_top
       cases choices
       cases orientations
       cases theta
-      simpa only [edgePositionBox, Set.mem_setOf_eq] using
+      simpa only [edgePositionBox, Set.mem_ofPred_eq] using
         (ActualTerminalSpatialBox.leaf_box_unit_le_and_lt_top
           data wf full epsilon tau L center radius presentations event).2
   | normalKeep deletion shape free next ih =>

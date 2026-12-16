@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5MarkedActualGeometricProduct
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualGeometricProduct
 
 /-!
 # Original retained operator as its complete actual marked composition
@@ -8,6 +10,8 @@ The same forward null-image laws transport its supported equality to every
 raw predecessor, before all signed densities. This is the actual operator
 identity required by the original E_H recurrence.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

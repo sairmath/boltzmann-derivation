@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessTopVelocity
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessTopVelocity
 
 /-!
 # Incoming collision strength supplies the outgoing goodness gap
@@ -15,6 +17,8 @@ time, contact normal, serial equation, and coefficient lower bound explicit.
 Regularity alone is not used to infer a quantitative collision-strength
 bound. No collision state or physical support is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

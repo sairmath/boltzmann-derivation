@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
 
 /-!
 # Properness of the actual standalone free lower molecule
@@ -8,6 +10,8 @@ and hence parent-convex. Literal decoded bonds of its actual free output
 are original bonds, so the lower forest and short marked-path exclusion
 pass to that output. Its degree is the original whole-state degree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

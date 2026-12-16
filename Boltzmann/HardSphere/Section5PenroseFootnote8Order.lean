@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.FullLineConnectionComponents
-import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
-import Boltzmann.HardSphere.RootedPenroseRetainedRerooting
-import Boltzmann.HardSphere.Section5PenroseRelabelOrder
+module
+
+public import Boltzmann.Molecule.FullLineConnectionComponents
+public import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
+public import Boltzmann.HardSphere.RootedPenroseRetainedRerooting
+public import Boltzmann.HardSphere.Section5PenroseRelabelOrder
 
 /-!
 # Footnote 8 on the actual retained molecule supplies the Penrose graph order
@@ -17,6 +19,8 @@ creation and restriction line equivalences. Component ownership and physical
 labels commute with both maps. The original equality-or-full-bond-connection
 relation, including empty lines, supplies the Footnote-8 premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

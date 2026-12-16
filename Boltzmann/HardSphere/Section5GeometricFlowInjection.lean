@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+module
+
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
 
 /-!
 # Inject genuine geometric source flows into the actual ambient particles
@@ -13,6 +15,8 @@ prove conull pullback for the resulting genuine geometric update.
 No old causal-replay trajectory or global measurability premise is used.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -22,7 +26,7 @@ open Definition322323GeometricDynamicsIntegral Definition317ActualGeometricDynam
 open scoped NNReal
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -48,7 +52,7 @@ private theorem ae_selected_prod_preserves
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have whole := MeasureTheory.QuasiMeasurePreserving.prodMap
       (branchPreserving.mono_right absolutelyContinuous_restrict)
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have pulled := whole.ae almost
     rw [restrict_prod_eq_prod_univ] at pulled
     have sourceMeasurable := (definition73PhysicalCollisionWordBranch_measurableData
@@ -143,7 +147,7 @@ trajectory value, read through the SAME physical particle embedding. -/
 theorem injectedFlow_on (phases : Configuration d N) (particle : Fin data.incidence.lineCount) :
     injectedFlow deleted labels hd positive tau query embedding phases (embedding particle) =
       geometricAllOTrajectory deleted labels hd positive tau (fun p => phases (embedding p)) query particle := by
-  rw [injectedFlow, dif_pos ⟨particle, rfl⟩]
+  rw [injectedFlow, dite_eq_left ⟨particle, rfl⟩]
   exact congrArg (geometricAllOTrajectory deleted labels hd positive tau (fun p => phases (embedding p)) query)
     ((Equiv.ofInjective embedding embedding.injective).symm_apply_apply particle)
 
@@ -161,7 +165,7 @@ theorem ae_injectedFlow_preserves
     rw [geometricAllOTrajectory_eq] at result
     exact result
   · intro phases particle absent
-    exact dif_neg absent
+    exact dite_eq_right absent
 
 end
 end Boltzmann.HardSphere.Section5GeometricFlowInjection

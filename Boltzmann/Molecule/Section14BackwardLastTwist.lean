@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardPrefixTwist
-import Boltzmann.Molecule.Section14BackwardFixedSpectators
+module
+
+public import Boltzmann.Molecule.Section14BackwardPrefixTwist
+public import Boltzmann.Molecule.Section14BackwardFixedSpectators
 
 /-!
 # Proposition 14.2: cancel the last visited atom in the actual backward recursion
@@ -11,6 +13,8 @@ Every other top line remains fixed. A parentless highest atom can be put
 last by Section14LastAtomSchedule, making this the full history recursion.
 No physical prescribed-flow or quotient-integral realization is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,7 +104,7 @@ private theorem reverse_step_average
       have twistedKind : (M.section14TwistAt current).atomKind (twisted.atomAt index) = .O := by
         rw [selectedTwisted]
         dsimp only [RawIncidence.section14TwistAt]
-        rw [if_pos rfl, kind]
+        rw [ite_eq_left rfl, kind]
         rfl
       rw [actualReverseLiveKernel_of_C schedule path presentations index epsilon originalKind,
         actualReverseLiveKernel_of_O twisted twistedPath twistedPresentations index epsilon twistedKind]
@@ -110,7 +114,7 @@ private theorem reverse_step_average
       have twistedKind : (M.section14TwistAt current).atomKind (twisted.atomAt index) = .C := by
         rw [selectedTwisted]
         dsimp only [RawIncidence.section14TwistAt]
-        rw [if_pos rfl, kind]
+        rw [ite_eq_left rfl, kind]
         rfl
       rw [actualReverseLiveKernel_of_O schedule path presentations index epsilon originalKind,
         actualReverseLiveKernel_of_C twisted twistedPath twistedPresentations index epsilon twistedKind]

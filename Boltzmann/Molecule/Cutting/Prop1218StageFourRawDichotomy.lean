@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteRawSource
-import Boltzmann.Molecule.Cutting.Prop1218StageFourTallyReplay
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRawComplete
-import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteRawSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourTallyReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRawComplete
+public import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
 
 /-!
 # Both terminal branches replay through one geometric Stage 4 execution
@@ -12,6 +14,8 @@ Four costs and the actual terminal 33 gain, with every 33B in the input's
 lower carrier. This geometric theorem has no splitting-data premise. The
 small branch remains the explicitly alternative six-and-two bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

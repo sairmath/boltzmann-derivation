@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalLemma56
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalLemma56
 
 /-!
 # The empty active-subset branch in equation (5.17)
@@ -17,6 +19,8 @@ The construction of an empty labeled C-molecule and the uniqueness of the
 zero-component family are separate carrier questions and are not asserted
 here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

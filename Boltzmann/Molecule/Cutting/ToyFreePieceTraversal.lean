@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
 /-!
 # Actual lower-closed line truncation for a free toy piece
@@ -9,6 +11,8 @@ We truncate the actual recursive traversal at that crossing bond, keeping
 its original identity as the final free end. Exact owned-edge coverage is
 proved pointwise; it is not inferred from a cardinality equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,7 +143,7 @@ theorem toyFreePiece_traversal (M : RawIncidence)
           obtain ⟨q, hqp, _, hqe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp via.2.1
           exact hpA (hqp ▸ (M.toy_segmentIntact_iff_ports hC A _).mp hi q hqe)
         have hform : (M.toyFreePiece A).edgeForm bi = .nonemptyEnd .free := by
-          rw [M.toyFreePiece_edgeForm, hbi, if_neg hbondNotIntact]
+          rw [M.toyFreePiece_edgeForm, hbi, ite_eq_right hbondNotIntact]
         refine ⟨bi, wi, ?_, ?_, ?_, ?_⟩
         · simp only [wi, LineTraversal.edges, List.map_cons, List.map_nil, hei, hbi]
           exact (List.singleton_sublist.mpr rest.incoming_mem_edges).cons_cons incoming

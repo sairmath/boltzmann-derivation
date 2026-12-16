@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ODeletionExactLayerComponents
-import Boltzmann.Molecule.Cutting.FiniteMultigraphForestSeparatingEdge
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
-import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerComponents
+public import Boltzmann.Molecule.Cutting.FiniteMultigraphForestSeparatingEdge
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
+public import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
 
 /-!
 # An actual canonical separating O-deletion from original layer data
@@ -17,6 +19,8 @@ or target separation is a caller input. Empty lines and literal O-identities
 remain. Cyclicity is not needed for this one-step separation theorem; its
 cyclic-cluster use, repeated refinement and recollision counts are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

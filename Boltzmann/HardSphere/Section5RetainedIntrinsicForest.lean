@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RetainedTerminalForest
+module
+
+public import Boltzmann.HardSphere.Section5RetainedTerminalForest
 
 /-!
 # Exact intrinsic characterization of the retained selection forest
@@ -8,6 +10,8 @@ molecule's own O-atom pairs after its complete deletion. The source forest
 is used to prove this characterization, not as an additional intrinsic
 membership condition.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

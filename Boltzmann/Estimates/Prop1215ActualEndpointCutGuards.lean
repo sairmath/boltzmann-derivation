@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # Derive the actual endpoint guards directly from thin parent order
@@ -10,6 +12,8 @@ lower layer. Applied to an actual full source and a subset of the open
 middle band, these prove the printed endpoint guards directly, without
 assuming the stronger all-port segment-zone clauses of Opt1Geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

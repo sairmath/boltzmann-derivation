@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.CutEffect
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.CutEffect
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Exchanging the two end decorations of one isolated O simple pair
@@ -18,6 +20,8 @@ No molecule well-formedness, measure, phase equality or operator identity is
 asserted here. Clock coordinates have the literally unchanged atom carrier.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

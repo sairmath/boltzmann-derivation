@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation587OriginalClassSections
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalClassSections
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Original regular representative sections have no hidden line action
@@ -10,6 +12,8 @@ two representatives chosen by the SAME original quotient section fixes
 every particle label. No normalization, quotient by glued outputs or
 assumption about an automorphism group is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

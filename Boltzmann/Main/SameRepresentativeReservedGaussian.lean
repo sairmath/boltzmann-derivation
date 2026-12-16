@@ -1,5 +1,7 @@
-import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
-import Mathlib.MeasureTheory.Measure.OpenPos
+module
+
+public import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
+public import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
 # A reserved Gaussian cap for the same spatially continuous representative
@@ -25,6 +27,8 @@ Only the specified representative's already proved spatial continuity and
 every-velocity equality fields are used. No gradient evolution or complete
 (A.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

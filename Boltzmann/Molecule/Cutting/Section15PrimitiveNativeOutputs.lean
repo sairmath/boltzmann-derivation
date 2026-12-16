@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
-import Boltzmann.Molecule.Cutting.Section15PrimitiveSequence
-import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
-import Boltzmann.Molecule.Section15NativeConnectivity
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeExecutionProvenance
+public import Boltzmann.Molecule.Cutting.Section15PrimitiveSequence
+public import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
+public import Boltzmann.Molecule.Section15NativeConnectivity
 
 /-!
 # Native outputs of the primitive first-cut branch
@@ -14,6 +16,8 @@ The first free output and subsequent complete outputs have their literal
 composed readers and original endpoint provenance. All retained residuals
 remain on their actual carriers. Fullness and NoTwo remain explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

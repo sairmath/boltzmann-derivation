@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderStatement
 
 /-!
 # Equation (9.66) on a co-spine: the remaining operator and `B_{N{3}}`
@@ -25,6 +27,8 @@ frozen, and no almost-everywhere statement is transferred to a fixed angle.
 Not claimed: any reader identity of the selected parameters (separate
 targets in `MixedFixedRootCompositionReorderStatement`) or any estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

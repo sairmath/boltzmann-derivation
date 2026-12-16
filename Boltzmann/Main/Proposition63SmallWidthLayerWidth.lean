@@ -1,4 +1,6 @@
-import Boltzmann.Main.Proposition63SmallWidth
+module
+
+public import Boltzmann.Main.Proposition63SmallWidth
 
 /-!
 # The layer width available to a small-width Proposition 6.3 producer
@@ -18,6 +20,8 @@ that gives the producer.
 * `tau_le_of_ceil_le_layers`: with `L0 = ⌈T / widthMax⌉₊ + 1`, every admitted
   block has `tau ≤ widthMax`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

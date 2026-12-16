@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
-import Boltzmann.Molecule.ActualOProfilePolarPairing
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+public import Boltzmann.Molecule.ActualOProfilePolarPairing
 
 /-!
 # One actual retained spectator coordinate in the positive-profile pairing
@@ -21,6 +23,8 @@ C2051 supplies the actual copied-anchor spectator and its distinction from
 the incoming tag. This analytic consumer does not assume a physical source
 law, angularized slice independence, integrability or a contact limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,7 +85,7 @@ private theorem spectatorCoordinateChart_inverse (tree : CutTree data wf)
   apply Prod.ext
   · simp only [Function.update_self]
   · funext other
-    simp only [Function.update_of_ne other.property, dif_neg other.property]
+    simp only [Function.update_of_ne other.property, dite_eq_right other.property]
 
 private theorem measurePreserving_spectatorCoordinateChart (tree : CutTree data wf)
     (parts : Finset (TerminalComponent tree))

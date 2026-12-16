@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
-import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 
 /-!
 # Logarithmic size bounds for the existing natural-cap model
@@ -20,6 +22,8 @@ The invoked terminal-power theorems concern only the existing natural
 recurrences. No paper parameter is rounded by this module.
 No quantitative Proposition 7.2 or unrestricted Proposition 10.4 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

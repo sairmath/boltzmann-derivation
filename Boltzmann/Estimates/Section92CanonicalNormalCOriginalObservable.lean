@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
-import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+public import Boltzmann.Molecule.Definition814GeneralCutRecoveredOutputCoordinates
 
 /-!
 # Read the original complete test in the canonical kept C kernel
@@ -17,6 +19,8 @@ The original branch's good/bad marks, gain allocation, Gaussian/slot support
 and quantitative bound are separate obligations, not hypotheses or claims
 of these identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

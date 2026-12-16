@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullOCrossVelocityGain
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullOCrossVelocityGain
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original full-source legal O cross-velocity logarithmic gain
@@ -22,6 +24,8 @@ This covers only the two legal O cross-velocity alternatives for
 measurable pointwise-controlled Q. Forbidden O serial pairs, unrestricted
 Delta, ambient essential-supremum transfer, and full P9.2 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

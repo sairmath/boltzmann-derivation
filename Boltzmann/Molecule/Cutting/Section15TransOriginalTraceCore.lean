@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTraceCore
 
 /-!
 # Original cut records of the actual TRANSDN central replay
@@ -10,6 +12,8 @@ They form an actual original-state trace and correspond positionwise to
 the SAME complete central replay's outputs. No terminal sweep, supplied
 final trace, output count, or physical-goodness assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

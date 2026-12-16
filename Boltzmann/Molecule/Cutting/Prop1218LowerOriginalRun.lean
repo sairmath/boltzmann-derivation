@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeComplete
 
 /-!
 # Original chronological Run of the same physical free MD tally
@@ -10,6 +12,8 @@ already removed lower atoms. Differences commute with the map, later
 shapes remain elementary, and Four status is exact. The result is a real
 original Run ending at U.upper, with no new lower execution or D chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini
 
 /-!
 # Paper-root physical actual-error tail-slice integrability
@@ -19,6 +21,8 @@ admissible subset and placement: that requires termwise physical covariance
 under the root-fixed normalization permutation.  No placement constancy,
 coverage, cardinality surrogate, or new full-flow premise is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

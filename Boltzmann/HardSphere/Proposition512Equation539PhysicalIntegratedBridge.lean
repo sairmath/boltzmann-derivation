@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPostL1
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPostL1
 
 /-!
 # Fixed-class physical integration bridge for equation (5.39)
@@ -31,6 +33,8 @@ identification.  No outer Definition-5.11 class sum, orbit normalization,
 global equation-(5.39) boundary, or actual error branch is asserted here.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -44,7 +48,7 @@ noncomputable section
 
 /-- Finite products of the phase-space volume are sigma-finite on every
 molecule non-root carrier. -/
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+noncomputable instance moleculeNonrootVolume_sigmaFinite
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by

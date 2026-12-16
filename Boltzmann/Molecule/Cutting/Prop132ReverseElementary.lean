@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
 
 /-!
 # Elementary classification under general C/O direction reversal
@@ -9,6 +11,8 @@ symmetric. Live piece bonds retain their original ports and endpoints.
 Thus original elementary shapes, including 33A and 33B, are transported
 on the same atom sets, without an all-C premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualLineExceptions
-import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
+module
+
+public import Boltzmann.Estimates.Prop1213ActualLineExceptions
+public import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
 
 /-!
 # Count atomless line and nonempty subset defects together
@@ -9,6 +11,8 @@ subset inject into the literal complete rootless inventory. Their images
 are disjoint: the first has no physical atom, while every component of
 the subset has an actual representative atom. Thus they share one budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

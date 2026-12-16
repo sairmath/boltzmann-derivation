@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationLeaves
-import Boltzmann.Molecule.Cutting.OperationSequence
+module
+
+public import Boltzmann.Molecule.ActualOperationLeaves
+public import Boltzmann.Molecule.Cutting.OperationSequence
 
 /-!
 # Grafting one legacy cut into an actual cut tree
@@ -21,6 +23,8 @@ in the block list; they are where the isolated empty-edge spectators live.
 No measure, mask or port statement is made here.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -41,11 +45,11 @@ def optionalAtoms {α : Type*} [DecidableEq α] (S : Finset α) : List (Finset �
 
 theorem optionalAtoms_of_ne {α : Type*} [DecidableEq α] {S : Finset α} (h : S ≠ ∅) :
     optionalAtoms S = [S] := by
-  unfold optionalAtoms; rw [if_neg h]
+  unfold optionalAtoms; rw [ite_eq_right h]
 
 theorem optionalAtoms_of_eq {α : Type*} [DecidableEq α] {S : Finset α} (h : S = ∅) :
     optionalAtoms S = [] := by
-  unfold optionalAtoms; rw [if_pos h]
+  unfold optionalAtoms; rw [ite_eq_left h]
 
 theorem optionalAtoms_map {α β : Type*} [DecidableEq α] [DecidableEq β] (e : α ↪ β) (S : Finset α) :
     (optionalAtoms S).map (Finset.map e) = optionalAtoms (S.map e) := by

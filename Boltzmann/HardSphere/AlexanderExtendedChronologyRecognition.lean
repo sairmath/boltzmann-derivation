@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedOutgoingRecognition
 
 /-!
 # Deriving E chronology membership from actual trajectory windows
@@ -10,6 +12,8 @@ uniqueness is retained at the event, including its outgoing endpoint; it
 is available on the proved conull constructed trajectories, not imposed
 as a new global physics axiom. This file does not assert a conull cover.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -42,7 +46,7 @@ private theorem other_enabled_implies_enabled
     {d N : ℕ} {ε : ℝ} {i j : Fin N} {Z : Boltzmann.Configuration d N}
     (member : Z ∈ extendedOtherEnabledContactLocus ε i j) :
     Z ∈ extendedEnabledContactLocus d N ε := by
-  simp only [extendedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq] at member
+  simp only [extendedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq] at member
   obtain ⟨k, l, contact, scalar, _⟩ := member
   exact ⟨k, l, contact, scalar⟩
 
@@ -52,7 +56,7 @@ private theorem not_other_enabled_of_unique_positions
     (positions : ∀ k, (W k).1 = (Z k).1) :
     W ∉ extendedOtherEnabledContactLocus ε i j := by
   intro member
-  simp only [extendedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_setOf_eq] at member
+  simp only [extendedOtherEnabledContactLocus, Set.mem_iUnion, Set.mem_ofPred_eq] at member
   obtain ⟨k, l, contact, _, other⟩ := member
   have actual : dist (Z k).1 (Z l).1 = ε := by
     have equality : dist (W k).1 (W l).1 = ε := contact.2

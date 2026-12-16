@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Exact target-isomorphism transport of component restrictions
@@ -11,6 +13,8 @@ well-formedness proof and selected source components are unchanged. Target
 well-formedness is supplied explicitly; it is not inferred from a weaker
 incidence-only equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

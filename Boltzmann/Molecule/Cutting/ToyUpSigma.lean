@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyUpCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpCount
 
 /-!
 # The edge potential in the proof of Proposition 11.12(3)
@@ -10,6 +12,8 @@ ends are excluded because Section 11 assumes none.  In a C-molecule every
 broken original bond gives a fixed end on the remaining side, so the live
 original edges are exactly the bonds and free ends of the remaining state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -223,7 +227,7 @@ theorem toyUpStep_sigma (M : RawIncidence)
         omega
       have hsigma := M.toySigma_erase hpath hacyclic hC hn
       have htwo' : M.PieceIsTwo st.remaining A := ⟨n, hAeq, hnTwo⟩
-      simp only [if_pos htwo', if_neg hnot33, if_neg hnot4]
+      simp only [ite_eq_left htwo', ite_eq_right hnot33, ite_eq_right hnot4]
       rw [hAeq, Finset.sdiff_singleton_eq_erase]
       omega
     · obtain ⟨n, hAeq, hnThree⟩ := hthree
@@ -248,7 +252,7 @@ theorem toyUpStep_sigma (M : RawIncidence)
         subst m
         omega
       have hsigma := M.toySigma_erase hpath hacyclic hC hn
-      simp only [if_neg hnot2, if_neg hnot33, if_neg hnot4]
+      simp only [ite_eq_right hnot2, ite_eq_right hnot33, ite_eq_right hnot4]
       rw [hAeq, Finset.sdiff_singleton_eq_erase]
       omega
     · obtain ⟨n, hAeq, hnFour⟩ := hfour
@@ -269,7 +273,7 @@ theorem toyUpStep_sigma (M : RawIncidence)
         omega
       have hsigma := M.toySigma_erase hpath hacyclic hC hn
       have hfour' : M.PieceIsFour st.remaining A := ⟨n, hAeq, hnFour⟩
-      simp only [if_neg hnot2, if_neg hnot33, if_pos hfour']
+      simp only [ite_eq_right hnot2, ite_eq_right hnot33, ite_eq_left hfour']
       rw [hAeq, Finset.sdiff_singleton_eq_erase]
       omega
     · have hcard := M.card_eq_two_of_pieceIsThirtyThree h33A.1
@@ -281,7 +285,7 @@ theorem toyUpStep_sigma (M : RawIncidence)
         intro h
         have := M.card_eq_one_of_pieceIsFour h
         omega
-      simp only [if_neg hnot2, if_pos h33A.1, if_neg hnot4]
+      simp only [ite_eq_right hnot2, ite_eq_left h33A.1, ite_eq_right hnot4]
       have := M.toySigma_sdiff_thirtyThreeA hpath hacyclic hC hsub h33A
       omega
   · have hAeq : A = ∅ := Finset.not_nonempty_iff_eq_empty.mp hA
@@ -297,7 +301,7 @@ theorem toyUpStep_sigma (M : RawIncidence)
       intro h
       have := M.card_eq_two_of_pieceIsThirtyThree h
       simp [hAeq] at this
-    simp only [if_neg hnot2, if_neg hnot4, if_neg hnot33]
+    simp only [ite_eq_right hnot2, ite_eq_right hnot4, ite_eq_right hnot33]
     simp [hAeq]
 
 /-- The sigma identity telescopes along the recorded actual cutting sequence. -/

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
-import Boltzmann.Molecule.Section10.Proposition101Molecule
+module
+
+public import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
+public import Boltzmann.Molecule.Section10.Proposition101Molecule
 
 /-!
 # Construct one effective link family on the original physical source
@@ -11,6 +13,8 @@ The candidate is an output of the original forest and physical product
 construction, not a supplied counting witness. No original molecule,
 physical splitting data or raw Link identity is replaced or identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

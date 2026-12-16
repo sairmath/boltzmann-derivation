@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Molecule.ActualSingleFixedNativeReadback
-import Boltzmann.Estimates.ActualCompositeWeakEventGain
-import Boltzmann.Estimates.ActualFixedTopCCompositeWeakEventGain
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+public import Boltzmann.Estimates.ActualCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualFixedTopCCompositeWeakEventGain
 
 /-!
 # Actual C Three weak-event gain for pointwise bounded measurable tests
@@ -16,6 +18,8 @@ claiming an arbitrary Borel bound by a raw ambient essential norm. The
 actual fixed side's exponent is retained, with no normalization or empty
 component discarded. The kernel's s-finiteness and joint law are proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

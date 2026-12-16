@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessNoneBudget
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessNoneBudget
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-!
 # Binding the original-source witness threshold to corrected rho
@@ -14,6 +16,8 @@ all primitive/uniform/disjoint qualifications retained explicitly.
 This module does not produce nonemptiness of a pulled-back native cell or a
 complete Proposition 9.7 operation word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

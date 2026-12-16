@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualComplementCausalReadback
-import Boltzmann.Molecule.ActualComplementResidualImage
-import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.ActualComplementCausalReadback
+public import Boltzmann.Molecule.ActualComplementResidualImage
+public import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # Actual scheduled complementary residual rows and radial weights
@@ -24,6 +26,8 @@ kind and mask is retained in all dimensions and at every real epsilon.
 No source, contact, diagonal, causality or measure-transport premise is added.
 This is not the finite measure induction or a printed-flux identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -101,7 +105,7 @@ theorem measurable_scheduledReducedResidual (epsilon : ℝ) :
       (∀ index : Fin M.atomCount,
         CompressedOutput d (branchesAtIndex schedule hpath presentations selection index)) =>
       scheduledReducedResidual schedule hpath presentations selection epsilon input.1 input.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro index
   have incoming : Measurable (fun input : Definition73BottomEndPhaseConfiguration d M ×
       (∀ position : Fin M.atomCount,

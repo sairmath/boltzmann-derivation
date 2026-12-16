@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.HardSphere.SphereMeasure
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.HardSphere.SphereMeasure
 
 /-!
 # Integrating the actual partner Gaussian and full collision sphere
@@ -14,6 +16,8 @@ A nested AE majorant is integrated with the finite Maxwellian weight kept
 outside the actual iterated collision integral. No ordinary pointwise
 supremum is taken, and no pointwise phase bound is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessModelII
-import Boltzmann.Molecule.Cutting.ToyModelIIAll
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessModelII
+public import Boltzmann.Molecule.Cutting.ToyModelIIAll
 
 /-!
 # Literal good-output gain for every complete Model II execution
@@ -14,6 +16,8 @@ branch obtained by splitting. It does not assume goodness of other branches
 or replace either supplied run by an existence witness. The existing model
 keeps NoTwoOvSegments explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

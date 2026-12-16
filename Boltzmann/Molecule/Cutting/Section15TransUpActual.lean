@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15TransInvariantDual
-import Boltzmann.Molecule.Cutting.Section15MacroSweeps
-import Boltzmann.Molecule.Cutting.Section15TransActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantDual
+public import Boltzmann.Molecule.Cutting.Section15MacroSweeps
+public import Boltzmann.Molecule.Cutting.Section15TransActual
 
 /-!
 # Actual TRANSUP execution on original, unreversed molecules
@@ -13,6 +15,8 @@ UP acts directly on the saved actual upper remainder. Empty macro
 selections do nothing. All inner atomless residuals are retained.
 Execution and exhaustion do not assert the Proposition 15.6 count bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

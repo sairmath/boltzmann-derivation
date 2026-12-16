@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.OCreationDeletedClusterGraph
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.OCreationDeletedClusterGraph
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Normal-form boundaries for iterated O-deletion
@@ -26,6 +28,8 @@ This file separates two facts that must not be conflated.
 
 No inhabitant of the diamond criterion is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

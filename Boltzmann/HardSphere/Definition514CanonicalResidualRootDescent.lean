@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+module
+
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
 
 /-!
 # The canonical residual as a Definition-5.14 qualified object
@@ -17,6 +19,8 @@ It also records the exact retained-root image and reuses the canonical theorem
 classifying discarded components as those with one root and no previous-label
 line.  No trajectory integral or Proposition-5.16 recurrence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

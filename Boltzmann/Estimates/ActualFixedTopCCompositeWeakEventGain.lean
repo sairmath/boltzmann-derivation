@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualCompositeWeakEventGain
-import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
-import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
-import Boltzmann.Estimates.ActualFixedTopWeakPositionEventGain
-import Boltzmann.Estimates.ActualFixedTopCExternalPositionEventGain
+module
+
+public import Boltzmann.Estimates.ActualCompositeWeakEventGain
+public import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
+public import Boltzmann.Estimates.ActualFixedTopWeakVelocityEventGain
+public import Boltzmann.Estimates.ActualFixedTopWeakPositionEventGain
+public import Boltzmann.Estimates.ActualFixedTopCExternalPositionEventGain
 
 /-!
 # All four original (9.14) alternatives on the actual fixed-TOP0 C source
@@ -25,6 +27,8 @@ law, ambient-AE trace or own-norm premise is supplied. This C-only
 pointwise-test source estimate is not an O result, profile theorem,
 literal physical-operator identification or complete Proposition9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -216,7 +220,7 @@ theorem integrable_and_abs_normalizedIntegral_le_C_composite_event_log
   have measurableVelocity : MeasurableSet velocityEvent :=
     OriginalWeakVelocityEvent.measurableSet_event atom _
   have measurableExternal : MeasurableSet externalEvent := by
-    simp only [externalEvent, Set.setOf_exists, Set.setOf_and]
+    simp only [externalEvent, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         (measurableSet_le
@@ -224,7 +228,7 @@ theorem integrable_and_abs_normalizedIntegral_le_C_composite_event_log
             ‖(state.1 edge).1 - center‖) from by fun_prop)
           measurable_const))
   have measurablePosition : MeasurableSet positionEvent := by
-    simp only [positionEvent, Set.setOf_exists, Set.setOf_and]
+    simp only [positionEvent, Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter

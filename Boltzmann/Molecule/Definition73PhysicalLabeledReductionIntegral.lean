@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
-import Boltzmann.Molecule.Definition73ReductionExistenceIntegral
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
+public import Boltzmann.Molecule.Definition73ReductionExistenceIntegral
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
 
 /-!
 # Actual labeled reduction-existence integrals in physical initial coordinates
@@ -26,6 +28,8 @@ weights and their integrals may be infinite. There is no changed reference
 volume, normalization, fullness assumption, prescribed-trajectory
 indicator identity or identification of the separate printed input signs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

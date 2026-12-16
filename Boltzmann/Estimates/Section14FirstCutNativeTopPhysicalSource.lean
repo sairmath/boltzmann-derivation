@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutBackwardPhysicalSource
-import Boltzmann.Estimates.Section14FirstCutFreeNativeInput
-import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
+module
+
+public import Boltzmann.Estimates.Section14FirstCutBackwardPhysicalSource
+public import Boltzmann.Estimates.Section14FirstCutFreeNativeInput
+public import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
 
 /-!
 # SAME original Q at each actual native first-cut input
@@ -11,6 +13,8 @@ the root tuple and actual free complementary coordinates. The remainder
 keeps the SAME standard tuple and its genuine backward source. This is
 the pointwise input to the physical14.28/P6.1/Theorem1 native integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -119,7 +123,7 @@ theorem first_cut_native_top_physical_source
     (f := terminalFreeStepState data wf schedule last hlast presentations) (x := top)
     (measurable_terminalFreeStepState data wf schedule last hlast presentations)
   have hcopied : Measurable copied := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     exact (measurable_pi_apply (generalCutOutputFixedEdge data wf selection false edge)).comp
       ((measurable_generalCutFixedPhaseFromFree data wf selection d originalFixed).comp

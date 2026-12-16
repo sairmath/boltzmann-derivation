@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFold
-import Boltzmann.Molecule.LineTraversalEndpointPosition
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFold
+public import Boltzmann.Molecule.LineTraversalEndpointPosition
 
 /-!
 # Equation (5.88): edge set of the ordered raw traversal fold
@@ -15,6 +17,8 @@ fiber of its encoded pushout-line owner.  This module does not prove fold edge
 nodup, atom-list properties, reverse owner-fiber coverage,
 `LinePathWellFormed`, layer or molecule data, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,6 @@ theorem equation588OrderedRawTraversalFold_edges_toFinset
       simp [equation588OrderedRawTraversalFold,
         equation588ChosenSourceSegmentRawEdgeLists,
         equation588ChosenSourceSegmentRawWalk]
-      rfl
   | cons upper rest ih =>
       let adjacentBase := equation588AdjacentAttached_map_val
         sequence owner before rest head upper whole

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalPortPhase
-import Boltzmann.Estimates.Section14TerminalThirtyThreeTestGain
+module
+
+public import Boltzmann.Molecule.Section14TerminalPortPhase
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeTestGain
 
 /-!
 # Original Section 14 far witnesses give the actual terminal 33A gain
@@ -10,6 +12,8 @@ signed clocks supply the native geometric/time event. Thus the local
 the actual causal boundary. Only Section 14's far/time alternatives are
 used; no layer-changing generalization or ancestor law is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFixedPairShapes
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
 
 /-!
 # Construct the actual fixed-output tally from the given original tally
@@ -11,6 +13,8 @@ result decodes exactly to the given list, preserves its Four count and
 introduces no ThirtyThreeB or FortyFour pieces. No new tally producer is
 invoked and no original physical metadata is altered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

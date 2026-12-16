@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # Remark 8.6(2): which side carries the new fixed end
@@ -17,6 +19,8 @@ the C-atom's port faces.  The proof is the linearity of `SegmentLinear`: an
 ov-chain can only leave an edge through an O-atom, so it can never pass through
 a C-atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

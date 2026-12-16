@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalBranchSurfaceFlux
+module
+
+public import Boltzmann.Molecule.Section14OriginalBranchSurfaceFlux
 
 /-! # Proposition 14.4: complete original root/children flux identity -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

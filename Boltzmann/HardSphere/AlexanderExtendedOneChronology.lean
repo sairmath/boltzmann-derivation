@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedZeroChronology
-import Boltzmann.HardSphere.AlexanderOriginalBranchChronology
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedZeroChronology
+public import Boltzmann.HardSphere.AlexanderOriginalBranchChronology
 
 /-!
 # Open one-collision chronology for E-dynamics with overlaps
@@ -14,6 +16,8 @@ includes its updated time-zero endpoint, so another contact enabled by the
 selected reflection cannot be silently skipped. These are actual geometric
 open sets; recognition along physical E-trajectories is a separate lemma.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,7 +50,7 @@ theorem isClosed_extendedOtherEnabledContactLocus {d N : ℕ}
   · simp only [other, not_false_eq_true, and_true]
     exact (isClosed_setOf_activeContact ε k l).inter
       (isClosed_le (continuous_contactNormalVelocityScalar k l) continuous_const)
-  · simp only [other, and_false, Set.setOf_false]
+  · simp only [other, and_false, Set.ofPred_false]
     exact isClosed_empty
 
 /-- The full geometric E one-collision window. Other-pair overlaps and

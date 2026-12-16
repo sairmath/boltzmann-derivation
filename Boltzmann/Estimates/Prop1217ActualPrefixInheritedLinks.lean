@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
-import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
+public import Boltzmann.Estimates.Prop1217ActualPrefixTallyPhysical
 
 /-!
 # Inherited cut-port links read the same pre-deletion physical source
@@ -10,6 +12,8 @@ is retained. Bottom-pair membership is the original membership, and every
 inherited port link reads one original raw link identity with its exact
 original endpoint phases and printed factor relation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

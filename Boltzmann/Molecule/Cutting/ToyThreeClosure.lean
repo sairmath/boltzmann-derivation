@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyComponentMerge
+module
+
+public import Boltzmann.Molecule.Cutting.ToyComponentMerge
 
 /-!
 # Section 11: the degree-three component closure of the selected region
@@ -12,6 +14,8 @@ the existing induced quotient. The results below concern this actual carrier
 and its actual cut-state degree changes; they do not assume that a legal
 3COMPUP loop has already been proved to cut exactly `B`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutRelineFunctor
-import Boltzmann.Molecule.Cutting.ToyCutOperation
-import Boltzmann.Molecule.Cutting.ToyCutOutputFixed
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRelineFunctor
+public import Boltzmann.Molecule.Cutting.ToyCutOperation
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFixed
 
 /-!
 # Composable local carrier maps for actual cut states
@@ -11,6 +13,8 @@ execution. It is not a molecule isomorphism: there is no line equivalence,
 and extra target empty edges are permitted. Output well-formedness remains
 the independently proved certificate of `toyCutOutput`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

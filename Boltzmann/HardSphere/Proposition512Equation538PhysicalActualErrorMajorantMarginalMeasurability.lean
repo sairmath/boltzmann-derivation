@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssemblyCrossTail
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssemblyCrossTail
 
 /-!
 # Marginal measurability of the majorant factorial tail term
@@ -25,6 +27,8 @@ inverse-branch reduction produces.  The signed actual-term family is
 unchanged and is still per-root, and no measurability is constructed here.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -32,7 +36,7 @@ open MeasureTheory
 
 noncomputable section
 
-private noncomputable instance majorantMarginal_tailVolume_sigmaFinite
+noncomputable instance majorantMarginal_tailVolume_sigmaFinite
     {d k : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d k)) := by
   change SigmaFinite (Measure.pi

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
-import Boltzmann.HardSphere.AlexanderOrdinaryMatchingWindow
-import Mathlib.Geometry.Manifold.ChartedSpace
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingOpenEmbedding
+public import Boltzmann.HardSphere.AlexanderOrdinaryMatchingWindow
+public import Mathlib.Geometry.Manifold.ChartedSpace
 
 /-!
 # An actual topological chart atlas for the ordinary collision quotient
@@ -28,6 +30,8 @@ topology nor asserts Hausdorff separation, a smooth transition theorem,
 or a full smooth-flow/manifold result. The charted-space value is explicit
 and opt-in, so no global instance selection is changed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,7 +80,7 @@ theorem matchingTopologicalChart_target
     (matchingTopologicalChart hε hδ M witness).target =
       matchingChronologyDomain ε (2 * δ) M := by
   simp only [matchingTopologicalChart, OpenPartialHomeomorph.lift_openEmbedding_target,
-    IsOpenEmbedding.toOpenPartialHomeomorph_target, Subtype.range_coe_subtype, setOf_mem_eq]
+    IsOpenEmbedding.toOpenPartialHomeomorph_target, Subtype.range_coe_subtype, Set.ofPred_mem_eq]
 
 /-- On the genuine centered image the chart is the exact initial anchor,
 not a selected outgoing representative or an abstract coordinate witness. -/

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.Estimates.Prop1213ActualZeroFiber
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+module
+
+public import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.Estimates.Prop1213ActualZeroFiber
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 
 /-!
 # Corrected-source actual prefix and canonical thin fibers
@@ -11,6 +13,8 @@ canonical local indices with both budgets from batch 525, and assemble
 one global raw refinement with literal fiber transport. The source
 algorithm, unchosen zero indices, labels and actual deletion budget remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

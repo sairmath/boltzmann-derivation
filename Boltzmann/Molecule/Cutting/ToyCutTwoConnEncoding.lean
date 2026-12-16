@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
-import Boltzmann.Molecule.Cutting.ToyTwoConnRun
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+public import Boltzmann.Molecule.Cutting.ToyTwoConnRun
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Same-run encoding and actual replay of Model III
@@ -16,6 +18,8 @@ rules. Actual replay calls the existing complete-molecule executor and uses
 its constructed certificates. No new executor or output hypothesis is used.
 These carrier results alone do not prove the elementary shapes or gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

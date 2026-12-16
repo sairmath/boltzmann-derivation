@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 
 /-!
 # The initial Four cut in a full lower component
@@ -8,6 +10,8 @@ selected atom. The same exact singleton boundary law therefore creates
 the single-loss reference geometry after cutting that Four atom. This is
 the Stage 5 modification of Definition 13.12(8) for a full component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -55,7 +59,7 @@ theorem p1218_proper_single_nearProper_of_boundary_four
       have law := p1218_boundary_degree_law path acyclic regular noTwo hbond
         (U := U) proper.1 noReverse inside (Finset.singleton_nonempty n) connected alive
       change M.degreeIn (S \ {n}) q + (if q ∈ Q then 1 else 0) = M.degreeIn S q at law
-      rw [if_pos boundary, four] at law
+      rw [ite_eq_left boundary, four] at law
       exact Or.inr ⟨four, by omega⟩
     · exact Or.inl (unchanged alive boundary)
   · intro q r same qChanged rChanged

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ActualFixedPortWitness
+module
+
+public import Boltzmann.Molecule.Section14ActualFixedPortWitness
 
 /-!
 # The prescribed degree-three fixed variable survives the actual cut
@@ -8,6 +10,8 @@ fixed witness from Section14ActualFixedPortWitness must be the original
 port used in Definition 9.4. This discharges the variable identification
 needed by the Section 14 good 33A separation clauses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

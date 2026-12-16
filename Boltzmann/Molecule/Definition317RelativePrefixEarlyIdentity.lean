@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.SubmoleculeParentTransport
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
-import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
-import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
+module
+
+public import Boltzmann.Molecule.SubmoleculeParentTransport
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
+public import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
+public import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 
 /-!
 # Literal original atom identities before the final clipped layer
@@ -15,6 +17,8 @@ This theorem asserts identity only in earlier layers. The corrected
 relative predicate excludes higher-layer aliases, while atom identities
 inside the final partial layer require a separate argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualCutLineDecoding
-import Boltzmann.Molecule.LocalPortIncidenceEnds
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualCutLineDecoding
+public import Boltzmann.Molecule.LocalPortIncidenceEnds
 
 /-!
 # Actual cut-code decoding retains atom kinds, edge forms and both line ends
@@ -10,6 +12,8 @@ the corresponding target ends, including all induced empty lines. These
 are the precise end identities needed for existing adjacent-cut merging.
 Initial-link pairs and layer root marks remain separate code coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

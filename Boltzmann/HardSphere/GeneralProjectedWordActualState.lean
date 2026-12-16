@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedWordContactCovariance
-import Boltzmann.HardSphere.GeneralProjectedWordEdgePhases
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordContactCovariance
+public import Boltzmann.HardSphere.GeneralProjectedWordEdgePhases
 
 /-!
 # Actual projected associated states and complete atom-flux products
@@ -25,6 +27,8 @@ factor product is stated separately and is not identified with printed
 flux off contact. This is no global Jacobian, integral factorization,
 independent local-oracle acceptance, or original O-owner/word identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

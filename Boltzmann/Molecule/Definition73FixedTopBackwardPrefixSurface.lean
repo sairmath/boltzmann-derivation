@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
 
 /-!
 # The actual backward-history successor in fixed-top surface coordinates
@@ -26,6 +28,8 @@ Mixed prescribed bottom/top kernels, unrestricted Delta and the complete
 cut/star operator remain outside this actual-source consumer. No global-end
 identification is assumed or claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

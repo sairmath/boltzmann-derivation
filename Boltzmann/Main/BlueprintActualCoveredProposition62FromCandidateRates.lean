@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.BlueprintActualImageClassRateAssembly
-import Boltzmann.Estimates.BlueprintProposition62FromClassRates
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneContract
-import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
+module
+
+public import Boltzmann.Estimates.BlueprintActualImageClassRateAssembly
+public import Boltzmann.Estimates.BlueprintProposition62FromClassRates
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneContract
+public import Boltzmann.Main.Proposition518Equation579ClassicalInitialDensityCumulantConsumer
 
 /-!
 # Covered Proposition 6.2 from the D2 uniform candidate-rate producer
@@ -20,6 +22,8 @@ those rates into (6.3) and (6.4), with the initial spatial density bound
 read off the same solution and Maxwellian bound. No rate is proved in
 this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

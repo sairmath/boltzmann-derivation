@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnStep
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnEndpoint
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveA
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountDn
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageMacro
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnStep
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveDnEndpoint
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveA
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveCountDn
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageMacro
 
 /-!
 # Construct one selective MAINTRDN block on original data
@@ -14,6 +16,8 @@ same-reader good witness, with the actual preceding output prefix.
 Elementarity, exclusions and time coverage are derived from cuts; no
 final inventory, native connectedness or global gain is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

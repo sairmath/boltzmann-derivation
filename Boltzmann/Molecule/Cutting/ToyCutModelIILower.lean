@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutDownShapes
-import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
-import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutDownShapes
+public import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
+public import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
 
 /-!
 # The supplied Model II lower run on its actual free molecule
@@ -12,6 +14,8 @@ output has the original entry's shape before counters are transferred.
 The lower branch has no ThirtyThree output pointwise; this is not inferred
 from a total-count identity. No new DOWN run or executor is selected here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

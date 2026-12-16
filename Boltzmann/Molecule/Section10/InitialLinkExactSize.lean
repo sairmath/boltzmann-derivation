@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
-import Boltzmann.Molecule.Equation588AdjacentInterface
-import Boltzmann.Molecule.ExactDefinition320SizeBound
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkReplacementFamily
+public import Boltzmann.Molecule.Equation588AdjacentInterface
+public import Boltzmann.Molecule.ExactDefinition320SizeBound
 
 /-!
 # Actual initial support and replacement counts from exact regular-F size
@@ -16,6 +18,8 @@ module uses the existing exact particle-line size theorem; it does not
 assume the total count in Proposition 7.2 or any collision-count bound.
 There is no analogous error-F top-cap assertion here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

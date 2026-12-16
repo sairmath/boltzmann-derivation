@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FreeEndRetag
+module
+
+public import Boltzmann.Molecule.Definition73FreeEndRetag
 
 /-!
 # Exact layered molecule data after freeing end decorations
@@ -20,6 +22,8 @@ a new molecule without changing the original one. It is not an incidence
 isomorphism preserving `edgeForm`, does not identify the two integrated-edge
 carriers, and does not assert topological-reduction or integral transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

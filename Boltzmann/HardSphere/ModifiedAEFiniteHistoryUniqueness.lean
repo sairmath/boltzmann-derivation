@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
-import Boltzmann.HardSphere.ModifiedDynamicsAERealization
+module
+
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+public import Boltzmann.HardSphere.ModifiedDynamicsAERealization
 
 /-!
 # Guarded selection independence derived from actual finite histories
@@ -22,6 +24,8 @@ The results compare selections, not all possible infinite-history
 certificates, and do not prove existence, measurability, a semigroup
 law, source-converse completeness or any integral assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
-import Boltzmann.Molecule.Definition812GeneralCutStarEmptyPreservation
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+public import Boltzmann.Molecule.Definition812GeneralCutStarEmptyPreservation
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
 
 /-!
 # Actual terminal star labels preserve empty versus nonempty edges
@@ -17,6 +19,8 @@ the singleton-lowest incoming-bond branch, without identifying that choice
 with a printed external bottom edge. Fixed-origin induction, source laws
 and singular measures are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,6 @@ theorem terminalStarSigmaEquiv_emptyEnd_iff
           .emptyEnd ↔
         data.incidence.edgeForm (edgeSigmaEquiv data wellFormed ⟨terminal, edge.val⟩) = .emptyEnd
       rw [edgeSigmaEquiv_form]
-      rfl
   | @cut data wellFormed selection free fixed ihFree ihFixed =>
       intro terminal edge
       cases terminal with

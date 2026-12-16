@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowLocalDiffeomorphism
-import Boltzmann.HardSphere.AlexanderOriginalTransitionUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowLocalDiffeomorphism
+public import Boltzmann.HardSphere.AlexanderOriginalTransitionUniqueness
 
 /-!
 # One actual finite-time evaluation on the whole literal window domain
@@ -15,6 +17,8 @@ Joint injectivity across independently chosen local maps proves that
 this full-domain evaluation is injective. No countability, cardinality,
 global-core or section-regularity premise is used to identify values.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

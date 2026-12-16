@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
-import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
-import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
+public import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
+public import Boltzmann.HardSphere.Equation587OriginalChoiceCoordinates
 
 /-!
 # Actual piece and boundary maps of the full recursive source equivalence
@@ -10,6 +12,8 @@ node. Its outgoing and incoming label laws use the same recursively
 induced boundary correspondence. The entire source tree and all original
 fixed/free end data are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,7 +51,7 @@ theorem boundaryPermutation_terminal {layer : ℕ} {roots targetRoots : Finset �
   | zero => rfl
   | succ layer =>
       change (if lower : layer + 1 ≤ layer then _ else rootPermutation names) = _
-      exact dif_neg (by omega)
+      exact dite_eq_right (by omega)
 
 /-- A complete data map with its two actual boundary label laws. Incoming
 labels range over the original selected boundary, including consumed ends. -/
@@ -76,7 +80,7 @@ def pieceTransport : ∀ {layer : ℕ} {roots targetRoots : Finset ℕ}
         omega
       by_cases lower : piece.1 ≤ layer
       · simp only [pieceAt, rootsAt, boundaryPermutation, equation587CurrentRootIndex_value,
-          equation587PreviousRootIndex_value, dif_pos lower, dif_pos previousBound]
+          equation587PreviousRootIndex_value, dite_eq_left lower, dite_eq_left previousBound]
         exact pieceTransport
             (choicePreviousEquiv (first (layer + 1) roots) (second (layer + 1) targetRoots) names tree.1)
             tree.2 ⟨piece.1, Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp piece.2).1, lower⟩⟩
@@ -87,7 +91,7 @@ def pieceTransport : ∀ {layer : ℕ} {roots targetRoots : Finset ℕ}
             CumulantLayerIndex layer) = ⟨layer, Finset.mem_Icc.mpr ⟨Nat.zero_le _, le_rfl⟩⟩ :=
           Subtype.ext previousValue
         simp only [pieceAt, rootsAt, boundaryPermutation, equation587CurrentRootIndex_value,
-          equation587PreviousRootIndex_value, dif_neg lower, dif_pos previousBound]
+          equation587PreviousRootIndex_value, dite_eq_right lower, dite_eq_left previousBound]
         rw [index]
         have terminalRoots : rootsAt first tree.2
             ⟨layer, Finset.mem_Icc.mpr ⟨Nat.zero_le _, le_rfl⟩⟩ =

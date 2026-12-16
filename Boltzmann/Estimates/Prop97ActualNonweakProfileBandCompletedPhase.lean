@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualFreeRefinementHistory
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
 
 /-!
 Complete the fixed complement of the same actual nonweak-profile free program.
@@ -11,6 +13,8 @@ The free phase is restaged once; a genuine original current UP/DOWN tally on
 its complement is appended at the final free-list offset.  This execution
 transport supplies the full final component list and its native history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -281,16 +285,16 @@ theorem actual_nonweak_profile_band_completed_phase
       actual_free_refinement_history N wf A native R nativeLegal
     refine ⟨native, nativeLegal, cells, (by
       by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
-      · simpa only [if_pos nonempty] using cuts
-      · simpa only [if_neg nonempty] using cuts), history, valid, nativeSame, ?_⟩
+      · simpa only [ite_eq_left nonempty] using cuts
+      · simpa only [ite_eq_right nonempty] using cuts), history, valid, nativeSame, ?_⟩
     rw [Branch.run_molecule, cuts]
     by_cases nonempty : (Finset.univ : Finset N.incidence.Atom) ≠ ∅
     · simpa only [initial, initialState, Proposition97Blueprint.initialState, parentPiece,
         fixedRemainder, Finset.compl_eq_univ_sdiff,
-        if_pos nonempty] using originalSame
+        ite_eq_left nonempty] using originalSame
     · simpa only [initial, initialState, Proposition97Blueprint.initialState, parentPiece,
         fixedRemainder, Finset.compl_eq_univ_sdiff,
-        if_neg nonempty] using originalSame
+        ite_eq_right nonempty] using originalSame
   let offset := fun earlier : (CutStaged.normalize freePhase).Branch =>
     (earlier.run initial).molecule.length - fixedRemainder.length
   let tails := fun earlier : (CutStaged.normalize freePhase).Branch =>

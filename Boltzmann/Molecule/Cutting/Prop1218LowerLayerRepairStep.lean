@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerPairSelection
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerPairRun
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerTripleRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerPairSelection
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerPairRun
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerTripleRun
 
 /-!
 # Source-produced lower repair while upper atoms remain
@@ -10,6 +12,8 @@ distance-two triple only when no pair remains. Every nonproper state with
 the source single-loss geometry constructs one of these actual Runs,
 strictly decreases its carrier, and retains the same reference geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

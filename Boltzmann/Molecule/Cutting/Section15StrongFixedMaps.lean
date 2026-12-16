@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
-import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
+public import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
 
 /-!
 # Exact carrier maps for the strong-pair eligibility test
@@ -11,6 +13,8 @@ retagging of the input molecule or a claim of integral equivalence after
 arbitrary status changes. The current surviving state determines exactly
 which of the original free-piece edges have become fixed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,7 +43,6 @@ def ToyCutIncidenceMap.section15FixFreeEnds (map : M.ToyCutIncidenceMap N)
       if edge ∈ ends ∧ M.edgeForm edge = .nonemptyEnd .free then
         .nonemptyEnd .fixed else M.edgeForm edge
     simp only [Finset.mem_map, map.edges.injective.eq_iff, exists_eq_right, map.edgeForm]
-    rfl
 
 def section15RefinementFixedEdges (M : RawIncidence) (S A : Finset M.Atom) :
     Finset (M.toyFreePiece A).Edge :=
@@ -66,12 +69,12 @@ def section15RefinementFixedMap (M : RawIncidence) (full : M.IsFull)
     simp only [section15RefinementFixedEdges, Finset.mem_filter, Finset.mem_univ, true_and]
     by_cases intact : M.SegmentIntact S (M.toyFreeEdgeEquiv A edge).val
     · have notFixed := (M.toyFreePiece A).isFull_iff_no_fixedEnd.mp (M.toyFreePiece_isFull full A) edge
-      simp only [if_pos intact, notFixed, false_and, ↓reduceIte]
+      simp only [ite_eq_left intact, notFixed, false_and, ↓reduceIte]
     · have broken : ¬ M.SegmentIntact A (M.toyFreeEdgeEquiv A edge).val :=
         fun original => intact (original.mono inside)
       have free : (M.toyFreePiece A).edgeForm edge = .nonemptyEnd .free := by
-        rw [M.toyFreePiece_edgeForm, if_neg broken]
-      simp only [if_neg intact, free, and_self, ↓reduceIte]
+        rw [M.toyFreePiece_edgeForm, ite_eq_right broken]
+      simp only [ite_eq_right intact, free, and_self, ↓reduceIte]
 
 /-- Every edge of the actual free-piece prototype has an actual port;
 the native cut's extra empty edges are handled by its separate embedding. -/

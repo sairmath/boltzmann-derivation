@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingSectorGluing
-import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingSectorGluing
+public import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
 
 /-!
 # Joint quotient continuity on a genuine matching window
@@ -16,6 +18,8 @@ The target is the existing canonical ordinary collision quotient; no
 Hausdorff or Baire assumption, incoming-section homeomorphism, or equality
 with a separately constructed original flow is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ theorem continuousOn_matchingCollisionQuotientAt_sector {d N m : ℕ} {ε T : �
     ContinuousOn (fun p : MatchingChronologyWindow (d := d) ε T M =>
       matchingCollisionQuotientAt hε M p.1 p.2)
       (matchingClosedSector ε T M σ) := by
-  apply continuousOn_iff_continuous_restrict.mpr
+  apply continuousOn_iff_continuous_domRestrict.mpr
   change Continuous (fun p : matchingClosedSector (d := d) ε T M σ =>
     matchingCollisionQuotientAt hε M p.1.1 p.1.2)
   have equal : (fun p : matchingClosedSector (d := d) ε T M σ =>

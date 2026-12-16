@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # Definition 7.3 input measurability on the exact associated-variable carriers
@@ -31,6 +33,8 @@ both sides.  In particular, `mu_t` is not identified with the paper's
 or `I_M`, does not manufacture a time-domain volume or normalization scalar,
 and does not claim any part of (7.7) or (7.10)--(7.15).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

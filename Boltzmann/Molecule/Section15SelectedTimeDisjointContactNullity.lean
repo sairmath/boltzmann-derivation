@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
+module
+
+public import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 
 /-!
 # Disjoint contacts at the SAME genuinely selected event time are null
@@ -17,6 +19,8 @@ geometry, not an independence assumption on physical history measures.
 Transport through actual words and AE trajectory claims are separate.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -26,11 +30,11 @@ open Classical MeasureTheory Set
 
 noncomputable section
 
-private instance phaseTripleProductMeasureSpace (d : ℕ) :
+instance phaseTripleProductMeasureSpace (d : ℕ) :
     MeasureSpace ((Fin 3 → PhasePoint d) × PhasePoint d) :=
   Measure.prod.measureSpace (α := Fin 3 → PhasePoint d) (β := PhasePoint d)
 
-private instance phaseTripleProductMeasureSpaceSwap (d : ℕ) :
+instance phaseTripleProductMeasureSpaceSwap (d : ℕ) :
     MeasureSpace (PhasePoint d × (Fin 3 → PhasePoint d)) :=
   Measure.prod.measureSpace (α := PhasePoint d) (β := Fin 3 → PhasePoint d)
 
@@ -43,7 +47,7 @@ private theorem freePhase_contact_null
       Kinetic.freeTransport time ⁻¹'
         (Metric.sphere center epsilon ×ˢ (Set.univ : Set (Velocity d))) := by
     ext phase
-    simp only [Set.mem_setOf_eq, Set.mem_preimage, Set.mem_prod,
+    simp only [Set.mem_ofPred_eq, Set.mem_preimage, Set.mem_prod,
       Metric.mem_sphere, Set.mem_univ, and_true]
   rw [sourceEq,
     (Kinetic.measurePreserving_freeTransport time).measure_preimage
@@ -82,7 +86,7 @@ private theorem fourPhase_contact_null
       (volume : Measure (PhasePoint d))) bad = 0 := by
     rw [Measure.measure_prod_null badMeasurable]
     filter_upwards [] with phases
-    simpa [bad, Set.preimage_setOf_eq, dist_comm] using
+    simpa [bad, Set.preimage_ofPred_eq, dist_comm] using
       freePhase_contact_null he
         (definition73ActualCollisionContactTime epsilon (phases 0, phases 1))
         (Kinetic.freeTransport

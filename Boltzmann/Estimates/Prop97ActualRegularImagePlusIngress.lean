@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
-import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
+module
+
+public import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
+public import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
 
 /-!
 # The actual regular image enters its original magnitude PLUS
@@ -10,6 +12,8 @@ The right side reuses the published actual input with its gain inside the
 whole collision integral exactly once. This supplies the geometric ingress
 needed by the actual regular class rate; it does not produce that rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

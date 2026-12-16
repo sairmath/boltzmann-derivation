@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ClusterNativeRank
-import Boltzmann.Molecule.Section14RegularizedDown
-import Boltzmann.Molecule.Cutting.MultigraphCycle
+module
+
+public import Boltzmann.Molecule.Section14ClusterNativeRank
+public import Boltzmann.Molecule.Section14RegularizedDown
+public import Boltzmann.Molecule.Cutting.MultigraphCycle
 
 /-!
 # An original cyclic cluster forces a pair in the same native DOWN run
@@ -10,6 +12,8 @@ free output. Its proved connectedness, degree regime and boundary now
 supply Proposition 12.2(3). Apply it to the supplied complete execution,
 so the positive pair count belongs to the same block used for replay.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

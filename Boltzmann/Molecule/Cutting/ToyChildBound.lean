@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyUp
-import Boltzmann.Molecule.Cutting.ToyComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # The local branching bound used in Lemma 11.16
@@ -9,6 +11,8 @@ Children are mapped to their actual bottom ports, with injectivity proved
 from the line-path endpoint laws. The two top ports are disjoint from this
 image and are non-fixed under the source's no-top-fixed-end hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

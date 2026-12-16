@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AllODeletionCurrentLayerLines
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.AllODeletionCurrentLayerLines
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # Original lines, roots and links of temporal cuts through all-O deletion
@@ -14,6 +16,8 @@ These are the decoration readers required beside the physical C-incidence
 comparison. They do not assert that a temporal cut commutes with deletion
 as a molecule-data isomorphism, since the atom/edge comparison is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -130,12 +134,12 @@ theorem layerCutOriginalLineEquiv_finishCode
         (AtomLayer.cast deletion.bounds_eq layer) then _ else _) = _
   by_cases crossing : source.layers.LineCrossesAt original.1 layer
   · have targetCrossing := (deletion.lineCrossesAt_lineEquiv_iff layer original.1).mpr crossing
-    simp only [if_pos targetCrossing, if_pos crossing]
+    simp only [ite_eq_left targetCrossing, ite_eq_left crossing]
     rfl
   · have targetNot : ¬ target.layers.LineCrossesAt (deletion.lineEquiv original.1)
         (AtomLayer.cast deletion.bounds_eq layer) :=
       fun actual => crossing ((deletion.lineCrossesAt_lineEquiv_iff layer original.1).mp actual)
-    simp only [if_neg targetNot, if_neg crossing]
+    simp only [ite_eq_right targetNot, ite_eq_right crossing]
     exact congrArg some (AtomLayer.val_cast deletion.bounds_eq layer)
 
 /-- Complete deletion transports every original unordered link line pair

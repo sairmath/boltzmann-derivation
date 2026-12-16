@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
-import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
-import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
-import Boltzmann.Molecule.Section5LayerCutNaturality
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
+public import Boltzmann.HardSphere.Section5InitialGainSourceDecoration
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
+public import Boltzmann.Molecule.Section5LayerCutNaturality
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Recovering the complete corrected source from its actual decorated whole
@@ -14,6 +16,8 @@ original representative-section label rigidity this recovers all of H0,
 including isolated vertices, before invoking corrected source faithfulness.
 No old consumed-free source hypothesis or initial-link-only H0 is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # Whole-domain time injectivity for every regular extension of almost every bottom
@@ -27,6 +29,8 @@ existence, fullness, positive lowest layer, physical reduction, prescribed
 dynamics, input nullity, or time-injectivity premise is supplied. This is
 a regular-extension statement, not the full physical indicator or Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

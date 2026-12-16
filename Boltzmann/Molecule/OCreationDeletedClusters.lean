@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.DeletedClusters
-import Boltzmann.Molecule.Definition320TError
+module
+
+public import Boltzmann.Molecule.DeletedClusters
+public import Boltzmann.Molecule.Definition320TError
 
 /-!
 # Deleted clusters under one O-creation
@@ -16,6 +18,8 @@ for `OCreation` and `LabeledOCreation`.  The selected source edges are mapped
 to the two serial strands through the inserted O-atom, which is the precise
 endpoint law available from the existing certified surgery relation.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
 
 /-!
 # Lemma 11.6: uniqueness of the attachment to a connected cut
@@ -8,6 +10,8 @@ The proof uses the bridge property of a forest. All paths in the cut set and
 in its complement are on their own induced subtype carriers. The result is
 an equality of the actual boundary atoms, not a cardinality surrogate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

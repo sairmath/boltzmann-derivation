@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition75WindowedAtomStateSupport
-import Boltzmann.Molecule.Definition75WindowedScheduledStateKernel
+module
+
+public import Boltzmann.Molecule.Definition75WindowedAtomStateSupport
+public import Boltzmann.Molecule.Definition75WindowedScheduledStateKernel
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -153,10 +157,10 @@ theorem measurableSet_definition75WindowedScheduledFixedStatePrefixSet
   apply MeasurableSet.iInter
   intro index
   by_cases hindex : index.1 < count.1
-  · rw [if_pos hindex]
+  · rw [ite_eq_left hindex]
     exact measurableSet_definition75StoredAtomTimeWindowSet layers tau
       (schedule.atomAt index) tMin zFixed
-  · rw [if_neg hindex]
+  · rw [ite_eq_right hindex]
     exact MeasurableSet.univ
 
 /-! ## Pointwise preservation by the next exact fixed-state mutation -/

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132ReverseSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ReverseSource
 
 /-!
 # Original upper one-connections in the dual 2CONNDN
@@ -8,6 +10,8 @@ maximal segment. Reciprocal port sight lines prove reversal of live
 ov-parent relations. The upper one-connection and two-connection sets
 are thus literal atom-identity readings of the reversed source sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

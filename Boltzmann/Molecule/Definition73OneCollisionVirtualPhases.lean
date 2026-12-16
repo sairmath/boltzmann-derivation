@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OneCollisionMaximalPieces
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionMaximalPieces
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Virtual phases of the actual one-collision maximal pieces
@@ -19,6 +21,8 @@ family measurability, prescribed dynamics, or physical-indicator claim is
 made. This is the piece-level coordinate bridge for Definitions 3.7--3.8
 and the associated virtual phases in Definition 7.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ theorem definition73OneCollisionMaximalPiece_virtualPhase
         hstrict hradius horizon htime particle .bottom).1.eq_freeTransport_virtualPhase hzero
       rw [definition73OneCollisionMaximalPiece_particle] at hread
       simpa only [definition73OneCollisionTrajectory,
-        if_pos (show (0 : ℝ≥0) ≤ time from bot_le), NNReal.coe_zero,
+        ite_eq_left (show (0 : ℝ≥0) ≤ time from bot_le), NNReal.coe_zero,
         Kinetic.freeTransport_zero] using hread.symm
   | top =>
       have hafter : time < time + 1 := lt_add_of_pos_right time zero_lt_one
@@ -74,7 +78,7 @@ theorem definition73OneCollisionMaximalPiece_virtualPhase
       rw [definition73OneCollisionMaximalPiece_particle] at hread
       apply (Kinetic.freeTransportEquiv ((time + 1 : ℝ≥0) : ℝ)).injective
       simpa only [Kinetic.freeTransportEquiv_apply, definition73OneCollisionTrajectory,
-        if_neg (not_le_of_gt hafter)] using hread.symm
+        ite_eq_right (not_le_of_gt hafter)] using hread.symm
 
 end
 

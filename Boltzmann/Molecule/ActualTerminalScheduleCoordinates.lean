@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalSourceRecovery
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+module
+
+public import Boltzmann.Molecule.ActualTerminalSourceRecovery
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
 
 /-!
 # Actual tree-mask complement in the original causal schedule
@@ -15,6 +17,8 @@ This is the tree application of the existing finite-coordinate argument.
 It supplies the coordinate chart for the actual tree residual transport,
 not a source, nonlinear Jacobian or profile-limit assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

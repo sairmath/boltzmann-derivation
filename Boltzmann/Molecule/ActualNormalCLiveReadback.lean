@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCFixedReadback
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.ActualNormalCFixedReadback
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Actual bottom-C live-history and full incoming readback
@@ -14,6 +16,8 @@ the existing causal-history theorem. C2255's geometric input readback now
 applies to that actual pair. No history compatibility, anchor equality, cut
 reader equation, source equality, or angular-support premise is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14MaxwellianBalance
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
-import Boltzmann.Molecule.ActualOriginalRootClockVolume
-import Boltzmann.Molecule.ActualForestRootedBlocks
-import Boltzmann.Molecule.Cutting.ToyComponents
+module
+
+public import Boltzmann.Estimates.Section14MaxwellianBalance
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
+public import Boltzmann.Molecule.ActualOriginalRootClockVolume
+public import Boltzmann.Molecule.ActualForestRootedBlocks
+public import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # Proposition 14.3: original descendant-tree velocity and clock factors
@@ -17,6 +19,8 @@ original strict time domain, cancelling its descendant-count denominator.
 This is the velocity/clock step of part 3, not the remaining top-to-bottom
 phase integral or the Bol norm estimate (14.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,7 +138,7 @@ theorem section14_exists_actual_tree_velocity_clock_prefactor
   · have atomCard : Fintype.card M.Atom = M.atomCount := by
       simpa only [RawIncidence.atomFinset, Finset.card_univ] using M.card_atomFinset
     have productOne : 1 ≤ CT := by
-      apply Finset.one_le_prod
+      apply Finset.one_le_prod₀
       intro atom _
       exact_mod_cast ActualAncestorWeightSummability.one_le_descendant_count M atom
     have ratioLeOne : CT ^ (5 / 6 : ℝ) / CT ≤ 1 := by

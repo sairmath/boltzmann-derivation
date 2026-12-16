@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15ComponentCollisionBound
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCollision
+module
+
+public import Boltzmann.HardSphere.Section15ComponentCollisionBound
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCollision
 
 /-!
 # Actual first-crossing alternatives on a retained original component
@@ -9,6 +11,8 @@ Source: Proposition 15.1, page 186, applied to the component selected in
 using the actual restriction's atom and edge maps. No projected dynamics
 certificate, collision-bound conclusion, or final algorithm case is input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

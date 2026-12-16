@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537Factorial
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Factorial
 
 /-!
 # The lower-bound shift in equation (5.38)
@@ -17,6 +19,8 @@ zero-based complementary index.
 No molecule term, integral, flow, or interchange of an integral with this
 series is asserted here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

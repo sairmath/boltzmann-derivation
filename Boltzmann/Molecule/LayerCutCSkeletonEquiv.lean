@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutCSkeletonAnchors
-import Boltzmann.Combinatorics.FiniteMultigraphIso
+module
+
+public import Boltzmann.Molecule.LayerCutCSkeletonAnchors
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Complete actual temporal-cut C-skeleton bond equivalence
@@ -15,6 +17,8 @@ Source: Definitions 3.1, 3.5--3.13 and 3.18, printed pages 25--31, and
 the merge around (5.88), pages 57--58, of locked arXiv:2408.07818v3.
 No orientation bridge, forest, recollision bound or F qualification is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

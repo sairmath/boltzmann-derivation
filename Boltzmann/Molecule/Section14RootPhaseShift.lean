@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73AllEdgeLiteralFactor
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # The simultaneous phase shift used to localize the single original root
@@ -11,6 +13,8 @@ be translated between root phases. This is the local algebra required to
 localize the existing mixed joint source limit at one retained root in
 Section 14, before (14.28)/P6.1. No pointwise source identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,7 +103,7 @@ theorem regularContact_shift {M : RawIncidence} {d : ℕ} {atom : M.Atom}
     (offset : PhasePoint d) (state : Definition73AllEdgeRealAssociatedVariables d M) :
     stateShift offset state ∈ presentation.definition73RegularContactStateSet epsilon ↔
       state ∈ presentation.definition73RegularContactStateSet epsilon := by
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq,
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq,
     ← definition73PrintedVectorResidual_eq_zero_iff]
   change (_ ∧ _ ∧ definition73PrintedVectorResidual _ epsilon
       (state.2 atom, (presentation.incomingPhasePair state.1).1 + offset,

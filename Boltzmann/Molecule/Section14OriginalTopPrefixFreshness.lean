@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14OriginalTreeCoordinates
-import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
-import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeCoordinates
+public import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
+public import Boltzmann.Molecule.Definition73BackwardPrefixSuccessor
 
 /-!
 # Original free top coordinates survive every later scheduled update
@@ -11,6 +13,8 @@ uses its owner line. This is the original-coordinate invariant needed to
 iterate the angular step without identifying an arbitrary intermediate
 live configuration with the original full top tuple.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualFixedChildJointSource
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualFixedChildJointSource
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Actual fixed-child ordered joint pairing
@@ -11,6 +13,8 @@ Original joint L1 supplies the needed Fubini hypotheses and finite ordered
 absolute pairing. The following profile consumer proves that L1 premise
 from the original molecule, rather than asking for it as physical input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,31 +48,31 @@ local notation "NB" => NativeBlock data wf selection childSelection d
 local notation "NI" => NativeInput data wf selection childSelection d
 local notation "OI" => OriginalInput data wf selection childSelection d
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedPhaseVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance freeRootMeasureSpace : MeasureSpace RF :=
+instance freeRootMeasureSpace : MeasureSpace RF :=
   Measure.prod.measureSpace
     (α := SecondFree data wf selection childSelection → PhasePoint d)
     (β := ChildClassFamily data wf selection false childSelection → PhasePoint d)
 
-private instance parentSource_sigmaFinite :
+instance parentSource_sigmaFinite :
     SigmaFinite (freeBlockMeasure data wf selection second d) := by
   letI := sigmaFinite_freeChains data wf selection second d
   unfold freeBlockMeasure
   infer_instance
 
-private instance timeVolume_sigmaFinite : SigmaFinite (volume : Measure Times) := by
+instance timeVolume_sigmaFinite : SigmaFinite (volume : Measure Times) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance nativeBlock_sigmaFinite :
+instance nativeBlock_sigmaFinite :
     SigmaFinite (nativeBlockMeasure data wf selection childSelection d) := by
   unfold nativeBlockMeasure
   infer_instance

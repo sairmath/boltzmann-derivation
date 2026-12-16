@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
-import Boltzmann.Molecule.Definition320
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
+public import Boltzmann.Molecule.Definition320
 
 /-!
 # Restrict the Definition-3.20 bottom forest to the remainder links
@@ -42,6 +44,8 @@ It proves no allowed-far/sign/tensor/cumulant identity, output or retained-set
 sum, full (5.79), printed (5.81), full printed (5.82), Proposition 5.18,
 zero-time estimate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -145,7 +149,7 @@ private theorem extendRankAlongEmbedding_apply
     extendRankAlongEmbedding embedding rank (embedding source) = rank source := by
   let hexists : ∃ source', embedding source' = embedding source :=
     ⟨source, rfl⟩
-  rw [extendRankAlongEmbedding, dif_pos hexists]
+  rw [extendRankAlongEmbedding, dite_eq_left hexists]
   apply congrArg rank
   exact embedding.injective (Classical.choose_spec hexists)
 
@@ -239,7 +243,7 @@ private noncomputable def remainingChildIncidentLine
   rw [hjoins]
   simp
 
-@[simp] private theorem remainingParentIncidentLine_val
+@[simp] theorem remainingParentIncidentLine_val
     {d s : ℕ} {H1 : PaperLabelSubset s}
     {F : {output : Equation579UnorderedPenroseForest H1 //
       output ∈ (equation579UnorderedPenroseSpecification H1).range
@@ -256,7 +260,7 @@ private noncomputable def remainingChildIncidentLine
       certificate.edgeParent (remainingBottomInitialLinkEdge bridge link) :=
   rfl
 
-@[simp] private theorem remainingChildIncidentLine_val
+@[simp] theorem remainingChildIncidentLine_val
     {d s : ℕ} {H1 : PaperLabelSubset s}
     {F : {output : Equation579UnorderedPenroseForest H1 //
       output ∈ (equation579UnorderedPenroseSpecification H1).range

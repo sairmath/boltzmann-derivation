@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.DyadicGaussianSummability
-import Boltzmann.Molecule.Incidence
-import Boltzmann.Molecule.Definition818FinitePiDensity
-import Mathlib.Data.ENNReal.BigOperators
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+module
+
+public import Boltzmann.Estimates.DyadicGaussianSummability
+public import Boltzmann.Molecule.Incidence
+public import Boltzmann.Molecule.Definition818FinitePiDensity
+public import Mathlib.Data.ENNReal.BigOperators
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 /-!
 # The actual end-labelled dyadic sum-to-supremum step
@@ -22,6 +24,8 @@ operator norm, source factorization or remaining-operator estimate is
 assumed. This is the scalar step for the actual (9.71) continuation.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

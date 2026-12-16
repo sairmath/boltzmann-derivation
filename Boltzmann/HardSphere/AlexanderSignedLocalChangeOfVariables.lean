@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderSignedTransfer
-import Boltzmann.HardSphere.AlexanderLocalJacobianMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderSignedTransfer
+public import Boltzmann.HardSphere.AlexanderLocalJacobianMeasure
 
 /-!
 # Signed local fiber sums and actual unit-Jacobian change of variables
@@ -8,6 +10,8 @@ This analytic kernel retains the actual source, map, differential and
 injectivity. It is not a substitute for constructing a physical partition.
 The physical E chronology theorems can later supply its geometric inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

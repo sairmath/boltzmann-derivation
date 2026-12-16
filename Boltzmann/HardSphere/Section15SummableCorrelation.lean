@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15FiniteCorrelation
-import Boltzmann.Molecule.IntegrableBranchSeries
+module
+
+public import Boltzmann.HardSphere.Section15FiniteCorrelation
+public import Boltzmann.Molecule.IntegrableBranchSeries
 
 /-!
 # Summable actual signed-error correlation tails
@@ -13,6 +15,8 @@ their difference. The separate endpoint series require an independent
 initial-series argument. This is an actual signed-density analytic transfer,
 not a molecular majorant or a proof of equation (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransActual
-import Boltzmann.Molecule.Cutting.Section15TransPrefix
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransActual
+public import Boltzmann.Molecule.Cutting.Section15TransPrefix
 
 /-!
 # Section 15: the recorded MAINTRUP degree-two preprocessing
@@ -10,6 +12,8 @@ actual degree-two atoms of the surviving original base until none remains.
 This file constructs a finite recorded run and replays its exact singleton
 cuts on complete molecules. Elementary output counts are not assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

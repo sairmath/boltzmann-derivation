@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
-import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
+public import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 
 /-!
 # Legacy page-62 Step-3 logarithmic endpoint after scalar-owner migration
@@ -36,6 +38,8 @@ Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
 The projected production imports are PageSixtyTwoCommonStepThreeLogRate and
 PageSixtyTwoTerminalRate, in that order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

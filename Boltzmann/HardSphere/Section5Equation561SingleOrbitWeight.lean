@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation561SingleOrbitPrinted515
-import Boltzmann.HardSphere.Definition514MarkedDataIsoOrbitConstancy
+module
+
+public import Boltzmann.HardSphere.Section5Equation561SingleOrbitPrinted515
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoOrbitConstancy
 
 /-!
 # Actual nonconstant single-orbit weight transport
@@ -9,6 +11,8 @@ z_r, on their own literal root carriers. The source permutation is retained.
 Only the ORIGINAL printed equation (5.15) and positivity of the actual root
 are used; no arbitrary data-isomorphism covariance and no orbit constancy.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

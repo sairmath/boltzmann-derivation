@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
-import Boltzmann.Molecule.LayerCutAtomComponents
+module
+
+public import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
+public import Boltzmann.Molecule.LayerCutAtomComponents
 
 /-!
 # Actual temporal-layer projected clock product
@@ -25,6 +27,8 @@ its retained empty particle lines. No forest, recollision, source-kernel,
 clock-volume estimate, or general Proposition9.8 closure is assumed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -121,7 +125,7 @@ theorem volume_projectedBlockClockDomain_eq_layerCut
         if inside : atom ∈ block then times (e ⟨atom, inside⟩) else 0
       have originalApply (atom : ↥block) :
           original atom.1 = times (e atom) := by
-        simp only [original, dif_pos atom.2]
+        simp only [original, dite_eq_left atom.2]
         rfl
       refine ⟨original, ⟨?_, ?_⟩, ?_⟩
       · intro atom inside

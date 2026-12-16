@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryContinuation
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryContinuation
 
 /-!
 # Exact saved-leaf continuation for Option 2 assembly
@@ -7,6 +9,8 @@ This wrapper uses the generic last-fixed-leaf graft. Its input equality
 contains the entire dependent reader pair; data equality alone cannot
 construct this continuation. The prefix is retained in its actual order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

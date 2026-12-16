@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
-import Boltzmann.HardSphere.Section5RetainedBaseActualFactors
-import Boltzmann.HardSphere.Section5RetainedCanonicalBase
+module
+
+public import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
+public import Boltzmann.HardSphere.Section5RetainedBaseActualFactors
+public import Boltzmann.HardSphere.Section5RetainedCanonicalBase
 
 /-!
 # Actual regular retained Penrose factorization
@@ -10,6 +12,8 @@ update. Its entire AL-prime multiplier is recomputed on its actual terminal
 C-base. The original discarded operator is retained explicitly for the
 subsequent complementary C-molecule summation.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

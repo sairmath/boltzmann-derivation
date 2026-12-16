@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FluxWeightedDisintegration
-import Boltzmann.Molecule.Definition73RegularContactTimePushforward
+module
+
+public import Boltzmann.Molecule.Definition73FluxWeightedDisintegration
+public import Boltzmann.Molecule.Definition73RegularContactTimePushforward
 
 /-!
 # Definition 7.3: actual regular-contact kernel in position/surface coordinates
@@ -22,6 +24,8 @@ or grazing set is discarded, and no further flux or sphere normalization is
 introduced. This identifies the existing regular local kernel only, not the
 global associated Delta product or the physical-indicator recursion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

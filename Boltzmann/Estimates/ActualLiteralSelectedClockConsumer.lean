@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineGraphSupremum
-import Boltzmann.Molecule.ActualSelectedSpineClockRestriction
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineGraphSupremum
+public import Boltzmann.Molecule.ActualSelectedSpineClockRestriction
 
 /-!
 # The actual literal associated input with selected clocks restricted
@@ -19,6 +21,8 @@ literal density, initial-link and event inputs. The original all-edge
 velocity cutoff is explicit; no producer or narrower event is invented.
 This is not a T/Y volume bound, native-gain estimate or general C result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537RealizedRegularOrderPreservingInvariance
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirstFinite
+module
+
+public import Boltzmann.HardSphere.Definition537RealizedRegularOrderPreservingInvariance
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirstFinite
 
 /-!
 # The realized regular local orbit boundary from the 5.7(2c) invariance
@@ -31,6 +33,8 @@ support and invariance inputs are indexed by the ambient tail count alone,
 rather than by a Definition-5.11 class together with a tail count, because
 neither depends on the class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

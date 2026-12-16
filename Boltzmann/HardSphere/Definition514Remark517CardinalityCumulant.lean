@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
+module
+
+public import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
 
 /-!
 # Remark 5.17: cumulants that depend only on the carrier's cardinality
@@ -21,6 +23,8 @@ two carriers of equal cardinality are enumerated up to a permutation, the
 cross-carrier naturality.  So the paper's stated form of the cumulant is
 enough for the marked orbit interface.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

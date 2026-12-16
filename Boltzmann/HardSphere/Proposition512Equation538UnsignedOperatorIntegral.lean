@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorHasSum
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538UnsignedOperatorHasSum
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Integration through the equation-(5.32) unsigned operator
@@ -17,6 +19,8 @@ support.  The finite-fiber interchanges are retained below as consequences of
 that stronger legacy interface, but they are not the operative route for
 Proposition 5.12.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

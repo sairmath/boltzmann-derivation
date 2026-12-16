@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryCore
 
 /-!
 # Interleaved actual macro leaves in Definition 8.16 order
@@ -8,6 +10,8 @@ occurs BEFORE the subsequent fixed branch. Appending all residuals at the
 end is only a permutation for accounting; it is not the cut order. The
 tree uses the original actual executor's cuts and joint source readers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,9 +68,9 @@ theorem section15NativeMacroFinishTree_outputs_sublist (M : RawIncidence) (allC 
   | cons op rest ih =>
     obtain ⟨A, direction⟩ := op
     by_cases empty : S ∩ A = ∅
-    · rw [section15MacroFinishReaders, if_pos empty, section15NativeMacroFinishTree, if_pos empty]
+    · rw [section15MacroFinishReaders, ite_eq_left empty, section15NativeMacroFinishTree, ite_eq_left empty]
       exact ih S data wf stateMap reader
-    · rw [section15MacroFinishReaders, if_neg empty, section15NativeMacroFinishTree, if_neg empty,
+    · rw [section15MacroFinishReaders, ite_eq_right empty, section15NativeMacroFinishTree, ite_eq_right empty,
         Section15NativeCutTree.leaves, MoleculeData.section15NativeSweepTree_leaves]
       exact (List.sublist_append_left _ _).append
         (ih (S \ A) (data.toyCutOutput wf (M.toyCutStateSelection S stateMap A) false)
@@ -101,13 +105,13 @@ theorem section15NativeMacroFinishTree_leaves_perm (M : RawIncidence) (allC : M.
   | cons op rest ih =>
     obtain ⟨A, direction⟩ := op
     by_cases empty : S ∩ A = ∅
-    · rw [section15MacroFinishReaders, if_pos empty, section15NativeMacroFinishTree, if_pos empty]
+    · rw [section15MacroFinishReaders, ite_eq_left empty, section15NativeMacroFinishTree, ite_eq_left empty]
       exact ih S data wf stateMap reader
     · have later := ih (S \ A) (data.toyCutOutput wf (M.toyCutStateSelection S stateMap A) false)
         (data.toyCutOutput_wellFormed wf _ false)
         (M.toyCutStateTransition S stateMap allC wf A)
         (data.toyCutOutputReader wf (M.toyCutStateSelection S stateMap A) false d ∘ reader)
-      rw [section15MacroFinishReaders, if_neg empty, section15NativeMacroFinishTree, if_neg empty,
+      rw [section15MacroFinishReaders, ite_eq_right empty, section15NativeMacroFinishTree, ite_eq_right empty,
         Section15NativeCutTree.leaves, MoleculeData.section15NativeSweepTree_leaves]
       exact (later.append_left _).trans (residual_interleave_perm _ _ _ _ _)
 

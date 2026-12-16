@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.DisjointUnion
-import Boltzmann.Molecule.RecollisionMultigraph
-import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.DisjointUnion
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 
 /-!
 # Adding a component without bonds preserves the original bond forest
@@ -13,6 +15,8 @@ commute with both oriented endpoints. The existing multigraph forest
 embedding theorem therefore applies, including all newly isolated atoms.
 No atom, edge, component, or forest predicate is redefined here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

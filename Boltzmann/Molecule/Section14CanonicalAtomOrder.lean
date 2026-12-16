@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14UncoloredShape
+module
+
+public import Boltzmann.Molecule.Section14UncoloredShape
 
 /-!
 # Proposition 14.2: an artificial atom order on the original shape classes
@@ -9,6 +11,8 @@ molecule. Rooted component rigidity makes the numbering independent of the
 chosen original isomorphism and natural under representative changes. The
 same numbering survives a C/O twist because the entire shape is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

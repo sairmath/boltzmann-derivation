@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588TaggedLinePushout
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.HardSphere.Equation588TaggedLinePushout
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Complete pushout-line naturality under compatible piece isomorphisms
@@ -22,6 +24,8 @@ labels or counts is used. This is complete LINE-carrier naturality under
 the stated compatibility, not a full glued-molecule isomorphism, coarse
 source-class descent, reverse layer coverage, enumeration, or (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.Cutting.ToyUp
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Complete components of a whole elementary C-molecule
@@ -16,6 +18,8 @@ or bonded-pair witnesses of Definition 8.11 then identify every complete
 component.  The component cardinality is only a consequence of this
 pointwise argument; no equivalence is chosen from an equality of counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

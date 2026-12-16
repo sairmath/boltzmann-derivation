@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14PhysicalInputNormalization
-import Boltzmann.Molecule.Section14PhysicalPrefactor
+module
+
+public import Boltzmann.Molecule.Section14PhysicalInputNormalization
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
 
 /-!
 # The actual single-layer molecule after the clock change in Section 14
@@ -11,6 +13,8 @@ domain and signed input (14.1) then become the first-layer domain and input
 under the existing all-edge clock equivalence. This is the literal source
 normalization needed before using the first-layer estimates in (14.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -132,7 +136,6 @@ theorem section14FirstLayer_inputQ (M : LabeledMolecule)
           ∏ edge : M.data.incidence.BottomEnd, g (z.1 edge.val) else 0 := by
     simp only [MoleculeData.section14InputQ, section14FirstLayer, firstData,
       firstLayers, firstBounds, Nat.cast_one, sub_self, zero_mul, zero_smul, add_zero]
-    rfl
   rw [firstInput]
   have shift : (definition73AllEdgeClockOriginMeasurableEquiv
       (d := d) (M := M.data.incidence) origin).symm state =

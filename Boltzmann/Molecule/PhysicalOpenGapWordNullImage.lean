@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
 
 /-!
 # Genuine physical open-gap branches send source-null sets to null sets
@@ -16,6 +18,8 @@ global integral law, a measurable exceptional set, or injectivity away
 from the source. Both physical clocks, original labels and all coordinates
 are unchanged. No selected-flow or word-family partition is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

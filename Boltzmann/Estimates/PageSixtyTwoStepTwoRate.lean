@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwo
+module
+
+public import Boltzmann.Estimates.PageSixtyTwo
 
 /-!
 # The page-62 Step-2 scalar rate boundary
@@ -16,6 +18,8 @@ outer carrier is `Finset.Icc 1 ell`, because Proposition 3.25(3) gives
 Every amplification product uses `layerFactor`, which retains the factor `2`
 from equation (3.19); the page-62 shorthand display omits that factor.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

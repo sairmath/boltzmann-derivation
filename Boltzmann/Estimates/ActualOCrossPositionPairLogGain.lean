@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOCrossPositionPairBound
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOCrossPositionPairBound
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original legal O cross-position support and logarithmic gain
@@ -15,6 +17,8 @@ The exact bottom-position coefficient and fixed-d/tau threshold are
 unchanged. Forbidden O serial pairs, other fixed orientations, all-free,
 physical/Delta transport and full Proposition9.2 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

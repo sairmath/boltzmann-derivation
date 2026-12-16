@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.HardSphere.Section5GeometricProductMajorantIntegral
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # One initial gain in the same whole geometric Q integral
@@ -10,6 +12,8 @@ whole-product comparison applies to this input directly. Linearity of the
 same whole fiber sum and positive integral extracts that gain exactly once.
 No geometric integrability, new dynamics or product bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,7 @@ theorem ae_root_initialGainBirthProduct_lintegral_le_absoluteQ :
   have result := bound input nonnegative
   have inputs := fun initial => sourcePieceUnsignedBirthInput_comp_initialShear
     structural labels tau positive fA boundary initial
-  simpa only [input, inputs, initialGainGeometricUnsignedIntegral,
+  simpa only [structural, input, inputs, initialGainGeometricUnsignedIntegral,
     InitialGainSet.associatedInputQ, abs_mul, abs_of_pos (gain.factor_pos d positive),
     absoluteAssociatedInputQ] using result
 

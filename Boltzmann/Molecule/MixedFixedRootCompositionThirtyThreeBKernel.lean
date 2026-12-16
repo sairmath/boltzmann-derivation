@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBFiber
 
 /-!
 # The explicit s-finite kernel of a serial `{33B}` leaf
@@ -39,6 +41,8 @@ No source law, marginal identity, finiteness or estimate is claimed, and
 nothing is said about the printed Case 3. The kernel is a representation of
 the existing explicit densities only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,31 +89,31 @@ theorem isSFiniteKernel_withDensity_of_sFinite (κ : Kernel α β) [IsSFiniteKer
       funext a b
       show f a b = (if f a b = ∞ then 0 else f a b) + (if f a b = ∞ then ∞ else 0)
       by_cases h : f a b = ∞
-      · rw [if_pos h, if_pos h, zero_add, h]
-      · rw [if_neg h, if_neg h, add_zero]
+      · rw [ite_eq_left h, ite_eq_left h, zero_add, h]
+      · rw [ite_eq_right h, ite_eq_right h, add_zero]
     have series : infinitePart = ∑' n, unitPart n := by
       funext a b
-      rw [tsum_apply (Pi.summable.mpr fun _ => Pi.summable.mpr fun _ => ENNReal.summable),
-        tsum_apply (Pi.summable.mpr fun _ => ENNReal.summable)]
+      rw [Pi.tsum_apply (Pi.summable.mpr fun _ => Pi.summable.mpr fun _ => ENNReal.summable),
+        Pi.tsum_apply (Pi.summable.mpr fun _ => ENNReal.summable)]
       show (if f a b = ∞ then ∞ else 0) = ∑' _ : ℕ, (if f a b = ∞ then 1 else 0)
       by_cases h : f a b = ∞
-      · rw [if_pos h, if_pos h, ENNReal.tsum_const_eq_top_of_ne_zero one_ne_zero]
-      · rw [if_neg h, if_neg h, tsum_zero]
+      · rw [ite_eq_left h, ite_eq_left h, ENNReal.tsum_const_eq_top_of_ne_zero one_ne_zero]
+      · rw [ite_eq_right h, ite_eq_right h, tsum_zero]
     have hFiniteInst : IsSFiniteKernel (Kernel.withDensity κ finitePart) :=
       Kernel.IsSFiniteKernel.withDensity κ fun a b => by
         show (if f a b = ∞ then 0 else f a b) ≠ ∞
         by_cases h : f a b = ∞
-        · rw [if_pos h]
+        · rw [ite_eq_left h]
           exact ENNReal.zero_ne_top
-        · rw [if_neg h]
+        · rw [ite_eq_right h]
           exact h
     have hUnitInst : ∀ n, IsSFiniteKernel (Kernel.withDensity κ (unitPart n)) := fun n =>
       Kernel.IsSFiniteKernel.withDensity κ fun a b => by
         show (if f a b = ∞ then 1 else 0) ≠ ∞
         by_cases h : f a b = ∞
-        · rw [if_pos h]
+        · rw [ite_eq_left h]
           exact ENNReal.one_ne_top
-        · rw [if_neg h]
+        · rw [ite_eq_right h]
           exact ENNReal.zero_ne_top
     have hSumInst : IsSFiniteKernel (Kernel.sum fun n => Kernel.withDensity κ (unitPart n)) :=
       Kernel.isSFiniteKernel_sum_of_denumerable hUnitInst
@@ -623,7 +627,7 @@ theorem crossGenericBranch_eq_reference (epsilon : ℝ) (omega0 : HardSphere.Col
         crossWeightAt epsilon omega0 z1 z7 timeF timeG alpha zeta theta =
           crossConstAt epsilon timeF timeG alpha zeta *
             crossVelocityAt z1 (crossForwardAt epsilon omega0 z7 timeF timeG alpha zeta theta) :=
-      fun theta => if_pos cond
+      fun theta => ite_eq_left cond
     have reference : crossGenericBranch epsilon omega0 R z1 z7 timeF timeG alpha zeta =
         crossConstAt epsilon timeF timeG alpha zeta *
           ∫⁻ theta : ReferenceSphere omega0,
@@ -633,7 +637,7 @@ theorem crossGenericBranch_eq_reference (epsilon : ℝ) (omega0 : HardSphere.Col
                 (crossForwardAt epsilon omega0 z7 timeF timeG alpha zeta theta))
             ∂(volume : Measure (ReferenceFiber omega0)).toSphere := by
       unfold crossGenericBranch crossConstAt
-      rw [if_pos cond, heightSphereIntegral_eq_reference]
+      rw [ite_eq_left cond, heightSphereIntegral_eq_reference]
       simp only [mul_assoc]
       refine congrArg (HMul.hMul _) (congrArg (HMul.hMul _) (congrArg (HMul.hMul _)
         (congrArg (HMul.hMul _) (lintegral_congr fun theta => ?_))))
@@ -644,9 +648,9 @@ theorem crossGenericBranch_eq_reference (epsilon : ℝ) (omega0 : HardSphere.Col
     rw [weightEq, ← mul_assoc, ← lintegral_const_mul _ (hSection theta)]
   · have zeroWeight : ∀ theta : ReferenceSphere omega0,
         crossWeightAt epsilon omega0 z1 z7 timeF timeG alpha zeta theta = 0 :=
-      fun theta => if_neg cond
+      fun theta => ite_eq_right cond
     unfold crossGenericBranch
-    rw [if_neg cond]
+    rw [ite_eq_right cond]
     simp only [zeroWeight, zero_mul, lintegral_zero]
 
 /-- The parameter space of the Case 2 kernels: both signed clocks, the height

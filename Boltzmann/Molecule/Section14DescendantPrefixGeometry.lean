@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalBinarySplit
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+module
+
+public import Boltzmann.Molecule.Section14OriginalBinarySplit
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
 
 /-!
 # Proposition 14.4: actual descendants in the existing prefix molecule
@@ -10,6 +12,8 @@ prefix, and its descendant paths are exactly the original paths. In
 particular a nonempty child prefix has every atom below its actual child.
 The original empty spectator lines are still present at this step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

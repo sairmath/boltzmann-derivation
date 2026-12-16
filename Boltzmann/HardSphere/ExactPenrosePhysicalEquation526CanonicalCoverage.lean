@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
 
 /-!
 # Canonical created-projection coverage for physical equation (5.26)
@@ -17,6 +19,8 @@ does not prove pair-projection coverage, equality of split fibers,
 independence of different schedules or traces, or a global equation-(5.26)
 bijection.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

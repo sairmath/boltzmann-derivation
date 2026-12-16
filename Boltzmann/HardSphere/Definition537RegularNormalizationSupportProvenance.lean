@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition537RealizedRangeNormalizationTransport
-import Boltzmann.HardSphere.Definition537RealizedRegularSubsetPointwiseCovariance
+module
+
+public import Boltzmann.HardSphere.Definition537RealizedRangeNormalizationTransport
+public import Boltzmann.HardSphere.Definition537RealizedRegularSubsetPointwiseCovariance
 
 /-!
 # Provenance of the regular equation-(5.37) support hypothesis
@@ -29,6 +31,8 @@ and carry its schedule, creation trace, and restriction realization along --
 rather than being a `Set.range` condition in the (5.37) layer with no visible
 mathematical handle.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

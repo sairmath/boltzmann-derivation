@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCWeightedExternalPositionNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCWeightedExternalPositionNormGain
 
 /-!
 # Original C external weights with a measurable retained-parameter center
@@ -28,6 +30,8 @@ or ambient-AE restriction to a singular source is assumed. The fiber AE
 step uses the proved EVERY-input kernel readback. No O-case, arbitrary
 Borel trace, physical Delta/profile identity or full P9.2 closure is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -159,7 +163,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

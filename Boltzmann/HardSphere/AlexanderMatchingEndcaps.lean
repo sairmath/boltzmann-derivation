@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingLocalInterval
-import Boltzmann.HardSphere.AlexanderOriginalOneCollisionEndcaps
-import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingLocalInterval
+public import Boltzmann.HardSphere.AlexanderOriginalOneCollisionEndcaps
+public import Boltzmann.HardSphere.AlexanderOriginalLocalTimeTranslation
 
 /-!
 # Genuine free endcaps for the same matching candidate
@@ -18,6 +20,8 @@ then extend the SAME matchingRealCandidate to an open interval containing
 its complete closed horizon. No global future, no-simultaneity, or
 realization certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

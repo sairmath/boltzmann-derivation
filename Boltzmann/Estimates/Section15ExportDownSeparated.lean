@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeClassify
-import Boltzmann.Molecule.Cutting.Section15ExportDownNativeCellGain
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeClassify
+public import Boltzmann.Molecule.Cutting.Section15ExportDownNativeCellGain
 
 /-!
 # Section 15 DOWN exports: the (9.23) gaps of the legacy top block
@@ -30,6 +32,8 @@ full (9.23) `SeparatedAt` from the native leaves to the legacy components:
 
 Nonclaims: no word, classification, count or estimate is assembled here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

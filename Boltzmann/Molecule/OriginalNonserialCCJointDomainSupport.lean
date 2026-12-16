@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.NativeTerminalPositionJointInverse
-import Boltzmann.Molecule.OriginalNonserialCCActualSupport
-import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
-import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.HardSphere.NativeResidualRealPowerSmallness
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionJointInverse
+public import Boltzmann.Molecule.OriginalNonserialCCActualSupport
+public import Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition
+public import Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.HardSphere.NativeResidualRealPowerSmallness
 
 /-!
 # Original nonserial branch support lies in the actual joint inverse domain
@@ -30,6 +32,8 @@ in every dimension, in particular the genuine native dimension-two case;
 empty native-sphere parameter carriers need no exceptional convention.
 This supplies a domain restriction, not a density or pushforward law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -183,7 +187,7 @@ theorem exists_positive_scale_raw_branch_mem_separatedDomain
         else inner ℝ (n0 : Velocity d) (shared - initial.2) ≤ 0) ∧
       (if choice.2 then 0 < inner ℝ (n0 : Velocity d) (terminalVelocity - shared)
         else inner ℝ (n0 : Velocity d) (terminalVelocity - shared) ≤ 0) := by
-    simpa only [branch, rawHemisphereBranch, Set.mem_setOf_eq, firstRaw, lastRaw]
+    simpa only [branch, rawHemisphereBranch, Set.mem_ofPred_eq, firstRaw, lastRaw]
       using member
   change timeG - timeF ≠ 0 ∧
     |epsilon / (timeG - timeF)| * (16 / gamma + 16 / gamma) ≤ delta ∧

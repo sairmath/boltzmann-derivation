@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutMacro
-import Boltzmann.Molecule.Cutting.ToyCutOperationReader
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMacro
+public import Boltzmann.Molecule.Cutting.ToyCutOperationReader
 
 /-!
 # Common-source reader decoration of the existing actual cut executors
@@ -14,6 +16,8 @@ output list and remainder, not merely their cardinalities.
 The common source variable retains joint information. No independent support,
 measure, factorization, or additional cut operation is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

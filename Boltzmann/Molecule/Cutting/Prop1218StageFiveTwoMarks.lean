@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveOvComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveOvComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
 
 /-!
 # Two degree-three atoms in each Stage 5 component meeting X1
@@ -12,6 +14,8 @@ exist. Stage 4 excludes an empty boundary. The resulting new fixed port
 also makes the entire component full in the original state, contradicting
 Stage 4's exclusion of full subsets with a singleton boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

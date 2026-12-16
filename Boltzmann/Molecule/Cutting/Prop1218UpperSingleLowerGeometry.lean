@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
 
 /-!
 # MAINUD (3)(a) produces the actual lower repair geometry
@@ -8,6 +10,8 @@ that upper atom turns each affected lower neighbour from four to three.
 The actual incidence forest separates these neighbours after the cut.
 The whole state changes while the lower carrier remains literally intact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

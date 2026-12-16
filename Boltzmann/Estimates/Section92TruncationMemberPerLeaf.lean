@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92TruncationMemberOuter
+module
+
+public import Boltzmann.Estimates.Section92TruncationMemberOuter
 
 /-!
 # The per-leaf (9.81) bounds on the source facts
@@ -27,6 +29,8 @@ envelope); the log exponent is unchanged.
 
 No node or terminal transfer is produced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

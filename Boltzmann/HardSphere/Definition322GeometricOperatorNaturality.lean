@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition317GeometricDynamicsNaturality
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+module
+
+public import Boltzmann.HardSphere.Definition317GeometricDynamicsNaturality
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
 
 /-!
 # Raw unsigned operator covariance for the geometric prescription
@@ -11,6 +13,8 @@ without ignoring exceptional selected inputs. Finite physical predecessors
 supply absolute summability. ONE output conull set precedes ALL densities.
 No global selected-flow measurability or measure-preservation is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

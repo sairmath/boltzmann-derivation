@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5PrescribedReplayNaturality
+module
+
+public import Boltzmann.Molecule.Section5PrescribedReplayNaturality
 
 /-!
 # Actual chronological history and replay under physical coordinate transport
@@ -12,6 +14,8 @@ correspondence with no event-alignment or oracle-view premise.
 Conjugacy of independently selected prescribed flows is NOT asserted:
 the explicit trajectory conjugacy here is only a coordinate-copy input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

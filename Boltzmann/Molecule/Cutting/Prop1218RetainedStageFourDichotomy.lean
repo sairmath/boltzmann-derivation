@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourRawDichotomy
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedWeakSeedReplay
-import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourRawDichotomy
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedWeakSeedReplay
+public import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
 
 /-!
 # Actual retained source, both terminal branches, and original-D replay
@@ -14,6 +16,8 @@ branch, and replay that exact tally to the original retained state. The
 source weak-seed exclusion and Reduction 1 prove goodness under the same
 original D. Every preprocessing Four is charged to the source layers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

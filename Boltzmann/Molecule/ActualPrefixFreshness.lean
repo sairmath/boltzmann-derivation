@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNativePolarPrefix
+module
+
+public import Boltzmann.Molecule.ActualNativePolarPrefix
 
 /-!
 # The actual next native prefix step has fresh source coordinates
@@ -14,6 +16,8 @@ These are the finite source/clock marginal inputs for the native prefix
 consumer. There is no source identity, new order, nonempty carrier premise,
 or omission of unselected and empty components from the original molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

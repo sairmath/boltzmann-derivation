@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ActualTallyRawSource
-import Boltzmann.Estimates.Section14PhysicalActualTallyRawSource
-import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
-import Boltzmann.Molecule.Definition73OverlapClockKernel
-import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
+module
+
+public import Boltzmann.Estimates.Section14ActualTallyRawSource
+public import Boltzmann.Estimates.Section14PhysicalActualTallyRawSource
+public import Boltzmann.Molecule.Definition73GrowingHistoryTimeCovariance
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
+public import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
 
 /-!
 # The actual full tally source with all O clocks deferred
@@ -45,6 +47,8 @@ cut composition. It does not itself identify the terminal native gain word
 or prove 14.28, signed T/TError budgets, or positive Proposition 6.1.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -66,7 +70,7 @@ private def takePrefix {total : ℕ} (count : ℕ) (bound : count ≤ total)
 private theorem measurable_takePrefix {total : ℕ} (count : ℕ) (bound : count ≤ total) :
     Measurable (takePrefix (d := d) (M := M) count bound) := by
   apply Measurable.prodMk measurable_fst
-  exact measurable_pi_lambda _ fun index =>
+  exact Measurable.of_eval fun index =>
     (measurable_pi_apply (Fin.castLE bound index)).comp measurable_snd
 
 private def rememberedIncoming
@@ -216,7 +220,7 @@ private theorem lintegral_pastClockKernel
     (fun history : Definition73GrowingHistoryPrefix d M total =>
       (epsilon, rememberedIncoming schedule path p total bound index history))
     (measurable_const.prodMk (measurable_rememberedIncoming schedule path p total bound index))
-  rw [pastClockKernel, if_pos kind, Kernel.lintegral_map _ hm history hQ]
+  rw [pastClockKernel, ite_eq_left kind, Kernel.lintegral_map _ hm history hQ]
   exact Kernel.lintegral_id_prod (hQ.comp hm) clock history
 
 private theorem clocklessStep_sfinite
@@ -315,7 +319,7 @@ private theorem trueStep_commutes_pastClock
         exact formula.symm
   · have newKind : M.atomKind (schedule.atomAt
         ⟨index.castSucc.val, lt_of_lt_of_le index.castSucc.isLt newBound⟩) ≠ .O := kind
-    simp only [pastClockKernel, if_neg kind, if_neg newKind, Kernel.comp_id, Kernel.id_comp]
+    simp only [pastClockKernel, ite_eq_right kind, ite_eq_right newKind, Kernel.comp_id, Kernel.id_comp]
 
 private theorem takePrefix_self {total : ℕ}
     (history : Definition73GrowingHistoryPrefix d M total) :
@@ -377,7 +381,7 @@ private theorem trueStep_eq_lastClock_after_clockless
         lintegral_map hQ happend, localLaw, phaseTimeRegularOverlap_eq_map_clock]
       exact lintegral_map (hQ.comp happend) (measurable_const.prodMk measurable_id)
     have ghostLaw : clocklessStep schedule path p next epsilon history = Measure.dirac seed := by
-      rw [clocklessStep, if_pos kind, Kernel.deterministic_apply]
+      rw [clocklessStep, ite_eq_left kind, Kernel.deterministic_apply]
     have clockLaw := lintegral_pastClockKernel schedule path p epsilon (next.val + 1) newBound
       (Fin.last next.val) lastKind seed hQ
     dsimp only [seed] at clockLaw
@@ -389,7 +393,7 @@ private theorem trueStep_eq_lastClock_after_clockless
     exact congrArg Q (pastClockReplace_append_last time history (incoming, (0 : ℝ))).symm
   · have lastKind : M.atomKind (schedule.atomAt
         ⟨(Fin.last next.val).val, lt_of_lt_of_le (Fin.last next.val).isLt newBound⟩) ≠ .O := kind
-    simp only [clocklessStep, if_neg kind, pastClockKernel, if_neg lastKind, Kernel.id_comp]
+    simp only [clocklessStep, ite_eq_right kind, pastClockKernel, ite_eq_right lastKind, Kernel.id_comp]
 
 private theorem trueStep_commutes_clockWord
     (schedule : M.Definition73AtomLinearization) (path : M.LinePathWellFormed)
@@ -530,14 +534,14 @@ private theorem measurableSet_ghostCopyGood
     MeasurableSet {history : Definition73GrowingHistoryPrefix d M count |
       ghostCopyGood schedule path p count bound history} := by
   unfold ghostCopyGood
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro index
   by_cases kind : M.atomKind (schedule.atomAt ⟨index.val, lt_of_lt_of_le index.isLt bound⟩) = .O
   · simp only [kind, true_implies]
     exact measurableSet_eq_fun ((measurable_pi_apply index).comp measurable_snd)
       ((measurable_rememberedIncoming schedule path p count bound index).prodMk measurable_const)
-  · simp only [kind, false_implies, Set.setOf_true]
+  · simp only [kind, false_implies, Set.ofPred_true]
     exact MeasurableSet.univ
 
 private theorem ghostCopyGood_append
@@ -570,10 +574,10 @@ private theorem ae_clocklessStep_ghostCopyGood
       ghostCopyGood schedule path p (next.val + 1) (by omega) later := by
   have hset := measurableSet_ghostCopyGood (d := d) schedule path p (next.val + 1) (by omega)
   by_cases kind : M.atomKind (schedule.atomAt next) = .O
-  · rw [clocklessStep, if_pos kind, Kernel.deterministic_apply]
+  · rw [clocklessStep, ite_eq_left kind, Kernel.deterministic_apply]
     apply (ae_dirac_iff hset).mpr
     exact ghostCopyGood_append schedule path p next history good _ (fun _ => rfl)
-  · rw [clocklessStep, if_neg kind, schedule.definition73GrowingHistoryStepKernel_apply]
+  · rw [clocklessStep, ite_eq_right kind, schedule.definition73GrowingHistoryStepKernel_apply]
     have happend : Measurable (fun output : Definition73LocalPhaseTimeOutput d =>
         definition73GrowingHistoryAppend next.val (history, output)) :=
       (measurable_definition73GrowingHistoryAppend next.val).comp
@@ -620,7 +624,7 @@ private def readCollisionSeed (schedule : M.Definition73AtomLinearization)
 private theorem measurable_readCollisionSeed (schedule : M.Definition73AtomLinearization) :
     Measurable (readCollisionSeed (d := d) schedule) := by
   apply Measurable.prodMk measurable_fst
-  exact measurable_pi_lambda _ fun atom =>
+  exact Measurable.of_eval fun atom =>
     (measurable_pi_apply (schedule.indexOf atom.val)).comp measurable_snd
 
 private def restoreCollisionSeed
@@ -696,12 +700,12 @@ private theorem restoreCollisionSeed_read_prefix
       rw [restoreCollisionSeed]
       rw [ih, takePrefix_succ_as_append history count bound]
       by_cases kind : M.atomKind (schedule.atomAt next) = .O
-      · rw [dif_pos kind]
+      · rw [dite_eq_left kind]
         congr 1
         have output := good next kind
         dsimp only [rememberedIncoming] at output
         exact congrArg (fun value => (takePrefix count (by omega) history, value)) output.symm
-      · rw [dif_neg kind]
+      · rw [dite_eq_right kind]
         congr 1
         apply Prod.ext
         · rfl
@@ -1256,7 +1260,7 @@ private theorem measurable_physicalWeightedInput {dimension : ℕ} (source : Mol
     Measurable (physicalWeightedInput source tau root speed rootWeight f remainder V) := by
   have cutoff : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables dimension source.incidence |
       ∀ edge : source.incidence.Edge, ‖(state.1 edge).2‖ ≤ speed} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le (by fun_prop) measurable_const
   have gaussian : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables dimension source.incidence =>
       Real.exp (rootWeight * ‖(state.1 root).2‖ ^ 2)) := by fun_prop

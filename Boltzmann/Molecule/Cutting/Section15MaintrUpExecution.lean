@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
-import Boltzmann.Molecule.Cutting.Section15MacroSweeps
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
+public import Boltzmann.Molecule.Cutting.Section15MacroSweeps
 
 /-!
 # Actual MAINTRUP Option 2 through its final two sides
@@ -17,6 +19,8 @@ the complete actual execution in that context; it does not prove source
 goodness, the quantitative Proposition 15.10, or the general MAINTRDN
 Option 2 statement by merely reversing a control relation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

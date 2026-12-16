@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5InitialGainLocalGraphBound
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainLocalGraphBound
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # The fixed-tail signed graph sum and its actual Penrose forest bound
@@ -16,6 +18,8 @@ This is finite algebra before the normalized tail integral. In particular
 no termwise absolute-value bound over the original graphs is substituted
 for the signed Penrose fiber sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ private theorem mem_support (G : Finset (Sym2 (Vertex (H0 := H0))))
 
 private abbrev Edge (A : Finset (Sym2 (Vertex (H0 := H0)))) := {pair // pair ∈ A}
 
-private noncomputable instance edgeOrder (A : Finset (Sym2 (Vertex (H0 := H0)))) :
+noncomputable instance edgeOrder (A : Finset (Sym2 (Vertex (H0 := H0)))) :
     LinearOrder (Edge A) := (Fintype.equivFin (Edge A)).linearOrder
 
 private def data (A : Finset (Sym2 (Vertex (H0 := H0)))) :
@@ -306,7 +310,7 @@ private theorem signedFiber_abs_le_one (A : Finset (Sym2 (Vertex (H0 := H0))))
   simp only [Finset.prod_const_one, mul_one, sub_self] at factorization
   rw [factorization, abs_mul, abs_pow, abs_neg, abs_one, one_pow, one_mul]
   rw [Finset.abs_prod]
-  exact Finset.prod_le_one (fun _ _ => abs_nonneg _) (fun _ _ => by norm_num)
+  exact Finset.prod_le_one₀ (fun _ _ => abs_nonneg _) (fun _ _ => by norm_num)
 
 /-- The complete signed graph sum is bounded by actual unhit forest
 choices, with coefficient one after the exact Penrose cancellations. -/
@@ -329,19 +333,19 @@ theorem localFullSupportSignedSum_abs_le_unhitCount
           ∑ G ∈ penroseFiber Finset.univ ((specification A).selected F)
             ((specification A).forbidden F), (-1 : ℝ) ^ G.card else 0 := by
       by_cases retained : initialGraphGainSet (rawPairs F.1) = B
-      · rw [if_pos retained]
+      · rw [ite_eq_left retained]
         apply Finset.sum_congr rfl
         intro G member
-        rw [gainSet_constant_on_fiber A loopFree F inRange G member, if_pos retained]
-      · rw [if_neg retained]
+        rw [gainSet_constant_on_fiber A loopFree F inRange G member, ite_eq_left retained]
+      · rw [ite_eq_right retained]
         apply Finset.sum_eq_zero
         intro G member
-        rw [gainSet_constant_on_fiber A loopFree F inRange G member, if_neg retained]
+        rw [gainSet_constant_on_fiber A loopFree F inRange G member, ite_eq_right retained]
     rw [equal]
     by_cases retained : initialGraphGainSet (rawPairs F.1) = B
-    · simp only [if_pos retained]
+    · simp only [ite_eq_left retained]
       exact signedFiber_abs_le_one A F inRange
-    · simp only [if_neg retained, abs_zero, le_refl]
+    · simp only [ite_eq_right retained, abs_zero, le_refl]
   have countIdentity :
       (∑ F ∈ (specification A).range Finset.univ,
         if initialGraphGainSet (rawPairs F.1) = B then (1 : ℝ) else 0) =

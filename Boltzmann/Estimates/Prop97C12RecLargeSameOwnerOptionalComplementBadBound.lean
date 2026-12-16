@@ -1,10 +1,14 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
 
 /-!
 The same supplied original history has exactly the native Four count.
 Keep the literal optional complement and charge its at-most-one Four piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

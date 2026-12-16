@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92FamilyRetainedGaussian
-import Boltzmann.Molecule.ActualMixedNormalFirstGraph
+module
+
+public import Boltzmann.Estimates.Section92FamilyRetainedGaussian
+public import Boltzmann.Molecule.ActualMixedNormalFirstGraph
 
 /-!
 # The same two-family B and Gaussian with all selected normals fixed first
@@ -16,6 +18,8 @@ are unchanged. No Y-domain volume, full legal-word source or uniform I1 rate
 is asserted, and no weighted-source AE assertion is transferred to a bare
 word or fixed-normal fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -152,7 +156,7 @@ theorem naturalFamily_fixedWidth_normal_first_gaussian
       then weighted obs.2 else 0) ≤
     if (parameterProjection selection d theta, obs.2) ∈ graph then upper obs.2 else 0
   by_cases belongs : (parameterProjection selection d theta, obs.2) ∈ graph
-  · rw [if_pos belongs, if_pos belongs]
+  · rw [ite_eq_left belongs, ite_eq_left belongs]
     by_cases vanishes : Q obs.2 = 0
     · simp only [weighted, upper, vanishes, zero_mul, mul_zero, le_refl]
     · have scalar : physical obs.2 *
@@ -166,7 +170,7 @@ theorem naturalFamily_fixedWidth_normal_first_gaussian
         _ ≤ (ENNReal.ofReal B * ENNReal.ofReal (Real.exp (-gamma * energy obs.2))) *
             Q obs.2 := mul_le_mul' scalar le_rfl
         _ = upper obs.2 := by dsimp only [upper]; ac_rfl
-  · simp only [if_neg belongs, mul_zero, le_refl]
+  · simp only [ite_eq_right belongs, mul_zero, le_refl]
 
 end
 

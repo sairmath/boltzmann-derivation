@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.ActualGeneralFreeFullness
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.ActualGeneralFreeFullness
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 # The same Choice1 tally as a literal original Run
@@ -14,6 +16,8 @@ original initial FortyFour geometry. Replay the same tally's literal
 list, retaining the original complement and its zero Four count.
 The native operation witness remains attached to that generating tally.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -149,7 +153,7 @@ private theorem choice_one_literal_original_run
       (fun sa => decide (F.incidence.PieceIsFortyFour sa.1 sa.2)) = 0 := by
     change T.steps.countP (fun sa => decide (F.incidence.PieceIsFortyFour sa.1 sa.2)) = 1 at fortyFour
     rw [split, List.countP_cons] at fortyFour
-    simp only [first, native44, decide_true, if_true] at fortyFour
+    simp only [first, native44, decide_true, ite_true] at fortyFour
     omega
   have nativeTail (sa : Finset F.incidence.Atom × Finset F.incidence.Atom)
       (member : sa ∈ T.steps.tail) :
@@ -339,7 +343,7 @@ private theorem choice_one_literal_original_run
     have cons : R.steps = (Finset.univ, {decode n, decode n'}) :: R.steps.tail := by
       rw [sourceSplit, List.tail_cons, firstRead]
     rw [cons, List.countP_cons]
-    simp only [source44, decide_true, if_true, tailZero]
+    simp only [source44, decide_true, ite_true, tailZero]
   refine ⟨R, ?_, ?_, rfl, exactFour, exactFour.trans four, ?_, source44, sourceCount,
     sourceTail, ?_⟩
   · change state T.start = Finset.univ

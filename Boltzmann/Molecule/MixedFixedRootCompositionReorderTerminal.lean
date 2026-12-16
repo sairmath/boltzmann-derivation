@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderSelected
-import Boltzmann.Molecule.ActualSelectedCTerminalReadback
-import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderSelected
+public import Boltzmann.Molecule.ActualSelectedCTerminalReadback
+public import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The (9.66) reordering, file 6: the selected terminals read back
@@ -35,6 +37,8 @@ velocity at every `F` slot.
 Pointwise conclusions on the graph only: no source identity, no angular AE
 transfer, no copied-boundary or fixed-angle support claim, no Y construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -335,7 +339,7 @@ theorem terminalReadback : TerminalReadbackStatement := by
     have originalKind : data.incidence.atomKind (selectedAtomAt spine index) = .C :=
       kindRead.symm.trans kind
     have collision := factory.2 originalKind
-    rw [if_pos originalKind] at collision
+    rw [ite_eq_left originalKind] at collision
     exact collision
   · intro kind
     have contact := terminal_regularContact_of_allEdge tree d presentations epsilon state regular

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.RootedPenroseRetainedCarrier
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.HardSphere.RootedPenroseRetainedCarrier
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Exact retained and discarded molecule extraction boundary
@@ -18,6 +20,8 @@ The consequences proved below preserve atom-free particle lines, distinguish
 the externally selected roots from intrinsic root lines, and use the exact
 O-atom equivalence carried by the creation trace.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

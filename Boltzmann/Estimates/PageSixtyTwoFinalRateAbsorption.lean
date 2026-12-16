@@ -1,5 +1,7 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
 
 /-!
 # Context-free final five-power absorption
@@ -32,6 +34,8 @@ context family.  It does not invert an aggregate inequality, reconstruct a
 Formulae package, prove Proposition 5.18, or prove the uniform-time Theorem 1
 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

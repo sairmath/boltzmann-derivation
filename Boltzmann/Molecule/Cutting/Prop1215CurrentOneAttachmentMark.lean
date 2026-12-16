@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Option1Run
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
+module
+
+public import Boltzmann.Molecule.Cutting.Option1Run
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoSeedSets
 
 /-!
 # One actual lower attachment supplies a degree-three atom after cleanup
@@ -15,6 +17,8 @@ No current/ambient component equality or nonfullness is assumed. The upper
 classification is not recomputed on T. Actual cleanup positivity, the good
 connection count and prefix/residual assembly remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

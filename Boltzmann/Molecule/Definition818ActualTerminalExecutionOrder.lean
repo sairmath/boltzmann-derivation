@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Mathlib.Data.List.OfFn
 
 /-!
 # The literal terminal enumeration as a finite execution order
@@ -13,6 +15,8 @@ fixed block. Isolated empty-edge components are not filtered out.
 Ordinary-profile formalization. This is the finite ordering needed by dependent
 update operators, not an independence or a source measure theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

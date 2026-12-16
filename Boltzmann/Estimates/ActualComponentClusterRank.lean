@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualAuxiliaryRankDecomposition
-import Boltzmann.Molecule.ComponentRestrictionBondGraph
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
-import Boltzmann.HardSphere.LayerCutRootConditions
-import Boltzmann.Molecule.LayerCutClusterRecollision
-import Boltzmann.Molecule.LayerCutAuxiliaryGraph
+module
+
+public import Boltzmann.Estimates.ActualAuxiliaryRankDecomposition
+public import Boltzmann.Molecule.ComponentRestrictionBondGraph
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
+public import Boltzmann.HardSphere.LayerCutRootConditions
+public import Boltzmann.Molecule.LayerCutClusterRecollision
+public import Boltzmann.Molecule.LayerCutAuxiliaryGraph
 
 /-!
 # The actual rank of each complete component
@@ -24,6 +26,8 @@ physical bounds are constructed by the actual cut, not assumed of its
 original multi-layer source. Empty-line and C-empty carriers are retained.
 The original Gamma cap and terminal uniqueness are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section6ActualTruncationPreviousCorrelationSource
-import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
-import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
-import Boltzmann.HardSphere.Section5GeometricSupportAssembly
-import Boltzmann.HardSphere.Section5GeometricSupportHistory
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.Estimates.Section6ActualTruncationPreviousCorrelationSource
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
+public import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
+public import Boltzmann.HardSphere.Section5GeometricSupportAssembly
+public import Boltzmann.HardSphere.Section5GeometricSupportHistory
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Actual preceding PAPER histories at the same current endpoint
@@ -24,6 +26,8 @@ endpoint; no rooted output is identified with an initial configuration.
 This is the first endpoint input for the positive-layer P6.3 splice, not
 the full splice or a small-rate estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -383,9 +387,9 @@ theorem section6_ae_actualPreviousHistory_everySupportedFiber_originalEndpoint
     (fun label => congrFun literalRoots label), ?_⟩
   funext label
   by_cases member : label.1 ∈ H.1
-  · rw [dif_pos member, literalRoots]
+  · rw [dite_eq_left member, literalRoots]
     rfl
-  · rw [dif_neg member]
+  · rw [dite_eq_right member]
 
 
 /-- The actual fA supplied by the constructed layer specification yields
@@ -556,9 +560,9 @@ theorem section6_ae_actualPreviousHistory_originalEndpoint
     (fun label => congrFun literalRoots label), ?_⟩
   funext label
   by_cases member : label.1 ∈ H.1
-  · rw [dif_pos member, literalRoots]
+  · rw [dite_eq_left member, literalRoots]
     rfl
-  · rw [dif_neg member]
+  · rw [dite_eq_right member]
 
 end
 end Boltzmann.Estimates.Section6ActualPreviousHistoryEndpoint

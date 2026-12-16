@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6InitialGainClassEncoding
-import Boltzmann.Estimates.Section6InitialGainCountingBounds
+module
+
+public import Boltzmann.Estimates.Section6InitialGainClassEncoding
+public import Boltzmann.Estimates.Section6InitialGainCountingBounds
 
 /-!
 # Quantitative counts for the actual gain-preserving source classes
@@ -11,6 +13,8 @@ The universal atom constant and complete-profile exponent remain unchanged;
 no gain is forgotten, no extra gain-size sum is introduced, and no whole-Q
 integral rate is asserted by this counting result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

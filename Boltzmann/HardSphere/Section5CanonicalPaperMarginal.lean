@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5CanonicalFiberMarginal
-import Boltzmann.HardSphere.Section5PaperWeightInputLocality
-import Boltzmann.HardSphere.Section5ActualPaperWeightIntegrability
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalFiberMarginal
+public import Boltzmann.HardSphere.Section5PaperWeightInputLocality
+public import Boltzmann.HardSphere.Section5ActualPaperWeightIntegrability
 
 /-!
 # Complete chronological paper operator outside complementary integration
@@ -9,6 +11,8 @@ The unsigned paper factor has the same original BODY and ordered-contact
 local representative. Joint L1 and the genuine geometric null-image law
 preserve the original raw operator while taking its complementary marginal.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllODeletionTwoTargetActualReductions
-import Boltzmann.Molecule.AllODeletionTwoTargetTrajectory
-import Boltzmann.Molecule.AllODeletionLayerCutPhysicalComparison
+module
+
+public import Boltzmann.Molecule.AllODeletionTwoTargetActualReductions
+public import Boltzmann.Molecule.AllODeletionTwoTargetTrajectory
+public import Boltzmann.Molecule.AllODeletionLayerCutPhysicalComparison
 
 /-!
 # Actual temporal cutting commutes with deletion on original regular states
@@ -16,6 +18,8 @@ are explicit source data. This does not supply a deletion chain where no
 such chain is given, nor identify a Fig. 11 piece with its temporal cut or
 prove the original piece geometric certificate and reverse support glue.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

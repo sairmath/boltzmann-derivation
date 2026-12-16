@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
 
 /-!
 # Exact Galilean covariance and fixed-tuple readback of the nonserial kernel
@@ -30,6 +32,8 @@ every offset:
 
 No source law, density identity, fiber law or estimate is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ theorem weightedReadoutKernel_eq_zero_of_not_measurable (μ : Measure Ω) [SFini
     unfold weightedReadoutKernel
     rw [Kernel.withDensity_of_not_measurable _ hw, Kernel.prod_zero]
     ext1 a
-    rw [Kernel.map_apply _ hr, Kernel.zero_apply, Measure.map_zero, Kernel.zero_apply]
+    rw [Kernel.map_apply _ hr, zero_apply, Measure.map_zero, zero_apply]
   · unfold weightedReadoutKernel
     exact Kernel.map_of_not_measurable _ hr
 
@@ -84,7 +88,7 @@ theorem weightedReadoutKernel_apply_eq_zero (μ : Measure Ω) [SFinite μ]
     by_cases hw : weight x ω = 0
     · rw [hw, zero_mul]
     · rw [Set.indicator_of_notMem (avoid ω hw), mul_zero]
-  · rw [weightedReadoutKernel_eq_zero_of_not_measurable μ weight readout h, Kernel.zero_apply,
+  · rw [weightedReadoutKernel_eq_zero_of_not_measurable μ weight readout h, zero_apply,
       Measure.coe_zero, Pi.zero_apply]
 
 /-- Pointwise covariance of the weight and the readout gives covariance of the
@@ -109,8 +113,8 @@ theorem weightedReadoutKernel_map (μ : Measure Ω) [SFinite μ] (weight : α �
     refine lintegral_congr fun ω => ?_
     rw [sameWeight, shifted]
     rfl
-  · rw [weightedReadoutKernel_eq_zero_of_not_measurable μ weight readout h, Kernel.zero_apply,
-      Kernel.zero_apply, Measure.map_zero]
+  · rw [weightedReadoutKernel_eq_zero_of_not_measurable μ weight readout h, zero_apply,
+      zero_apply, Measure.map_zero]
 
 end Generic
 
@@ -253,7 +257,7 @@ theorem stateShift_mem_branch (g : NonserialGeometry L lwf) (n0 : CollisionNorma
     (choice : Bool × Bool) (offset : PhasePoint d)
     (state : Definition73AllEdgeRealAssociatedVariables d L.incidence) :
     stateShift offset state ∈ g.branch n0 choice ↔ state ∈ g.branch n0 choice := by
-  simp only [branch, rawHemisphereBranch, Set.mem_setOf_eq, stateShift, Prod.snd_add,
+  simp only [branch, rawHemisphereBranch, Set.mem_ofPred_eq, stateShift, Prod.snd_add,
     add_sub_add_right_eq_sub]
 
 theorem choiceKernel_shift (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)
@@ -272,8 +276,8 @@ theorem kernelAt_shift (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)
     g.kernelAt d epsilon n0 (pair.1 + offset, pair.2 + offset) =
       (g.kernelAt d epsilon n0 pair).map (stateShift offset) := by
   unfold kernelAt
-  rw [Kernel.add_apply, Kernel.add_apply, Kernel.add_apply, Kernel.add_apply, Kernel.add_apply,
-    Kernel.add_apply, g.choiceKernel_shift, g.choiceKernel_shift, g.choiceKernel_shift,
+  rw [add_apply, add_apply, add_apply, add_apply, add_apply,
+    add_apply, g.choiceKernel_shift, g.choiceKernel_shift, g.choiceKernel_shift,
     g.choiceKernel_shift, Measure.map_add _ _ (measurable_stateShift offset),
     Measure.map_add _ _ (measurable_stateShift offset),
     Measure.map_add _ _ (measurable_stateShift offset)]
@@ -287,7 +291,7 @@ theorem kernel_shift (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)
   by_cases h : Nonempty (CollisionNormal d)
   · rw [g.kernel_eq_kernelAt d epsilon h]
     exact g.kernelAt_shift d epsilon _ offset (t, beta)
-  · rw [g.kernel_of_isEmpty d epsilon h, Kernel.zero_apply, Kernel.zero_apply, Measure.map_zero]
+  · rw [g.kernel_of_isEmpty d epsilon h, zero_apply, zero_apply, Measure.map_zero]
 
 /-- **Exact Galilean covariance, integrated**, for every test. -/
 theorem lintegral_kernel_shift (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)
@@ -352,10 +356,8 @@ theorem kernel_restrict_ne (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : �
   by_cases h : Nonempty (CollisionNormal d)
   · rw [g.kernel_eq_kernelAt d epsilon h]
     unfold kernelAt
-    rw [Kernel.add_apply, Kernel.add_apply, Kernel.add_apply, Measure.add_apply,
-      Measure.add_apply, Measure.add_apply, g.choiceKernel_restrict_ne, g.choiceKernel_restrict_ne,
-      g.choiceKernel_restrict_ne, g.choiceKernel_restrict_ne, add_zero, add_zero]
-  · rw [g.kernel_of_isEmpty d epsilon h, Kernel.zero_apply, Measure.coe_zero, Pi.zero_apply]
+    simp only [add_apply, Measure.add_apply, g.choiceKernel_restrict_ne, add_zero]
+  · rw [g.kernel_of_isEmpty d epsilon h, zero_apply, Measure.coe_zero, Pi.zero_apply]
 
 theorem ae_restrict_eq (g : NonserialGeometry L lwf) (d : ℕ) (epsilon : ℝ)
     (pair : PhasePoint d × PhasePoint d) :

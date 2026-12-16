@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
-import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputKernelComposition
+public import Boltzmann.Molecule.Definition814GeneralCutRegularKernelReconstruction
 
 /-!
 # Exact original raw-state recovery from both actual cut outputs
@@ -15,6 +17,8 @@ regular-contact support. It transports the SAME arbitrary original test
 to a test on the two actual outputs. It is not a source-measure identity,
 an independent source normalization or the printed bottom-anchor bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,7 +50,7 @@ private def wholeState (pair : (State (Out true)) × (State (Out false))) : Stat
 private theorem measurable_wholeState :
     Measurable (wholeState data wellFormed selection d) := by
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     cases split : (generalCutOutputEdgeSumEquiv data wellFormed selection).symm edge with
     | inl free =>
@@ -55,7 +59,7 @@ private theorem measurable_wholeState :
     | inr fixed =>
       simp only [Sum.elim_inr]
       exact (measurable_pi_apply fixed).comp measurable_snd.fst
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro atom
     cases split : (generalCutOutputAtomSumEquiv data wellFormed selection).symm atom with
     | inl free =>

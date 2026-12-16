@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedRawRecovery
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedRawRecovery
 
 /-!
 # Endpoint identity under retained fixed-end marks
@@ -20,6 +22,8 @@ all link identities, and the derived particle-line pairs. No source-piece
 endpoint data, layer data, full molecule certificate, label correspondence,
 physical support or weighted equation-(5.88) identity is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

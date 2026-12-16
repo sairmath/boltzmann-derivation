@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CanonicalAtomOrder
-import Boltzmann.Molecule.Section14RootedPortRigidity
+module
+
+public import Boltzmann.Molecule.Section14CanonicalAtomOrder
+public import Boltzmann.Molecule.Section14RootedPortRigidity
 
 /-!
 # Proposition 14.2: coherent original coordinates in one shape representative
@@ -10,6 +12,8 @@ port maps commute with every original labeled isomorphism: the choice of
 isomorphism disappears by proved carrier rigidity. This supplies literal
 coordinate alignment for schedules and ordered branch presentations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

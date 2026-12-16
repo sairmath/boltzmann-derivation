@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15SelectedTimeDisjointContactNullity
-import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+module
+
+public import Boltzmann.Molecule.Section15SelectedTimeDisjointContactNullity
+public import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
 
 /-!
 # A single full-volume set excludes every OTHER contact at every word frontier
@@ -15,6 +17,8 @@ presume a distribution, a governing rule, a trajectory selection or any
 measurability of the physical flow. It is the geometric input needed to
 avoid applying an E-only collision trigger to ignored modified contacts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

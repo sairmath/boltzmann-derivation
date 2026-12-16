@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeClassify
-import Boltzmann.Estimates.Section15QuantitativeTreeTopMolecule
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Cutting.Section15CombinedProfiles
-import Boltzmann.Molecule.ActualSplittingOperationTree
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeClassify
+public import Boltzmann.Estimates.Section15QuantitativeTreeTopMolecule
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Cutting.Section15CombinedProfiles
+public import Boltzmann.Molecule.ActualSplittingOperationTree
 
 /-!
 # Section 15 trees: the profile splitting of the DOWN sequence
@@ -38,6 +40,8 @@ Nonclaims: no word, tree, classification, count or estimate is produced here,
 Proposition 15.1 is not applied, and nothing about Proposition 6.3 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -148,7 +152,7 @@ theorem mem_timeDomain (input : QualifiedSourceInput S family d epsilon)
   by_contra hnot
   apply hx.1
   unfold QualifiedSourceInput.originalPlusQ
-  rw [if_neg hnot, mul_zero]
+  rw [ite_eq_right hnot, mul_zero]
 
 /-- **On the support a parent is strictly later than its child.** -/
 theorem time_lt_of_parent (input : QualifiedSourceInput S family d epsilon)

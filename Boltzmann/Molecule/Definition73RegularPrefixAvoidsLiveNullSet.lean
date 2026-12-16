@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularPrefixDirac
-import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
+module
+
+public import Boltzmann.Molecule.Definition73RegularPrefixDirac
+public import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
 
 /-!
 # Every regular prefix avoids ordinary live null sets at almost every bottom
@@ -22,6 +24,8 @@ Positive dimension and radius are precisely the actual live domination
 hypotheses. There is no future regularity, whole domain D, time order or
 injectivity, physical reduction, prescribed dynamics or grazing assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

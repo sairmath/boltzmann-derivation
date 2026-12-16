@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AllocatedComponentQualification
+module
+
+public import Boltzmann.HardSphere.Definition514AllocatedComponentQualification
 
 /-!
 # Every actual allocated retained root is canonically residual
@@ -15,6 +17,8 @@ either alternative of the actual root-descent condition.  Equality of
 line identities remains a separate case, so atom-free marked roots are
 included without an invented connectivity witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

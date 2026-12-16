@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
-import Boltzmann.Statistical.ConfigurationAppend
+module
+
+public import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
+public import Boltzmann.Statistical.ConfigurationAppend
 
 /-!
 # One initial null exceptional set for all physical relabelings
@@ -12,6 +14,8 @@ of preimages under all permutations is explicitly proved null, and its
 complement is invariant under every physical relabeling. No time-indexed
 union or pointwise assertion at exceptional inputs is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

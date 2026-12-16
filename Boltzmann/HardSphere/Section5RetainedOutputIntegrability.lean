@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
-import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalOutputIntegrability
+public import Boltzmann.HardSphere.Section5ActualRetainedMarginalExpansion
 
 /-!
 # Actual regular retained output is L1 from original input L1
@@ -9,6 +11,8 @@ the canonical geometric output theorem. The unchanged full complementary
 T operator is L1 by its actual subset law. Consequently every complete
 regular retained term is L1, including the full regular quotient carrier.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -74,9 +78,9 @@ theorem integrable_actualRetainedComplementRegularTerm (two : 2 ≤ parameters.L
   by_cases regular : actualRealizedPairIsRegular two pair
   · have complement := (integrable_integral_actualSubsetOperator (discardedCanonicalCMolecule split).particleSet
       hd positive parameters.Lambda parameters.Gamma (by omega : 1 ≤ parameters.Lambda) tau.1 density inputL1).1
-    simp only [dif_pos regular]
+    simp only [dite_eq_left regular]
     exact integrable_retainedActualPenroseOperator hd positive tau split regular _ complement
-  · simp only [dif_neg regular]
+  · simp only [dite_eq_right regular]
     exact integrable_zero _ _ _
 
 omit split in

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderFirstEvent
-import Mathlib.Topology.Compactness.SigmaCompact
+module
+
+public import Boltzmann.HardSphere.AlexanderFirstEvent
+public import Mathlib.Topology.Compactness.SigmaCompact
 
 /-!
 # Topology of Alexander's actual linear first-event bad sets
@@ -17,6 +19,8 @@ collision-selection premise is needed for these topological facts. This
 module does not assert that the real-time existential sets are closed,
 nor that a full invariant physical carrier is residual.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ theorem isClosed_configurationContactBoundary (d N : ℕ) (epsilon : ℝ) :
         {Z : Boltzmann.Configuration d N |
           dist (Boltzmann.position (Z i)) (Boltzmann.position (Z j)) = epsilon} := by
     ext Z
-    simp only [configurationContactBoundary, mem_setOf_eq, mem_iUnion]
+    simp only [configurationContactBoundary, mem_ofPred_eq, mem_iUnion]
   rw [carrier]
   apply isClosed_iUnion_of_finite
   intro i
@@ -91,7 +95,7 @@ theorem isSigmaCompact_linearMultipleContactInitialSet
             LinearContactAt epsilon (Z i) (Z j) t ∧
               LinearContactAt epsilon (Z k) (Z l) t} := by
     ext Z
-    simp only [linearMultipleContactInitialSet, mem_setOf_eq, mem_iUnion]
+    simp only [linearMultipleContactInitialSet, mem_ofPred_eq, mem_iUnion]
   rw [carrier]
   apply isSigmaCompact_iUnion
   intro i
@@ -126,7 +130,7 @@ theorem isSigmaCompact_linearMultipleContactInitialSet
             LinearContactAt epsilon (Z i) (Z j) t ∧
               LinearContactAt epsilon (Z k) (Z l) t} = ∅ := by
       ext Z
-      simp only [mem_setOf_eq, mem_empty_iff_false, iff_false]
+      simp only [mem_ofPred_eq, mem_empty_iff_false, iff_false]
       exact fun member => valid ⟨member.1, member.2.1, member.2.2.1⟩
     rw [empty]
     exact isSigmaCompact_empty
@@ -145,7 +149,7 @@ theorem isSigmaCompact_linearGrazingInitialSet
             inner ℝ (((Z i).1 - (Z j).1) + t • ((Z i).2 - (Z j).2))
               ((Z i).2 - (Z j).2) = 0} := by
     ext Z
-    simp only [linearGrazingInitialSet, mem_setOf_eq, mem_iUnion]
+    simp only [linearGrazingInitialSet, mem_ofPred_eq, mem_iUnion]
   rw [carrier]
   apply isSigmaCompact_iUnion
   intro i
@@ -174,7 +178,7 @@ theorem isSigmaCompact_linearGrazingInitialSet
             inner ℝ (((Z i).1 - (Z j).1) + t • ((Z i).2 - (Z j).2))
               ((Z i).2 - (Z j).2) = 0} = ∅ := by
       ext Z
-      simp only [mem_setOf_eq, mem_empty_iff_false, iff_false]
+      simp only [mem_ofPred_eq, mem_empty_iff_false, iff_false]
       exact fun member => distinct member.1
     rw [empty]
     exact isSigmaCompact_empty

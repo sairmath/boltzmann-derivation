@@ -1,5 +1,7 @@
-import Boltzmann.Main.TimeJointDuhamelRepresentative
-import Boltzmann.Estimates.PointwiseCandidateDuhamel
+module
+
+public import Boltzmann.Main.TimeJointDuhamelRepresentative
+public import Boltzmann.Estimates.PointwiseCandidateDuhamel
 
 /-!
 # Original-source candidates with pointwise Duhamel time integrability
@@ -23,6 +25,8 @@ are retained. The identity itself is not upgraded to every velocity or
 every phase point. No original exceptional values, candidate classical
 equation, outside-interval dynamics, or ordinary Bol-norm claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

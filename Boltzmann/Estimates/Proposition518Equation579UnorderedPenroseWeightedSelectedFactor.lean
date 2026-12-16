@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors
-import Boltzmann.Molecule.InitialLinkBoundaryConvention
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors
+public import Boltzmann.Molecule.InitialLinkBoundaryConvention
 
 /-!
 # Weighted selected factor for the concrete unordered Penrose output
@@ -41,6 +43,8 @@ subsets.  No individual cumulant identity, full signed equation (5.79),
 measurability or integral estimate, Proposition 5.18 bound, `B0` estimate,
 epsilon threshold, zero-time estimate, or Theorem 1 conclusion is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 
@@ -230,7 +234,7 @@ theorem equation579UnorderedPenroseSelectedCloseProduct_ae_le_weightedSelectedFa
       (d := d) H1 F (fun _ ↦ .near) boundary hepsilon
   filter_upwards [hae] with z hz
   rw [← hz, ← Finset.prod_attach]
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro edge _
     by_cases hclose : equation579UnorderedPenroseCloseEvent z epsilon edge.1
     · simp [penroseEventIndicator, hclose]

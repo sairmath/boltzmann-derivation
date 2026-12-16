@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
-import Boltzmann.HardSphere.PerpendicularVelocityVolume
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+public import Boltzmann.HardSphere.PerpendicularVelocityVolume
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original cross-velocity gain at an actual fixed top
@@ -34,6 +36,8 @@ law, readback, finite-source mass, L1 or ambient-AE trace is assumed.
 Other pairs, logarithmic/own-norm consumers, unrestricted Delta and full
 Proposition9.2/Section6 closure remain outside this elementary estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -282,7 +286,7 @@ theorem retainedFixedTop_bound_of_original_cross_velocity_support
           _ = 2 * R := (two_mul R).symm
       have member : v₂ ∈ region omega := ⟨speed₂, close⟩
       rw [show box time omega v₂ = C by
-        simp only [box, if_pos ht, if_pos member]]
+        simp only [box, ite_eq_left ht, ite_eq_left member]]
       calc
         _ ≤ ENNReal.ofReal (2 * R) * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)
@@ -292,14 +296,14 @@ theorem retainedFixedTop_bound_of_original_cross_velocity_support
       (∫⁻ v₂ : Velocity d, box time omega v₂ ∂volume) ≤
         if time ∈ window then C * V else 0 := by
     by_cases ht : time ∈ window
-    · simp only [box, if_pos ht]
+    · simp only [box, ite_eq_left ht]
       calc
         _ = C * volume (region omega) := by
           simpa only [Set.indicator_apply] using
             lintegral_indicator_const (μ := (volume : Measure (Velocity d)))
               (region_measurable omega) C
         _ ≤ C * V := mul_le_mul' le_rfl (region_volume omega)
-    · simp only [box, if_neg ht, lintegral_zero]
+    · simp only [box, ite_eq_right ht, lintegral_zero]
       exact le_rfl
   let K : ℝ≥0∞ := C * volume (Set.Icc a b) *
     HardSphere.collisionSphereMeasure d Set.univ * V

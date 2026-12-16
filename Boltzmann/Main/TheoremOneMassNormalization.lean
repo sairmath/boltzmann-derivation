@@ -1,5 +1,7 @@
-import Boltzmann.Main.TheoremOneClassicalStatement
-import Boltzmann.Estimates.IntervalMassPropagation
+module
+
+public import Boltzmann.Main.TheoremOneClassicalStatement
+public import Boltzmann.Estimates.IntervalMassPropagation
 
 /-!
 # Mass normalization from the repaired Theorem-1 inputs
@@ -20,6 +22,8 @@ No gradient hypothesis or original-flow certificate is needed for these
 normalizations. No correlation convergence estimate, solution-class
 equivalence, or proof of the full Theorem 1 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

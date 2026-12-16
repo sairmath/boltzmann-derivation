@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudComplete
 
 /-!
 # Geometric consequences of the literal MAINUD local traces
@@ -9,6 +11,8 @@ MAINUD cycle removes exactly its selected upper atom and no other upper
 atom. These facts let the fixed-focus MONO argument apply directly to all
 recorded cycles when classifying the complete execution's 33 pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

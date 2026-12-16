@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
-import Boltzmann.Molecule.Definition812GeneralCutAnchors
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+public import Boltzmann.Molecule.Definition812GeneralCutAnchors
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
 
 /-!
 # Literal free-end birth through an actual cut tree
@@ -22,6 +24,8 @@ empty integrated coordinates remain; the free ends classified here are
 explicitly nonempty rather than the freeEndEdges set that also includes
 isolated empty ends.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

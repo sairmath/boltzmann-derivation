@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
-import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
+module
+
+public import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
+public import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
 
 /-!
 # Recovering an actual reduction's trajectory on its original local window
@@ -35,6 +37,8 @@ edge identities and boundary times are retained. No equality outside the
 window, prescribed-dynamics identity, shortened-prefix convention,
 input-sign identification or Proposition 7.5 indicator claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

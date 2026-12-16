@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyNativeCutTree
 
 /-!
 # The same Choice1 head and its actual fixed normal continuation
@@ -15,6 +17,8 @@ input. This theorem constructs the tree and its shapes, not a mixed
 terminal source identity or an epsilon-normalized rest estimate. Those
 remain necessary consumers of this exact tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -141,7 +145,7 @@ theorem q1217_actual_choice_one_normal_rest_tree
       (fun sa => decide (data.incidence.PieceIsFortyFour sa.1 sa.2)) = 0 := by
     change T.steps.countP (fun sa => decide (data.incidence.PieceIsFortyFour sa.1 sa.2)) = 1 at one44
     rw [split, List.countP_cons] at one44
-    simp only [first, A, headShape, decide_true, if_true] at one44
+    simp only [first, A, headShape, decide_true, ite_true] at one44
     omega
   have noFour (sa : Finset data.incidence.Atom × Finset data.incidence.Atom)
       (member : sa ∈ T.steps.tail) : ¬ data.incidence.PieceIsFour sa.1 sa.2 := by

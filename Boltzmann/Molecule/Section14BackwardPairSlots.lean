@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardPairAngular
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Section14BackwardPairAngular
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # Section 14: either original top slot can be the anchored branch
@@ -10,6 +12,8 @@ slot zero while swapping the recovered ordered output back. The original
 presentation, signed time, kernel and arbitrary joint test are retained.
 The resulting angular formula applies to both actual slot orientations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

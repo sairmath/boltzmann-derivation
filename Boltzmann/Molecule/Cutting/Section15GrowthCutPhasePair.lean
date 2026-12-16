@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseDegree
 
 /-!
 # Forced original-identity pair in the ordered growth phase
@@ -10,6 +12,8 @@ initial degree loss, while its two actual final activation bonds would
 force degree at most two if it survived. Thus a real recorded pair occurs.
 No terminal removal or pair count is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem Section15OneBondGrowth.cutPhase_surviving_partner
           ((Finset.univ \ C) \ {n, m}) rest
         have member : m ∈ ((Finset.univ \ C) \ {n, m}) := sub (by
           simpa only [section15GrowthCutPhase, section15GrowthCutAction,
-            if_pos pair, ToyMainAction.atoms] using survives)
+            ite_eq_left pair, ToyMainAction.atoms] using survives)
         exact (Finset.mem_sdiff.mp member).2 (by simp)
       have nextState : (Finset.univ \ C) \ {n} = Finset.univ \ insert n C := by
         ext a
@@ -85,10 +89,10 @@ theorem Section15OneBondGrowth.cutPhase_surviving_partner
       have nextSurvives : m ∈ (M.section15GrowthCutPhase m
           (Finset.univ \ insert n C) rest).2 := by
         simpa only [section15GrowthCutPhase, section15GrowthCutAction,
-          if_neg notPair, ToyMainAction.atoms, nextState] using survives
+          ite_eq_right notPair, ToyMainAction.atoms, nextState] using survives
       have result := ih outside nextLower nextSurvives
       simpa only [section15GrowthCutPhase, section15GrowthCutAction,
-        if_neg notPair, ToyMainAction.atoms, nextState] using result
+        ite_eq_right notPair, ToyMainAction.atoms, nextState] using result
 
 /-- Saturation and genuine two-bond activation force the actual phase to
 remove its distinguished atom. This uses original fullness only for the
@@ -128,18 +132,18 @@ private theorem exists_pair_of_missing (m : M.Atom) (S : Finset M.Atom)
   | cons n rest ih =>
       by_cases pair : m ∈ S ∧ M.BondAdjacent n m ∧ M.degreeIn S m = 3
       · refine ⟨(S, .upperPair n m), ?_, n, rfl⟩
-        simp only [section15GrowthCutPhase, section15GrowthCutAction, if_pos pair]
+        simp only [section15GrowthCutPhase, section15GrowthCutAction, ite_eq_left pair]
         exact List.mem_cons_self
       · have different : m ≠ n := fun equal => notListed (List.mem_cons.mpr (Or.inl equal))
         have nextLive : m ∈ S \ {n} := by simp [live, different]
         have nextMissing : m ∉ (M.section15GrowthCutPhase m (S \ {n}) rest).2 := by
           simpa only [section15GrowthCutPhase, section15GrowthCutAction,
-            if_neg pair, ToyMainAction.atoms] using missing
+            ite_eq_right pair, ToyMainAction.atoms] using missing
         obtain ⟨entry, member, k, equal⟩ := ih (S \ {n})
           (fun h => notListed (List.mem_cons_of_mem n h)) nextLive nextMissing
         refine ⟨entry, ?_, k, equal⟩
         simpa only [section15GrowthCutPhase, section15GrowthCutAction,
-          if_neg pair, ToyMainAction.atoms] using List.mem_cons_of_mem (S, .upperSingle n) member
+          ite_eq_right pair, ToyMainAction.atoms] using List.mem_cons_of_mem (S, .upperSingle n) member
 
 /-- The printed pair occurs in the actual recorded cutting trace, not in
 an alternative execution or a list assumed to have a positive pair count. -/

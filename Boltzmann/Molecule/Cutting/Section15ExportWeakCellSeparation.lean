@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodness
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSeparation
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodness
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreShapes
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSeparation
 
 /-!
 # Section 15 exports: the (9.23) gaps of the MAINTR `{33B}` pieces on the weak cell
@@ -41,6 +43,8 @@ Nonclaims: everything here is stated on the original incidence and the
 original weak cell. The transport to the actual cut outputs through their
 composed readers is not treated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

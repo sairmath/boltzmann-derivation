@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCaseOneWeightAbsorption
-import Mathlib.Data.ENNReal.Inv
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCaseOneWeightAbsorption
+public import Mathlib.Data.ENNReal.Inv
 
 /-!
 # The literal native opposed C/C weight in nonnegative integrals
@@ -14,6 +16,8 @@ No rounded exponent or arbitrary supplied majorant replaces that weight.
 The three lower bounds must subsequently be obtained from the SAME
 original supported test; this lemma alone is not the integral gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

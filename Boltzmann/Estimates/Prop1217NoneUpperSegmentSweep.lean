@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217NoneUpperSweep
-import Boltzmann.Estimates.Prop1215ActualSpanningSegmentSweep
+module
+
+public import Boltzmann.Estimates.Prop1217NoneUpperSweep
+public import Boltzmann.Estimates.Prop1215ActualSpanningSegmentSweep
 
 /-!
 # Upper-only deletion preserves the original none-Y segments
@@ -9,6 +11,8 @@ chosen upper degree-two atom. Actual thin order, the serial O partner,
 and the C fixed-port count prove this directly. Induction follows the
 same upper-only trace, retaining all strict-lower atoms and their ports.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

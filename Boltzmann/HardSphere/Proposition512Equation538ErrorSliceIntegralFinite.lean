@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalErrorIntegralTsum
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalErrorIntegralTsum
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
 
 /-!
 # The error slice-integral boundary from termwise integrability alone
@@ -17,6 +19,8 @@ genuine analytic input.
 
 This is a removal of two hypotheses, not a change of shape.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateMissing
-import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
-import Boltzmann.Molecule.Cutting.ToyPathIsolatedDescent
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateMissing
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
+public import Boltzmann.Molecule.Cutting.ToyPathIsolatedDescent
 
 /-!
 # Original closed-prefix root witnesses for the two extra path lines
@@ -11,6 +13,8 @@ lower atom, transported through the native union and candidate maps. Bottom
 root descent is lifted pointwise from the first source piece; no crossing
 cardinality equality is used to produce an individual connection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomBottomCarriers
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Original ALL-fixed volume and the actual retained-bottom source
@@ -22,6 +24,8 @@ unique-bond, atom-kind nor positive-radius assumptions are needed here.
 This is the actual regular retained-bottom construction, not a physical
 Delta identification or an assertion about other fixed orientations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

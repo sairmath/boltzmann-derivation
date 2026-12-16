@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ODeletionEndTransport
-import Boltzmann.Molecule.ODeletionReplacementArity
+module
+
+public import Boltzmann.Molecule.ODeletionEndTransport
+public import Boltzmann.Molecule.ODeletionReplacementArity
 
 /-!
 # Line paths for raw O-deletion targets
@@ -14,6 +16,8 @@ The contraction records literal edge and atom lists.  This makes edge and atom
 nodup, exact target edge fibers, and chosen endpoint compatibility explicit;
 no target well-formedness assumption is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

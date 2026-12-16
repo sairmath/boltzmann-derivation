@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateBranchGeneric
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateDomination
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAssembly
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
-import Boltzmann.Molecule.ActualProjectedClockDomain
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateBranchGeneric
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateDomination
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateAssembly
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFar
+public import Boltzmann.Molecule.ActualProjectedClockDomain
 
 /-!
 # Three frozen sub-statements of the per-piece (14.28) assembly (node B5)
@@ -25,6 +27,8 @@ assembly `section14PieceBound_of_spine`:
   with the constants chosen in the binder order of `Section14PieceBoundStatement`
   and with the leaf thresholds (near-event and tube) implied by the threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

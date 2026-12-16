@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedParameterizedStates
+module
+
+public import Boltzmann.Molecule.ActualNestedParameterizedStates
 
 /-!
 # Parameterized mixed-fixed outputs in the original common-profile pairing
@@ -19,6 +21,8 @@ physical Q_M domination or the full legal-operation sequence.
 
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

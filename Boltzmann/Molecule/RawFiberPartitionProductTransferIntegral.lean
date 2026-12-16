@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Exact raw transfer with an unchanged complementary coordinate
@@ -10,6 +12,8 @@ measure laws are transported explicitly. Applying the existing raw-fiber
 integral theorem then covers arbitrary coupled signed L1 densities, with
 no tensor-product restriction or exchange of unproved integrals.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

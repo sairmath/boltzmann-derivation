@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAEPiecewiseLiouville
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAEPiecewiseLiouville
 
 /-!
 # Proposition 4.5(3): the flow and transport semigroup laws
@@ -22,6 +24,8 @@ The uniqueness clause is supplied by `ofWellDefinedAE'`, which builds a
 realization from Remark 3.16's almost-everywhere well-definedness with the
 non-unique points placed in the exceptional set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

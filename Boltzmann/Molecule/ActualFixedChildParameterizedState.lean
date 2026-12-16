@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedParameterizedStates
+module
+
+public import Boltzmann.Molecule.ActualNestedParameterizedStates
 
 /-!
 # The fixed child's inherited parameters retain the parent-free anchors
@@ -11,6 +13,8 @@ No boundary alignment, source, diagonal or every-fixed classical law is
 assumed. This pointwise reader serves the fixed-child source/profile
 consumer; the existing epsilon and clock laws are not rederived here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,11 @@
-import Boltzmann.Main.BlueprintActualCoveredTerminalProducerConstruction
-import Boltzmann.Main.BlueprintActualCoveredProposition62FromCandidateRates
-import Boltzmann.Main.BlueprintActualTerminalContext
-import Boltzmann.Main.BlueprintActualZeroTimeRate
-import Boltzmann.Main.MaxwellianAEInvariance
-import Boltzmann.Statistical.ComparisonDensityAEInvariance
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredTerminalProducerConstruction
+public import Boltzmann.Main.BlueprintActualCoveredProposition62FromCandidateRates
+public import Boltzmann.Main.BlueprintActualTerminalContext
+public import Boltzmann.Main.BlueprintActualZeroTimeRate
+public import Boltzmann.Main.MaxwellianAEInvariance
+public import Boltzmann.Statistical.ComparisonDensityAEInvariance
 
 /-!
 # Covered Theorem 1 assembly from the three named producers (D3)
@@ -38,6 +40,8 @@ positive-time context constructor and the same-representative standing
 package are reused directly. The scale selection is the legacy one
 (`L = ceil T + 2`, `tauMax = (ceil T + 1)/(ceil T + 2) < 1`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinTraceGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
-import Boltzmann.Molecule.Cutting.Prop1215InnerTraceComponentCounts
-import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinTraceGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
+public import Boltzmann.Molecule.Cutting.Prop1215InnerTraceComponentCounts
+public import Boltzmann.Molecule.Cutting.Prop1218SurvivorOriginalReduction
 
 /-!
 # Original thin N generates the canonical actual cleanup and its source bounds
@@ -13,6 +15,8 @@ cleanup. Preserve the exact append, original outside/isolated Four budget,
 strong current lower alternative, original native-band G bound and all Y.
 This supplies actual source structure without assuming terminal Reduction 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

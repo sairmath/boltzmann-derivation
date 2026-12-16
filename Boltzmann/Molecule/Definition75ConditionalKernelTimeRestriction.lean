@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition75ConditionalKernelCarrier
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Proposition 7.5: exact time restrictions of the conditional kernel
@@ -24,6 +26,8 @@ mass; the time restriction itself may remove mass. No
 strict/closed-domain replacement, global Delta distribution, physical
 indicator identity or complete Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

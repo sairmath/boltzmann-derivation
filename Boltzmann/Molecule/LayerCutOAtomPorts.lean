@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # Actual temporal-cut O-atoms and complete bottom-port pairs
@@ -15,6 +17,8 @@ pages 31--32; and the layer merge around (5.88), pages 57--58, of the
 locked arXiv:2408.07818v3 paper. This is a structural carrier bridge,
 not a qualification or full equation-(5.88) theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

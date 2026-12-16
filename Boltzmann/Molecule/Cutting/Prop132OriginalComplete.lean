@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Prop132Postprocessing
-import Boltzmann.Molecule.Cutting.Prop132Preprocessing
-import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132Postprocessing
+public import Boltzmann.Molecule.Cutting.Prop132Preprocessing
+public import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerRun
 
 /-!
 # The complete original 2CONNUP execution and its Four budget
@@ -12,6 +14,8 @@ are concatenated into the same complete tally. Every forbidden output
 count vanishes and Four is bounded by actual |L0| plus original full upper
 components. The separate 33A lower charge (13.3) is not assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

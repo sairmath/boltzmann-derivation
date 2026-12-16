@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
-import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
-import Boltzmann.Estimates.SpatialEssentialTimeLSC
+module
+
+public import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
+public import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
+public import Boltzmann.Estimates.SpatialEssentialTimeLSC
 
 /-!
 # Actual local Duhamel evolution bounded by dyadic spatial-essential cells
@@ -27,6 +29,8 @@ comparisons are extended, require no finite norm or desired evolution bound,
 and do not identify spatial essential suprema with ordinary suprema.
 The physical time carrier and the zero-target/singleton cases are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

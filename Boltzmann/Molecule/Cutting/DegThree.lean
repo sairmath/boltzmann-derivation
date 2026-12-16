@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # Remark 8.7(ii): a degree-3 atom has one live direction
@@ -15,6 +17,8 @@ C-fixed end on the opposite side.  Both are proved here: a degree-3 atom has at
 most one bottom port and at most one top port whose maximal ov-segment is intact
 and carries another atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

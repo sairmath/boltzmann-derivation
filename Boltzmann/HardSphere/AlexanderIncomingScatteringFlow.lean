@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingScatteringProjection
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeNullImages
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingScatteringProjection
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeNullImages
 
 /-!
 # Exact Borel, volume-preserving raw flow on the closed-null complement
@@ -10,6 +12,8 @@ with the genuine Borel embedding into the quotient, not by an AE alteration.
 The existing AE ambient-volume identity then gives exact preservation of the
 existing regular-subtype measure by injective inclusion and measure maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

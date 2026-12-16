@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Definition514MarkedComponentFamilyRelabeling
-import Boltzmann.HardSphere.Definition514CanonicalEquation569Factorization
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Boltzmann.HardSphere.Definition514AssociatedEpsilonIntegralFactorization
-import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedComponentFamilyRelabeling
+public import Boltzmann.HardSphere.Definition514CanonicalEquation569Factorization
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Boltzmann.HardSphere.Definition514AssociatedEpsilonIntegralFactorization
+public import Boltzmann.HardSphere.Definition514CoherentCumulantNormalization
 
 /-!
 # Canonical marked Penrose-weight factorization boundary
@@ -23,6 +25,8 @@ equation-(5.59) analytic theorem; it is not inferred from the aggregate
 class identities and it does not claim equation (5.61), Proposition 5.16,
 or an inverse ambient assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -183,7 +187,6 @@ theorem definition514CanonicalMarkedComponentEquation542Input_some_eq_tensor
         fA (z line.val) := by
   simp [definition514CanonicalMarkedComponentEquation542Input,
     definition514MarkedEquation542Input, cumulant.value_empty]
-  rfl
 
 /-! ## Exact component root/nonroot carriers -/
 
@@ -686,6 +689,15 @@ theorem definition514CanonicalMarkedEquation560_fixedRoot_integral_factorization
         MoleculeNonrootConfiguration d
           (definition514ComponentPart marked.molecule marked.previousLabels
             (some root)).data)) := Measure.pi.sigmaFinite _
+  haveI : SFinite (volume : Measure (MoleculeNonrootConfiguration d
+      (definition514CanonicalRetainedMarkedExactFAtRoot marked).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
+  haveI : SFinite (volume : Measure
+      (∀ root : Definition514SingleRoot marked.molecule marked.previousLabels,
+        MoleculeNonrootConfiguration d
+          (definition514CanonicalSingleEmptyMarkedComponent marked root
+            ).molecule.1.data)) :=
+    @instSFiniteOfSigmaFinite _ _ _ ‹_›
   let componentEquiv :=
     definition514NormalizedComponentNonrootConfigurationMeasurableEquiv
       marked.molecule marked.previousLabels d

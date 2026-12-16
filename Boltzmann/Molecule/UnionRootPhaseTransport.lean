@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.UnionRetainedRootBasis
+module
+
+public import Boltzmann.Molecule.UnionRetainedRootBasis
 
 /-!
 # Scalar-one phase transport for the original union-chain source
@@ -19,6 +21,8 @@ Empty unions, original free/fixed ends and isolated empty edges remain.
 This does not condition on an independently fixed bottom, integrate out
 clocks, assert a causal residual decoder, or prove a profile limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,19 +87,19 @@ theorem rootPhaseEquiv_apply_basis (hpath : M.LinePathWellFormed)
 
 attribute [local instance] Fintype.ofFinite
 
-private instance rootUntouchedSigmaFinite (hpath : M.LinePathWellFormed)
+instance rootUntouchedSigmaFinite (hpath : M.LinePathWellFormed)
     (first second : Finset M.Atom) (d : ℕ) :
     SigmaFinite (volume : Measure (UnionUntouchedStar hpath first second → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance rootClassSigmaFinite (hpath : M.LinePathWellFormed)
+instance rootClassSigmaFinite (hpath : M.LinePathWellFormed)
     (first second : Finset M.Atom) (d : ℕ) :
     SigmaFinite (volume : Measure (UnionClass hpath first second → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance rootFixedSigmaFinite (d : ℕ) :
+instance rootFixedSigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (Definition73FixedPhaseConfiguration d M)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _

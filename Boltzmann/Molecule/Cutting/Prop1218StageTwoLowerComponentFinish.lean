@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentDown
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerOrder
 
 /-!
 # Finishing one actual lower component with its exact Four cost
@@ -21,6 +23,8 @@ The full branch's initial Four is retained explicitly; only its later DOWN
 suffix has a ComponentDownTrace. No whole-stage completion or rho gain is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -149,7 +153,7 @@ theorem p1218_lowerComponent_finish_exists
           · exact Or.inr (Or.inl three)
           · exact Or.inr (Or.inr (Or.inr pair))
     · change P.fourCount = if M.r106IsFullIn U.state C then 1 else 0
-      simpa only [if_pos full] using four
+      simpa only [ite_eq_left full] using four
   · have mark : ∃ a ∈ C, M.degreeIn U.state a = 3 := by
       have notFull : ¬ ∀ a ∈ C, M.degreeIn U.state a = 4 := full
       push Not at notFull
@@ -170,6 +174,6 @@ theorem p1218_lowerComponent_finish_exists
       · exact Or.inr (Or.inl three)
       · exact Or.inr (Or.inr (Or.inr pair))
     · change P.fourCount = if M.r106IsFullIn U.state C then 1 else 0
-      simpa only [if_neg full] using four
+      simpa only [ite_eq_right full] using four
 
 end Boltzmann.Molecule.RawIncidence

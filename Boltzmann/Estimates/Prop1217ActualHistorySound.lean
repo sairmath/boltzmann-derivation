@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTallyComponents
-import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
-import Boltzmann.Molecule.Cutting.CutSequenceInvariants
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyComponents
+public import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
+public import Boltzmann.Molecule.Cutting.CutSequenceInvariants
 
 /-!
 # Soundness of the actual tally and its subsequent legal history
@@ -11,6 +13,8 @@ consumer locates the dead witness in the literal preceding list. This
 public producer is needed when Lemma 12.6 is applied again after a real
 refinement branch; no Sound certificate is a new input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ theorem q1217_actual_history_sound {M : RawIncidence} {d : ℕ}
       have distinct : sa ≠ sb := by
         intro same
         apply different
-        exact (List.getElem?_inj (List.getElem?_eq_some_iff.mp atFirst).1 T.steps_nodup).mp
+        exact (List.Nodup.getElem?_inj (List.getElem?_eq_some_iff.mp atFirst).1 T.steps_nodup).mp
           (by rw [atFirst, atSecond, same])
       rcases q1217_tally_steps_compare T (List.mem_of_getElem? atFirst)
           (List.mem_of_getElem? atSecond) distinct with ⟨_order, apart⟩ | ⟨_order, apart⟩

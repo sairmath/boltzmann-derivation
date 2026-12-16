@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCore
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCore
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # Original first and last ends of the path core
@@ -10,6 +12,8 @@ atoms are read through the original ports. For `m ≥ 1` the ordered pair
 of these actual incident atoms distinguishes the original particle lines.
 This is a local source incidence theorem, not a two-layer NoTwo theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

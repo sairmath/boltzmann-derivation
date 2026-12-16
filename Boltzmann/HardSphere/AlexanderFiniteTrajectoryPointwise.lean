@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Analysis.Calculus.Deriv.Prod
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Analysis.Calculus.Deriv.Prod
 
 /-!
 # Pointwise equations for actual finite-history reconstruction
@@ -13,6 +15,8 @@ so time zero and collisions involving only other particles are included.
 Finiteness on every horizon and uniqueness of the unordered colliding pair
 are derived from the actual scheduled events, not added as certificate fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -35,15 +39,15 @@ private theorem deriv_ramp_step (τ t : ℝ) (w : Boltzmann.Velocity d)
     constructor <;> simpa using hasDerivAt_const t (0 : Boltzmann.Velocity d)
   have hne : t ≠ τ := fun he => hw (hzero he)
   rcases lt_or_gt_of_ne hne with hlt | hgt
-  · rw [if_neg (not_lt_of_ge hlt.le)]
+  · rw [ite_eq_right (not_lt_of_ge hlt.le)]
     constructor
     · apply (hasDerivAt_const t (0 : Boltzmann.Velocity d)).congr_of_eventuallyEq
       filter_upwards [Iio_mem_nhds hlt] with s hs
       rw [max_eq_left (sub_nonpos.mpr (Set.mem_Iio.mp hs).le), zero_smul]
     · apply (hasDerivAt_const t (0 : Boltzmann.Velocity d)).congr_of_eventuallyEq
       filter_upwards [Iio_mem_nhds hlt] with s hs
-      exact if_neg (not_lt_of_ge (Set.mem_Iio.mp hs).le)
-  · rw [if_pos hgt]
+      exact ite_eq_right (not_lt_of_ge (Set.mem_Iio.mp hs).le)
+  · rw [ite_eq_left hgt]
     constructor
     · have hd : HasDerivAt (fun s : ℝ => (s - τ) • w) w t := by
         simpa using ((hasDerivAt_id t).sub_const τ).smul_const w
@@ -52,7 +56,7 @@ private theorem deriv_ramp_step (τ t : ℝ) (w : Boltzmann.Velocity d)
       rw [max_eq_right (sub_nonneg.mpr (Set.mem_Ioi.mp hs).le)]
     · apply (hasDerivAt_const t w).congr_of_eventuallyEq
       filter_upwards [Ioi_mem_nhds hgt] with s hs
-      exact if_pos (Set.mem_Ioi.mp hs)
+      exact ite_eq_left (Set.mem_Ioi.mp hs)
 
 private theorem jump_zero_of_no_particleCollision (p : PhysicalFiniteTrajectory N d ε)
     (i : Fin N) (t : ℝ≥0) (hn : ¬ParticleCollisionAt ε p.rawTrajectory i t)

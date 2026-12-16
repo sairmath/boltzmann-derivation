@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ReferenceNearTerminal
-import Boltzmann.Estimates.Section14ThreeCausalNearGain
-import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+module
+
+public import Boltzmann.Estimates.Section14ReferenceNearTerminal
+public import Boltzmann.Estimates.Section14ThreeCausalNearGain
+public import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 
 /-!
 # The actual recorded near case supplies a causal native gain envelope
@@ -14,6 +16,8 @@ envelope module, so earlier events remain while later ones are integrated.
 No whole-source identity or joint-integral product estimate is assumed.
 Consumer: reverse integration of actual reserved gains in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

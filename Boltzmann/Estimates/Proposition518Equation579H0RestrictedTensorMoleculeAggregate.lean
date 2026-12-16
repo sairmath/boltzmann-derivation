@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate
 
 /-!
 # Tensor-retaining canonical-`H0` molecule aggregate
@@ -59,6 +61,8 @@ representation, Proposition 5.18, missing `B0` estimate, zero-time bound, or
 Theorem 1 is proved.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Combinatorics Boltzmann.Molecule Boltzmann.Statistical
@@ -115,7 +119,7 @@ private theorem equation579H0LocalAmbientSeriesRealCoefficient_eq_tensor_mul_cov
           H0 H1 hH1 zH0 parameters.epsilon
             data.initialOneParticleDensity).toReal := by
   classical
-  simp only [equation579H0LocalAmbientSeriesRealCoefficient, hH1, dif_pos]
+  simp only [equation579H0LocalAmbientSeriesRealCoefficient, hH1, dite_eq_left]
   rw [ENNReal.toReal_mul]
   rfl
 
@@ -195,8 +199,8 @@ theorem
   by_cases hH0 :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hH0, if_true]
-    simp only [equation579H0RetainedMoleculeBoundary, hH0, dif_pos]
+  · simp only [hH0, ite_true]
+    simp only [equation579H0RetainedMoleculeBoundary, hH0, dite_eq_left]
     unfold equation579H0RestrictedAmbientSeriesCoefficient
     let term := family H1 F hH0
     let hH1 : H1.1 ⊆ H0.1 :=

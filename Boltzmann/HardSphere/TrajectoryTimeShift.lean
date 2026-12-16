@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.ExtendedDynamics
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.ExtendedDynamics
 
 /-!
 # Time shifts of trajectories
@@ -16,6 +18,8 @@ the shifted trajectory: continuity of the shift at `0` is right-continuity
 of the original at `s`, which becomes two-sided continuity through the
 left-continuous velocity convention of Definition 3.7.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ theorem continuousWithinAt_Ici_of_shift (γ : ℝ≥0 → X) (s : ℝ≥0)
     (ContinuousAt.comp (g := fun u => γ (u + s)) (f := fun w => w - s) h' hsub).continuousWithinAt
   refine hcomp.congr ?_ ?_
   · intro w hw
-    rw [tsub_add_cancel_of_le hw]
+    rw [tsub_add_cancel_of_le (Set.mem_Ici.mp hw)]
   · rw [tsub_add_cancel_of_le le_rfl]
 
 /-- Continuity of the shift at `t` is continuity of the original at `t + s`,
@@ -249,7 +253,7 @@ theorem velocityDiscontinuityTimes_shift {ε : ℝ} {γ : RawTrajectory d N}
     velocityDiscontinuityTimes (shiftTrajectory γ s) =
       (fun u : ℝ≥0 => u + s) ⁻¹' velocityDiscontinuityTimes γ := by
   ext t
-  simp only [velocityDiscontinuityTimes, Set.mem_setOf_eq, Set.mem_preimage]
+  simp only [velocityDiscontinuityTimes, Set.mem_ofPred_eq, Set.mem_preimage]
   exact exists_congr fun i => velocityDiscontinuousAt_shift_iff (adm.velocityLeftContinuous i (t + s))
 
 theorem particleFreeFlightOn_shift {γ : RawTrajectory d N} {i : Fin N} {T : Set ℝ≥0}

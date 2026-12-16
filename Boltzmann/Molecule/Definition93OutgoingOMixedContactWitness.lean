@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingUnfixedDoubleUpdateReadback
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingUnfixedDoubleUpdateReadback
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original mixed-fixed O contact witness from the SAME inner source
@@ -17,6 +19,8 @@ is derived from this actual O output, never asserted for arbitrary outputs.
 No all-bottom fixed shape, flag retagging, contact or L1 premise is added.
 This support bridge does not assert a physical source or every-fiber law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

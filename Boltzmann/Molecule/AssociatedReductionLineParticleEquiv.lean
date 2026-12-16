@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
 
 /-!
 # Particle labels induced by an actual associated reduction
@@ -22,6 +24,8 @@ time zero and the full original global-piece carrier are retained. No
 physical trajectory equality, initial-phase reader or prescribed-flow
 identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

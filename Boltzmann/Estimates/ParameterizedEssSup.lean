@@ -1,6 +1,8 @@
-import Mathlib.MeasureTheory.Function.EssSup
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+module
+
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 
 /-!
 # Measurability of a parameterized extended essential supremum
@@ -20,6 +22,8 @@ This theorem concerns only the actual essential supremum. It does not
 replace an ordinary local supremum, define a different Bol norm, or prove
 an equivalence with the ordinary norm without an explicit separate bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

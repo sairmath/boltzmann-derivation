@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBShift
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBShift
 
 /-!
 # The every-bottom law of a leaf from its integrated joint law
@@ -30,6 +32,8 @@ asserted almost everywhere in `beta`.
 
 Nonclaims: no particular density is treated here; no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,15 +67,15 @@ def joinAt (pair : PhasePoint d × ({other : M.BottomEnd // other ≠ edge} → 
 
 theorem joinAt_self (pair : PhasePoint d × ({other : M.BottomEnd // other ≠ edge} → PhasePoint d)) :
     joinAt edge pair edge = pair.1 := by
-  simp only [joinAt, dif_pos]
+  simp only [joinAt, dite_eq_left]
 
 theorem measurable_joinAt : Measurable (joinAt (d := d) edge) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro other
   by_cases h : other = edge
-  · simp only [joinAt, h, dif_pos]
+  · simp only [joinAt, h, dite_eq_left]
     exact measurable_fst
-  · simp only [joinAt, dif_neg h]
+  · simp only [joinAt, dite_eq_right h]
     exact (measurable_pi_apply _).comp measurable_snd
 
 /-- Reassembly preserves the bottom volume (default finite-type instances). -/
@@ -93,13 +97,13 @@ theorem measurePreserving_joinAt_default :
       · have := inside edge
         rwa [joinAt_self] at this
       · have := inside other.1
-        simpa only [joinAt, dif_neg other.2] using this
+        simpa only [joinAt, dite_eq_right other.2] using this
     · rintro ⟨first, rest⟩ other
       by_cases h : other = edge
       · subst h
         rw [joinAt_self]
         exact first
-      · simpa only [joinAt, dif_neg h] using rest ⟨other, h⟩
+      · simpa only [joinAt, dite_eq_right h] using rest ⟨other, h⟩
   rw [preimage, Measure.prod_prod, volume_pi_pi,
     Fintype.prod_eq_mul_prod_subtype_ne (fun other => volume (sets other)) edge]
 
@@ -110,8 +114,8 @@ theorem joinAt_shift (offset : PhasePoint d)
       joinAt edge (pair.1 + offset, fun other => pair.2 other + offset) := by
   funext other
   by_cases h : other = edge
-  · simp only [joinAt, h, dif_pos]
-  · simp only [joinAt, dif_neg h]
+  · simp only [joinAt, h, dite_eq_left]
+  · simp only [joinAt, dite_eq_right h]
 
 end Split
 
@@ -137,7 +141,7 @@ theorem measurable_stateShift_joint :
       stateShift x.1 x.2) := by
   unfold stateShift
   apply Measurable.prodMk
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro edge
     exact ((measurable_pi_apply edge).comp (measurable_fst.comp measurable_snd)).add
       measurable_fst
@@ -295,7 +299,7 @@ theorem fiber_eq_of_joint (schedule : M.Definition73AtomLinearization)
         exact this
       have chartValue : (chart (definition73RestrictFixedPhase d M state.1)).2 = gamma :=
         (chartBottom state.1).trans bottomValue
-      simp only [H, Set.indicator, Set.mem_setOf_eq, chartValue]
+      simp only [H, Set.indicator, Set.mem_ofPred_eq, chartValue]
     rw [lintegral_raw_congr_bottom schedule hpath presentations epsilon _ reads]
     by_cases inside : gamma ∈ ball
     · simp only [Set.indicator_of_mem inside]
@@ -356,7 +360,7 @@ theorem fiber_eq_of_joint (schedule : M.Definition73AtomLinearization)
       have test : (fun state => H (chart.symm pair, state)) =
           fun state => P (stateShift (beta - pair.2) state) := by
         funext state
-        simp only [H, Set.indicator, Set.mem_setOf_eq, chartRead, inside, if_true]
+        simp only [H, Set.indicator, Set.mem_ofPred_eq, chartRead, inside, ite_true]
       rw [test]
       obtain ⟨t, g⟩ := pair
       rw [densityShift]
@@ -364,7 +368,7 @@ theorem fiber_eq_of_joint (schedule : M.Definition73AtomLinearization)
     · rw [Set.indicator_of_notMem inside]
       have test : (fun state => H (chart.symm pair, state)) = fun _ => 0 := by
         funext state
-        simp only [H, Set.indicator, Set.mem_setOf_eq, chartRead, inside, if_false]
+        simp only [H, Set.indicator, Set.mem_ofPred_eq, chartRead, inside, ite_false]
       rw [test, densityZero]
   have boundaryMeasurable : Measurable (fun pair : PhasePoint d × PhasePoint d =>
       ball.indicator (fun g => density P (pair.1 + (beta - g), beta)) pair.2) := by

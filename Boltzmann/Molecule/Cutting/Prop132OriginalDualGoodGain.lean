@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalDualGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalDualGain
 
 /-!
 # Original physical-D good gain for the actual general C/O 2CONNDN
@@ -8,6 +10,8 @@ then apply Reduction 1 directly to the supplied original D. Its original
 upper M2 gain and lower component cost follow from the proved dual gain,
 without replacing splitting data or restricting to C-atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

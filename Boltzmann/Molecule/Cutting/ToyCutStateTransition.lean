@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
-import Boltzmann.Molecule.Cutting.ToyCutRefinementResidual
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
+public import Boltzmann.Molecule.Cutting.ToyCutRefinementResidual
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # The next actual fixed state retains the original state correspondence
@@ -12,6 +14,8 @@ functor, and the actual standalone fixed-output map. Its atom decoder
 keeps the same original identity. This is one state transition, not a
 proof of a complete Model I run or its count bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

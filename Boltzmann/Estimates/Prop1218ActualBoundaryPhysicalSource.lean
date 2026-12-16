@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
-import Boltzmann.Estimates.Prop1218ActualBoundaryWholeEquation
+module
+
+public import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
+public import Boltzmann.Estimates.Prop1218ActualBoundaryWholeEquation
 
 /-!
 # The same physically selected source runs the genuine boundary algorithm
@@ -13,6 +15,8 @@ transport, preserving every phase, clock, layer, link and history reader.
 The some-lower branch, transported Reduction 1 and remaining alternative
 remain explicit; positive-density whole (12.11) is not declared closed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

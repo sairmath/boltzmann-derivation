@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # The scalar sum of the original regular molecular rates
@@ -14,6 +16,8 @@ The constant and logarithmic power are the combined counting and analytic
 coefficients. No whole-Q rate, source qualification, Bol bound, or actual
 Proposition 6.2 estimate is assumed or produced by this scalar theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536IntegralReindexing
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalEquation536IntegralReindexing
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRegularPairTailFinite
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
 
 /-!
 # The fixed-tail `L1` boundary from termwise integrability alone
@@ -24,6 +26,8 @@ explicit, namely that the strict physical quotient carriers have no global
 `Countable` instances.  That reason no longer applies at these two carriers,
 since the finiteness results were proved after it was written.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

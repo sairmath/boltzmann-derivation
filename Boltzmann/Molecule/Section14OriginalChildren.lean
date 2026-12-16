@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14DescendantTreeGeometry
-import Boltzmann.Molecule.Definition73AtomBranchCoordinates
-import Boltzmann.Molecule.ActualRootedDescendantPartition
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeGeometry
+public import Boltzmann.Molecule.Definition73AtomBranchCoordinates
+public import Boltzmann.Molecule.ActualRootedDescendantPartition
 
 /-!
 # Proposition 14.4: the two actual child slots of an original tree
@@ -10,6 +12,8 @@ None for a bottom end. Parenthood is exactly membership in these slots.
 For the original zero-recollision descendant tree the children are distinct.
 No encoded replacement tree, counting hypothesis or integral identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ theorem section14OriginalChildAtSlot_some_iff (M : LabeledMolecule) (root : M.da
       some (M.wellFormed.bondOrientation.childAtom ⟨M.data.incidence.portEdge port, bond⟩) else none) = some child ↔
     M.data.incidence.ParentVia (M.data.incidence.portEdge port) root child
   by_cases bond : M.data.incidence.edgeForm (M.data.incidence.portEdge port) = .bond
-  · rw [dif_pos bond]
+  · rw [dite_eq_left bond]
     constructor
     · intro equal
       have childEqual := Option.some.inj equal
@@ -59,7 +63,7 @@ theorem section14OriginalChildAtSlot_some_iff (M : LabeledMolecule) (root : M.da
         ⟨M.data.incidence.portEdge port, bond⟩).2.2⟩
     · intro via
       exact congrArg some (M.wellFormed.bondOrientation.eq_childAtom_of_parentVia via).symm
-  · rw [dif_neg bond]
+  · rw [dite_eq_right bond]
     constructor
     · intro impossible
       cases impossible

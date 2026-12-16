@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Mathlib.Topology.Order.T5
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Mathlib.Topology.Order.T5
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Original C-reduction pieces have neighborhoods away from atom clocks
@@ -12,6 +14,8 @@ free transport on this open interval. Global maximality absorbs that same
 interval into the original represented piece, supplying both side germs.
 No extension of trajectory equality beyond the original window is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -42,7 +46,7 @@ theorem TrajectoryLinearPiece.approaches_of_times_mem_nhds
     · apply Or.inl
       apply closureAt
       rw [closure_Iio' (show (Iio time).Nonempty from
-        ⟨0, lt_of_le_of_ne bot_le (Ne.symm atZero)⟩)]
+        ⟨0, Set.mem_Iio.mpr (lt_of_le_of_ne zero_le (Ne.symm atZero))⟩)]
       exact Set.mem_Iic.mpr le_rfl
   · apply closureAt
     rw [closure_Ioi]
@@ -87,7 +91,7 @@ theorem AssociatedTopologicalReduction.segmentPiece_times_mem_nhds_of_isCMolecul
       exact lt_of_le_of_ne (NNReal.coe_le_coe.mp (queryCell.2 atom incidence)) (noAtom atom)
   have strictOpen : IsOpen strictCell := by
     dsimp only [strictCell]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isOpen_iInter_of_finite fun atom =>
       isOpen_iInter_of_finite fun _ => ?_).inter ?_
     · exact isOpen_lt continuous_const continuous_id

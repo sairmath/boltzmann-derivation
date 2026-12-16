@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.DisjointUnionAtomFreeSummandCSkeleton
+module
+
+public import Boltzmann.Molecule.DisjointUnionAtomFreeSummandCSkeleton
 
 /-!
 # Layer clusters under the atom-free coproduct
@@ -34,6 +36,8 @@ number.  The ordered ov-segment, literal multigraph, and quotient-component
 carriers below are explicit implementation representations and are connected
 by named equivalences rather than silently identified.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

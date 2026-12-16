@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonTimes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonTimes
 
 /-!
 # Original polygon crossing times in the two-layer window
@@ -9,6 +11,8 @@ the already-proved literal crossing formula to this angle. Every crossing
 of distinct original labels is then classified against the physical time
 window; no pairing or atom correspondence is inferred from a count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -127,7 +131,7 @@ private theorem toy_principal_small_window (m : ℕ) (hm : 2 ≤ m)
   have ha : 0 < alpha := div_pos Real.pi_pos (by positivity)
   have hbound := residue.isLt
   by_cases hcut : residue.val ≤ m + 1
-  · rw [toyPolygonPrincipalAngle, if_pos hcut]
+  · rw [toyPolygonPrincipalAngle, ite_eq_left hcut]
     constructor
     · intro h
       have hle : (residue.val : ℝ) - 1 / 2 ≤ 2 :=
@@ -152,7 +156,7 @@ private theorem toy_principal_small_window (m : ℕ) (hm : 2 ≤ m)
         change -(2 * alpha) < ((2 : ℝ) - 1 / 2) * alpha ∧
           ((2 : ℝ) - 1 / 2) * alpha < 2 * alpha
         constructor <;> nlinarith
-  · rw [toyPolygonPrincipalAngle, if_neg hcut]
+  · rw [toyPolygonPrincipalAngle, ite_eq_right hcut]
     constructor
     · intro h
       have hlow : (-2 : ℝ) * alpha ≤

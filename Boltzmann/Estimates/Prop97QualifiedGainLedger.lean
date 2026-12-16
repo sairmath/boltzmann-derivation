@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Estimates.Prop97InitialGainLeafLedger
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Estimates.Prop97InitialGainLeafLedger
 
 /-!
 # Reuse the proved once-gain ledger on the qualified leaf
@@ -10,6 +12,8 @@ unused input argument with the actual physical fields and a certified
 original boundary factor. That auxiliary factor is never identified with
 the qualified relaxed Q, and neither Q nor its support enters this proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

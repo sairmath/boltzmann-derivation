@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideInputs
-import Boltzmann.Molecule.Cutting.ToyCutUpComplete
-import Boltzmann.Molecule.Cutting.ToyCutDownComplete
-import Boltzmann.Molecule.Cutting.ToyCutGoodOutputsSource
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideInputs
+public import Boltzmann.Molecule.Cutting.ToyCutUpComplete
+public import Boltzmann.Molecule.Cutting.ToyCutDownComplete
+public import Boltzmann.Molecule.Cutting.ToyCutGoodOutputsSource
 
 /-!
 # Complete actual UP and DOWN runs on the saved outside molecules
@@ -21,6 +23,8 @@ This theorem retains that explicit macro cut. It neither asserts equivalence
 to a sequence omitting that cut nor proves the original cross-bond lower
 bound in Proposition 11.24. NoTwo remains an explicit source assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.ActualNormalCStepAngular
+module
+
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.ActualNormalCStepAngular
 
 /-!
 # Dependent selected C/O integration on an existing actual cut tree
@@ -18,6 +20,8 @@ premise. Source equality is the separate actual-producer induction, not a
 conclusion of this analytic layer. General fixed-subtree/P8.18 coverage and
 the Section 9 support and quantitative estimates are not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -285,7 +289,7 @@ def normalizedPairing {data : MoleculeData} {wf : data.WellFormed}
           Q (ActualNormalCStepAngular.restore _ path site full kind shape choices.1
             epsilon state theta.1))
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

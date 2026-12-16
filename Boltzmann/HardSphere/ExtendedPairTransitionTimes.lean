@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedDynamics
-import Mathlib.Data.Sym.Card
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Mathlib.Data.Sym.Card
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # Actual unordered-pair transition times for E dynamics
@@ -26,6 +28,8 @@ No collision-finiteness assumption, genericity, or collision-count conclusion
 is added here. Separation persistence itself is an explicit proved-input
 interface, not a hypothesis asserting the transition classification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -205,7 +209,7 @@ theorem unorderedPairOverlap_classification
       certificate.unorderedPairDistance_first_eq preserved pair ever⟩
   · exact Or.inl (fun time => lt_of_not_ge (fun separated => ever ⟨time, separated⟩))
 
-private instance distinctParticlePairFintype : Fintype (DistinctParticlePair N) :=
+instance distinctParticlePairFintype : Fintype (DistinctParticlePair N) :=
   inferInstanceAs (Fintype {pair : Sym2 (Fin N) // ¬pair.IsDiag})
 
 /-- Genuine positive transition times, indexed only by the original

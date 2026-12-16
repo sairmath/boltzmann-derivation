@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
 
 /-!
 # Exact original crossing-label accounting along a recorded Run
@@ -8,6 +10,8 @@ successive losses telescope along the same chronological run, also after
 restriction to any fixed original label family. An exhausted upper layer
 has no surviving original crossing labels.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

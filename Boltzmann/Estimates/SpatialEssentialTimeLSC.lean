@@ -1,11 +1,13 @@
-import Boltzmann.Kinetic.BolLocalizationGeometry
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.FreeTransport
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Mathlib.MeasureTheory.Function.EssSup
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.Topology.Sequences
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import Boltzmann.Kinetic.BolLocalizationGeometry
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.FreeTransport
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Topology.Sequences
+public import Mathlib.Topology.Semicontinuity.Basic
 
 /-!
 # Spatial-essential cell lower semicontinuity in time
@@ -28,6 +30,8 @@ No ordinary-norm equality, finite lattice norm, or evolution bound is
 asserted. In particular an essential spatial supremum is not replaced by
 an ordinary spatial supremum or a phase-space essential supremum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,7 +85,7 @@ private theorem restrict_spatial_closedBall_eq_open (d : ℕ)
     simp [same, bolLocalizationOpenRadius]
   · have positive : 0 < (d : ℝ) := by exact_mod_cast Nat.pos_of_ne_zero hd
     have nonzero : Real.sqrt (d : ℝ) ≠ 0 := (Real.sqrt_pos.mpr positive).ne'
-    simp only [bolLocalizationOpenRadius, if_neg hd]
+    simp only [bolLocalizationOpenRadius, ite_eq_right hd]
     have hnull : volume {x : Boltzmann.Position d | ‖x - a‖ = Real.sqrt (d : ℝ)} = 0 := by
       simpa only [sphere, dist_eq_norm] using
         Measure.addHaar_sphere_of_ne_zero (volume : Measure (Boltzmann.Position d)) a nonzero
@@ -106,7 +110,7 @@ private theorem essSup_moving_spatial_indicator_eq {d : ℕ}
     essSup (fun x => s.indicator g (x + b)) volume at hmap
   rw [(measurePreserving_add_right volume b).map_eq] at hmap
   rw [restrict_spatial_closedBall_eq_open]
-  rw [← ENNReal.essSup_indicator_eq_essSup_restrict hs, hmap]
+  rw [← ENNReal.essSup_indicator_eq_essSup_restrict hs.nullMeasurableSet, hmap]
   rfl
 
 /-- The exact all-velocity, spatial-essential cell quantity is lower
@@ -161,12 +165,12 @@ private theorem spatialEssential_weighted_characteristic_continuous
     (w : Boltzmann.PhasePoint d) :
     Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       bolIntegrand (beta s.1) (f s.1) (freeTransport s.1 w)) := by
-  have hreal := (solution.equation.characteristic_continuousOn w).restrict
+  have hreal := (solution.equation.characteristic_continuousOn w).domRestrict
   have hc : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       ENNReal.ofReal (Real.exp (beta s.1 * ‖w.2‖ ^ 2) *
         (f s.1 (freeTransport s.1 w)).toReal)) :=
     ENNReal.continuous_ofReal.comp
-      (((hbeta.restrict.mul_const _).rexp).mul hreal)
+      (((hbeta.domRestrict.mul_const _).rexp).mul hreal)
   apply hc.congr
   intro s
   rw [ENNReal.ofReal_mul (Real.exp_nonneg _), solution.ofReal_toReal s.1 s.2]

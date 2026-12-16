@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv
-import Boltzmann.HardSphere.Section5FullSourceDeletion
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Coefficient-one reindexing of the original full nested geometric weight
@@ -15,6 +17,8 @@ preimage. It is NOT identified with the single whole-molecule geometric
 operator: that additionally needs the remaining reverse support and
 legitimate joint-integral transports in (5.90)--(5.94).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -33,13 +37,13 @@ variable {parameters : Proposition325Parameters}
 local notation "FullTarget" =>
   {target : Proposition325SourceExactFRootFiber parameters ell H // targetIsFull target}
 
-private instance sourceFinite : Finite {choice : SourceChoice selectors ell.1 H //
+instance sourceFinite : Finite {choice : SourceChoice selectors ell.1 H //
   ∀ piece, ((sequence selectors choice).pieces piece).1.data.IsFull} := by
   letI := sourceChoice_finite selectors ell.1 H
   infer_instance
-private instance sourceFintype : Fintype {choice : SourceChoice selectors ell.1 H //
+instance sourceFintype : Fintype {choice : SourceChoice selectors ell.1 H //
   ∀ piece, ((sequence selectors choice).pieces piece).1.data.IsFull} := Fintype.ofFinite _
-private instance targetFintype : Fintype FullTarget := Fintype.ofFinite _
+instance targetFintype : Fintype FullTarget := Fintype.ofFinite _
 
 variable (boundaries : ∀ roots (leaf : Equation571InitialForestSummand roots),
     leaf.Edge → InitialLinkBoundaryConvention)

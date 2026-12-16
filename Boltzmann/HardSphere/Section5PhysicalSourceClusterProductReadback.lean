@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5PhysicalEquation525PaperSource
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalEquation525PaperSource
 
 /-!
 # The original base component product is the actual created cluster product
@@ -11,6 +13,8 @@ subsets proves equality of the two existing product maps at every input and
 time, without dynamics uniqueness, support restrictions or a flow equality
 premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

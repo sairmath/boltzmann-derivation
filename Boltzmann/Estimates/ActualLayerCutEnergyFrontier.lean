@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualLayerEnergyFrontier
-import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
+module
+
+public import Boltzmann.Estimates.ActualLayerEnergyFrontier
+public import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
 
 /-!
 # Actual case-two layer-cut energy, with coefficient one
@@ -20,6 +22,8 @@ The scalar exponential endpoint is (9.107) for any nonnegative coefficient.
 There is no cut-measure or source-identity assertion here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

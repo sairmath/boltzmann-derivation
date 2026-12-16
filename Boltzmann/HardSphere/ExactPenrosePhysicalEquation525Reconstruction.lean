@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525BijectionBoundary
-import Boltzmann.HardSphere.RootedPenroseCreationDeletion
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525BijectionBoundary
+public import Boltzmann.HardSphere.RootedPenroseCreationDeletion
 
 /-!
 # Trace-relative reconstruction for physical equation (5.25)
@@ -28,6 +30,8 @@ require a deletion-normal-form/base reconstruction theorem and are exactly
 the missing semantic content, rather than consequences of equal
 cardinalities.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

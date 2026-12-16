@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualFullyRetainedRegularGraphSum
-import Boltzmann.HardSphere.Section5ActualRegularAggregateRootCovariance
-import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
-import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullyRetainedRegularGraphSum
+public import Boltzmann.HardSphere.Section5ActualRegularAggregateRootCovariance
+public import Boltzmann.HardSphere.Section5FullRegularRetainedExpansion
+public import Boltzmann.HardSphere.Section5OriginalSourceOperatorBridge
 
 /-!
 # The native original regular class aggregate
@@ -11,6 +13,8 @@ so its complement is empty. The same restriction is read on every original
 creation trace as the proved all-retained graph gate. No current cumulant
 symmetry or target class identity is supplied as an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -105,16 +109,16 @@ private theorem representative_trace_mask_sum
   dsimp only
   by_cases member : ∃ forest, originalForestCreatedClassHasTrace representative.1 forest cls
   · obtain ⟨forest, hasTrace⟩ := member
-    rw [if_pos ⟨forest, hasTrace⟩, Finset.sum_eq_single forest]
-    · exact if_pos hasTrace
+    rw [ite_eq_left ⟨forest, hasTrace⟩, Finset.sum_eq_single forest]
+    · exact ite_eq_left hasTrace
     · intro other _ different
-      exact if_neg (fun otherTrace => different
+      exact ite_eq_right (fun otherTrace => different
         (originalForestCreatedClassHasTrace_forest_unique representative.1 otherTrace hasTrace))
     · exact fun absent => (absent (originalSelectionForest_mem_range _ two forest)).elim
-  · rw [if_neg member]
+  · rw [ite_eq_right member]
     apply Finset.sum_eq_zero
     intro forest _
-    exact if_neg (fun hasTrace => member ⟨forest, hasTrace⟩)
+    exact ite_eq_right (fun hasTrace => member ⟨forest, hasTrace⟩)
 
 /-- The actual regular graph operator on any original normalized physical
 representative is the disjoint trace mask of the existing created operators.
@@ -152,18 +156,18 @@ theorem ae_actualNativeRegularGraphOperator_eq_traceMask_sum
             originalForestCreatedClassOperator representative hd positive two tau forest cls density output
           else 0 := by
         by_cases small : actualFullyRetainedRegularGraphGate base parameters.Lambda s_le_N forest.1
-        · simp only [if_pos small]
+        · simp only [ite_eq_left small]
           exact (forestRead forest density).2
-        · simp only [if_neg small, tsum_zero]
+        · simp only [ite_eq_right small, tsum_zero]
       _ = _ := by
         apply tsum_congr
         intro cls
         rw [maskRead forest cls density]
         by_cases member : originalForestCreatedClassHasTrace representative.1 forest cls
-        · rw [if_pos member, if_pos member]
+        · rw [ite_eq_left member, ite_eq_left member]
           unfold actualNativeRegularTraceValue
           rw [propext (original_trace_regular_iff two representative.1 forest cls member)]
-        · simp only [if_neg member, ite_self]
+        · simp only [ite_eq_right member, ite_self]
   rw [← actualFullyRetainedRegularForestOperator_sum_eq_graphOperator base hd positive
     parameters.Lambda parameters.Gamma tau s_le_N two density output]
   calc
@@ -223,9 +227,9 @@ private theorem trace_mask_predicate_eq
   intro cls
   by_cases trace : originalBaseCreatedClassHasTrace baseClass cls
   · have trace' : ∃ forest, originalForestCreatedClassHasTrace baseClass.out.1 forest cls := trace
-    rw [if_pos trace', if_pos trace]
+    rw [ite_eq_left trace', ite_eq_left trace]
   · have trace' : ¬ ∃ forest, originalForestCreatedClassHasTrace baseClass.out.1 forest cls := trace
-    rw [if_neg trace', if_neg trace]
+    rw [ite_eq_right trace', ite_eq_right trace]
 
 private theorem ae_graph_sum_eq_original_masks :
     ∀ᵐ output : Definition51FullConfiguration d N ∂volume,
@@ -292,8 +296,8 @@ private theorem ae_original_masks_eq_regular_pairs :
       rw [propext (paper_regular_pair two pair)]
       by_cases supported : actualRealizedPairIsRegular two pair ∧
           definition537PhysicalRetainedParticleCount (actualPairRetainedClass two pair) = N
-      · simp only [if_pos supported]
-      · simp only [if_neg supported]
+      · simp only [ite_eq_left supported]
+      · simp only [ite_eq_right supported]
 
 
 private def countedOwnPairTerm
@@ -336,13 +340,13 @@ private theorem ae_regular_pairs_eq_native_retained (ellPositive : 1 ≤ ell) :
       · filter_upwards [ae_actualRealizedPairOperator_eq_retained_comp_discarded
           two hd positive tau pair regular] with output read
         intro density
-        rw [if_pos ⟨regular, counted⟩, if_pos counted]
-        simpa only [actualRegularPairTerm, dif_pos regular] using read density
+        rw [ite_eq_left ⟨regular, counted⟩, ite_eq_left counted]
+        simpa only [actualRegularPairTerm, dite_eq_left regular] using read density
       · exact Filter.Eventually.of_forall fun _ _ => by
-          rw [if_neg (fun supported => regular supported.1), if_pos counted,
-            actualRegularPairTerm, dif_neg regular]
+          rw [ite_eq_right (fun supported => regular supported.1), ite_eq_left counted,
+            actualRegularPairTerm, dite_eq_right regular]
     · exact Filter.Eventually.of_forall fun _ _ => by
-        rw [if_neg (fun supported => counted supported.2), if_neg counted]
+        rw [ite_eq_right (fun supported => counted supported.2), ite_eq_right counted]
   filter_upwards [factors, ae_actualPairTerms_eq_ownC (ell := ell) (s_le_N := s_le_N) hd positive two tau,
     ae_actualRetainedImage_fiber_collapse (ell := ell) (s_le_N := s_le_N)
       hd positive two tau ellPositive] with output factorRead ownRead fibers
@@ -355,8 +359,8 @@ private theorem ae_regular_pairs_eq_native_retained (ellPositive : 1 ≤ ell) :
       rw [factorRead pair density]
       unfold countedOwnPairTerm
       by_cases counted : definition537PhysicalRetainedParticleCount (actualPairRetainedClass two pair) = N
-      · rw [if_pos counted, if_pos counted, (ownRead pair density).1]
-      · rw [if_neg counted, if_neg counted]
+      · rw [ite_eq_left counted, ite_eq_left counted, (ownRead pair density).1]
+      · rw [ite_eq_right counted, ite_eq_right counted]
     _ = ∑' retained : ActualRetainedImage (N := N) (ell := ell) (s_le_N := s_le_N) two,
         ∑' other : ActualRetainedFiber two (actualRetainedImageRepresentative two retained),
           countedOwnPairTerm two hd positive tau other.1 density output :=
@@ -371,22 +375,22 @@ private theorem ae_regular_pairs_eq_native_retained (ellPositive : 1 ≤ ell) :
       unfold countedOwnPairTerm countedImageTerm
       simp_rw [classes]
       by_cases counted : definition537PhysicalRetainedParticleCount retained.1 = N
-      · simp only [if_pos counted]
+      · simp only [ite_eq_left counted]
         exact (fibers retained density).1
-      · simp only [if_neg counted, tsum_zero]
+      · simp only [ite_eq_right counted, tsum_zero]
     _ = _ := by
       apply actualRetainedImage_regular_sum_eq_full_regular_sum
       intro retained irregular
       unfold countedImageTerm
       by_cases counted : definition537PhysicalRetainedParticleCount retained.1 = N
-      · rw [if_pos counted]
+      · rw [ite_eq_left counted]
         unfold actualRetainedComplementRegularTerm
-        apply dif_neg
+        apply dite_eq_right
         intro regular
         apply irregular
         rw [← actualRetainedImageRepresentative_class two retained]
         exact (actualPairRetainedClass_regular_iff two _).mpr regular
-      · exact if_neg counted
+      · exact ite_eq_right counted
 
 /-- The original full regular class aggregate with retained count N is
 exactly its all-retained original graph sum, on one output conull set before
@@ -437,8 +441,8 @@ private theorem ae_native_graph_chosen_relabel {sigma : Equiv.Perm ℕ}
   refine read.trans ((first _).trans ((tsum_congr fun created => ?_).trans (second _).symm))
   have trace := actualRegularPhysicalCClassRelabel_trace_iff (s_le_N := s_le_N) admissible cls created
   by_cases member : ∃ forest, originalForestCreatedClassHasTrace moved.1 forest created
-  · rw [if_pos member, if_pos (trace.mp member)]
-  · rw [if_neg member, if_neg (fun found => member (trace.mpr found))]
+  · rw [ite_eq_left member, ite_eq_left (trace.mp member)]
+  · rw [ite_eq_right member, ite_eq_right (fun found => member (trace.mpr found))]
 
 /-- At each original particle count, the native regular aggregate is
 covariant under every permutation of the original paper roots, before ALL

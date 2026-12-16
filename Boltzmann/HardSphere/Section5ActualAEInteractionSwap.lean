@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
-import Boltzmann.HardSphere.Section5TopologicalInteractions
-import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
+module
+
+public import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+public import Boltzmann.HardSphere.Section5TopologicalInteractions
+public import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 
 /-!
 # Slot symmetry of the actual Definition 5.3 interaction
@@ -12,6 +14,8 @@ the proved actual raw Boolean invariance transfers its truncation branch.
 The body and stronger events share the contact and raw-gate comparison.
 These identities hold pointwise, including exceptional selected inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ private theorem ambientComposed_swap
           label ∈ (definition53SwapDisjointMoleculePair molecules).composedSubsets.subset index := by
         rintro ⟨index, member⟩
         fin_cases index <;> simp_all
-      simp only [ambientComposedPartialFlowMap, dif_neg originalInactive, dif_neg swappedInactive]
+      simp only [ambientComposedPartialFlowMap, dite_eq_right originalInactive, dite_eq_right swappedInactive]
 
 /-- Swapping the two actual component slots preserves the physical
 composed path through the existing identity-on-labels union chart. -/

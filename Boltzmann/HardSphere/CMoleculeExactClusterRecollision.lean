@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Exact deleted clusters inside a C-molecule
@@ -11,6 +13,8 @@ on the corresponding complete molecule component.  The resulting theorem
 equates the exact cluster recollision number with
 `moleculeComponentRecollisionNumber`, including atom-free components.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
-import Boltzmann.Molecule.ActualTerminalOrderedSource
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Insert own-native copies into the SAME actual original source observable
@@ -18,6 +20,8 @@ assumed observable descent or a free-standing triple-integral interface.
 No contact/radial source law or completed native single-atom kernel is
 claimed. Ignored draft; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -38,16 +42,16 @@ noncomputable section
 variable {data : MoleculeData} {wf : data.WellFormed}
   (tree : CutTree data wf) (terminal : TerminalComponent tree) (d : ℕ)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance groupedMeasure_sigmaFinite : SigmaFinite (groupedRootBlockMeasure tree d) := by
+instance groupedMeasure_sigmaFinite : SigmaFinite (groupedRootBlockMeasure tree d) := by
   letI : SigmaFinite (groupedUntouchedMeasure tree d) := Measure.pi.sigmaFinite _
   letI : SigmaFinite (groupedRootMeasure tree d) := Measure.pi.sigmaFinite _
   unfold groupedRootBlockMeasure
@@ -74,7 +78,7 @@ theorem overrideBlocks_nonowner (block : PhaseBlocks tree d)
     (copies : NonOwnerBondAt tree terminal → PhasePoint d)
     (entry : NonOwnerBondAt tree terminal) :
     (overrideBlocks tree terminal d block copies).2 entry.1.val entry.2.val = copies entry := by
-  simp only [overrideBlocks, dif_pos entry.1.property, dif_pos entry.2.property]
+  simp only [overrideBlocks, dite_eq_left entry.1.property, dite_eq_left entry.2.property]
 
 /-- Every other original class/bond coordinate is literally unchanged. -/
 theorem overrideBlocks_outside (block : PhaseBlocks tree d)

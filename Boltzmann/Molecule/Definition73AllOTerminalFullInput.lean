@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllOTerminalLiteralWeight
-import Boltzmann.Molecule.Definition73MoleculeIsoFullRegularMeasure
+module
+
+public import Boltzmann.Molecule.Definition73AllOTerminalLiteralWeight
+public import Boltzmann.Molecule.Definition73MoleculeIsoFullRegularMeasure
 
 /-!
 # Actual terminal regular measure and pointwise complete input coherence
@@ -18,6 +20,8 @@ or full Proposition 7.5/8.13. Both terminal factors come from the SAME
 original admissible value; independently chosen factors need a separate
 original-measure almost-everywhere bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,11 +96,11 @@ theorem definition73TerminalNormalizationIso_fullLiteralInput
   rw [definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight,
     definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight]
   by_cases intime : input.2 ∈ definition73RealAssociatedTimeDomain firstTarget.layers tau
-  · rw [if_pos intime, if_pos (times.mpr intime), decoded,
+  · rw [ite_eq_left intime, ite_eq_left (times.mpr intime), decoded,
       iso.incidenceIso.definition73BottomPhaseRestriction_realStateMeasurableEquiv]
     exact first.definition73TerminalNormalizationIso_literalBottomWeight second
       lowest labels tau fA epsilon factor (definition73BottomEndPhaseRestriction state.1)
-  · rw [if_neg intime, if_neg (fun ht => intime (times.mp ht))]
+  · rw [ite_eq_right intime, ite_eq_right (fun ht => intime (times.mp ht))]
 
 end
 

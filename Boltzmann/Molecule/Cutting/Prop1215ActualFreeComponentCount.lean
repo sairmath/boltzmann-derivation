@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
-import Boltzmann.Molecule.Cutting.Definition128
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+public import Boltzmann.Molecule.Cutting.Definition128
 
 /-!
 # An actual free output has no more components than its selected carrier
@@ -9,6 +11,8 @@ maps. Original carrier paths therefore induce native paths, and the induced
 map on components is surjective. This pays the component count for actual
 Option 1 free pieces without a grouped output-count assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.GaussianCollisionMoment
-import Boltzmann.Kinetic.IntervalDuhamel
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Estimates.GaussianCollisionMoment
+public import Boltzmann.Kinetic.IntervalDuhamel
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Actual collision continuity from characteristic continuity
@@ -24,6 +26,8 @@ derivative or integrability is inserted as a conclusion-bearing premise.
 The source-class equivalence for unspecified weak solutions, everywhere
 spatial derivatives, gradient Bol bounds and full (A.5) are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

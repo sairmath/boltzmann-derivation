@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceRealization
 
 /-! # Proposition 14.4: actual reconstruction ignores unused initial free coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

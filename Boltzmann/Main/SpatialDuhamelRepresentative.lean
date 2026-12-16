@@ -1,4 +1,6 @@
-import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
+module
+
+public import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
 
 /-!
 # Spatial, not velocity, upgrade of the candidate Duhamel identity
@@ -21,6 +23,8 @@ depend on the target time. This is not a common-all-time velocity event,
 an every-velocity equation, an original exceptional-value identification,
 or an ordinary Bol-norm propagation result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

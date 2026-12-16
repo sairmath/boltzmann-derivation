@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderReductionLineParticles
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Mathlib.Order.Interval.Set.OrdConnectedComponent
+module
+
+public import Boltzmann.HardSphere.AlexanderReductionLineParticles
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Mathlib.Order.Interval.Set.OrdConnectedComponent
 
 /-!
 # Actual maximal pieces cover every physical observation
@@ -16,6 +18,8 @@ back to a represented segment. This is pointwise incoming-value coverage;
 outgoing endpoint germs are still retained by the full piece carrier and are
 not identified with the incoming piece merely because their closures touch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

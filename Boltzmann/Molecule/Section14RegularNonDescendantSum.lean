@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RegularTreeClassCancellation
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.HardSphere.ExactDefinition320TFinite
+module
+
+public import Boltzmann.Molecule.Section14RegularTreeClassCancellation
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
 
 /-!
 # The full non-descendant regular class sum in Proposition 14.2
@@ -13,6 +15,8 @@ or cancellation identity is left to the caller. The summands are the
 constructed signed normalized regular integrals at the fixed root phase.
 The separate physical IN identification is not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

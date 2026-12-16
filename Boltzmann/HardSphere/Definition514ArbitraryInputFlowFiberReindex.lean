@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentFlowFiberFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFlowFiberFactorization
 
 /-!
 # Arbitrary-input reindexing of the Definition 5.14 flow fiber
@@ -14,6 +16,8 @@ It neither changes that sum into iterated component operators nor invokes a
 Fubini or summability assertion.  In particular, this is not equation (5.14),
 equation (5.59), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

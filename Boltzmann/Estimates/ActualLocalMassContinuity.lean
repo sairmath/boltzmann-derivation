@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualPhysicalL1Continuity
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Estimates.ActualPhysicalL1Continuity
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Continuity of actual local mass without a finite-volume assumption
@@ -27,6 +29,8 @@ gradient, restart, extra continuity or common all-times AE premise is added.
 No physical local-mass Lipschitz modulus or epsilon-small remainder follows
 from this continuity statement.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

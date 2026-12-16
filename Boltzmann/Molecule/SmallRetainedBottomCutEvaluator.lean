@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.SmallBottomCutStep
-import Boltzmann.Molecule.Definition818ActualProfileCutTree
+module
+
+public import Boltzmann.Molecule.SmallBottomCutStep
+public import Boltzmann.Molecule.Definition818ActualProfileCutTree
 
 /-!
 # Retained-bottom evaluation on the existing small actual cut tree
@@ -19,6 +21,8 @@ s-finite bottom kernel; no source or measurability premise is added.
 This is only the retained whole-leaf evaluator. It does not identify a leaf
 with the ordered complete-component word or assert general mixed cutting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

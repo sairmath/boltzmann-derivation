@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 
 /-!
 # Original segment zones descend to actual output carriers
@@ -10,6 +12,8 @@ that membership to the original port's segment, including replacement
 edges and skipped O-atoms. Source directional segment-closed zones can
 therefore be pulled back through the literal atom decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

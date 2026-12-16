@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageCore
-import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageCore
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
 
 /-!
 # Original-atom time coverage by the unchanged actual MAINTR core macro
@@ -12,6 +14,8 @@ triple. UP and DN append the literal emitted list to an arbitrary
 already established earlier cover. No emitted coverage, physical
 goodness, native gain, or reversed physical trajectory is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ theorem section15Maintr_action_time_coverage
           output.1.incidence.edgeForm (output.1.incidence.portEdge p) = .bond) ∧
         ∀ z, (output.2 z).2 (output.1.incidence.portAtom p) = z.2 q := by
   have shapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op inside disjoint
-  rw [if_neg nonempty] at shapes
+  rw [ite_eq_right nonempty] at shapes
   have forgotten := congrArg Prod.fst (data.toyCutMacroExecutionReaders_forget wf
     (M.toyCutStateSelection S stateMap op.atoms)
     (op.refinement.dropLast.map (M.toyCutStateSelection S stateMap)) M d reader)

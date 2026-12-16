@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalComponentHistory
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalComponentHistory
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
 
 /-!
 # Actual body collisions stay in their original complete component
@@ -9,6 +11,8 @@ completed-atom gate. Its two decoded particle lines meet the SAME original
 atom. Existing line-graph/component identification therefore puts them in
 one actual component, including at the original closed endpoint.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

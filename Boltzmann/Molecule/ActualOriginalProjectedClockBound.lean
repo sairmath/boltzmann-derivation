@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.ActualProjectedClockBound
+module
+
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.ActualProjectedClockBound
 
 /-!
 # Original rooted one-layer projected clock bound
@@ -21,6 +23,8 @@ carriers. No general forest reduction, source law, assumed volume
 transport, or complete Proposition9.8 is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

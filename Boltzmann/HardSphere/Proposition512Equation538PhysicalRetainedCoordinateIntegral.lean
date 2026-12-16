@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedCoordinates
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedCoordinates
 
 /-!
 # Retained-coordinate integral transport after equation (5.38)
@@ -13,6 +15,8 @@ All measures are written as the literal finite products of one-particle phase
 volume.  The target depends on the supplied raw representative; no dependent
 quotient descent or representative choice is made.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

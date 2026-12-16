@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
-import Boltzmann.Molecule.Cutting.MonoDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
+public import Boltzmann.Molecule.Cutting.MonoDown
 
 /-!
 # Local MONO during a selected lower phase
@@ -15,6 +17,8 @@ the two local fixed-end conditions; carrier inclusions and closure are
 maintained separately. They require neither NoTwo nor a global canonical
 state, and they do not assert an output count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

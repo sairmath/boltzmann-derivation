@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullErrorMarkedInputMajorant
-import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorMarkedInputMajorant
+public import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
 
 /-!
 # Actual error marked kernels with their complete lower history
@@ -11,6 +13,8 @@ bounds and indexing. Finite physical fibers commute the same joint prior
 through the actual operator. No regular qualification of the error terminal,
 conditional output L1 or target recurrence is assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -57,7 +61,7 @@ private theorem sourceInput_history_L1
       ((volume : Measure Selected).prod (volume : Measure Rest)) := by
     convert measurePreserving_piEquivPiSubtypeProd
       (α := fun _ : Fin M.data.incidence.lineCount => PhasePoint d)
-      (fun _ => (volume : Measure (PhasePoint d))) (selectedIndex M H) using 1 <;> rfl
+      (fun _ => (volume : Measure (PhasePoint d))) (selectedIndex M H) using 1
   let names := selectedNames M H included
   let labelChart : Selected ≃ᵐ LabelConfiguration d H :=
     MeasurableEquiv.piCongrLeft (fun _ : {label : ℕ // label ∈ H} => PhasePoint d) names.symm
@@ -102,9 +106,9 @@ private theorem sourceInput_history_L1
       Fintype.prod_equiv Identity.equivFin _ _ (fun _ => rfl)
     rw [lineProd, ← Fintype.prod_subtype_mul_prod_subtype (selectedIndex M H) value]
     have selected : (∏ k : {k // selectedIndex M H k}, value k.1) = 1 :=
-      Finset.prod_eq_one fun k _ => if_pos k.2
+      Finset.prod_eq_one fun k _ => ite_eq_left k.2
     rw [selected, one_mul]
-    exact Finset.prod_congr rfl fun k _ => (if_neg k.2).symm
+    exact Finset.prod_congr rfl fun k _ => (ite_eq_right k.2).symm
 
 /-- Every actual full error terminal and every original previous subset
 have a jointly integrable marked paper-history kernel. The same prior's

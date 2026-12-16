@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
-import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
-import Boltzmann.Molecule.Cutting.ToyScheduledInput
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
+public import Boltzmann.Molecule.Cutting.ToyScheduledInput
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # The original path candidate reads only the genuine initial density
@@ -19,6 +21,8 @@ is good, and that support is nonempty under pointwise positive initial data.
 This does not construct the approximation formula, a physical trajectory,
 Delta support, a positive-measure branch or a nonzero associated operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

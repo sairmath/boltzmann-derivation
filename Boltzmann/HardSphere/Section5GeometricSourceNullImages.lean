@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
-import Boltzmann.Molecule.PhysicalCollisionWordNullImage
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
+public import Boltzmann.Molecule.PhysicalCollisionWordNullImage
 
 /-!
 # Null images of actual source-piece prefix maps
@@ -9,6 +11,8 @@ with identity on every complementary coordinate, preserves outer-null
 images. The pointwise finite-word cover and stationary exceptional
 fallback give this for each genuine geometric selected source-piece update.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -20,7 +24,7 @@ open Definition322323GeometricDynamicsIntegral Definition317ActualGeometricDynam
 open scoped NNReal
 noncomputable section
 
-private instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite (d : ℕ) : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
@@ -46,7 +50,7 @@ theorem volume_selected_prod_image_of_null
     have inverse := (measurePreserving_definition73PhysicalCollisionWordBranch_symm_restrict
       (lt_of_lt_of_le (by decide : 0 < 2) hd) positive labels 0 (query : ℝ) word).quasiMeasurePreserving
     have inverseProduct := MeasureTheory.QuasiMeasurePreserving.prodMap inverse
-      (QuasiMeasurePreserving.id (volume : Measure R))
+      (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure R))
     have sourceNull : ((volume : Measure (Configuration d data.incidence.lineCount)).restrict branch.source).prod volume bad = 0 := by
       rw [restrict_prod_eq_prod_univ]
       exact le_antisymm ((Measure.restrict_apply_le _ bad).trans_eq badNull) bot_le
@@ -66,7 +70,7 @@ theorem volume_selected_prod_image_of_null
   · apply Or.inl
     change (realization.trajectory phases.1 query, phases.2) ∈ bad
     simpa only [ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using inBad
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using inBad
   · apply Or.inr
     let certificate := realization.certificate phases.1 exceptional
     obtain ⟨word, _length, admitted, output⟩ :=
@@ -164,7 +168,7 @@ theorem volume_injectedFlow_image_of_null
     rw [geometricAllOTrajectory_eq] at result
     exact result
   · intro phases particle absent
-    exact dif_neg absent
+    exact dite_eq_right absent
 
 private theorem volume_equiv_image_of_null
     {X Y : Type*} [MeasureSpace X] [MeasureSpace Y]

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TerminalTest
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
 
 /-!
 # Ordered integration of the actual reserved Section 14 native kernels
@@ -9,6 +11,8 @@ The finite list is evaluated free-before-fixed, with the last step innermost.
 This defines the selected-kernel integral needed for the reverse bound; it
 is not a definition of the original ancestor source or its identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

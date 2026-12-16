@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation588OrderedAdjacentSourceTraversalSplice
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeMembership
-import Boltzmann.HardSphere.Equation588CandidateSourceAtomDisjointness
-import Boltzmann.Molecule.LineTraversalEndpointPosition
-import Boltzmann.Molecule.LineTraversalSpliceNodup
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedAdjacentSourceTraversalSplice
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeMembership
+public import Boltzmann.HardSphere.Equation588CandidateSourceAtomDisjointness
+public import Boltzmann.Molecule.LineTraversalEndpointPosition
+public import Boltzmann.Molecule.LineTraversalSpliceNodup
 
 /-!
 # Equation (5.88): nodup for one ordered adjacent traversal splice
@@ -27,6 +29,8 @@ splice only.  This module does not construct an iterated global traversal,
 prove full raw edge-fiber coverage, establish `LinePathWellFormed`, construct
 layer or molecule data, or prove equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

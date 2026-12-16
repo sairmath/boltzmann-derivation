@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOneFixedNativeContinuation
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualOneFixedNativeContinuation
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Actual native O outputs lie in the recovered local-root image
@@ -19,6 +21,8 @@ whole cut-factor identity is claimed. This is the missing actual contact
 output readback used by the retained one-fixed source formula.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -133,11 +137,11 @@ theorem native_reader_recovery_of_overlap
     dsimp only [phases]
     cases hside : side with
     | bottom =>
-        simp only [hside, if_true] at fixedSlot copySlot
+        simp only [hside, ite_true] at fixedSlot copySlot
         rw [copySlot, first, ← fixedSlot]
         exact fixedValue
     | top =>
-        simp only [hside, reduceCtorEq, if_false] at fixedSlot copySlot
+        simp only [hside, reduceCtorEq, ite_false] at fixedSlot copySlot
         rw [copySlot, ← first, ← fixedSlot]
         exact fixedValue
   have otherValue (star : Definition73StarEdge (terminalData tree terminal).incidence)
@@ -146,22 +150,22 @@ theorem native_reader_recovery_of_overlap
     · cases hside : side with
       | bottom =>
           have fixedEq : star.val = (nativeFixed tree terminal copy).val :=
-            bottomZero.trans (by simpa only [hside, if_true] using fixedSlot.symm)
+            bottomZero.trans (by simpa only [hside, ite_true] using fixedSlot.symm)
           exact False.elim (notFixed star fixedEq)
       | top =>
           have copyEq : star = nativeStar tree terminal copy := Subtype.ext
-            (bottomZero.trans (by simpa only [hside, reduceCtorEq, if_false] using copySlot.symm))
+            (bottomZero.trans (by simpa only [hside, reduceCtorEq, ite_false] using copySlot.symm))
           exact False.elim (different copyEq)
     · change state.1 star.val = state.1 (p.bottomEdgeAtSlot 1)
       rw [bottomOne]
     · cases hside : side with
       | bottom =>
           have copyEq : star = nativeStar tree terminal copy := Subtype.ext
-            (topZero.trans (by simpa only [hside, if_true] using copySlot.symm))
+            (topZero.trans (by simpa only [hside, ite_true] using copySlot.symm))
           exact False.elim (different copyEq)
       | top =>
           have fixedEq : star.val = (nativeFixed tree terminal copy).val :=
-            topZero.trans (by simpa only [hside, reduceCtorEq, if_false] using fixedSlot.symm)
+            topZero.trans (by simpa only [hside, reduceCtorEq, ite_false] using fixedSlot.symm)
           exact False.elim (notFixed star fixedEq)
     · change state.1 star.val = state.1 (p.bottomEdgeAtSlot 1)
       rw [topOne]
@@ -247,14 +251,14 @@ theorem lintegral_actual_O_output_complete_recovery
     · change (definition73BottomSeed boundary).1 (p.bottomEdgeAtSlot 0) = anchor
       rw [definition73BottomSeed_bottom boundary
         ⟨p.bottomEdgeAtSlot 0, (bottomShape _).mpr (Or.inl rfl)⟩]
-      simp only [boundary, if_true]
+      simp only [boundary, ite_true]
     · change (definition73BottomSeed boundary).1 (p.bottomEdgeAtSlot 1) = partner
       rw [definition73BottomSeed_bottom boundary
         ⟨p.bottomEdgeAtSlot 1, (bottomShape _).mpr (Or.inr rfl)⟩]
       have different : p.bottomEdgeAtSlot 1 ≠ p.bottomEdgeAtSlot 0 := by
         intro equal
         exact (by decide : (1 : Fin 2) ≠ 0) (p.bottomEdgeAtSlot_injective path equal)
-      simp only [boundary, if_neg different]
+      simp only [boundary, ite_eq_right different]
   have support := schedule.ae_definition73RawAtomStateKernel_self_support
     path presentations epsilon atom seed
   have recovered : ∀ᵐ state ∂law,
@@ -271,12 +275,12 @@ theorem lintegral_actual_O_output_complete_recovery
       cases hside : side with
       | bottom =>
           have slot := fixedSlot
-          simp only [hside, if_true] at slot
+          simp only [hside, ite_true] at slot
           rw [slot]
           exact congrArg Prod.fst incoming
       | top =>
           have slot := fixedSlot
-          simp only [hside, reduceCtorEq, if_false] at slot
+          simp only [hside, reduceCtorEq, ite_false] at slot
           rw [slot]
           exact congrArg Prod.fst (overlap.trans incoming)
     have read := native_reader_recovery_of_overlap tree terminal shape copy presentations atom

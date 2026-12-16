@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
-import Boltzmann.Molecule.Definition814EndpointRegularPinnedChain
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+module
+
+public import Boltzmann.Molecule.Definition814EndpointVectorCopyChain
+public import Boltzmann.Molecule.Definition814EndpointRegularPinnedChain
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 
 /-!
 # The actual singleton-lowest endpoint and its regular pinned-chain measure
@@ -18,6 +20,8 @@ update, not a proof of fixed-fiber preservation or global shared-coordinate
 assembly. The C anchor is the actual scattered top output, never identified
 with an external raw bottom phase. No unrestricted Delta identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -69,7 +73,7 @@ def singletonEndpointGraph (source : State) (output : Output) : Output × (State
 theorem measurable_singletonEndpointGraph (source : State) :
     Measurable (singletonEndpointGraph hpath segment nonempty first rest order presentation d source) :=
   measurable_id.prodMk ((measurable_singletonEndpointUpdate first presentation d source).prodMk
-    (measurable_pi_lambda _ fun _ =>
+    (Measurable.of_eval fun _ =>
       (measurable_pi_apply (pivot).val.val).comp
         (measurable_singletonEndpointUpdate first presentation d source).fst))
 
@@ -98,7 +102,7 @@ theorem singletonRegularEndpointMeasure_eq_map (epsilon : ℝ) (source : State) 
   have copyMeasurable : Measurable (fun output : Output =>
       (output, fun _ : OriginalBond segment => definition73PhasePairAtSlot output.2 slot)) := by
     apply measurable_id.prodMk
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _
     unfold definition73PhasePairAtSlot
     split_ifs <;> fun_prop

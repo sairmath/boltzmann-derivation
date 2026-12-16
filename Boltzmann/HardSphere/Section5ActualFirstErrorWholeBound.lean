@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualFirstErrorPaperInput
-import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
-import Boltzmann.HardSphere.Section5ActualErrorSplit
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorWholeMajorant
+module
+
+public import Boltzmann.HardSphere.Section5ActualFirstErrorPaperInput
+public import Boltzmann.HardSphere.Section5ActualErrorPaperOrbitCollapse
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorWholeMajorant
 
 /-!
 # The actual first error reaches the original whole error target
@@ -14,6 +16,8 @@ first-error source injection supplies coefficient one on the original
 error target. The actual initial cumulants are neither changed nor bounded
 individually here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -175,8 +179,8 @@ private theorem ae_class_correlation_le_tensor
           (remark513PaperConfigurationToMoleculeRoot (fullErrorRetainedOneLayer (endpoint permutation)).molecule s
             (fullErrorRetainedRepresentative_conditions (endpoint permutation)).1.1.1.2.2.1
             ((paperConfigurationMeasurableEquiv d s).symm head))
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_pos full,
-        actualErrorClassPaperMarkedRow, dif_pos present, dif_pos full]
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_left full,
+        actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_left full]
       change ENNReal.ofReal (definition48InverseFactorialReal
           (definition537Definition511FErrorParticleCount cls - s) * ∑ permutation, correlation permutation) ≤ _
       rw [ENNReal.ofReal_mul (show 0 ≤ definition48InverseFactorialReal
@@ -188,12 +192,12 @@ private theorem ae_class_correlation_le_tensor
       exact (ENNReal.ofReal_le_ofReal (bounded permutation)).trans_eq (read permutation).symm
     · filter_upwards [] with head
       have notFull : ¬(Classical.choice present).representative.1.data.IsFull := full
-      rw [actualErrorCorrelationClassTerm, dif_pos present, dif_neg notFull,
-        actualErrorClassPaperMarkedRow, dif_pos present, dif_neg notFull,
+      rw [actualErrorCorrelationClassTerm, dite_eq_left present, dite_eq_right notFull,
+        actualErrorClassPaperMarkedRow, dite_eq_left present, dite_eq_right notFull,
         ENNReal.ofReal_zero]
   · filter_upwards [] with head
     simp only [actualErrorCorrelationClassTerm, actualErrorClassPaperMarkedRow,
-      dif_neg present, ENNReal.ofReal_zero, le_refl]
+      dite_eq_right present, ENNReal.ofReal_zero, le_refl]
 
 private abbrev SupportedClass :=
   {cls : Definition511FError (parameters.definition57ParametersAt ell) ell.1 s //
@@ -303,7 +307,7 @@ private theorem ae_supported_tensor_whole
   have pulled := ((measurePreserving_paperConfigurationToConfiguration d s).symm
     (paperConfigurationMeasurableEquiv d s)).quasiMeasurePreserving.ae original
   filter_upwards [collapse, pulled] with head row majorant
-  rw [row, actualErrorClassChosenPaperMarkedRow, dif_pos (present cls), dif_pos (anchor_full cls)]
+  rw [row, actualErrorClassChosenPaperMarkedRow, dite_eq_left (present cls), dite_eq_left (anchor_full cls)]
   change (∑ H : Marks (chosen cls.1).1,
     ENNReal.ofReal (paperIntegral (chosenOne cls.1) (chosenDeletion cls) (chosenBounds cls.1)
       (chosenIndex cls.1) hd positive _ _ tau
@@ -332,15 +336,15 @@ private theorem ae_supported_tensor_whole
   rw [input] at whole
   exact (ENNReal.ofReal_le_ofReal (le_abs_self _)).trans whole
 
-private instance classFinite : Finite
+instance classFinite : Finite
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := definition511FError_finite
-private instance classFintype : Fintype
+instance classFintype : Fintype
     (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) := Fintype.ofFinite _
-private instance supportedFintype : Fintype
+instance supportedFintype : Fintype
     (SupportedClass (parameters := parameters) (ell := ell) (s := s)) :=
   Subtype.fintype (fun cls => ∃ present : Nonempty (Anchor cls),
     (Classical.choice present).representative.1.data.IsFull)
-private instance targetFintype : Fintype
+instance targetFintype : Fintype
     (ExactDefinition320FErrorRootFiber (parameters.fParameters ell) (Finset.Icc 1 s)) := Fintype.ofFinite _
 
 variable (rootCap : s ≤ parameters.A ell.1)
@@ -370,7 +374,7 @@ private theorem target_read (cls : SupportedClass (parameters := parameters) (el
       sourceWhole first hd positive tau fA cls head := by
   have attained : ∃ selected : SupportedClass (parameters := parameters) (ell := ell) (s := s),
       sourceTarget first rootCap selected = sourceTarget first rootCap cls := ⟨cls, rfl⟩
-  rw [firstErrorTargetWholeMajorant, dif_pos attained]
+  rw [firstErrorTargetWholeMajorant, dite_eq_left attained]
   exact congrArg (fun selected => sourceWhole first hd positive tau fA selected head)
     (sourceTarget_injective first rootCap (Classical.choose_spec attained))
 
@@ -400,9 +404,9 @@ private theorem unsupported_zero
       (Classical.choice present).representative.1.data.IsFull) (head : Configuration d s) :
     actualErrorClassPaperMarkedRow hd positive tau cls (fun point => (f0 point).toReal) (tensorMarks d) head = 0 := by
   by_cases present : Nonempty (Anchor cls)
-  · rw [actualErrorClassPaperMarkedRow, dif_pos present,
-      dif_neg (fun full => unsupported ⟨present, full⟩)]
-  · rw [actualErrorClassPaperMarkedRow, dif_neg present]
+  · rw [actualErrorClassPaperMarkedRow, dite_eq_left present,
+      dite_eq_right (fun full => unsupported ⟨present, full⟩)]
+  · rw [actualErrorClassPaperMarkedRow, dite_eq_right present]
 
 private theorem ae_tensor_class_sum_le_target
     (initialFA : fA 0 = fun point => (f0 point).toReal) :
@@ -711,7 +715,7 @@ theorem firstErrorTargetWholeIntegral_sum_eq_attained_sum :
     _ = ∫⁻ _head : Configuration d s, (0 : ℝ≥0∞) := by
       apply lintegral_congr
       intro head
-      rw [firstErrorTargetWholeMajorant, dif_neg absent]
+      rw [firstErrorTargetWholeMajorant, dite_eq_right absent]
     _ = 0 := lintegral_zero
 
 end

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OrientedActualBoundaryWeightedTest
-import Boltzmann.Molecule.Definition812GeneralCutActualFixedIntegralMeasurable
-import Boltzmann.Molecule.Definition93OrientedActualFreeBottomJointTest
-import Boltzmann.Molecule.Definition93OrientedAnchoredFixedSourceIndependence
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualBoundaryWeightedTest
+public import Boltzmann.Molecule.Definition812GeneralCutActualFixedIntegralMeasurable
+public import Boltzmann.Molecule.Definition93OrientedActualFreeBottomJointTest
+public import Boltzmann.Molecule.Definition93OrientedAnchoredFixedSourceIndependence
 
 /-!
 # Native ALL-fixed volume in the actual boundary-weighted cut identity
@@ -27,6 +29,8 @@ source/alignment law, AE support, finite weight, finite mass, normalization
 or product-test assumption is added. Original fixed flags, all phases,
 signed clocks and both C/O kinds remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -153,7 +157,7 @@ theorem lintegral_joint_boundary_weight_eq_fixed_boundary_nested
   let bottom := fun (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge Free) => originalFixed firstFixed
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact measurable_pi_apply firstFixed
   let conditionalFree := freeKernel.comap bottom hBottom

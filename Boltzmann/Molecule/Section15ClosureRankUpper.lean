@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15TransversalRank
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Boltzmann.Molecule.Section15TransversalRank
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Section 15: the closure rank increment on original bonds
@@ -11,6 +13,8 @@ four ports of an added atom; parallel bonds retain distinct charges.
 This proves the printed upper bound with constant 10, rather than assuming
 a rank increment or replacing the molecular graph by a simple graph.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

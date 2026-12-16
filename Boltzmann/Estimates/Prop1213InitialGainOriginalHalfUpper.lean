@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfUpper
-import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfUpper
+public import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
 
 /-!
 # The original actual upper selector from author-corrected source data
@@ -10,6 +12,8 @@ forests). Adapt those necessary internal steps to the corrected source
 without demanding link-only Clause D. The original selector, physical
 crossings, H0, rho, and both rho/2 tests are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

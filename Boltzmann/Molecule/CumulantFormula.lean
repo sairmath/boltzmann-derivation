@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.Molecule.Definition320TError
-import Boltzmann.Molecule.Governing
-import Boltzmann.Statistical.GrandCanonical
-import Boltzmann.Statistical.HardSphereEvolution
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.Molecule.Definition320TError
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Statistical.GrandCanonical
+public import Boltzmann.Statistical.HardSphereEvolution
 
 /-!
 # The cumulant formula in Proposition 3.25
@@ -39,6 +41,8 @@ paper's pointwise absolute value inside the norm.  The public
 in (3.19)-(3.20), and `paperConfigurationL1NormReal` gives the corresponding
 ordinary real-valued norm on precisely that domain.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

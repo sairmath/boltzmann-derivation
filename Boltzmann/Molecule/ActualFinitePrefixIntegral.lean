@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualJointNativeProfileConsumer
-import Boltzmann.Molecule.FiniteOriginalRadialRemainder
-import Boltzmann.Molecule.ActualNativePolarPrefix
-import Mathlib.MeasureTheory.Integral.Marginal
-import Mathlib.MeasureTheory.Constructions.HaarToSphere
+module
+
+public import Boltzmann.Molecule.ActualJointNativeProfileConsumer
+public import Boltzmann.Molecule.FiniteOriginalRadialRemainder
+public import Boltzmann.Molecule.ActualNativePolarPrefix
+public import Mathlib.MeasureTheory.Integral.Marginal
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # The actual finite polar-prefix integral and its original-source base
@@ -18,6 +20,8 @@ full spectator/clock products. The final theorem consumes the SAME existing
 C2054 source law with one actual witness selection, including empty active.
 No successor extraction, contact limit or native singular law is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,7 +51,7 @@ def angularBaseMeasure (d : ℕ) : Measure (Angular d) :=
     (((volume : Measure ℝ).comap (Subtype.val : Ioi (0 : ℝ) → ℝ)).prod
       (HardSphere.collisionSphereMeasure d)))
 
-private instance positiveRadiusSigmaFinite :
+instance positiveRadiusSigmaFinite :
     SigmaFinite ((volume : Measure ℝ).comap (Subtype.val : Ioi (0 : ℝ) → ℝ)) := by
   simpa only [Measure.volumeIoiPow, pow_zero, ENNReal.ofReal_one,
     withDensity_const, one_smul] using

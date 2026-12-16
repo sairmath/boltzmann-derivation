@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.LayerErrorIteration
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.LayerErrorIteration
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Representation-neutral Proposition 3.25 layer-error iteration
@@ -41,6 +43,8 @@ quantities, the common-context equivalence, the neutral Section-6 bundle,
 equation (3.19) and its configuration/norm carriers, and the two neutral
 Proposition-3.25 decomposition predicates consumed below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

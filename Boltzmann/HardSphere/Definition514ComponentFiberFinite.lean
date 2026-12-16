@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentFlowFiberFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFlowFiberFactorization
 
 /-!
 # Ambient raw-fiber finiteness descends to the actual component flows
@@ -17,6 +19,8 @@ replacement for the paper-facing indicator-support injectivity condition.
 The semantic restriction-closure and local well-definedness hypotheses
 of the actual product-flow theorem remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalConcreteSourceOrbitAssembly
 
 /-!
 # Equation (5.33) from the concrete physical equation-(5.17) source
@@ -17,6 +19,8 @@ summability needed to descend the regular orbit and bound the actual orbit.
 The actual remainder is never identified with the signed exact-error Penrose
 auxiliary or with the unsigned upper sum.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

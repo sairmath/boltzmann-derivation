@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.AllODeletionNormalForm
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.AllODeletionNormalForm
 
 /-!
 # Literal all-O-deletion coordinates in an arbitrary local clock
@@ -24,6 +26,8 @@ No regularity, time-domain, positivity, fullness or alignment hypothesis is
 needed. These are coordinate identities, not a prescribed reduction, oracle
 acceptance, input-weight identity or a nonnegative-axis time translation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

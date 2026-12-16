@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftTraversal
-import Boltzmann.Molecule.Section14GraftAtomValence
+module
+
+public import Boltzmann.Molecule.Section14GraftTraversal
+public import Boltzmann.Molecule.Section14GraftAtomValence
 
 /-! # Proposition 14.4: extend the original root-particle path to the new root -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -23,7 +27,7 @@ private theorem branch_root_bond (branch : Section14TreeBranchClass)
     Section14GraftBranch.edgeForm branch (Section14GraftBranch.rootEdge branch) = .bond := by
   cases branch with
   | none => exact atom.val.elim0
-  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [Section14GraftBranch.edgeForm, if_true]
+  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [Section14GraftBranch.edgeForm, ite_true]
 
 private theorem rootSerial :
     (incidence branches kind).SerialAt (atomEquiv branches (.inl ()))

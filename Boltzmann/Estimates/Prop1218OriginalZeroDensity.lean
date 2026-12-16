@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # The original zero-density branch has no atoms and an empty whole tally
@@ -10,6 +12,8 @@ original rho. Hence rho = 0 leaves no original atoms, and the literal empty
 cutting is a complete whole tally satisfying (12.11) for the SAME original D.
 No selector, deletion, geometry, physical regularity or gain input is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

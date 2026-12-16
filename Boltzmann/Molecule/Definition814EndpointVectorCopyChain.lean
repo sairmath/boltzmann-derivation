@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814SingletonFirstAnchor
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Boltzmann.Molecule.Definition73LocalVectorDelta
+module
+
+public import Boltzmann.Molecule.Definition814SingletonFirstAnchor
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
 
 /-!
 # A genuine endpoint vector kernel coupled to its original bond copy chain
@@ -27,6 +29,8 @@ constraints). They concern the actual vector kernel; the scalar radial
 factor, global singular product, fixed-fiber compatibility of the local
 update, and the paper's literal external-bottom convention remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

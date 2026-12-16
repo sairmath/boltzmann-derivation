@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularPrefixAvoidsLiveNullSet
-import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73RegularPrefixAvoidsLiveNullSet
+public import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
 
 /-!
 # Genuine incoming-pair null sets are avoided by every regular prefix
@@ -22,6 +24,8 @@ regularity, time injectivity or governing dynamics is supplied.
 This theorem explicitly requires the input pair set to be measurable and
 ordinary-volume null. It proves no particular grazing set null by itself.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

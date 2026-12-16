@@ -1,6 +1,10 @@
-import Boltzmann.Estimates.Section14ActualWeightedComparison
+module
+
+public import Boltzmann.Estimates.Section14ActualWeightedComparison
 
 /-! # Proposition 14.4: identification of the actual tree series with the prescribed solution -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

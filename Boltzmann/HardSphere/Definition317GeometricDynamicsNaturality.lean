@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
-import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.Molecule.AssociatedSupportNaturality
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+public import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.Molecule.AssociatedSupportNaturality
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # Naturality of the selected geometric dynamics
@@ -16,6 +18,8 @@ arbitrary deletion choices in the original mixed coordinates. The original
 mixed named support is transported using full associated reductions.
 No old replay comparison or exceptional-input flow equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

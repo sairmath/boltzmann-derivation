@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
+module
+
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
 
 /-!
 # Exact native full-leaf integration of measurable component products
@@ -14,6 +16,8 @@ is (1, state). No initial-link/event factorization, terminal classification,
 finite mass, integrability or sharp whole-word conclusion is assumed.
 UNCOMPILED scratch draft; ROOT is the sole compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,10 +68,10 @@ theorem normalized_actualSource_component_product
     fun c : C => (restriction c).pullbackAllEdgeRealAssociatedState state
   have measurableRead : Measurable read := by
     dsimp only [read, ComponentRestrictionRealization.pullbackAllEdgeRealAssociatedState]
-    exact measurable_pi_lambda _ fun c =>
-      (measurable_pi_lambda _ fun edge =>
+    exact Measurable.of_eval fun c =>
+      (Measurable.of_eval fun edge =>
         (measurable_pi_apply ((restriction c).edgeEquiv.symm edge).1).comp measurable_fst).prodMk
-      (measurable_pi_lambda _ fun atom =>
+      (Measurable.of_eval fun atom =>
         (measurable_pi_apply ((restriction c).atomEquiv.symm atom).1).comp measurable_snd)
   let F : (∀ c : C, Definition73AllEdgeRealAssociatedVariables d (Part c).incidence) →
       ℝ≥0∞ := fun states => ∏ c : C, tests c (states c)

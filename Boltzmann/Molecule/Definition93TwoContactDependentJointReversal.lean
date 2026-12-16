@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73CollisionJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
 
 /-!
 # Two actual contacts retain their common bond under joint reversal
@@ -24,6 +26,8 @@ Identification with a particular two-atom incidence, its fixed tuple and
 actual inverse cut chart remains separate; this is not the complete native
 mixed-fixed formula (9.26), a physical Delta law or Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

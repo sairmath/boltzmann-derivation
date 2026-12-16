@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseRetainedCarrier
+module
+
+public import Boltzmann.HardSphere.RootedPenroseRetainedCarrier
 
 /-!
 # Intrinsic retained-component carrier
@@ -16,6 +18,8 @@ component partition: it does not identify the schedule or trace data
 themselves, and it does not assert choice independence for any finer pair
 class, restriction realization, or operator carrier.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

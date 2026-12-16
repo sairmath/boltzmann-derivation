@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualRegularErrorPairSum
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularErrorPairSum
 
 /-!
 # The actual pair regimes are exactly the printed regular/error regimes
@@ -8,6 +10,8 @@ with its original pair class. The original Penrose regime and the retained
 Definition-5.7 predicates coincide, so the actual operator decomposition
 uses precisely the printed regular and error carriers.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
-import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
-import Boltzmann.Molecule.Definition73ScheduledJointPrefixDomination
+module
+
+public import Boltzmann.Molecule.Definition73TerminalGrowingLiveTopPhase
+public import Boltzmann.Molecule.Definition73GrowingLiveVolumeDomination
+public import Boltzmann.Molecule.Definition73ScheduledJointPrefixDomination
 
 /-!
 # Actual regular-joint top phases are dominated by ordinary line volume
@@ -27,6 +29,8 @@ physical endpoint identity is inferred here without its separate strict
 endpoint-exclusion proof. No prescribed dynamics or Proposition 7.5 is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -8,7 +8,7 @@ from typing import Dict, List, Optional, Set
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ROOT = ROOT / "Boltzmann"
-IMPORT = re.compile(r"^\s*import\s+([^\s]+)", re.MULTILINE)
+IMPORT = re.compile(r"^\s*(?:(?:public|private|meta)\s+)*import\s+(?:all\s+)?([^\s]+)", re.MULTILINE)
 
 # Equal ranks may import one another; cycles are checked separately.  Spikes
 # and examples sit above the production library, so production modules cannot

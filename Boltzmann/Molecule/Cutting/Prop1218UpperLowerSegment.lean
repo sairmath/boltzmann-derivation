@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerLayerNormalization
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerLayerNormalization
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
 
 /-!
 # The actual lower segment affected by one upper cut
@@ -10,6 +12,8 @@ incidence forest, deleting that upper atom removes this segment vertex.
 Surviving lower paths cannot reconnect two distinct atoms of the segment.
 This is the geometric source of MAINUD (3), case (a).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

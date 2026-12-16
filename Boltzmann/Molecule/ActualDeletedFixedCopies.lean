@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedAffectedClasses
-import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
+module
+
+public import Boltzmann.Molecule.ActualDeletedAffectedClasses
+public import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
 
 /-!
 # Actual new fixed copies retained through original O deletion
@@ -20,6 +22,8 @@ Both original class and atom decoders are explicit. Inherited fixed edges
 remain the independent old summand. No phase anchor, first-owner, fixed-end
 deletion, contact/source equality or native-word law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

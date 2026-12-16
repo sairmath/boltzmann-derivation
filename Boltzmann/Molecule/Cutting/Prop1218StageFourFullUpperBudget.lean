@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalIteration
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalIteration
 
 /-!
 # Initial full-upper budget for the same actual Stage 4 execution
@@ -8,6 +10,8 @@ A UD-boundary operation removes one such identity; an isolated operation
 creates none, even when its removed atoms are not full. The resulting
 potential uses exactly the full-component number in the original Reduction 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -130,7 +134,7 @@ theorem p1218_stageFour_free_full_upper_potential
   change Nat.card source + (if data.incidence.proposition1217IsUDConnection U e.val then 1 else 0) ≤ Nat.card target
   rw [Nat.card_eq_fintype_card, Nat.card_eq_fintype_card]
   by_cases connection : data.incidence.proposition1217IsUDConnection U e.val
-  · rw [if_pos connection]
+  · rw [ite_eq_left connection]
     obtain ⟨removed, contained⟩ := p1218_stageFour_ud_boundary_removes_upper_component
       data.incidence hbond U A inside boundary connection
     have removedFull : ∀ a ∈ data.incidence.componentOfClass U.upper removed,
@@ -150,7 +154,7 @@ theorem p1218_stageFour_free_full_upper_potential
         ⟨(atoms r.val).val, (Finset.mem_filter.mp r.property).2⟩).mpr originalEq
       exact (Finset.mem_compl.mp (of_decide_eq_true (atoms r.val).property)) (contained member)
     exact Fintype.card_lt_of_injective_of_notMem map map.injective absent
-  · rw [if_neg connection, Nat.add_zero]
+  · rw [ite_eq_right connection, Nat.add_zero]
     exact Fintype.card_le_of_embedding map
 
 /-- Isolated removal creates no full upper component: every atom of each

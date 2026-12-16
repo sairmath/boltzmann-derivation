@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathIsolated
-import Boltzmann.HardSphere.Equation588Definition57RootEmptyNonimplication
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathIsolated
+public import Boltzmann.HardSphere.Equation588Definition57RootEmptyNonimplication
 
 /-!
 # The existing isolated free piece at one physical layer
@@ -13,6 +15,8 @@ line indices 3 and 4. Injectivity and both label witnesses are proved through
 the existing source-line equivalence; no equicardinal identification is used.
 This file supplies ordinary well-formed one-layer data, not exact F-membership.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

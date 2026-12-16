@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoFixedDegrees
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedDegrees
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
 
 /-!
 # One degree-three atom per actual fixed-output component
@@ -9,6 +11,8 @@ lower incidence forest. Two marked atoms on that segment cannot reconnect.
 Literal actual-output degrees and surviving bonds transport this separation
 to the genuinely constructed fixed molecule, even when it is disconnected.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OSurgery
+module
+
+public import Boltzmann.Molecule.OSurgery
 
 /-!
 # Classification of overlapping O-deletion sites at distinct atoms
@@ -7,6 +9,8 @@ This module isolates the incidence classification of two O-deletion sites at
 distinct atoms whose four-edge sets overlap.  It does not construct a
 post-deletion site or a common target.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

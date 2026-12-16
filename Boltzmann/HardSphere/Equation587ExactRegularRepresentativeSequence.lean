@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
-import Boltzmann.Molecule.Equation588AdjacentInterface
+module
+
+public import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
+public import Boltzmann.Molecule.Equation588AdjacentInterface
 
 /-!
 # Exact regular representative sequences in equation (5.87)
@@ -21,6 +23,8 @@ This file does not quotient the coherent sequence, insert the merged bonds,
 identify unrelated equal natural labels, prove the tagged decompositions in
 (5.89), or construct the resulting corrected Definition-3.20 molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

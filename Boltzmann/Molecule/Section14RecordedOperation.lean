@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14ReferenceNearFar
-import Boltzmann.Molecule.Cutting.Prop125Choice1
+module
+
+public import Boltzmann.Molecule.Section14ReferenceNearFar
+public import Boltzmann.Molecule.Cutting.Prop125Choice1
 
 /-!
 # The same elementary record is a legal operation sequence
@@ -9,6 +11,8 @@ nonempty elementary-piece fields determine every emitted component and
 leave exactly its recorded final remainder. This supplies Definition 8.10
 for the actual Section 14 near/far count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,8 +38,10 @@ private theorem chain_operation (M : RawIncidence) (V : Type)
   induction steps with
   | nil =>
       intro start _ _ _ _ prior restriction
-      exact ⟨True.intro, by simp [OperationTree.branchOfCuts, OperationTree.Branch.run,
-        section14RecordedPieces, proposition1217Remaining]⟩
+      refine ⟨True.intro, ?_⟩
+      rw [List.map_nil]
+      simp [OperationTree.branchOfCuts, OperationTree.Branch.run,
+        section14RecordedPieces, proposition1217Remaining]
   | cons entry rest ih =>
       intro start chain head subsets nonempty prior restriction
       obtain ⟨link, tail⟩ := List.isChain_cons.mp chain

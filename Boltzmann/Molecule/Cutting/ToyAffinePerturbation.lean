@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
 
 /-!
 # Quantitative control of the original affine pair crossings
@@ -11,6 +13,8 @@ label relative to the first label at that same perturbed crossing time.
 These are scalar affine facts. Neither rank preservation nor a physical
 collision or trajectory is an assumption or conclusion here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputFreeCarriers
-import Boltzmann.Molecule.Cutting.ToyCutReaderReline
-import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputFreeCarriers
+public import Boltzmann.Molecule.Cutting.ToyCutReaderReline
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
 
 /-!
 # Elementary shapes and goodness on the actual free output
@@ -12,6 +14,8 @@ those concepts. Definition 9.4 uses precisely the image of the supplied
 actual output-reader support. Extra empty-edge coordinates are retained in
 the output; they are simply not read by an atomic port.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition73LocalVectorDelta
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.MeasureTheory.Measure.GiryMonad
-import Mathlib.MeasureTheory.Measure.Comap
-import Mathlib.MeasureTheory.Group.MeasurableEquiv
+module
+
+public import Boltzmann.Molecule.Definition73LocalVectorDelta
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.MeasureTheory.Measure.GiryMonad
+public import Mathlib.MeasureTheory.Measure.Comap
+public import Mathlib.MeasureTheory.Group.MeasurableEquiv
 
 /-!
 # Proposition 8.14: the normalized ordered copy-chain measure
@@ -24,6 +26,8 @@ Definition 8.12(3) output-edge assignments, remaining local distributions,
 and Proposition 8.14 itself are outside this module. No equality of measures
 is inferred from equality of supports. Dimension zero is included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

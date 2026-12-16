@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentNormalization
-import Boltzmann.Molecule.Definition818ActualComponentProfileMeasure
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentNormalization
+public import Boltzmann.Molecule.Definition818ActualComponentProfileMeasure
 
 /-!
 # Each actual complete component carries its own printed normalization
@@ -15,6 +17,8 @@ Empty and atom-free components remain in the product. This is a finite
 profile measure identity with arbitrary fixed-end orientations, not a
 native singular contraction, limit interchange or unrestricted Delta law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -103,7 +107,9 @@ theorem map_normalized_fixedProfileFluxKernel
     exact (ENNReal.ofReal_prod_of_nonneg
       (fun component _ => (zpow_pos hepsilon
         (definition73AssociatedEpsilonExponent d (Part component))).le)).symm
-  rw [Measure.map_smul, map_fixedProfileFluxKernel data wellFormed d
+  rw [Measure.map_smul _
+      (ActualComponentProductCoordinates.associatedMeasurableEquiv data wellFormed d).measurable.aemeasurable,
+    map_fixedProfileFluxKernel data wellFormed d
     presentations epsilon profiles measurableProfiles finiteProfiles fixed]
   change
     ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) •

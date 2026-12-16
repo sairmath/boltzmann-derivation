@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
-import Boltzmann.Molecule.Section14DescendantRootedMolecule
+module
+
+public import Boltzmann.Molecule.Section14DescendantIncidenceCoordinates
+public import Boltzmann.Molecule.Section14DescendantRootedMolecule
 
 /-!
 # Proposition 14.4: inherited top ends and the actual child root line
@@ -7,6 +9,8 @@ import Boltzmann.Molecule.Section14DescendantRootedMolecule
 An original top end meeting the descendant branch remains its literal top
 end. The new root decodes to the original entering bond's particle line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

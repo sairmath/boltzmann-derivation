@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section5LayerCutGoverning
+module
+
+public import Boltzmann.Molecule.Section5LayerCutGoverning
 
 /-!
 # Actual physical pair and current-layer governing gate under layer cutting
@@ -12,6 +14,8 @@ The current-layer qualifier is essential: no claim that arbitrary future
 atoms are disabled, or that independently selected history views match,
 is made. No dynamics, trajectory conjugacy or operator equality is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

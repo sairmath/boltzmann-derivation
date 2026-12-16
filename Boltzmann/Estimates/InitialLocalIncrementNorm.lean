@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.InitialSpatialTranslationBound
-import Boltzmann.Estimates.BolLocalizationMultiplicity
-import Boltzmann.Kinetic.CollisionSpatialIncrement
+module
+
+public import Boltzmann.Estimates.InitialSpatialTranslationBound
+public import Boltzmann.Estimates.BolLocalizationMultiplicity
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
 
 /-!
 # Local initial increment norms from the actual spatial derivative
@@ -18,6 +20,8 @@ initial increment weight is admitted explicitly. No evolved gradient
 bound, derivative continuity, velocity continuity or new initial
 norm hypothesis is used. The literal lattice-cover premise remains.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

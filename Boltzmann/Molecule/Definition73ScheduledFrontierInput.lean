@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledFrontierEdges
-import Boltzmann.Molecule.LineTraversalIncidenceCoverage
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledFrontierEdges
+public import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 
 /-!
 # The actual next input is the latest original-line frontier edge
@@ -20,6 +22,8 @@ actual bottom port of the next scheduled atom. Empty original lines
 remain in the frontier carrier and are handled by the preceding module.
 This is the structural reader bridge, not a measure or kernel assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ private theorem traversalCut_of_le (schedule : M.Definition73AtomLinearization)
     (hcount : count ≤ (schedule.indexOf start).val) :
     traversalCut schedule walk count = incoming := by
   have notBefore : ¬ (schedule.indexOf start).val < count := Nat.not_lt.mpr hcount
-  cases walk <;> simp only [traversalCut, if_neg notBefore]
+  cases walk <;> simp only [traversalCut, ite_eq_right notBefore]
 
 private theorem startIndex_le_of_mem_atoms (schedule : M.Definition73AtomLinearization)
     {incoming top : M.Edge} {start atom : M.Atom}
@@ -76,7 +80,7 @@ private theorem traversalCut_recorded_transition
   | finish serial =>
       simp only [LineTraversal.transitions, List.mem_singleton, Prod.mk.injEq] at member
       rcases member with ⟨rfl, rfl, rfl⟩
-      simp only [traversalCut, lt_self_iff_false, if_false, Nat.lt_succ_self, if_true,
+      simp only [traversalCut, lt_self_iff_false, ite_false, Nat.lt_succ_self, ite_true,
         and_self]
   | @step incoming bond top child parent serial parentVia rest ih =>
       simp only [LineTraversal.transitions, List.mem_cons] at member
@@ -85,7 +89,7 @@ private theorem traversalCut_recorded_transition
         constructor
         · exact traversalCut_of_le schedule (LineTraversal.step serial parentVia rest) le_rfl
         · dsimp only [traversalCut]
-          rw [if_pos (Nat.lt_succ_self _)]
+          rw [ite_eq_left (Nat.lt_succ_self _)]
           exact traversalCut_of_le schedule rest
             (Nat.succ_le_of_lt (schedule.indexOf_lt_of_parentVia parentVia))
       · have before : (schedule.indexOf child).val < (schedule.indexOf atom).val :=
@@ -94,7 +98,7 @@ private theorem traversalCut_recorded_transition
               (rest.atom_mem_atoms_of_mem_transitions tail))
         have beforeSucc : (schedule.indexOf child).val < (schedule.indexOf atom).val + 1 :=
           before.trans (Nat.lt_succ_self _)
-        simpa only [traversalCut, if_pos before, if_pos beforeSucc] using ih tail
+        simpa only [traversalCut, ite_eq_left before, ite_eq_left beforeSucc] using ih tail
 
 private theorem traversalCut_succ_of_absent
     (schedule : M.Definition73AtomLinearization)
@@ -114,11 +118,11 @@ private theorem traversalCut_succ_of_absent
           (schedule.indexOf child).val < count := by omega
       by_cases before : (schedule.indexOf child).val < count
       · have beforeSucc := condition.mpr before
-        simpa only [traversalCut, if_pos before, if_pos beforeSucc] using
+        simpa only [traversalCut, ite_eq_left before, ite_eq_left beforeSucc] using
           ih (fun atom member ↦ absent atom (List.mem_cons_of_mem child member))
       · have notBeforeSucc : ¬ (schedule.indexOf child).val < count + 1 :=
           fun h ↦ before (condition.mp h)
-        simp only [traversalCut, if_neg before, if_neg notBeforeSucc]
+        simp only [traversalCut, ite_eq_right before, ite_eq_right notBeforeSucc]
 
 private theorem serialAt_of_port_pair {atom : M.Atom} {lower upper : M.Port}
     (serial : M.Definition73SerialPairAt atom lower upper) :

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalOrderedSource
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.ActualTerminalOrderedSource
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Signed joint pairing in the actual complete-terminal order
@@ -15,6 +17,8 @@ the signed original-source identity and finite ordered absolute integral.
 The profile consumer must discharge the explicit original L1 premise.
 No native terminal contact-kernel or full P8.18 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -112,26 +116,26 @@ private abbrev TerminalBlocks :=
 local notation "Blocks" => TerminalBlocks tree d
 local notation "factors" => ActualTerminalOrderedSource.terminalMeasure tree d
 
-private instance phaseSigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseSigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance phasePiSigmaFinite (I : Type*) [Fintype I] :
+instance phasePiSigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance realPiSigmaFinite (I : Type*) [Fintype I] :
+instance realPiSigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → ℝ)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance blockSigmaFinite : SigmaFinite (blockMeasure tree d) := by
+instance blockSigmaFinite : SigmaFinite (blockMeasure tree d) := by
   letI : SigmaFinite (familyMeasure tree d) := by unfold familyMeasure; infer_instance
   unfold blockMeasure
   infer_instance
 
-private instance terminalSigmaFinite (terminal : TerminalComponent tree) :
+instance terminalSigmaFinite (terminal : TerminalComponent tree) :
     SigmaFinite (factors terminal) := by
   unfold ActualTerminalOrderedSource.terminalMeasure ActualTerminalOrderedSource.terminalPhaseMeasure
   infer_instance

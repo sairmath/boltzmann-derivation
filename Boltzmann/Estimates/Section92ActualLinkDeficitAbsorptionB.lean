@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkEmptyLedgerB
-import Boltzmann.Estimates.Section92ActualCandidateLeafSum
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkEmptyLedgerB
+public import Boltzmann.Estimates.Section92ActualCandidateLeafSum
 
 /-!
 # Unpaid good empty ends: the deficit and its absorption
@@ -46,6 +48,8 @@ The per-candidate leaf-sum heads (`CappedLeafSumAt`,
 `RegularCandidateLeafSum`, …) are not restated with the deficit here; this
 module supplies the scalar payment they need.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.ExactConnectionAlternative
-import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
+module
+
+public import Boltzmann.Molecule.Section10.ExactConnectionAlternative
+public import Boltzmann.Molecule.Section10.InitialLinkBottomReaders
 
 /-!
 # Proposition 10.4(9) after replacing the initial links
@@ -11,6 +13,8 @@ The replacement candidate is arbitrary within the position-independent
 degree-one-or-two family. Selecting the product-majorizing path forest is
 the separate Proposition 10.1 construction, not an assumption hidden here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

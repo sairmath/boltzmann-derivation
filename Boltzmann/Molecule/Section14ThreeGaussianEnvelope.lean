@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14CausalNearEnvelope
+module
+
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
 
 /-!
 # The causal normal Three factor after the original velocity absorption
@@ -10,6 +12,8 @@ for (14.28)/P6.1. It depends only on the current terminal and its earlier
 copied boundary; later integrations leave it unchanged. No source identity
 or allocation of the whole original q is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -97,7 +101,7 @@ theorem envelope_support
     (originalRead tree d terminal state).2 ∈
       definition73RealAssociatedTimeDomain (terminalData tree terminal).layers tau := by
   by_contra outside
-  exact nonzero (by simp only [envelope, if_neg outside])
+  exact nonzero (by simp only [envelope, ite_eq_right outside])
 
 /-- Earlier normal factors survive later native integrations, including
 their actual inherited/copied phases and every original signed clock. -/

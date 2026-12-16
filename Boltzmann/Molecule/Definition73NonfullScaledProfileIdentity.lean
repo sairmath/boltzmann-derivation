@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScaledProfileFactor
-import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
+module
+
+public import Boltzmann.Molecule.Definition73ScaledProfileFactor
+public import Boltzmann.Molecule.Definition73NonfullFixedCoordinateTransfer
 
 /-!
 # Nonfull scaled profiles in the existing literal history coordinates
@@ -21,6 +23,8 @@ These are pointwise identities, not an independent fixed-parameter
 marginal, a native conditional law, a limit interchange, or a cut law.
 Empty carriers and arbitrary mixed fixed-end orientations remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

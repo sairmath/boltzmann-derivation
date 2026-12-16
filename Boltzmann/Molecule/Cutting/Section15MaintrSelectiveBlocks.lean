@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountCore
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectiveNativeCountCore
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
 
 /-!
 # Chronological certificates for selective MAINTR core blocks
@@ -12,6 +14,8 @@ and the part of the current block before the witness. The construction
 of this certificate from real cuts is separate; this definition alone
 does not assume or establish a paper-level gain or cutting algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

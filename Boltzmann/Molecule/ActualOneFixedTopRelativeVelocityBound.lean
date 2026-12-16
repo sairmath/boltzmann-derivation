@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopAngular
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Original top relative-velocity gain at an actual fixed top
@@ -23,6 +25,8 @@ Only this legal top pair is treated, not mixed/other-slot pairs, own ambient
 norms, unrestricted Delta, or full Proposition9.2. No source law, finite-
 source, assumed L1 or ambient-AE restriction is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -201,7 +205,7 @@ theorem retainedFixedTop_bound_of_original_top_velocity_support
         exact close
       have flux : -min (⟪anchor.2 - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ delta :=
         (negative_flux_le_relative_speed anchor.2 v₂ omega).trans close
-      rw [show box time v₂ = C by simp only [box, if_pos ht, if_pos hv₂]]
+      rw [show box time v₂ = C by simp only [box, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

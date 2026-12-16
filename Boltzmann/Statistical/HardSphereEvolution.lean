@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.OriginalFlow
-import Boltzmann.Statistical.Correlation
+module
+
+public import Boltzmann.HardSphere.OriginalFlow
+public import Boltzmann.Statistical.Correlation
 
 /-!
 # Statistical evolution under the original hard-sphere flow
@@ -14,6 +16,8 @@ exceptional set `Z`.
 The coefficient `1/N!` remains outside the density.  It enters only through
 `originalRegularSectorMeasure` and the existing ambient `sectorMeasure`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 
@@ -266,7 +270,7 @@ theorem originalEvolvedSectorDensity_certificate_independent
     originalEvolvedSectorDensity h₁ t W =ᵐ[volume]
       originalEvolvedSectorDensity h₂ t W := by
   let μ₁ := HardSphere.originalRegularMeasure d N ε h₁.exceptional
-  have hcoe_quasi : Measure.QuasiMeasurePreserving
+  have hcoe_quasi : MeasureTheory.QuasiMeasurePreserving
       ((↑) : HardSphere.OriginalRegularConfiguration d N ε h₁.exceptional →
         Boltzmann.Configuration d N) μ₁ volume := by
     constructor
@@ -384,7 +388,7 @@ theorem map_originalRegularSectorMeasure_flow
     (hw : Measurable w) :
     Measure.map (h.flow t) (originalRegularSectorMeasure h w) =
       originalRegularSectorMeasure h (h.flowOperator t w) := by
-  rw [originalRegularSectorMeasure, Measure.map_smul]
+  rw [originalRegularSectorMeasure, Measure.map_smul _ (h.flow t).measurable.aemeasurable]
   congr 1
   apply Measure.ext
   intro A hA
@@ -408,7 +412,8 @@ theorem map_originalRegularSectorMeasure_subtypeVal
           Boltzmann.Configuration d N)
         (originalRegularSectorMeasure h w) =
       sectorMeasure (extendFromOriginalRegular h w) := by
-  rw [originalRegularSectorMeasure, sectorMeasure, Measure.map_smul]
+  rw [originalRegularSectorMeasure, sectorMeasure,
+    Measure.map_smul _ measurable_subtype_coe.aemeasurable]
   congr 1
   apply Measure.ext
   intro A hA

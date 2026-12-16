@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14GraftNewEnds
-import Boltzmann.Molecule.Section14GraftSourcePortFiber
+module
+
+public import Boltzmann.Molecule.Section14GraftNewEnds
+public import Boltzmann.Molecule.Section14GraftSourcePortFiber
 
 /-! # Proposition 14.4: all original bottom and surviving top ends of the graft -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -35,11 +39,11 @@ private theorem source_root_bottom_iff (branch : Section14TreeBranchClass) :
     rw [(Section14GraftBranch.source branch).bottomEndEdges_inter_topEndEdges
       (Section14GraftBranch.source_path branch), RawIncidence.mem_emptyEndEdges] at both
     by_contra occupied
-    rw [source_root_form, if_neg occupied] at both
+    rw [source_root_form, ite_eq_right occupied] at both
     cases both
   · intro absent
     exact (Section14GraftBranch.source branch).isBottomEnd_of_emptyEnd
-      ((source_root_form branch).trans (if_pos absent))
+      ((source_root_form branch).trans (ite_eq_left absent))
 
 /-- Every original bottom end survives the root graft, including the
 empty input particle's conversion to a free nonempty bottom end. -/

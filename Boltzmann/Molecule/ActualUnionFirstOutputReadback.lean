@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualUnionFirstSourceSplit
+module
+
+public import Boltzmann.Molecule.ActualUnionFirstSourceSplit
 
 /-!
 # Sidewise actual first-output readers for the original union source
@@ -22,6 +24,8 @@ actual star readers and the SAME arbitrary measurable joint test. The
 remaining second-cut enhanced-source/canonical-class identification and
 whole nested radial/printed-flux source identity are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

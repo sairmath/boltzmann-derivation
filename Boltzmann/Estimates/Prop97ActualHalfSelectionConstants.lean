@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.Good
-import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+module
+
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.Good
+public import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 
 /-!
 # Common half numerical constants including the SOME power chain
@@ -11,6 +13,8 @@ The common entry chooses the actual SOME powers and large bound before any
 epsilon, parameter record, source, selector, state, count or gain.
 This is a numerical prerequisite, not an all-branch execution producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

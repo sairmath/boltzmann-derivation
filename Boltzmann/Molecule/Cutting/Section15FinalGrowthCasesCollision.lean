@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSource
-import Boltzmann.HardSphere.Section15LowerClosureCollisionBound
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSource
+public import Boltzmann.HardSphere.Section15LowerClosureCollisionBound
 
 /-!
 # Actual first-crossing connection bounds on the same original E history
@@ -15,6 +17,8 @@ deduced from source support. The independent pointwise subsystem BFK input
 is retained. No AE statement is specialized to an arbitrary trajectory.
 This conditional integration is not the original Proposition15.1 theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

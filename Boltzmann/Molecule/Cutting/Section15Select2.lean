@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.RecollisionMultigraph
-import Mathlib.Order.Interval.Finset.Fin
+module
+
+public import Boltzmann.Molecule.RecollisionMultigraph
+public import Mathlib.Order.Interval.Finset.Fin
 
 /-!
 # Section 15: literal-bond SELECT2 paths and finite clean executions
@@ -24,6 +26,8 @@ short-path stopping condition, and `Section15Select2Connected` proves
 connectedness of every current set. Neither properness nor the circuit-rank
 size estimate of Proposition 15.8 is assumed in a record or claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

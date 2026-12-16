@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5FullForestSourceTrace
-import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
-import Boltzmann.Combinatorics.RootedPenroseForestEdgeFixedPoint
+module
+
+public import Boltzmann.HardSphere.Section5FullForestSourceTrace
+public import Boltzmann.HardSphere.RootedPenroseRetainedIntrinsic
+public import Boltzmann.Combinatorics.RootedPenroseForestEdgeFixedPoint
 
 /-!
 # The trace of a regular molecule uses an actual selected forest
@@ -9,6 +11,8 @@ The input clauses refer only to the target molecule: intrinsic forest,
 strict component size, and an external root in every component carrying
 an O atom. Rootless C-components are allowed and stay in the complement.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

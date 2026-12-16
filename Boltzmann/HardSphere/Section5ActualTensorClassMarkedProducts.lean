@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualCoherentTensorMarkedInput
-import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
-import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
-import Boltzmann.HardSphere.Section5CoherentNormalizedSector
+module
+
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorMarkedInput
+public import Boltzmann.HardSphere.Section5ActualRegularClassMarkedExpansion
+public import Boltzmann.HardSphere.Section5ActualSingleOrbitIntegrable
+public import Boltzmann.HardSphere.Section5CoherentNormalizedSector
 
 /-!
 # The actual tensor input gives the original regular marked products
@@ -12,6 +14,8 @@ and the actual equation-(5.60) factorization supplies each component
 product. The original full-tail marginal and complete nonroot permutation
 average then read this as the original normalized native sector.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -358,8 +362,8 @@ theorem ae_actualRegularClassMarkedProducts_eq_tensorSector
           two hd positive tau (base cls anchor full permutation) (orbit_native_count two cls anchor full permutation)
           f0 finite fA factorL1 cumulant previousL1)
       filter_upwards [each] with head terms
-      rw [actualRegularClassMarkedProducts, dif_pos present, dif_pos full]
-      rw [normalized head, dif_pos full]
+      rw [actualRegularClassMarkedProducts, dite_eq_left present, dite_eq_left full]
+      rw [normalized head, dite_eq_left full]
       simp only [definition48InverseFactorialReal_eq, Nat.factorial_zero, Nat.cast_one, inv_one, mul_one]
       rw [mul_left_comm]
       apply congrArg (fun value : ℝ => (Nat.factorial (definition537Definition511FParticleCount cls - s) : ℝ)⁻¹ * value)
@@ -370,10 +374,10 @@ theorem ae_actualRegularClassMarkedProducts_eq_tensorSector
       rw [orbit_epsilon two cls anchor full permutation] at term
       exact term.symm
     · exact Filter.Eventually.of_forall fun head => by
-        rw [actualRegularClassMarkedProducts, dif_pos present, dif_neg full,
-          normalized head, dif_neg full, mul_zero]
+        rw [actualRegularClassMarkedProducts, dite_eq_left present, dite_eq_right full,
+          normalized head, dite_eq_right full, mul_zero]
   · exact Filter.Eventually.of_forall fun head => by
-      rw [actualRegularClassMarkedProducts, dif_neg present,
+      rw [actualRegularClassMarkedProducts, dite_eq_right present,
         normalizedFullRegularSectorTerm_zero_of_no_anchor cls present two hd positive tau, mul_zero]
 
 end ClassOrbit

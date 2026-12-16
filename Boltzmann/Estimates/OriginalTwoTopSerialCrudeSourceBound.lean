@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialContactWitness
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedWindows
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Crude actual-source bound on the original serial two-top C orientation
@@ -32,6 +34,8 @@ This is one concrete retained-top orientation, not all-fixed transport,
 a {44} bound, or a physical Delta identification.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -186,7 +190,7 @@ theorem integrable_and_abs_normalizedIntegral_le_original_layer
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperSingleLowerGeometry
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperSingleLowerGeometry
 
 /-!
 # Execute the legal upper singleton and its finite lower repair
@@ -8,6 +10,8 @@ The actual singleton branch of MAINUD (3) supplies the lower geometry to
 constructed repair trace. It removes precisely the chosen upper atom,
 restores lower properness, and retains exact Four and 33 accounting.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

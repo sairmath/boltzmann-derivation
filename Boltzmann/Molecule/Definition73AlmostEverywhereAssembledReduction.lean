@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
-import Boltzmann.Molecule.Definition73ScheduledJointSupport
-import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledWholeDomainTieNullity
+public import Boltzmann.Molecule.Definition73ScheduledJointSupport
+public import Boltzmann.Molecule.Definition73AssembledGeneralAssociatedReduction
 
 /-!
 # Almost-everywhere actual associated reduction of whole-domain regular data
@@ -25,6 +27,8 @@ All original carriers and end statuses remain. This is not identification
 with prescribed governing dynamics, a physical-indicator equality or
 the complete source Proposition 7.5. No full-molecule hypothesis is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,7 +68,7 @@ theorem ae_definition73ScheduledRegularJointMeasure_assembledGeneralAssociatedRe
   have dimensionPositive : 0 < d := by omega
   have injectiveAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' domainMeasurable, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       schedule.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         hWF.linePathWellFormed presentations dimensionPositive hepsilon data.layers tau
   have regularAE : ∀ᵐ state ∂joint.restrict domain,

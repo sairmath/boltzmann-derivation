@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPairHeight
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairHeight
 
 /-!
 # Height order of the actual original polygon pairs
@@ -9,6 +11,8 @@ height also lies strictly between the two extreme cosine heights. The
 proofs use the explicit original pair-height formula and the original atom
 bounds. No physical rank correspondence or height ordering is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

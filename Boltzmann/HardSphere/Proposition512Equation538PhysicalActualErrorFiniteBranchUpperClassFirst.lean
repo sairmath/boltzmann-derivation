@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst
 
 /-!
 # Finite-branch upper-integrability actual-error class-first construction
@@ -24,6 +26,8 @@ This module does not construct the cross-tail
 `Definition538Equation517PhysicalActualErrorPaperRootZeroExtendedNormalizedTailBoundary`,
 and makes no new off-support claim about the abstract zero-extended majorant.
 -/
+
+@[expose] public section
 
 
 namespace Boltzmann.HardSphere
@@ -158,7 +162,7 @@ private theorem finiteBranchUpperClassFirst_identityCanonicalExactSupport
     (definition538PhysicalActualErrorNormalizedAnchor
       definition511Class support k).error.2⟩
 
-private noncomputable instance finiteBranchUpperClassFirst_configurationVolume_sigmaFinite
+noncomputable instance finiteBranchUpperClassFirst_configurationVolume_sigmaFinite
     {d k : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d k)) := by
   change SigmaFinite (Measure.pi
@@ -625,7 +629,7 @@ theorem definition538PhysicalActualErrorIdentityCanonicalPaperRootSupportedMajor
           apply Fin.ext
           rfl
         rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-          dif_pos rootCoordinate, Function.comp_apply, sourceIndex_eq,
+          dite_eq_left rootCoordinate, Function.comp_apply, sourceIndex_eq,
           Boltzmann.Statistical.appendConfiguration_castAdd]
       · have nonrootCoordinate :
             retainedIndex.1 - s <
@@ -655,7 +659,7 @@ theorem definition538PhysicalActualErrorIdentityCanonicalPaperRootSupportedMajor
           apply Fin.ext
           rfl
         rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-          dif_neg rootCoordinate, Function.comp_apply, sourceIndex_eq,
+          dite_eq_right rootCoordinate, Function.comp_apply, sourceIndex_eq,
           Boltzmann.Statistical.appendConfiguration_natAdd]
         rw [definition538ConfigurationHeadTailMeasurableEquiv_fst_apply]
         rw [← chartIndex_eq, tailChart_apply]

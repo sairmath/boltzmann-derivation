@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequencePushout
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequencePushout
 
 /-!
 # A genuine pushout labeling preserving EVERY actual terminal label
@@ -18,6 +20,8 @@ Transport of their intermediate root indices, initial-link factors and
 integrals remains a separate obligation; a molecular majorant does not
 follow from this labeling construction alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ def terminalAnchoredLabel (owner : sequence.PushoutLine) : ℕ :=
 theorem terminalAnchoredLabel_of_terminalAnchored
     {owner : sequence.PushoutLine} (anchored : sequence.TerminalAnchored owner) :
     sequence.terminalAnchoredLabel owner = sequence.pushoutLineLabel owner := by
-  rw [terminalAnchoredLabel, if_pos anchored]
+  rw [terminalAnchoredLabel, ite_eq_left anchored]
 
 theorem terminalAnchoredLabel_le_of_terminalAnchored
     {owner : sequence.PushoutLine} (anchored : sequence.TerminalAnchored owner) :
@@ -85,7 +89,7 @@ theorem terminalAnchoredLabel_le_of_terminalAnchored
 theorem originalLabelBound_lt_terminalAnchoredLabel
     {owner : sequence.PushoutLine} (unanchored : ¬ sequence.TerminalAnchored owner) :
     sequence.originalLabelBound < sequence.terminalAnchoredLabel owner := by
-  rw [terminalAnchoredLabel, if_neg unanchored]
+  rw [terminalAnchoredLabel, ite_eq_right unanchored]
   omega
 
 /-- Injectivity is proved directly; the old full/required label kernels
@@ -95,7 +99,7 @@ theorem terminalAnchoredLabel_injective : Function.Injective sequence.terminalAn
   by_cases firstAnchored : sequence.TerminalAnchored first
   · by_cases secondAnchored : sequence.TerminalAnchored second
     · apply sequence.terminalAnchored_label_injective firstAnchored secondAnchored
-      simpa only [terminalAnchoredLabel, if_pos firstAnchored, if_pos secondAnchored] using same
+      simpa only [terminalAnchoredLabel, ite_eq_left firstAnchored, ite_eq_left secondAnchored] using same
     · have le := sequence.terminalAnchoredLabel_le_of_terminalAnchored firstAnchored
       have gt := sequence.originalLabelBound_lt_terminalAnchoredLabel secondAnchored
       omega
@@ -103,7 +107,7 @@ theorem terminalAnchoredLabel_injective : Function.Injective sequence.terminalAn
     · have gt := sequence.originalLabelBound_lt_terminalAnchoredLabel firstAnchored
       have le := sequence.terminalAnchoredLabel_le_of_terminalAnchored secondAnchored
       omega
-    · simp only [terminalAnchoredLabel, if_neg firstAnchored, if_neg secondAnchored] at same
+    · simp only [terminalAnchoredLabel, ite_eq_right firstAnchored, ite_eq_right secondAnchored] at same
       apply (Fintype.equivFin sequence.PushoutLine).injective
       apply Fin.ext
       omega

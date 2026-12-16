@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualGoodThreeExternalTransferB
+module
+
+public import Boltzmann.Estimates.Section92ActualGoodThreeExternalTransferB
 
 /-!
 # The good `{4}` branches without initial links at the fold's isolated node
@@ -33,6 +35,8 @@ the piece and derives the (9.16) near support of its non-link branches.
 Nonclaims: the initial-link branches `(e, e′) ∈ L`, `(ei, ej) ∈ L` of
 (3e) are not treated; no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

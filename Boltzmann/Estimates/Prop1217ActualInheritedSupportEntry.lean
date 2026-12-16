@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualInheritedFreeBottom
-import Boltzmann.Molecule.Definition814TerminalFixedLine
+module
+
+public import Boltzmann.Estimates.Prop1217ActualInheritedFreeBottom
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
 
 /-!
 # The canonical inherited support endpoint has the actual entry geometry
@@ -11,6 +13,8 @@ prescribed outside-UP entry then give intactness of this very endpoint's
 native segment. No arbitrary native bottom or line-alignment premise is
 substituted for the endpoint used by the effective OWN pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

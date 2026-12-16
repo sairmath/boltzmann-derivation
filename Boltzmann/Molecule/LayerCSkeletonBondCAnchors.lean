@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition320
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Definition320
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Canonical layer C-skeleton bonds from their C-atom anchors
@@ -16,6 +18,8 @@ slots are counted separately; their atom identities need not be distinct.
 Layer reachability is used to infer ambient reachability only in that
 direction, never conversely. No new orientation certificate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

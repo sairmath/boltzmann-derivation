@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNestedUnionClassAllocation
+module
+
+public import Boltzmann.Molecule.ActualNestedUnionClassAllocation
 
 /-!
 # Newly affected original classes in either actual child
@@ -19,6 +21,8 @@ This module proves geometry only. It does not infer a source measure from
 support, identify a child canonical maximal-class chain, or claim an entire
 mixed cut-tree operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

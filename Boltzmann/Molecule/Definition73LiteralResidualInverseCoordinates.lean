@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+module
+
+public import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Actual inverse coordinates for the literal simultaneous residual
@@ -31,6 +33,8 @@ unrestricted critical-fiber completion, physical indicator or Proposition
 7.5 integral identity. In particular it does not infer singular nullity
 from ambient nullity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -138,7 +142,7 @@ private theorem literalResidual_restrict_isOpenMap
     (presentations : M.Definition73AtomBranchPresentationFamily) (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) :
     IsOpenMap
-      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).restrict
+      ((definition73FixedBottomPrintedStrictStratum hpath presentations bottom).domRestrict
         (definition73FixedBottomLiteralPrintedResidual hpath presentations epsilon bottom)) := by
   let stratum := definition73FixedBottomPrintedStrictStratum hpath presentations bottom
   let residual := definition73FixedBottomLiteralPrintedResidual hpath presentations epsilon bottom
@@ -148,7 +152,7 @@ private theorem literalResidual_restrict_isOpenMap
   have ambient := literalResidual_map_nhds schedule hpath presentations epsilon bottom
     outputs.1 outputs.2
   have subtypeNeighborhood := hopen.isOpenEmbedding_subtypeVal.map_nhds_eq outputs
-  have equality : Filter.map (stratum.restrict residual) (𝓝 outputs) =
+  have equality : Filter.map (stratum.domRestrict residual) (𝓝 outputs) =
       𝓝 (residual outputs.1) := by
     calc
       _ = Filter.map residual (Filter.map (Subtype.val : stratum →

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairLocality
-import Boltzmann.HardSphere.ExactPenroseEquation510OrderLocality
-import Boltzmann.HardSphere.PartialDynamicsFunctionLocality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairLocality
+public import Boltzmann.HardSphere.ExactPenroseEquation510OrderLocality
+public import Boltzmann.HardSphere.PartialDynamicsFunctionLocality
 
 /-!
 # Locality of the certified equation-(5.10) middle multiplier
@@ -17,6 +19,8 @@ of the retained molecule.  This removes middle locality as an external field
 from the equation-(5.28) bridge.  It does not prove that the full-reduction
 order schedule is equivalent to the paper's literal `1_prec` predicate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

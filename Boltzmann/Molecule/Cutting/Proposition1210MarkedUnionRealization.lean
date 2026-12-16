@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Proposition1210ActualComponentAssignment
-import Boltzmann.Molecule.Cutting.Proposition1211
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
-import Boltzmann.Molecule.Cutting.ToyUp
-import Boltzmann.Molecule.Cutting.Section15LocalFreeFullness
+module
+
+public import Boltzmann.Molecule.Cutting.Proposition1210ActualComponentAssignment
+public import Boltzmann.Molecule.Cutting.Proposition1211
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+public import Boltzmann.Molecule.Cutting.ToyUp
+public import Boltzmann.Molecule.Cutting.Section15LocalFreeFullness
 
 /-!
 # The actual marked-union free cut and its legal UP run
@@ -20,6 +22,8 @@ count remains separate: a simple-graph isomorphism alone does not preserve
 the bond multiplicities in `recollisionNumber`.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

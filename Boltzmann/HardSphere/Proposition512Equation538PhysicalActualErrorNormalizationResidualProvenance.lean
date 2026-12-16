@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 
 /-!
 # Actual-error normalization residual provenance
@@ -27,6 +29,8 @@ No aggregate source equality is converted into a termwise equality.  No
 signed cancellation, cardinality-selected permutation, support-coverage
 claim, or statement uniform over infinitely many tail offsets is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -239,7 +243,7 @@ private noncomputable def definition538PhysicalActualErrorNormalizationAnchorTai
         omega }
 
 @[simp]
-private theorem definition538PhysicalActualErrorNormalizationAnchorTailSubsetEquivNonrootLabelSet_apply_val
+theorem definition538PhysicalActualErrorNormalizationAnchorTailSubsetEquivNonrootLabelSet_apply_val
     {parameters : Definition57Parameters} {ell s n : ℕ}
     {definition511Class : Definition511FError parameters ell s}
     {subset : Definition537PhysicalErrorAdmissibleTailSubset n
@@ -554,7 +558,7 @@ private def definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPer
     finSumFinEquiv
 
 @[simp]
-private theorem definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation_castAdd
+theorem definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation_castAdd
     (s n : ℕ) (permutation : Equiv.Perm (Fin n)) (root : Fin s) :
     definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation s n permutation
         (Fin.castAdd n root) =
@@ -562,7 +566,7 @@ private theorem definition538PhysicalActualErrorNormalizationRootFixedAmbientTai
   simp [definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation]
 
 @[simp]
-private theorem definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation_natAdd
+theorem definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation_natAdd
     (s n : ℕ) (permutation : Equiv.Perm (Fin n)) (tail : Fin n) :
     definition538PhysicalActualErrorNormalizationRootFixedAmbientTailPermutation s n permutation
         (Fin.natAdd s tail) =

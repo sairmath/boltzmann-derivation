@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUpFirstSegmentShape
-import Boltzmann.Estimates.Prop1217NoneUpperSweep
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUpFirstSegmentShape
+public import Boltzmann.Estimates.Prop1217NoneUpperSweep
 
 /-!
 # Intact original bottom segments survive actual degree-two cuts
@@ -10,6 +12,8 @@ serial O partner and the C fixed-port count exclude degree two. Induct
 over the same chosen trace with its preserved global no-top guard.
 No strict-lower anchor, selected-layer assumption or new run is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

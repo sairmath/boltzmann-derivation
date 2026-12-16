@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNativeRestRealTest
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNativeRestRealTest
 
 /-!
 # Normal Three estimates for the complete coupled original/native test
@@ -15,6 +17,8 @@ precede dimension and radius, kernels precede tests, and C/O plus both
 fixed-side cases remain. The spectator/canonical-tail estimate, physical
 support production and original global conclusions remain separate gaps.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

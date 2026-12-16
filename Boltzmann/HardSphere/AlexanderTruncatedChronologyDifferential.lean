@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderTruncatedChronologyWord
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedChronologyWord
 
 /-!
 # Derivatives and injectivity of actual finite truncated chronologies
@@ -6,6 +8,8 @@ import Boltzmann.HardSphere.AlexanderTruncatedChronologyWord
 The chain rule follows the same phase and history-dependent source as
 physical recognition. It does not assert global injectivity of the flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

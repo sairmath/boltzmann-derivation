@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # The literal actual empty-source box with a near/far weight
@@ -12,6 +14,8 @@ The external center is a parameter, not a claim of independence from other
 components; a later joint consumer must instantiate its actual other reader.
 Verification evidence and scope are recorded in the accompanying source map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

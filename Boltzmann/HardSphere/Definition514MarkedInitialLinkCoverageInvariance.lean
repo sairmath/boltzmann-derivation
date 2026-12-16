@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
-import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedExactFRelabeling
+public import Boltzmann.HardSphere.Definition514ComponentRestrictionTransport
 
 /-!
 # Canonical initial-link coverage under genuine marked isomorphism
@@ -23,6 +25,8 @@ the original component convention, or establish decoder injectivity or
 an analytic/operator identity. Empty slots, atom-free lines, diagonal
 links, and shared endpoints are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

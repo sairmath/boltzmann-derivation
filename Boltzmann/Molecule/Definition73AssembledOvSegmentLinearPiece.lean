@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledOvSegmentFreeFlight
-import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
-import Boltzmann.Molecule.Definition73TimeCellHorizon
-import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+module
+
+public import Boltzmann.Molecule.Definition73AssembledOvSegmentFreeFlight
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
+public import Boltzmann.Molecule.Definition73TimeCellHorizon
+public import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 
 /-!
 # Actual linear pieces on the original maximal ov-segment cells
@@ -24,6 +26,8 @@ Both atom kinds and all end statuses are retained. This construction does
 not yet assert maximality, a bijection with all maximal pieces, a full
 associated reduction, or the prescribed physical-indicator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

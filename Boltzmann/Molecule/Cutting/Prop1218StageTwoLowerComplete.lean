@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerRun
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerReplay
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFinishing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerRun
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerReplay
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFinishing
 
 /-!
 # Qualitative completion with a produced whole-state lower prefix
@@ -15,6 +17,8 @@ Its lower Four budget is only the number of lower atoms. This is not the
 Stage 2 3COMPDN algorithm or its ov-component gain, and does not prove the
 quantitative conclusion of Proposition 12.18 or discharge its obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

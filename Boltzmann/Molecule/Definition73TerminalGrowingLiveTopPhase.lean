@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
+module
+
+public import Boltzmann.Molecule.Definition73GrowingLivePhaseReader
 
 /-!
 # The terminal growing-live reader is the original top-end phase
@@ -22,6 +24,8 @@ These are literal edge and phase readers, not a top marginal measure
 assertion, a physical terminal-time claim, prescribed dynamics, or a
 change to any original end status or phase-space carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

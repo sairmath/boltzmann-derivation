@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579RawAggregateZeroTimeRate
-import Boltzmann.Main.ZeroTimeCorrelationBoundary
+module
+
+public import Boltzmann.Main.Proposition518Equation579RawAggregateZeroTimeRate
+public import Boltzmann.Main.ZeroTimeCorrelationBoundary
 
 /-!
 # Raw-aggregate zero-time correlation boundary
@@ -36,6 +38,8 @@ not construct the Proposition-3.25 data, invert an aggregate identity
 termwise, prove the positive-time estimates, propagate the boundary in time,
 or establish Proposition 5.18 in full or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

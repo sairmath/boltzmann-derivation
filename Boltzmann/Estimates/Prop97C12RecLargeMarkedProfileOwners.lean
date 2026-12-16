@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramGeometry
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedProfileCharge
-import Boltzmann.Estimates.Prop97C12RecLargeOwnerInterval
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeMarkedProgramGeometry
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedProfileCharge
+public import Boltzmann.Estimates.Prop97C12RecLargeOwnerInterval
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
 
 /-!
 # The same actual Case B profile's entire original owner family
@@ -21,6 +23,8 @@ No all-layer completion, target-owner family, half-count, measurable support
 or numerical gain bound is assumed. This does not execute either gain case
 or construct a Proposition 9.7 Output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

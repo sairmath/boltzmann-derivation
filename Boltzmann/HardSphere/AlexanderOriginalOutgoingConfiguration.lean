@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalGap
-import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+public import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
 
 /-!
 # The genuine full-configuration outgoing state of an original trajectory
@@ -16,6 +18,8 @@ normal and restores the strict incoming sign. The reflected reverse pair
 is exactly the velocity reversal of the original incoming pair. These are
 local endpoint identities, not a backward-trajectory existence assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralLabelFactorIntegral
-import Boltzmann.Molecule.Definition73AllODeletionLiteralRealIntegral
+module
+
+public import Boltzmann.Molecule.Definition73LiteralLabelFactorIntegral
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralRealIntegral
 
 /-!
 # Actual all-O comparison for independent terminal data
@@ -12,6 +14,8 @@ unrestricted Delta and physical acceptance are separate obligations.
 Locked source: arXiv:2408.07818v3. See docs/INITIAL_FACTOR_CHOICE_C537.md
 for the exact premises, source mapping, frozen inventory and verification record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

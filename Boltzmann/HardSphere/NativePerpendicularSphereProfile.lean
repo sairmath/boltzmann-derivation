@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.MeasurableNormalReflection
-import Boltzmann.HardSphere.NativeSphereExactHeightLaw
+module
+
+public import Boltzmann.HardSphere.MeasurableNormalReflection
+public import Boltzmann.HardSphere.NativeSphereExactHeightLaw
 
 /-!
 # Native varying-perpendicular-sphere profiles
@@ -18,6 +20,8 @@ existing total height chart and its normal and height parameters. No
 measurable-family, finite-profile, conditional-source, or prescribed-
 height measure identity is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -142,7 +146,7 @@ theorem measurable_parameterized_nativePerpendicularSphereProfile
     exact integrated
   · have hd0 : d = 0 := Nat.eq_zero_of_not_pos hd
     subst d
-    letI : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
+    let : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
       have zeroVector : (omega : Velocity 0) = 0 := Subsingleton.elim _ _
       exact zero_ne_one (by
         simpa only [zeroVector, norm_zero] using CollisionNormal.norm_coe omega)⟩
@@ -222,7 +226,7 @@ theorem measurable_parameterized_heightProfile
     exact integrated
   · have hd0 : d = 0 := Nat.eq_zero_of_not_pos hd
     subst d
-    letI : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
+    let : IsEmpty (CollisionNormal 0) := ⟨fun omega => by
       have zeroVector : (omega : Velocity 0) = 0 := Subsingleton.elim _ _
       exact zero_ne_one (by
         simpa only [zeroVector, norm_zero] using CollisionNormal.norm_coe omega)⟩

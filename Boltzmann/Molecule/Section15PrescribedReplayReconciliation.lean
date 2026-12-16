@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
-import Boltzmann.HardSphere.Section5CausalReplayGoverning
+module
+
+public import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
+public import Boltzmann.HardSphere.Section5CausalReplayGoverning
 
 /-!
 # Identify the two existing finite prescribed-history implementations
@@ -17,6 +19,8 @@ rule with the separate geometric Definition-3.17 oracle or change that
 oracle's layer convention. No new dynamics, word acceptance, finite-history
 existence or relative-reduction premise is supplied.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -45,7 +49,7 @@ theorem section15PrescribedWordConsume_eq_some_iff_replay
         intro success
         by_cases gate : MoleculePrescribedGate data labels completed pair
         · rw [section15PrescribedWordConsume_cons,
-            section15PrescribedWordStep, dif_pos gate] at success
+            section15PrescribedWordStep, dite_eq_left gate] at success
           exact .cons pair gate.choose gate.choose_spec.1 gate.choose_spec.2
             (ih _ success)
         · simp [section15PrescribedWordConsume_cons,

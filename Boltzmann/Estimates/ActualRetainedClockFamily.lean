@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualNormalORetainedClockBox
+module
+
+public import Boltzmann.Estimates.ActualNormalORetainedClockBox
 
 /-!
 # One actual normal-O gain retaining a finite family of clock windows
@@ -15,6 +17,8 @@ The own native kernel supplies the off-child-test zero argument, and the
 existing fixed-child epsilon factor is consumed once. No finite tail,
 whole-word product, physical-goodness classification or count is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

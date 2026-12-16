@@ -3,9 +3,10 @@
 The library has 10,419 Lean modules, all imported by the
 [umbrella `Boltzmann.lean`](../Boltzmann.lean). The import closure of the main theorem,
 `Boltzmann.Main.TheoremOneClassicalHolds`, has 7,474 of them. Every module is
-compiled with Lean v4.32.1, mathlib v4.32.1 and the options of
+compiled with Lean v4.35.0, mathlib v4.35.0 and the options of
 [`lakefile.toml`](../lakefile.toml) (`autoImplicit = false`,
-`warningAsError = true`).
+`warningAsError = true`, and the compatibility options of the module-system
+port described in [COMPAT_OPTIONS](COMPAT_OPTIONS.md)).
 
 ## With Lake
 
@@ -29,8 +30,16 @@ gigabytes.
 
 ## How the checked objects were produced
 
-The library was not built in one run. During the development, objects were
-produced in three ways, always with the toolchain and the options above:
+Since the port to Lean v4.35.0 (December 2026), every object is produced by
+Lake. The objects of the 7,474 modules of the theorem's import closure come
+from the Lake build of the v4.35.0 port of that closure (branch
+`palomar/rd`) and were reused through their Lake traces, which hash the
+sources, the options and the imports; the other 2,945 modules were built by
+`lake build` in this repository. A single cold `lake build` has not been run.
+
+Before the port, with Lean v4.32.1, the library was not built in one run.
+Objects were produced in three ways, always with the toolchain and the options
+of that time:
 
 - by `lake build` in a working copy of this repository;
 - module by module with `lean`, for the modules whose Lake-built objects had
@@ -41,12 +50,11 @@ produced in three ways, always with the toolchain and the options above:
 - module by module with `lean`, for each batch of new modules published
   after that.
 
-For the final commit, every module is traced to an object compiled from its
-current source against objects of the current sources of its imports: the
-check compares source hashes with the build records, follows the imports, and
-recompiles what it cannot trace. [VERIFICATION](VERIFICATION.md) records the
-result. A single cold `lake build` of the final commit has not been run; it is
-the remaining independent check, and needs nothing beyond the repository.
+For the last v4.32.1 commit, every module was traced to an object compiled
+from its current source against objects of the current sources of its
+imports: the check compared source hashes with the build records, followed the
+imports, and recompiled what it could not trace.
+[VERIFICATION](VERIFICATION.md) records both results.
 
 ## Checks without a build
 

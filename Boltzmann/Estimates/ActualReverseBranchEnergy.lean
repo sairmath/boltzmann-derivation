@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualClockOrientationReversal
-import Boltzmann.Molecule.ActualRegularLocalEnergy
-import Boltzmann.Molecule.Cutting.ToyCollisionMomentum
-import Boltzmann.Estimates.ActualDescendantVelocityProduct
+module
+
+public import Boltzmann.Molecule.ActualClockOrientationReversal
+public import Boltzmann.Molecule.ActualRegularLocalEnergy
+public import Boltzmann.Molecule.Cutting.ToyCollisionMomentum
+public import Boltzmann.Estimates.ActualDescendantVelocityProduct
 
 /-!
 # Original branch energy under literal orientation reversal
@@ -26,6 +28,8 @@ not a reversed regular-source law, a constant raw-bottom statement, a
 forest decomposition, or the complete Proposition9.8.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

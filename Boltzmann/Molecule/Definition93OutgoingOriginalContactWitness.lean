@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomDoubleUpdateReadback
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomDoubleUpdateReadback
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # One original contact witness for the outgoing two-atom source
@@ -22,6 +24,8 @@ assumed contact support, Bochner integrability, finite source mass or
 positivity of epsilon is required. This is a support witness for the
 literal outgoing geometry, not a proof of every Proposition 9.3 orientation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

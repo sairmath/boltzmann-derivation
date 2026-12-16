@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
-import Boltzmann.HardSphere.RegularRealizationAEAdapter
-import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
+public import Boltzmann.HardSphere.RegularRealizationAEAdapter
+public import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
 
 /-!
 # Integral laws for the literal existing Chapter-5 replay fibers
@@ -14,6 +16,8 @@ not used to identify them. The physical density and every original initial
 preimage remain unchanged. No molecular support factorization or error
 smallness estimate follows from these whole-flow analytic laws alone.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

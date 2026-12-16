@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderSourceComponentGate
+module
+
+public import Boltzmann.HardSphere.AlexanderSourceComponentGate
 
 /-!
 # The existing positive-view bounds on genuine component carriers
@@ -9,6 +11,8 @@ and bond-recollision identity identify the EXISTING positive-view consumer
 with the actual collision graph invariant. Empty particle lines and parallel
 collision identities remain present. No numerical correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

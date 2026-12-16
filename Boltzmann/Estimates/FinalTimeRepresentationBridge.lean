@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Main
+module
+
+public import Boltzmann.Estimates.Main
 
 /-!
 # The Definition-1.6 final-time representation bridge
@@ -19,6 +21,8 @@ identity `tau = t / L`, derive `tau < 1`, prove the interval subdivision also
 printed in (1.30), construct a positive-width realization at `t = 0`, or build
 a context family or an arbitrary-time conclusion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5RegularCUnionRealization
-import Boltzmann.Molecule.Section15RootPaddingCore
+module
+
+public import Boltzmann.HardSphere.Section5RegularCUnionRealization
+public import Boltzmann.Molecule.Section15RootPaddingCore
 
 /-!
 # A bounded empty-word C complement on any physical label set
@@ -9,6 +11,8 @@ positive layer with no roots. It has no atoms or links, each deleted
 cluster contains at most one particle, and each recollision count is zero.
 The label set may be empty.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

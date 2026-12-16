@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73CollisionJointReversal
-import Boltzmann.Molecule.Definition73GrowingLiveKernelSquare
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
+public import Boltzmann.Molecule.Definition73GrowingLiveKernelSquare
 
 /-!
 # Exact native all-line joint reversal of one actual local update
@@ -23,6 +25,8 @@ it does not use C velocity/time reversal. Backward-prefix recursion, mixed
 fixed-bottom parameters, global cut assembly and unrestricted Delta remain
 outside this one-step result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

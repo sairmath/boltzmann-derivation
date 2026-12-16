@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
-import Boltzmann.Molecule.ActualSingletonClockReadback
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
+public import Boltzmann.Molecule.ActualSingletonClockReadback
 
 /-!
 # Actual incoming-contact reconstruction of deleted clocks
@@ -11,6 +13,8 @@ otherwise.  Consequently restoration evaluates the SAME arbitrary original
 observable at a deterministic reconstruction, with a contact indicator.
 No event descent or constancy in a deleted clock is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -150,9 +154,9 @@ theorem lintegral_overlapClockKernel_eq_contact_indicator {d : ℕ}
   by_cases hcontact : (epsilon, incoming) ∈ incomingContactSupport d
   · obtain ⟨time, hincoming, hradius⟩ :=
       (mem_incomingContactSupport_iff epsilon incoming).mp hcontact
-    rw [if_pos hcontact, overlapClockKernel_eq_dirac_of_contact incoming hincoming hradius,
+    rw [ite_eq_left hcontact, overlapClockKernel_eq_dirac_of_contact incoming hincoming hradius,
       lintegral_dirac, incomingContactTime_of_contact incoming hincoming hradius]
-  · rw [if_neg hcontact, overlapClockKernel_eq_zero_of_not_contact epsilon incoming hcontact,
+  · rw [ite_eq_right hcontact, overlapClockKernel_eq_zero_of_not_contact epsilon incoming hcontact,
       lintegral_zero_measure]
 
 variable {source target : MoleculeData} {d : ℕ}
@@ -199,7 +203,7 @@ theorem measurable_contactExpansion (deletion : ODeletion source target)
     Measurable (contactExpansion (d := d) deletion presentations epsilon) := by
   unfold contactExpansion
   apply (measurable_zeroExpansion deletion).fst.prodMk
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro atom
   by_cases heq : atom = deletion.site.atom
   · subst atom
@@ -223,7 +227,7 @@ theorem contactExpansion_retainedClock (deletion : ODeletion source target)
     (contactExpansion deletion presentations epsilon state).2 atom =
       state.2 (deletion.atomEquiv ⟨atom, hretained⟩) := by
   simp only [contactExpansion, Function.update_of_ne hretained, zeroExpansion,
-    dif_neg hretained]
+    dite_eq_right hretained]
 
 private theorem stateTransport_update_site (deletion : ODeletion source target)
     (state : Definition73AllEdgeRealAssociatedVariables d source.incidence) (time : ℝ) :

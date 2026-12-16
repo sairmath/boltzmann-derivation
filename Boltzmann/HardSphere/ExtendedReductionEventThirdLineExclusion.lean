@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
-import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
+module
+
+public import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
+public import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
 
 /-!
 # Actual event positions inherit the frontier's third-line exclusion
@@ -21,6 +23,8 @@ derivation for all actual reductions is a separate theorem.
 No outgoing lower-endpoint regularity, general history existence,
 all-trajectory separation, or selected-flow uniqueness is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

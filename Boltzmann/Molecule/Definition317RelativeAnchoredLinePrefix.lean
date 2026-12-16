@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition317RelativeLineInterval
-import Boltzmann.Molecule.Definition317RelativeActualLineEvents
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+module
+
+public import Boltzmann.Molecule.Definition317RelativeLineInterval
+public import Boltzmann.Molecule.Definition317RelativeActualLineEvents
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
 
 /-!
 # Literal actual atom sets on original lines anchored in an earlier layer
@@ -13,6 +15,8 @@ candidate selection and the actual strict past are prefixes of the SAME
 original atom list. Exact per-line event counts force these literal prefixes
 to agree, including any retained final-layer atoms on that anchored line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

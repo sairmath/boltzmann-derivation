@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217RefinementTreeComposition
+module
+
+public import Boltzmann.Estimates.Prop1217RefinementTreeComposition
 
 /-!
 # Finite refinement of the actual nonprimitive 33A components
@@ -8,6 +10,8 @@ all previously good positions into the output. Actual Sound bounds their
 number by the original atom count. This supplies termination and the
 original exponential subcase budget without an all-good assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

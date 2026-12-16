@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
-import Boltzmann.HardSphere.Section5OriginalEventLocality
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+public import Boltzmann.HardSphere.Section5OriginalEventLocality
 
 /-!
 # Locality of the complete actual ordered paper event
@@ -9,6 +11,8 @@ physical molecule labels. Transport keeps every original contact clock.
 The accepted AE choice-independence theorem then provides a local
 representative of the complete paper weight.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

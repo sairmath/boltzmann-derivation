@@ -1,19 +1,21 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Estimates.TwoParticle
-import Boltzmann.Kinetic.PaperSolution
-import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
-import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
-import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
-import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Estimates.TwoParticle
+public import Boltzmann.Kinetic.PaperSolution
+public import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+public import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
+public import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
+public import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Common closed time from terminal neutral data and an initial density cap
@@ -89,6 +91,8 @@ individual cumulant, constructs a legacy enumeration payload, or reverses a
 representation.  They do not prove printed equation (5.81), complete equation
 (5.82), Proposition 5.18, the missing B0 estimate, or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
-import Mathlib.Logic.Equiv.Sum
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
+public import Mathlib.Logic.Equiv.Sum
 
 /-!
 # Literal original star labels of all actual terminal component edges
@@ -20,6 +22,8 @@ become a free end. Fixed-end origin classification, earlier-rank witnesses,
 the singleton-lowest-C printed-bottom identification and all source or
 singular-measure assertions remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

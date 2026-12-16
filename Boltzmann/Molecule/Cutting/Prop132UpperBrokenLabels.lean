@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132PairRetention
-import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132PairRetention
+public import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
 
 /-!
 # Actual crossing-label loss at an original 2CONNUP upper cut
@@ -9,6 +11,8 @@ At each actual upper step, the labels newly broken in the whole state
 are incident to its upper atom. Its two original bottom ports give the
 capacity two, including when the step removes a lower partner as well.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

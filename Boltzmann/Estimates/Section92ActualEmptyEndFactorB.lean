@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
 
 /-!
 # The restored Gaussian test factorizes in the atom-free empty ends (B chain)
@@ -54,6 +56,8 @@ empty-end coordinates with the others; it is kept as an explicit indicator
 `≤ 1`. No integral, Tonelli swap or link-factor payment is performed here; the
 initial-link factor is not part of `G` (it lives in the weighted payload).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -541,14 +545,14 @@ theorem measurable_emptyEndFactorB (output : PerLeafCore constants input)
           then 1 else 0) *
           (ENNReal.ofReal (Real.exp (-(beta / 40) * ‖z.2‖ ^ 2)) *
             ENNReal.ofReal (Real.exp (-(beta / 10) * ‖z.2‖ ^ 2))) :=
-      funext fun z => dif_pos he
+      funext fun z => dite_eq_left he
     rw [eq]
     exact (measurable_const.ite (measurableSet_bottomEndConditionB p hd two f0 finite input alpha
       Cv beta q ell before highest _) measurable_const).mul
         ((ENNReal.measurable_ofReal.comp (by fun_prop)).mul
           (ENNReal.measurable_ofReal.comp (by fun_prop)))
   · have eq : emptyEndFactorB p hd two f0 finite output leaf beta alpha Cv e = fun _ => 1 :=
-      funext fun _ => dif_neg he
+      funext fun _ => dite_eq_right he
     rw [eq]
     exact measurable_const
 
@@ -645,7 +649,7 @@ theorem mem_regular_congr {M : RawIncidence} {atom : M.Atom}
   have outgoing : presentation.outgoingPhasePair x.1 = presentation.outgoingPhasePair x'.1 :=
     Prod.ext (ports _) (ports _)
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, incoming, outgoing, clocks]
+    Set.mem_ofPred_eq, incoming, outgoing, clocks]
 
 theorem mem_plusBottomCellSector_iff
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ))
@@ -894,7 +898,7 @@ theorem prod_emptyEndFactorB_of_forall (beta : ℝ)
   refine Finset.prod_congr rfl fun e member => ?_
   obtain ⟨he, -, -⟩ := atomFree e member
   unfold emptyEndFactorB
-  rw [dif_pos he, if_pos (edges e member he), one_mul]
+  rw [dite_eq_left he, ite_eq_left (edges e member he), one_mul]
 
 theorem prod_emptyEndFactorB_eq_zero (beta : ℝ)
     (alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ)) (Cv : ℝ)
@@ -907,7 +911,7 @@ theorem prod_emptyEndFactorB_eq_zero (beta : ℝ)
   obtain ⟨e, member, he, failure⟩ := fails
   refine Finset.prod_eq_zero member ?_
   unfold emptyEndFactorB
-  rw [dif_pos he, if_neg failure, zero_mul]
+  rw [dite_eq_left he, ite_eq_right failure, zero_mul]
 
 attribute [local irreducible] outputCoSpineBCore in
 /-- **The Gaussian test of the sector, read at the restored state, is the
@@ -961,7 +965,7 @@ theorem sector_factorF (select : ℕ → Bool)
       have bottomMember : ∀ f, source.molecule.data.incidence.edgeForm f = .emptyEnd →
           f ∈ source.molecule.data.incidence.bottomEndEdges := fun f empty =>
         (source.molecule.data.incidence.mem_bottomEndEdges f).mpr ⟨endMember f empty, Or.inl empty⟩
-      rw [if_pos (iff.mpr ⟨rest, edges⟩), if_pos rest,
+      rw [ite_eq_left (iff.mpr ⟨rest, edges⟩), ite_eq_left rest,
         prod_emptyEndFactorB_of_forall p hd two f0 finite beta alpha Cv atomFree s edges,
         reservedGaussianB_eq_sourceF p output leaf select noTwo beta Bq _ rest.1.1,
         gaussian_splitF p atomFree _ endMember (beta / 40) s,
@@ -970,9 +974,9 @@ theorem sector_factorF (select : ℕ → Bool)
       rw [Finset.prod_mul_distrib]
       simp only [div_eq_mul_inv]
       ac_rfl
-    · rw [if_neg (fun h => edges (iff.mp h).2),
+    · rw [ite_eq_right (fun h => edges (iff.mp h).2),
         prod_emptyEndFactorB_eq_zero p hd two f0 finite beta alpha Cv s edges, mul_zero]
-  · rw [if_neg (fun h => rest (iff.mp h).1), if_neg rest, zero_mul]
+  · rw [ite_eq_right (fun h => rest (iff.mp h).1), ite_eq_right rest, zero_mul]
 
 end Decomposition
 
@@ -1027,7 +1031,7 @@ theorem measurableSet_restConditionB (output : PerLeafCore constants input)
         ∀ b : source.molecule.data.incidence.BottomEnd,
           (output.word.trace leaf.1).edgeMap b.1 ∉ E →
             bottomEndConditionB p hd two f0 finite input alpha Cv b (x.1 b.1)} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     refine MeasurableSet.iInter fun b => ?_
     by_cases member : (output.word.trace leaf.1).edgeMap b.1 ∈ E
     · have eq : {x : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
@@ -1049,7 +1053,7 @@ theorem measurableSet_restConditionB (output : PerLeafCore constants input)
       {x : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
         ∀ f, (output.word.trace leaf.1).edgeMap f ∉ E →
           ‖(x.1 f).2‖ ≤ |Real.log p.epsilon| ^ Cv} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     refine MeasurableSet.iInter fun f => ?_
     by_cases member : (output.word.trace leaf.1).edgeMap f ∈ E
     · have eq : {x : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
@@ -1169,7 +1173,7 @@ theorem emptyEndRestB_congr (output : PerLeafCore constants input)
       (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta,
         prefixContactExpansion (output.word.trace leaf.1) input.presentations p.epsilon s') ∈
           wordReadbackGraphB output leaf select noTwo choices orientations input.presentations := by
-    simp only [wordReadbackGraphB, Set.mem_setOf_eq, stateTransport_prefixContactExpansion,
+    simp only [wordReadbackGraphB, Set.mem_ofPred_eq, stateTransport_prefixContactExpansion,
       reader, regular]
   have condition : restConditionB p hd two f0 finite output leaf select noTwo choices orientations
         theta alpha Cv E
@@ -1235,8 +1239,8 @@ theorem emptyEndRestB_congr (output : PerLeafCore constants input)
   by_cases holds : restConditionB p hd two f0 finite output leaf select noTwo choices
       orientations theta alpha Cv E
       (prefixContactExpansion (output.word.trace leaf.1) input.presentations p.epsilon s)
-  · rw [if_pos holds, if_pos (condition.mp holds), value]
-  · rw [if_neg holds, if_neg (fun other => holds (condition.mpr other))]
+  · rw [ite_eq_left holds, ite_eq_left (condition.mp holds), value]
+  · rw [ite_eq_right holds, ite_eq_right (fun other => holds (condition.mpr other))]
 
 /-- **`G'` is invariant under every substitution of the coordinates of `E`.** -/
 theorem emptyEndRestB_substSetB (output : PerLeafCore constants input)
@@ -1259,7 +1263,7 @@ theorem emptyEndRestB_substSetB (output : PerLeafCore constants input)
       obtain ⟨-, empty, -⟩ := atomFree e member
       exact empty
   refine emptyEndRestB_congr p hd two f0 finite output leaf select noTwo choices orientations
-    theta beta Bq alpha Cv atomFree _ _ rfl (fun e member => if_neg member) ?_
+    theta beta Bq alpha Cv atomFree _ _ rfl (fun e member => ite_eq_right member) ?_
   rw [substSetB_eq_substEmptyB _ _ onEmpty s ζ]
   exact parameterReaderB_substEmptyB _ d _ _ _ _ _ _
 

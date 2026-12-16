@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutCompressionBoundary
-import Boltzmann.HardSphere.LayerCutPushoutRecovery
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+module
+
+public import Boltzmann.HardSphere.LayerCutCompressionBoundary
+public import Boltzmann.HardSphere.LayerCutPushoutRecovery
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
 
 /-!
 # Actual original-cut sequences automatically have free consumed ends
@@ -21,6 +23,8 @@ Source: complete Definition 3.1, pages 25--27; Definitions 3.18--3.20,
 pages 31--32; the merge (5.87)--(5.88), pages 57--58; and the ordinary
 Definition 8.1(3), complete pages 67--68, not the asymmetric Definition 8.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

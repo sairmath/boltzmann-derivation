@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Collision
-import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
+module
+
+public import Boltzmann.HardSphere.Collision
+public import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
 
 /-!
 # Fixed-incoming first-outgoing null-set pullback
@@ -19,6 +21,8 @@ subsequently handles arbitrary AE predicates. Every dimension is allowed,
 including the empty collision sphere in dimension zero. No density bound,
 phase regularity, norm estimate, or Appendix-A conclusion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ private theorem postVelocity_eq_add_inner_sub_smul
 pulls back ambient null sets under partner volume times the full sphere measure.
 No velocity-pair result is restricted to a fixed incoming fiber. -/
 theorem quasiMeasurePreserving_postVelocity_fixedIncoming (v : Boltzmann.Velocity d) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun p : Boltzmann.Velocity d × CollisionNormal d => postVelocity v p.1 p.2)
       ((volume : Measure (Boltzmann.Velocity d)).prod (collisionSphereMeasure d))
       volume := by
@@ -103,7 +107,7 @@ theorem quasiMeasurePreserving_postVelocity_fixedIncoming (v : Boltzmann.Velocit
   refine ⟨hm, Measure.AbsolutelyContinuous.mk fun s hs hnull => ?_⟩
   rw [Measure.map_apply hm hs]
   have hsAE : ∀ᵐ u : Boltzmann.Velocity d ∂volume, u ∉ s := by
-    simpa only [ae_iff, not_not, Set.setOf_mem_eq] using hnull
+    simpa only [ae_iff, not_not, Set.ofPred_mem_eq] using hnull
   have hpolar := ae_ae_add_smul_unitNormal_of_ae v hsAE
   have hnormal : ∀ᵐ ω : CollisionNormal d ∂collisionSphereMeasure d,
       ∀ᵐ v₁ : Boltzmann.Velocity d ∂volume, postVelocity v v₁ ω ∉ s := by

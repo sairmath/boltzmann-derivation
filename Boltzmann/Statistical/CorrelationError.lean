@@ -1,4 +1,6 @@
-import Boltzmann.Statistical.Correlation
+module
+
+public import Boltzmann.Statistical.Correlation
 
 /-!
 # The equation-(1.18) correlation error
@@ -27,6 +29,8 @@ proved below.  Where a value is infinite it is not: two infinite values give
 `0`, not an undefined quantity.  Any downstream use must therefore carry
 finiteness, and this file does not supply it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Statistical
 

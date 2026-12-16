@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OriginalTwoAtomTimeDomainBoundary
-import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTwoAtomTimeDomainBoundary
+public import Boltzmann.Molecule.Definition73NonfullSharpDomainProfileLimit
 
 /-!
 # Every original two-atom bond configuration retains the sharp profile pairing
@@ -17,6 +19,8 @@ The arbitrary-slot result covers all four original serial configurations
 without a graph reflection or a fixed-label permutation. It is not an
 arbitrary measurable-input or every-prescribed physical-fiber limit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

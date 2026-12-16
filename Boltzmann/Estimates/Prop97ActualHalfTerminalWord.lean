@@ -1,19 +1,21 @@
-import Boltzmann.Estimates.Prop97ActualHalfCompletedPhase
-import Boltzmann.Estimates.Prop97ActualProfileOwnerFamily
-import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
-import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudget
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
-import Boltzmann.Estimates.Prop97QualifiedGainLedger
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualFixedTallySparseStoppingSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafExceptionFamilyReflectionSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
-import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudgetSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualHalfCompletedPhase
+public import Boltzmann.Estimates.Prop97ActualProfileOwnerFamily
+public import Boltzmann.Estimates.Prop97ActualFreeOldGoodReflection
+public import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudget
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
+public import Boltzmann.Estimates.Prop97QualifiedGainLedger
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualFixedTallySparseStoppingSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafExceptionFamilyReflectionSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafFreeRefinementInputsSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
+public import Boltzmann.Estimates.Prop97ActualProfileNoneExceptionBudgetSourceClauses
 
 /-!
 # The same half-band terminal word
@@ -29,6 +31,8 @@ This produces the classified, once-paid terminal packet needed by the
 shared small-root gain consumer. It assumes no terminal numerical gain,
 root budget, exception bound, classification or successful execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section5PhysicalRestrictionComparison
-import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
-import Boltzmann.HardSphere.ReductionWitnessComparison
-import Boltzmann.HardSphere.ExactPenroseEquation527
+module
+
+public import Boltzmann.Molecule.Section5PhysicalRestrictionComparison
+public import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
+public import Boltzmann.HardSphere.ReductionWitnessComparison
+public import Boltzmann.HardSphere.ExactPenroseEquation527
 
 /-!
 # Actual equation-(5.27) component presentations under a physical isomorphism
@@ -11,6 +13,8 @@ The SAME full incidence isomorphism transports both the line labels and raw
 edge identities. All event transport is between actual reductions on the
 same physical subset, not equivariance of an arbitrarily chosen rule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -81,8 +85,8 @@ variable {d N ell k₁ k₂ Lambda Gamma : ℕ} {epsilon : ℝ} {tau : NNReal}
 include edgeMap in
 /-- The independently selected singleton components are literal images. -/
 theorem section5_componentSet_map :
-    ({first.components.componentEquiv
-      (definition510Equation527ComponentIndexOfEdge first.components firstEdge)} :
+    ({(first.components.componentEquiv
+      (definition510Equation527ComponentIndexOfEdge first.components firstEdge))} :
         Finset base₁.1.data.incidence.MoleculeComponent).map iso.exactComponentEquiv.toEmbedding =
       {second.components.componentEquiv
         (definition510Equation527ComponentIndexOfEdge second.components secondEdge)} := by

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutModelIIISource
-import Boltzmann.Molecule.Cutting.ToyCutModelIIIWeighted
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIISource
+public import Boltzmann.Molecule.Cutting.ToyCutModelIIIWeighted
 
 /-!
 # The complete actual Model III weighted estimate at the original source rho
@@ -17,6 +19,8 @@ empty terminal are retained, with both weighted conclusions added for
 those identical outputs. No source-to-model implication or unrestricted
 Proposition 11.24 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

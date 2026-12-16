@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14SingleRootFiniteCompacts
-import Boltzmann.Molecule.Section14RootSegmentOriginalInput
+module
+
+public import Boltzmann.Molecule.Section14SingleRootFiniteCompacts
+public import Boltzmann.Molecule.Section14RootSegmentOriginalInput
 
 /-!
 # Finite compact mass at the actual copied Section 14 root boundary
@@ -11,6 +13,8 @@ recovered image. Multiple copied fixed tops remain at the same supplied
 original phase. No singleton hypothesis is imposed on the regularized carrier.
 Consumer: integrability of actual localized qCase tests in (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -30,12 +34,12 @@ private theorem continuous_recover (d : ℕ) : Continuous (stateRecover root (d 
     · change Continuous (fun state : Definition73AllEdgeRealAssociatedVariables d (incidence root) =>
         if h : SplitAt root edge then state.1 (edgeNaming root (.inr (⟨edge, h⟩, .bottom)))
           else state.1 (edgeNaming root (.inl ⟨edge, h⟩)))
-      simp only [dif_pos split]
+      simp only [dite_eq_left split]
       fun_prop
     · change Continuous (fun state : Definition73AllEdgeRealAssociatedVariables d (incidence root) =>
         if h : SplitAt root edge then state.1 (edgeNaming root (.inr (⟨edge, h⟩, .bottom)))
           else state.1 (edgeNaming root (.inl ⟨edge, h⟩)))
-      simp only [dif_neg split]
+      simp only [dite_eq_right split]
       fun_prop
   · exact continuous_snd
 

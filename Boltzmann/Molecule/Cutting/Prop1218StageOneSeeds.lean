@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
 
 /-!
 # Section 13, Stage 1: the actual upper two-connection seed cut
@@ -20,6 +22,8 @@ lower witnesses on the two lines. `Prop1218StageOneSource` proves equality
 with the distinct-witness source selection under the existing
 `NoTwoOvSegments` property and the UD direction condition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ThreeGaussianCausalNormal
-import Boltzmann.Molecule.Section14SelectedNativeIntegration
+module
+
+public import Boltzmann.Estimates.Section14ThreeGaussianCausalNormal
+public import Boltzmann.Molecule.Section14SelectedNativeIntegration
 
 /-!
 # Actual ordered integration of the normal Three Gaussian factors
@@ -13,6 +15,8 @@ The complete original test remains inside the dependent word. Identifying
 that word with the physical ancestor source and obtaining the global
 original-q factor allocation remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

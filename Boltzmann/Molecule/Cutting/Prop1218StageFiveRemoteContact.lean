@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCharge
 
 /-!
 # Real chronological contacts from the same upper region execution
@@ -9,6 +11,8 @@ its attachment segment. The same original upper trace gives the exact good
 closure endpoint, confinement and source actions. At first contact the cut
 is a real 33A pair or an old-four/current-two singleton in the region.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

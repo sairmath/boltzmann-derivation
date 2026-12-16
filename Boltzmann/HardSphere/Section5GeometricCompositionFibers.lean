@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalPieceWholeGeometricSupport
-import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
-import Boltzmann.HardSphere.Section5GeometricOperatorProduct
+module
+
+public import Boltzmann.HardSphere.Section5OriginalPieceWholeGeometricSupport
+public import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
+public import Boltzmann.HardSphere.Section5GeometricOperatorProduct
 
 /-!
 # Actual geometric composition fibers with the original piece indicator
@@ -13,6 +15,8 @@ real density and every possibly infinite nonnegative weight. The whole
 side keeps the original piece indicator; its removal is exactly the still
 separate reverse support obligation. No support equivalence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

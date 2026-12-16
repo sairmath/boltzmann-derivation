@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.OriginalCrossBottomActualLogMarginalGain
+module
+
+public import Boltzmann.Estimates.OriginalCrossBottomActualLogMarginalGain
 
 /-!
 # Original cross-bottom signed boundary-test logarithmic gain
@@ -20,6 +22,8 @@ This is an actual regular-source distributional estimate, not an
 every-prescribed physical-fiber equality, unrestricted Delta identification,
 or closure of the other cases of Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

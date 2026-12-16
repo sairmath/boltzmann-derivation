@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualOperationWord
-import Boltzmann.Molecule.InitialGainErrorRepresentative
-import Boltzmann.Molecule.Cutting.InitialGainAllocation
-import Boltzmann.Estimates.Prop1218ActualInitialGainPrefix
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.Section10.RealScaleSource
+module
+
+public import Boltzmann.Molecule.ActualOperationWord
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
+public import Boltzmann.Molecule.Cutting.InitialGainAllocation
+public import Boltzmann.Estimates.Prop1218ActualInitialGainPrefix
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.Section10.RealScaleSource
 
 /-!
 # I2: the two-family Proposition 9.7 interface
@@ -18,6 +20,8 @@ The named producers below remain open. In particular an all-33A-good
 assumption is not a producer for Reduction 1. Its required source is Lemma
 12.6 together with the global primitive/strong exception budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
-import Boltzmann.Molecule.InitialGainRepresentative
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
+public import Boltzmann.Molecule.InitialGainRepresentative
 
 /-!
 # The completed original layer cap for an initial-gain source
@@ -15,6 +17,8 @@ native component rank comparison remain the existing public theorems.
 The result is the input needed by the uniform original Choice3 consumer;
 it does not assert a final charge, factor or whole physical-Q bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

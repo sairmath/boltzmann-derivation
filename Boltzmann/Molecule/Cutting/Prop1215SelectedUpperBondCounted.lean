@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215OneBoundaryLineOwner
-import Boltzmann.Molecule.Cutting.Prop1215SelectedLineTarget
-import Boltzmann.Molecule.Cutting.Prop1215SelectedComponentLower
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215OneBoundaryLineOwner
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedLineTarget
+public import Boltzmann.Molecule.Cutting.Prop1215SelectedComponentLower
 
 /-!
 # Direct upper crossings on S3 enter original counted lower components
@@ -11,6 +13,8 @@ the cyclic S3 alternative. In the other-line alternative, the partner
 line meets the upper-or-middle target, so its exit has to be that same
 boundary bond. Its owner would then be the selected line, a contradiction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

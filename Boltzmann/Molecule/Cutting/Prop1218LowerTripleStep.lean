@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperTriple
-import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperTriple
+public import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
 
 /-!
 # The intermediate state of the distance-two triple repair
@@ -9,6 +11,8 @@ the first endpoint therefore leaves the other endpoint and its segment to
 the center unchanged, while the center drops from four to three. The two
 literal steps have shapes Three then 33, and no intermediate degree two.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,9 +103,9 @@ theorem p1218_lower_triple_intermediate
       rcases p1218_lower_nearProper_degrees state q (Finset.mem_sdiff.mp alive).1 with three | four
       · exact False.elim (qa (noPair q (Finset.mem_sdiff.mp alive).1 a ha three aThree edge))
       · exact four
-    rw [if_pos boundary, four] at law
+    rw [ite_eq_left boundary, four] at law
     exact Or.inl (by omega)
-  · rw [if_neg boundary, Nat.add_zero] at law
+  · rw [ite_eq_right boundary, Nat.add_zero] at law
     rw [law]
     exact p1218_lower_nearProper_degrees state q (Finset.mem_sdiff.mp alive).1
 

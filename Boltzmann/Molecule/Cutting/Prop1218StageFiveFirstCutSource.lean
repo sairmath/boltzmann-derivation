@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
 
 /-!
 # An actual Stage 5 phase appended to the same cleanup Run
@@ -13,6 +15,8 @@ Current single-three components of the original selected hull are then
 removed by actual component UP phases. Every list is appended to the original
 cleanup Run, and its exterior is retained. No 3COMPUP gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

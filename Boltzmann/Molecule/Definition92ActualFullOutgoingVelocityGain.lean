@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullIncomingVelocityGain
-import Boltzmann.Molecule.Definition92ActualFullAngularSourceSupport
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullIncomingVelocityGain
+public import Boltzmann.Molecule.Definition92ActualFullAngularSourceSupport
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
 
 /-!
 # Original full-source outgoing relative-velocity gain
@@ -23,6 +25,8 @@ No end is retagged, no all-state scattering equation or ambient-AE
 restriction is used, and no source law or L1 premise is assumed. This is
 the full-source outgoing pair only, not unrestricted Delta or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

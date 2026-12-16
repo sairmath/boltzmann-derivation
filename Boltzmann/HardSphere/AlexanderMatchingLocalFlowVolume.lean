@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
-import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingLocalFlow
+public import Boltzmann.HardSphere.AlexanderLocalVolumeRestriction
 
 /-!
 # Actual local flow volume on its genuine source and target
@@ -17,6 +19,8 @@ volume certificate, trajectory extension or carrier-preimage premise is
 accepted by the physical conclusion. The displayed time stays inside the
 actual positive centered matching horizon, including its endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -79,7 +83,6 @@ theorem matchingLocalFlow_source_ae_eq_preimage_target
   · intro target
     change alexanderCollisionQuotientRealTimeFlow hε s q ∈
       (matchingLocalFlow hε hδ M witness s).target at target
-    change q ∈ (matchingLocalFlow hε hδ M witness s).source
     have reverseSource : alexanderCollisionQuotientRealTimeFlow hε s q ∈
         (matchingLocalFlow hε hδ M witness (-s)).source := by
       apply (mem_matchingLocalFlow_source_iff hε hδ M witness (-s) _).mpr

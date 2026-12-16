@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LineTraversalPhasePath
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+module
+
+public import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
 
 /-!
 # Literal real-path erasure of a regular overlap branch
@@ -23,6 +25,8 @@ deleted molecule's full traversal or its assembled trajectory. No edge
 quotient, atom deletion map, target reduction, particle relabeling,
 nonnegative atom clock, measure identity or governing oracle is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,9 +56,9 @@ theorem definition73PhasePath_step_eq_of_phase_eq
   change (if query ≤ times child then Kinetic.freeTransport query (phases incoming)
     else rest.definition73PhasePath phases times query) = _
   by_cases before : query ≤ times child
-  · rw [if_pos before,
+  · rw [ite_eq_left before,
       rest.definition73PhasePath_of_le phases times (before.trans ordered), phaseEq]
-  · rw [if_neg before]
+  · rw [ite_eq_right before]
 
 /-- A terminal equal-phase event leaves precisely its original incoming
 free transport, including the event value and every real query. -/

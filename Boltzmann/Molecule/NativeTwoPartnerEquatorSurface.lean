@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NativePartnerEquatorSurface
-import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
+module
+
+public import Boltzmann.Molecule.NativePartnerEquatorSurface
+public import Boltzmann.Molecule.Definition73ContactSurfaceProfileMeasurable
 
 /-!
 # Two actual dependent contact surfaces in native partner-equator coordinates
@@ -23,6 +25,8 @@ premise is added. Dimension two retains the native atomic perpendicular
 unit sphere. This is a two-contact integral identity, not a prescribed
 physical boundary law, a Case 3 Jacobian bound, or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

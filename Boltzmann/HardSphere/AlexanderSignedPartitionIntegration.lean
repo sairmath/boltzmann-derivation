@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderSignedFiberPartition
-import Boltzmann.HardSphere.AlexanderSignedSeriesIntegrability
+module
+
+public import Boltzmann.HardSphere.AlexanderSignedFiberPartition
+public import Boltzmann.HardSphere.AlexanderSignedSeriesIntegrability
 
 /-!
 # Signed all-preimage integration over genuine measurable branches
@@ -14,6 +16,8 @@ integrability and the signed integral identity.
 This analytic kernel exposes its geometric inputs. The separate E-flow
 application constructs them from the actual physical laws.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

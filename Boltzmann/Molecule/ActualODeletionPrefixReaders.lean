@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualODeletionPrefix
-import Boltzmann.Molecule.ODeletionAtomLineTransport
+module
+
+public import Boltzmann.Molecule.ActualODeletionPrefix
+public import Boltzmann.Molecule.ODeletionAtomLineTransport
 
 /-!
 # Retained atom and line readers for an actual partial O-deletion prefix
@@ -14,6 +16,8 @@ These are readers of the supplied actual surgeries. They do not realize
 Definition 12.8's chosen sites, identify its component graph or thin-index
 assignment, or transport an Option 1 cut/cleanup run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CanonicalCollisionEventPhaseTransitions
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionEventPhaseTransitions
 
 /-!
 # Actual line-phase persistence between that particle's own collisions
@@ -16,6 +18,8 @@ These are literal coordinate equalities on the SAME physical labeling
 and actual sorted events. No molecule, maximal-piece equivalence,
 layer choice, phase-alignment premise or reduction oracle is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

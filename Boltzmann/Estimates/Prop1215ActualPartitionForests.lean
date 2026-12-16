@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215ActualPartitionOrder
+module
+
+public import Boltzmann.Estimates.Prop1215ActualPartitionOrder
 
 /-!
 # Canonical terminal partition from actual thin geometry and source forests
@@ -9,6 +11,8 @@ actual full-one-bond definition. Actual thin order, the proved endpoint
 guards and terminal degrees supply all other canonical clauses. None of
 these implications requires the segment-zone fields of Opt1Geometry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

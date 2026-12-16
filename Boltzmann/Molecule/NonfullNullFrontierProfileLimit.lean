@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
-import Boltzmann.Molecule.Definition73TwoSidedIntegralLimitSqueeze
-import Mathlib.Topology.MetricSpace.ThickenedIndicator
+module
+
+public import Boltzmann.Molecule.Definition73NonfullJointProfileLimit
+public import Boltzmann.Molecule.Definition73TwoSidedIntegralLimitSqueeze
+public import Mathlib.Topology.MetricSpace.ThickenedIndicator
 
 /-!
 # Null-frontier event profile limits for the actual nonfull joint source
@@ -22,6 +24,8 @@ source-law premise. This is not arbitrary Borel profile convergence,
 an ambient essential-norm trace, or a prescribed fixed-fiber identity.
 Geometric consumers must derive the stated actual frontier nullity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

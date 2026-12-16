@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
-import Boltzmann.HardSphere.CanonicalCollisionWordAssembledIdentity
-import Boltzmann.HardSphere.CanonicalCollisionWordAssociatedEvents
-import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
-import Boltzmann.Molecule.Definition73AssembledGeneralPieceEquivalence
-import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
-import Boltzmann.Molecule.Definition73SegmentTimeCellGerms
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
+public import Boltzmann.HardSphere.CanonicalCollisionWordAssembledIdentity
+public import Boltzmann.HardSphere.CanonicalCollisionWordAssociatedEvents
+public import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
+public import Boltzmann.Molecule.Definition73AssembledGeneralPieceEquivalence
+public import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
+public import Boltzmann.Molecule.Definition73SegmentTimeCellGerms
 
 /-!
 # The full closed reduction of the actual incoming-history continuation
@@ -31,6 +33,8 @@ continuation, not the original trajectory's unrestricted future. No
 governing-oracle identification, Footnote-6 repair, measurability or
 almost-everywhere assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

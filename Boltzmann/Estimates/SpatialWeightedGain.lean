@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.WeightedGainMass
-import Boltzmann.Estimates.SpatialMassWeight
-import Boltzmann.Estimates.SpatialWeightedMass
+module
+
+public import Boltzmann.Estimates.WeightedGainMass
+public import Boltzmann.Estimates.SpatialMassWeight
+public import Boltzmann.Estimates.SpatialWeightedMass
 
 /-!
 # Uniform spatially weighted gain under free-transport shifts
@@ -22,6 +24,8 @@ volume, and unnormalized full-sphere measure are retained. No weighted
 mass identity, global unweighted mass-finiteness, or desired gain bound
 is assumed. No time propagation or Gronwall conclusion is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluation
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowEvaluation
 
 /-!
 # The single whole-window evaluation is an actual open embedding
@@ -13,6 +15,8 @@ All neighborhoods use the real quotient topology and the exact full
 window carrier. No open-image, section, local compatibility or global
 trajectory certificate is accepted as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

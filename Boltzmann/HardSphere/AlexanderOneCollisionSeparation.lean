@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionRealization
 
 /-!
 # Strict selected-pair separation around the genuine smaller root
@@ -10,6 +12,8 @@ cover both the whole incoming flight before the smaller contact root and
 every positive time after the actual elastic update. They do not assert
 anything about other particle pairs or certify a globally extended path.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

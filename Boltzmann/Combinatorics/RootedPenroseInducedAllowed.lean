@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedForbidden
-import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedForbidden
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 
 /-!
 # Literal local discarded and allowed Penrose carriers
@@ -23,6 +25,8 @@ actual SelectionForest, C486 already constructs that local inhabitant
 using inducedSelectionForest. No Case-2, physical molecule/order bridge,
 finite-product factorization or operator theorem is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

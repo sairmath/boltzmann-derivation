@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainSelectedScales
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainSelectedScales
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The selected chain's two literal logarithmic size bounds
@@ -14,6 +16,8 @@ chain is chosen before the real exponent and all subsequent scales.
 The existing real cap recurrences are reused unchanged. This finite
 size statement does not assert a physical realization or good support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

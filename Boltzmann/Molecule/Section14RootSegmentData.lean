@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootSegmentRegular
-import Boltzmann.Molecule.Core
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentRegular
+public import Boltzmann.Molecule.Core
 
 /-!
 # The actual single-layer molecule in Section 14.3, Point 4
@@ -12,6 +14,8 @@ well-formedness and regularity follow from the proved incidence operation.
 The original strict time domain remains part of the input Q; no equality
 with the weaker post-split parent domain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

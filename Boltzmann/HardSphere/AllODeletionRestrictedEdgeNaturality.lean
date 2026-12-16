@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AllODeletionRestrictedNormalFormComparison
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
+module
+
+public import Boltzmann.HardSphere.AllODeletionRestrictedNormalFormComparison
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ProvedExtensionalBijection
 
 /-!
 # Exact raw-edge ancestry for the existing restricted deletion comparison
@@ -21,6 +23,8 @@ The edge map remains the actual generally noninjective complete-deletion map.
 No inverse raw-edge map, extra coherence hypothesis, prescribed-flow identity,
 or truncated-flow compatibility is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -86,7 +90,7 @@ theorem componentRestrictionChain_edge_source
       · let localFirst := ODeletion.InsideRestriction.deletionCertificate
           first components hselected
         dsimp only [componentRestrictionChain]
-        rw [dif_pos hselected]
+        rw [dite_eq_left hselected]
         change ((canonicalComponentRestrictionRealization rest.target_wellFormed
             (rest.selectedComponentSet (first.selectedTargetComponents components))
           ).edgeEquiv.symm
@@ -103,7 +107,7 @@ theorem componentRestrictionChain_edge_source
       · let stepIso := first.componentRestrictionDataIsoOfSiteNotSelected components hselected
         let moved := transportSourceIso stepIso tail.localDeletion
         dsimp only [componentRestrictionChain]
-        rw [dif_neg hselected]
+        rw [dite_eq_right hselected]
         change ((canonicalComponentRestrictionRealization rest.target_wellFormed
             (rest.selectedComponentSet (first.selectedTargetComponents components))
           ).edgeEquiv.symm

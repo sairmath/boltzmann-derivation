@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
-import Boltzmann.Molecule.NativeTerminalPositionJointInverse
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointParameterSource
+public import Boltzmann.Molecule.NativeTerminalPositionJointInverse
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Coefficient-one native ordering of the joint terminal-position density
@@ -21,6 +23,8 @@ introduced: those may already occur inside the supplied density.
 The statement is a native product-measure identity, not a molecule source,
 physical conditional, singular-fiber or operator identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -120,6 +124,13 @@ theorem measurable_orderedBoundaryDensity_and_pairing
   let sigma : Measure S :=
     ((volume : Measure (Submodule.span ℝ {(refF : Velocity d)})ᗮ).toSphere).prod
       ((volume : Measure (Submodule.span ℝ {(refG : Velocity d)})ᗮ).toSphere)
+  haveI : SFinite ((volume : Measure (Submodule.span ℝ {(refF : Velocity d)})ᗮ).toSphere) :=
+    inferInstance
+  haveI : SFinite ((volume : Measure (Submodule.span ℝ {(refG : Velocity d)})ᗮ).toSphere) :=
+    inferInstance
+  haveI : SFinite sigma := by
+    dsimp only [sigma]
+    infer_instance
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
     change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
     infer_instance

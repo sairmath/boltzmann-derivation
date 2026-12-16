@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualInverseCoordinates
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The actual residual-Dirac value at the genuine inverse zero coordinate
@@ -26,6 +28,8 @@ This identifies the actual point value needed by a later compact-test
 approximation; it proves no approximation limit, unrestricted critical-
 fiber completion, physical indicator or full associated-Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,7 +103,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image
   by_cases zeroIn : (0 : M.Atom → Definition73LocalPhaseTimeOutput d) ∈
       definition73FixedBottomLiteralPrintedResidual hpath presentations epsilon bottom ''
         definition73FixedBottomPrintedStrictStratum hpath presentations bottom
-  · rw [if_pos zeroIn]
+  · rw [ite_eq_left zeroIn]
     have inTarget : (0 : M.Atom → Definition73LocalPhaseTimeOutput d) ∈
         coordinates.target := by
       rw [readers.2.2]
@@ -114,7 +118,7 @@ theorem definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image
       schedule hpath presentations epsilon bottom (coordinates.symm 0) strict
       ((literalZero_iff_radiusTarget hpath presentations epsilon bottom
         (coordinates.symm 0)).mp literalZero)
-  · rw [if_neg zeroIn]
+  · rw [ite_eq_right zeroIn]
     apply definition73FixedBottomResidualDiracMeasure_eq_zero_of_no_residual
       schedule hpath presentations epsilon bottom
     rintro ⟨outputs, strict, radiusTarget⟩

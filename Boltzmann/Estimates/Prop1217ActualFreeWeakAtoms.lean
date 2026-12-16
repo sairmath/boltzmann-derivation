@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodThree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodThree
 
 /-!
 # Weakly degenerate atoms on an actual convex free output
@@ -8,6 +10,8 @@ at every retained atom. The literal port equivalence and well-formedness
 preserve their distinctness in both directions. No phase diagonal or
 replacement splitting data is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

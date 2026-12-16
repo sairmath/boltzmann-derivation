@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentCount
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentCount
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
 
 /-!
 # Exact geometry on one actual post-cut component
@@ -9,6 +11,8 @@ not change a surviving segment or port at any atom of that component.
 Consequently degrees, lower MONO, and actual connected paths are retained.
 These are the geometric inputs to the component-wise original DOWN run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

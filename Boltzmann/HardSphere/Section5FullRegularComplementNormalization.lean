@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FullRegularNormalization
-import Boltzmann.HardSphere.Section5ActualSubsetOperatorRelabel
+module
+
+public import Boltzmann.HardSphere.Section5FullRegularNormalization
+public import Boltzmann.HardSphere.Section5ActualSubsetOperatorRelabel
 
 /-!
 # Normalize the complete full regular retained and complement term
@@ -9,6 +11,8 @@ complement. The actual subset operator transforms there, and the retained
 geometric update's forward null-image theorem excludes every exceptional
 intermediate predecessor before any signed density is chosen.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -76,7 +80,7 @@ theorem fullRegularRetainedComplementTerm_eq
           (discardedCanonicalCMolecule (actualRealizedPairSplit two
             (fullRegularRetainedPair (s_le_N := s_le_N) two retained))).particleSet
           hd positive parameters.Lambda parameters.Gamma tau.1) density) output := by
-  exact dif_pos (fullRegularRetainedPair_regular (s_le_N := s_le_N) two retained)
+  exact dite_eq_left (fullRegularRetainedPair_regular (s_le_N := s_le_N) two retained)
 
 include preserving in
 /-- The entire full regular summand, including actual complement dynamics,

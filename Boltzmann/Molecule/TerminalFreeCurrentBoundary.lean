@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedBoundary
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
 
 /-!
 # The same inherited current boundary for the terminal free output
@@ -14,6 +16,8 @@ No source law, support, almost-everywhere, contact, no-empty-edge, all-C,
 dimension, epsilon, or normalization premise is used. The selection is the
 literal singleton of the last atom in the supplied schedule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -64,7 +68,7 @@ private theorem fixedTopSeed_reader {M : RawIncidence} {d : ℕ}
   funext edge
   change (if h : M.IsTopEnd edge.1.1 ∧ edge.1.1 ∈ M.fixedEndEdges then
     fixed ⟨⟨edge.1.1, h.1⟩, h.2⟩ else 0) = fixed edge
-  rw [dif_pos ⟨edge.1.property, edge.property⟩]
+  rw [dite_eq_left ⟨edge.1.property, edge.property⟩]
 
 /-- Every actual free raw state gives the SAME terminal inherited fixed-top
 tuple at every original supplied fixed tuple, before imposing any law. -/

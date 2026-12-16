@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactLayerCarrierBounds
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactLayerCarrierBounds
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Finite fixed-root fibers of a bounded corrected `F^err` subcarrier
@@ -36,6 +38,8 @@ No cardinality estimate, no equation (3.17)-(3.20), no integral realization,
 and no Proposition 3.25 statement follows.  The truncation-error and `T^err`
 families are not treated here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -253,7 +257,7 @@ theorem labeledMoleculeEquivalent_of_exactFErrorRepresentativeCode_eq
   apply labeledMoleculeEquivalent_of_eq_data_of_rootLabels
   intro line hroot
   have hline := congrFun hlabels' line
-  simp only [dif_pos hroot, Option.some.injEq, Subtype.mk.injEq] at hline
+  simp only [dite_eq_left hroot, Option.some.injEq, Subtype.mk.injEq] at hline
   exact hline.symm
 
 /-- A representative of a class in the fiber over `H` has literal root-label

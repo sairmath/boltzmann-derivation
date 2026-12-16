@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateRawEndTransport
-import Boltzmann.HardSphere.Equation588GlobalLineEndpointOccurrence
-import Boltzmann.HardSphere.Equation588SourceEndConsumption
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateRawEndTransport
+public import Boltzmann.HardSphere.Equation588GlobalLineEndpointOccurrence
+public import Boltzmann.HardSphere.Equation588SourceEndConsumption
 
 /-!
 # Equation (5.88): candidate raw line-end well-formedness
@@ -24,6 +26,8 @@ equivalence.
 This module does not prove `LinePathWellFormed`, construct layer or link data,
 package a molecule or representative, or assert equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

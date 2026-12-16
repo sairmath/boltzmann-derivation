@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AmbientAllocationPermutationEquiv
-import Boltzmann.HardSphere.Definition514OrderPreservingIndependentRHSRealization
-import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientAllocationPermutationEquiv
+public import Boltzmann.HardSphere.Definition514OrderPreservingIndependentRHSRealization
+public import Boltzmann.HardSphere.Definition514ActualPermutationRobustReconstruction
 
 /-!
 # The actual nonconstant component permutation in the (5.61) allocation
@@ -22,6 +24,8 @@ existing structural line embedding on both retained and single branches.
 Root/nonroot comparisons, the weight transport, and the original (5.61)
 sum remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

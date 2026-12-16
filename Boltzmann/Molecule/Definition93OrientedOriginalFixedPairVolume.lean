@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
-import Boltzmann.Molecule.Definition73FixedPhaseFiber
+module
+
+public import Boltzmann.Molecule.Definition93OrientedOriginalTopComplement
+public import Boltzmann.Molecule.Definition73FixedPhaseFiber
 
 /-!
 # Native original fixed-boundary pair volume
@@ -19,6 +21,8 @@ an input ambient-AE restriction, or permission to substitute a boundary-AE
 identity into another singular kernel. No contact, radius, dimension,
 no-empty, atom count or source identity assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

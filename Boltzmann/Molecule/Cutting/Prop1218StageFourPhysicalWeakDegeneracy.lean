@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 
 /-!
 # Weak-degeneracy budgets under actual Stage 4 physical output data
@@ -10,6 +12,8 @@ selections. Two native incident edges cannot collapse to one original edge:
 selected ports on an original edge still share their actual cut edge. Thus
 weak atoms and pairs inject into the original weak-degeneracy sets.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

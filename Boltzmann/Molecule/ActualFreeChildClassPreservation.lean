@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCutCopyStarCoverage
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.ActualNestedConsumedMask
+module
+
+public import Boltzmann.Molecule.ActualCutCopyStarCoverage
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.ActualNestedConsumedMask
 
 /-!
 # Same-class nonempty STARs in the actual free child
@@ -13,6 +15,8 @@ free ends. No bond-preservation, output-class, or regularity premise occurs.
 
 Ignored draft: no compilation by this agent; root owns the only compiler.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

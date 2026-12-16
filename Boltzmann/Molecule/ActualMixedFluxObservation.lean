@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualMixedSelectedFluxWeight
-import Boltzmann.Molecule.ActualKeptCFreeReadback
-import Boltzmann.Molecule.ActualCFluxJointSource
-import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
-import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
-import Boltzmann.Molecule.ActualMixedSelectedSource
+module
+
+public import Boltzmann.Molecule.ActualMixedSelectedFluxWeight
+public import Boltzmann.Molecule.ActualKeptCFreeReadback
+public import Boltzmann.Molecule.ActualCFluxJointSource
+public import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
+public import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
+public import Boltzmann.Molecule.ActualMixedSelectedSource
 
 /-!
 # Actual normalized mixed C/O flux observation
@@ -15,6 +17,8 @@ child epsilon factors retain their original positions; the leaf keeps its
 own epsilon factor. This is not a deweighted remainder or a fixed-angle
 support theorem. All geometric choices precede the analytic parameters.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ noncomputable section
 
 variable {data : MoleculeData} {wf : data.WellFormed} {tree : CutTree data wf}
 
-private instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
+instance sFinite_actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wf d epsilon) :=
   (canonicalSchedule wf).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wf) epsilon

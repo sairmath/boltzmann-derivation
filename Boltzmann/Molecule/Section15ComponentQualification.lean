@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.Section15NativeConnectivity
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.Section15NativeConnectivity
 
 /-!
 # Actual complete-component qualification for Section 15
@@ -14,6 +16,8 @@ retained atom separately proves nonemptiness and excludes empty ends.
 These statements do not select a layer, change fixed ends to free ends,
 construct a physical subsystem certificate, or assert a Section 15 gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawRelations
+module
+
+public import Boltzmann.Molecule.LayerCutRawRelations
 
 /-!
 # Actual parent acyclicity of the finite-named temporal raw incidence
@@ -14,6 +16,8 @@ the original molecule's parentAcyclic field. No target line-path or
 acyclicity certificate, full target molecule, or global carrier
 isomorphism is assumed. The supplied initial-link count is arbitrary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

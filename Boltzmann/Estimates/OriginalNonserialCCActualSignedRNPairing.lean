@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.OriginalNonserialCCActualLogMarginalGain
-import Boltzmann.Estimates.OriginalNonserialCCActualBoundaryTestGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-import Mathlib.Algebra.Order.Group.MinMax
+module
+
+public import Boltzmann.Estimates.OriginalNonserialCCActualLogMarginalGain
+public import Boltzmann.Estimates.OriginalNonserialCCActualBoundaryTestGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+public import Mathlib.Algebra.Order.Group.MinMax
 
 /-!
 # The actual nonserial C/C signed native boundary representative
@@ -25,6 +27,8 @@ all geometry, Cstar and Q. The essential bound has coefficient one and
 the literal exponent 4*Cstar+1. This is an actual weak native boundary
 representative, not an every-fixed physical-fiber or Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -242,7 +246,7 @@ theorem exists_positive_scale_measurable_eLpNorm_and_pairing
       ((ENNReal.measurable_toReal.comp (Measure.measurable_rnDeriv plus nativeVolume)).sub
         (ENNReal.measurable_toReal.comp (Measure.measurable_rnDeriv minus nativeVolume)))
   have essentialBound : eLpNorm RQ ∞ nativeVolume ≤ ENNReal.ofReal gain := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableRQ.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     filter_upwards [positiveGain.1, negativeGain.1] with fixed positiveAt negativeAt
     have positiveReal := ENNReal.toReal_mono ENNReal.ofReal_ne_top positiveAt

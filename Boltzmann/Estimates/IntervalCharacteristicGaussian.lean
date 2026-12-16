@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
-import Boltzmann.Estimates.MaxwellianDensity
+module
+
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+public import Boltzmann.Estimates.MaxwellianDensity
 
 /-!
 # Almost-everywhere Gaussian control along interval characteristics
@@ -15,6 +17,8 @@ conclusion is for almost every characteristic and almost every time, never
 for every characteristic. The resulting finite time integral controls the
 density itself, not the collision term in Duhamel's formula.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 
@@ -55,13 +59,13 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_intervalRestrictedDe
     have identification : (fun p : domain ↦ intervalRestrictedDensity T f p.1.1 p.1.2) =
         fun p : domain ↦ f p.1.1 p.1.2 := by
       funext p
-      exact if_pos p.2
+      exact ite_eq_left p.2
     rw [identification]
     exact h
-  · have hz : domainᶜ.restrict (fun p ↦ intervalRestrictedDensity T f p.1 p.2) =
+  · have hz : domainᶜ.domRestrict (fun p ↦ intervalRestrictedDensity T f p.1 p.2) =
         fun _ ↦ 0 := by
       funext p
-      exact if_neg p.2
+      exact ite_eq_right p.2
     rw [hz]
     exact measurable_const
 
@@ -97,9 +101,9 @@ theorem FiniteIntervalClassicalBoltzmannSolution.ae_ae_characteristic_le_gaussia
     by_cases hs : s ∈ paperSolutionTimeInterval T
     · have h := (measurePreserving_freeTransport (d := d) (s - t)).quasiMeasurePreserving.ae
         (Boltzmann.Estimates.ae_le_gaussian_of_essSup (bound s hs))
-      simpa only [intervalRestrictedDensity, if_pos hs, freeTransport_velocity] using h
+      simpa only [intervalRestrictedDensity, ite_eq_left hs, freeTransport_velocity] using h
     · exact Filter.Eventually.of_forall fun z ↦ by
-        simp only [intervalRestrictedDensity, if_neg hs, zero_le]
+        simp only [intervalRestrictedDensity, ite_eq_right hs, zero_le]
   have measurableBound : Measurable (fun p : ℝ × Boltzmann.PhasePoint d ↦
       ENNReal.ofReal A * ENNReal.ofReal (Real.exp (-beta * ‖p.2.2‖ ^ 2))) := by
     fun_prop
@@ -112,7 +116,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.ae_ae_characteristic_le_gaussia
   filter_upwards [ae_restrict_of_ae hz,
     ae_restrict_mem (show MeasurableSet (paperSolutionTimeInterval T) from measurableSet_Icc)]
     with s hs hmem
-  simpa only [intervalRestrictedDensity, if_pos hmem] using hs
+  simpa only [intervalRestrictedDensity, ite_eq_left hmem] using hs
 
 /-- Integrating the valid almost-everywhere Gaussian bound gives an explicit
 finite time-mass bound for the density along almost every characteristic.

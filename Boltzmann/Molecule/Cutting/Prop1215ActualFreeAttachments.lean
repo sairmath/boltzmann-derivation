@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeVTransport
-import Boltzmann.Molecule.Cutting.ForestUnion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeVTransport
+public import Boltzmann.Molecule.Cutting.ForestUnion
 
 /-!
 # Original component attachments transfer to the actual free band
@@ -11,6 +13,8 @@ through the literal convex bond embedding and reflect the component path.
 Original unique attachment then identifies the two original bonds, hence
 the same two native bonds. No native attachment certificate is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToySortedRods
-import Mathlib.Topology.Order.LeftRight
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedRods
+public import Mathlib.Topology.Order.LeftRight
 
 /-!
 # Incoming sorting and the original left-continuous velocity convention
@@ -14,6 +16,8 @@ The original sorted raw trajectory consequently has left-continuous
 velocities at every nonnegative time, including zero. No simple-event,
 trajectory-admissibility or eventual-permutation assumption is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

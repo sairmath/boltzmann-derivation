@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixPrescribedReduction
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
-import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
+module
+
+public import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixPrescribedReduction
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+public import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
 
 /-!
 # A genuine positive candidate from an original mixed C/O state
@@ -29,6 +31,8 @@ an alignment premise here. Negative origins are valid as local-state
 coordinates, not as an asserted translation of the nonnegative time axis.
 The zero-layer first band and prescribed-oracle acceptance remain outside.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

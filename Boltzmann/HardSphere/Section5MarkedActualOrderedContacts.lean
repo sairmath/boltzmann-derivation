@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5RestrictedActualContacts
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
-import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
-import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedActualContacts
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+public import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
 
 /-!
 # Actual ordered contacts on the original marked components
@@ -13,6 +15,8 @@ through the existing full O-atom equivalence. This holds on every original
 physical input, including absent-contact inputs and empty components, and
 requires no legacy total dynamics realization or supplied factorization.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

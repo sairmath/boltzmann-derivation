@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
-import Boltzmann.Molecule.Section14NativeContactCases
+module
+
+public import Boltzmann.Molecule.Section14ChoiceTwoNoTwoKeyed
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalOrder
+public import Boltzmann.Molecule.Section14NativeContactCases
 
 /-!
 # Choice 2 cut tree and native cases keyed on NoTwo
@@ -17,6 +19,8 @@ proof is the published proof routed through the NoTwo-keyed cluster chain of
 `Section14ChoiceTwoNoTwoKeyed`. The copied regular-contact support, the native
 near/far partition and the every-root integral decomposition are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

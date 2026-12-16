@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
-import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
-import Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
+public import Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Legacy fixed-scale Step-2 threshold delegated to the common endpoint
@@ -60,6 +62,8 @@ the common fixed-scale endpoints, the legacy closure predicate and its exact
 compatibility bridge, the common projection, `PositiveLayerWidth`, and the
 Proposition-3.25 parameter record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

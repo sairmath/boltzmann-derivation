@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.SmallComponentOrderedLeaf
-import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
-import Boltzmann.Molecule.RetainedTerminalExecutionBlocks
-import Boltzmann.Molecule.RetainedTerminalLeafExecution
-import Boltzmann.Molecule.SingletonNativeCutStep
+module
+
+public import Boltzmann.Molecule.SmallComponentOrderedLeaf
+public import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
+public import Boltzmann.Molecule.RetainedTerminalExecutionBlocks
+public import Boltzmann.Molecule.RetainedTerminalLeafExecution
+public import Boltzmann.Molecule.SingletonNativeCutStep
 
 /-!
 # The actual retained flat terminal execution has its genuine source
@@ -20,6 +22,8 @@ continuation measurability follows from its constructed s-finite retained
 kernel; no source, AE, matching or extra measurability premise is supplied.
 No per-terminal epsilon scalar or broader mixed-tree closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

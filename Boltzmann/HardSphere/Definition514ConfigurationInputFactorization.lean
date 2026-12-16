@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514InputProductFactorization
-import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
+module
+
+public import Boltzmann.HardSphere.Definition514InputProductFactorization
+public import Boltzmann.HardSphere.Definition514NormalizedComponentMeasure
 
 /-!
 # Configuration-dependent input factorization in Definition 5.14
@@ -14,6 +16,8 @@ This is the input-tensor algebra used after (5.59).  It does not localize a
 Penrose operator or its indicators, factor an integral, or prove (5.58),
 (5.61), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -184,7 +188,7 @@ theorem definition514_configurationLabelProduct_outsidePrevious_eq_normalized
       intro root
       apply Fintype.prod_congr
       intro line
-      rw [if_neg (definition514SingleComponent_label_not_mem_previous
+      rw [ite_eq_right (definition514SingleComponent_label_not_mem_previous
         M Hprev root line)]
       exact congrArg (fun label => factor label (z.2 root line))
         ((Equiv.swap (M.1.labels root.1) 1).symm_apply_apply

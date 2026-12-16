@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588CandidateExactLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateClauseB
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateExactLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateClauseB
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkGraphEquiv
 
 /-!
 # Auxiliary cluster forests of the equation-(5.88) candidate
@@ -20,6 +22,8 @@ The complete clause (1c) is consequently equivalent to the first source
 piece's bottom initial-link forest certificate.  That source certificate
 and the C-skeleton recollision comparison remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

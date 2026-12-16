@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
-import Boltzmann.HardSphere.Equation588CandidateRawIncidence
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewisePushoutEquiv
+public import Boltzmann.HardSphere.Equation588CandidateRawIncidence
 
 /-!
 # Actual tagged incidence carriers under arbitrary piecewise isomorphisms
@@ -19,6 +21,8 @@ Only the family of actual MoleculeDataIso maps is used. No interface
 compatibility, label law, kernel, forest, or root-family equality is imposed.
 This does not yet construct an isomorphism of merged raw incidence data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

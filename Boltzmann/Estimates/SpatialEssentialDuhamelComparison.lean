@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
-import Boltzmann.Estimates.IntegralEssSup
+module
+
+public import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
+public import Boltzmann.Estimates.IntegralEssSup
 
 /-!
 # Actual spatial-essential Duhamel comparison on the literal closed cell
@@ -26,6 +28,8 @@ The collision-side time integral may be infinite. No measurability of the
 uncountable velocity supremum is claimed, and no real conversion of that
 possibly infinite quantity is made. Zero time and T=0 are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

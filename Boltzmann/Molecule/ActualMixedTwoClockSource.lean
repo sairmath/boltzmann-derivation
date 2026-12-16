@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualMixedTwoNoExtra
-import Boltzmann.Molecule.ActualDeletedComplementSource
-import Boltzmann.Molecule.ActualSingletonClockReadback
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoNoExtra
+public import Boltzmann.Molecule.ActualDeletedComplementSource
+public import Boltzmann.Molecule.ActualSingletonClockReadback
 
 /-!
 # Original source of an actual elementary-two O cut
@@ -15,6 +17,8 @@ remain. This is a necessary source-facing step toward native mixed-two
 insertion; the identification with the independently defined fixed child
 kernel is not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

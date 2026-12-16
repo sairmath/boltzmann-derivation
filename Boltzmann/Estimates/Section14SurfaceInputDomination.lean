@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14SurfaceGaussianIntegrability
-import Boltzmann.Estimates.Section14InputGaussianEnvelope
-import Boltzmann.Molecule.Section14SurfaceInputMeasurable
+module
+
+public import Boltzmann.Estimates.Section14SurfaceGaussianIntegrability
+public import Boltzmann.Estimates.Section14InputGaussianEnvelope
+public import Boltzmann.Molecule.Section14SurfaceInputMeasurable
 
 /-! # Equations (14.18)--(14.22): an actual integrable bound for every signed surface source -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -20,7 +24,7 @@ private theorem input_product_bound {d : ℕ} {ι : Type*} [Fintype ι]
   calc
     _ = ∏ i, |h i (phases i)| := Finset.abs_prod _ _
     _ ≤ ∏ i, (bolNormReal beta (h i)).toReal * Real.exp (-beta * ‖(phases i).2‖ ^ 2) :=
-      Finset.prod_le_prod (fun _ _ => abs_nonneg _) (fun i _ =>
+      Finset.prod_le_prod₀ (fun _ _ => abs_nonneg _) (fun i _ =>
         Estimates.section14_input_abs_gaussian beta (h i) (finite i) (phases i))
     _ = _ := by rw [Finset.prod_mul_distrib, ← Real.exp_sum, ← Finset.mul_sum]
 
@@ -70,13 +74,13 @@ theorem section14TreeSurfaceInputSource_norm_le (epsilon beta sigma : ℝ)
   change ‖realized.2.toReal * (if clocks ∈ _ ∧ ∀ atom, clocks atom < time then _ else 0)‖ ≤
     norms * (realized.2 * (if clocks ∈ _ then ENNReal.ofReal _ else 0)).toReal
   by_cases inside : clocks ∈ definition73RealAssociatedTimeDomain (B).data.layers tau
-  · rw [if_pos inside, ENNReal.toReal_mul, ENNReal.toReal_ofReal (Real.exp_pos _).le]
+  · rw [ite_eq_left inside, ENNReal.toReal_mul, ENNReal.toReal_ofReal (Real.exp_pos _).le]
     by_cases before : ∀ atom, clocks atom < time
-    · rw [if_pos ⟨inside, before⟩, Real.norm_eq_abs, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg]
+    · rw [ite_eq_left ⟨inside, before⟩, Real.norm_eq_abs, abs_mul, abs_of_nonneg ENNReal.toReal_nonneg]
       exact (mul_le_mul_of_nonneg_left productBound ENNReal.toReal_nonneg).trans_eq (by ring)
-    · rw [if_neg (fun both => before both.2), mul_zero, norm_zero]
+    · rw [ite_eq_right (fun both => before both.2), mul_zero, norm_zero]
       exact mul_nonneg normsNonnegative (mul_nonneg ENNReal.toReal_nonneg (Real.exp_pos _).le)
-  · rw [if_neg inside, if_neg (fun both => inside both.1), mul_zero, norm_zero, mul_zero,
+  · rw [ite_eq_right inside, ite_eq_right (fun both => inside both.1), mul_zero, norm_zero, mul_zero,
       ENNReal.toReal_zero, mul_zero]
 
 /-- The common bound is integrable at every root, as a consequence of

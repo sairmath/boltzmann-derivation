@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 
 /-!
 # Original all-free one-atom radius normalization
@@ -10,6 +12,8 @@ therefore contributes two inverse radius powers. The single unnormalized
 surface factor leaves exactly one inverse power, before any multiplication
 by a potentially infinite nonnegative integral. No fixed flag is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

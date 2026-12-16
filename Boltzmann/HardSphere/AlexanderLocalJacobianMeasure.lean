@@ -1,4 +1,6 @@
-import Mathlib.MeasureTheory.Function.Jacobian
+module
+
+public import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # A general unit-Jacobian measure kernel
@@ -19,6 +21,8 @@ no independently measurable collision-word partition or selection map is
 an input. The conclusion is almost-everywhere measurability and measure
 equality, not Borel measurability of an arbitrary null-modified representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

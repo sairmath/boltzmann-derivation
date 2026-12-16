@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
-import Boltzmann.Molecule.Cutting.Prop122
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
+public import Boltzmann.Molecule.Cutting.Prop122
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # The exact two fixed ports of a current thirty-three pair
@@ -12,6 +14,8 @@ original fullness those ports were free in the first free cut of the pair.
 This is the structural bridge needed to compare the later pair with the
 original strong-degeneracy tests, not an assumed output-goodness criterion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,15 +91,15 @@ theorem section15_current_fixed_initial_free
     M.piecePortForm Finset.univ A p = .nonemptyEnd .free := by
   have broken : ¬ M.SegmentIntact S (M.portEdge p) := by
     intro intact
-    rw [M.toyRefinement_original_piece_form path allC retained, if_pos intact] at fixed
+    rw [M.toyRefinement_original_piece_form path allC retained, ite_eq_left intact] at fixed
     by_cases inner : M.SegmentIntact A (M.portEdge p)
-    · rw [if_pos inner] at fixed
+    · rw [ite_eq_left inner] at fixed
       exact (M.isFull_iff_no_fixedEnd.mp full _ ) fixed
-    · rw [if_neg inner] at fixed
+    · rw [ite_eq_right inner] at fixed
       cases fixed
   have inner : ¬ M.SegmentIntact A (M.portEdge p) := fun intact => broken (intact.mono inside)
   rw [M.toyRefinement_original_piece_form path allC retained,
-    if_pos (M.segmentIntact_univ _), if_neg inner]
+    ite_eq_left (M.segmentIntact_univ _), ite_eq_right inner]
 
 end
 end Boltzmann.Molecule.RawIncidence

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeNativeGoodness
-import Boltzmann.Estimates.Section15QuantitativeTreeListPositions
-import Boltzmann.Estimates.Section15QuantitativeTreeClassified
-import Boltzmann.Molecule.Cutting.Section15NativeCellGain
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeNativeGoodness
+public import Boltzmann.Estimates.Section15QuantitativeTreeListPositions
+public import Boltzmann.Estimates.Section15QuantitativeTreeClassified
+public import Boltzmann.Molecule.Cutting.Section15NativeCellGain
 
 /-!
 # Section 15 trees: the classification and counts of the native block
@@ -29,6 +31,8 @@ Nonclaims: the other components of the word (the DOWN pieces of `M<ℓ`), the
 word itself, the cells, the support and the estimate are not treated here;
 nothing about Proposition 15.1 or 6.3 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -360,7 +364,7 @@ theorem nativeGoodCount_le :
       obtain ⟨a'⟩ := ha
       exact realized_B_ne_of_atom _ a'
     have hmem := hpos_mem entry.1.val hi hB
-    simp only [Finset.coe_filter, Finset.mem_range, Set.mem_setOf_eq]
+    simp only [Finset.coe_filter, Finset.mem_range, Set.mem_ofPred_eq]
     refine ⟨(List.getElem?_eq_some_iff.mp hmem).1,
       base.legacyState RL[entry.1.val].S RL[entry.1.val].B, hmem, ?_⟩
     rw [ListPositions.take_flatMap_pos (legacyOf base) _ hi]

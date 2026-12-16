@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14OriginalTopPrefixFreshness
+module
+
+public import Boltzmann.Molecule.Section14OriginalTopPrefixFreshness
 
 /-!
 # Original tree free owners in the actual atom schedule
@@ -9,6 +11,8 @@ atom's two owner lines. The proved frontier invariant excludes it from
 both owners at later indices. These are geometric producers for applying
 the two-slot angular recursion, not assumed coordinate alignment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Actual free components and their earlier live ports on the original Run
@@ -10,6 +12,8 @@ states and pieces. Taking an earlier prefix commutes with that map, so each
 actual earlier live port retains its original owner, form and chronology.
 No original completion, history field or goodness certificate is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
-import Boltzmann.HardSphere.Equation588CandidateCSkeletonEquiv
-import Boltzmann.HardSphere.Equation588CandidateClauseB
-import Boltzmann.Molecule.CMoleculeCSkeleton
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
+public import Boltzmann.HardSphere.Equation588CandidateCSkeletonEquiv
+public import Boltzmann.HardSphere.Equation588CandidateClauseB
+public import Boltzmann.Molecule.CMoleculeCSkeleton
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Actual layer bond forests of the native equation-(5.88) candidate
@@ -13,6 +15,8 @@ resulting graph isomorphism preserves original atoms and bond identities.
 Composing it with the native candidate layer C-skeleton isomorphism
 transports the original piece forests to every candidate atom layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

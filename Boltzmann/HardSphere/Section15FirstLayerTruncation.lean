@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15FirstBadTruncationTopClause
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.Section15ExactTruncationRootFiber
+module
+
+public import Boltzmann.HardSphere.Section15FirstBadTruncationTopClause
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.Section15ExactTruncationRootFiber
 
 /-!
 # Complete first-layer truncation representatives from the actual bad history
@@ -17,6 +19,8 @@ not from an AE assertion about arbitrary trajectories. This closes the
 first-layer REPRESENTATIVE construction only. Multi-layer splicing and the
 physical majorant (3.20) are separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualDeletedFullSelection
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+module
+
+public import Boltzmann.Molecule.ActualDeletedFullSelection
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
 
 /-!
 # The actual all-selected free output and the whole original state
@@ -14,6 +16,8 @@ proved internally for every state. Existing serial and component covariance
 then give contact equivalence, with arbitrary genuine presentation families.
 No link isomorphism, source identity, contact or normalization is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -148,7 +152,7 @@ private theorem contact_symm_iff (data : MoleculeData) (wf : data.WellFormed) {d
     (generalCutOriginalBranchPresentation wf.linePathWellFormed wf.parentAcyclic Finset.univ
       (pM (allSelectedFreeAtomEquiv data wf atom))).definition73RegularContactStateSet epsilon ↔ _
   simp only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    mem_setOf_eq, generalCutOriginalState]
+    mem_ofPred_eq, generalCutOriginalState]
   simp only [pairs.1, pairs.2]
   rfl
 

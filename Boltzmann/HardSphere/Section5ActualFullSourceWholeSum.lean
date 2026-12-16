@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
-import Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv
-import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryIntegral
+public import Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv
+public import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
 
 /-!
 # Actual PAPER histories in the original full target-class sum
@@ -13,6 +15,8 @@ representative is verified to belong to that original target class, with
 the same literal root set. Nonfull original target classes contribute zero.
 The older unweighted nested-source summation identity is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,11 +44,11 @@ private abbrev FullTarget (parameters : Proposition325Parameters)
     (ell : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :=
   {target : Proposition325SourceExactFRootFiber parameters ell H // targetIsFull target}
 
-private instance sourceFinite : Finite (FullSource parameters ell H) := by
+instance sourceFinite : Finite (FullSource parameters ell H) := by
   letI := sourceChoice_finite (normalizedSections parameters) ell.1 H
   infer_instance
-private instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
-private instance targetFintype : Fintype (Proposition325SourceExactFRootFiber parameters ell H) :=
+instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
+instance targetFintype : Fintype (Proposition325SourceExactFRootFiber parameters ell H) :=
   Fintype.ofFinite _
 
 variable (terminalCap : H.card ≤ parameters.A ell.1)
@@ -124,13 +128,13 @@ private theorem whole_sum_reindex (root : LabelConfiguration d H) :
         fullTargetWholeValue terminalCap hd positive tau fA boundaries target root := by
     apply Finset.sum_congr rfl
     intro target _
-    exact dif_pos target.2
+    exact dite_eq_left target.2
   have absent : (∑ target : {target : Proposition325SourceExactFRootFiber parameters ell H //
       ¬targetIsFull target},
       originalTargetWholeGeometricMajorant terminalCap hd positive tau fA boundaries target.1 root) = 0 := by
     apply Finset.sum_eq_zero
     intro target _
-    exact dif_neg target.2
+    exact dite_eq_right target.2
   rw [present, absent, add_zero] at split
   exact original.trans split
 

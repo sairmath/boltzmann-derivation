@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.CollisionQuotient
-import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
-import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.CollisionQuotient
+public import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+public import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
 
 /-!
 # The full outgoing state of an actual collision, without a molecule reduction
@@ -25,6 +27,8 @@ is explicit in the representation helper; later interval propagation must
 derive it. The incoming path value at the event is never replaced by the
 outgoing state, including at time zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

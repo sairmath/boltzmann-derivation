@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneFullReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneFullReaders
 
 /-!
 # The printed native weak gain on the full actual UP Option 1 execution
@@ -10,6 +12,8 @@ The original constant carries to this same output list and also to the
 list retaining every atomless inner/final remainder. The conclusion is
 the sufficient weak part of (9.46), not a redefinition of full GoodThree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -90,7 +94,7 @@ theorem section15MaintrOptionOneReadOutputs_central_prefix
   cases direction <;>
     unfold section15MaintrOptionOneReadOutputs section15MaintrOptionOneReadResult <;>
     dsimp only [section15MaintrOptionOneMacros] <;>
-    rw [section15MacroFinishReaders, if_neg nonempty'] <;>
+    rw [section15MacroFinishReaders, ite_eq_right nonempty'] <;>
     exact ⟨_, rfl⟩
 
 /-- The original bound on the SAME full actual UP Option 1 output list.

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCAtomBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCAtomBridge
 
 /-!
 # The source-quotient deleted-edge equivalence of the canonical reconstruction
@@ -15,6 +17,8 @@ molecule's cluster-owned post-deletion edges.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

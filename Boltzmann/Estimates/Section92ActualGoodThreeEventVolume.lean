@@ -1,12 +1,14 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.HardSphere.PositionTubeVelocitySlices
-import Boltzmann.HardSphere.SignedTimeSliceIntegral
-import Boltzmann.Estimates.LinearVelocitySliceCoefficients
-import Boltzmann.Estimates.CollisionLocalizationIntegral
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Cutting.Good
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.HardSphere.PositionTubeVelocitySlices
+public import Boltzmann.HardSphere.SignedTimeSliceIntegral
+public import Boltzmann.Estimates.LinearVelocitySliceCoefficients
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Cutting.Good
+public import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-!
 # Chart events of a good `{3}` component at the fold's `{3}` step
@@ -58,6 +60,8 @@ support of a fold integrand; the containment of the Definition 9.4
 conditions in these events is `Section92ActualGoodThreeEventChart` and
 `Section92ActualGoodThreeEventParent`. The TimesNear branch is not treated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyRefinementNested
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyRefinementNested
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Ordered macro refinements on their actual freed carriers
@@ -8,6 +10,8 @@ The existing chronological refinement list is transported through the
 existing free-piece atom map. At every position the nested current state
 and every emitted port form agree with the original ambient bookkeeping.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

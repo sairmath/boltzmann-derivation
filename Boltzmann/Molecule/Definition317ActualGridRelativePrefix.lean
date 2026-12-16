@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixGridLayers
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixGridLayers
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 
 /-!
 # A true relative prescribed prefix of the actual closed history at positive grids
@@ -26,6 +28,8 @@ every candidate. Nongrid positive bands and the separate zero-time branch are
 not asserted. There is no replacement of relative geometry by a replay
 success flag, no global future identification, and no fixed-root AE claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

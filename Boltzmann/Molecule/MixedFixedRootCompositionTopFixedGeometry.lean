@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedStatement
-import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
-import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
-import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedStatement
+public import Boltzmann.Molecule.MixedFixedRootCompositionTwoC
+public import Boltzmann.Molecule.Definition814TerminalOutputTopVolume
+public import Boltzmann.Molecule.Definition814TerminalFreeFixedEndsAreTop
 
 /-!
 # Geometry of a childless single-atom fixed cut
@@ -23,6 +25,8 @@ Proved here, from the actual ordered cut incidence:
 
 No measure, contact or source identity is assumed or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -218,7 +222,7 @@ theorem copy_port_top (childless : Childless data site)
   have endpoint := site_ordered_endpoint data wf site childless edgeClass ordered atSite
   rw [owner] at endpoint
   have side := (EdgeFormData.fixedCopy_orientation A nonempty copy).2.2.2
-  rw [if_neg endpoint] at side
+  rw [ite_eq_right endpoint] at side
   exact ⟨original.val, incident, atSite,
     (orderedOriginalBondPortEquiv_side hp segment ordered).trans side⟩
 

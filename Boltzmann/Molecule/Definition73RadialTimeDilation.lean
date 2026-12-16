@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RadialTimeKernel
+module
+
+public import Boltzmann.Molecule.Definition73RadialTimeKernel
 
 /-!
 # Definition 7.3: exact positive dilation of the radial-time measure
@@ -19,6 +21,8 @@ grazing physical events are null, not a unit-mass normalization, and not a
 fixed-radius conclusion extracted from an aggregate radius identity. The
 joint incoming-position/time disintegration remains a separate theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -108,6 +112,7 @@ theorem definition73RadialTimeMeasure_dilation {d : ℕ} {a : ℝ}
       definition73RadialTimeMeasure_eq_invFlux_dirac ht hc,
       definition73RadialFlux_dilation ha x u t, Measure.map_smul,
       Measure.map_dirac' (by fun_prop)]
+    fun_prop
   · have hscaled : ¬∃ t ∈ definition73IncomingTimes (a • x) u,
         ‖a • x + t • u‖ = a * epsilon := by
       intro h

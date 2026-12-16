@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14ActualGainLossEquation
-import Boltzmann.Kinetic.IntervalDuhamel
+module
+
+public import Boltzmann.Estimates.Section14ActualGainLossEquation
+public import Boltzmann.Kinetic.IntervalDuhamel
 
 /-! # Proposition 14.4: the prescribed mild solution in the same physical root coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

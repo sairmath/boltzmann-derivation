@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainEndpointCharges
 
 /-!
 # Actual half source coverage from the original clauses below the top
@@ -15,6 +17,8 @@ original LINK support. No complete family membership, top Clause D,
 single-root vanishing, desired count, tally, or error-to-regular cast is an
 input. The original linked and disjoint unary carriers are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

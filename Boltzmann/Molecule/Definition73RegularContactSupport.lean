@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
 
 /-!
 # Definition 7.3: exact support of one actual regular-contact step
@@ -24,6 +26,8 @@ No global Delta identification, chronological window, Markov normalization,
 physical grazing-null assertion, overlap strictness for arbitrary actual
 trajectories, or physical-indicator recursion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -154,7 +158,7 @@ theorem ae_definition73RawAtomStateKernel_self_support {d : ℕ}
     hpath presentations (writer := atom) (reader := atom) hnotParent initial output
   refine ⟨hincoming, ?_⟩
   simpa only [RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet,
-    Set.mem_setOf_eq, hincoming,
+    Set.mem_ofPred_eq, hincoming,
     (presentations atom).updateAllEdgePhaseTimeState_time_self,
     (presentations atom).updateAllEdgePhaseTimeState_outgoingPhasePair hpath] using houtput
 

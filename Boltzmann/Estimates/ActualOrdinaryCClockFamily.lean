@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualFirstCUnitKernel
-import Boltzmann.Molecule.ActualLastCUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualFirstCUnitKernel
+public import Boltzmann.Molecule.ActualLastCUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # Ordinary FIRST/LAST C step retaining actual future clock windows
@@ -16,6 +18,8 @@ the conjunction on the SAME child; no event-descent or finite-tail premise
 is introduced. This supplies the ordinary branch of the actual full-word
 clock-product induction, not a physical good-count or sharp terminal bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

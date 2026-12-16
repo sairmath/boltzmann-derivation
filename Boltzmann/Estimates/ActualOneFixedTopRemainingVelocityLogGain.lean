@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualOneFixedTopRemainingVelocityBound
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopRemainingVelocityBound
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Original bottom and legal O-cross logarithmic velocity gains
@@ -29,6 +31,8 @@ replaces the physical positive dimension. There is no own-norm, arbitrary
 pair-union, physical fixed-fiber/profile or full Proposition 9.2/Section 6
 claim, nor a uniform threshold for unbounded epsilon-dependent tau.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

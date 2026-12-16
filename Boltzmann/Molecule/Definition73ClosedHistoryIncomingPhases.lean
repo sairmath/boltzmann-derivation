@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ClosedHistoryAtomClocks
-import Boltzmann.Molecule.Definition73AssembledTrajectoryEventReaders
+module
+
+public import Boltzmann.Molecule.Definition73ClosedHistoryAtomClocks
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryEventReaders
 
 /-!
 # Exact incoming virtual phases at every strict retained original atom
@@ -16,6 +18,8 @@ phase alignment is assumed. Only atoms strictly before the query are
 covered; no future edge phase, outgoing endpoint germ, whole-state equality,
 oracle, prescribed reduction, fullness or dimension hypothesis is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

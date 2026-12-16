@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514RetainedClassEligibility
+module
+
+public import Boltzmann.HardSphere.Definition514RetainedClassEligibility
 
 /-!
 # Marked component-family relabeling for Definition 5.14
@@ -20,6 +22,8 @@ classes, single-root classes, and allocations; constructing and identifying
 that carrier still requires the converse assembly and canonical-recovery
 theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -1027,8 +1031,8 @@ theorem canonicalSingleClassAtRootLabel_natural
         label ∈ definition514CanonicalSingleRootLabelSet target := by
       rw [← hsets]
       exact hsource
-    simp only [canonicalSingleClassAtRootLabel, dif_pos hsource,
-      dif_pos htarget, Option.some.injEq]
+    simp only [canonicalSingleClassAtRootLabel, dite_eq_left hsource,
+      dite_eq_left htarget, Option.some.injEq]
     have hlabelEq :
         iso.singleRootLabelEquiv
             (⟨label, hsource⟩ : {label : ℕ //

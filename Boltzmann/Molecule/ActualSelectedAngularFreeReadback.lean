@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.Molecule.ActualComplementCopiedFixed
+module
+
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.Molecule.ActualComplementCopiedFixed
 
 /-!
 # The selected angular step retains its actual free-state observation
@@ -12,6 +14,8 @@ surface factor, and the SAME old-edge/incoming-order witness. Together with
 the kept native joint formulas this supplies the local observation step of
 the finite actual selected-spine trace; it asserts no unweighted marginal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

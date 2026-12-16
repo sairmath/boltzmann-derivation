@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ScheduledIncidenceComparison
-import Boltzmann.Molecule.Definition75AllScheduleTimePartition
+module
+
+public import Boltzmann.HardSphere.Section5ScheduledIncidenceComparison
+public import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 
 /-!
 # Mixed incidence uniqueness from original clocks and physical line pairs
@@ -8,6 +10,8 @@ Align the two local branch orientations by their unordered physical pair.
 The source's actual clock order supplies both schedules. Then the established
 frontier reconstruction supplies the full mixed incidence isomorphism.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

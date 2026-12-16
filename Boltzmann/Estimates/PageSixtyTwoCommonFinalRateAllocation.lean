@@ -1,12 +1,14 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.Main
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
-import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
-import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
-import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.Main
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
+public import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
+public import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+public import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Allocating the representation-neutral final-layer rate contributions
@@ -50,6 +52,8 @@ threshold, qualitative hierarchy, legacy enumeration, reverse representation
 map, complete Formulae package, high-dimensional remainder estimate,
 Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

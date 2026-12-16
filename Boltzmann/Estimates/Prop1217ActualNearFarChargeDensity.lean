@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualReachedChargeDensity
-import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
-import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFarPayment
-import Boltzmann.Estimates.Prop1217EndpointPairChargeCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualReachedChargeDensity
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneNearCount
+public import Boltzmann.Estimates.Prop1217ActualFreeEffectiveFarPayment
+public import Boltzmann.Estimates.Prop1217EndpointPairChargeCount
 
 /-!
 # Actual source charges are paid by the counted near and far OWN families
@@ -12,6 +14,8 @@ and exact physical distance places it either in the supported near family
 or the strict-far family. First-endpoint injectivity bounds each OWN fiber
 by two. Keep the original next-avoidance and four-recollision losses explicit.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5NormalizedSectorL1Bound
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Section5NormalizedSectorL1Bound
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # Original normalized sector series from input grand-canonical L1
@@ -9,6 +11,8 @@ series. Only the original input tails enter; no retained output convergence
 is assumed. The existing integral--tsum theorem then applies to the actual
 complete regular and error terms, and finite class sums can be exchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

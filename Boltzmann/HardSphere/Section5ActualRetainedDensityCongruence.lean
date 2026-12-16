@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSectorInputL1
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
+module
+
+public import Boltzmann.HardSphere.Section5ActualSectorInputL1
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
 
 /-!
 # Original actual retained outputs respect AE input density equality
@@ -9,6 +11,8 @@ raw fibers. The geometric chronological multiplier and frozen-complement
 operator remain unchanged. This permits a symmetric representative of the
 actual density without a pointwise symmetry assumption on selected dynamics.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -85,11 +89,11 @@ theorem ae_fullRegularRetainedComplementTerm_congr
     filter_upwards [compared] with output equal
     change (if regular : actualRealizedPairIsRegular two pair then _ else 0) =
       (if regular : actualRealizedPairIsRegular two pair then _ else 0)
-    simpa only [dif_pos active, retainedActualPenroseOperator] using equal
+    simpa only [dite_eq_left active, retainedActualPenroseOperator] using equal
   · filter_upwards [] with output
     change (if regular : actualRealizedPairIsRegular two pair then _ else 0) =
       (if regular : actualRealizedPairIsRegular two pair then _ else 0)
-    simp only [dif_neg active]
+    simp only [dite_eq_right active]
 
 /-- The full error majorant respects AE input equality, retaining both
 its absolute input and its own unsigned chronological operator. -/

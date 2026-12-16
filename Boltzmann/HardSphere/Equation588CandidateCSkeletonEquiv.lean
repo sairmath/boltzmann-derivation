@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
-import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
-import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerIncidenceEquiv
+public import Boltzmann.HardSphere.Equation588CandidateSourceEdgeNodup
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+public import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
 
 /-!
 # Exact C-skeleton transport for the equation-(5.88) candidate
@@ -19,6 +21,8 @@ equivalence, and a literal multigraph isomorphism with both endpoint laws.
 All loops and parallel bonds are retained. No arbitrary ambient candidate
 segment transport, graph hypothesis, or inherited-label kernel is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

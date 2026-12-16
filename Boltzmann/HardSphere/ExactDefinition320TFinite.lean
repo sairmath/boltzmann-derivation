@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # The corrected single-layer family `T` is finite, unconditionally
@@ -31,6 +33,8 @@ hypothesis beyond the parameters.
 It proves no cardinality estimate, no equation (3.19), no `T^err` statement,
 and no Proposition 3.25 statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

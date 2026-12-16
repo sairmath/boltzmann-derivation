@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionInverse
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.MeasureTheory.Function.Jacobian
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionInverse
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 
 /-!
 # Null-set transport through the actual one-collision branches
@@ -15,6 +17,8 @@ volume-preservation or determinant premise.
 The final declarations instantiate Alexander's rational-word exceptional-set
 construction with these concrete branches and actual free transport.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,19 +91,19 @@ theorem measurable_oneCollisionBranch {d N : ℕ} (epsilon t : ℝ) (i j : Fin N
         oneCollisionRelativeVelocity i j Z))
     unfold oneCollisionRelativePosition oneCollisionRelativeVelocity
     fun_prop
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro k
   by_cases hki : k = i
-  · simp only [oneCollisionBranch, if_pos hki]
+  · simp only [oneCollisionBranch, ite_eq_left hki]
     unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
       collisionCoefficient Boltzmann.position Boltzmann.velocity
     fun_prop
   · by_cases hkj : k = j
-    · simp only [oneCollisionBranch, if_neg hki, if_pos hkj]
+    · simp only [oneCollisionBranch, ite_eq_right hki, ite_eq_left hkj]
       unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
         collisionCoefficient Boltzmann.position Boltzmann.velocity
       fun_prop
-    · simp only [oneCollisionBranch, if_neg hki, if_neg hkj]
+    · simp only [oneCollisionBranch, ite_eq_right hki, ite_eq_right hkj]
       unfold freeTransport
       fun_prop
 
@@ -107,7 +111,7 @@ theorem measurable_oneCollisionBranch {d N : ℕ} (epsilon t : ℝ) (i j : Fin N
 nonsingularity input of Alexander's rational-word construction. -/
 theorem quasiMeasurePreserving_oneCollisionBranch {d N : ℕ} {epsilon t : ℝ}
     (epsilon_pos : 0 < epsilon) (i j : Fin N) (distinct : i ≠ j) :
-    Measure.QuasiMeasurePreserving (oneCollisionBranch (d := d) epsilon t i j)
+    MeasureTheory.QuasiMeasurePreserving (oneCollisionBranch (d := d) epsilon t i j)
       (volume.restrict (oneCollisionDomain epsilon t i j)) volume := by
   have hm := measurable_oneCollisionBranch (d := d) epsilon t i j
   refine ⟨hm, Measure.AbsolutelyContinuous.mk ?_⟩
@@ -132,7 +136,7 @@ def alexanderConcreteBranchDomain {d N : ℕ} (epsilon : ℝ) :
 /-- All concrete rational-time branches are locally nonsingular. -/
 theorem quasiMeasurePreserving_alexanderConcreteBranch {d N : ℕ} {epsilon : ℝ}
     (epsilon_pos : 0 < epsilon) (b : AlexanderCollisionChoice N) (q : ℚ) :
-    Measure.QuasiMeasurePreserving (alexanderConcreteBranch (d := d) epsilon b q)
+    MeasureTheory.QuasiMeasurePreserving (alexanderConcreteBranch (d := d) epsilon b q)
       (volume.restrict (alexanderConcreteBranchDomain epsilon b q)) volume := by
   cases b with
   | none =>

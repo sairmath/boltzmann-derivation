@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutFixedCarrier
 
 /-!
 # Original-bond anchors derived from actual mixed maximal segments
@@ -14,6 +16,8 @@ edge at a lowest C atom is the same phase variable. The literal printed
 bottom-edge prescription and the original singular factors require their
 separate source-normalization argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -141,7 +145,7 @@ theorem affectedAnchorIndex_val_of_down
       (bondEdgesHighToLow (canonicalOriginalSegment hpath edgeClass.val)).length) :
     (affectedAnchorIndex hpath hacyclic selection edgeClass).val =
       (affectedHighestSelected hpath hacyclic selection edgeClass).val := by
-  simp only [affectedAnchorIndex, dif_pos down]
+  simp only [affectedAnchorIndex, dite_eq_left down]
 
 theorem affectedAnchorIndex_val_of_no_down
     (edgeClass : AffectedOriginalClass hpath selection)
@@ -149,7 +153,7 @@ theorem affectedAnchorIndex_val_of_no_down
       (bondEdgesHighToLow (canonicalOriginalSegment hpath edgeClass.val)).length) :
     (affectedAnchorIndex hpath hacyclic selection edgeClass).val =
       (bondEdgesHighToLow (canonicalOriginalSegment hpath edgeClass.val)).length - 1 := by
-  simp only [affectedAnchorIndex, dif_neg noDown]
+  simp only [affectedAnchorIndex, dite_eq_right noDown]
 
 /-- This is an actual member of the ORIGINAL bond carrier. -/
 def affectedAnchorBond (edgeClass : AffectedOriginalClass hpath selection) :

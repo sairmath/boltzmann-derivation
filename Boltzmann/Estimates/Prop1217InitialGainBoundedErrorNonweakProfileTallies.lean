@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyWeakProfile
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSource
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyWeakProfile
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
 
 /-!
 # Actual bounded-error nonweak tallies on the original weak-profile cells
@@ -24,6 +26,8 @@ Only the unqualified profile parts are asserted measurable. This file does
 not assert that the qualified intersections are measurable, or supply a
 signed-Q law, an integral bound, a second tally, or the cut-target ND of 156.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

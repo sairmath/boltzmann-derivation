@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualWordReadbackB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordReadbackB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The remaining operator and the leaf pairing on the extended co-spine
@@ -17,6 +19,8 @@ angle and records its cross section in the scalar slot; a `thirtyThreeB`
 node records nothing, exactly as the angular spine skips it. No
 `NoThirtyThreeB` is assumed; no integral identity or rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

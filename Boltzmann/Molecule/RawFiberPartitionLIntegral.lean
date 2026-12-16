@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.PartialEquivSourceFiberLIntegral
-import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
+module
+
+public import Boltzmann.Molecule.PartialEquivSourceFiberLIntegral
+public import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
 
 /-!
 # Nonnegative raw-fiber integrals on the existing full branch partition
@@ -11,6 +13,8 @@ source disjointness and inverse restricted-volume laws give the exact
 input integral, including infinite values. No partition is postulated by
 the later physical consumer: it reuses the proved collision-word partition.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

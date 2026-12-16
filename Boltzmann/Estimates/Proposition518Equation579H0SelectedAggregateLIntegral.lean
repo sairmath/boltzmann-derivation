@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
-import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
-import Boltzmann.Molecule.Proposition325InitialDensityBridge
-import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
+public import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
+public import Boltzmann.Molecule.Proposition325InitialDensityBridge
+public import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Integrating the corrected selected majorant at one H0
@@ -72,6 +74,8 @@ equation (5.81) or (5.82), Proposition 5.18, the missing `B0` estimate, a
 zero-time bound, or Theorem 1.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Estimates
 
 open Boltzmann.Combinatorics Boltzmann.Molecule Boltzmann.Statistical
@@ -106,7 +110,7 @@ private theorem local_measurable_h0RestrictedExternalIndicator
   apply Measurable.mul
   · exact (local_measurable_retainedPairwiseNonoverlapIndicator
       (d := d) (P := Equation580RetainedLabel H1) epsilon).comp (by
-        apply measurable_pi_lambda
+        apply Measurable.of_eval
         intro retainedLabel
         exact measurable_fst.comp (measurable_pi_apply
           (⟨retainedLabel.1, hH1 retainedLabel.2⟩ :
@@ -156,7 +160,7 @@ private theorem local_measurable_h0RestrictedExternalIndicator
     · exact measurable_const
     · exact measurable_const
 
-private noncomputable instance local_configuration_volume_sigmaFinite
+noncomputable instance local_configuration_volume_sigmaFinite
     {d n : ℕ} :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d n)) := by
   change SigmaFinite (Measure.pi
@@ -209,13 +213,13 @@ private theorem local_measurable_h0RestrictedTailIntegrand_joint
           Boltzmann.position
             (zz.2 (equation580TailLabelEquivFin s n tailLabel))))) := by
     apply Measurable.prodMk
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro retainedLabel
       exact measurable_fst.comp
         ((measurable_pi_apply
           (⟨retainedLabel.1, hH1 retainedLabel.2⟩ :
             {label : ℕ // label ∈ H0.1})).comp measurable_fst)
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro tailLabel
       exact measurable_fst.comp
         ((measurable_pi_apply
@@ -253,7 +257,7 @@ private theorem local_measurable_h0LocalAmbientSeriesRealCoefficient
   classical
   unfold equation579H0LocalAmbientSeriesRealCoefficient
   by_cases hH1 : H1.1 ⊆ H0.1
-  · simp only [hH1, dif_pos]
+  · simp only [hH1, dite_eq_left]
     apply Measurable.ennreal_toReal
     apply Measurable.mul
     · apply Finset.measurable_prod
@@ -398,7 +402,7 @@ private theorem local_measurable_h0SelectedBranchIntegrand
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, dif_pos]
+  · simp only [hretained, dite_eq_left]
     have hpoint :
         (fun zH0 : LabelConfiguration d H0.1 ↦
           ENNReal.ofReal
@@ -540,7 +544,7 @@ private theorem local_selectedAggregateReal_nonnegative
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, dif_pos]
+  · simp only [hretained, dite_eq_left]
     exact mul_nonneg
       (equation579H0LocalAmbientSeriesRealCoefficient_nonnegative
         data H0 H0 (fun _ h ↦ h) H1 zH0)
@@ -598,7 +602,7 @@ private theorem local_measurable_selectedAggregateReal
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, dif_pos]
+  · simp only [hretained, dite_eq_left]
     exact
       (local_measurable_h0LocalAmbientSeriesRealCoefficient
         data H0 H0 (fun _ h ↦ h) H1).mul
@@ -633,7 +637,7 @@ private theorem local_selectedAggregate_eq_ofReal_realAggregate
       by_cases hretained :
           (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F = H0
-      · simp only [hretained, dif_pos]
+      · simp only [hretained, dite_eq_left]
         exact mul_nonneg
           (equation579H0LocalAmbientSeriesRealCoefficient_nonnegative
             data H0 H0 (fun _ h ↦ h) H1 zH0)
@@ -646,7 +650,7 @@ private theorem local_selectedAggregate_eq_ofReal_realAggregate
     by_cases hretained :
         (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F = H0
-    · simp only [hretained, dif_pos]
+    · simp only [hretained, dite_eq_left]
       exact mul_nonneg
         (equation579H0LocalAmbientSeriesRealCoefficient_nonnegative
           data H0 H0 (fun _ h ↦ h) H1 zH0)
@@ -680,7 +684,7 @@ private theorem local_selectedAggregateReal_eq_selectedMajorant_extension
   by_cases hretained :
       (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
         (equation579UnorderedPenroseSpecification H1) F = H0
-  · simp only [hretained, dif_pos, if_pos]
+  · simp only [hretained, dite_eq_left, ite_eq_left]
     rw [equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct
       H0 H1 F hretained
         (equation579H0PaperConfigurationExtension H0 zH0)
@@ -774,7 +778,7 @@ private theorem local_lintegral_selectedAggregate_eq_preAbsorptionIntegralSum
       by_cases hretained :
           (equation579UnorderedPenroseEdgeRealization H1).h0Candidate
             (equation579UnorderedPenroseSpecification H1) F = H0
-      · simp only [hretained, dif_pos]
+      · simp only [hretained, dite_eq_left]
       · simp only [hretained]
         simp
     · intro F _

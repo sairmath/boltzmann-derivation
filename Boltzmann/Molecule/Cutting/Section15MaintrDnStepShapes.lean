@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnRefinements
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesPairs
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnRefinements
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapesPairs
 
 /-!
 # Original local refinement shapes in MAINTRDN
@@ -10,6 +12,8 @@ Each original macro-first action retains all source selected atoms and
 internal order. Its cross pair is A on the actual ORIGINAL free output,
 not merely on a reversed combinatorial molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

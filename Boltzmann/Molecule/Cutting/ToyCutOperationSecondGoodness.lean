@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationGoodness
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
 
 /-!
 # Same-support goodness of the actual second free output
@@ -10,6 +12,8 @@ reader pullback is the original residual reader. Existing nested goodness
 then reads the original state `Aᶜ, B`, with the same support and witnesses.
 No independent supports, new goodness premise or integral identity are used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

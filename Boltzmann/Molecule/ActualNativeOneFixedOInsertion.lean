@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalOAngularReadback
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.ActualOneFixedTopAngular
+module
+
+public import Boltzmann.Molecule.ActualTerminalOAngularReadback
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.ActualOneFixedTopAngular
 
 /-!
 # A native one-fixed O kernel consumes the actual original past and suffix
@@ -24,6 +26,8 @@ No normalization of the genuine past/suffix mass, source equality premise,
 ambient AE restriction, rough-indicator limit, or all-terminal composition
 is introduced. Ignored prototype: ROOT alone compiles and promotes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,9 +53,9 @@ theorem measurable_orientOutput (slot : Fin 2) :
     Measurable (orientOutput (d := d) slot) := by
   unfold orientOutput
   by_cases first : slot = 0
-  · simp only [if_pos first]
+  · simp only [ite_eq_left first]
     exact measurable_id
-  · simp only [if_neg first]
+  · simp only [ite_eq_right first]
     fun_prop
 
 variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)

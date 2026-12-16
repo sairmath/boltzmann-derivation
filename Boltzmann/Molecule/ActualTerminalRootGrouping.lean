@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalClassStarSource
-import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
+module
+
+public import Boltzmann.Molecule.ActualTerminalClassStarSource
+public import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
 
 /-!
 # Group original roots by their actual first owning terminal
@@ -16,6 +18,8 @@ whole original source in grouped root coordinates. This does not identify
 these coordinates with terminal canonical-chain or native fixed-end kernels,
 and does not resample a root for a later copy of its original class.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

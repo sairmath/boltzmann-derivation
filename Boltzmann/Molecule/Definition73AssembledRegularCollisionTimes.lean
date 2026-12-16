@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.HardSphere.RegularTrajectory
-import Mathlib.Data.Set.Card
+module
+
+public import Boltzmann.Molecule.Definition73AssembledGeneralAdmissibility
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Mathlib.Data.Set.Card
 
 /-!
 # Actual finite collision times of complete regular C/O assemblies
@@ -26,6 +28,8 @@ No governing-property compatibility, prescribed certificate, selected
 history oracle, physical indicator, or T-dynamics identification is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CompatibleSelectedContraction
-import Boltzmann.Molecule.ActualSelectedCompatibleSource
+module
+
+public import Boltzmann.Estimates.CompatibleSelectedContraction
+public import Boltzmann.Molecule.ActualSelectedCompatibleSource
 
 /-!
 # One contraction for the SAME actual selected source velocities
@@ -26,6 +28,8 @@ alignment is assumed. This is the genuine regular-source specialization;
 it does not assert the full bare selected-assignment Proposition9.9 scope,
 a measurable covering set Y, or a cardinality/volume estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

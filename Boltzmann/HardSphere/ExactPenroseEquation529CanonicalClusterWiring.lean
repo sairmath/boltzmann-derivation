@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalClusterDocking
-import Boltzmann.HardSphere.ExactPenroseEquation529FullDockingWiring
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalClusterDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation529FullDockingWiring
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalWiring
 
 /-!
 # Equation (5.15) from canonical cluster docking
@@ -17,6 +19,8 @@ and their label conditions, flow-map conjugacy, and naturality of the
 `AL'(F)` factor family.  No canonical joined-pair docking datum is asserted
 in this module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

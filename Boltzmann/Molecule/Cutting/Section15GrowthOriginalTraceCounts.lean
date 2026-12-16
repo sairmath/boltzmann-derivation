@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePlan
-import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
-import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthOriginalTracePlan
+public import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
+public import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
 
 /-!
 # Positive elementary original growth records and exact shape counts
@@ -13,6 +15,8 @@ Full original carrier and structural NoTwo remain explicit. The A count
 is a shape count, not physical Good; mixed cleanup retains its qualified
 two-sided order. Subsequent source-cell repair is a separate construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -124,7 +128,7 @@ theorem section15GrowthOriginalExtraction_exists_long
   have notFull : A ≠ Finset.univ := fun same => outside (same.symm ▸ Finset.mem_univ m)
   obtain ⟨chosen, length⟩ := chain.exists_executionPlan wf.atomsHaveTwoTopPorts
     wf.atomsHaveTwoBottomPorts rfl w
-  rw [if_neg notFull] at length
+  rw [ite_eq_right notFull] at length
   let extraction := data.section15GrowthOriginalExtraction wf allC full noTwo
     chosen growth w activation
   have spec := data.section15GrowthOriginalExtraction_spec wf allC full noTwo

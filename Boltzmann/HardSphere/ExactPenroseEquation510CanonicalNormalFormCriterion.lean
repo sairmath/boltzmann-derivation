@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalOrientedPairDocking
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalOrientedPairDocking
 
 /-!
 # Canonical docking from the all-O normal-form criterion
@@ -11,6 +13,8 @@ Substitution into canonical oriented joined-pair docking then supplies the full
 permuted ambient coherence boundary.  The normal-form criterion remains an
 explicit premise; this module does not assert or prove it.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOneCollisionRealization
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
-import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
+module
+
+public import Boltzmann.HardSphere.AlexanderOneCollisionRealization
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+public import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
 
 /-!
 # The actual appended physical event equals the smooth branch
@@ -10,6 +12,8 @@ states of finite physical histories. The elapsed time is the remaining
 incoming flight followed by the outgoing tail. No branch-realization
 assumption or abstract equivalence is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

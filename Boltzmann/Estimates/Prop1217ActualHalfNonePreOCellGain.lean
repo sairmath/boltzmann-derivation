@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeFactorGain
-import Boltzmann.Estimates.Prop1217ActualPreOCellContextCounts
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneSparseShapeFactorGain
+public import Boltzmann.Estimates.Prop1217ActualPreOCellContextCounts
 
 /-!
 # Same-cut full-rho gain on each precise original support cell
@@ -13,6 +15,8 @@ full-rho/C11 factor gain. Regular contact and Reduction1 remain explicit
 physical conditions at the tested original state; no integral bound is
 assumed or claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -127,7 +131,7 @@ theorem q1217_actual_half_none_preO_cell_factor_gain
     large cEight eightOrder scale
   let output := q1217ActualOutputState N.data N.wellFormed A true d (trace.stateTransport state)
   have same : (good.subCase output, far.subCase (trace.stateTransport state)) = decoded :=
-    (Fintype.equivFin _).apply_eq_iff_eq_symm_apply.mp part
+    (Fintype.equivFin _).eq_symm_apply.mpr part
   have choice : q1217ActualSparseWitnessChoice nativeD T lower.rhoThird output = code :=
     congrArg _ (congrArg Prod.fst same)
   change Real.rpow D.eps

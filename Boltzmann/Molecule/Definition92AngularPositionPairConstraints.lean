@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+module
+
+public import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
 
 /-!
 # Literal angular position-pair constraints for both atom kinds
@@ -24,6 +26,8 @@ the C result uses positive epsilon only for the existing normal readback.
 These pointwise implications assert no volume gain, source identity,
 source L1, ambient-AE transfer or complete Proposition 9.2 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFourComponentFullCarriers
-import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
-import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
+module
+
+public import Boltzmann.Molecule.ActualFourComponentFullCarriers
+public import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
+public import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
 
 /-!
 # Event-free sharp-input bound for an actual whole-{4} component
@@ -27,6 +29,8 @@ including isolated empty edges, remain untouched. This is the event-free
 continuous-compact sharp subclass, not unrestricted Delta, arbitrary
 measurable-test trace, a profile limit, or whole Proposition 9.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812OriginalCutIncidence
-import Boltzmann.Molecule.Definition812OrderedCutEdgeForm
+module
+
+public import Boltzmann.Molecule.Definition812OriginalCutIncidence
+public import Boltzmann.Molecule.Definition812OrderedCutEdgeForm
 
 /-!
 # Actual original-port fibers of the new cut edges
@@ -12,6 +14,8 @@ one/two-port arities are derived, not assumed as output certificates.
 Inherited nonbond ports remain outside this block. No original-edge
 commutation, phase equality, global output, or operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

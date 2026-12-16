@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ODeletionDistinctAtomFinalTargetIso
+module
+
+public import Boltzmann.Molecule.ODeletionDistinctAtomFinalTargetIso
 
 /-!
 # Composite edge forms for singleton-overlap O-deletion peaks
@@ -8,6 +10,8 @@ classification, this module proves that both deletion orders assign the same
 edge form to every source-edge quotient fiber.  The proofs use the canonical
 distinct-atom second steps and their common composite edge-map kernel.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

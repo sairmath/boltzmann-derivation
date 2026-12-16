@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentSpec
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedState
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentSpec
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedState
 
 /-!
 # Section 15: componentwise SELECT2 preserves actual-state properness
@@ -12,6 +14,8 @@ The induction below does not identify independently chosen SELECT2 runs.
 Its initial no-bottom, degree and forest conditions are structural; its
 final properness and degree conditions are derived, not assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Combinatorics.PlaneTreeCounting
+module
+
+public import Boltzmann.Combinatorics.PlaneTreeCounting
 
 /-!
 # The existing plane-tree parser also counts ordered forests
@@ -9,6 +11,8 @@ its number of roots. The existing tree parser and base evaluator prove
 the fixed-size bounded forest code and count. No new tree-counting kernel
 or molecule-enumeration premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

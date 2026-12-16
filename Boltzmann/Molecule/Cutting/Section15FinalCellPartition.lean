@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15CombinedProfiles
+module
+
+public import Boltzmann.Molecule.Cutting.Section15CombinedProfiles
 
 /-!
 # Exact finite profile partition of the original all-edge input
@@ -13,6 +15,8 @@ and inherit parent-time order. Measurability uses the proved cell sets.
 This constructs this strong/weak profile family only, not the complete
 cutting algorithm, all final branches, or an equation (3.20) application.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

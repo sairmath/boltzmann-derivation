@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517ComplementExpansionBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation517FiniteComposition
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517ComplementExpansionBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation517FiniteComposition
 
 /-!
 # Conditional error expansion boundary toward equation (5.17)
@@ -20,6 +22,8 @@ All physical identifications remain fields of the boundary.  In particular,
 this file proves neither positivity of the unsigned block nor the complete
 physical equation (5.17).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

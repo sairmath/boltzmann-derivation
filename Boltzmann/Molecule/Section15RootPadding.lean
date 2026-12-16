@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15RootPaddingCore
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingCore
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Literal root padding of the selected collision component
@@ -16,6 +18,8 @@ No indicator, physical realizability, or multi-layer truncation-class
 membership is assumed or concluded. In particular the earlier regular
 layer expansion and the exceptional temporal splice remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

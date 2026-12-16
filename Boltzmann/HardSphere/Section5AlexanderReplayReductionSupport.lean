@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5AssembledReplayIdentification
-import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
-import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
-import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AssembledReplayIdentification
+public import Boltzmann.HardSphere.CanonicalCollisionWordOriginalReduction
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+public import Boltzmann.Molecule.Definition73AssembledRegularCollisionTimes
+public import Boltzmann.Molecule.Definition73PhysicalInitialActualReductionGenericity
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionIntegral
 
 /-!
 # Actual reduction support of the selected causal replay flow
@@ -20,6 +22,8 @@ the original time set, ordinary configuration volume and the inverse-clock
 initial chart. It does not identify the legacy semantic oracle, change the
 printed input weight, or assert all of Proposition 3.25.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

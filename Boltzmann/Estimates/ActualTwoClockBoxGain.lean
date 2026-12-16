@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualNormalORetainedClockBox
-import Boltzmann.Estimates.ActualUniformSpatialSectors
+module
+
+public import Boltzmann.Estimates.ActualNormalORetainedClockBox
+public import Boltzmann.Estimates.ActualUniformSpatialSectors
 
 /-!
 # Two retained original clock windows in one actual word
@@ -10,6 +12,8 @@ coefficients multiply without replacing either clock or reinserting any
 epsilon normalization. This is the two-O local product in (9.77), not a
 classification of all good atoms or a sharp bound for an arbitrary word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

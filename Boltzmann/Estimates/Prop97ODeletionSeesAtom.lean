@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OCreationDeletedClusters
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.OCreationDeletedClusters
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # Directed port visibility through one actual O deletion
@@ -14,6 +16,8 @@ This is the geometric predecessor of the whole-pair and after-fixing port
 readbacks used by Reduction 1. It does not replace deletion by a fixed cut
 of the source's retained atom set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

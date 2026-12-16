@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14CanonicalInputTransport
-import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
-import Boltzmann.Molecule.Section14RootAtom
+module
+
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
+public import Boltzmann.Molecule.AssociatedIntegralNaturality
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularJoint
+public import Boltzmann.Molecule.Section14RootAtom
 
 /-!
 # The same original root-tested whole-Q joint mass under isomorphism
@@ -19,6 +21,8 @@ independently. The root-label corollary compares the existing unique-root
 representatives used by the actual error-class preimage count. Values may
 be infinite; no L1, fixed-fiber AE or supplied integral equality is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

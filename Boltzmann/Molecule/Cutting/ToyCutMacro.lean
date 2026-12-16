@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutExecution
-import Boltzmann.Molecule.Cutting.ToyMain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutExecution
+public import Boltzmann.Molecule.Cutting.ToyMain
 
 /-!
 # Actual macro-first cuts with internal free-branch refinement
@@ -13,6 +15,8 @@ This constructs the operation and its well-formed outputs. The separate
 Model I correctness bridge must still prove that each chosen output has
 the shape and goodness specified by the legal original action.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

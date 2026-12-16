@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514SeparableComponentOperatorProduct
-import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
+module
+
+public import Boltzmann.HardSphere.Definition514SeparableComponentOperatorProduct
+public import Boltzmann.HardSphere.ExactPenroseEquation529CarrierExactNaturality
 
 /-!
 # Separable-input factorization on the original normalized carrier
@@ -19,6 +21,8 @@ one-based theorem, no two arbitrary operators commute and no signed sums
 are interchanged. The physical equation-(5.14)/(5.59) operator identity,
 printed pp. 41--42 and 52, is still a separate obligation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

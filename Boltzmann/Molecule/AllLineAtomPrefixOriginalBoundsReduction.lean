@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
-import Boltzmann.Molecule.AllLineAtomPrefixClockAndDomain
-import Boltzmann.Molecule.Definition73AssembledCompletedBeforeHistory
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixOriginalBoundsMolecule
+public import Boltzmann.Molecule.AllLineAtomPrefixClockAndDomain
+public import Boltzmann.Molecule.Definition73AssembledCompletedBeforeHistory
 
 /-!
 # Actual prefix reductions on the FULL ORIGINAL layer interval
@@ -31,6 +33,8 @@ different layer convention by fiat. Complete source regular C/O, whole
 real domain D and explicit time injectivity remain explicit. No grazing
 removal, governing oracle, prescribed flow or physical indicator is proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

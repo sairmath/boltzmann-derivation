@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedEquation515
-import Boltzmann.HardSphere.Definition514MarkedPenroseWeightNaturalityLocal
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529FullBoundedEquation515
+public import Boltzmann.HardSphere.Definition514MarkedPenroseWeightNaturalityLocal
 
 /-!
 # Extending the full-bounded Penrose family to all one-layer molecules
@@ -14,6 +16,8 @@ family by zero outside the subdomain and shows that equation (5.15) holds at
 every pair inside the subdomain, so that the full-bounded theorem feeds the
 pair-local naturality of `Definition514MarkedPenroseWeightNaturalityLocal.lean`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

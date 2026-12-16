@@ -1,22 +1,24 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationAmbientTail
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPaperSum
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
-import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
-import Boltzmann.Molecule.Definition73Equation78PlusIntegral
-import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
-import Boltzmann.Molecule.Definition73LiteralLabelFactorChoice
-import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.Molecule.InitialGainWeight
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
-import Mathlib.Algebra.Group.Subgroup.Basic
-import Mathlib.Data.Fintype.Perm
-import Mathlib.GroupTheory.GroupAction.Quotient
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationAmbientTail
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPaperSum
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationPhysicalCover
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationQualification
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationSplice
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalSourceRecovery
+public import Boltzmann.HardSphere.Section5InitialGainSourceFaithfulness
+public import Boltzmann.Molecule.Definition73Equation78PlusIntegral
+public import Boltzmann.Molecule.Definition73IncidenceIsoEpsilonFactor
+public import Boltzmann.Molecule.Definition73LiteralLabelFactorChoice
+public import Boltzmann.Molecule.Definition73MoleculeIsoLiteralBottomWeight
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.Molecule.InitialGainWeight
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+public import Mathlib.Algebra.Group.Subgroup.Basic
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.GroupTheory.GroupAction.Quotient
 
 /-!
 # Actual placement orbits and qualified whole-class PLUS readback
@@ -31,6 +33,8 @@ The resulting finite source-fiber bound cancels the placement average,
 reaching the qualified whole-class FULL PLUS sum with the strictly earlier
 residual retained. No numerical integral rate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,7 +70,7 @@ def topLineAutomorphismGroup (M : LabeledMolecule) :
     rw [← read]
     rfl
 
-private instance topLineAutomorphismGroup_finite (M : LabeledMolecule) :
+instance topLineAutomorphismGroup_finite (M : LabeledMolecule) :
     Finite (topLineAutomorphismGroup M) := inferInstance
 
 private theorem topLineAutomorphismGroup_exists_iso (M : LabeledMolecule)
@@ -106,7 +110,7 @@ private def topPlacementAction (M : LabeledMolecule) (N : ℕ)
     rw [fixed]
     exact p.2 line root⟩
 
-private instance topPlacementMulAction (M : LabeledMolecule) (N : ℕ) :
+instance topPlacementMulAction (M : LabeledMolecule) (N : ℕ) :
     MulAction (topLineAutomorphismGroup M) (RootFixedPlacement N M) where
   smul := topPlacementAction M N
   one_smul p := by
@@ -1093,7 +1097,7 @@ private theorem wholeFiber_sameH_source_eq_of_recovered : first = second := by
     rw [← gains, Finset.map_eq_image, Finset.image_image]
     apply Finset.image_congr
     intro edge _
-    simp only [Function.comp_apply, Equiv.toEmbedding_apply, RawIncidenceIso.coe_bottomEndEquiv,
+    simp only [piece, Function.comp_apply, Equiv.toEmbedding_apply, RawIncidenceIso.coe_bottomEndEquiv,
       RawIncidenceIso.lineOfEdge_map]
     exact (labels (equation588FirstPositiveLayer i) _).symm
   have pieces : ((wholeFiber_source nextBound M roots H first).pieces piece).1 =
@@ -1730,7 +1734,7 @@ def actualPositiveTruncationWholeClassPLUS {d : ℕ} {caps : MoleculeData.Defini
       first.1.molecule.wellFormed.definition73AtomBranchPresentationFamily
       second.1.molecule.wellFormed.definition73AtomBranchPresentationFamily)
 
-private instance actualPositiveTruncationSource_finite {parameters : Proposition325Parameters}
+instance actualPositiveTruncationSource_finite {parameters : Proposition325Parameters}
     (i : PositiveCumulantLayerIndex parameters.L) (nextBound : i.1 + 1 ≤ parameters.L)
     (d s : ℕ) : Finite (ActualPositiveTruncationSource parameters i nextBound d s) := by
   dsimp only [ActualPositiveTruncationSource]

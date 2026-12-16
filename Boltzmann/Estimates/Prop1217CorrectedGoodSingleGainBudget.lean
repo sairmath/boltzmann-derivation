@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
-import Boltzmann.Molecule.Cutting.Prop123Run
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.Estimates.Prop1217ActualRefinementChargeSurvival
+public import Boltzmann.Molecule.Cutting.Prop123Run
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # One selected initial-gain factor pays both half charges
@@ -12,6 +14,8 @@ good count is at most the cardinality of the same selected gain set.
 One epsilon^upsilon per selected end then reserves upsilon/2 for this
 increase and upsilon/2 for an independently produced unary selection.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

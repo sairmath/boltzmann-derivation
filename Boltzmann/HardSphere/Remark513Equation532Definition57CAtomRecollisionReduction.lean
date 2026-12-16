@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
 
 /-!
 # Definition 5.7 C-atom/recollision reduction for Remark 5.13
@@ -21,6 +23,8 @@ the cluster-restricted oriented-traversal bijection: existence and uniqueness
 of the traversal-first C-atom on every line of a non-C-empty deleted cluster,
 together with exhaustivity of the bond-or-bottom-line classification.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

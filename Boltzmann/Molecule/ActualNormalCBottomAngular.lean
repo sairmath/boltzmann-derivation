@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCLastStep
-import Boltzmann.Molecule.ActualNormalCIncomingReaders
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+module
+
+public import Boltzmann.Molecule.ActualNormalCLastStep
+public import Boltzmann.Molecule.ActualNormalCIncomingReaders
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
 
 /-!
 # The actual bottom-last C source in angular variables
@@ -19,6 +21,8 @@ pointwise contact-support premise is introduced. Identifying the literal
 cut/free raw reader and copied-fixed tuple is the next separate step.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

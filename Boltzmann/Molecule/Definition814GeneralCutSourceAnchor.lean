@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73OriginalEdgeAnchor
-import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
+module
+
+public import Boltzmann.Molecule.Definition73OriginalEdgeAnchor
+public import Boltzmann.Molecule.Definition812GeneralCutAnchorFree
 
 /-!
 # A genuine free-output anchor for the entire actual regular source
@@ -23,6 +25,8 @@ ALL-bottom-integrated regular source only, not an arbitrary originally
 fixed-parameter formula, a multi-anchor independence assertion, an
 independently assembled free/fixed measure identity, or unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

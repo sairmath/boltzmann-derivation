@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AssociatedReductionIsoTransport
+module
+
+public import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Exact finite-coordinate equivalence of admissible closed histories
@@ -14,6 +16,8 @@ The restriction bridge concerns actual conjugate full trajectories.  It does
 not show that prescribed topological reduction or its outgoing germs depend
 only on a closed history, and makes no selected-oracle or uniqueness claim.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

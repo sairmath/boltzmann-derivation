@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalStarBlocks
-import Boltzmann.Molecule.Definition814ActualCutClassProduct
+module
+
+public import Boltzmann.Molecule.ActualTerminalStarBlocks
+public import Boltzmann.Molecule.Definition814ActualCutClassProduct
 
 /-!
 # Independent vector factors at one actual terminal
@@ -20,6 +22,8 @@ components and dimension zero remain. Identification with terminal canonical
 contact kernels, actual copied fixed incidence, radial factors and the common
 joint profile limit are separate from this vector-source theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,11 +93,11 @@ def otherBond (edgeClass : NonOwnedClass tree terminal)
 
 variable (d : ℕ)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -141,12 +145,12 @@ private theorem embedding_owner_constant (edgeClass : OwnedClass tree terminal) 
 def ownedChains : Measure (OwnedPhases tree terminal d) :=
   Measure.pi (ownerAtChain tree terminal d)
 
-private instance ownerAtChain_sigmaFinite (edgeClass : OwnedClass tree terminal) :
+instance ownerAtChain_sigmaFinite (edgeClass : OwnedClass tree terminal) :
     SigmaFinite (ownerAtChain tree terminal d edgeClass) := by
   rw [ownerAtChain_eq_root_map]
   exact (embedding_owner_constant tree terminal d edgeClass).sigmaFinite_map
 
-private instance ownedChains_sigmaFinite : SigmaFinite (ownedChains tree terminal d) :=
+instance ownedChains_sigmaFinite : SigmaFinite (ownedChains tree terminal d) :=
   Measure.pi.sigmaFinite _
 
 def constantOwned (roots : OwnedClass tree terminal → PhasePoint d) :
@@ -266,7 +270,7 @@ theorem classRootReader_owned (earlier : EarlierClass tree terminal → PhasePoi
     then constantOwned tree terminal d roots ⟨edgeClass.val, h⟩
     else copies tree terminal d earlier ⟨edgeClass.val, h⟩) :
       BondAt tree terminal edgeClass.val → PhasePoint d) bond = _
-  rw [dif_pos edgeClass.property]
+  rw [dite_eq_left edgeClass.property]
   rfl
 
 theorem classRootReader_nonowned (earlier : EarlierClass tree terminal → PhasePoint d)
@@ -278,7 +282,7 @@ theorem classRootReader_nonowned (earlier : EarlierClass tree terminal → Phase
     then constantOwned tree terminal d roots ⟨edgeClass.val, h⟩
     else copies tree terminal d earlier ⟨edgeClass.val, h⟩) :
       BondAt tree terminal edgeClass.val → PhasePoint d) bond = _
-  rw [dif_neg edgeClass.property]
+  rw [dite_eq_right edgeClass.property]
   rfl
 
 /-- Local one-root-per-owner normalization, proved after independent definition. -/

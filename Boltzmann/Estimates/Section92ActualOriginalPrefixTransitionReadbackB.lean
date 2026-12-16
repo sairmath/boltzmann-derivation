@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJointB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # Typed readback of the extended prefix transition
@@ -13,6 +15,8 @@ SAME head current, for the same-current numerical fold.
 
 Nonclaims: no estimate and no new operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -409,7 +413,7 @@ private theorem generic_afterActualNode_readbackB
             good nodeCases originalSupport).1
             (head'.afterKept R selection step next' epsilon)
     refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-    simp only [CPSAtB.afterActualNode, dif_pos kept]
+    simp only [CPSAtB.afterActualNode, dite_eq_left kept]
     exact original_rec_apply_two_three_proofs_val_heq Next Head G Cases
       (fun index _ _ => Kept index) Value Test same _
       next current good nodeCases kept
@@ -449,7 +453,7 @@ private theorem generic_afterActualNode_readbackB
               good nodeCases originalSupport).1
               (head'.afterThirtyThreeB R selection leaf next' epsilon)
       refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-      simp only [CPSAtB.afterActualNode, dif_neg kept, dif_pos thirtyThreeB]
+      simp only [CPSAtB.afterActualNode, dite_eq_right kept, dite_eq_left thirtyThreeB]
       exact original_rec_apply_two_four_proofs_val_heq Next Head G Cases
         (fun index _ _ => ¬ Kept index) (fun index _ _ => ThirtyThreeB index)
         Value Test same _ next current good nodeCases kept thirtyThreeB
@@ -500,7 +504,7 @@ private theorem generic_afterActualNode_readbackB
                 good nodeCases originalSupport).1
                 (head'.afterSelectedO R deletion shape next' epsilon)
         refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-        simp only [CPSAtB.afterActualNode, dif_neg kept, dif_neg thirtyThreeB, dif_pos selectedO]
+        simp only [CPSAtB.afterActualNode, dite_eq_right kept, dite_eq_right thirtyThreeB, dite_eq_left selectedO]
         exact original_rec_apply_two_five_proofs_val_heq Next Head G Cases
           (fun index _ _ => ¬ Kept index) (fun index _ _ => ¬ ThirtyThreeB index)
           (fun index _ _ => SelectedO index)
@@ -557,7 +561,7 @@ private theorem generic_afterActualNode_readbackB
                 good nodeCases originalSupport).1
                 (head'.afterSelectedC R site kind shape next' epsilon)
         refine ⟨nodeEq, original.1, original.2, dataRead.1, dataRead.2, ?_⟩
-        simp only [CPSAtB.afterActualNode, dif_neg kept, dif_neg thirtyThreeB, dif_neg selectedO]
+        simp only [CPSAtB.afterActualNode, dite_eq_right kept, dite_eq_right thirtyThreeB, dite_eq_right selectedO]
         exact original_rec_apply_two_six_proofs_val_heq Next Head G Cases
           (fun index _ _ => ¬ Kept index) (fun index _ _ => ¬ ThirtyThreeB index)
           (fun index _ _ => ¬ SelectedO index) (fun index _ _ => SelectedC index) Value Test

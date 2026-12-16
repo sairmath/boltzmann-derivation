@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
 
 /-!
 # Definition 7.3: fixed-time incoming spatial coarea
@@ -23,6 +25,8 @@ identity at one fixed time, not a fixed-radius disintegration, not a
 chronological time-domain replacement, and not the global Delta measure
 or the complete Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ theorem lintegral_definition73IncomingSpatialTranslation {d : ℕ}
     hF.comp (by fun_prop)
   have h := (measurePreserving_add_right (volume : Measure (Velocity d)) (t • u)).setLIntegral_comp_preimage
     hincoming htranslated
-  simpa only [Set.preimage_setOf_eq, add_sub_cancel_right] using h
+  simpa only [Set.preimage_ofPred_eq, add_sub_cancel_right] using h
 
 /-- Exact spatial incoming coarea at fixed real time. Every radius is
 integrated against ordinary positive-radius volume, and every separation

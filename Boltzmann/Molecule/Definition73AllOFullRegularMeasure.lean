@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Actual complete O-deletion on original full-real regular measures
@@ -15,6 +17,8 @@ an arbitrary deleted-clock observable is not claimed to descend.
 Regular-only scope: no unrestricted Delta, fixed-end cutting, physical
 acceptance or full numbered closure. See docs/ALL_O_OBSERVED_INPUT_C539.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

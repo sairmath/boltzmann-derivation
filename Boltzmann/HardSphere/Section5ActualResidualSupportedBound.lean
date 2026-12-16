@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualErrorSplit
-import Boltzmann.HardSphere.Section5ActualResidualSupportCount
+module
+
+public import Boltzmann.HardSphere.Section5ActualErrorSplit
+public import Boltzmann.HardSphere.Section5ActualResidualSupportCount
 
 /-!
 # The actual second error has its supported literal class bound
@@ -15,6 +17,8 @@ keeps its own particle count, epsilon exponent, and original residual L1
 integral. Uniform residual-family norms, class counting and small-epsilon
 absorption remain separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,7 +66,7 @@ private theorem supported_regular_bound
     by_contra absent
     have zero : actualRegularClassPropagatedResidual two hd positive tau cls residual head = 0 := by
       unfold actualRegularClassPropagatedResidual
-      exact dif_neg absent
+      exact dite_eq_right absent
     exact nonzero zero
   have each (cls : ActualRegularResidualSupport parameters ell s) :=
     actualRegularClassPropagatedResidual_L1_bound two hd positive tau cls.1
@@ -117,7 +121,7 @@ private theorem supported_error_bound
       (definition537PhysicalActualErrorNormalizedAdmissibleTailSubset
         (definition537Definition511FErrorParticleCount cls - s) cls le_rfl)) at absent
     have zero : (actualErrorClassPropagatedAbsoluteResidual hd positive tau cls residual head).toReal = 0 := by
-      rw [actualErrorClassPropagatedAbsoluteResidual, dif_neg absent, ENNReal.toReal_zero]
+      rw [actualErrorClassPropagatedAbsoluteResidual, dite_eq_right absent, ENNReal.toReal_zero]
     exact nonzero zero
   have each (cls : ActualErrorResidualSupport parameters ell s) :=
     actualErrorClassPropagatedAbsoluteResidual_L1_bound hd positive tau cls.1

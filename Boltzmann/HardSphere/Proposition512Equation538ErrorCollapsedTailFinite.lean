@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalMarginalTailBridge
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst
 
 /-!
 # The exact-error collapsed-tail boundary from two analytic fields
@@ -22,6 +24,8 @@ that field stays a real convergence assumption.
 
 This is a removal of two hypotheses, not a change of shape.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

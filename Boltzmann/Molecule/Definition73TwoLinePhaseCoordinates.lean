@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # Exact ordered two-line coordinates in ordinary all-line phase volume
@@ -21,6 +23,8 @@ This is a REFERENCE product-volume factorization, not independence or
 absolute continuity of any actual live, history, frontier or contact
 measure. It does not substitute this volume for a singular kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,7 +95,7 @@ theorem definition73TwoLinePhaseMeasurableEquiv_symm_apply {M : RawIncidence} {d
   · by_cases hsecond : line = second
     · subst line
       simpa [hfirst] using congrArg (fun p ↦ p.1.2) readers
-    · simpa only [dif_neg hfirst, dif_neg hsecond] using
+    · simpa only [dite_eq_right hfirst, dite_eq_right hsecond] using
         congrFun (congrArg Prod.snd readers) ⟨line, not_or_intro hfirst hsecond⟩
 
 /-- Ordinary ALL-line phase volume factors into the ordered active

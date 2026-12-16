@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClusterExpansion
-import Boltzmann.HardSphere.Proposition512Equation533Parameters
+module
+
+public import Boltzmann.HardSphere.ClusterExpansion
+public import Boltzmann.HardSphere.Proposition512Equation533Parameters
 
 /-!
 # The current-layer transport bridge toward equation (5.36)
@@ -22,6 +24,8 @@ Consequently, the final theorem below is a carrier-exact bridge from the
 current Section-4 truncated transport to the full Section-5 truncated flow
 operator.  It is one input to equation (5.36), not equation (5.36) itself.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

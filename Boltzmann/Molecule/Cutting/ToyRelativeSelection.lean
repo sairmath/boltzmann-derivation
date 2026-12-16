@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyChildBound
-import Boltzmann.Molecule.Cutting.ToyThreeCompUp
+module
+
+public import Boltzmann.Molecule.Cutting.ToyChildBound
+public import Boltzmann.Molecule.Cutting.ToyThreeCompUp
 
 /-!
 # Lemma 11.16 on an actual surviving carrier
@@ -8,6 +10,8 @@ The selection uses the existing surviving descendant sets. No-top closure
 keeps each intermediate ancestor in the surviving carrier, so all paths
 used in the selection are genuine paths in that carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -141,11 +145,11 @@ theorem toy_relative_two_marked_descendants (M : RawIncidence)
       have hi := Finset.card_insert_le n
         (((S.filter fun c => M.Parent n c).biUnion (M.descendantsIn S)) ∩ T)
       have hb := hbranch n hnS
-      simp only [if_pos hnT] at hb
+      simp only [ite_eq_left hnT] at hb
       omega
     · rw [Finset.insert_inter_of_notMem hnT]
       have hb := hbranch n hnS
-      simp only [if_neg hnT] at hb
+      simp only [ite_eq_right hnT] at hb
       omega
   exact ⟨n, hnS, Nat.le_antisymm hupper (Finset.mem_filter.mp hn).2⟩
 

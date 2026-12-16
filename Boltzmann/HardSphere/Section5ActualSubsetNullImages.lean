@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSubsetEquation56
-import Boltzmann.HardSphere.Section5GeometricSourceNullImages
+module
+
+public import Boltzmann.HardSphere.Section5ActualSubsetEquation56
+public import Boltzmann.HardSphere.Section5GeometricSourceNullImages
 
 /-!
 # Actual subset dynamics preserve outer-null images with frozen complement
@@ -8,6 +10,8 @@ Use the existing selected-flow product law in the exact physical split
 chart. The molecular line count only supplies the already present finite
 coordinate chart; no new flow or exceptional representative is constructed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

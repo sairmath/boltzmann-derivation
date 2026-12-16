@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OperationSequence
+module
+
+public import Boltzmann.Molecule.Cutting.OperationSequence
 
 /-!
 # Executions of UP as operation sequences
@@ -21,6 +23,8 @@ the existing shape predicates `PieceIs*` read, so the counts of `{2}`, `{3}`,
 `{4}` and `{33}` pieces of an execution are the counts of the corresponding
 elementary components of the operation sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,9 +67,9 @@ theorem Equiv.portForm_eq {C D : M.CutComponent} (h : C.Equiv D) {p : M.Port}
   unfold portForm
   by_cases hdead : C.dead (M.portEdge p)
   · have hdead' := (h.dead_iff p hp).mp hdead
-    simp only [hdead, hdead', if_true]
+    simp only [hdead, hdead', ite_true]
   · have hdead' : ¬ D.dead (M.portEdge p) := fun h' => hdead ((h.dead_iff p hp).mpr h')
-    simp only [hdead, hdead', if_false]
+    simp only [hdead, hdead', ite_false]
     exact if_congr hcont rfl rfl
 
 theorem Equiv.nonFixedPortsAt_eq {C D : M.CutComponent} (h : C.Equiv D) {a : M.Atom}

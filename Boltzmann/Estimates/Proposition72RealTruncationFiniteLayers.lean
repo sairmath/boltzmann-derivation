@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Proposition72TruncationCutCode
-import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
-import Boltzmann.HardSphere.Proposition72CodeLayerIndices
-import Boltzmann.Estimates.Section10RealScaleTruncationSize
-import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
-import Boltzmann.Molecule.LayerCutLifespanBridges
+module
+
+public import Boltzmann.HardSphere.Proposition72TruncationCutCode
+public import Boltzmann.HardSphere.Proposition72FiniteCodeCarrier
+public import Boltzmann.HardSphere.Proposition72CodeLayerIndices
+public import Boltzmann.Estimates.Section10RealScaleTruncationSize
+public import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
+public import Boltzmann.Molecule.LayerCutLifespanBridges
 
 /-!
 # Original real truncation layers in the unchanged full finite carrier
@@ -14,6 +16,8 @@ code, with the common line cap proved from the original real scales. Every
 profile coordinate and complete root/initial-link carrier is retained.
 No top regularity or full-code reconstruction premise is used.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

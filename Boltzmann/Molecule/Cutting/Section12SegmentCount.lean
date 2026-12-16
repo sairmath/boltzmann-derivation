@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.FourCount
+module
+
+public import Boltzmann.Molecule.Cutting.FourCount
 
 /-!
 # A maximal ov-segment has one more atom than it has bonds
@@ -18,6 +20,8 @@ ov-segment and the asymmetry of the bottom-to-top edge order.  The unique atom
 of a segment with no segment bond below it plays the role of the lowest atom
 `n−` of Definition 8.3(2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,13 +45,13 @@ theorem card_portsOfEdgeOnSide_of_bond (M : RawIncidence)
 noncomputable def bondPortOnSide (M : RawIncidence)
     (hpath : M.LinePathWellFormed) {e : M.Edge} (he : M.edgeForm e = .bond)
     (side : Side) : M.Port :=
-  (Finset.card_pos.mp (by
+  ((Finset.card_pos (s := M.portsOfEdgeOnSide e side)).mp (by
     rw [M.card_portsOfEdgeOnSide_of_bond hpath he side]; omega)).choose
 
 theorem bondPortOnSide_mem (M : RawIncidence) (hpath : M.LinePathWellFormed)
     {e : M.Edge} (he : M.edgeForm e = .bond) (side : Side) :
     M.bondPortOnSide hpath he side ∈ M.portsOfEdgeOnSide e side :=
-  (Finset.card_pos.mp (by
+  ((Finset.card_pos (s := M.portsOfEdgeOnSide e side)).mp (by
     rw [M.card_portsOfEdgeOnSide_of_bond hpath he side]; omega)).choose_spec
 
 theorem bondPortOnSide_spec (M : RawIncidence) (hpath : M.LinePathWellFormed)

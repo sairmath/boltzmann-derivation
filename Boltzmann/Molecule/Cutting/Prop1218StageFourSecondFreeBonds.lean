@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 
 /-!
 # BondBetween on the second actual standalone free output
@@ -10,6 +12,8 @@ ports are read and lifted through both literal output decoders. Native
 visibility forces the first fixed output's port to be a bond, hence its
 original segment intact; the fixed-state port exchange is then the identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

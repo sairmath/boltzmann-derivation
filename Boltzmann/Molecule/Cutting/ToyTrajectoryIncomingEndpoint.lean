@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceEventGap
-import Boltzmann.Molecule.Cutting.ToySortedLeftContinuity
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryPieceEventGap
+public import Boltzmann.Molecule.Cutting.ToySortedLeftContinuity
 
 /-!
 # The actual incoming endpoint of an original free-flight interval
@@ -10,6 +12,8 @@ endpoint part of the original globally maximal incoming piece. The argument
 does not attach the outgoing germ to the incoming piece, or impose a global
 interval carrier beyond the two supplied endpoints.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

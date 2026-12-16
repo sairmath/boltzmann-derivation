@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14ActualBranchSource
-import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
+module
+
+public import Boltzmann.Molecule.Section14ActualBranchSource
+public import Boltzmann.Estimates.Section14ZeroTreeSourceIntegral
 
 /-! # Proposition 14.4: actual branch integrals, including empty leaves -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

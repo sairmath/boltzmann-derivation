@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
-import Boltzmann.Molecule.Cutting.ToyModelIIUpper
-import Boltzmann.Molecule.Cutting.ToyMainTermination
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllIteration
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
+public import Boltzmann.Molecule.Cutting.ToyModelIIUpper
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllIteration
 
 /-!
 # Model II accounting for supplied actual phase runs
@@ -12,6 +14,8 @@ incidence, and the upper outputs on their actual original remaining states.
 Counts and original-atom coverage are combined without choosing substitute
 executions or inferring pointwise facts from an aggregate identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -29,8 +33,6 @@ theorem toyModelIIOutputs_four_count (M : RawIncidence) (D : Finset M.Atom)
       (M.toyFreePiece D).toyReverse.toyUpCount (M.toyFreePiece D).PieceIsFour lower +
         M.toyUpCount M.PieceIsFour (upper.map fun entry => (entry.1.up, entry.2)) := by
   simp [toyModelIIOutputs, toyModelIIOutputFour, toyUpCount, List.filter_map, Function.comp_def]
-  apply congrArg₂ Nat.add <;> apply congrArg List.length <;> apply List.filter_congr <;>
-    intro entry _ <;> exact decide_eq_decide.mpr Iff.rfl
 
 /-- The actual `{33}` counter is the sum of the two original phase counters. -/
 theorem toyModelIIOutputs_thirtyThree_count (M : RawIncidence) (D : Finset M.Atom)
@@ -41,8 +43,6 @@ theorem toyModelIIOutputs_thirtyThree_count (M : RawIncidence) (D : Finset M.Ato
       (M.toyFreePiece D).toyReverse.toyUpCount (M.toyFreePiece D).PieceIsThirtyThree lower +
         M.toyUpCount M.PieceIsThirtyThree (upper.map fun entry => (entry.1.up, entry.2)) := by
   simp [toyModelIIOutputs, toyModelIIOutputThirtyThree, toyUpCount, List.filter_map, Function.comp_def]
-  apply congrArg₂ Nat.add <;> apply congrArg List.length <;> apply List.filter_congr <;>
-    intro entry _ <;> exact decide_eq_decide.mpr Iff.rfl
 
 /-- Counting one displayed original atom splits at the actual phase boundary. -/
 theorem toyModelIIOutputs_atom_count_split (M : RawIncidence) (D : Finset M.Atom)
@@ -81,9 +81,9 @@ theorem toyModelIIOutputs_each_atom_once (M : RawIncidence)
   have hmem : atom ∈ U ∪ D := hcover.symm ▸ Finset.mem_univ atom
   rcases Finset.mem_union.mp hmem with hu | hd
   · have hd : atom ∉ D := fun hd => Finset.disjoint_left.mp hdisjoint hu hd
-    simp only [hu, hd, if_true, if_false, Nat.zero_add]
+    simp only [hu, hd, ite_true, ite_false, Nat.zero_add]
   · have hu : atom ∉ U := fun hu => Finset.disjoint_left.mp hdisjoint hu hd
-    simp only [hu, hd, if_true, if_false, Nat.add_zero]
+    simp only [hu, hd, ite_true, ite_false, Nat.add_zero]
 
 /-- **Proposition 11.19 and equation (11.9), for every supplied complete
 legal execution.** Lower DOWN is evaluated on the actual lower piece cut

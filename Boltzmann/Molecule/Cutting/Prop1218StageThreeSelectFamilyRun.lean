@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRun
 
 /-!
 # Stage 3: an original execution for the whole SELECT family
@@ -11,6 +13,8 @@ it to the existing chronological record. The final original Four counter
 is the sum of those same native counters; their numerical bound is a later
 obligation. Empty families are covered by the existing empty run.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

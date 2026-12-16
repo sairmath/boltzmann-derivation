@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15ExtendedWordIdentity
-import Boltzmann.Molecule.Section15CausalWordRigidityAE
+module
+
+public import Boltzmann.HardSphere.Section15ExtendedWordIdentity
+public import Boltzmann.Molecule.Section15CausalWordRigidityAE
 
 /-!
 # One initial AE set identifies every genuine E word event by event
@@ -14,6 +16,8 @@ The conclusion retains original list positions and repeated-pair events,
 forgetting only orientation. It is not merely a count/output identity,
 and neither trajectory existence nor universal finiteness is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

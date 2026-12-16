@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section14ActualAllOWeight
-import Boltzmann.HardSphere.Section14ActualSingleOIncoming
-import Boltzmann.HardSphere.Section14ActualSingleOAllowed
-import Boltzmann.HardSphere.Section5PaperWeightInputLocality
+module
+
+public import Boltzmann.HardSphere.Section14ActualAllOWeight
+public import Boltzmann.HardSphere.Section14ActualSingleOIncoming
+public import Boltzmann.HardSphere.Section14ActualSingleOAllowed
+public import Boltzmann.HardSphere.Section5PaperWeightInputLocality
 
 /-!
 # The original signed single-O weight in its native input coordinates
@@ -19,6 +21,8 @@ contact indicator. The same original native operator retains the entire
 density at its inverse free input, for every density on one output conull
 set. The later retained contact-kernel marginal is a separate step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

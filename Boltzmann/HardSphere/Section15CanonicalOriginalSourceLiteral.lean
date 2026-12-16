@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CanonicalOriginalSource
-import Boltzmann.Molecule.Cutting.Section15ComponentLiteralPartition
+module
+
+public import Boltzmann.HardSphere.Section15CanonicalOriginalSource
+public import Boltzmann.Molecule.Cutting.Section15ComponentLiteralPartition
 
 /-!
 # Actual literal component cutting from a constructed original E-history source
@@ -19,6 +21,8 @@ original gamma/rank regime, density/link-factor data and independent BFK
 subsystem input remain explicit. This neither covers arbitrary query times
 nor identifies this component with the top-layer exact-root (3.20) factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92DiscreteInterpolation
+module
+
+public import Boltzmann.Estimates.Section92DiscreteInterpolation
 
 /-!
 # The complete scalar payment after the actual (9.81) estimate
@@ -15,6 +17,8 @@ same-word (9.78), total logarithmic budget and actual Proposition 9.7 output
 must still produce the scalar expression on its left. No such desired rate
 is a hypothesis of this numerical proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

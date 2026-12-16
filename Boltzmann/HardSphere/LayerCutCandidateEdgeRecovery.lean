@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.LayerCutReversePortEdgeKernel
-import Boltzmann.HardSphere.LayerCutCandidateEmptyEdges
-import Boltzmann.HardSphere.LayerCutCandidatePortOwner
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.HardSphere.LayerCutReversePortEdgeKernel
+public import Boltzmann.HardSphere.LayerCutCandidateEmptyEdges
+public import Boltzmann.HardSphere.LayerCutCandidatePortOwner
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # Complete source-derived edge recovery for the actual cut candidate
@@ -18,6 +20,8 @@ layer merge (5.87)--(5.88), pages 57--58. No kernel, edge equivalence or
 port-fiber premise is added to the original qualifying representative.
 Full edge-form preservation, including fixed/free status, is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

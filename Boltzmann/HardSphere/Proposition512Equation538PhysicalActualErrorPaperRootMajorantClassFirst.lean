@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationEquivariantClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationEquivariantClassFirst
 
 /-!
 # Paper-root majorant input gives the physical actual-error class-first boundary
@@ -18,6 +20,8 @@ compatibility independently.  Literal-source `AEStronglyMeasurable`, exact
 majorant full-product `Integrable`, and retained-operator conjugacy remain
 explicit and are not constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

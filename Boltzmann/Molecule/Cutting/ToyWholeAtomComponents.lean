@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Boltzmann.Molecule.Cutting.OvOrder
-import Boltzmann.Molecule.Recollision
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Boltzmann.Molecule.Cutting.OvOrder
+public import Boltzmann.Molecule.Recollision
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Whole atom components and complete molecule components
@@ -18,6 +20,8 @@ The no-empty condition excludes precisely the port-free edge components.
 No C-only, connectedness, or cutting hypothesis is needed. Cardinality is a
 consequence of the explicit carrier equivalence, never its construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

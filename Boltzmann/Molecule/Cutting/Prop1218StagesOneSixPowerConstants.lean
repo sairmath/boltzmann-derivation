@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
-import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
+public import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 
 /-!
 # Original power choices pay Stages 1–6 including the earlier prefix
@@ -9,6 +11,8 @@ Apply the existing original-power scalar lemma at half cTwo, then compare
 these original powers. The threshold also pays the explicit SELECT loss.
 No algorithm or numerical constant in the source execution is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

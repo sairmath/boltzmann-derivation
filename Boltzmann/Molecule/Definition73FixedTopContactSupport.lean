@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Definition73BackwardPrefixContactSupport
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Every actual backward and fixed-top raw fiber has original contact support
@@ -16,6 +18,8 @@ positive-dimension assumption is required. This supplies the regularity
 premise for actual source-to-cut consumers at fixed TOP parameters.
 Mixed fixed-bottom/top conditioning and unrestricted Delta remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,7 +40,7 @@ private theorem measurableSet_allContact
     MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
       ∀ atom : M.Atom, state ∈
         (presentations atom).definition73RegularContactStateSet epsilon} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun atom =>
     (presentations atom).measurableSet_definition73RegularContactStateSet epsilon
 

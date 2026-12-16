@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyPathLabelKernel
-import Boltzmann.Molecule.Cutting.ToyPathRootDescent
-import Boltzmann.Molecule.Cutting.ToyPathDisjointDescent
-import Boltzmann.Molecule.Cutting.ToyPathIsolatedDescent
-import Boltzmann.Molecule.Cutting.ToyPathLocalPiecesExactF
-import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLabelKernel
+public import Boltzmann.Molecule.Cutting.ToyPathRootDescent
+public import Boltzmann.Molecule.Cutting.ToyPathDisjointDescent
+public import Boltzmann.Molecule.Cutting.ToyPathIsolatedDescent
+public import Boltzmann.Molecule.Cutting.ToyPathLocalPiecesExactF
+public import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
 
 /-!
 # The original two-piece path sequence
@@ -13,6 +15,8 @@ is empty at 0, all original labels at 1, and the core root together with
 the two empty-tail labels at 2. The pieces and adjacent matching use the
 existing exact representative-sequence construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -171,7 +175,7 @@ theorem sequence_nonterminal_allroot (parameters : Proposition325Parameters)
   have hall : ∀ p : (localPiece m k).data.incidence.Line,
       (localPiece m k).data.layers.IsRootLine p := by
     have heq : localPiece m k = ToyPathLocal.lower m k.1 (Finset.Icc 1 (2 * m + 2)) :=
-      if_pos hone
+      ite_eq_left hone
     rw [heq]
     exact ToyPathLocal.lower_all_roots m k.1
   exact hall line

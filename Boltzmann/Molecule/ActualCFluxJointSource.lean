@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCStepOriginalFlux
-import Boltzmann.Molecule.ActualNormalCJointReadback
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Molecule.ActualCStepOriginalFlux
+public import Boltzmann.Molecule.ActualNormalCJointReadback
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # Actual selected C: joint original-state and physical-flux observation
@@ -12,6 +14,8 @@ reader under their OWN flux-weighted law. The pointwise original C flux
 readback then identifies the head factor without changing the measure.
 The surface factor occurs once; no weighted AE claim is deweighted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

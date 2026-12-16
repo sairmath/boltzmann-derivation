@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNativeUnionProfileLimit
-import Boltzmann.Molecule.ActualUnionDecodedSource
+module
+
+public import Boltzmann.Molecule.ActualNativeUnionProfileLimit
+public import Boltzmann.Molecule.ActualUnionDecodedSource
 
 /-!
 # Common-profile limit on the genuine original UNION source
@@ -30,6 +32,8 @@ conditional law is inferred. The target remains the actual original-bottom
 residual-Dirac pairing. A nested output disintegration, actual physical Q,
 mixed-fixed operator composition and unrestricted Delta remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

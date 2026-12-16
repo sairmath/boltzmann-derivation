@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum
-import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
+module
+
+public import Boltzmann.Estimates.Section6ActualFirstErrorIntegralSum
+public import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
 
 /-!
 # The actual first error reaches its original approved PLUS image
@@ -10,6 +12,8 @@ published Proposition 7.5 bounds its whole geometric root mass by the
 same approved PLUS functional. The original root charts, physical layer
 width, all initial links, epsilon factor and one isolated gain remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,14 @@
-import Boltzmann.Estimates.Section14FiniteZeroRemainder
-import Boltzmann.Estimates.Section14SameRepresentativeFiniteApproximation
-import Boltzmann.Estimates.Section14ActualCutoffTailBudget
-import Boltzmann.Estimates.Section14DiameterLayerBudget
-import Boltzmann.Estimates.Section14LayerTimeChoice
+module
+
+public import Boltzmann.Estimates.Section14FiniteZeroRemainder
+public import Boltzmann.Estimates.Section14SameRepresentativeFiniteApproximation
+public import Boltzmann.Estimates.Section14ActualCutoffTailBudget
+public import Boltzmann.Estimates.Section14DiameterLayerBudget
+public import Boltzmann.Estimates.Section14LayerTimeChoice
 
 /-! # P14.4--P14.5: uniform actual finite leading approximation of the SAME solution -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

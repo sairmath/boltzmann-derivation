@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualNormalOExternalClockBox
+module
+
+public import Boltzmann.Estimates.ActualNormalOExternalClockBox
 
 /-!
 # One actual normal-O clock gain retaining a second original clock window
@@ -15,6 +17,8 @@ support/matching premise, second local estimate or physical-goodness
 classification is supplied. Each existing fixed-child epsilon factor is
 consumed once. This is one O constructor, not a whole-word gain product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

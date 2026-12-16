@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalResidualGate
-import Boltzmann.HardSphere.Section5WholeResidualLocalContact
-import Boltzmann.HardSphere.Section5ResidualContactCoordinates
-import Boltzmann.HardSphere.Section5GeometricHistoryFromGateCompatibility
-import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
-import Boltzmann.Molecule.Definition317GeometricGateNormalForm
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalResidualGate
+public import Boltzmann.HardSphere.Section5WholeResidualLocalContact
+public import Boltzmann.HardSphere.Section5ResidualContactCoordinates
+public import Boltzmann.HardSphere.Section5GeometricHistoryFromGateCompatibility
+public import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
+public import Boltzmann.Molecule.Definition317GeometricGateNormalForm
 
 /-!
 # Whole geometric support for the original exceptional-terminal splice
@@ -20,6 +22,8 @@ qualification, terminal root descent, or removal of initial links occurs.
 The conclusion applies to the original full branches without replacing
 the broad error carrier or its existing absent/nonfull zero contributions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

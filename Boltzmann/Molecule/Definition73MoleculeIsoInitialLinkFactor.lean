@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73MoleculeIsoRegularEvent
-import Boltzmann.Molecule.Definition73ODeletionInitialLinkFactor
+module
+
+public import Boltzmann.Molecule.Definition73MoleculeIsoRegularEvent
+public import Boltzmann.Molecule.Definition73ODeletionInitialLinkFactor
 
 /-!
 # Original physical labels and initial-link factors under molecule isomorphism
@@ -14,6 +16,8 @@ The associated-integral conclusions are regular-only and integrate all
 bottom ends. No unrestricted Delta, physical-prescription or full
 Proposition 7.5 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneChargeDensity
-import Boltzmann.Estimates.Prop1217ActualNearChargedTally
-import Boltzmann.Estimates.Prop1217ActualCompletedUniformSparseRuns
-import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneChargeDensity
+public import Boltzmann.Estimates.Prop1217ActualNearChargedTally
+public import Boltzmann.Estimates.Prop1217ActualCompletedUniformSparseRuns
+public import Boltzmann.Estimates.Prop1217OriginalExceptionNumericAbsorption
 
 /-!
 # Original half-none charge and one gain factor on the SAME final branch
@@ -18,6 +20,8 @@ the final unabsorbed factor and the C12-small to C11 absorption. These are
 scalar consumers of the completed uniform branch, not an integral bound
 for the whole original physical test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -205,7 +209,6 @@ theorem q1217_actual_final_charge_unabsorbed_factor
     · apply Or.inr
       convert captured.2.1 using 1
       simp only [F, rawUnion, q1217_physical_state_data_self]
-      congr 1
   have density := (q1217_initialGain_actual_half_none_charge_density M N gain member trace
     chosen budget R empty cap ordered sel lower absent five candidate D).2
   have realNear : (near.card : ℝ) ≤ 8 * (rawUnion : ℝ) := by exact_mod_cast nearCount

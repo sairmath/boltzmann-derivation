@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCrossBottomActualMarginalGain
-import Boltzmann.Estimates.OriginalCrossBottomNativeLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossBottomActualMarginalGain
+public import Boltzmann.Estimates.OriginalCrossBottomNativeLogCoefficient
 
 /-!
 # The actual original cross-bottom logarithmic marginal gain
@@ -23,6 +25,8 @@ or physical every-fixed-fiber premise is added. This is an absolute
 weighted marginal result, not a signed-integral identity or unrestricted
 Delta identification. The intrinsic sphere normalization includes d=2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

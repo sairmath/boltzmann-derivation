@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
-import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadbackB
-import Boltzmann.Estimates.Section92ActualEmptyEndStepEquivarianceB
+module
+
+public import Boltzmann.Estimates.Section92ActualEmptyEndCutEquivarianceB
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixTransitionReadbackB
+public import Boltzmann.Estimates.Section92ActualEmptyEndStepEquivarianceB
 
 /-!
 # The prefix lift and the empty-end coordinates (B chain)
@@ -40,6 +42,8 @@ terminal integration of the matched empty ends uses:
 The intertwining of the node kernels and selected changes of variables
 (`KernelPairEquivariantB`, …) is a hypothesis here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -500,7 +504,7 @@ theorem edge_eq_of_phase_eqB {M : RawIncidence} {e e' : M.Edge}
   change (if e = e then ((EuclideanSpace.single (⟨0, Nat.one_pos⟩ : Fin 1) (1 : ℝ), 0) :
       PhasePoint 1) else 0) = (if e' = e then ((EuclideanSpace.single (⟨0, Nat.one_pos⟩ : Fin 1)
         (1 : ℝ), 0) : PhasePoint 1) else 0) at read
-  rw [if_pos rfl, if_neg other] at read
+  rw [ite_eq_left rfl, ite_eq_right other] at read
   exact vNonzero read
 
 /-- **One peel composes the reader with the original STAR reader of the cut.** -/

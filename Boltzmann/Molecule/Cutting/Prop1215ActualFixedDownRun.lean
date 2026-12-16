@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
 
 /-!
 # Actual fixed DOWN block with its original full-component charge
@@ -10,6 +12,8 @@ original whole-state full components contained in the selected carrier.
 No unique boundary, fullness of the whole carrier or assumed cost is needed.
 This is the actual fixed-side block used in physical Option 1 composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

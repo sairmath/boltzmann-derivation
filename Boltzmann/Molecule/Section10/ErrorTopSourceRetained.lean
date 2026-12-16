@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.ErrorTopSourceBounds
-import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
+module
+
+public import Boltzmann.Molecule.Section10.ErrorTopSourceBounds
+public import Boltzmann.HardSphere.RootedPenroseRetainedRepresentative
 
 /-!
 # Section 10 bounds on the actual retained error output
@@ -20,6 +22,8 @@ construction inputs. This module does not construct a multi-layer error
 assembly or deduce the source construction from bare exact-F-error
 membership. It does not change the roots, caps or core molecule data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

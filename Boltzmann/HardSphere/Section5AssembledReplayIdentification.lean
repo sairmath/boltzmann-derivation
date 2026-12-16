@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
-import Boltzmann.HardSphere.AlexanderWellDefinedness
-import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73AssembledFreeFlightLaw
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
+public import Boltzmann.HardSphere.AlexanderWellDefinedness
+public import Boltzmann.HardSphere.CertifiedFiniteLocalCandidateUniqueness
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73AssembledFreeFlightLaw
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
 
 /-!
 # Identify the actual assembled C-trajectory with the selected replay flow
@@ -23,6 +25,8 @@ all-bottom conull set, before every compatible regular state is queried.
 This identifies the constructed causal replay flow, not the unresolved
 general-molecule oracle, every fixed-root fiber or all of Proposition 3.25.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

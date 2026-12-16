@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderQuotientRealTimeVolume
-import Mathlib.Topology.OpenPartialHomeomorph.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientRealTimeVolume
+public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 
 /-!
 # Exact local measure restriction through a genuine partial homeomorphism
@@ -16,6 +18,8 @@ measures. Their inclusion embeddings and the actual source-target
 homeomorphism supply measurability. No regularity of the partial map's
 total off-source extension or an incoming-state section is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,10 +54,10 @@ theorem measurePreserving_sourceTarget_of_global_ae
     MeasurableEmbedding.subtype_coe e.open_target.measurableSet
   have sourceMap : ν.map sourceInclusion = μ.restrict e.source := by
     rw [sourceEmbedding.map_comap]
-    simp only [sourceInclusion, Subtype.range_coe_subtype, setOf_mem_eq]
+    simp only [sourceInclusion, Subtype.range_coe_subtype, Set.ofPred_mem_eq]
   have targetMap : ν'.map targetInclusion = μ.restrict e.target := by
     rw [targetEmbedding.map_comap]
-    simp only [targetInclusion, Subtype.range_coe_subtype, setOf_mem_eq]
+    simp only [targetInclusion, Subtype.range_coe_subtype, Set.ofPred_mem_eq]
   have mappedSame : ∀ᵐ x ∂ν.map sourceInclusion, x ∈ e.source → e x = F x := by
     rw [sourceMap]
     exact ae_restrict_of_ae same

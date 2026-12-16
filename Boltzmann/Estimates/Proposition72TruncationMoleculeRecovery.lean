@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72TruncationEdgeForms
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationEdgeForms
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Recover the complete original labeled truncation molecule
@@ -9,6 +11,8 @@ incidence map, complete edge form, physical layer, lifespan and initial
 link endpoint. Only the terminal root-label graph supplies labels. No
 whole-molecule reconstruction law is an input to this assembly.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

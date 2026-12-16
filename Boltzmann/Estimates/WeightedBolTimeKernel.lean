@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.WeightedBolPreliminary
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Estimates.WeightedBolPreliminary
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Genuine singular-time integrability of the auxiliary Bol sums
@@ -17,6 +19,8 @@ The pointwise cap and exact time measurability are precisely the properties
 constructed for the continuous candidate; they are not consequences of
 a phase-essential cap for arbitrary representatives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

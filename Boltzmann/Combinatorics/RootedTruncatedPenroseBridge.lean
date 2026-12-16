@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.PenroseExpansion
-import Boltzmann.Combinatorics.RootedTruncatedPenroseFiberReverse
-import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
+module
+
+public import Boltzmann.Combinatorics.PenroseExpansion
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseFiberReverse
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 
 /-!
 # Bridge from the rooted construction to the Penrose expansion
@@ -15,6 +17,8 @@ specific obligations it constructs the generic finite
 In particular, this bridge does not accept an arbitrary map `pi`: its map is
 definitionally `RootedTruncatedPenroseData.selection`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

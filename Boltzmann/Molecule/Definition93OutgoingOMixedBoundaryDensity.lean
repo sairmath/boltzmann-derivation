@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedJointActualFreeSource
-import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedJointActualFreeSource
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The native original mixed-fixed weighted marginal and its density
@@ -16,6 +18,8 @@ fixed volume is sigma-finite; the target need not be finite or sigma-finite.
 The RN conclusion is only native-volume AE, not an every-physical-fiber
 law, unrestricted Delta, or a transfer of ambient essential bounds.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -125,7 +129,7 @@ theorem measurable_map_withDensity_and_rnDeriv_eq_actualFree_density
   let bottom := fun (fixed : Definition73FixedPhaseConfiguration d data.incidence)
       (_ : FixedBottomEdge free) => (fixedChart fixed).1
   have hBottom : Measurable bottom := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro _edge
     exact fixedChart.measurable.fst
   let conditionalFree := freeKernel.comap bottom hBottom

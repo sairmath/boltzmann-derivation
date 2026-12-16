@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeSet
-import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldAtomNodup
-import Boltzmann.HardSphere.Equation588OrderedAdjacentSpliceNodup
+module
+
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldEdgeSet
+public import Boltzmann.HardSphere.Equation588OrderedRawTraversalFoldAtomNodup
+public import Boltzmann.HardSphere.Equation588OrderedAdjacentSpliceNodup
 
 /-!
 # Equation (5.88): edge nodup for the ordered raw traversal fold
@@ -24,6 +26,8 @@ No conclusion is inferred from a list length, finset cardinality, or other
 aggregate identity.  This module does not prove reverse owner-fiber coverage,
 `LinePathWellFormed`, layer or molecule data, or equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

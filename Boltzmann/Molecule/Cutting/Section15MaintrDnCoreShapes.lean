@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnRefinements
-import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreSource
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnRefinements
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnCoreSource
 
 /-!
 # Same-output original shape correspondence for MAINTRDN's central core
@@ -11,6 +13,8 @@ refinements. Original pre-states, selected atoms and every internal fixed
 output of a greedy triple are retained. No reversed complete molecule or
 arbitrary output correspondence is supplied as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -38,8 +42,8 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
   induction run using @Section15MaintrCoreRun.rec M.toyReverse A U with
   | nil =>
       intro data wf stateMap
-      simp only [section15MaintrDnOriginalActions, List.map_nil, toyCutMainActions,
-        section15MaintrCoreRefinements, List.flatMap_nil]
+      simp only [section15MaintrCoreRefinements, List.flatMap_nil]
+      rw [section15MaintrDnOriginalActions, List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | @cons S T V op steps step tail ih =>
       intro data wf stateMap
@@ -54,7 +58,7 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
         rw [M.section15UnreverseAction_refinement]
         exact step.refinement_pairwise
       have localShapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ original inside disjoint
-      rw [if_neg nonempty] at localShapes
+      rw [ite_eq_right nonempty] at localShapes
       change List.Forall₂ _ _
         ((M.section15UnreverseAction op).entries (M.section15MaintrDnOriginalState ⟨S, ∅, ∅⟩)) at localShapes
       rw [M.section15MaintrDn_action_entries] at localShapes
@@ -65,9 +69,9 @@ theorem section15MaintrDnCoreRun_actual_action_shapes
       have later := ih (data.toyCutMacroExecution wf selection inner).2
         (data.toyCutMacroExecution_wellFormed wf selection inner).2
         (M.toyCutStateTransition S stateMap allC wf original.atoms)
-      simp only [section15MaintrDnOriginalActions, List.map_cons,
-        section15MaintrCoreRefinements, List.flatMap_cons]
-      rw [toyCutMainActions, dif_neg nonempty]
+      simp only [section15MaintrCoreRefinements, List.flatMap_cons]
+      rw [section15MaintrDnOriginalActions, List.map_cons, toyCutMainActions,
+        dite_eq_right nonempty]
       exact List.rel_append localPaired later
 
 /-- Reverse control's proved source alternatives are interpreted on the

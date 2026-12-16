@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformNumeric
-import Boltzmann.Estimates.Prop1217ActualSparseWitnessCoverage
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHalfNoneUniformNumeric
+public import Boltzmann.Estimates.Prop1217ActualSparseWitnessCoverage
 
 /-!
 # Original near/far density from only rhoThird fixed good witnesses
@@ -10,6 +12,8 @@ count at rhoThird. The actual measurable sparse chooser supplies at least
 that many genuine distinct good witnesses, so the original density and
 far-factor payment hold with a controlled witness budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

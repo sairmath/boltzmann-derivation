@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOperationObservable
+module
+
+public import Boltzmann.Molecule.ActualOperationObservable
 
 /-!
 # Literal target comparison, unsplit sequences and whole-molecule cuts
@@ -14,6 +16,8 @@ of complete terminal orders. Each actual tree uses its own proved native
 ordered realization; full terminal-chart transport compares the source-side
 functionals and retains every atom-free component's phase variables.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -221,7 +225,7 @@ theorem cutting_sequence_actual_eq_restored {source : MoleculeData} (wf : source
     (Staged.cutStaged_cuttingBranch_noSplit s h)]
   beta_reduce
   rw [Staged.cumulativeCell_cuttingBranch hfull s h]
-  simp only [Set.mem_univ, Set.setOf_true, Set.indicator_univ, Set.univ_inter]
+  simp only [Set.mem_univ, Set.ofPred_true, Set.indicator_univ, Set.univ_inter]
   rfl
 
 /-! ## 3. Definition 8.3 on the whole current molecule -/

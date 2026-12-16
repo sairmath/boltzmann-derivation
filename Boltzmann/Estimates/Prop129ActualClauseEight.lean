@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop129ActualClosedPrefixExceptions
-import Boltzmann.Estimates.Prop1213ActualUpperNumeric
+module
+
+public import Boltzmann.Estimates.Prop129ActualClosedPrefixExceptions
+public import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 
 /-!
 # Proposition 12.9(8) with the actual source and printed constant two
@@ -11,6 +13,8 @@ existing source sum-rho deletion budget give the printed 2R bound for
 the original Definition 3.19 alternatives. No add-back constant, original
 single-set vanishing, cycle correspondence or final count is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionRetainedContact
-import Boltzmann.Molecule.ReducedPrefixDirac
-import Boltzmann.Molecule.ReducedPrefixZero
+module
+
+public import Boltzmann.Molecule.ActualODeletionRetainedContact
+public import Boltzmann.Molecule.ReducedPrefixDirac
+public import Boltzmann.Molecule.ReducedPrefixZero
 
 /-!
 # Exact inputs for the one-deletion reduced-source comparison
@@ -18,6 +20,8 @@ and presentation families are arbitrary genuine choices; no pairing or
 alignment premise is introduced. The selected radial/flux law is still
 deferred and must be restored by the existing clock-block identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

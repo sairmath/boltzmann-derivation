@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateEventLayers
-import Boltzmann.Molecule.Cutting.ToyPathCandidateParentStage
-import Boltzmann.Molecule.Cutting.ToyPolygonParticleEventOrder
-import Boltzmann.Molecule.Cutting.ToyPolygonEarlyTime
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateEventLayers
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateParentStage
+public import Boltzmann.Molecule.Cutting.ToyPolygonParticleEventOrder
+public import Boltzmann.Molecule.Cutting.ToyPolygonEarlyTime
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # A parameter-independent strict native event domain
@@ -14,6 +16,8 @@ and the actual geometric group order prove the original parent inequalities;
 the literal layer identity proves the strict original Definition 7.3 windows.
 No parameter-dependent existential bound is moved across a quantifier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

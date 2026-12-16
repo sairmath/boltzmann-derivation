@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
-import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+module
+
+public import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
+public import Boltzmann.Molecule.Definition812GeneralCutStarCarrier
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
 
 /-!
 # The canonical C partner is the same retained original free end
@@ -19,6 +21,8 @@ A later source may have new ends from previous cuts: transporting these
 to word-root ends and assigning Gaussian shares once are still separate
 obligations. These local identities do not assert a whole-word rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

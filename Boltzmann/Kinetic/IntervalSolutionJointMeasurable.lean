@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.IntervalClassicalSolution
-import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+module
+
+public import Boltzmann.Kinetic.IntervalClassicalSolution
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
 
 /-!
 # Joint measurability on the literal solution time interval
@@ -22,6 +24,8 @@ solution notion, or phase-space almost-everywhere-to-pointwise upgrade is
 used. No time integrability is concluded, and no outside-interval values are
 constrained. Empty and singleton time intervals are allowed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 
@@ -47,7 +51,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_characteristicRealDe
     fun s w ↦ (f s.1 (freeTransport s.1 w)).toReal
   have continuous : ∀ w : Boltzmann.PhasePoint d,
       Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦ u s w) :=
-    fun w ↦ (solution.equation.characteristic_continuousOn w).restrict
+    fun w ↦ (solution.equation.characteristic_continuousOn w).domRestrict
   have measurable : ∀ s : {s : ℝ // s ∈ paperSolutionTimeInterval T},
       Measurable (u s) := fun s ↦
     (solution.measurable_toReal s.1 s.2).comp (measurable_freeTransport s.1)

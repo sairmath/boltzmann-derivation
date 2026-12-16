@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
-import Boltzmann.Molecule.Cutting.Section15FinalInputTimeOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
+public import Boltzmann.Molecule.Cutting.Section15FinalInputTimeOrder
 
 /-!
 # Actual finite cutting for the original literal equation-(7.8) input
@@ -20,6 +22,8 @@ explicit source qualifications. This does not construct a top-layer
 truncation-history realization, remove spectator roots, prove the printed
 unrestricted Proposition 15.1, or invoke equation (3.20).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

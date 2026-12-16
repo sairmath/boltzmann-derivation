@@ -1,11 +1,13 @@
-import Boltzmann.HardSphere.Section5ActualAEInteractions
-import Boltzmann.HardSphere.Definition51DisjointPairConfigurationMeasure
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.HardSphere.AlexanderLinearBadSet
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.Statistical.ConfigurationAppendMeasure
-import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
-import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEInteractions
+public import Boltzmann.HardSphere.Definition51DisjointPairConfigurationMeasure
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.HardSphere.AlexanderLinearBadSet
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.Statistical.ConfigurationAppendMeasure
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryAppendAdmissible
+public import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
 
 /-!
 # Actual composed subset trajectories are globally admissible almost everywhere
@@ -19,6 +21,8 @@ with their native append. Its bounded event sections are finite, giving
 full-axis admissibility and regularity at every query. No molecule event,
 old total realization or semantic reduction context is an input.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE
@@ -243,7 +247,7 @@ private theorem actualSubsetPair_eventTimes_ae_disjoint
   have coordinates :=
     measurePreserving_definition51DisjointPairConfigurationMeasurableEquiv
       d first second hdisjoint
-  have pullback : Measure.QuasiMeasurePreserving
+  have pullback : MeasureTheory.QuasiMeasurePreserving
       (fun z0 : Definition51FullConfiguration d N =>
         (definition51SubsetConfigurationEquiv d first
           (definition51RestrictConfiguration first z0),

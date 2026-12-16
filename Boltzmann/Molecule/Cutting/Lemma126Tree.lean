@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # Lemma 12.6 as an operation tree with two sub-cases
@@ -15,6 +17,8 @@ already good for the restricted support, and is otherwise cut at the atom
 (Definition 9.4(3a)(i)) and the remainder is a `{2}` molecule (normal by
 Definition 9.4(1)).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -137,7 +141,7 @@ theorem lemma_12_6_tree (M : RawIncidence) (hpath : M.LinePathWellFormed)
   unfold lemma126Tree
   by_cases hgood33 : (GoodnessContext.mk epsilon (R ∩ timeCases d M epsilon n n' ⟨1, by norm_num⟩)
       links layers : GoodnessContext d M).IsGoodThirtyThreeA X
-  · rw [if_pos hgood33]
+  · rw [ite_eq_left hgood33]
     intro b
     change OperationTree.Branch (OperationTree.split 2 _ _) at b
     cases b with
@@ -149,7 +153,7 @@ theorem lemma_12_6_tree (M : RawIncidence) (hpath : M.LinePathWellFormed)
         rcases (show jv = 0 ∨ jv = 1 by omega) with rfl | rfl
         · exact hfarCase hjv
         · exact Or.inr (Or.inl hgood33)
-  · rw [if_neg hgood33]
+  · rw [ite_eq_right hgood33]
     intro b
     change OperationTree.Branch (OperationTree.split 2 _ _) at b
     cases b with

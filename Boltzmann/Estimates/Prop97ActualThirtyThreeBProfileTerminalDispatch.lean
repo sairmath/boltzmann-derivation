@@ -1,17 +1,19 @@
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileAssembledWord
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileAssembledWord
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
 
 /-!
 The same assembled profile word has an actual terminal dispatch. Produced
@@ -19,6 +21,8 @@ codes are classified on their own output and support; an empty-qualified
 code retains its whole remainder and supplies the original weak guard on
 its genuine source support. No new tally, refiner or phase is executed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -399,7 +403,7 @@ private theorem assembled_active_readback {M N : LabeledMolecule}
   intro assembled leaf binary
   let first : binary.preSplit.Branch := .split 0 .leaf
   have treeSame : binary.tree first = CutStaged.normalize (phases code) := by
-    simp only [binary, first, actualNonweakProfileCellWord, if_true]
+    simp only [binary, first, actualNonweakProfileCellWord, ite_true]
   let active : Leaf binary := ⟨first, castBranch treeSame.symm branch⟩
   refine ⟨active, ?_, ?_⟩
   · change (branch.run (initialState (d := d) N.data)).molecule =
@@ -415,7 +419,7 @@ private theorem assembled_active_readback {M N : LabeledMolecule}
           ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full) ⁻¹'
             {state | splitting.Part code state})ᶜ) ∩ Set.univ) ∩
           stageMap trace input.full ⁻¹' Branch.cells (castBranch treeSame.symm branch)
-      rw [if_pos rfl, castBranch_cells]
+      rw [ite_eq_left rfl, castBranch_cells]
     exact congrArg (fun cell : Set (Definition73RealAssociatedVariables d M.data.incidence) =>
       (⟨epsilon, definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
           (trace.target_isFull input.full) ''

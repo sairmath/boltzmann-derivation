@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopActualPairSource
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopActualPairSource
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
 
 /-!
 # Actual two-top source through the literal first-top C surface
@@ -21,6 +23,8 @@ alignment, integrability or AE premise is supplied. The existing surface
 law requires positive dimension and radius; no additional positivity is
 used. No normalization, analytic gain or molecule-wide reversal is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -138,7 +142,7 @@ theorem lintegral_retainedFixedTopKernel_two_contact_surface
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

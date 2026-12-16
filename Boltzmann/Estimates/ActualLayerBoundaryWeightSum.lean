@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualInheritedLayerBoundary
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Boltzmann.Estimates.ActualInheritedLayerBoundary
+public import Mathlib.Logic.Equiv.Basic
 
 /-!
 # Exact weights on all actual incident temporal-layer boundaries
@@ -23,6 +25,8 @@ not charged as incident original ends. All original edge identities and
 actual finite layer indices are retained.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

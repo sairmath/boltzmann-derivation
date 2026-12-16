@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLineCycle
-import Boltzmann.Molecule.Cutting.ToyLayerEntryPaths
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLineCycle
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryPaths
 
 /-!
 # A bond closed by a different original particle line
@@ -10,6 +12,8 @@ with its own owner. Erasing the displayed bond therefore keeps this path.
 The original line-cycle predicate follows in the same layer-convex atom
 carrier, without an assumed circuit or a global rank identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

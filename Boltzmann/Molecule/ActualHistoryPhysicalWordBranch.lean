@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualHistoryWordBranch
-import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+module
+
+public import Boltzmann.Molecule.ActualHistoryWordBranch
+public import Boltzmann.Molecule.PhysicalOpenGapWordChoice
 
 /-!
 # History-filter branches in the original physical configuration coordinates
@@ -15,6 +17,8 @@ The joint map theorem reuses the existing physical word's forward map,
 which is independent of its restriction. No all-pair open-gap source or
 causal cap rule is substituted for the supplied history rule.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -86,7 +90,7 @@ theorem measurableSet_definition73HistoryPhysicalWordBranch_source_joint
   let State := (ℝ × ℝ) × Configuration d M.lineCount
   have chartMeasurable : Measurable (fun state : State =>
       definition73PhysicalLineClockMeasurableEquiv labels state.1.1 state.2) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro line
     have particle : Measurable (fun state : State => state.2 (labels line)) :=
       (measurable_pi_apply (labels line)).comp measurable_snd
@@ -101,8 +105,8 @@ theorem measurableSet_definition73HistoryPhysicalWordBranch_source_joint
     measurable_fst.prodMk chartMeasurable
   have pulled := (measurableSet_definition73HistoryWordGate_joint
     (M := M) (d := d) he rule word past).preimage coordinatesMeasurable
-  simpa only [definition73HistoryPhysicalWordBranch_source, Set.mem_setOf_eq,
-    Set.preimage_setOf_eq] using pulled
+  simpa only [definition73HistoryPhysicalWordBranch_source, Set.mem_ofPred_eq,
+    Set.preimage_ofPred_eq] using pulled
 
 /-- Both original maps and both exact restricted domains are measurable. -/
 theorem definition73HistoryPhysicalWordBranch_measurableData

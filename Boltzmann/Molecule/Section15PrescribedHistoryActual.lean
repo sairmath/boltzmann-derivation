@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
-import Boltzmann.Molecule.Section15PrescribedWordCatalogue
-import Boltzmann.Molecule.Definition73AssembledClockOriginSourceCriterion
+module
+
+public import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
+public import Boltzmann.Molecule.Section15PrescribedWordCatalogue
+public import Boltzmann.Molecule.Definition73AssembledClockOriginSourceCriterion
 
 /-!
 # The computed history rule on the SAME original assembled source
@@ -16,6 +18,8 @@ No certificate existence, legacy zeroLayer_empty identity, first-band
 annotation equivalence, selected flow, or physical indicator is asserted.
 The same clock shift acts on all original phases and atom times.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

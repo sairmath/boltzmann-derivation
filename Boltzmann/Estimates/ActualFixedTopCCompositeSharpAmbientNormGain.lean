@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFixedTopCCompositeWeakEventGain
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Mathlib.Probability.Kernel.MeasurableIntegral
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCCompositeWeakEventGain
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Mathlib.Probability.Kernel.MeasurableIntegral
 
 /-!
 # Actual fixed-TOP0 four-event output and the SAME sharp input norm
@@ -24,6 +26,8 @@ assumed. Norm zero needs no division. This continuous compact sharp
 subclass is not arbitrary physical Q, unrestricted Delta/profile or full
 Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -127,7 +131,7 @@ theorem measurable_output_and_ambient_norm_gain
         ∃ edge : M.Edge, edge ∈ M.edgesAtAtom atom ∧
           edge ≠ (presentations atom).topEdgeAtSlot 0 ∧
           ‖(state.1 edge).1 - center‖ ≤ epsilon ^ (1 - upsilon)} := by
-    simp only [Set.setOf_exists, Set.setOf_and]
+    simp only [Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         (measurableSet_le
@@ -138,7 +142,7 @@ theorem measurable_output_and_ambient_norm_gain
         ∃ edge edge' : M.Edge, edge ∈ M.edgesAtAtom atom ∧
           edge' ∈ M.edgesAtAtom atom ∧ edge ≠ edge' ∧
           ‖(state.1 edge).1 - (state.1 edge').1‖ ≤ epsilon ^ (1 - upsilon)} := by
-    simp only [Set.setOf_exists, Set.setOf_and]
+    simp only [Set.ofPred_exists, Set.ofPred_and]
     exact MeasurableSet.iUnion fun edge => MeasurableSet.iUnion fun edge' =>
       (MeasurableSet.const _).inter ((MeasurableSet.const _).inter
         ((MeasurableSet.const _).inter
@@ -176,7 +180,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeCounts
 
 /-!
 # Joint common-source pullback of actual weak-good outputs
@@ -7,6 +9,8 @@ Source: the weak alternatives in (9.46). Precomposition uses one reader
 for the entire current/prior list. This preserves cross-output time
 conditions, unlike giving each output an independent image support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

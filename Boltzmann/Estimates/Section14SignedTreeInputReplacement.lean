@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14PositiveInputDifference
-import Boltzmann.Estimates.Section14TreeClassPositiveInput
+module
+
+public import Boltzmann.Estimates.Section14PositiveInputDifference
+public import Boltzmann.Estimates.Section14TreeClassPositiveInput
 
 /-! # Equation (14.13): original signed tree input replacement with finite numerical bounds -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -107,14 +111,14 @@ theorem Section14DescendantTree.canonicalSignedPositiveInput_difference_bol_boun
     · exact boundH
   have prodBound (selected : B.data.incidence.BottomEnd) :
       (∏ edge, bolNormReal w (h selected edge)) ≤ D*(R+R)^n := by
-    apply (Finset.prod_le_prod' (fun edge (_ : edge ∈ (Finset.univ : Finset B.data.incidence.BottomEnd)) => normBound selected edge)).trans_eq
-    rw [← Finset.mul_prod_erase Finset.univ (fun edge : B.data.incidence.BottomEnd => if edge=selected then D else R+R) (Finset.mem_univ selected),if_pos rfl]
+    apply (Finset.prod_le_prod (fun edge (_ : edge ∈ (Finset.univ : Finset B.data.incidence.BottomEnd)) => normBound selected edge)).trans_eq
+    rw [← Finset.mul_prod_erase Finset.univ (fun edge : B.data.incidence.BottomEnd => if edge=selected then D else R+R) (Finset.mem_univ selected),ite_eq_left rfl]
     congr 1
     have same : (∏ edge ∈ (Finset.univ : Finset B.data.incidence.BottomEnd).erase selected,
         if edge=selected then D else R+R) = ∏ _edge ∈ (Finset.univ : Finset B.data.incidence.BottomEnd).erase selected, (R+R) := by
       apply Finset.prod_congr rfl
       intro edge member
-      exact if_neg (Finset.mem_erase.mp member).1
+      exact ite_eq_right (Finset.mem_erase.mp member).1
     rw [same,Finset.prod_const,Finset.card_erase_of_mem (Finset.mem_univ selected),Finset.card_univ]
     rw [show Fintype.card B.data.incidence.BottomEnd = n+1 from bottomCount tree]
     simp

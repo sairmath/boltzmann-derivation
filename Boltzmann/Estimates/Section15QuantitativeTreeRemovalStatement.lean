@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section15QuantitativeCountCode
-import Boltzmann.Estimates.Prop97BlueprintInterface
-import Boltzmann.Molecule.ComponentRestrictionInitialGain
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73InputMeasurability
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeCountCode
+public import Boltzmann.Estimates.Prop97BlueprintInterface
+public import Boltzmann.Molecule.ComponentRestrictionInitialGain
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.HardSphere.RootedPenroseCanonicalComponentRestrictions
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73InputMeasurability
 
 /-!
 # Section 15 tree, file 9: removing the isolated empty top roots (statements)
@@ -46,6 +48,8 @@ never assumed by a theorem of this file.
 Nonclaims: no proof is given here, nothing about Proposition 9.7, 6.3 or
 equation (3.20) is asserted, and FRONT's positive-layer carrier is not used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

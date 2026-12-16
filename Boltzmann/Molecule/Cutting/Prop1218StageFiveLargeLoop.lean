@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCycle
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCycle
 
 /-!
 # Full actual upper loop exhausting the fixed original marked hull
@@ -8,6 +10,8 @@ complete region cycle exhausts its region and finishes single-three
 components before the next selection. Strict descent on the whole current
 state constructs a finite trace and original Run, with exact hull complement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

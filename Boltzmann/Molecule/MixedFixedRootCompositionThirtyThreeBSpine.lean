@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSerialLaw
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBSerialLaw
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNonserialKernel
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBReadback
 
 /-!
 # The co-spine with `{33B}` leaves, in kernel form
@@ -53,6 +55,8 @@ This file contains definitions and the definitional embedding of Stage A
 co-spines only; the composition law is proved in a separate file. No
 estimate and no signed statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

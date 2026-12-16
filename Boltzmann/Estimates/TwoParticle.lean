@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PairFactorization
+module
+
+public import Boltzmann.Estimates.PairFactorization
 
 /-!
 # Where `eps^d` comes from
@@ -34,6 +36,8 @@ stated for a nonempty index type, and in dimension zero the whole space is a
 point, so nothing of the form `eps^d` could hold.  The source works in `d >= 2`
 throughout.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

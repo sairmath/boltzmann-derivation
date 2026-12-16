@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation580IntegratedFixedK
-import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580IntegratedFixedK
+public import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 
 /-!
 # Corrected local-factor bound for the equation-(5.80) candidate
@@ -42,6 +44,8 @@ the Boltzmann--Grad activity, cancel the partition function, connect to the
 factorial tail in (5.82), construct a Penrose or cumulant factor, prove
 Proposition 5.18, or establish a zero-time correlation rate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 
@@ -107,7 +111,7 @@ theorem exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCard
               parameters.epsilon} := by
     apply Set.iUnion_congr
     intro retainedLabel
-    simp only [anchor, dif_pos retainedLabel.2]
+    simp only [anchor, dite_eq_left retainedLabel.2]
   have hlocal :
       (∫⁻ w : Boltzmann.PhasePoint d in
           ⋃ retainedLabel : Equation580RetainedLabel H1,

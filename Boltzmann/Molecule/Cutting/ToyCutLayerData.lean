@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LineCollisionGraph
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Layer data from the actual ends of split serial lines
@@ -16,6 +18,8 @@ endpoint inequalities. Complete original traversals propagate those local
 inequalities to every atom of the new line. No whole-line lifespan conclusion
 is an input, and no condition is imposed on the lifespan of an empty line.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualMarkedClassScalar
-import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedClassScalar
+public import Boltzmann.HardSphere.Definition514MarkedComponentInverseAssembly
 
 /-!
 # Actual retained marked class scalars on the original literal roots
@@ -17,6 +19,8 @@ equation-(5.15) family or assumption of orbit constancy. Nonfull and linked
 representatives contribute zero. Integrability remains the responsibility
 of the existing actual input and native contraction producers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -347,7 +351,7 @@ theorem ae_actualMarkedRepresentativeOrbitScalar_eq_of_iso
         hd positive tau fA cumulant)
     filter_upwards [terms] with z equal
     unfold actualMarkedRepresentativeOrbitScalar
-    rw [dif_pos targetSupported, dif_pos supported, iso.moleculeIso.dataIso.nonrootLineNumber_eq]
+    rw [dite_eq_left targetSupported, dite_eq_left supported, iso.moleculeIso.dataIso.nonrootLineNumber_eq]
     apply congrArg (fun numerator : ℝ => numerator /
       (source.molecule.1.data.layers.nonrootLineNumber.factorial : ℝ))
     rw [← Equiv.sum_comp orbitEquiv]
@@ -357,8 +361,8 @@ theorem ae_actualMarkedRepresentativeOrbitScalar_eq_of_iso
   · have targetUnsupported : ¬ (target.molecule.1.data.IsFull ∧ target.molecule.1.data.incidence.linkCount = 0) :=
       fun inside => supported (support.mp inside)
     exact Filter.Eventually.of_forall (fun _ => by
-      rw [actualMarkedRepresentativeOrbitScalar, dif_neg targetUnsupported,
-        actualMarkedRepresentativeOrbitScalar, dif_neg supported])
+      rw [actualMarkedRepresentativeOrbitScalar, dite_eq_right targetUnsupported,
+        actualMarkedRepresentativeOrbitScalar, dite_eq_right supported])
 
 private theorem existsQualifiedAtRoot
     (retained : {class_ : Definition514AnyRootMarkedExactFClass parameters ell //

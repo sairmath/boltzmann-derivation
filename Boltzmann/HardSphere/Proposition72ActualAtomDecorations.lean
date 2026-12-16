@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualForestAddresses
-import Boltzmann.Combinatorics.SlotForestShapeCounting
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualForestAddresses
+public import Boltzmann.Combinatorics.SlotForestShapeCounting
 
 /-!
 # Finite decorations read from every original atom and its four ports
@@ -11,6 +13,8 @@ relation of the four original particle-line owners. All fields are read
 from the original incidence data. The ambient decoration carrier has a
 constant size, independent of particle labels, atom count and layer count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

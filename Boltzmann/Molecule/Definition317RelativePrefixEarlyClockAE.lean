@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317RelativePrefixEarlyIdentity
+module
+
+public import Boltzmann.Molecule.Definition317RelativePrefixEarlyIdentity
 
 /-!
 # Actual early clocks of every arbitrary relative candidate on one conull set
@@ -8,6 +10,8 @@ closed queries and genuine relative candidates. Full early-layer coverage
 constructs the retained atom, and the proved eventwise identity fixes its
 candidate time to that SAME original atom's actual physical clock.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

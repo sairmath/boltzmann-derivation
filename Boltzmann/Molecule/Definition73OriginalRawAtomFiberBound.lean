@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Genuine integrability and coefficient-one bound for an original raw atom fiber
@@ -21,6 +23,8 @@ needed. This is an unscaled local fiber bound, not a factor-one assertion
 for the original molecule's associated epsilon factor, nor an outer
 native-volume integrability or physical-indicator theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

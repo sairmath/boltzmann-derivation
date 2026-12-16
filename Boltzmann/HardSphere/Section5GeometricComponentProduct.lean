@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualComponentOrderedConditions
-import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
-import Boltzmann.HardSphere.Section5GeometricFlowInjection
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentOrderedConditions
+public import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
+public import Boltzmann.HardSphere.Section5GeometricFlowInjection
 
 /-!
 # The actual prescribed component product in Lemma 5.6
@@ -10,6 +12,8 @@ original physical particle labels. The already proved body-event history
 comparison identifies every factor with its actual partial dynamics on one
 input conull set. The full product then supplies the last equality in (5.8).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ theorem componentGeometricUpdate_outside (M : Definition53OneLayerCMolecule N el
   change Section5GeometricFlowInjection.injectedFlow (componentCDeletion M) Identity.equivFin
     hd positive tau query (componentPhysicalEmbedding M)
     (definition51FullConfigurationEquiv d N initial) (definition46ParticleLabelEquivFin N label) = _
-  rw [Section5GeometricFlowInjection.injectedFlow, dif_neg outside]
+  rw [Section5GeometricFlowInjection.injectedFlow, dite_eq_right outside]
   exact congrArg initial ((definition46ParticleLabelEquivFin N).symm_apply_apply label)
 
 /-- The existing actual BODY history comparison for one component,
@@ -133,7 +137,7 @@ theorem componentGeometricProductFlow_on (query : ℝ≥0)
     componentGeometricProductFlow hd positive tau family query initial label =
       componentGeometricUpdate hd positive tau (family.componentAtFin index) query initial label := by
   have active : ∃ owner : Fin k, label ∈ family.particleSubsets.subset owner := ⟨index, member⟩
-  rw [componentGeometricProductFlow, dif_pos active]
+  rw [componentGeometricProductFlow, dite_eq_left active]
   have chosen : Classical.choose active = index :=
     family.particleSubsets.index_unique (Classical.choose_spec active) member
   rw [chosen]

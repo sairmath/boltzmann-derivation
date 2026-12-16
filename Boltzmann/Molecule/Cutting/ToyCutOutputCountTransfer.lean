@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyMainCount
-import Boltzmann.Molecule.Cutting.ToyCutOperation
-import Mathlib.Data.List.Forall2
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainCount
+public import Boltzmann.Molecule.Cutting.ToyCutOperation
+public import Mathlib.Data.List.Forall2
 
 /-!
 # Output counts from pointwise correspondence to the original records
@@ -11,6 +13,8 @@ an output equivalence from cardinality or recover pointwise facts from a
 sum. It also does not identify an output count with a full component count
 without the separate component-uniqueness argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

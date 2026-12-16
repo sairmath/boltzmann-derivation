@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNearProofLeaf
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateNearProofLeaf
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWord
 
 /-!
 # The near step of a sided spine at the tree level (helper of the proof of `TallyNearStatement`)
@@ -22,6 +24,8 @@ whenever the near event holds on the regular-contact states whose reference ends
 `t` they read the integrated leaf state almost surely, so the leaf gains
 `section14_leaf_near_gain_internal` / `_external` apply at the inherited boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -312,7 +316,7 @@ theorem nearGain_of_external {data : MoleculeData} {wf : data.WellFormed} {tree 
           ((currentState tree d fixed x e).1 ((terminalData tree e).incidence.portEdge w)).1‖ ≤
             epsilon ^ (1 - initialLinkUpsilon d)} := by
       ext y
-      simp only [Set.mem_setOf_eq, nearExternal, stable y]
+      simp only [Set.mem_ofPred_eq, nearExternal, stable y]
     rw [equal]
     exact measurableSet_le ((measurable_position d current _).sub measurable_const).norm
       measurable_const

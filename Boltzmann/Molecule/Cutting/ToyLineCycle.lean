@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
-import Boltzmann.Molecule.Connections
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+public import Boltzmann.Molecule.Connections
 
 /-!
 # Actual component cycles and the original line-cycle predicate
@@ -10,6 +12,8 @@ positive circuit rank transfers to the original connected-component atom
 carrier by the existing forest-reflection maps. This supplies the original
 Definition 3.19 predicate without defining a second cycle notion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

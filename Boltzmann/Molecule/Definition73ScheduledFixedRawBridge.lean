@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ForwardKernelTransport
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
-import Boltzmann.Molecule.Definition73ScheduledFixedStateKernel
+module
+
+public import Boltzmann.Molecule.Definition73ForwardKernelTransport
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
+public import Boltzmann.Molecule.Definition73ScheduledFixedStateKernel
 
 /-!
 # Definition 7.3: exact fixed-to-raw scheduled state kernels
@@ -23,6 +25,8 @@ prefixes retain the corresponding identity kernels. No chronological or
 layer window, global associated Delta distribution, schedule independence,
 physical indicator recursion or Proposition 7.5 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

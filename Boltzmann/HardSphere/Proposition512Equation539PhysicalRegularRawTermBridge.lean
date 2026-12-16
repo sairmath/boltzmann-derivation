@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalIntegratedBridge
-import Boltzmann.HardSphere.Remark513Equation532PhysicalDefinition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalIntegratedBridge
+public import Boltzmann.HardSphere.Remark513Equation532PhysicalDefinition511
 
 /-!
 # Fixed-class equation-(5.39) bridge to the physical raw orbit term
@@ -17,6 +19,8 @@ equation-(5.38) boundary and on the separately exposed Penrose--`tsum`
 compatibility.  It proves one raw regular orbit term only: no outer orbit sum,
 actual-error term, or global equation-(5.39) boundary is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

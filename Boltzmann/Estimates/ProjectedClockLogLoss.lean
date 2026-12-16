@@ -1,6 +1,8 @@
-import Mathlib.Data.Nat.Factorial.Basic
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Tactic
+module
+
+public import Mathlib.Data.Nat.Factorial.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Tactic
 
 /-!
 # The explicit scalar loss in projected clock volume
@@ -18,6 +20,8 @@ Substitution of the paper's logarithm and actual structural bounds is a
 separate consumer.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.SigmaCount
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Boltzmann.Molecule.Cutting.SigmaCount
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # The tree and cycle input of Proposition 12.2(3)
@@ -53,6 +55,8 @@ ov-adjacent atoms are joined by bonds (`bondGraph_connected`), and conversely
 bond adjacency is a special case of ov-adjacency
 (`isOvConnected_of_bondGraph_connected`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

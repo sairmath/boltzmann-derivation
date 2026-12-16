@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517ErrorExpansionBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation517TailMarginalO1
-import Boltzmann.HardSphere.Proposition512Equation536GrandCanonicalFullFlow
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517ErrorExpansionBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation517TailMarginalO1
+public import Boltzmann.HardSphere.Proposition512Equation536GrandCanonicalFullFlow
 
 /-!
 # The fixed-sector actual-error tail marginal after equation (5.38)
@@ -26,6 +28,8 @@ This file does not identify it with an equation-(5.32) unsigned realization,
 commute that realization with an integral or an infinite series, sum over
 `k`, or perform the later epsilon and factorial bookkeeping.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

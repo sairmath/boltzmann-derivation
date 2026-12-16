@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualRootDefect
-import Boltzmann.Estimates.Prop1213ActualUpperNumeric
+module
+
+public import Boltzmann.Estimates.Prop1213ActualRootDefect
+public import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 
 /-!
 # Total missing-root budget on the same actual prefix
@@ -8,6 +10,8 @@ Sum the literal unrooted-component inventory over all physical layers.
 The original rooted inventory cancels against the exact total component
 balance, so a deleted O atom is charged only once, not once per layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

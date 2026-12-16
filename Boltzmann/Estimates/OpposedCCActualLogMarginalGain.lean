@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OpposedCCActualMarginalGain
-import Boltzmann.Estimates.OpposedCCNativeLogCoefficient
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCActualMarginalGain
+public import Boltzmann.Estimates.OpposedCCNativeLogCoefficient
 
 /-!
 # The actual opposed C/C logarithmic marginal gain
@@ -23,6 +25,8 @@ assumed. This controls the absolute weighted marginal; it does not identify
 an every-fixed physical fiber, an unrestricted Delta or a signed integral
 without its required integrability argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.HardSphere.Section5ActualGeometricBoundary
-import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
-import Boltzmann.Molecule.AssociatedReductionStrictDomainBoundary
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.HardSphere.Section5ActualGeometricBoundary
+public import Boltzmann.HardSphere.Definition322323GeometricDynamicsIntegral
+public import Boltzmann.Molecule.AssociatedReductionStrictDomainBoundary
 
 /-!
 # The complete original mixed reduction on the selected geometric history
@@ -15,6 +17,8 @@ retaining every original C/O event, overlap pair, particle and atom clock.
 Closed history is an explicit intermediate input, supplied by the proved
 original full-piece construction in the final forward support consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

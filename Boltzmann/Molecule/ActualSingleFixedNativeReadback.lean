@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
 
 /-!
 # Literal ALL-fixed readback of actual single-fixed native kernels
@@ -20,6 +22,8 @@ test regularity or singular restriction of ambient AE data is assumed.
 The top and bottom sources remain distinct, and no physical Delta or
 new analytic estimate is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

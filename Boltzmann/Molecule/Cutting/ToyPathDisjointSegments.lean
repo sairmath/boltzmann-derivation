@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyBasic
-import Boltzmann.Molecule.DisjointUnion
+module
+
+public import Boltzmann.Molecule.Cutting.ToyBasic
+public import Boltzmann.Molecule.DisjointUnion
 
 /-!
 # Original segments in a disjoint union of C-molecules
@@ -10,6 +12,8 @@ Its incident atom set in the union is exactly the mapped source atom set.
 The two mapped ranges are disjoint, so the original NoTwoOvSegments
 property transfers from both summands without a new structural assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

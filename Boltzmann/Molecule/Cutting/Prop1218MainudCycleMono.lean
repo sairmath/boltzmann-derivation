@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
 
 /-!
 # MAINUD MONO through a highest upper cut and arbitrary lower repair
@@ -10,6 +12,8 @@ Additional lower removals are protected by the fixed source X0/X1 labels
 and no-reverse condition. Thus the whole actual (3)--(5) endpoint preserves
 both upper MONO regions, independently of how many lower repairs occur.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExtendedAESelectionIndependence
-import Boltzmann.HardSphere.ExtendedAEFlowSemigroup
-import Boltzmann.Molecule.RawComposedFiberEquivalence
-import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
+module
+
+public import Boltzmann.HardSphere.ExtendedAESelectionIndependence
+public import Boltzmann.HardSphere.ExtendedAEFlowSemigroup
+public import Boltzmann.Molecule.RawComposedFiberEquivalence
+public import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
 
 /-!
 # Semigroup law for the actual raw E-preimage transfer on integrable densities
@@ -25,6 +27,8 @@ This is conditional on the corrected Alexander input, does not require an
 everywhere total certified realization, and makes no T-flow or full
 Proposition 4.5 claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

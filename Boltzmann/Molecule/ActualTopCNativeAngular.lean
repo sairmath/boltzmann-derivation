@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTopCFixedState
-import Boltzmann.Molecule.ActualTopCWeightedReadback
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualTopCFixedState
+public import Boltzmann.Molecule.ActualTopCWeightedReadback
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual top-C source through its native retained-TOP decoder
@@ -11,6 +13,8 @@ weighted source and C2287/C2290's actual complete readers discharge the
 source/state matching premises; one flux, original radius and signed clocks
 remain. This is the immediate native TOP kernel consumer input for (9.65).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,7 @@ theorem measurable_copiedTop (full : source.IsFull) {d : ℕ} :
         (ReviewerP814MixedTwoNativeInsertion.full_original_fixed source full d)).comp
         (((measurable_definition73RestrictStarPhase d (Free)).comp measurable_fst).prodMk
           measurable_snd))
-  exact measurable_pi_lambda _ fun edge => (measurable_pi_apply _).comp hp
+  exact Measurable.of_eval fun edge => (measurable_pi_apply _).comp hp
 
 /-- Joint measurability of the literal retained-TOP decoder with the
 actual copied tuple and genuine reverse-C output. -/
@@ -92,7 +96,7 @@ theorem measurable_nativeState
   let top := fun pair : X => (topSplit fixedPath).symm
     (fixed pair, fun _ : ComplementTopLine fixedPath => partner pair)
   have htop : Measurable top := (topSplit fixedPath).symm.measurable.comp
-    (hfixed.prodMk (measurable_pi_lambda _ fun _ => hpartner))
+    (hfixed.prodMk (Measurable.of_eval fun _ => hpartner))
   have hlines : Measurable (fun pair : X =>
       Function.update (Function.update (top pair) owners.1 (output pair).1)
         owners.2 (output pair).2) := by fun_prop

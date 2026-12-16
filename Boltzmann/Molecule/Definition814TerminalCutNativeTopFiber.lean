@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814TerminalCutBackwardFactorization
-import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
-import Boltzmann.Molecule.Definition814TerminalFixedTopGlue
-import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
+module
+
+public import Boltzmann.Molecule.Definition814TerminalCutBackwardFactorization
+public import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
+public import Boltzmann.Molecule.Definition814TerminalFixedTopGlue
+public import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
 
 /-!
 # The actual terminal-cut backward law at every native top input
@@ -22,6 +24,8 @@ This theorem performs no Tonelli interchange or native-volume integration.
 It assumes actual terminality, all-C, and original fixed ends being top,
 but no source equation, support, positivity, fullness or normalization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

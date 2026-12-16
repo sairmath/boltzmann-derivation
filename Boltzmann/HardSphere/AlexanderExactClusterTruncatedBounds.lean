@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExactClusterPhysicalBridge
-import Boltzmann.HardSphere.AlexanderIncomingCollisionBounds
-import Boltzmann.HardSphere.AlexanderClosedReductionGraphIso
+module
+
+public import Boltzmann.HardSphere.AlexanderExactClusterPhysicalBridge
+public import Boltzmann.HardSphere.AlexanderIncomingCollisionBounds
+public import Boltzmann.HardSphere.AlexanderClosedReductionGraphIso
 
 /-!
 # Source exact-cluster bounds for the concrete physical truncation rule
@@ -18,6 +20,8 @@ The genuine reduction remains explicit. This does not construct reductions
 for arbitrary incoming histories or identify the printed atom-count gate
 with the concrete particle-count rule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

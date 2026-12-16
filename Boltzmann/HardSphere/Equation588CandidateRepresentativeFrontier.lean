@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Equation588CandidateExactLayerEquiv
-import Boltzmann.HardSphere.Equation588CandidateAuxiliaryGraphEquiv
-import Boltzmann.HardSphere.Equation588CandidateClauseD
-import Boltzmann.HardSphere.Equation588CandidateParticleCaps
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateExactLayerEquiv
+public import Boltzmann.HardSphere.Equation588CandidateAuxiliaryGraphEquiv
+public import Boltzmann.HardSphere.Equation588CandidateClauseD
+public import Boltzmann.HardSphere.Equation588CandidateParticleCaps
 
 /-!
 # Exact remaining obligations for the equation-(5.88) candidate
@@ -18,6 +20,8 @@ and all candidate cluster recollision caps. No condition on the right is
 asserted for arbitrary pregluing data. This is not equation (5.88), quotient
 coherence, reverse coverage, or a summation/integral identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedAngularSiteOrder
-import Boltzmann.Molecule.ActualWholeThreeAngularSource
+module
+
+public import Boltzmann.Molecule.ActualSelectedAngularSiteOrder
+public import Boltzmann.Molecule.ActualWholeThreeAngularSource
 
 /-!
 # Actual selected-terminal names for the literal angular source
@@ -14,6 +16,8 @@ witnesses, complete Q, original epsilon factor and current-state native word.
 Only independent angular coordinates are renamed. This is not chronological
 operator order, arbitrary-tree coverage or identification of the paper R.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

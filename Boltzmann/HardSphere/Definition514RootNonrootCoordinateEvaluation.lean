@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ConfigurationInputFactorization
-import Boltzmann.HardSphere.Definition514PaperRootNonrootCoordinates
+module
+
+public import Boltzmann.HardSphere.Definition514ConfigurationInputFactorization
+public import Boltzmann.HardSphere.Definition514PaperRootNonrootCoordinates
 
 /-!
 # Coordinate evaluation for the Definition 5.14 root/nonroot maps
@@ -13,6 +15,8 @@ the fixed-root integration coordinates from C483.
 No integrand locality, operator identity, integral factorization, or instance
 of (5.58), (5.59), (5.61), or Proposition 5.16 is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

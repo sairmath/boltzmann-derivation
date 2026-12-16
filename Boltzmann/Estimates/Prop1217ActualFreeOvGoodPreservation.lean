@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualHistorySound
-import Boltzmann.Estimates.Prop1217RefinementLivePortTransport
-import Boltzmann.Estimates.Prop1217ActualFreeOvRefinement
+module
+
+public import Boltzmann.Estimates.Prop1217ActualHistorySound
+public import Boltzmann.Estimates.Prop1217RefinementLivePortTransport
+public import Boltzmann.Estimates.Prop1217ActualFreeOvRefinement
 
 /-!
 # Refining the next nonprimitive pair in the actual legal history
@@ -11,6 +13,8 @@ history. The next two-subcase refinement preserves existing corrected
 good components through a strictly increasing index map, while creating
 a good component at the chosen index. Same initial gain identities remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -222,22 +226,22 @@ theorem q1217_actual_free_history_ov_good_preservation
     rcases lt_trichotomy j i with earlier | rfl | later
     · obtain ⟨samePrefix, entry⟩ := proper_cut_earlier current.molecule atX proper earlier
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, entry]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, entry]
         exact atY
-      · simp only [index, if_pos (Nat.le_of_lt earlier), cut, samePrefix]
+      · simp only [index, ite_eq_left (Nat.le_of_lt earlier), cut, samePrefix]
         rcases good with old | marked
         · exact Or.inl (good_restrict (ctx := currentCtx) restricted old)
         · exact Or.inr marked
     · obtain ⟨newY, atNew, newGood⟩ := goodAtCut
       refine ⟨newY, ?_, ?_⟩
-      · simpa only [index, if_pos (le_refl j)] using atNew
-      · simp only [index, if_pos (le_refl j)]
+      · simpa only [index, ite_eq_left (le_refl j)] using atNew
+      · simp only [index, ite_eq_left (le_refl j)]
         exact Or.inl newGood
     · obtain ⟨oldPrefix, newPrefix, entry⟩ := proper_cut_later current.molecule atX proper later
       refine ⟨Y, ?_, ?_⟩
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, entry]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, entry]
         exact atY
-      · simp only [index, if_neg (Nat.not_le_of_gt later), cut, newPrefix]
+      · simp only [index, ite_eq_right (Nat.not_le_of_gt later), cut, newPrefix]
         rw [oldPrefix] at good
         refine q1217_refinement_later_initial_gain_good_transport fullData
           ({ ctx with restriction := (branch.run current).restriction } : GoodnessContext d data.incidence) gain

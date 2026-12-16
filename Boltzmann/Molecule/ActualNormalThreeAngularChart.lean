@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNormalThreeAngularSource
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeAngularSource
 
 /-!
 # The actual normal-three angular state chart
@@ -10,6 +12,8 @@ the deleted original clock. Joint measurability lets the next actual cut
 consume its full angular continuation, with its current dependent anchor.
 No source, alignment, integrability or finite-mass premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,7 +117,7 @@ theorem measurable_restore {d : ℕ} (old : (A).Edge) (epsilon : ℝ) :
       fun _ : {edge : target.incidence.Edge //
         (edge = deletion.firstReplacement ∨ edge = deletion.secondReplacement) ∧
           target.incidence.edgeForm edge = .emptyEnd} => phase point) :=
-    measurable_pi_lambda _ fun _ => hPhase
+    Measurable.of_eval fun _ => hPhase
   have hInput : Measurable (fun point : X =>
       (point.1, fun _ : {edge : target.incidence.Edge //
         (edge = deletion.firstReplacement ∨ edge = deletion.secondReplacement) ∧

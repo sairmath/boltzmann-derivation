@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
+module
+
+public import Boltzmann.Molecule.Definition73LiteralResidualCompactTest
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # Integrability without a strict-support cutoff
@@ -29,6 +31,8 @@ There is no assertion of continuity across the strict-image boundary, no
 critical-fiber nullity, no off-contact equality of printed and radial flux,
 and no unrestricted Delta or physical-indicator identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,15 +74,15 @@ private theorem integrable_inverseZeroExtension
     · refine ⟨coordinates.symm residual, subset_tsupport weighted ?_,
         coordinates.right_inv member⟩
       change weighted (coordinates.symm residual) ≠ 0
-      simpa only [test, if_pos member] using nonzero
-    · exact False.elim (nonzero (by simp only [test, if_neg member]))
+      simpa only [test, ite_eq_left member] using nonzero
+    · exact False.elim (nonzero (by simp only [test, ite_eq_right member]))
   obtain ⟨bound, bounded⟩ := weightedCompact.exists_bound_of_continuous weightedContinuous
   have testBounded : ∀ residual : E, ‖test residual‖ ≤ max bound 0 := by
     intro residual
     by_cases member : residual ∈ coordinates.target
-    · simpa only [test, if_pos member] using
+    · simpa only [test, ite_eq_left member] using
         (bounded (coordinates.symm residual)).trans (le_max_left bound 0)
-    · simpa only [test, if_neg member, norm_zero] using le_max_right bound 0
+    · simpa only [test, ite_eq_right member, norm_zero] using le_max_right bound 0
   have integrableOnImage : IntegrableOn test (coordinates '' tsupport weighted) measure :=
     IntegrableOn.of_bound compactImage.measure_lt_top testMeasurable.aestronglyMeasurable
       (max bound 0) (Filter.Eventually.of_forall testBounded)
@@ -185,11 +189,11 @@ theorem integrable_definition73FixedBottomLiteralResidualCompactTest
             hpath presentations epsilon bottom (coordinates.symm residual)).toReal *
           q (coordinates.symm residual) else 0) = _
     by_cases member : residual ∈ coordinates.target
-    · simp only [if_pos member]
+    · simp only [ite_eq_left member]
       rw [definition73FixedBottomFluxRatio_toReal_eq_prod_radius
         hpath presentations hepsilon bottom (coordinates.symm residual)
         (coordinates.map_target member)]
-    · simp only [if_neg member]
+    · simp only [ite_eq_right member]
   rw [sameTest]
   exact integrableExtension
 

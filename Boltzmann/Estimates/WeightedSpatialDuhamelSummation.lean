@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.SpatialEssentialDuhamelDyadic
-import Boltzmann.Estimates.WeightedSpatialEssentialCollision
+module
+
+public import Boltzmann.Estimates.SpatialEssentialDuhamelDyadic
+public import Boltzmann.Estimates.WeightedSpatialEssentialCollision
 
 /-!
 # Genuine weighted lattice and time summation of local Duhamel bounds
@@ -23,6 +25,8 @@ desired evolution inequality, all-position equation, or ordinary-supremum
 identification is assumed. All displayed comparisons remain extended and
 retain zero elapsed time, including the singleton physical interval.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

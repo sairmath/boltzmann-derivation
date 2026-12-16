@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledStrictCollisionOccurrences
-import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
+module
+
+public import Boltzmann.Molecule.Definition73AssembledStrictCollisionOccurrences
+public import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
 
 /-!
 # The literal original C-atom graph of a strict assembled history
@@ -26,6 +28,8 @@ No prescribed certificate, governing-oracle compatibility, terminal
 collision exclusion, closed/strict graph identification, measurable
 selection, or source-gate conclusion is assumed or asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

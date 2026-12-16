@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
 
 /-!
 # Original physical phase at parent-convex retained ports
@@ -10,6 +12,8 @@ or a selected predecessor exactly one index above it. Selected bottom ports
 already read their own original bond. The actual physical cut reader thus
 retains every literal selected port phase without a diagonal assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

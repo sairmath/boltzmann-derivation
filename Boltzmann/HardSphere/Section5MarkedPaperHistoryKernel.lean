@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
-import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
+module
+
+public import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
+public import Boltzmann.HardSphere.Definition514MarkedInputIntegrable
 
 /-!
 # Original marked paper kernels with history variables
@@ -10,6 +12,8 @@ chronological paper operator are used throughout. Joint input and output
 L1 and the AE history-integral interchange are derived from the original
 one-particle and joint prior L1, without a conditional-integral oracle.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

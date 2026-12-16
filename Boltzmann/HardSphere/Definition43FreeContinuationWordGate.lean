@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition43GraphIsoGate
-import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
-import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
+module
+
+public import Boltzmann.HardSphere.Definition43GraphIsoGate
+public import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
+public import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 
 /-!
 # The auxiliary incoming continuation's gate on the same actual strict word
@@ -26,6 +28,8 @@ Both original size readings and both integer rank thresholds are unchanged.
 Every comparison uses the constructed literal event/word carrier maps and
 fixes each original physical particle; no graph alignment is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5LayerCutActualPast
-import Boltzmann.Molecule.Section5AssociatedReductionReplay
+module
+
+public import Boltzmann.Molecule.Section5LayerCutActualPast
+public import Boltzmann.Molecule.Section5AssociatedReductionReplay
 
 /-!
 # Genuine interior-layer collisions satisfy the actual cut gate
@@ -18,6 +20,8 @@ event-at-query identification cannot include the upper boundary, since
 Definition 3.8 permits either adjacent layer there. This result does not
 identify a selected local trajectory or prove full flow composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

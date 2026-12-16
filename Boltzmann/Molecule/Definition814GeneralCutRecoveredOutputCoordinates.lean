@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
 
 /-!
 # Original retained coordinates recovered from arbitrary actual output pairs
@@ -20,6 +22,8 @@ every arbitrary output FIXED coordinate. No source, contact, AE, dimension,
 radius, orientation, fullness or nonempty-carrier hypothesis is introduced.
 Original inherited fixed-end readbacks are deliberately separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

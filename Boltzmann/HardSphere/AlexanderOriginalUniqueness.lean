@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalUniqueness
 
 /-!
 # Uniqueness of literal original trajectories
@@ -10,6 +12,8 @@ left-continuous velocity convention close the agreed prefix. The proved
 source-level right germ then extends it. No collision-count, discreteness,
 no-simultaneity, or geometric-uniqueness premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

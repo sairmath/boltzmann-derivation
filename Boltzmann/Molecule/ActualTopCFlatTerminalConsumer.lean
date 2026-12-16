@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.RetainedFlatSourceConsumer
-import Boltzmann.Molecule.ActualTopCFixedRefinement
-import Boltzmann.Molecule.ActualTopCJointNativeSource
-import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
+module
+
+public import Boltzmann.Molecule.RetainedFlatSourceConsumer
+public import Boltzmann.Molecule.ActualTopCFixedRefinement
+public import Boltzmann.Molecule.ActualTopCJointNativeSource
+public import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 
 /-!
 # Actual top-C input through the complete terminal execution
@@ -16,6 +18,8 @@ the complete dependent execution. Original epsilon, event and clocks stay.
 This is the local full-parent normal-C/first/co-singleton scope, not an
 arbitrary mixed/bottom-fixed operation sequence or full Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

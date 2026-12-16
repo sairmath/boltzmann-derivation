@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5UniformCreatedWeightPresentation
+module
+
+public import Boltzmann.HardSphere.Section5UniformCreatedWeightPresentation
 
 /-!
 # Original created classes lying over one original forest
@@ -7,6 +9,8 @@ Restrict the existing physical created-class carrier to targets admitting
 the original base and forest trace. There is no creation-order sum and no
 new quotient. Each retained class carries its existing complete weight.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -57,7 +61,7 @@ theorem ae_originalForestCreatedClassWeight_read
   let actual := definition510Equation525PhysicalForget ⟨base, forest, target⟩
   let cls := definition510Equation525PhysicalCreatedClass actual
   have member : originalForestCreatedClassHasTrace base forest cls := ⟨target, rfl⟩
-  rw [originalForestCreatedClassWeight, if_pos member, physicalSourceWeight_eq_createdWeight]
+  rw [originalForestCreatedClassWeight, ite_eq_left member, physicalSourceWeight_eq_createdWeight]
   exact comparison cls.out actual (Quotient.mk_out
     (s := definition510Equation525PhysicalCreatedRepresentativeSetoid N ell s parameters s_le_N) actual)
 
@@ -79,7 +83,7 @@ theorem ae_originalForestCreatedClassWeight_nonzero_read
   intro forest cls supported
   have member : originalForestCreatedClassHasTrace base forest cls := by
     by_contra absent
-    exact supported (if_neg absent)
+    exact supported (ite_eq_right absent)
   obtain ⟨target, rfl⟩ := member
   rw [read forest target] at supported ⊢
   exact physicalSourceWeight_ne_zero_eq_forestWeight hd positive two tau ⟨base, forest, target⟩ initial supported

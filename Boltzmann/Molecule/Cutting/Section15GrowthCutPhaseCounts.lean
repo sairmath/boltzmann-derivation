@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15GrowthCutPhaseShapes
 
 /-!
 # Exact {33A}/{4} counts for one later ordered growth phase
@@ -9,6 +11,8 @@ removes it permanently. The actual complete replay therefore emits exactly
 one {33A} and no {4} for this phase. This is a local full-working-carrier
 result, not the full source sequence, its X cleanup, or physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,7 +79,7 @@ private theorem no_partner_count_zero (m : M.Atom) (S : Finset M.Atom)
       have noPair : ¬ (m ∈ S ∧ M.BondAdjacent n m ∧ M.degreeIn S m = 3) :=
         fun h => missing h.1
       have next := ih (S \ {n}) (fun member => missing (Finset.mem_sdiff.mp member).1)
-      simp only [section15GrowthCutPhase, section15GrowthCutAction, if_neg noPair]
+      simp only [section15GrowthCutPhase, section15GrowthCutAction, ite_eq_right noPair]
       rw [List.filter_cons_of_neg (by
         simpa only [ToyMainAction.atoms, decide_eq_true_eq] using singleton_not_thirtyThreeA S n)]
       exact next
@@ -91,7 +95,7 @@ theorem section15GrowthCutPhase_thirtyThreeA_count_le_one (M : RawIncidence)
   | cons n rest ih =>
       by_cases pair : m ∈ S ∧ M.BondAdjacent n m ∧ M.degreeIn S m = 3
       · have tailZero := no_partner_count_zero m (S \ {n, m}) rest (by simp)
-        simp only [section15GrowthCutPhase, section15GrowthCutAction, if_pos pair]
+        simp only [section15GrowthCutPhase, section15GrowthCutAction, ite_eq_left pair]
         rw [List.filter_cons]
         split
         · change ((M.section15GrowthCutPhase m (S \ {n, m}) rest).1.filter
@@ -101,7 +105,7 @@ theorem section15GrowthCutPhase_thirtyThreeA_count_le_one (M : RawIncidence)
             (fun entry => M.PieceIsThirtyThreeA entry.1 entry.2.atoms)).length ≤ 1
           rw [tailZero]
           exact Nat.zero_le _
-      · simp only [section15GrowthCutPhase, section15GrowthCutAction, if_neg pair]
+      · simp only [section15GrowthCutPhase, section15GrowthCutAction, ite_eq_right pair]
         rw [List.filter_cons_of_neg (by
           simpa only [ToyMainAction.atoms, decide_eq_true_eq] using singleton_not_thirtyThreeA S n)]
         exact ih (S \ {n})

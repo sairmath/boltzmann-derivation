@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualLinkWeightedEventsB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWeightedEventsB
 
 /-!
 # The link-weighted dispatch of the extended fold
@@ -72,6 +74,8 @@ the Definition 9.4 ports is not proved here). The canonical assignment
 (`canonicalLinkAssignmentB`) needs that no source link is read at two link
 nodes (`LinkReadOnceB`): one link factor pays one `ε^υ`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -288,7 +292,7 @@ theorem chosenLinkB_isSome (output : PerLeafCore constants input) (leaf : Leaf o
       (B : BlockB (output.word.target leaf.1).incidence),
       (refinePlanB select (outputMolecule output.word leaf)).reverse[n]? = some B ∧
         LinkNodeB output leaf B ∧ LinkWitnessReadsB output leaf B l := ⟨l, B, block, node, reads⟩
-  exact ⟨Classical.choose h, by unfold chosenLinkB; rw [dif_pos h]⟩
+  exact ⟨Classical.choose h, by unfold chosenLinkB; rw [dite_eq_left h]⟩
 
 /-- **The canonical link assignment of a leaf**: at every link node below the
 terminal index the chosen link (`chosenLinkB`), no terminal link; each chosen link sits at the
@@ -312,7 +316,7 @@ def canonicalLinkAssignmentB (output : PerLeafCore constants input) (leaf : Leaf
         chosenLinkB output leaf select n = some l := ⟨n, below, chosen⟩
     have h' : ∃ n < (refinePlanB select (outputMolecule output.word leaf)).length - 1,
         chosenLinkB output leaf select n = some l' := ⟨n', below', chosen'⟩
-    rw [dif_pos h, dif_pos h'] at same
+    rw [dite_eq_left h, dite_eq_left h'] at same
     have spec := (Classical.choose_spec h).2
     have spec' := (Classical.choose_spec h').2
     rw [same] at spec
@@ -323,7 +327,7 @@ def canonicalLinkAssignmentB (output : PerLeafCore constants input) (leaf : Leaf
     obtain ⟨n, below, chosen⟩ := (Finset.mem_filter.mp member).2
     have h : ∃ n < (refinePlanB select (outputMolecule output.word leaf)).length - 1,
         chosenLinkB output leaf select n = some l := ⟨n, below, chosen⟩
-    simp only [dif_pos h]
+    simp only [dite_eq_left h]
     exact (Classical.choose_spec h).1
 
 /-- **The canonical assignment is valid** when no source link is read at two
@@ -340,7 +344,7 @@ theorem canonicalLinkAssignmentB_valid (output : PerLeafCore constants input)
         (if h : ∃ n < (refinePlanB select (outputMolecule output.word leaf)).length - 1,
           chosenLinkB output leaf select n = some l then Classical.choose h else 0)]? = some B ∧
       LinkNodeB output leaf B ∧ LinkWitnessReadsB output leaf B l
-    rw [dif_pos h]
+    rw [dite_eq_left h]
     exact chosenLinkB_spec output leaf select (Classical.choose_spec h).2
   · intro n below B block node
     obtain ⟨l, chosen⟩ := chosenLinkB_isSome output leaf select block node
@@ -349,7 +353,7 @@ theorem canonicalLinkAssignmentB_valid (output : PerLeafCore constants input)
     refine ⟨l, Finset.mem_filter.mpr ⟨Finset.mem_univ _, n, below, chosen⟩, ?_⟩
     change (if h : ∃ n < (refinePlanB select (outputMolecule output.word leaf)).length - 1,
         chosenLinkB output leaf select n = some l then Classical.choose h else 0) = n
-    rw [dif_pos h]
+    rw [dite_eq_left h]
     obtain ⟨B', block', node', reads'⟩ := chosenLinkB_spec output leaf select
       (Classical.choose_spec h).2
     obtain ⟨B'', block'', node'', reads''⟩ := chosenLinkB_spec output leaf select chosen
@@ -975,29 +979,29 @@ theorem nonlink_uniform_transferB
   by_cases three : B.tag = .three ∧ B.select = false
   · have notIsolated : ¬ (B.tag = .isolated ∧ BlockFourB output leaf B ∧ BlockGoodB output leaf B ∧
         ¬ BlockGainMarkedB output leaf B) := fun h => absurd (three.1.symm.trans h.1) (by decide)
-    rw [if_pos three, if_neg notIsolated, add_zero]
+    rw [ite_eq_left three, ite_eq_right notIsolated, add_zero]
     by_cases pair : BlockThirtyThreeAB output leaf B
-    · rw [if_pos pair]
+    · rw [ite_eq_left pair]
       by_cases good : BlockGoodB output leaf B
-      · rw [if_pos good]
+      · rw [ite_eq_left good]
         exact thirtyThreeA alpha choices orientations schedule theta n more B block three.1 three.2
           pair good
-      · rw [if_neg good]
+      · rw [ite_eq_right good]
         exact literal
-    · rw [if_neg pair]
+    · rw [ite_eq_right pair]
       by_cases good : BlockGoodB output leaf B
-      · rw [if_pos good]
+      · rw [ite_eq_left good]
         by_cases near : BlockTimesNearB output leaf B
-        · rw [if_pos near]
+        · rw [ite_eq_left near]
           exact uniform_timesNear_block_transferB p hd two f0 finite output leaf select noTwo
             choices orientations schedule theta tau_same beta betaPositive gamma gammaPositive q ell
               before highest T horizon Bq BqNonnegative solutionBound alpha Cv n more B block
                 three.1 three.2 pair near
-        · rw [if_neg near]
+        · rw [ite_eq_right near]
           by_cases gain : BlockGainMarkedB output leaf B
-          · rw [if_pos gain]
+          · rw [ite_eq_left gain]
             exact literal
-          · rw [if_neg gain]
+          · rw [ite_eq_right gain]
             by_cases pairNear : BlockPairNearB output leaf B
             · exact uniform_transfer_monoB p hd two f0 finite
                 (uniform_goodThree_pair_transferB p hd two f0 finite output leaf select noTwo
@@ -1013,15 +1017,15 @@ theorem nonlink_uniform_transferB
                 notLink (Or.inl ⟨three.1, three.2, pair, good, near, gain, pairNear, Or.inr link⟩)
               exact goodThreeOther alpha choices orientations schedule theta n more B block three.1
                 three.2 pair good near gain pairNear noEndPair noExternal
-      · rw [if_neg good]
+      · rw [ite_eq_right good]
         exact literal
-  · rw [if_neg three]
+  · rw [ite_eq_right three]
     by_cases isolated : B.tag = .isolated
-    · rw [if_pos isolated]
+    · rw [ite_eq_left isolated]
       by_cases four : BlockFourB output leaf B
-      · rw [if_pos four]
+      · rw [ite_eq_left four]
         by_cases goodFree : BlockGoodB output leaf B ∧ ¬ BlockGainMarkedB output leaf B
-        · rw [if_pos goodFree, if_pos ⟨isolated, four, goodFree.1, goodFree.2⟩]
+        · rw [ite_eq_left goodFree, ite_eq_left ⟨isolated, four, goodFree.1, goodFree.2⟩]
           have noEndPair : ¬ BlockEndPairLinkB output leaf B := fun link =>
             notLink (Or.inr ⟨isolated, four, goodFree.1, goodFree.2, Or.inl link⟩)
           have noExternal : ¬ BlockFourExternalLinkB output leaf B := fun link =>
@@ -1031,14 +1035,14 @@ theorem nonlink_uniform_transferB
               goodFree.1 goodFree.2 noEndPair noExternal)
             le_self_add (ENNReal.add_ne_top.mpr ⟨ENNReal.ofReal_ne_top,
               ENNReal.mul_ne_top ENNReal.ofReal_ne_top ENNReal.ofReal_ne_top⟩)
-        · rw [if_neg goodFree, if_neg (fun h => goodFree ⟨h.2.2.1, h.2.2.2⟩), add_zero]
+        · rw [ite_eq_right goodFree, ite_eq_right (fun h => goodFree ⟨h.2.2.1, h.2.2.2⟩), add_zero]
           exact uniform_badFour_block_transferB p hd two f0 finite output leaf select noTwo choices
             orientations schedule theta tau_same beta betaPositive gamma gammaPositive.le q ell
               before highest T horizon Bq BqNonnegative solutionBound alpha Cv n more B block
                 isolated four smallFour Cx radiusBound
-      · rw [if_neg four, if_neg (fun h => four h.2.1), add_zero]
+      · rw [ite_eq_right four, ite_eq_right (fun h => four h.2.1), add_zero]
         exact fortyFour alpha choices orientations schedule theta n more B block isolated four
-    · rw [if_neg isolated, if_neg (fun h => isolated h.1), add_zero]
+    · rw [ite_eq_right isolated, ite_eq_right (fun h => isolated h.1), add_zero]
       exact literal
 
 end Transfers
@@ -1126,8 +1130,8 @@ theorem linkEventCostB_weighted_transferB
           goodThreeOtherCostB d Cv p.epsilon (input.tau.1 : ℝ) gamma := by
         obtain ⟨tag, selected, pair, good, near, gain, -, -⟩ := three
         unfold blockEventCostB blockLinkExtraCostB
-        rw [if_pos ⟨tag, selected⟩, if_neg pair, if_pos good, if_neg near, if_neg gain,
-          if_neg (fun h => absurd (tag.symm.trans h.1) (by decide)), add_zero]
+        rw [ite_eq_left ⟨tag, selected⟩, ite_eq_right pair, ite_eq_left good, ite_eq_right near, ite_eq_right gain,
+          ite_eq_right (fun h => absurd (tag.symm.trans h.1) (by decide)), add_zero]
       rw [cost]
       exact three_link_node_transferB p hd two f0 finite output leaf select noTwo choices
         orientations schedule theta tau_same beta betaPositive gamma gammaPositive q ell before
@@ -1141,8 +1145,8 @@ theorem linkEventCostB_weighted_transferB
               badFourCostB d p.epsilon Cx Cv := by
         obtain ⟨tag, fourB, good, gain, -⟩ := four
         unfold blockEventCostB blockLinkExtraCostB
-        rw [if_neg (fun h => absurd (tag.symm.trans h.1) (by decide)), if_pos tag, if_pos fourB,
-          if_pos ⟨good, gain⟩, if_pos ⟨tag, fourB, good, gain⟩]
+        rw [ite_eq_right (fun h => absurd (tag.symm.trans h.1) (by decide)), ite_eq_left tag, ite_eq_left fourB,
+          ite_eq_left ⟨good, gain⟩, ite_eq_left ⟨tag, fourB, good, gain⟩]
       rw [cost]
       exact four_link_node_transferB p hd two f0 finite output leaf select noTwo choices
         orientations schedule theta tau_same beta betaPositive gamma gammaPositive.le q ell before
@@ -1194,7 +1198,7 @@ theorem linkEventCostB_unitB (output : PerLeafCore constants input) (leaf : Leaf
     exact unit ⟨B, block, notUnit⟩
   have extra : blockLinkExtraCostB p output leaf Cx Cv B = 0 := by
     unfold blockLinkExtraCostB
-    rw [if_neg]
+    rw [ite_eq_right]
     rintro ⟨isolated, -⟩
     rcases isUnit with two | ⟨three, -⟩
     · exact absurd (two.symm.trans isolated) (by decide)
@@ -1249,7 +1253,7 @@ theorem linkEventCostB_lossB (output : PerLeafCore constants input) (leaf : Leaf
       have factor : prefixBlockFactorB output leaf select n =
           p.epsilon ^ RawIncidence.upsilon d * p.epsilon ^ (-((d : ℝ) - 1)) := by
         rw [prefixBlockFactorB_of_block output leaf select n B block,
-          isolated_block_factorB_of_four output leaf lookup fourX isolated, if_pos goodX]
+          isolated_block_factorB_of_four output leaf lookup fourX isolated, ite_eq_left goodX]
       have wOne : ENNReal.ofReal (prefixGainWeightB output leaf select n) ≤ 1 :=
         ENNReal.ofReal_le_one.mpr (prefixGainWeightB_le_one output leaf select positive
           p.epsilon_lt_one.le n)

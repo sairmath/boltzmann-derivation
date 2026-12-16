@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
-import Boltzmann.Molecule.Definition818ActualTerminalStarNonempty
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalStarOrigin
+public import Boltzmann.Molecule.Definition818ActualTerminalStarNonempty
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
 
 /-!
 # Actual terminal fixed parameters have original or earlier nonempty-star origins
@@ -26,6 +28,8 @@ corollary uses explicit ROOT fullness to eliminate its inherited-fixed
 alternative and expose the earlier bond/free-end form. It does not assert
 the general specified-creation-history version of Remark 8.17.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

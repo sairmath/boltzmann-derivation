@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5FirstExceptionalGeometricProduct
-import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorSourceInjection
+module
+
+public import Boltzmann.HardSphere.Section5FirstExceptionalGeometricProduct
+public import Boltzmann.HardSphere.Section5FirstPieceInitialForestErrorSourceInjection
 
 /-!
 # The chosen first-error source at the original literal paper roots
@@ -9,6 +11,8 @@ representative. Its sole structural piece is that very representative.
 Apply the proved one-piece geometric product bound and pull the native root
 conull set back to the literal Icc roots. No class or weight is replaced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

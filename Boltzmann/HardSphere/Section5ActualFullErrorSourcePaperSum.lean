@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
-import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
-import Boltzmann.HardSphere.Section5FullErrorSourceGeometricIntegral
+module
+
+public import Boltzmann.HardSphere.Section5ActualFullSourcePaperSum
+public import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
+public import Boltzmann.HardSphere.Section5FullErrorSourceGeometricIntegral
 
 /-!
 # The actual exceptional endpoint consumes the complete lower PAPER sum
@@ -11,6 +13,8 @@ its history integral almost everywhere. The existing exceptional prior
 transport then reads the same whole-history majorant. Only after the
 finite PAPER sum is justified are its terms bounded by the appended whole Q.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -36,11 +40,11 @@ private abbrev FullPrefix (H : Finset ℕ) :=
   {choice : SourceChoice (normalizedSections parameters) (ell.1 - 1) H //
     ∀ piece, ((sequence (ell := prefixLayer two) (normalizedSections parameters) choice).pieces piece).1.data.IsFull}
 
-private instance prefixFinite (H : Finset ℕ) : Finite (FullPrefix two H) := by
+instance prefixFinite (H : Finset ℕ) : Finite (FullPrefix two H) := by
   letI := sourceChoice_finite (normalizedSections parameters) (ell.1 - 1) H
   infer_instance
 
-private instance prefixFintype (H : Finset ℕ) : Fintype (FullPrefix two H) :=
+instance prefixFintype (H : Finset ℕ) : Fintype (FullPrefix two H) :=
   Fintype.ofFinite _
 
 variable (retained : FullErrorRetainedClass (N := N) (ell := ell.1) (s := s)

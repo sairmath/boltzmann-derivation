@@ -1,5 +1,7 @@
-import Boltzmann.Main.TimeJointSpatialRepresentative
-import Boltzmann.Estimates.DuhamelAECongruence
+module
+
+public import Boltzmann.Main.TimeJointSpatialRepresentative
+public import Boltzmann.Estimates.DuhamelAECongruence
 
 /-!
 # An actual-source time-joint representative with AE Duhamel dynamics
@@ -26,6 +28,8 @@ slices are not upgraded to pointwise identities. This is not a classical
 solution equivalence, an assertion about original exceptional values,
 or an ordinary Bol-norm propagation theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,10 +80,10 @@ theorem theoremOneClassical_exists_timeJoint_spatialLipschitz_aeDuhamelRepresent
     if hs : s ∈ Icc 0 T then q ⟨s, hs⟩ z else 0
   have hinside (s : ℝ) (hs : s ∈ Icc 0 T) : g s = q ⟨s, hs⟩ := by
     funext z
-    exact dif_pos hs
+    exact dite_eq_left hs
   have houtside (s : ℝ) (hs : s ∉ Icc 0 T) : g s = 0 := by
     funext z
-    exact dif_neg hs
+    exact dite_eq_right hs
   have hg : Measurable (fun p : ℝ × Boltzmann.PhasePoint d ↦ g p.1 p.2) := by
     let domain : Set (ℝ × Boltzmann.PhasePoint d) := {p | p.1 ∈ Icc 0 T}
     have hdomain : MeasurableSet domain := measurableSet_Icc.preimage measurable_fst
@@ -90,7 +94,7 @@ theorem theoremOneClassical_exists_timeJoint_spatialLipschitz_aeDuhamelRepresent
       convert hq.comp coordinates using 1
       funext p
       exact congrFun (hinside p.1.1 p.2) p.1.2
-    · have hz : domainᶜ.restrict (fun p ↦ g p.1 p.2) = fun _ ↦ 0 := by
+    · have hz : domainᶜ.domRestrict (fun p ↦ g p.1 p.2) = fun _ ↦ 0 := by
         funext p
         exact congrFun (houtside p.1.1 p.2) p.1.2
       rw [hz]

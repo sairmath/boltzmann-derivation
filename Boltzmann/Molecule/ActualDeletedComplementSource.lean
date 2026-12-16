@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualDeletedFreeSourceProduct
-import Boltzmann.Molecule.ActualAllSelectedSource
-import Boltzmann.Molecule.ActualODeletionClockBlock
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreeSourceProduct
+public import Boltzmann.Molecule.ActualAllSelectedSource
+public import Boltzmann.Molecule.ActualODeletionClockBlock
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # The actual deleted molecule is the original complement source plus empty phases
@@ -15,6 +17,8 @@ clock block restores the complete original observable, including deleted-clock
 events. No cut/free source identification, mass, event descent, fixed-phase
 alignment or exactly-one-empty condition is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedAEBackwardNullPreservation
-import Boltzmann.HardSphere.ExtendedCertificateRestart
+module
+
+public import Boltzmann.HardSphere.ExtendedAEBackwardNullPreservation
+public import Boltzmann.HardSphere.ExtendedCertificateRestart
 
 /-!
 # The actual E-flow semigroup law with the correct AE quantifier order
@@ -21,6 +23,8 @@ raw-fiber identity or the operator semigroup law. The latter needs
 additional exact fiber regrouping and control of images of the discarded
 source-AE discrepancies.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualForestLineIntervals
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+module
+
+public import Boltzmann.Molecule.ActualForestLineIntervals
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
 
 /-!
 # Actual particle-line paths of a connected surviving forest block
@@ -25,6 +27,8 @@ it does not identify source kernels or prove a complete analytic forest
 estimate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

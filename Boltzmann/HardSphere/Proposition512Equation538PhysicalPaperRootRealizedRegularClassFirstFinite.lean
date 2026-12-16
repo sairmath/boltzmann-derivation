@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedRegularTailFinite
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedRegularTailFinite
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
 
 /-!
 # The regular class-first boundary from termwise integrability
@@ -21,6 +23,8 @@ touched by finiteness: the shifted carrier is indexed by a Definition-5.11
 class together with a tail count ranging over all of the natural numbers, so
 its summability is a genuine analytic statement and remains an input.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeLoop
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoLargeLoop
 
 /-!
 # Actual degree-three changes along the original large-carrier execution
@@ -15,6 +17,8 @@ marks on the fixed original H are the previously constructed Z0. These are
 actual counting identities for the produced run, not the positive potential
 bound of Proposition 13.7 or the still needed exact removed closure B.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem p1218_boundary_degreeThree_set
     simp only [boundaryIff] at law
     by_cases boundary : q ∈ Q
     · have count : M.degreeIn (U.state \ B) q + 1 = M.degreeIn U.state q := by
-        simpa only [if_pos boundary] using law
+        simpa only [ite_eq_left boundary] using law
       have degree : M.degreeIn (U.state \ B) q = 3 ↔ M.degreeIn U.state q = 4 := by
         omega
       change q ∈ M.proposition1218StageTwoDegreeThree (U.state \ B) (L \ B) ↔
@@ -88,7 +92,7 @@ theorem p1218_boundary_degreeThree_set
       simp only [inLower, outside, boundary, degree, not_false_eq_true, true_and,
         false_or, not_true_eq_false, and_false]
     · have degree : M.degreeIn (U.state \ B) q = M.degreeIn U.state q := by
-        simpa only [if_neg boundary, Nat.add_zero] using law
+        simpa only [ite_eq_right boundary, Nat.add_zero] using law
       change q ∈ M.proposition1218StageTwoDegreeThree (U.state \ B) (L \ B) ↔
         q ∈ (M.proposition1218StageTwoDegreeThree U.state L \ (B ∪ Q)) ∪
           (Q ∩ M.proposition1218StageTwoDegreeFour U.state L)

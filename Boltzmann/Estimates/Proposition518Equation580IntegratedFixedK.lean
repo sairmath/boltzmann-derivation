@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation580FixedKIntegral
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580FixedKIntegral
 
 /-!
 # Integrated fixed-subset factorization for equation (5.80)
@@ -28,6 +30,8 @@ finite sum to the factorial tail in (5.82). It does not construct a Penrose or
 cumulant factor, prove Proposition 5.18, or give a zero-time rate. The existing
 closed-contact and spatial-position conventions of the candidate are unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

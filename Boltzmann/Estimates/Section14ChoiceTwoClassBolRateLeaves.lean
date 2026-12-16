@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
-import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeafKinds
+public import Boltzmann.Estimates.Section14SingleAtomLeafFactoryFarInner
 
 /-!
 # The leaf bounds of the tally sided spine (node B5)
@@ -21,6 +23,8 @@ indicator):
 * `twoLeaf_facts`: the kernel is carried by the boundary, and
   `ε-factor * ∫ E ≤ 1` (one-sided or pinned).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

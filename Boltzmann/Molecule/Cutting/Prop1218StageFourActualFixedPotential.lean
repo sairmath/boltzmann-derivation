@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFullPotential
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFullPotential
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
 
 /-!
 # Same actual fixed-output tallies with a cumulative full-component budget
@@ -10,6 +12,8 @@ Four count is paid by original full components wholly removed, disjoint
 from the original component identities of full actual free-remainder
 components. This supplies a potential that telescopes across actual cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

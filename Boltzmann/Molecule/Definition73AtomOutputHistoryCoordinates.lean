@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
+module
+
+public import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
 
 /-!
 # Exact bottom and atom-output history coordinates
@@ -20,6 +22,8 @@ There is no volume identity, history measure, factorization of distributions,
 time restriction, physical realization, or identification of the paper's
 Delta product or associated operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,21 +108,21 @@ def definition73AtomOutputHistoryMeasurableEquiv
           · rfl }
   measurable_toFun :=
     (measurable_definition73BottomEndPhaseRestriction.comp measurable_fst).prodMk
-      (measurable_pi_lambda _ fun atom ↦
+      (Measurable.of_eval fun atom ↦
         (presentations atom).measurable_kernelOutputCoordinates)
   measurable_invFun := by
     unfold atomOutputHistoryDecode
     apply Measurable.prodMk
-    · apply measurable_pi_lambda
+    · apply Measurable.of_eval
       intro edge
       cases (RawIncidence.definition73EdgeEquivBottomEndSumTopSlots
           hpath presentations).symm edge with
       | inl bottom => fun_prop
       | inr atomSlot =>
         by_cases hslot : atomSlot.2 = 0
-        · simp only [if_pos hslot]
+        · simp only [ite_eq_left hslot]
           fun_prop
-        · simp only [if_neg hslot]
+        · simp only [ite_eq_right hslot]
           fun_prop
     · fun_prop
 

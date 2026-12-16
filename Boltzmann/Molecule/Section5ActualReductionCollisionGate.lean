@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
-import Boltzmann.Molecule.AssociatedReductionCollisionContact
-import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
-import Boltzmann.Molecule.Definition715LocalContactIdentity
+module
+
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+public import Boltzmann.Molecule.AssociatedReductionCollisionContact
+public import Boltzmann.Molecule.AssociatedReductionTrajectoryRecovery
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
 
 /-!
 # The original next-atom collision gate on any actual associated reduction
@@ -25,6 +27,8 @@ reduction: it does NOT identify such a gate with the all-O-deleted general
 Definition-3.17 prescription. It also does not prove arbitrary trajectory
 reduction existence or any shortened Footnote-6 completion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

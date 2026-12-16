@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentInvariant
 
 /-!
 # Section 15: exact original rank additivity across separated components
@@ -9,6 +11,8 @@ ranks. The following identity derives that sum from literal bond sets
 and component quotients. Neither edge multiplicities nor isolated atoms
 are discarded. No numerical rank-additivity premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,12 +43,12 @@ def section15MaintrComponentCounts_equiv
   have adjacent : ∀ a b : M.AtomIn (C ∪ D), M.BondAdjacent a.1 b.1 → project a = project b := by
     intro a b edge
     by_cases first : a.1 ∈ C <;> by_cases second : b.1 ∈ C
-    · simp only [project, dif_pos first, dif_pos second]
+    · simp only [project, dite_eq_left first, dite_eq_left second]
       exact congrArg Sum.inl ((M.bondComponentMk_eq_iff C _ _).mpr (Relation.EqvGen.rel _ _ edge))
     · exact False.elim (separate.2 a.1 first b.1 ((Finset.mem_union.mp b.2).resolve_left second) edge)
     · exact False.elim (separate.2 b.1 second a.1 ((Finset.mem_union.mp a.2).resolve_left first)
         (M.bondAdjacent_symm edge))
-    · simp only [project, dif_neg first, dif_neg second]
+    · simp only [project, dite_eq_right first, dite_eq_right second]
       exact congrArg Sum.inr ((M.bondComponentMk_eq_iff D _ _).mpr (Relation.EqvGen.rel _ _ edge))
   have same : ∀ a b : M.AtomIn (C ∪ D), M.SameBondComponentWithin (C ∪ D) a b →
       project a = project b := by
@@ -68,21 +72,21 @@ def section15MaintrComponentCounts_equiv
     intro a
     change Sum.elim left right (project a) = M.atomBondComponent (C ∪ D) a
     by_cases first : a.1 ∈ C
-    · simp only [project, dif_pos first, Sum.elim_inl]
+    · simp only [project, dite_eq_left first, Sum.elim_inl]
       rfl
-    · simp only [project, dif_neg first, Sum.elim_inr]
+    · simp only [project, dite_eq_right first, Sum.elim_inr]
       rfl
   · intro component
     rcases component with component | component
     · refine Quotient.inductionOn component ?_
       intro a
       change project ⟨a.1, Finset.mem_union_left D a.2⟩ = Sum.inl (M.atomBondComponent C a)
-      simp only [project, dif_pos a.2]
+      simp only [project, dite_eq_left a.2]
     · refine Quotient.inductionOn component ?_
       intro a
       have outside : a.1 ∉ C := fun member => Finset.disjoint_left.mp separate.1 member a.2
       change project ⟨a.1, Finset.mem_union_right C a.2⟩ = Sum.inr (M.atomBondComponent D a)
-      simp only [project, dif_neg outside]
+      simp only [project, dite_eq_right outside]
 
 /-- Literal original component-number additivity, including empty sides. -/
 theorem section15MaintrComponentCounts_components_add

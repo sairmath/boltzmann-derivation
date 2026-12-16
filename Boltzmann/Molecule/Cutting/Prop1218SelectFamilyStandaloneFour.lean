@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneFour
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFourBound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneFour
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFourBound
 
 /-!
 # The actual standalone SELECT-family Four budget
@@ -10,6 +12,8 @@ the original disjoint-seed charge. The sum of these actual counters is at
 most the original seed budget. No family of executions or counters is an
 input, and no raw-incidence execution is substituted for an actual output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

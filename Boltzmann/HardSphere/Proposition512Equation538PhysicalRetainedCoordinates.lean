@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedFlow
-import Boltzmann.Molecule.AssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedFlow
+public import Boltzmann.Molecule.AssociatedIntegral
 
 /-!
 # Exact retained-coordinate charts after the complement-flow integral
@@ -21,6 +23,8 @@ The target carrier depends on the raw representative's molecule data.  No
 quotient representative is selected here and no quotient-level descent of
 this dependent chart is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

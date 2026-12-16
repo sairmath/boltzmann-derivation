@@ -1,4 +1,6 @@
-import Mathlib.Combinatorics.SimpleGraph.Metric
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Exact distances in an adjacency-closed induced graph
@@ -17,6 +19,8 @@ infima gives the existing natural-valued graph distance, including its
 zero value for disconnected vertices. No finiteness, connectedness,
 forest, nonempty-set, root, or capacity hypothesis is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

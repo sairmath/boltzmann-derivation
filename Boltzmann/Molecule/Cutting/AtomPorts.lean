@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # The four ports of an atom in a cut state
@@ -19,6 +21,8 @@ This module records the anatomy: degree plus number of fixed ends is four, every
 port has a unique serial partner, and in a regular state a fixed end at an
 O-atom has a free serial partner.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

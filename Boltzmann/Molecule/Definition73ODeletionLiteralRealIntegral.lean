@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ODeletionLiteralIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionLiteralIntegral
 
 /-!
 # Real regular integral comparison for the actual literal equation-(7.8) input
@@ -23,6 +25,8 @@ selected and no physical event is substituted. This is regular-only and
 requires source fullness, deriving target fullness. It does not prove
 unrestricted Delta, arbitrary fixed-end P8.13 or physical P7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

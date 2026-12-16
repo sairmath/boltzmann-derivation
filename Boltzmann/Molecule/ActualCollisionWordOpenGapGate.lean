@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionOpenGapGate
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+module
+
+public import Boltzmann.Molecule.ActualCollisionOpenGapGate
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
 
 /-!
 # Chronological collision words with every actual open gap checked
@@ -28,6 +30,8 @@ No actual E-trajectory coverage, converse realization, governing-rule
 completeness, selected-flow uniqueness or disjoint branch partition is
 asserted here. Those are separate source-facing obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

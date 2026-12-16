@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
-import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
-import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointBirthChart
+public import Boltzmann.HardSphere.Section5InitialGainFullSourceHistoryCoordinates
+public import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
 
 /-!
 # The original current/history output chart of the actual appended source
@@ -13,6 +15,8 @@ assembles the SAME appended candidate, without a birth-time shear. All maps
 preserve volume. This is a coordinate identity, not a dynamics or source-mass
 assumption; the original history and every original piece owner are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,7 +38,7 @@ private theorem retained_positive {q : ℕ} (G : RetainedSets q) :
     ∀ label ∈ G.1, 1 ≤ label :=
   fun _ member => (Finset.mem_Icc.mp (G.2 member)).1
 
-private instance bornFintype {ell s : ℕ}
+instance bornFintype {ell s : ℕ}
     (M : Definition57OneLayerMolecule ell)
     (roots : M.molecule.labels.rootLabelSet M.molecule.data.layers = Finset.Icc 1 s)
     (H : RetainedSets M.molecule.data.incidence.lineCount) :
@@ -43,7 +47,7 @@ private instance bornFintype {ell s : ℕ}
   dsimp only [actualJointBirthTopBorn]
   infer_instance
 
-private instance bornConfigurationMeasureSpace {d ell s : ℕ}
+instance bornConfigurationMeasureSpace {d ell s : ℕ}
     (M : Definition57OneLayerMolecule ell)
     (roots : M.molecule.labels.rootLabelSet M.molecule.data.layers = Finset.Icc 1 s)
     (H : RetainedSets M.molecule.data.incidence.lineCount) :

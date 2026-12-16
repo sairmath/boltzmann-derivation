@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
 
 /-!
 # Original representative sections through an actual regular sequence
@@ -8,6 +10,8 @@ and the ordinary quotient section elsewhere. A sequence has only one
 piece at each positive layer, so these choices extend to a section family
 on ALL original classes and root sets, with no domain restriction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ theorem sequenceSections_choose (piece : PositiveCumulantLayerIndex ell.1) :
       (definition511FAtRootClass (layerCaps parameters piece.1) piece.1
         (source.roots (equation587CurrentRootIndex piece)) (source.pieces piece)) =
       source.pieces piece := by
-  simp only [sequenceSections, dif_pos piece.2]
+  simp only [sequenceSections, dite_eq_left piece.2]
   exact throughRepresentative_choose (source.pieces piece)
 
 end

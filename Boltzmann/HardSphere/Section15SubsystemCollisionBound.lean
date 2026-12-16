@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15ActualCollisionHistory
-import Boltzmann.HardSphere.ExtendedDynamics
-import Boltzmann.Molecule.Section15CollisionBounds
+module
+
+public import Boltzmann.HardSphere.Section15ActualCollisionHistory
+public import Boltzmann.HardSphere.ExtendedDynamics
+public import Boltzmann.Molecule.Section15CollisionBounds
 
 /-!
 # The original G bound for an actual isolated collision history
@@ -23,6 +25,8 @@ The final bound is a history theorem, not a declaration that the molecular
 Proposition 15.2 is closed: the molecular bottom-edge injection and the
 appropriate actual E-history realization remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -170,8 +174,9 @@ theorem collisionGap_isolated
       collisionGapWindow (boundaryEvents actualTouches selected) anchor := inWindow
   obtain ⟨outside, sameGap⟩ := (occurrence_mem_collisionGapWindow_iff _ anchor
     (selected_not_mem_boundaryEvents actualTouches selected anchorSelected) event).mp eventWindow
-  have inGap : event ∈ gapEvents (boundaryEvents actualTouches selected) index :=
-    Finset.mem_filter.mpr ⟨Finset.mem_univ _, outside, sameGap.trans anchorIndex⟩
+  have inGap : event ∈ gapEvents (boundaryEvents actualTouches selected) index := by
+    simp only [gapEvents, Finset.mem_filter, Finset.mem_univ, true_and]
+    exact ⟨outside, sameGap.trans anchorIndex⟩
   apply (mem_range_particleSetEmbedding _ other).mpr
   exact actual_active_collision_partner_active selected convex inGap
     (particleSetEmbedding_mem _ first) collision
@@ -233,8 +238,9 @@ theorem selectedGap_time_image_eq_subsystem_collisions
       ⟨time, ⟨zero_le, inWindow.1⟩, _, _, ambientNormal, ambientCollision⟩
     obtain ⟨outside, sameGap⟩ :=
       (occurrence_mem_collisionGapWindow_iff _ anchor anchorOutside event).mp inWindow
-    have inGap : event ∈ gapEvents (boundaryEvents actualTouches selected) index :=
-      Finset.mem_filter.mpr ⟨Finset.mem_univ _, outside, sameGap.trans anchorIndex⟩
+    have inGap : event ∈ gapEvents (boundaryEvents actualTouches selected) index := by
+      simp only [gapEvents, Finset.mem_filter, Finset.mem_univ, true_and]
+      exact ⟨outside, sameGap.trans anchorIndex⟩
     have selectedMem : event ∈ selected :=
       active_touch_selected actualTouches selected convex inGap
         (particleSetEmbedding_mem active first) ⟨_, ambientNormal, ambientCollision⟩

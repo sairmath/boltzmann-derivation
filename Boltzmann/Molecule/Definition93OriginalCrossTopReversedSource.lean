@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCrossTopJointPairSource
-import Boltzmann.Molecule.Definition93TwoContactJointReversal
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCrossTopJointPairSource
+public import Boltzmann.Molecule.Definition93TwoContactJointReversal
 
 /-!
 # Exact reflected source law for the original cross-top component
@@ -17,6 +19,8 @@ No time-domain invariance, prescribed physical fiber or gain is asserted.
 The exact equality holds for every measurable nonnegative extended test;
 there is no global integrability or finite-source assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

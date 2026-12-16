@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricSourceStages
-import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.Section5GeometricSourceStages
+public import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 
 /-!
 # Actual unsigned source-piece operators on the original full configuration
@@ -11,6 +13,8 @@ All full-coordinate raw fibers are finite by the physical backward decoder,
 including the exceptional stationary fallback. No supplied finite-fiber or
 universal-summability field is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ theorem finite_injectedFlow_fiber
     rw [geometricAllOTrajectory_eq] at result
     exact result
   · intro phases particle absent
-    exact dif_neg absent
+    exact dite_eq_right absent
 
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}

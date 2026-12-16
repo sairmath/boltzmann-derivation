@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition73LiteralRealInputHistory
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition73LiteralRealInputHistory
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Literal input integral over the actual regular-extension bottom event
@@ -32,6 +34,8 @@ grazing, physical converse, endpoint exclusions, arbitrary fixed ends and
 the separate printed-minus/proof-plus issue remain unresolved. In
 particular the regular-extension event is not a physical molecule indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

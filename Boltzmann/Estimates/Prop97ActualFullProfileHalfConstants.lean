@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualHalfStrongThinSelectionConstants
-import Boltzmann.Estimates.Prop97ActualHalfNoneCombinationConstants
+module
+
+public import Boltzmann.Estimates.Prop97ActualHalfStrongThinSelectionConstants
+public import Boltzmann.Estimates.Prop97ActualHalfNoneCombinationConstants
 
 /-!
 # Full-profile half constants at the true Gamma/layer gain rate
@@ -10,6 +12,8 @@ constant. This retains the actual SOME powers and original E threshold
 and pays the explicit Four/sigma coefficients at theta/(160 L).
 It does not assert a bound for the remainder executor's regional costs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

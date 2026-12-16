@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
-import Boltzmann.Molecule.Definition73JointStrictResidualNullPreimage
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+public import Boltzmann.Molecule.Definition73JointStrictResidualNullPreimage
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Joint AE strong measurability for the ORIGINAL scaled-profile integrand
@@ -29,6 +31,8 @@ result is a measurability prerequisite, not a limit interchange, singular
 nullity, full paper Delta identity or physical-indicator identification.
 No original measure or finite-carrier instance is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,7 +88,7 @@ theorem aestronglyMeasurable_definition73LiteralResidual_scaledPrintedFlux_joint
       (fun residual : M.Atom → Definition73LocalPhaseTimeOutput d =>
         profile (scale • residual)) =ᵐ[originalVolume]
       (fun residual => representative (scale • residual)) :=
-    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq hprofile.ae_eq_mk
+    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq_comp hprofile.ae_eq_mk
   have disagreementNull : originalVolume
       {residual | profile (scale • residual) ≠ representative (scale • residual)} = 0 :=
     ae_iff.mp scaledAgreement

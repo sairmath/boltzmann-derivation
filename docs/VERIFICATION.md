@@ -5,18 +5,18 @@ again.
 
 ## The theorem
 
-[Boltzmann.Main.theoremOneClassicalExplicitRate](../Boltzmann/Main/TheoremOneClassicalHolds.lean#L47)
+[Boltzmann.Main.theoremOneClassicalExplicitRate](../Boltzmann/Main/TheoremOneClassicalHolds.lean#L51)
 proves the statement
-[Boltzmann.Main.TheoremOneClassicalExplicitRateStatement](../Boltzmann/Main/TheoremOneClassicalStatement.lean#L76)
+[Boltzmann.Main.TheoremOneClassicalExplicitRateStatement](../Boltzmann/Main/TheoremOneClassicalStatement.lean#L80)
 for every `d` (the statement itself asks $2 \le d$).
-[Boltzmann.Main.theoremOneClassicalWithGlobalRegularity](../Boltzmann/Main/TheoremOneClassicalHolds.lean#L57)
+[Boltzmann.Main.theoremOneClassicalWithGlobalRegularity](../Boltzmann/Main/TheoremOneClassicalHolds.lean#L61)
 adds the existence of the hard-sphere flow.
 
 | Check | Result |
 |---|---|
 | Axioms of the three theorems of [`TheoremOneClassicalHolds.lean`](../Boltzmann/Main/TheoremOneClassicalHolds.lean) | exactly `propext`, `Classical.choice`, `Quot.sound` |
 | Independent restatement | [`Verify.lean`](../Verify.lean) restates the complete unfolded conclusion, with every quantifier and the explicit rate, proves it by the theorem alone, and derives the bound on the ordinary integral of the absolute difference |
-| No external input | the flow input of the statement is constructed: [Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput](../Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L87) |
+| No external input | the flow input of the statement is constructed: [Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput](../Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L91) |
 | Build fidelity | every module of the import closure of the theorem (7,474 modules) is served by an object compiled from its current source, against objects of the current sources of its imports, with warnings as errors |
 | Constant closure | the theorem with the flow depends on 131,552 constants, 64,719 of them in this library; every node of the [blueprint](../BLUEPRINT.md) is among them |
 | Trust scan | no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `partial` or `implemented_by` in the library |
@@ -24,7 +24,8 @@ adds the existence of the hard-sphere flow.
 
 Theorem 1 was proved on 2026-10-06 (`fa4297b23`); Proposition 6.2 as a
 standalone statement and (3.20) in the form of its proof followed the same day
-(`111ae868d`). The Lean sources have not changed since.
+(`111ae868d`). The Lean sources did not change until the port to Lean v4.35.0
+([below](#current-check-lean-v4350)).
 
 ## The whole library
 
@@ -47,7 +48,7 @@ theorem. These 1,066 modules were compiled on 2026-11-11 from the unchanged
 sources: all of them compile. The 90 `#print axioms` commands in their sources
 report the three axioms above.
 
-## Current check
+## Check of 2026-11-11 (Lean v4.32.1)
 
 Run on 2026-11-11. The Lean sources are those of commit `4dbb4d966`, unchanged
 since `111ae868d`; the compilation steps ran in a fresh clone of that commit.
@@ -71,6 +72,38 @@ Not run: `lake build` itself, and therefore the gate steps that call Lake
 checked instead by one traversal of the dependency graph of the compiled
 library: the existence of every listed name and the set of axioms reachable
 from them.
+
+## Current check (Lean v4.35.0)
+
+On 2026-12-16 the library moved from Lean and mathlib v4.32.1 to v4.35.0 and
+to the Lean module system.
+
+| Change | Scope |
+|---|---|
+| Module syntax | every module starts with `module`, imports with `public import` and declares in `@[expose] public section`; [COMPAT_OPTIONS](COMPAT_OPTIONS.md) lists the compatibility options of the port |
+| Import closure of the theorem (7,474 modules) | taken from the v4.35.0 port of that closure (branch `palomar/rd`) |
+| The other 2,945 modules | ported with the same tools; 542 of them needed changes beyond the module header: renamed mathlib names, `private` removed from instances and `@[simp]` lemmas, proof repairs |
+| Statements | no public statement changed. The private helper `scale_normalized_density` (in `OriginalNonserialCCAmbientNormProfileOutput` and `OriginalNonserialCCSharpNormProfileOutput`) gained the hypothesis that its map is measurable, because mathlib v4.35.0 no longer sends a measure to zero under a map that is not almost-everywhere measurable; both callers supply it |
+| Heartbeat limits | `ae_scheduledRegularJointMeasure_avoids_atomTimes` 400,000 (default 200,000); `section5Equation561SingleOrbit_root_le_label` and `normalizeActualSingleFromOrder` 1,000,000 to 3,000,000; `c_two_source_joint` and `top_two_source_joint` 800,000 to 1,600,000 |
+| Axiom audit and registry | four matcher names generated inside proofs (such as `realizedLeaves_output.match_1_1`), which the module system keeps private to their module, were removed from [`scripts/AxiomAudit.lean`](../scripts/AxiomAudit.lean) and [`blueprint/lean_decls`](../blueprint/lean_decls); the theorems that use them stay in both |
+
+`bash scripts/verify.sh` then passed in full:
+
+| Step | Result |
+|---|---|
+| Build | `lake build`: all 19,467 jobs succeed |
+| Umbrella imports | 10,419 modules |
+| Trust scan | 10,420 files |
+| Import layers | 10,419 modules, 24,795 internal edges |
+| Axiom audit | 56,066 declarations; axioms used: `propext`, `Classical.choice`, `Quot.sound` |
+| English-only documentation, links | pass |
+| Declaration registry | 58,120 names exist |
+| [`Verify.lean`](../Verify.lean) | elaborates; the three theorems report the three axioms |
+| Generated and dependency files | unchanged by the run |
+
+The objects were built by Lake: those of the theorem's closure in the port of
+that closure, reused through their Lake traces, and the rest in this
+repository. A single cold `lake build` has not been run.
 
 ## Reproducing the checks
 

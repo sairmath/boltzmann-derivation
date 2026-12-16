@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510MiddleLocality
-import Boltzmann.HardSphere.ExactPenroseEquation529
-import Boltzmann.HardSphere.PartialDynamicsLocalizedFactorization
-import Boltzmann.HardSphere.RootedPenroseEquation528TruncatedIndicators
-import Boltzmann.Molecule.ComponentRestriction
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510MiddleLocality
+public import Boltzmann.HardSphere.ExactPenroseEquation529
+public import Boltzmann.HardSphere.PartialDynamicsLocalizedFactorization
+public import Boltzmann.HardSphere.RootedPenroseEquation528TruncatedIndicators
+public import Boltzmann.Molecule.ComponentRestriction
 
 /-!
 # Regular retained equation-(5.10) bridge for equation (5.28)
@@ -45,6 +47,8 @@ operators; their identification with the molecule-prescribed operators needs
 the support-restricted bridge from Lemma 5.6.  The later `AL'(F)` factor from
 equation (5.29) does not occur anywhere in this bridge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

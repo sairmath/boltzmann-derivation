@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTransportWord
-import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTransportWord
+public import Boltzmann.Estimates.Section15QuantitativeTreeRemovalLayers
 
 /-!
 # Section 15 tree, file 11: the transport producer
@@ -27,6 +29,8 @@ The result is file 11's producer `artificialRootTransportProducer`.
 Nonclaims: GAIN's Proposition 9.7 for the relaxed caps is a premise of the
 target (`ArtificialRootTransport`), not a result here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814OriginalVectorChart
-import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
+module
+
+public import Boltzmann.Molecule.Definition814OriginalVectorChart
+public import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 /-!
 # Simultaneous original vector-chain support and actual port phases
@@ -20,6 +22,8 @@ reader agrees almost everywhere with every original port phase. This does
 not prove the complete Proposition 8.14 operator or the literal lowest-C
 printed bottom-edge prescription.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ private theorem measurableSet_bondDiagonal
     (edgeClass : AffectedOriginalClass hpath selection) :
     MeasurableSet {phases : OriginalBond (canonicalOriginalSegment hpath edgeClass.val) → PhasePoint d |
       ∀ first second, phases first = phases second} := by
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun first => MeasurableSet.iInter fun second =>
     measurableSet_eq_fun (measurable_pi_apply first) (measurable_pi_apply second)
 
@@ -173,7 +177,7 @@ theorem measurableSet_originalAffectedBondDiagonal :
     MeasurableSet {source : Definition73AllEdgePhaseConfiguration d M |
       OriginalAffectedBondDiagonal hpath selection d source} := by
   unfold OriginalAffectedBondDiagonal
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun edgeClass => MeasurableSet.iInter fun first =>
     MeasurableSet.iInter fun second =>
       measurableSet_eq_fun (measurable_pi_apply first.val.val) (measurable_pi_apply second.val.val)
@@ -211,7 +215,7 @@ theorem ae_originalVectorOnly_fixed (fixed : Definition73FixedPhaseConfiguration
       ∀ edge : Definition73FixedEdge M, source edge.val = fixed edge := by
   have measurableFixed : MeasurableSet {source : Definition73AllEdgePhaseConfiguration d M |
       ∀ edge : Definition73FixedEdge M, source edge.val = fixed edge} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge =>
       measurableSet_eq_fun (measurable_pi_apply edge.val) measurable_const
   unfold originalVectorOnlyMeasure

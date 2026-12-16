@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition43GraphIsoGate
-import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
-import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
-import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
+module
+
+public import Boltzmann.HardSphere.Definition43GraphIsoGate
+public import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
+public import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
+public import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 
 /-!
 # The original positive gate with its actual terminal edge retained
@@ -23,6 +25,8 @@ the closed graph. No equality with the pre-terminal gate is asserted.
 There is no collision or AE substitution, oracle soundness, candidate
 existence, governing-source converse or selected-map measurability claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

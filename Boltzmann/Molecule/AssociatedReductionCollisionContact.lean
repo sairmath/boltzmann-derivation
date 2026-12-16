@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LocalAdmissibleCollisionContact
-import Boltzmann.Molecule.AssociatedReductionCollisionPair
+module
+
+public import Boltzmann.Molecule.LocalAdmissibleCollisionContact
+public import Boltzmann.Molecule.AssociatedReductionCollisionPair
 
 /-!
 # The exact local-clock C-contact of an actual associated reduction
@@ -25,6 +27,8 @@ retains its complete global time carrier. This is not a construction of
 prescribed dynamics, reverse realization, a physical-indicator recursion,
 or a global Definition-7.3 Delta measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

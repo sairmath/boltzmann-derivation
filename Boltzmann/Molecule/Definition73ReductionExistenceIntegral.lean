@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AlmostEverywhereReductionBottomEvent
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Definition73FullRegularTimeEventMeasure
+module
+
+public import Boltzmann.Molecule.Definition73AlmostEverywhereReductionBottomEvent
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Definition73FullRegularTimeEventMeasure
 
 /-!
 # Actual reduction-existence integrals over original bottom phases
@@ -29,6 +31,8 @@ with molecule-prescribed dynamics, the physical indicator in (3.8), the
 printed Q weight, arbitrary fixed-end integration, the full Delta, or
 Proposition 7.5. No time-tie or nongrazing restriction is added to the event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

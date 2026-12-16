@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualSingleClassScalar
-import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
+module
+
+public import Boltzmann.HardSphere.Section5ActualSingleClassScalar
+public import Boltzmann.HardSphere.Section5ActualMarkedOrbitScalar
 
 /-!
 # The complete actual single orbit on the original T class
@@ -11,6 +13,8 @@ then supplies every nonroot permutation, its original factorial denominator,
 and its unsupported zero branch. Its existing termwise AE reindexing supplies
 representative independence on the genuine one-phase volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,7 +106,7 @@ private theorem allMarked_tensor_input
       apply marked.molecule.1.labels.injective
       exact definition514MarkedLineOfPreviousLabel_label marked (names line)
     rw [reader]
-  simp only [definition514MarkedEquation542Input, member, if_pos, Finset.prod_const_one,
+  simp only [definition514MarkedEquation542Input, member, ite_eq_left, Finset.prod_const_one,
     one_mul, tensorFamily, definition514MarkedLabelConfigurationOfFull]
   exact product.symm
 
@@ -221,7 +225,7 @@ theorem actualSingleRepresentativeOrbitScalar_eq_average
   unfold actualSingleRepresentativeOrbitScalar actualMarkedRepresentativeOrbitScalar
   have markedSupported : (singleAllMarked M).molecule.1.data.IsFull ∧
       (singleAllMarked M).molecule.1.data.incidence.linkCount = 0 := supported
-  rw [dif_pos markedSupported]
+  rw [dite_eq_left markedSupported]
   change _ / (M.1.data.layers.nonrootLineNumber.factorial : ℝ) = _
   apply congrArg (fun numerator : ℝ => numerator / (M.1.data.layers.nonrootLineNumber.factorial : ℝ))
   apply Finset.sum_congr rfl

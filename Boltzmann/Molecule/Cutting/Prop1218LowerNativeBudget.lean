@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 
 /-!
 # Original lower full-component identities on the actual free MD
@@ -11,6 +13,8 @@ Thus the literal atom decoder identifies connectivity in both directions.
 The native full-component injection lands in original full components,
 because the free MD preserves each original whole-state degree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

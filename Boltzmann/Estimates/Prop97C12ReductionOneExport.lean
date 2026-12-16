@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12ReductionOne
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
-import Boltzmann.Estimates.Prop97LargeRootShapes
-import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
+module
+
+public import Boltzmann.Estimates.Prop97C12ReductionOne
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+public import Boltzmann.Estimates.Prop97LargeRootShapes
+public import Boltzmann.Estimates.Prop97ActualClauseGainDominantProducer
 
 /-!
 # Reduction 1 and P9.7 at the standard caps with the lower no-weak export (cc)
@@ -26,6 +28,8 @@ threshold:
 Nonclaims: the normalized-error outputs and the Chapter 15 caps are outside
 this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

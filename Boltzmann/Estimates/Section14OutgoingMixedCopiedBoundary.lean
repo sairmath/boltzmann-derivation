@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14OutgoingMixedNativeSeam
-import Boltzmann.Estimates.Prop1217ActualOutgoingMixedFixedTailBoundary
-import Boltzmann.Molecule.Definition93OrientedSharedFixedTupleReadback
-import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
+module
+
+public import Boltzmann.Estimates.Section14OutgoingMixedNativeSeam
+public import Boltzmann.Estimates.Prop1217ActualOutgoingMixedFixedTailBoundary
+public import Boltzmann.Molecule.Definition93OrientedSharedFixedTupleReadback
+public import Boltzmann.Molecule.Definition93OrientedOriginalFixedPairVolume
 
 /-!
 # The SAME outgoing mixed copied boundary
@@ -12,6 +14,8 @@ raw coordinate assignment proves this finite reader equality only; it
 never defines a source or substitutes a contact in an integral.
 Consumer: the actual mixed33A free/fixed native source in14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

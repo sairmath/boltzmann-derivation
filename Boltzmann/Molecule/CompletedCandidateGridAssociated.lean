@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
-import Boltzmann.Molecule.Definition317FreeTailExtension
-import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
-import Boltzmann.Molecule.Definition317RelativePrefixLayerReadback
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
+public import Boltzmann.Molecule.Definition317FreeTailExtension
+public import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+public import Boltzmann.Molecule.Definition317RelativePrefixLayerReadback
 
 /-!
 # Associated geometry at a completed candidate's final grid endpoint
@@ -12,6 +14,8 @@ At the grid, its event windows are the original associated windows, and
 only the common horizon is cast. No original future, atom identity or
 whole-to-piece support correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -31,7 +35,7 @@ theorem prescribedLayerTimeWindow_eq_associated_at_grid
   rw [associatedLayerTimeWindow_eq_layerTimeWindow_of_ellLo_eq_one firstLayer,
     associatedTransportTime_eq_reductionHorizon_of_ellLo_eq_one firstLayer]
   by_cases earlier : layer.1 < data.layers.bounds.ellHi
-  · simp only [prescribedLayerTimeWindow, earlier, if_pos]
+  · simp only [prescribedLayerTimeWindow, earlier, ite_eq_left]
   · have last : layer.1 = data.layers.bounds.ellHi :=
       le_antisymm layer.le_upper (le_of_not_gt earlier)
     simp only [prescribedLayerTimeWindow, layerTimeWindow, reductionHorizon,

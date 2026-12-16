@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryPrefix
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryCoordinates
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryComparison
-import Boltzmann.HardSphere.Section5InitialGainErrorHistoryInput
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryPrefix
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryCoordinates
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryComparison
+public import Boltzmann.HardSphere.Section5InitialGainErrorHistoryInput
 
 /-!
 # The actual corrected exceptional history in the same structural product
@@ -11,6 +13,8 @@ Only the finite native-coordinate readback is required here; the initial
 gain input, prefix volume chart, and complete native operator algebra are
 the existing proved inputs. The source carrier remains the corrected one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -83,7 +87,7 @@ private theorem topInsert_on (localInput : Configuration d (terminal retained).d
       (topRaw two retained previous included choice line).val = localInput line.val := by
   change insertConfiguration (topEmbedding two retained previous included choice) localInput z
     (topEmbedding two retained previous included choice line.val) = localInput line.val
-  rw [insertConfiguration, dif_pos ⟨line.val, rfl⟩]
+  rw [insertConfiguration, dite_eq_left ⟨line.val, rfl⟩]
   exact congrArg localInput ((Equiv.ofInjective (topEmbedding two retained previous included choice)
     (topEmbedding two retained previous included choice).injective).symm_apply_apply line.val)
 
@@ -99,7 +103,7 @@ private theorem historyRead_topInsert (n : ℕ) (bounded : n ≤ ell.1 - 1)
   | succ n ih =>
       apply Prod.ext
       · funext line
-        exact dif_neg (top_nonroot_absent two retained previous included choice (pieceIndex (ell := ell) n bounded) line)
+        exact dite_eq_right (top_nonroot_absent two retained previous included choice (pieceIndex (ell := ell) n bounded) line)
       · exact ih ((Nat.le_succ n).trans bounded)
 
 private def topPreviousRead (localInput : Configuration d (terminal retained).data.incidence.lineCount) :
@@ -167,9 +171,9 @@ private theorem topBirth_insert
   change (∏ line, value line) = _
   rw [← Fintype.prod_subtype_mul_prod_subtype selected value]
   have one : (∏ line : {line // selected line}, value line.1) = 1 :=
-    Finset.prod_eq_one (fun line _ => if_pos line.2)
+    Finset.prod_eq_one (fun line _ => ite_eq_left line.2)
   rw [one, one_mul]
-  exact Finset.prod_congr rfl (fun line _ => if_neg line.2)
+  exact Finset.prod_congr rfl (fun line _ => ite_eq_right line.2)
 
 
 
@@ -362,7 +366,7 @@ private theorem epsilon_product :
   congr 1
   apply Finset.prod_congr rfl
   intro piece _
-  rw [if_pos (Finset.mem_Icc.mp piece.2).2]
+  rw [ite_eq_left (Finset.mem_Icc.mp piece.2).2]
   exact congrArg (fun M : LabeledMolecule => associatedIntegralEpsilonFactor d M.data epsilon)
     (lower_piece two retained previous included choice piece)
 
@@ -418,7 +422,7 @@ private theorem allBirth_original
         futureFactor two retained previous included choice tau fA 0 z := by
     apply Finset.prod_congr rfl
     intro piece _
-    rw [if_pos (by have low := (Finset.mem_Icc.mp piece.2).1; omega)]
+    rw [ite_eq_left (by have low := (Finset.mem_Icc.mp piece.2).1; omega)]
     exact birth_eq_of_eq two retained previous included choice tau fA (includePiece piece)
       (lower_piece two retained previous included choice piece)
       (lower_root two retained previous included choice (equation587PreviousRootIndex piece)) z
@@ -519,7 +523,7 @@ private theorem kernel_eq_topPrefix
       (ell.1 - 1) le_rfl (topInsert two retained previous included choice initial z)
     have remaining : futureFactor two retained previous included choice tau fA (ell.1 - 1)
         (topInsert two retained previous included choice initial z) = 1 :=
-      Finset.prod_eq_one (fun piece _ => if_neg (not_lt.mpr (Finset.mem_Icc.mp piece.2).2))
+      Finset.prod_eq_one (fun piece _ => ite_eq_right (not_lt.mpr (Finset.mem_Icc.mp piece.2).2))
     unfold remainingFactor at prefixRead
     rw [remaining, one_mul, historyRead_topInsert, rootRead_topInsert, topBirth_insert] at prefixRead
     change scale * priorOp (topInsert two retained previous included choice initial z) = _ at prefixRead

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14JoiningDegree
+module
+
+public import Boltzmann.Molecule.Section14JoiningDegree
 
 /-!
 # Exact degrees in every non-root Choice 2 piece
@@ -7,6 +9,8 @@ Combine the literal C/O assignment with the actual degree proofs: the
 unique joining O-atom has degree three and every other selected atom is
 C with degree four. No C-bottom fixed end is created in this piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -35,7 +39,7 @@ theorem nonroot_piece_degrees (cluster : M.data.incidence.DeletedCluster) (notRo
   obtain ⟨joining, owner, unique⟩ := (oOwner_fibers M member).2 cluster notRoot
   have notC : M.data.incidence.atomKind joining.val ≠ .C := by rw [joining.property]; decide
   have assigned : atomOwner M member joining.val = cluster := by
-    simpa only [atomOwner, dif_neg notC] using owner
+    simpa only [atomOwner, dite_eq_right notC] using owner
   refine ⟨joining, owner, Finset.mem_filter.mpr ⟨Finset.mem_univ _, assigned⟩, ?_, ?_⟩
   · have three := joining_o_degree_three M member hasAtom joining
     rwa [owner] at three
@@ -51,7 +55,7 @@ theorem nonroot_piece_degrees (cluster : M.data.incidence.DeletedCluster) (notRo
         have notC : M.data.incidence.atomKind atom ≠ .C := by rw [kind]; decide
         have assigned := (Finset.mem_filter.mp inside).2
         have ownerO : oOwner M member ⟨atom, kind⟩ = cluster := by
-          simpa only [atomOwner, dif_neg notC] using assigned
+          simpa only [atomOwner, dite_eq_right notC] using assigned
         exact False.elim (different (congrArg Subtype.val (unique ⟨atom, kind⟩ ownerO)))
 
 /-- No C-bottom fixed end is present on the selected non-root cluster in

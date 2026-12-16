@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588PiecewiseLabeledCandidateIso
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseLabeledCandidateIso
 
 /-!
 # Inherited-label kernel transport under physical piece isomorphisms
@@ -17,6 +19,8 @@ map preserves root labels. This does not assert transport under arbitrary
 root-only piece maps, a universal kernel, literal-forest transport, a marked
 source quotient, physical support, or the weighted equation (5.88).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

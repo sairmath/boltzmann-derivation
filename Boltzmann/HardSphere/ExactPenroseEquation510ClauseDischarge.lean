@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionFamily
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionFamily
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Discharge of the reconstruction clause bundle
@@ -23,6 +25,8 @@ a cluster C-atom is cluster-owned.
 Everything here is proved; the clause bundle of the canonical
 reconstruction holds outright under the bottom-end transport.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

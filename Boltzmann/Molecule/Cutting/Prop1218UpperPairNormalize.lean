@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218UpperPairRun
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218UpperPairRun
 
 /-!
 # Execute the upper/lower pair and its actual lower normalization
@@ -8,6 +10,8 @@ are joined as one original Run. Its endpoint restores lower properness and
 removes exactly one upper atom. The lower atom cost is charged to that same
 Run's actual 33 count, with one exception only at an upper degree-four seed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -161,9 +165,9 @@ theorem p1218_upper_pair_normalize_exists
     have size := Finset.card_sdiff_add_card_eq_card (Finset.singleton_subset_iff.mpr hq)
     simp only [Finset.card_singleton] at size
     rcases pDegree with three | four
-    · rw [if_pos three, if_neg (by omega)]
+    · rw [ite_eq_left three, ite_eq_right (by omega)]
       omega
-    · rw [if_neg (by omega), if_pos four]
+    · rw [ite_eq_right (by omega), ite_eq_left four]
       omega
   · rw [remaining]
     exact outside

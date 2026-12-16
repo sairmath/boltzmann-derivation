@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateBlocksCarrier
-import Boltzmann.Estimates.ActualFullLeafComponentMeasure
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateBlocksCarrier
+public import Boltzmann.Estimates.ActualFullLeafComponentMeasure
 
 /-!
 # Native canonical full-leaf measure on a block partition of the components
@@ -19,6 +21,8 @@ original epsilon factor is distributed once over the blocks.
 No factorization, source matching, nonzero mass or finite continuation is
 assumed. This is a joint measure identity only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -358,7 +362,8 @@ theorem map_normalized_actualSource_blocks (data : MoleculeData) (wf : data.Well
           (canonicalRestrictionWellFormed wf (blocks i)) d epsilon) := by
   change (ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) •
       actualSource data wf d epsilon).map (blockStateChart data wf blocks owner mem_blocks d) = _
-  rw [Measure.map_smul, map_actualSource_blocks]
+  rw [Measure.map_smul _ (blockStateChart data wf blocks owner mem_blocks d).measurable.aemeasurable,
+    map_actualSource_blocks]
   letI : ∀ i : ι, SigmaFinite (actualSource (componentRestrictionData data wf (blocks i)) (canonicalRestrictionWellFormed wf (blocks i)) d epsilon) := fun i =>
     (canonicalSchedule (canonicalRestrictionWellFormed wf (blocks i))).sigmaFinite_definition73ScheduledRegularJointMeasure
       (canonicalRestrictionWellFormed wf (blocks i)).linePathWellFormed (canonicalFamily (canonicalRestrictionWellFormed wf (blocks i))) epsilon

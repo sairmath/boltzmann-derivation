@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.CollisionQuotient
-import Boltzmann.HardSphere.OriginalFlow
+module
+
+public import Boltzmann.HardSphere.CollisionQuotient
+public import Boltzmann.HardSphere.OriginalFlow
 
 /-!
 # Original trajectories on Alexander's ordinary collision locus
@@ -15,6 +17,8 @@ normal relative velocity would make equation (1.2) leave both velocities
 unchanged, so the outgoing right limit and the prescribed left continuity
 would make the velocity continuous, contradicting the collision predicate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

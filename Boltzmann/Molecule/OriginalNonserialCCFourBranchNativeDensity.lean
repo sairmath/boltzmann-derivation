@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalNonserialCCJointBoundaryDensity
+module
+
+public import Boltzmann.Molecule.OriginalNonserialCCJointBoundaryDensity
 
 /-!
 # The explicit four-branch native density of the whole original nonserial source
@@ -24,6 +26,8 @@ physical prescribed-fiber premise is added. The RN equality is native-volume
 AE. Associated-epsilon normalization and physical operator identification
 remain separate; native dimension-two sphere atoms are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

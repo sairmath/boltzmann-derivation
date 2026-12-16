@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
-import Boltzmann.Molecule.Cutting.Prop1215ActualOutputSegmentZones
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexV
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+public import Boltzmann.Molecule.Cutting.Prop1215ActualOutputSegmentZones
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexV
 
 /-!
 # The original thin source constructs the actual free band's Option 1 setup
@@ -11,6 +13,8 @@ both the upper-or-Y and Y-or-V zones have exact original meanings. The
 actual segment reader then transports both source directional segment
 clauses to this same native setup. No native geometry is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.LayerCutOccurrenceFibers
-import Boltzmann.HardSphere.LayerCutEmptyOccurrences
-import Boltzmann.Molecule.LayerTraversalGapBoundary
+module
+
+public import Boltzmann.HardSphere.LayerCutOccurrenceFibers
+public import Boltzmann.HardSphere.LayerCutEmptyOccurrences
+public import Boltzmann.Molecule.LayerTraversalGapBoundary
 
 /-!
 # Actual compression runs expose original consecutive layer subwalks
@@ -16,6 +18,8 @@ Source: Definition 3.1(2),(5c), pages 25--27; Definition 3.18, pages
 31--32; and the merge preceding (5.88), pages 57--58. No original bridge,
 source subwalk, target endpoint name or complete reassembly is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

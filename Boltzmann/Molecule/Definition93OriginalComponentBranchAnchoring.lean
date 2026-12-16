@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalComponentThirtyThreeBFixedGeometry
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+module
+
+public import Boltzmann.Molecule.Definition93OriginalComponentThirtyThreeBFixedGeometry
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
 
 /-!
 # Genuine branch anchoring on the original complete {33B} component
@@ -18,6 +20,8 @@ No fixed shape, unique bond, no-empty condition or branch presentation is
 supplied. No side, fixed flag, incidence or serial pairing is changed; no
 source equality, measure transport, reflection or physical trace is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

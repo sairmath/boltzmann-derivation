@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TErrorInputIntegral
-import Boltzmann.Estimates.Section14RegularizedDensityIdentity
+module
+
+public import Boltzmann.Molecule.Section14TErrorInputIntegral
+public import Boltzmann.Estimates.Section14RegularizedDensityIdentity
 
 /-!
 # Error deletion on the actual regularized densities
@@ -9,6 +11,8 @@ Combine its every-root absolute-input deletion inequality with Point 4's
 proved native recovery identity on both actual molecules. The comparison
 holds at every observation phase and hence in the original Bol norm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

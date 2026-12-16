@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualComplementHistoryCoordinates
-import Boltzmann.Molecule.Definition814DecodedConsumedPhaseRecovery
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.ActualComplementHistoryCoordinates
+public import Boltzmann.Molecule.Definition814DecodedConsumedPhaseRecovery
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Causal readback of the actual complementary history
@@ -20,6 +22,8 @@ All original bottom labels, fixed and empty ends, original masks/kinds and
 signed clocks remain. No contact, diagonal, source or causality assumption
 is supplied by the caller. No radial measure transport is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14NextCutFreeNativeInput
-import Boltzmann.Estimates.Section14FirstCutBackwardPhysicalSource
-import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
+module
+
+public import Boltzmann.Estimates.Section14NextCutFreeNativeInput
+public import Boltzmann.Estimates.Section14FirstCutBackwardPhysicalSource
+public import Boltzmann.Molecule.Definition73ReverseLiveSpectatorReconstruction
 
 /-!
 # SAME full physical Q at the actual next native free input
@@ -11,6 +13,8 @@ FREE reverse step. The complete copied tuple, true remainder input and
 recovered Q remain coupled to that SAME step. This is the physical14.28 /
 P6.1 / Theorem1 input needed before gluing the OWN next remainder source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -118,7 +122,7 @@ theorem next_cut_native_top_physical_source
     (f := terminalFreeStepState (firstR data wf schedule last) (firstRWf data wf schedule last) nextSchedule nextLast nextTerminal presentations) (x := top)
     (measurable_terminalFreeStepState (firstR data wf schedule last) (firstRWf data wf schedule last) nextSchedule nextLast nextTerminal presentations)
   have hcopied : Measurable copied := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     exact (measurable_pi_apply (generalCutOutputFixedEdge (firstR data wf schedule last) (firstRWf data wf schedule last) ({nextSchedule.atomAt nextLast} : Finset (firstR data wf schedule last).incidence.Atom) false edge)).comp
       ((measurable_generalCutFixedPhaseFromFree (firstR data wf schedule last) (firstRWf data wf schedule last) ({nextSchedule.atomAt nextLast} : Finset (firstR data wf schedule last).incidence.Atom) d originalFixed).comp

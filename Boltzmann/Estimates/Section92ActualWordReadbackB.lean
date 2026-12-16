@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The parameter readback graph on the extended co-spine
@@ -16,6 +18,8 @@ the literal parameter readback through the actual deletion transport, and
 is measurable. No `NoThirtyThreeB` is assumed; no integral identity or
 rate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,7 +82,7 @@ private theorem measurableEq_prependB {data : MoleculeData} {wf : data.WellForme
       ((ℝ × (Velocity d × Velocity d)) × ParametersB next d) ×
         ((ℝ × (Velocity d × Velocity d)) × ParametersB next d) => point.1.2))
     measurable_snd.snd
-  simpa only [Set.diagonal, Prod.ext_iff, Set.setOf_and] using head.inter tail
+  simpa only [Set.diagonal, Prod.ext_iff, Set.ofPred_and] using head.inter tail
 
 /-- Equality of complete extended parameter tuples is a measurable event. -/
 instance measurableEqParametersB {data : MoleculeData} {wf : data.WellFormed}
@@ -221,7 +225,7 @@ theorem measurableSet_wordReadbackGraphB (output : PerLeafCore constants input)
       {state : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence |
         ∀ atom : source.molecule.data.incidence.Atom, state ∈
           (sourcePresentations atom).definition73RegularContactStateSet epsilon} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun atom =>
       (sourcePresentations atom).measurableSet_definition73RegularContactStateSet epsilon
   exact (regular.preimage measurable_snd).inter

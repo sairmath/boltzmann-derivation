@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSelectedQuantitative
-import Boltzmann.Molecule.Cutting.ToyLayerPaperStatement
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSelectedQuantitative
+public import Boltzmann.Molecule.Cutting.ToyLayerPaperStatement
 
 /-!
 # Quantitative toy layer selection at the original successive maxima
@@ -37,6 +39,8 @@ bounds the counted lines with no upper atom by `s_{ell_U}`; no global
 upper-atom coverage premise is supplied. The half-bound retains its
 explicit constant threshold. No coefficient-one conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

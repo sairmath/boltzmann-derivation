@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
+module
+
+public import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 
 /-!
 # Representation-neutral Proposition 3.25 consumer view
@@ -38,6 +40,8 @@ does not migrate `MainEstimateContext`, construct any formula or existence
 inhabitant, prove a fixed-root fiber finite, or establish Proposition 5.18,
 an analytic estimate, a rate, or Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97LargeRootCount
-import Boltzmann.Estimates.Prop97LargeRootShapes
+module
+
+public import Boltzmann.Estimates.Prop97LargeRootCount
+public import Boltzmann.Estimates.Prop97LargeRootShapes
 
 /-!
 # Proposition 12.3, large root: the good molecules and the root-line count
@@ -61,6 +63,8 @@ count, `ν ≥ 0` or goodness conclusion is assumed. The `F^err` statement
 Nonclaims: this is not Proposition 9.7 and not the large-root producer; no
 operation word, cell, integral, rate or `ρ` estimate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

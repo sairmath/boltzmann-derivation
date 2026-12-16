@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # The literal regular associated input on actual selected replay support
@@ -17,6 +19,8 @@ identification of printed-minus and proof-plus inputs. This result concerns
 full C-molecules and the regular associated measure; no unrestricted Delta,
 arbitrary fixed-end identity, finiteness or Proposition 3.25 closure follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

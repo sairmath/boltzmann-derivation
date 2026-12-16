@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TreeTimeInputTransport
+module
+
+public import Boltzmann.Molecule.Section14TreeTimeInputTransport
 
 /-!
 # The full-layer endpoint of the actual input in (14.1)
@@ -9,6 +11,8 @@ redundant at the layer endpoint, and their original test equals exactly
 the paper's signed Q_M. This is used to read the established finite-tree
 comparison as the retained integral expression in (14.6).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -37,9 +41,9 @@ theorem section14TreeTimeInput_at_layer_end_eq_inputQ (data : MoleculeData)
       intro atom
       have bound := (member.1 atom).2
       simpa only [atomLayer, Nat.cast_one, one_mul] using bound
-    rw [if_pos ⟨member, cutoff⟩, if_pos member]
+    rw [ite_eq_left ⟨member, cutoff⟩, ite_eq_left member]
     simp only [lower, Nat.cast_one, sub_self, zero_mul, zero_smul, add_zero]
-  · rw [if_neg (fun h => member h.1), if_neg member]
+  · rw [ite_eq_right (fun h => member h.1), ite_eq_right member]
 
 end
 end Boltzmann.Molecule.MoleculeData

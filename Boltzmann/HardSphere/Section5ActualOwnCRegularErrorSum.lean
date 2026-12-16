@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
-import Boltzmann.HardSphere.Section5ActualRegularErrorPairSum
+module
+
+public import Boltzmann.HardSphere.Section5ActualBodyOperatorComposition
+public import Boltzmann.HardSphere.Section5ActualRegularErrorPairSum
 
 /-!
 # Actual regular/error pair expansion with each discarded molecule's own C operator
@@ -9,6 +11,8 @@ using actual forward null images. The unchanged finite realized-pair
 carrier gives the full original truncated operator and its error bound.
 Collapse of the discarded-class fibers is not asserted here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -59,10 +63,10 @@ theorem ae_actualPairTerms_eq_ownC :
   intro density
   by_cases regular : actualRealizedPairIsRegular two pair
   · simp only [actualRegularPairTerm, actualOwnCRegularPairTerm, actualErrorPairMajorant,
-      actualOwnCErrorPairMajorant, dif_pos regular, if_pos regular, and_true]
+      actualOwnCErrorPairMajorant, dite_eq_left regular, ite_eq_left regular, and_true]
     exact comparison (retainedActualPenroseWeight hd positive tau split regular) density
   · simp only [actualRegularPairTerm, actualOwnCRegularPairTerm, actualErrorPairMajorant,
-      actualOwnCErrorPairMajorant, dif_neg regular, if_neg regular, true_and]
+      actualOwnCErrorPairMajorant, dite_eq_right regular, ite_eq_right regular, true_and]
     exact comparison (fun initial => paperWeight (retainedCanonicalOneLayer split) (retainedCanonicalBoundary split)
       hd positive parameters.Lambda parameters.Gamma tau.1 initial (retainedCanonicalIndex split))
       (fun initial => |density initial|)

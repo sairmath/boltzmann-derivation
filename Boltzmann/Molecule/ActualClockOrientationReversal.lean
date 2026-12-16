@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyDownTransport
+module
+
+public import Boltzmann.Molecule.Cutting.ToyDownTransport
 
 /-!
 # Actual clock orientation reversal
@@ -24,6 +26,8 @@ source equality, line well-formedness, forest decomposition or counting
 algorithm. No regularity or atom-kind restriction is used.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualRootNumeric
-import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+module
+
+public import Boltzmann.Estimates.Prop1213ActualRootNumeric
+public import Boltzmann.Estimates.Prop1213ActualHalfNoneFourBudget
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 
 /-!
 # The actual outer Four source budget for the corrected half selector
@@ -10,6 +12,8 @@ Original root and recollision reduction, together with the corrected
 half-rho density, pay the two actual component charges. No old selector,
 native tally cost, final good count or output budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
-import Boltzmann.Estimates.Prop129ActualClauseEight
+module
+
+public import Boltzmann.Molecule.Section10.InitialGainConnectionAlternative
+public import Boltzmann.Estimates.Prop129ActualClauseEight
 
 /-!
 # Actual Proposition 12.9(8) exceptions with original link-or-gain support
@@ -10,6 +12,8 @@ eliminates original single roots. The existing actual O-deletion theorem
 then gives the unchanged two-per-step budget. Every marking is transported
 by the SAME actual line equivalence; no fake link or final bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

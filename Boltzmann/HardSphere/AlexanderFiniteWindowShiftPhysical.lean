@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteWindowShiftRegularity
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteWindowShiftRegularity
 
 /-!
 # Actual physical recognition and consistency of the whole-window shift
@@ -14,6 +16,8 @@ phase occurring at both endpoint observations. These are genuine phase
 and source statements; no equality is inferred from cardinalities or
 from the existing almost-everywhere global representative.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

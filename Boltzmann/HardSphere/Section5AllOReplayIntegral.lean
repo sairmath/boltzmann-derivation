@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Original mixed regular integrals on the actual all-O replay support
@@ -19,6 +21,8 @@ deletion is supplied; its existence for full sources is a separate proved
 combinatorial result. These are regular-measure identities, not unrestricted
 Delta, fixed-end integration, finiteness or all of Proposition 3.25.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

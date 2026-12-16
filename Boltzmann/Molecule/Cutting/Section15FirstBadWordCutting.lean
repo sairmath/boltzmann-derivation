@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FirstBadWordCuttingData
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FirstBadWordCuttingData
 
 /-!
 # Actual literal-Q cutting at the first bad original event
@@ -14,6 +16,8 @@ by a rank lower bound. Original Gamma, doubled upper bounds, layer width,
 profile budget and weighted native counts are unchanged. No exact-root
 (3.20), spectator-padding or time-splicing conclusion is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

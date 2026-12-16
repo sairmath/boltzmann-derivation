@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
-import Boltzmann.Molecule.AssociatedReductionContactConstraints
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomResidualDirac
+public import Boltzmann.Molecule.AssociatedReductionContactConstraints
 
 /-!
 # Actual reduction residuals and the collision-only regular fiber
@@ -27,6 +29,8 @@ Actual closed layer bands do not yield membership in the strict source D.
 No endpoint exclusion, physical-indicator identity or Proposition 7.5
 conclusion follows here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15PrescribedCanonicalWord
+module
+
+public import Boltzmann.HardSphere.Section15PrescribedCanonicalWord
 
 /-!
 # A prescribed matched head is the same actual unordered event
@@ -10,6 +12,8 @@ supplies the candidate branch's complete outgoing limit. The outgoing free
 reader and enabled gap are derived from that same limit. Lower-endpoint
 contact exclusion remains an explicit physical boundary condition here.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

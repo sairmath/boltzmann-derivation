@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PhysicalGaussianLimitCharacteristic
-import Boltzmann.Estimates.PhysicalGaussianLimitSpatialControl
-import Boltzmann.Estimates.CharacteristicSpatialContinuity
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianLimitCharacteristic
+public import Boltzmann.Estimates.PhysicalGaussianLimitSpatialControl
+public import Boltzmann.Estimates.CharacteristicSpatialContinuity
 
 /-!
 # Joint time-position continuity of the same actual Gaussian fixed point
@@ -26,6 +28,8 @@ and characteristic fields are retained. No velocity regularity, derivative
 continuity/existence of the limit, mild/classical equation, ordinary Bol
 norm, or identification with an existing solution is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

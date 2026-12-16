@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
-import Boltzmann.HardSphere.Section5ActualAEMixedReduction
-import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
-import Boltzmann.HardSphere.Section5ActualAESourceGeometricBound
+module
+
+public import Boltzmann.HardSphere.Section5NativePaperHistoryKernel
+public import Boltzmann.HardSphere.Section5ActualAEMixedReduction
+public import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
+public import Boltzmann.HardSphere.Section5ActualAESourceGeometricBound
 
 /-!
 # The original native paper kernel is bounded by its geometric operator
@@ -12,6 +14,8 @@ The exact canonical paper reader and genuine complementary Fubini then give
 native support and bounds. Actual null-image control transports them to
 all preimages on one output conull set before every nonnegative density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

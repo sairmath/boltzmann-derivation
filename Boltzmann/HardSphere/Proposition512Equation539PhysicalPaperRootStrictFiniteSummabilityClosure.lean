@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootGlobalIdentityClosure
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootGlobalIdentityClosure
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Strict paper-root closure from finite Definition-5.11 summability
@@ -17,6 +19,8 @@ invariance still identify the flattened orbit with the direct equation-(5.32)
 class sum.  Its adapter therefore retains those inputs exactly while removing
 only the former explicit upper-class summability argument.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

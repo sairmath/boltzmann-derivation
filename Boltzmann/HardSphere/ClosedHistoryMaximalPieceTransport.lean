@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
-import Boltzmann.HardSphere.ModifiedDynamics
+module
+
+public import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
+public import Boltzmann.HardSphere.ModifiedDynamics
 
 /-!
 # Global maximal pieces transported along an equal closed history
@@ -24,6 +26,8 @@ governing rule, molecular reduction, oracle, grid avoidance or future
 trajectory equality is assumed. Actual admissible noncollision endpoints
 can separately supply the displayed full-phase continuity hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

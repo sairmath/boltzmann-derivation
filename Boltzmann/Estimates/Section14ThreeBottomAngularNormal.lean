@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
 
-import Boltzmann.Estimates.CollisionLocalizationIntegral
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
 
 /-!
 # Ordinary Three angular integration after the original flux absorption
@@ -14,6 +16,8 @@ partner Gaussian integration then costs a finite constant times the
 original window width, with no logarithmic factor per normal Three.
 This local estimate does not assert whole mixed fixed-spine composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -156,7 +160,7 @@ theorem retainedFixedBottom_angular_gaussian_normal_bound
     · simp only [zero, abs_zero, ENNReal.ofReal_zero, mul_zero]
       exact bot_le
     · have ht := original_support time omega v₂ zero
-      simp only [box, if_pos ht]
+      simp only [box, ite_eq_left ht]
       have weighted := original_bound time omega v₂
       have realBound : (-min (⟪z₁.2 - v₂, (omega : Velocity d)⟫_ℝ) 0) *
           |Q (input time omega v₂)| ≤ B * Real.exp (-gamma * ‖v₂‖ ^ 2) := by

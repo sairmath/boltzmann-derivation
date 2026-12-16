@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # The opposed original fixed sides of a whole {33A} molecule
@@ -21,6 +23,8 @@ of empty edges, seven-edge count, source law, reversal or analytic bound.
 The two literal incidences suffice; the whole predicate supplies the
 exhaustive two-atom carrier used to identify its auxiliary-cut witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

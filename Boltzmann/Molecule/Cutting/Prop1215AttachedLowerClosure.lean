@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1215AttachedLowerForest
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215AttachedLowerForest
 
 /-!
 # Closure and particle-line return for one-boundary lower neighbours
@@ -8,6 +10,8 @@ bond to W, adding those components cannot lead from J to another middle
 component. Every particle line that meets the added part and W also meets
 J, because its original exit bond must return there.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

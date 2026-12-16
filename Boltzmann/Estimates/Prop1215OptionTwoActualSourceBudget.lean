@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop1215OptionTwoTraceUpperBudget
-import Boltzmann.Estimates.Prop1215OptionTwoFirstOriginalDecisionCount
-import Boltzmann.Estimates.Prop1215OptionTwoFirstPartition
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
-import Boltzmann.Molecule.Cutting.ToyUpFourComponents
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoTraceUpperBudget
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstOriginalDecisionCount
+public import Boltzmann.Estimates.Prop1215OptionTwoFirstPartition
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
+public import Boltzmann.Molecule.Cutting.ToyUpFourComponents
 
 /-!
 # The actual Option 2 inner chronology with original G
@@ -14,6 +16,8 @@ proved per-step decrement and the literal first-output component reader.
 The same terminal UP Four count is charged back to components of the
 original upper-plus-middle region through the upper full-component budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

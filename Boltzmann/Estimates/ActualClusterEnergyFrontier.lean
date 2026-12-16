@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Original C-cluster energy at an actual collision
@@ -25,6 +27,8 @@ No molecule deletion is constructed, and no 4/3-power summation or full
 Proposition9.8 conclusion is claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,9 +81,9 @@ private theorem cluster_mask_local_energy
         ((presentations atom).bottomEdgeAtSlot_incidence 0)
       by_cases inside : M.deletedClusterOfEdge
           ((presentations atom).bottomEdgeAtSlot 0) = cluster
-      · simpa only [masked, bottomOwner, firstOwner, secondOwner, inside, if_true]
+      · simpa only [masked, bottomOwner, firstOwner, secondOwner, inside, ite_true]
           using localEnergy atom
-      · simp only [masked, bottomOwner, firstOwner, secondOwner, inside, if_false,
+      · simp only [masked, bottomOwner, firstOwner, secondOwner, inside, ite_false,
           norm_zero, zero_pow (by decide : 2 ≠ 0), zero_add]
   | O =>
       have owner (slot : Fin 2) :
@@ -130,10 +134,10 @@ theorem incoming_and_incident_bond_energy_le_cluster_bottom
     localEnergy oSerial cluster
   have rootFirst : masked ((presentations root).bottomEdgeAtSlot 0) =
       velocity ((presentations root).bottomEdgeAtSlot 0) := by
-    exact if_pos rfl
+    exact ite_eq_left rfl
   have rootSecond : masked ((presentations root).bottomEdgeAtSlot 1) =
       velocity ((presentations root).bottomEdgeAtSlot 1) := by
-    apply if_pos
+    apply ite_eq_left
     exact M.deletedClusterOfEdge_eq_of_cAtom hC
       ((presentations root).bottomEdgeAtSlot_incidence 1)
       ((presentations root).bottomEdgeAtSlot_incidence 0)
@@ -143,8 +147,8 @@ theorem incoming_and_incident_bond_energy_le_cluster_bottom
     apply Finset.sum_congr rfl
     intro edge _
     by_cases inside : M.deletedClusterOfEdge edge = cluster
-    · simp only [masked, inside, if_true]
-    · simp only [masked, inside, if_false, norm_zero, zero_pow (by decide : 2 ≠ 0)]
+    · simp only [masked, inside, ite_true]
+    · simp only [masked, inside, ite_false, norm_zero, zero_pow (by decide : 2 ≠ 0)]
   have incomingBound :
       ‖velocity ((presentations root).bottomEdgeAtSlot 0)‖ ^ 2 +
           ‖velocity ((presentations root).bottomEdgeAtSlot 1)‖ ^ 2 ≤

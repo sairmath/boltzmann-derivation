@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition45
+module
+
+public import Boltzmann.HardSphere.Proposition45
 
 /-!
 # Proposition 4.5 Alexander input with certificates only almost everywhere
@@ -19,6 +21,8 @@ below merely restricts its selected certificates to the common good set.
 No converse, inhabitance, new Alexander theorem, trajectory measurability,
 integral law or global trajectory-existence claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

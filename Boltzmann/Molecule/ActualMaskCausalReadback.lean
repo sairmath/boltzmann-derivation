@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMaskHistoryPacking
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.ActualMaskHistoryPacking
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # Actual causal incoming and local-output readback for fixed scheduled masks
@@ -26,6 +28,8 @@ No independent incoming dynamics, causal assumption, radial map, Jacobian,
 profile, measure transport or arbitrary-history right inverse is introduced.
 Later full decoded outputs may change after an earlier retained-block update.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

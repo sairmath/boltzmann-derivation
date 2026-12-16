@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 
 /-!
 # A genuine contact-free terminal gap forces the empty collision word
@@ -18,6 +20,8 @@ not be ordered; in reversed or empty intervals the cons gate is already
 impossible. No collision-time count, phase alignment, disjoint partition
 or selected-flow assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

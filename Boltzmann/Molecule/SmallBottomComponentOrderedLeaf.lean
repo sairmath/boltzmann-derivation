@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.SoleComponentBottomSource
-import Boltzmann.Molecule.EmptyRetainedBottomSource
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
-import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
-import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
+module
+
+public import Boltzmann.Molecule.SoleComponentBottomSource
+public import Boltzmann.Molecule.EmptyRetainedBottomSource
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+public import Boltzmann.Molecule.Definition818ActualCutTreeFinalComponentOrder
+public import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
 
 /-!
 # The genuine retained-bottom zero/one complete-component ordered leaf integral
@@ -19,6 +21,8 @@ inverse. No sigma-finiteness or finite-mass assumption is imposed on an
 image measure. No all-C, fullness, positive epsilon or source-matching
 hypothesis is added. This is a leaf identity, not mixed-cut/tree chronology.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

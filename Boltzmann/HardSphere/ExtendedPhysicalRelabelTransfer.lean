@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedPhysicalRelabelFlow
-import Boltzmann.HardSphere.ExtendedPhysicalRelabelMeasure
-import Boltzmann.HardSphere.ExtendedPhysicalRelabelRawFiber
+module
+
+public import Boltzmann.HardSphere.ExtendedPhysicalRelabelFlow
+public import Boltzmann.HardSphere.ExtendedPhysicalRelabelMeasure
+public import Boltzmann.HardSphere.ExtendedPhysicalRelabelRawFiber
 
 /-!
 # Physical permutation covariance of original E-fiber transport
@@ -19,6 +21,8 @@ E transport, after the forward image of its original disagreement set is
 also discarded. Every output-null statement is for a fixed query, including
 zero; no common output exceptional set over all queries is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

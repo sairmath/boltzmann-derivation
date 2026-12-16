@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
-import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
-import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
+module
+
+public import Boltzmann.Molecule.Definition73OvSegmentTimeCellConnected
+public import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
+public import Boltzmann.Molecule.Definition73AssembledCollisionIncidence
 
 /-!
 # Actual ov-segment cells are neighborhoods away from velocity jumps
@@ -25,6 +27,8 @@ zero. Complete regularity, positive diameter, strict parent order and
 explicit time injectivity remain; no all-C, interior, affine-neighborhood,
 physical indicator or prescribed-dynamics assumption is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -101,7 +105,7 @@ theorem definition73OvSegmentTimeCell_mem_nhds_of_not_velocityDiscontinuousAt
       (near : ℝ) < state.2 atom)}
   have openNeighborhood : IsOpen neighborhood := by
     dsimp only [neighborhood]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isOpen_iInter_of_finite fun atom ↦
       isOpen_iInter_of_finite fun _ ↦ ?_).inter ?_
     · exact isOpen_lt continuous_const NNReal.continuous_coe

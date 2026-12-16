@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.AtomPorts
+module
+
+public import Boltzmann.Molecule.Cutting.AtomPorts
 
 /-!
 # Ov-adjacency refines the parent order
@@ -10,6 +12,8 @@ an ov-parent is in particular an ancestor in the strict order of Definition
 `Sn` has no remaining ov-parent inside `Sn`, and every ov-child of an atom of
 `Sn` is again in `Sn`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

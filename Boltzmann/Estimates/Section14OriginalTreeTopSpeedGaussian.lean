@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14OriginalTreeGaussianReduction
-import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
-import Boltzmann.Molecule.Section14RegularRelativeSpeed
+module
+
+public import Boltzmann.Estimates.Section14OriginalTreeGaussianReduction
+public import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
+public import Boltzmann.Molecule.Section14RegularRelativeSpeed
 
 /-!
 # Section 14: actual source Gaussian bound in original angular readers
@@ -11,6 +13,8 @@ free energy is read from the actual complete top tuple at the original
 scheduled free owners. The same prefactor retains the original whole-D
 volume bound; no target inequality is supplied as an assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

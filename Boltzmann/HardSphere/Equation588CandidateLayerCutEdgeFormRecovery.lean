@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
 
 /-!
 # Exact all-edge form loss and retained fixed-boundary marks
@@ -23,6 +25,8 @@ is an exact local data-recovery statement, not a decorated quotient
 correspondence, the asymmetric Definition-8.3 cut, a physical-support claim,
 or a weighted equation-(5.88) identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem equation588CandidateLayerCut_edgeForm_normalForm
           .nonemptyEnd status at form
       rw [sourceEmpty] at form
       cases form
-    rw [if_neg notConsumed, empty, sourceEmpty]
+    rw [ite_eq_right notConsumed, empty, sourceEmpty]
   · obtain ⟨port, rfl⟩ := (RawIncidence.edge_ne_emptyEnd_iff_exists_port _
       ((equation588CandidateMoleculeData sequence).layerCutMoleculeData_wellFormed
         (equation588CandidateMoleculeData_wellFormed sequence)
@@ -80,10 +84,10 @@ theorem equation588CandidateLayerCut_edgeForm_normalForm
     rw [equation588CandidateLayerCutEdgeEquiv_portEdge, Equiv.apply_symm_apply]
     by_cases consumed : Equation588TaggedEdgeConsumed (sequence := sequence)
         ⟨piece, (Piece).portEdge sourcePort⟩
-    · rw [if_pos consumed]
+    · rw [ite_eq_left consumed]
       exact equation588CandidateLayerCut_portEdgeForm_free_of_consumed
         sequence piece sourcePort consumed
-    · rw [if_neg consumed]
+    · rw [ite_eq_right consumed]
       exact equation588CandidateLayerCut_portEdge_form_of_survives sequence piece
         sourcePort ⟨equation588TaggedPortOccurrence_nonempty ⟨piece, sourcePort⟩, consumed⟩
 
@@ -114,7 +118,7 @@ theorem equation588CandidateLayerCut_consumedFixedMark_free
     (marked : edge ∈ equation588CandidateLayerCutConsumedFixedMarks sequence piece) :
     (Cut).edgeForm edge = .nonemptyEnd .free := by
   rw [equation588CandidateLayerCut_edgeForm_normalForm sequence piece edge,
-    if_pos ((equation588CandidateLayerCut_mem_consumedFixedMarks_iff
+    ite_eq_left ((equation588CandidateLayerCut_mem_consumedFixedMarks_iff
       sequence piece edge).mp marked).1]
 
 /-- The complete retained mark set lies in the actual free-nonempty-end
@@ -136,10 +140,10 @@ theorem equation588CandidateLayerCut_sourceEdgeForm_recovery
       else
         (Cut).edgeForm edge := by
   by_cases marked : edge ∈ equation588CandidateLayerCutConsumedFixedMarks sequence piece
-  · rw [if_pos marked]
+  · rw [ite_eq_left marked]
     exact ((equation588CandidateLayerCut_mem_consumedFixedMarks_iff
       sequence piece edge).mp marked).2
-  · rw [if_neg marked]
+  · rw [ite_eq_right marked]
     by_cases consumed : Equation588TaggedEdgeConsumed (sequence := sequence)
         ⟨piece, equation588CandidateLayerCutEdgeEquiv sequence piece edge⟩
     · obtain ⟨status, form⟩ := equation588TaggedEdgeConsumed_nonemptyEnd sequence
@@ -150,13 +154,13 @@ theorem equation588CandidateLayerCut_sourceEdgeForm_recovery
       cases status with
       | free =>
           rw [equation588CandidateLayerCut_edgeForm_normalForm sequence piece edge,
-            if_pos consumed, form]
+            ite_eq_left consumed, form]
       | fixed =>
           exact False.elim (marked
             ((equation588CandidateLayerCut_mem_consumedFixedMarks_iff
               sequence piece edge).mpr ⟨consumed, form⟩))
     · rw [equation588CandidateLayerCut_edgeForm_normalForm sequence piece edge,
-        if_neg consumed]
+        ite_eq_right consumed]
 
 end
 

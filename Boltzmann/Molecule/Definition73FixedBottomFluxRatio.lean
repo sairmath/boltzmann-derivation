@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
+module
+
+public import Boltzmann.Molecule.Definition73FixedBottomFluxProducts
 
 /-!
 # The actual off-contact printed-flux/Jacobian ratio
@@ -25,6 +27,8 @@ schedule, regular solution, inverse residual map, Jacobian identity,
 flux-agreement premise, measure normalization, approximate-identity limit
 or full associated-Delta assertion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

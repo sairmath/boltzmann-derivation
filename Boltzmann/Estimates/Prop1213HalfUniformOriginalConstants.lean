@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215HalfThinNumericSource
-import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
+module
+
+public import Boltzmann.Estimates.Prop1215HalfThinNumericSource
+public import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
 
 /-!
 # Uniform original constants supply the shifted half-selector relations
@@ -10,6 +12,8 @@ together with the paper's uniform C5 << C6 << C7 << C8 inequalities,
 supply every numerical relation at that shifted index. The counting
 constants are supplied at the same actual layer bounds as well.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

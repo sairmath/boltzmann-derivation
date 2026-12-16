@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Main.CommonPositiveTimeGlobalMaxwellianAnalyticReduction
-import Boltzmann.Main.PositiveTimeContextFamily
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Main.CommonPositiveTimeGlobalMaxwellianAnalyticReduction
+public import Boltzmann.Main.PositiveTimeContextFamily
 
 /-!
 # Reduced legacy positive-time families through common consumers
@@ -93,6 +95,8 @@ prove neither printed equation (5.81), complete equation (5.82), Proposition
 5.18 in full, the missing `B0` estimate, the allowed dependencies of `L` and
 `Cstar14`, nor Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

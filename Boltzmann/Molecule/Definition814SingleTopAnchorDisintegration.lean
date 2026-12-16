@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814FixedTopPinnedEndpoint
+module
+
+public import Boltzmann.Molecule.Definition814FixedTopPinnedEndpoint
 
 /-!
 # One actual top anchor as the outer native-volume coordinate
@@ -21,6 +23,8 @@ not assert compatibility with mixed original fixed-bottom inputs, the
 unrestricted Delta product, or global Proposition 8.14. Only the copy fiber
 is Markov: the actual reverse contact zero fibers are not normalized away.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,11 +72,11 @@ theorem measurePreserving_assembleTop {d : ℕ} (slot : Fin 2) :
       (fun pair : PhasePoint d × PhasePoint d => assembleTop slot pair.1 pair.2)
       (volume : Measure (PhasePoint d × PhasePoint d)) volume := by
   by_cases first : slot = 0
-  · simp only [assembleTop, if_pos first, Prod.mk.eta]
+  · simp only [assembleTop, ite_eq_left first, Prod.mk.eta]
     change MeasurePreserving id
       (volume : Measure (PhasePoint d × PhasePoint d)) volume
     exact MeasurePreserving.id _
-  · simp only [assembleTop, if_neg first]
+  · simp only [assembleTop, ite_eq_right first]
     change MeasurePreserving Prod.swap
       ((volume : Measure (PhasePoint d)).prod volume)
       ((volume : Measure (PhasePoint d)).prod volume)

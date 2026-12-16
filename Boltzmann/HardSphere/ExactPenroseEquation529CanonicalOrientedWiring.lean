@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalOrientedPairDocking
-import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalWiring
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalOrientedPairDocking
+public import Boltzmann.HardSphere.ExactPenroseEquation529CanonicalWiring
 
 /-!
 # Equation (5.15) from canonical oriented docking
@@ -13,6 +15,8 @@ The selected all-O deletions and their normal-form witnesses, the ambient
 label hypotheses, relabel covariance, rule equivariance, flow-map conjugacy,
 and `AL'(F)` naturality all remain visible inputs.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

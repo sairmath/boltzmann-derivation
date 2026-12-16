@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14GeneralTreePieceBound
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateOuter
-import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
+module
+
+public import Boltzmann.Estimates.Section14GeneralTreePieceBound
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateOuter
+public import Boltzmann.Estimates.Section14SpatialDyadicPolynomial
 
 /-!
 # Section 14: the `Bol^{beta_ell}` bound of a general `rho = 0` tree class mass
@@ -31,6 +33,8 @@ The rate is `2^{n+1} K_L (2^d)^n (R+1)^{n+1} e^{10^5 L/beta} e^{32 A^3}
 (e^{64 A^3} c sqrt(10^5 T/beta) sqrt tau)^n m^n` with `m` the native mass at
 `beta / 4`; only `K_L` and `e^{10^5 L / beta}` depend on `L`, as single factors.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -134,7 +138,7 @@ theorem bottom_gaussian_product_le {N : RawIncidence} {d : ℕ} (V : Finset N.Ed
     rw [← energy, Finset.mul_sum, Real.exp_sum]
     exact (ENNReal.ofReal_prod_of_nonneg (fun _ _ => (Real.exp_pos _).le)).symm
   rw [← gaussian]
-  apply Finset.prod_le_prod'
+  apply Finset.prod_le_prod
   intro edge _
   apply ENNReal.ofReal_le_ofReal
   apply Real.exp_le_exp.mpr

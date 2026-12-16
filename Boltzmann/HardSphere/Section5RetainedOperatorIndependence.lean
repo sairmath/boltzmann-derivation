@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5RetainedMultiplierNaturality
-import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
-import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
-import Boltzmann.HardSphere.Section5RetainedCanonicalUnsignedOperator
+module
+
+public import Boltzmann.HardSphere.Section5RetainedMultiplierNaturality
+public import Boltzmann.HardSphere.Section5CanonicalUpdatePhysical
+public import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
+public import Boltzmann.HardSphere.Section5RetainedCanonicalUnsignedOperator
 
 /-!
 # Actual retained operators are independent of the discarded presentation
@@ -11,6 +13,8 @@ signed Penrose operator and the unsigned ordered error majorant. No
 isomorphism of their discarded parts or original full C-bases is assumed.
 The output conull set precedes every signed input density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

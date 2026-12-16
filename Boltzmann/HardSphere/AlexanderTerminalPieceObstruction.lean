@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # A terminal-germ obstruction for local trajectory admissibility
@@ -15,6 +17,8 @@ admissibility. It does not construct a complete topological-reduction
 countermodel and does not refute the physical bridge for a globally
 admissible modified-dynamics certificate. No source interface is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

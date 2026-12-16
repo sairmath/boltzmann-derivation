@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14DescendantTreeClass
-import Boltzmann.Molecule.Section14RootBoundaryIso
-import Boltzmann.Molecule.Section14CanonicalRetainedTransport
+module
+
+public import Boltzmann.Molecule.Section14DescendantTreeClass
+public import Boltzmann.Molecule.Section14RootBoundaryIso
+public import Boltzmann.Molecule.Section14CanonicalRetainedTransport
 
 /-! # Proposition 14.4: original tree representatives have natural actual canonical coordinates -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

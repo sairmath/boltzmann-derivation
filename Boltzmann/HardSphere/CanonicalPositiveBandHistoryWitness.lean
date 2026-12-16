@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
-import Boltzmann.Molecule.PrescribedReductionLineParticleEquiv
-import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
+module
+
+public import Boltzmann.HardSphere.CanonicalPositiveBandPrescribedReduction
+public import Boltzmann.Molecule.PrescribedReductionLineParticleEquiv
+public import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
 
 /-!
 # Constructed history witnesses throughout the literal positive terminal bands
@@ -24,6 +26,8 @@ This constructs a witness; it does not identify an arbitrary selected
 oracle, repair the zero-layer first band, prove uniqueness of molecule
 data, or establish flow measurability or a numbered paper proposition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

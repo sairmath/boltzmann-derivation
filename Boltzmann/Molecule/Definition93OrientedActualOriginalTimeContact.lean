@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualContactSupportWitness
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual anchored contact at the original layer-domain clocks
@@ -22,6 +24,8 @@ second-contact, source identity, AE or measurable-choice premise is added.
 The conclusion is a necessary contact witness for this restricted regular
 source, not a weak/grazing indicator identity or physical Delta closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

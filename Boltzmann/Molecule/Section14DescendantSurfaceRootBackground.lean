@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14OriginalSurfaceRootBackground
-import Boltzmann.Molecule.Section14DescendantSurfaceComplete
+module
+
+public import Boltzmann.Molecule.Section14OriginalSurfaceRootBackground
+public import Boltzmann.Molecule.Section14DescendantSurfaceComplete
 
 /-! # Proposition 14.4: the actual child uses the phase of its original entering line -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

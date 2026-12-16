@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
+module
+
+public import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
 
 /-!
 # Simultaneous actual-class free-chain / fixed-copy product law
@@ -22,6 +24,8 @@ Untouched-edge volume, original fixed-end parameters and all contact,
 radial, flux and time factors are outside this bond-only statement.
 This is not a full source or Proposition 8.14 operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

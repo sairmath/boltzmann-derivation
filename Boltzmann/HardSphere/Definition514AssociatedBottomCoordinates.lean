@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514AssociatedStateCoordinates
-import Boltzmann.HardSphere.Definition514ComponentLinkEndpointReader
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedStateCoordinates
+public import Boltzmann.HardSphere.Definition514ComponentLinkEndpointReader
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # Original bottom coordinates across all actual Definition-5.14 parts
@@ -23,6 +25,8 @@ reader-carrier equivalences and exact bottom conditions, not star-edge
 integration coordinates, measure-preservation statements, singular fiber
 product identities or associated-operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

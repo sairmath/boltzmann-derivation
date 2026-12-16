@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Actual incoming relative-velocity support bounds the retained source
@@ -27,6 +29,8 @@ This is the regular-source full-relative-velocity branch, not the other
 velocity pairs, perpendicular/tube geometry, ambient-AE transport,
 unrestricted Delta or complete Proposition 9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -182,7 +186,7 @@ theorem retainedFixedBottom_bound_of_original_incoming_velocity_support
         exact close
       have flux : -min (⟪z₁.2 - v₂, (omega : Velocity d)⟫_ℝ) 0 ≤ delta :=
         (negative_flux_le_relative_speed z₁.2 v₂ omega).trans close
-      rw [show box time v₂ = C by simp only [box, if_pos ht, if_pos hv₂]]
+      rw [show box time v₂ = C by simp only [box, ite_eq_left ht, ite_eq_left hv₂]]
       calc
         _ ≤ ENNReal.ofReal delta * ENNReal.ofReal B :=
           mul_le_mul' (ENNReal.ofReal_le_ofReal flux)

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # The literal original pointwise nondegenerate event
@@ -19,6 +21,8 @@ bond. No initial links, cut order or other history are constructed or
 changed. This is one event/representation bridge, not an algorithmic
 selection, support-wide goodness, null-frontier or profile theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,7 +45,7 @@ def cell {M : RawIncidence} {d : ℕ} (F G : M.Atom) (epsilon : ℝ) :
 theorem isOpen_cell {M : RawIncidence} {d : ℕ}
     (F G : M.Atom) (epsilon : ℝ) : IsOpen (cell (d := d) F G epsilon) := by
   unfold cell
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_lt continuous_const (by fun_prop)).inter ?_
   refine isOpen_iInter_of_finite fun atom =>
     isOpen_iInter_of_finite fun edge =>

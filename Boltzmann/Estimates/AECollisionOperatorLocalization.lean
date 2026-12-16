@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.AECollisionLocalizationIntegral
+module
+
+public import Boltzmann.Estimates.AECollisionLocalizationIntegral
 
 /-!
 # Absolute real collision-operator localization at its actual AE scope
@@ -19,6 +21,8 @@ This remains an AE-phase inequality with the literal local-ball condition
 inside that event. No pointwise upgrade, time measurability, continuity,
 or full Appendix-A density estimate (A.5) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

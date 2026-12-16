@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualMixedGraphVelocityImage
-import Boltzmann.Molecule.ActualMixedGraphClockDomain
-import Boltzmann.Molecule.ActualMixedUnweightedTrace
+module
+
+public import Boltzmann.Estimates.ActualMixedGraphVelocityImage
+public import Boltzmann.Molecule.ActualMixedGraphClockDomain
+public import Boltzmann.Molecule.ActualMixedUnweightedTrace
 
 /-!
 # Actual fixed-normal literal trace restricted to T times Y
@@ -16,6 +18,8 @@ therefore integrates only over T times the flattened velocity image.
 No new support or matching premise, source-AE transfer, density division,
 native-kernel reordering, supremum movement or domain-volume product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,7 +164,7 @@ theorem exists_literal_graph_time_velocity_restrict
         funext obs
         by_cases graph : (parameterProjection selection d theta, obs.2) ∈
             readbackGraph selection choices orientations full d epsilon presentations
-        · rw [if_pos graph]
+        · rw [ite_eq_left graph]
           by_cases bounded : obs.2 ∈ radius
           · have zero : allEdgeQ obs.2 = 0 := by
               by_contra nonzero
@@ -172,7 +176,7 @@ theorem exists_literal_graph_time_velocity_restrict
                   (cutoff obs.2 nonzero)⟩
             rw [Set.indicator_of_mem bounded, zero, zero_mul, mul_zero]
           · rw [Set.indicator_of_notMem bounded, mul_zero]
-        · rw [if_neg graph]
+        · rw [ite_eq_right graph]
       _ = 0 := trace_zero selection d epsilon full choices theta
   have restrictVelocity (time : ↥selected → ℝ) :
       (∫⁻ velocity, J time velocity

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5OriginalSplitGeometricOperator
-import Boltzmann.HardSphere.Section5OriginalEventLocality
-import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
+module
+
+public import Boltzmann.HardSphere.Section5OriginalSplitGeometricOperator
+public import Boltzmann.HardSphere.Section5OriginalEventLocality
+public import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
 
 /-!
 # Original forest weights under retained/discarded evolution
@@ -10,6 +12,8 @@ complete original forest weight. In the regular regime every selected and
 AL-prime endpoint is retained, so its factor is unchanged by the actual
 discarded geometric subproduct, pointwise on all physical inputs.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

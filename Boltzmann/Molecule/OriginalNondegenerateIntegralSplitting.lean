@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
-import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
+module
+
+public import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+public import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
 
 /-!
 # Both literal nondegenerate splitting branches in the original integral
@@ -13,6 +15,8 @@ supplies their source L1 and the exact sum with the unchanged epsilon factor.
 No algorithmic selection, complement estimate, source-frontier nullity,
 profile convergence or native cutting identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderEdgeFlight
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixMaximalFlights
+module
+
+public import Boltzmann.HardSphere.AlexanderEdgeFlight
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixMaximalFlights
 
 /-!
 # Construct actual maximal flights for every named prefix edge
@@ -15,6 +17,8 @@ The result is existence and uniqueness for each named edge. It does not yet
 assert injectivity or exhaustion of any global piece carrier, particularly
 the closure-only outgoing germs at an incoming observation event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

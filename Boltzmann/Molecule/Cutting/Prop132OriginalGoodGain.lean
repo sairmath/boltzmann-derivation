@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132OriginalGain
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132OriginalGain
 
 /-!
 # Original 2CONNUP gain with the same physical splitting data
@@ -8,6 +10,8 @@ piece is good for the given D. No replacement splitting data is created.
 The source-produced complete tally then pays the cardinality of the
 original union of one- and two-connections.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

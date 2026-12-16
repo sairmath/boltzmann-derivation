@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ComponentFlowFiberFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentFlowFiberFactorization
 
 /-!
 # Finite component-flow fiber sums factor as a product
@@ -18,6 +20,8 @@ restriction closure, local well-definedness, and physical fiber finiteness.
 Consequently this is an exact conditional transport-product theorem, not an
 unconditional equation (5.59) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

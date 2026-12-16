@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
-import Boltzmann.HardSphere.AlexanderOriginalSemigroup
-import Boltzmann.HardSphere.AlexanderBlockDeterminant
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
+public import Boltzmann.HardSphere.AlexanderOriginalSemigroup
+public import Boltzmann.HardSphere.AlexanderBlockDeterminant
 
 /-!+# Actual zero-collision charts on the exact original existence domain
 
@@ -15,6 +17,8 @@ finite product, independently of the previously proved free-transport
 measure-preservation theorem. The local derivative is within the exact
 existence domain, so it can be restricted to a later conull source carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Section15ClassCoverageReadback
-import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
-import Boltzmann.Estimates.Section15QuantitativeClassSum
-import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
-import Boltzmann.Main.ConcreteModel
-import Boltzmann.Main.SpatialEssentialDensityBound
-import Boltzmann.Statistical.TheoremOneInitialRegularity
+module
+
+public import Boltzmann.Estimates.Section15ClassCoverageReadback
+public import Boltzmann.Estimates.Section15ActualFullTruncationCountClassBridge
+public import Boltzmann.Estimates.Section15QuantitativeClassSum
+public import Boltzmann.Estimates.BlueprintActualCoveredNativeLayerRecursion
+public import Boltzmann.Main.ConcreteModel
+public import Boltzmann.Main.SpatialEssentialDensityBound
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
 
 /-!
 # Section 15: the per-class rate on the supplied truncation classes (statement)
@@ -73,6 +75,8 @@ The rate is NOT proved here (statement only). No spatial density bound is
 needed by the statement. Proposition 6.3, the factor two, the sum over the
 `L` prior sectors and the residual term `Err((ℓ−1)τ)` are not treated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

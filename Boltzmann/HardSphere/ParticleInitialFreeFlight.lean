@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ParticleCollisionFreeIntervalReader
+module
+
+public import Boltzmann.HardSphere.ParticleCollisionFreeIntervalReader
 
 /-!
 # Initial particle-local free flight with all other collisions retained
@@ -15,6 +17,8 @@ endpoint. Noncollision at zero is needed only for a positive query; the
 query-zero case is the original initial condition. No global noncollision,
 finite event bound, supplied phase alignment or reduction is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Phase-space conventions
@@ -7,6 +9,8 @@ This file fixes the labeled Euclidean phase-space representation used by the
 M0 prototypes. The definitions follow the ambient spaces in paper Section 1.1.
 They do not yet freeze the measure-theoretic realization of every paper object.
 -/
+
+@[expose] public section
 
 namespace Boltzmann
 
@@ -46,7 +50,7 @@ theorem measurableSet_nonoverlapSet (d N : ℕ) (ε : ℝ) :
 theorem isClosed_nonoverlapSet (d N : ℕ) (ε : ℝ) :
     IsClosed (nonoverlapSet d N ε) := by
   unfold nonoverlapSet Nonoverlap
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   refine isClosed_iInter fun i => isClosed_iInter fun j =>
     isClosed_iInter fun _hij => ?_
   unfold position

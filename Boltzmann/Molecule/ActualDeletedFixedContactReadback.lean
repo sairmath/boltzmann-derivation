@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualDeletedFixedCopies
-import Boltzmann.Molecule.ActualODeletionZeroExpansion
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualDeletedFixedCopies
+public import Boltzmann.Molecule.ActualODeletionZeroExpansion
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Actual deleted-source fixed-copy pairing
@@ -15,6 +17,8 @@ No vector-only null set, independent root-volume replacement, source
 regularity at the removed reference clock, or anchor-edge equality is used.
 This supplies the surviving new-fixed tuple, not the remaining native word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

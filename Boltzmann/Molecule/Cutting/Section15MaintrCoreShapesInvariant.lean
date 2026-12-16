@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrUpExecution
-import Boltzmann.Molecule.Cutting.Section15TransInvariantTerminal
-import Boltzmann.Molecule.Cutting.ToyMainElementary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpExecution
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantTerminal
+public import Boltzmann.Molecule.Cutting.ToyMainElementary
 
 /-!
 # Actual upper-port invariants of the MAINTRUP core
@@ -12,6 +14,8 @@ No-top-fixed-end assertions are derived from the original transversal
 order and preserved by literal core cuts, including greedy lower repairs.
 These are port and original-carrier statements, not physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

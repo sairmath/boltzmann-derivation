@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NormalClockWord
-import Boltzmann.Molecule.ActualProjectedClockDomain
+module
+
+public import Boltzmann.Estimates.Section14NormalClockWord
+public import Boltzmann.Molecule.ActualProjectedClockDomain
 
 /-!
 # The normal word consumes the literal original projected clock domain
@@ -11,6 +13,8 @@ omitted clocks remain existential constraints of that SAME domain.
 Consumer: the uniform original clock budget for14.28/P6.1. No whole
 physical-source identity or mixed33A Gaussian payment is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -120,7 +124,7 @@ private theorem clockMask_volume {data : MoleculeData} {wf : data.WellFormed}
       funext atom
       change (Function.updateFinset (fun _ => (0 : ℝ)) three times)
         (e.symm atom.val) = chart times atom
-      rw [Function.updateFinset, dif_pos (retained_member e two atom)]
+      rw [Function.updateFinset, dite_eq_left (retained_member e two atom)]
       obtain ⟨i, equality⟩ := (retainedEquiv e two).surjective atom
       subst atom
       rw [MeasurableEquiv.piCongrLeft_apply_apply]

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderExtendedChronologyCover
-import Boltzmann.HardSphere.AlexanderExtendedChronologyWordVolume
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
-import Mathlib.Topology.Compactness.Lindelof
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedChronologyCover
+public import Boltzmann.HardSphere.AlexanderExtendedChronologyWordVolume
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+public import Mathlib.Topology.Compactness.Lindelof
 
 /-!
 # A countable conull chronology cover and actual E-flow measurability
@@ -16,6 +18,8 @@ The final measurability theorem concerns the SAME invariant E representative
 as the signed semigroup and local image-measure laws. No fiber identity is
 deduced from AE equality of two independently null-modified raw maps.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

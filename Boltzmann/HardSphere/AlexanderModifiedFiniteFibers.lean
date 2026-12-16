@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderSignedTransfer
+module
+
+public import Boltzmann.HardSphere.AlexanderSignedTransfer
 
 /-!
 # Finite fibers for the constructed history-dependent modified flow
@@ -12,6 +14,8 @@ branch-selection premise is needed for this finite combinatorial result.
 This does not validate a supplied truncation oracle, infer measurable flow
 from an arbitrary gate, or assert a semigroup for history-dependent dynamics.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,7 +79,7 @@ theorem finite_fiber_alexanderModifiedFlow
     change realization.flowMap T Z = W at endpoint
     simpa only [ModifiedDynamicsRegularRealization.flowMap,
       ModifiedDynamicsRegularRealization.trajectory,
-      ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional] using endpoint
+      ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional] using endpoint
   · apply Or.inr
     let certificate := realization.certificate Z exceptional
     have hflow : realization.flowMap T Z = certificate.trajectory T := by

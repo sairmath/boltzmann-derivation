@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerChainCore
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerChainCore
 
 /-!
 # Complete particle-line paths for the numerical layer-route fixture
@@ -7,6 +9,8 @@ All path constructors below use the actual serial port incidences and bonds
 from ToyLayerChainCore. The path lists retain chronological order and every
 original edge identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,7 +80,7 @@ theorem spineWalk_coverage (n : ℕ) (hn : 0 < n) :
     simp only [List.mem_range', Nat.zero_add] at hv
     dsimp only [raw]
     obtain ⟨i, hi, hv⟩ := hv
-    rw [if_pos (by omega)]
+    rw [ite_eq_left (by omega)]
   · intro he
     have hv : edge.val.val ≤ 2 * n := by
       dsimp only [raw] at he
@@ -168,11 +172,11 @@ theorem linePathWellFormed (n : ℕ) (hn : 0 < n) : (raw n).LinePathWellFormed :
       · apply endOnSide n
         · dsimp only [raw]
           (split_ifs <;> simp_all); omega
-        · simpa only [show ¬ j + 2 < 2 by omega, if_false] using bad_at n (s := j + 2) (by omega)
+        · simpa only [show ¬ j + 2 < 2 by omega, ite_false] using bad_at n (s := j + 2) (by omega)
       · apply endOnSide n
         · dsimp only [raw]
           (split_ifs <;> simp_all); omega
-        · simpa only [hj, if_true] using bad_at n (s := j) (by omega)
+        · simpa only [hj, ite_true] using bad_at n (s := j) (by omega)
       · dsimp only [raw]
         split_ifs <;> simp
       · dsimp only [raw]

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
 
 /-!
 # Exact whole-cut integration coordinates and fixed-parameter restriction
@@ -14,6 +16,8 @@ through the genuine fixed-edge decoder. Nothing is integrated over this
 parameter block. This module makes no claim that supplied parameters are
 the paper's prescribed anchors, or that the pre-cut singular factors agree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -144,7 +148,7 @@ def generalCutOutputFixedParameters (d : ℕ) (side : Bool)
 
 theorem measurable_generalCutOutputFixedParameters (d : ℕ) (side : Bool) :
     Measurable (generalCutOutputFixedParameters data wellFormed selection d side) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact measurable_pi_apply (generalCutOutputFixedEdge data wellFormed selection side edge)
 

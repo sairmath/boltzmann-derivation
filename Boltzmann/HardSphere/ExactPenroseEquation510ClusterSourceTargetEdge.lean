@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDeletedEdgeBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDeletedEdgeBridge
 
 /-!
 # Source-to-target deleted-edge transport of the canonical reconstruction
@@ -12,6 +14,8 @@ representative — coincide.
 
 Everything here is proved; no boundary is consumed.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

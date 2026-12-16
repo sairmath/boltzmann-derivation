@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
-import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
+module
+
+public import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
+public import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
 
 /-!
 # One original multilayer Gaussian and clock prefactor
@@ -25,6 +27,8 @@ Local energy and literal O slot-copy identities remain explicit, exactly
 as in the constructive multilayer input; no momentum premise is added.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

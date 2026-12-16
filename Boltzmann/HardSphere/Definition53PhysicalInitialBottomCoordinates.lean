@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.InteractionIndicators
-import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
-import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
+module
+
+public import Boltzmann.HardSphere.InteractionIndicators
+public import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+public import Boltzmann.Molecule.Definition73PhysicalInitialBottomCoordinates
 
 /-!
 # Actual Definition-5.3 physical initial and absolute bottom coordinates
@@ -21,6 +23,8 @@ This does not replace the pair-composed trajectory by a union trajectory,
 reverse the clock-transport sign, identify the separate printed input-sign
 formula, select a reduction measurably, or assert an almost-everywhere event.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

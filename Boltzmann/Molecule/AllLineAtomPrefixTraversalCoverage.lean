@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
-import Boltzmann.Molecule.AllLineAtomPrefixTraversal
+module
+
+public import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
+public import Boltzmann.Molecule.AllLineAtomPrefixTraversal
 
 /-!
 # Complete actual traversal fibers of every original prefix line
@@ -21,6 +23,8 @@ Parent acyclicity, bond orientation and arity supply those subsequent
 boundary obligations. No layer, lifespan, initial-link endpoint, omitted
 fixed-end preservation, history oracle or prescribed dynamics is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

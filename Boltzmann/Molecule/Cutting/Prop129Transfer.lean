@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Definition128
-import Boltzmann.Molecule.Cutting.GainBranches
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.Definition128
+public import Boltzmann.Molecule.Cutting.GainBranches
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Proposition 12.9(6)-(8): transferring Proposition 10.4 through refining
@@ -389,6 +391,8 @@ and `tr129ClauseEightRho`, the latter with its constant as a parameter.
     `RawIncidence.fcn_def128_fibersConnected`, so nothing there is left
     assumed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -1338,7 +1342,7 @@ theorem tr129card_bondNeighboursIn_le (M : RawIncidence)
       refine Finset.mem_image.mpr ⟨bond, ?_, ?_⟩
       · refine Finset.mem_filter.mpr ⟨Finset.mem_univ _, fun hcon => ?_⟩
         exact hcon.1 (Finset.mem_singleton.mpr hpar.symm)
-      · rw [if_pos hpar.symm]
+      · rw [ite_eq_left hpar.symm]
         exact hchi.symm
     · obtain ⟨bond, hpar, hchi⟩ :=
         (hbond.parent_iff_exists_bondEdge w a).mp hp
@@ -1346,8 +1350,8 @@ theorem tr129card_bondNeighboursIn_le (M : RawIncidence)
       · refine Finset.mem_filter.mpr ⟨Finset.mem_univ _, fun hcon => ?_⟩
         exact hcon.2 (Finset.mem_singleton.mpr hchi.symm)
       · by_cases hpa : hbond.parentAtom bond = a
-        · rw [if_pos hpa, ← hchi, hpar, hpa]
-        · rw [if_neg hpa]
+        · rw [ite_eq_left hpa, ← hchi, hpar, hpa]
+        · rw [ite_eq_right hpa]
           exact hpar.symm
   exact le_trans (Finset.card_le_card hsub)
     (le_trans Finset.card_image_le hmeet)
@@ -1776,7 +1780,7 @@ theorem tr129card_lostLines_le (mdata : MoleculeData) (h : mdata.WellFormed)
     · intro p hp
       have hex := hwit p hp
       dsimp only
-      rw [dif_pos hex]
+      rw [dite_eq_left hex]
       refine Finset.mem_coe.mpr ?_
       rw [mdata.incidence.tr129mem_bondNeighboursIn]
       obtain ⟨hw, hadj, _⟩ := hex.choose_spec
@@ -1785,7 +1789,7 @@ theorem tr129card_lostLines_le (mdata : MoleculeData) (h : mdata.WellFormed)
       have hexp := hwit p (Finset.mem_coe.mp hp)
       have hexq := hwit q (Finset.mem_coe.mp hq)
       dsimp only at hpq
-      rw [dif_pos hexp, dif_pos hexq] at hpq
+      rw [dite_eq_left hexp, dite_eq_left hexq] at hpq
       obtain ⟨hwp, _, xp, hxp, hsp⟩ := hexp.choose_spec
       obtain ⟨hwq, _, xq, hxq, hsq⟩ := hexq.choose_spec
       have heq : (⟨hexq.choose, hwq⟩ : mdata.incidence.AtomIn A) =

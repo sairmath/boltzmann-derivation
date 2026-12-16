@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
 
 /-!
 # Isolation of an actual union of lower components
@@ -15,6 +17,8 @@ between outside lower atoms are unchanged. Upper atoms on the same segments
 are included in the state comparison; their degrees are not asserted to be
 unchanged. No detached incidence or numerical gain is supplied or produced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

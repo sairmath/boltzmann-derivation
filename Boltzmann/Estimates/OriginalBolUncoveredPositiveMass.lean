@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.LatticeBallsCoverDimension
-import Mathlib.MeasureTheory.Measure.OpenPos
+module
+
+public import Boltzmann.Estimates.LatticeBallsCoverDimension
+public import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
 # Positive finite mass invisible to the original Euclidean Bol norm
@@ -26,6 +28,8 @@ finite-mass counterexample to norm domination. It neither changes project
 definitions nor claims to refute the source's main theorem or to supply
 data satisfying every other hypothesis of that theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

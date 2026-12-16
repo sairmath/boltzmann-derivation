@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalDichotomy
-import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalDichotomy
+public import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
 
 /-!
 # Equation (12.26) after replaying the actual Stage 4 preprocessing
@@ -10,6 +12,8 @@ hierarchy includes these costs. Original source D proves its actual 33B
 goodness; the small branch remains the alternative six-and-two argument.
 This theorem begins at the Stage 4 source, not before Stages 1–3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

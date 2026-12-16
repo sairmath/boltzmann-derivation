@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateInitialLinkData
-import Boltzmann.HardSphere.Equation588CandidateLinePathWellFormed
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateInitialLinkData
+public import Boltzmann.HardSphere.Equation588CandidateLinePathWellFormed
 
 /-!
 # Equation (5.88) candidate molecule data
@@ -15,6 +17,8 @@ labels still require the separate explicit label-kernel boundary.  Thus this
 module does not by itself prove equation (5.88) or a Definition 3.20
 representative statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

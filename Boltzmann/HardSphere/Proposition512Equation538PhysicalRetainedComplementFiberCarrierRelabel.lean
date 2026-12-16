@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
-import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalTailPermutation
+public import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
 
 /-!
 # Root-fixed carrier relabeling of strict equation-(5.26) fibers
@@ -27,6 +29,8 @@ Every result below is a pure carrier, quotient, or projection statement.
 In particular, no covariance of an individual equation-(5.26) retained
 operator is asserted or derived here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -78,7 +82,7 @@ theorem definition510Equation526RootFixedAmbientTailPermutation_symm
     simp [definition510Equation526RootFixedAmbientTailPermutation]
 
 @[simp]
-private theorem definition538CarrierOneBasedRootFixedAmbientTailPermutation_symm
+theorem definition538CarrierOneBasedRootFixedAmbientTailPermutation_symm
     (s n : ℕ) (tailPermutation : Equiv.Perm (Fin n)) :
     definition538CarrierOneBasedRootFixedAmbientTailPermutation s n tailPermutation.symm =
       (definition538CarrierOneBasedRootFixedAmbientTailPermutation
@@ -89,7 +93,7 @@ private theorem definition538CarrierOneBasedRootFixedAmbientTailPermutation_symm
   simp [definition538CarrierOneBasedRootFixedAmbientTailPermutation]
 
 @[simp]
-private theorem definition538CarrierNaturalRootFixedAmbientTailPermutation_symm
+theorem definition538CarrierNaturalRootFixedAmbientTailPermutation_symm
     (s n : ℕ) (tailPermutation : Equiv.Perm (Fin n)) :
     definition538CarrierNaturalRootFixedAmbientTailPermutation s n tailPermutation.symm =
       (definition538CarrierNaturalRootFixedAmbientTailPermutation

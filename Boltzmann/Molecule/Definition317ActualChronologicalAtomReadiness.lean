@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixAtomLayers
-import Boltzmann.Molecule.Governing
-import Mathlib.Data.Fin.Tuple.Take
+module
+
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixAtomLayers
+public import Boltzmann.Molecule.Governing
+public import Mathlib.Data.Fin.Tuple.Take
 
 /-!
 # Readiness at the actual original chronological collision indices
@@ -22,6 +24,8 @@ certificate, prefix oracle or acceptance hypothesis is added. The empty
 strict history at query zero is included. Full list-decoder correctness is
 a separate consumer of the per-index result proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

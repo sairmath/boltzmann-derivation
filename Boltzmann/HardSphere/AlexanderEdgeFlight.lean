@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTraversalEdgeSlots
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderTraversalEdgeSlots
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Intrinsic physical realization of a named edge
@@ -14,6 +16,8 @@ such a realization is unique. Existence is a separate construction, not
 a field of any replacement physical certificate. No physical collision
 bound, cardinality identification or source-atom enumeration is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

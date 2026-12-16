@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 
 /-!
 # The explicit page-62 rate for the bounded-width allocation threshold
@@ -22,6 +24,8 @@ conclusion still permits `s = 0`; a paper-facing caller must separately supply
 must separately provide `0 <= maxwellianA` and identify it with the actual
 Maxwellian bound required by Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

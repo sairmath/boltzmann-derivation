@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Contact covariance on genuine mixed-C/O component restrictions
@@ -23,6 +25,8 @@ presentation alignment, dynamics, chronology, or local-oracle premise is
 added. This is not an off-contact identification of the two fluxes, a
 global Jacobian, product-measure transport, or associated-integral theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -58,7 +62,7 @@ theorem definition73RegularContactStateSet_pullback_iff (testDiameter : ℝ) :
     simpa only [Equiv.apply_symm_apply] using
       restriction.atomKind_map (restriction.atomEquiv.symm atom)
   rw [← sameSet]
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq]
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq]
   rw [restriction.sourceAtomBranchPresentation_incomingPhasePair targetPresentation state,
     restriction.sourceAtomBranchPresentation_outgoingPhasePair targetPresentation state,
     ← sameKind]; rfl

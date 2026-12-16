@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73HistoricalClockProduct
+module
+
+public import Boltzmann.Molecule.Definition73HistoricalClockProduct
 
 /-!
 # Exact contact weight of the original selected O clock block
@@ -10,6 +12,8 @@ incoming pair admits strict incoming contact. Empty selections retain
 unit mass; failed contacts retain zero mass. This is regular-contact
 existence, not a physical chronology or prescribed-history indicator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem clockBlockKernel_mass_eq_indicator (selected : Finset (Fin M.atomCount))
   · rw [Set.indicator_of_mem contact]
     apply Finset.prod_eq_one
     intro position _
-    rw [overlapClockKernel_mass, if_pos (contact position)]
+    rw [overlapClockKernel_mass, ite_eq_left (contact position)]
   · rw [Set.indicator_of_notMem contact]
     have missing : ∃ position : selectedBefore selected count bound,
         ¬(let incoming := pastIncoming schedule hpath presentations bound position.val history
@@ -87,7 +91,7 @@ theorem clockBlockKernel_mass_eq_indicator (selected : Finset (Fin M.atomCount))
       exact not_forall.mp contact
     obtain ⟨position, absent⟩ := missing
     apply Finset.prod_eq_zero (Finset.mem_univ position)
-    rw [overlapClockKernel_mass, if_neg absent]
+    rw [overlapClockKernel_mass, ite_eq_right absent]
 
 /-- Measurability follows from the proved kernel mass formula, not an
 unjustified projection of a real-time existential set. -/

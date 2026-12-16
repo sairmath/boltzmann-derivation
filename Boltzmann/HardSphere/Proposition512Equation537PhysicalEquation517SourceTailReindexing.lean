@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPairTailFibers
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRetainedOperatorTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPairTailFibers
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRetainedOperatorTailReindexing
 
 /-!
 # Physical equation-(5.17) source in the equation-(5.37) tail coordinates
@@ -17,6 +19,8 @@ reindexed only by the Definition-5.11 class, the admissible tail subset, and
 the residual physical placement.  No integration, factorial collapse,
 covariance, or orbit averaging is performed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.PenroseExpansion
-import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
+module
+
+public import Boltzmann.Combinatorics.PenroseExpansion
+public import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
 
 /-!
 # Fixed Penrose-output coverage boundary around equation (5.79)
@@ -36,6 +38,8 @@ estimate.  In particular, the complete fixed summand of (5.79) is not
 claimed to be bounded by the ambient series without a separate retained-
 tensor bound.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

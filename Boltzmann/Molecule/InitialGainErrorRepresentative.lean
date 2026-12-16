@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialGainRepresentative
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.Molecule.InitialGainRepresentative
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # Initial gains in the actual bounded error family
@@ -9,6 +11,8 @@ strictly lower bottom-support condition gains the author-approved isolated
 vertex alternative. These predicates are consumed by the actual Section 5
 error splice; an empty gain recovers the existing exact error family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

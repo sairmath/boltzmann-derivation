@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalMiddleLift
-import Boltzmann.Molecule.Definition93OutgoingOriginalSingletonSource
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
-import Boltzmann.Molecule.Definition814TerminalCutSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalMiddleLift
+public import Boltzmann.Molecule.Definition93OutgoingOriginalSingletonSource
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
+public import Boltzmann.Molecule.Definition814TerminalCutSchedule
 
 /-!
 # Original outgoing source through the actual free F source
@@ -23,6 +25,8 @@ source equality, first-phase alignment, product test or atom-kind premise
 is added. This unscaled identity does not assert a physical indicator,
 every arbitrary cut pair's original image, or a general P9.3 gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

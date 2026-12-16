@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RootBoundaryConvention
-import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryConvention
+public import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
 
 /-!
 # The actual one-fixed-root prefactor in (14.2)
@@ -11,6 +13,8 @@ paper's actual root-boundary construction, without a tree, regularity or
 positive-diameter assumption. It is the scalar part of the physical
 leading and subleading integral identification used in Proposition 6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

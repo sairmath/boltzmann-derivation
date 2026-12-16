@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerActual
-import Boltzmann.Molecule.Cutting.ToyCutLinkData
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerActual
+public import Boltzmann.Molecule.Cutting.ToyCutLinkData
 
 /-!
 # All original initial links on the actual complete cut
@@ -10,6 +12,8 @@ bottom ends, including empty ends and pairs between the two cut parts. These
 are the global inherited links; a component restriction's internal links do
 not replace this global pair data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

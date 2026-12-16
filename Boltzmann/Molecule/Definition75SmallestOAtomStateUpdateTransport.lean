@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75SmallestOAtomRetainedKernelTransport
+module
+
+public import Boltzmann.Molecule.Definition75SmallestOAtomRetainedKernelTransport
 
 /-!
 # Proposition 7.5: retained all-edge state updates commute with deletion
@@ -12,6 +14,8 @@ coordinate. The raw regular-contact state-update kernels therefore commute
 with the measurable projection. No fixed-state kernel, global schedule or
 physical trajectory identity is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

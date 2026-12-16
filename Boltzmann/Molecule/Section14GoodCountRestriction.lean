@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Actual cluster good counts survive further support restrictions
@@ -7,6 +9,8 @@ Choice 2 reads each native cluster on an image of original contact states
 and later intersects all cluster subcases. Definition 9.4 witnesses remain
 valid under these restrictions, with the same earlier component list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5CanonicalRelabelPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalRelabelPaperWeight
 
 /-!
 # Actual raw geometric operators under ambient relabeling
@@ -7,6 +9,8 @@ The exact geometric-update covariance gives a bijection of all raw fibers.
 The proved forward null-image law removes the weight exceptional set from
 all target fibers at once. The output conull set precedes every density.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

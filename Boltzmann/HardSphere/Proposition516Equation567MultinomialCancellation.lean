@@ -1,6 +1,8 @@
-import Mathlib.Data.Nat.Choose.Multinomial
-import Mathlib.Data.Real.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!
 # The exact multinomial cancellation in equation (5.67)
@@ -17,6 +19,8 @@ Definition-5.14 residual/single decomposition.  It does not count molecule
 orbits, establish the relabeling invariance used in (5.65)--(5.66), exchange
 infinite sums, or claim equation (5.61) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

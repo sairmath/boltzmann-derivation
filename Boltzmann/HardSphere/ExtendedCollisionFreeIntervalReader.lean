@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ModifiedDynamics
-import Boltzmann.HardSphere.FreeFlightVirtualPhase
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamics
+public import Boltzmann.HardSphere.FreeFlightVirtualPhase
 
 /-!
 # Full physical phase propagation between actual collisions
@@ -23,6 +25,8 @@ reduction, finite-history, separation, Alexander, measurability or flow
 existence assumption. The outgoing-limit premise belongs only to this
 pointwise helper; deriving that tuple from an actual event is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

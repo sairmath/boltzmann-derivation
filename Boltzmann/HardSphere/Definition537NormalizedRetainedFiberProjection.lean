@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition537NormalizedTailSubsetTransport
-import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
+module
+
+public import Boltzmann.HardSphere.Definition537NormalizedTailSubsetTransport
+public import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailFibers
 
 /-!
 # The normalized class over the retained projection
@@ -35,6 +37,8 @@ What is still missing: pointwise covariance of the source tail term under the
 relabeling, which is the genuine Definition-5.7(2c) content.  The aggregate
 covariance hypothesis `subset_eq_normalized` is untouched.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

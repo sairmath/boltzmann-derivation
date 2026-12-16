@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualPrefixRetainedWitnessTransport
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCost
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualPrefixRetainedWitnessTransport
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCost
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
 
 /-!
 # Actual native E witnesses use the original witness fee
@@ -13,6 +15,8 @@ native first-hit classifier therefore uses no more cases than the original
 classifier at the SAME original corrected-rho threshold. This supplies a
 fee transport; it does not assert survival of an original chosen witness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

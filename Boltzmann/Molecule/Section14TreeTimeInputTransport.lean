@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14CanonicalInputTransport
+module
+
+public import Boltzmann.Molecule.Section14CanonicalInputTransport
 
 /-! # Proposition 14.4: the whole original time-truncated input respects original isomorphisms -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -31,10 +35,14 @@ theorem MoleculeData.measurable_section14TreeTimeInput {d : ℕ} (data : Molecul
         (Prod.snd : Definition73AllEdgeRealAssociatedVariables d data.incidence → Definition73RealAtomTimes data.incidence)))
       (measurable_const : Measurable (fun _ : Definition73AllEdgeRealAssociatedVariables d data.incidence => time))) using 1
     ext state
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
   unfold MoleculeData.section14TreeTimeInput
-  apply Measurable.ite (((measurableSet_definition73RealAssociatedTimeDomain data.layers tau).preimage measurable_snd).inter cutoff)
+  refine Measurable.ite (p := fun state : Definition73AllEdgeRealAssociatedVariables d data.incidence =>
+      state.2 ∈ definition73RealAssociatedTimeDomain data.layers tau ∧ ∀ atom, state.2 atom < time)
+    ?_ ?_ ?_
+  · exact ((measurableSet_definition73RealAssociatedTimeDomain data.layers tau).preimage
+      measurable_snd).inter cutoff
   · apply Finset.measurable_prod
     intro edge _
     exact measurable.comp ((measurable_pi_apply edge.val).comp measurable_fst)

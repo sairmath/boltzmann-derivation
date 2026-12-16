@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoPhaseInvariant
 
 /-!
 # Isolation of an actual current lower component
@@ -14,6 +16,8 @@ These are structural bridges for component-local cutting. They neither
 detach the lower carrier nor identify its whole-state degrees with degrees
 in a different raw incidence, and do not assert Lemma 13.4's boundary charge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

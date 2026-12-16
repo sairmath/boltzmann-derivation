@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TerminalTest
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
 
 /-!
 # Earlier witness variables are constant along the current Section 14 fiber
@@ -9,6 +11,8 @@ keeps every earlier terminal's complete phase/time state unchanged.
 Thus an earlier free-port position is an external center for the current
 Three estimate, with no conditioning or new source law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

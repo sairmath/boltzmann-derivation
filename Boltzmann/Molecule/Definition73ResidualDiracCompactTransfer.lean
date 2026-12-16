@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ResidualDiracJointCompactIntegral
-import Boltzmann.Molecule.Definition73ResidualDiracCoordinateTopology
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracJointCompactIntegral
+public import Boltzmann.Molecule.Definition73ResidualDiracCoordinateTopology
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 
 /-!
 # Compact residual-Dirac tests in the original associated coordinates
@@ -25,6 +27,8 @@ All real diameters, natural dimensions, empty carriers, and complete real
 atom times remain. Fullness is used only for the original star-edge chart.
 No unrestricted Delta, time-window, or physical-indicator identity is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

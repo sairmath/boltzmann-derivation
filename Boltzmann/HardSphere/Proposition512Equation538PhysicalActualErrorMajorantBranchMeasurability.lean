@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorMajorantMarginalMeasurability
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedPostL1Adapter
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorMajorantMarginalMeasurability
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedPostL1Adapter
 
 /-!
 # The majorant measurability input as a finite family of branch conditions
@@ -27,6 +29,8 @@ measurable structure on the Definition-5.3 truncated molecule events and no
 measurability field on any Definition-5.7 linear operator, so branch
 measurability cannot be derived and remains an explicit named hypothesis.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -94,7 +98,7 @@ theorem
         (majorants M support k
           (realizedSupport M support k)).supportedMajorant := by
     rw [definition536Equation517PhysicalActualErrorPaperRootZeroExtendedMajorant,
-      dif_pos (realizedSupport M support k)]
+      dite_eq_left (realizedSupport M support k)]
   rw [←
     Definition538Equation517PhysicalActualErrorPaperRootZeroExtendedNormalizedTailBoundary.zeroExtendedMajorant_eq_sectorPhysicalMajorant
       realizedSupport fullFlow M support k, zero_eq]

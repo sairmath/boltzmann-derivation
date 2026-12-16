@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderFiniteTrajectory
+module
+
+public import Boltzmann.HardSphere.AlexanderFiniteTrajectory
 
 /-!
 # Finite collision-chain construction with an exact signed clock
@@ -8,6 +10,8 @@ time of the first real event minus one, a SIGNED real number. In particular,
 an original event at zero has synthetic time one and clock offset minus one.
 All event vertices, incoming velocities, pairs and oriented normals are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ theorem exists_physicalCollisionChain_with_clock {N d : ℕ} {ε : ℝ}
     by_cases hk0 : k = 0
     · simp [duration, hk0]
     · by_cases hkn : k < n
-      · simp only [duration, if_neg hk0, if_pos hkn]
+      · simp only [duration, ite_eq_right hk0, ite_eq_left hkn]
         exact hgap (k - 1) (by omega)
       · simp [duration, hk0, hkn]
   have hstep (k : ℕ) (hk : k ≤ n) :
@@ -75,7 +79,7 @@ theorem exists_physicalCollisionChain_with_clock {N d : ℕ} {ε : ℝ}
           rw [← hksucc]
           exact hpos (k - 1) hkpred
         rw [hpos k hkn, hpk, hvel k hkn]
-        simp only [duration, if_neg hk0, if_pos hkn]
+        simp only [duration, ite_eq_right hk0, ite_eq_left hkn]
         simpa only [hksucc] using hflight (k - 1) (by omega)
       · have he : k = n := by omega
         subst k
@@ -113,7 +117,7 @@ theorem exists_physicalCollisionChain_with_clock {N d : ℕ} {ε : ℝ}
         rw [PhysicalFiniteTrajectory.knotTime, Finset.sum_range_succ]
         change p.knotTime (k + 1) + duration (k + 1) = _
         simp only [duration, Nat.add_eq_zero_iff, Nat.one_ne_zero, and_false,
-          if_false, if_pos hk, Nat.add_sub_cancel_right]
+          ite_false, ite_eq_left hk, Nat.add_sub_cancel_right]
         rw [gap_eq k hk]
       rw [recurrence]
       linarith

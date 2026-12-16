@@ -1,6 +1,8 @@
-import Boltzmann.Main.SpatialLipschitzRepresentative
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
-import Mathlib.Topology.Bases
+module
+
+public import Boltzmann.Main.SpatialLipschitzRepresentative
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+public import Mathlib.Topology.Bases
 
 /-!
 # One spatial full-measure event for all admitted characteristic times
@@ -24,6 +26,8 @@ at every time. It does not select a time-joint representative, identify
 original exceptional spatial values, or assert a new pointwise equation
 or ordinary Bol-norm propagation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ theorem theoremOneClassical_ae_velocity_ae_spatial_pair_forall_time_characterist
         Real.exp (theoremOneDecreasingWeight beta T s.1 * ‖v‖ ^ 2)) := by
       unfold theoremOneDecreasingWeight
       fun_prop
-    exact hweight.mul (solution.equation.characteristic_continuousOn (x, v)).restrict
+    exact hweight.mul (solution.equation.characteristic_continuousOn (x, v)).domRestrict
   let q : ℕ → I := TopologicalSpace.denseSeq I
   have hq : DenseRange q := TopologicalSpace.denseRange_denseSeq I
   have hall : ∀ᵐ v : Boltzmann.Velocity d ∂volume,

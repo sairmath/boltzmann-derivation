@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualOneFixedTopSource
+module
+
+public import Boltzmann.Molecule.ActualOneFixedTopSource
 
 /-!
 # The original slot-one fixed-top source for a sole O atom
@@ -15,6 +17,8 @@ volume. No presentation replacement, physical-event identity, contact,
 positive diameter/dimension, fixed-parameter AE or integral-equality premise
 is used. The physical signed-row event producer remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

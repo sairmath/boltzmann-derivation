@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73PrintedPhaseShear
-import Boltzmann.Molecule.Definition73PrintedLocalDifferentiability
+module
+
+public import Boltzmann.Molecule.Definition73PrintedPhaseShear
+public import Boltzmann.Molecule.Definition73PrintedLocalDifferentiability
 
 /-!
 # The actual local printed phase-and-radius Jacobian
@@ -25,6 +27,8 @@ Jacobian theorem, not an identification of a global Delta product, a
 grazing-null assertion, or a replacement of a singular prefix measure by
 incoming-position volume.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

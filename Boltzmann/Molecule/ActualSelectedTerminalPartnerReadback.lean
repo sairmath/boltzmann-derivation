@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSelectedParameterCoordinates
-import Boltzmann.Molecule.ActualSelectedSpineTerminalMap
-import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+module
+
+public import Boltzmann.Molecule.ActualSelectedParameterCoordinates
+public import Boltzmann.Molecule.ActualSelectedSpineTerminalMap
+public import Boltzmann.Molecule.ActualSelectedTerminalPartnerHead
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
 
 /-!
 # Finite SAME-factory terminal partner readback
@@ -17,6 +19,8 @@ The selected head uses C2346 with the SAME IncomingWitness. All original
 dimensions, radii, clocks and empty terminal components are retained.
 No source-AE, new graph, measure identity or Y support is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -258,7 +262,7 @@ theorem terminal_F_eq_parameterCoordinates_of_regular
     refine ⟨atom t, p t, side t, ?_, ?_⟩
     · rw [← (slots t).1]
       exact ((terminalData tree t.val).incidence.mem_fixedEndEdges (H t).val).mp (H t).property
-    · simp only [values, dif_pos selected]
+    · simp only [values, dite_eq_left selected]
       exact congrArg (fun edge => (state.2 original,
         ((terminalState tree d (definition73RestrictFixedPhase d data.incidence state.1)
           (definition73RestrictStarPhase d data.incidence state.1, state.2) t.val).1 edge).2))
@@ -275,7 +279,7 @@ theorem terminal_F_eq_parameterCoordinates_of_regular
         (definition73RestrictStarPhase d data.incidence state.1, state.2) terminal.val).1
         (F terminal).val).2 := by
     dsimp only [values]
-    rw [dif_pos ((selectedAtomTerminalEquiv mask).symm terminal).property]
+    rw [dite_eq_left ((selectedAtomTerminalEquiv mask).symm terminal).property]
     change ((terminalState tree d (definition73RestrictFixedPhase d data.incidence state.1)
       (definition73RestrictStarPhase d data.incidence state.1, state.2)
       ((selectedAtomTerminalEquiv mask) ((selectedAtomTerminalEquiv mask).symm terminal)).val).1

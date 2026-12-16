@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
-import Boltzmann.Molecule.Cutting.ToyTrajectoryReaders
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
+public import Boltzmann.Molecule.Cutting.ToyTrajectoryReaders
 
 /-!
 # Identical original readers on the exact original particle carrier
@@ -11,6 +13,8 @@ preserves each original edge phase, while the existing event-time identity
 preserves each atom time. This is equality of the actual readers, with no
 cardinality correspondence or new choice of phase data.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

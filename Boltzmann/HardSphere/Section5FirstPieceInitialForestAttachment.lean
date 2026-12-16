@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588InitialForestRealizationCharacterization
-import Boltzmann.HardSphere.ExactDefinition57Definition320ErrorFBaseBridge
+module
+
+public import Boltzmann.HardSphere.Equation588InitialForestRealizationCharacterization
+public import Boltzmann.HardSphere.ExactDefinition57Definition320ErrorFBaseBridge
 
 /-!
 # Attaching the literal initial forest to an actual first-layer piece
@@ -11,6 +13,8 @@ endpoint map.  It keeps every atom, edge, port, particle line, label and
 lifespan.  It does not identify the old and new complete molecule classes:
 their link carriers generally have different cardinalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

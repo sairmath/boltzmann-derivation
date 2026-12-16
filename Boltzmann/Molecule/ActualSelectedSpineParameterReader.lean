@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # Actual selected time and partner-velocity readers
@@ -14,6 +16,8 @@ including its ordered-or-swapped branch. The tail remains the reader of
 the actual free output of restoration. No unsupported arbitrary-state
 tail readback or finite weighted support assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -80,7 +84,7 @@ instance measurableEqParameters (mask : Mask spine) (d : ℕ) :
           ((ℝ × Velocity d) × Parameters next d) ×
             ((ℝ × Velocity d) × Parameters next d) => point.1.2))
         measurable_snd.snd
-      simpa only [Set.diagonal, Prod.ext_iff, Set.setOf_and] using head.inter tail
+      simpa only [Set.diagonal, Prod.ext_iff, Set.ofPred_and] using head.inter tail
   | sameSideTwo _ _ _ _ _ next ih => exact ih
   | mixedTwo _ _ _ _ _ _ _ _ _ _ next ih => exact ih
 

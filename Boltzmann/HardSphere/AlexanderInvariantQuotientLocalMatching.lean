@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderInvariantQuotientFlow
-import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
+module
+
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientFlow
+public import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
 
 /-!
 # Actual local matching coordinates for the invariant quotient action
@@ -25,6 +27,8 @@ action, smoothness of the action, or original existence for arbitrary
 points outside the actual invariant carrier. Simultaneous disjoint
 contacts and the incoming phase at every collision remain unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -165,7 +169,7 @@ theorem continuousOn_alexanderInvariantQuotientRealTimeEquiv_matchingChart
   have restricted : Continuous (fun p : B =>
       alexanderInvariantQuotientRealTimeEquiv hε p.1.1 p.1.2) :=
     ambient.subtype_mk (fun p => (alexanderInvariantQuotientRealTimeEquiv hε p.1.1 p.1.2).property)
-  exact continuousOn_iff_continuous_restrict.mpr restricted
+  exact continuousOn_iff_continuous_domRestrict.mpr restricted
 
 /-- Every point of the actual invariant quotient image has a genuine
 open matching neighborhood and a positive time interval on which the

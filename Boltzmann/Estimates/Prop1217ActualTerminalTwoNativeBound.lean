@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
-import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyTerminalShapes
+public import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 
 /-!
 # Actual native Two kernels at every terminal of the same tree
@@ -11,6 +13,8 @@ therefore belong to that SAME terminal. This is a local terminal law;
 whole-source mixed composition and arbitrary Borel sharp tests are not
 asserted. The original-tally shape producer supplies the shape branch.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

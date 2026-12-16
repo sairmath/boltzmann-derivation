@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathLocalPieces
-import Boltzmann.Molecule.Cutting.ToyPathDisjointForest
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathLocalPieces
+public import Boltzmann.Molecule.Cutting.ToyPathDisjointForest
 
 /-!
 # Exact F-membership of the native local path pieces
@@ -14,6 +16,8 @@ representative predicate. The same original total-line cap `2*m+4 <= Lambda`
 is explicit; no union F-certificate or per-cluster numerical conclusion is
 assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

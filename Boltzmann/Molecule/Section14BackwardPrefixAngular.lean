@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14BackwardPairAngular
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
-import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
+module
+
+public import Boltzmann.Molecule.Section14BackwardPairAngular
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+public import Boltzmann.Molecule.Definition93ActualReverseLivePairIntegral
 
 /-!
 # Section 14: an actual mixed-kind backward-prefix angular step
@@ -13,6 +15,8 @@ kernel at the recovered original two-line update. All ordered output,
 signed clock and spectator coordinates survive in the same joint test.
 This is valid at every index, not just a singleton or terminal C atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

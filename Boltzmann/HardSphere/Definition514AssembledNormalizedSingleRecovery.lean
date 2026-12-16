@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentPhysicalRecovery
-import Boltzmann.HardSphere.Definition514AssembledSingleComponentFiber
-import Boltzmann.HardSphere.Definition514SingleComponentExactT
+module
+
+public import Boltzmann.HardSphere.Definition514FiniteAssemblyComponentPhysicalRecovery
+public import Boltzmann.HardSphere.Definition514AssembledSingleComponentFiber
+public import Boltzmann.HardSphere.Definition514SingleComponentExactT
 
 /-!
 # Actual normalized single-component recovery in the finite assembly
@@ -21,6 +23,8 @@ fiber, recovery-isomorphism or component-order compatibility premise is
 added.  This supplies the actual single decoder field, not the entire
 reconstruction or equation (5.61).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

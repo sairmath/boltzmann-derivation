@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFixedTopOExternalPositionEventGain
-import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+module
+
+public import Boltzmann.Estimates.ActualFixedTopOExternalPositionEventGain
+public import Boltzmann.Estimates.ActualOneFixedTopLayerBound
 
 /-!
 # Literal O external-position weights on the actual fixed-TOP0 source
@@ -31,6 +33,8 @@ source or ambient-AE trace premise is supplied. This covers legal O
 external weights, not an excluded edge, an own-norm/profile identity,
 arbitrary physical input or full Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

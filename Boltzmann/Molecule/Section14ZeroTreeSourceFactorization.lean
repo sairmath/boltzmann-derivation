@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14ActualBranchOriginalSource
-import Boltzmann.Molecule.Section14NativeBinaryClockDomain
-import Boltzmann.Molecule.Section14OriginalRootSurfaceSource
+module
+
+public import Boltzmann.Molecule.Section14ActualBranchOriginalSource
+public import Boltzmann.Molecule.Section14NativeBinaryClockDomain
+public import Boltzmann.Molecule.Section14OriginalRootSurfaceSource
 
 /-! # Proposition 14.4: whole original source at its actual binary split -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,17 +104,17 @@ theorem section14ZeroTreeInputSource_root_branches
         branchFlux slot * (if branchDomain slot then branchInput slot else 0) :=
       M.section14OriginalBranchSource_eq_original uniqueRoot connected hasAtom allDescendants rhoZero schedule presentations
         singleLayer slot tau (clocks (R)) rootMember.2.1.le input updated parameters
-    rw [if_pos rootMember, branches 0, branches 1]
+    rw [ite_eq_left rootMember, branches 0, branches 1]
     by_cases firstMember : branchDomain 0
     · by_cases secondMember : branchDomain 1
-      · rw [if_pos (domain.mpr ⟨rootMember, firstMember, secondMember⟩), if_pos firstMember, if_pos secondMember]
+      · rw [ite_eq_left (domain.mpr ⟨rootMember, firstMember, secondMember⟩), ite_eq_left firstMember, ite_eq_left secondMember]
         exact weighted.trans (mul_assoc _ _ _)
       · have missing : ¬ fullDomain := fun member => secondMember (domain.mp member).2.2
-        simp only [if_neg missing, if_pos firstMember, if_neg secondMember, mul_zero]
+        simp only [ite_eq_right missing, ite_eq_left firstMember, ite_eq_right secondMember, mul_zero]
     · have missing : ¬ fullDomain := fun member => firstMember (domain.mp member).2.1
-      simp only [if_neg missing, if_neg firstMember, mul_zero, zero_mul]
+      simp only [ite_eq_right missing, ite_eq_right firstMember, mul_zero, zero_mul]
   · have missing : ¬ fullDomain := fun member => rootMember (domain.mp member).1
-    simp only [if_neg missing, if_neg rootMember, mul_zero]
+    simp only [ite_eq_right missing, ite_eq_right rootMember, mul_zero]
 
 end
 end Boltzmann.Molecule.LabeledMolecule

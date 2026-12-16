@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOriginalSourceNativeCopies
-import Boltzmann.Molecule.ActualSelectedSingletonSlots
+module
+
+public import Boltzmann.Molecule.ActualOriginalSourceNativeCopies
+public import Boltzmann.Molecule.ActualSelectedSingletonSlots
 
 /-!
 # The remaining actual `{3}` STARs read owned or untouched coordinates
@@ -21,6 +23,8 @@ integrated, or that signed-clock Lebesgue volume equals radial contact law.
 The native contact/flux pairing and its common profile limit remain separate.
 Ignored draft; ROOT alone compiles and promotes it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

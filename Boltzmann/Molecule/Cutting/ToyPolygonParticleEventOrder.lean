@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonParticleEvents
-import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
-import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonParticleEvents
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
+public import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
 
 /-!
 # Original incident polygon atoms and their chronological event order
@@ -11,6 +13,8 @@ each internal rank meets every group, at its literal right or left
 neighboring atom. The actual perturbed times retain the strict order of
 the four original groups on one common small perturbation interval.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

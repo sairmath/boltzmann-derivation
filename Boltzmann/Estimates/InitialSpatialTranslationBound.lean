@@ -1,6 +1,8 @@
-import Boltzmann.Statistical.TheoremOneInitialRegularity
-import Boltzmann.Estimates.BolToL1
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Boltzmann.Statistical.TheoremOneInitialRegularity
+public import Boltzmann.Estimates.BolToL1
+public import Mathlib.Analysis.Calculus.MeanValue
 
 /-!
 # Initial spatial translation bounds from the actual joint gradient hypothesis
@@ -17,6 +19,8 @@ is used when no sign assumption on B0 is supplied. The final ENNReal
 bound uses exactly ofReal B0, including this same truncation convention.
 This is an initial-data estimate, not a propagation theorem or (A.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

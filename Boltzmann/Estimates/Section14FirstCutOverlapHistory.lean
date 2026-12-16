@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
-import Boltzmann.Molecule.Definition73BackwardPrefixJoint
-import Boltzmann.Molecule.Definition73OverlapClockKernel
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFixedLineEmbedding
+public import Boltzmann.Molecule.Definition73BackwardPrefixJoint
+public import Boltzmann.Molecule.Definition73OverlapClockKernel
 
 /-!
 # Original O clocks in the actual first-cut remainder history
@@ -15,6 +17,8 @@ in the native source for 14.28; it is not the whole cut source identity.
 No phase-volume almost-everywhere identity is restricted to a copied slice.
 Zero fibers, all earlier phases and clocks, and spectator lines are retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

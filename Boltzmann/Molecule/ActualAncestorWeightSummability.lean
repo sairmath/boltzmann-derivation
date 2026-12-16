@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Parent
-import Mathlib.Analysis.PSeries
-import Mathlib.Tactic.NormNum
+module
+
+public import Boltzmann.Molecule.Parent
+public import Mathlib.Analysis.PSeries
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Actual ancestor weights in the binary-tree estimate
@@ -23,6 +25,8 @@ molecule. No tree enumeration, forest decomposition, time-domain volume,
 energy telescoping, or complete Proposition 9.8 is proved here.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

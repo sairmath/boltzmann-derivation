@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualInternalCopyRoute
-import Boltzmann.Molecule.Definition814AllCSegmentSingleton
-import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
-import Boltzmann.Molecule.Definition83GeneralCutRegular
-import Boltzmann.Molecule.Cutting.Prop125Choice3
+module
+
+public import Boltzmann.Molecule.ActualInternalCopyRoute
+public import Boltzmann.Molecule.Definition814AllCSegmentSingleton
+public import Boltzmann.Molecule.Definition83GeneralCutInheritedEnds
+public import Boltzmann.Molecule.Definition83GeneralCutRegular
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
 
 /-!
 # The first actual cut's fixed bottom inputs are internal O copies
@@ -17,6 +19,8 @@ No all-C restriction is used. This file proves geometry, not a conditional
 measure identity or chapter closure. In particular it does not replace a
 volume integral by a pointwise contact readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -163,7 +167,7 @@ theorem first_cut_fixed_bottom_inherited_or_internal
           (orderedOriginalBondPortEquiv hp (canonicalOriginalSegment hp edgeClass.val)
             (Incidence.fixedCopyPort (affectedSelectedIndices hp ha S edgeClass)
               (affectedSelectedIndices_nonempty hp ha S edgeClass) copy)).val = .top := by
-        rw [portRead.2, if_neg notBelow]
+        rw [portRead.2, ite_eq_right notBelow]
       have top : (Whole).IsTopEnd (blocks.symm (Sum.inr ⟨edgeClass, copy⟩)).val := by
         apply ((Whole).isEndOnSide_iff .top _).mpr
         refine ⟨?_, Or.inr ⟨_, ?_, side⟩⟩

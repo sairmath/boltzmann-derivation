@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Definition93OriginalAnchoredFiniteDispatch
-import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Estimates.Definition93OriginalAnchoredFiniteDispatch
+public import Boltzmann.Molecule.Definition93OriginalOrientedFixedPresentation
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAEdgeCount
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # Native signed RN gain from the actual whole {33A} hypotheses
@@ -30,6 +32,8 @@ unrestricted physical Delta, prove a bound at every prescribed fiber,
 restrict ambient input AE facts to a singular measure, or close all of
 Proposition9.3/9.7/Section6. The other two cases of P9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

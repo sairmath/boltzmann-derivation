@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.DisjointUnionPhysicalCanonicalRecovery
-import Boltzmann.Molecule.ComponentRestrictionTargetIso
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Molecule.DisjointUnionPhysicalCanonicalRecovery
+public import Boltzmann.Molecule.ComponentRestrictionTargetIso
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # The literal retained summand as an actual restriction of its glued base
@@ -11,6 +13,8 @@ with original edge and line decoders equal to the coproduct injections.
 This lets the physical Penrose extension theorem use the retained forest
 directly when constructing the complement fiber in (5.30).
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

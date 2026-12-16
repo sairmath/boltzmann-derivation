@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeFixedBoundary
-import Boltzmann.Molecule.Definition73SharedBondStateUpdate
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeFixedBoundary
+public import Boltzmann.Molecule.Definition73SharedBondStateUpdate
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Literal fixed-port anchoring for a whole {33} molecule
@@ -21,6 +23,8 @@ No unique-bond, no-empty, seven-edge, atom-kind, orientation, source-law,
 measure or analytic premise is introduced. This is a concrete choice of
 literal port coordinates, not a claim of source equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -157,17 +161,17 @@ theorem exists_anchored_original_fixed_ports
       (if M.portSide firstPort = .bottom then (presentations first).bottomEdgeAtSlot 0
         else (presentations first).topEdgeAtSlot 0) = M.portEdge firstPort := by
     by_cases onBottom : M.portSide firstPort = .bottom
-    · rw [if_pos onBottom] at firstRead ⊢
+    · rw [ite_eq_left onBottom] at firstRead ⊢
       exact congrArg M.portEdge firstRead
-    · rw [if_neg onBottom] at firstRead ⊢
+    · rw [ite_eq_right onBottom] at firstRead ⊢
       exact congrArg M.portEdge firstRead
   have secondEdge :
       (if M.portSide secondPort = .bottom then (presentations second).bottomEdgeAtSlot 1
         else (presentations second).topEdgeAtSlot 1) = M.portEdge secondPort := by
     by_cases onBottom : M.portSide secondPort = .bottom
-    · rw [if_pos onBottom] at secondRead ⊢
+    · rw [ite_eq_left onBottom] at secondRead ⊢
       exact congrArg M.portEdge secondRead
-    · rw [if_neg onBottom] at secondRead ⊢
+    · rw [ite_eq_right onBottom] at secondRead ⊢
       exact congrArg M.portEdge secondRead
   refine ⟨first, second, different, exhaustive, M.portSide firstPort, M.portSide secondPort,
     firstPort, secondPort, presentations, firstAtom, secondAtom, rfl, rfl,

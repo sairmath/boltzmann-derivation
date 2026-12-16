@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerForest
-import Boltzmann.Molecule.Cutting.ToyBasic
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerForest
+public import Boltzmann.Molecule.Cutting.ToyBasic
 
 /-!
 # Section 11.6: extracting a distinct exit bond from an actual path
@@ -9,6 +11,8 @@ Proposition 11.24 (printed page 123). The input path retains each literal bond
 identity and avoids the entry bond. The exit and the path connecting its
 lower endpoint to the entry endpoint are constructed by path induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativeContactSurfaceOutput
-import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
+module
+
+public import Boltzmann.Molecule.Definition73NativeContactSurfaceOutput
+public import Boltzmann.Molecule.Definition73SlotZeroOutputJoint
 
 /-!
 # The whole original contact joint in actual output coordinates
@@ -15,6 +17,8 @@ the output variable, by the proved actual collision algebra, including
 the harmless zero-displacement totalization. No fixed-bottom conditioning
 or source/alignment law is postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

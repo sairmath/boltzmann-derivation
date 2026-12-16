@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualBrokenClosePartnerGood
-import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
+module
+
+public import Boltzmann.Estimates.Prop1217ActualBrokenClosePartnerGood
+public import Boltzmann.Estimates.Prop1217ActualOriginalForestUpShapes
 
 /-!
 # Actual forest UP gives physical goodness for close partners
@@ -9,6 +11,8 @@ original partner either survives into that tail or supplies its true prior
 cut in the SAME full tally. Regular contact transports positions to live
 ports, with the original D and initialLink unchanged in both branches.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

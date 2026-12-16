@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ModifiedDynamicsAEPiecewiseLiouville
-import Boltzmann.HardSphere.ContactBoundaryNull
-import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49
+module
+
+public import Boltzmann.HardSphere.ModifiedDynamicsAEPiecewiseLiouville
+public import Boltzmann.HardSphere.ContactBoundaryNull
+public import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49
 
 /-!
 # Equation (4.9) from the paper's support hypothesis
@@ -22,6 +24,8 @@ the original side it is the measure preservation of the hard-sphere flow.
 
 With both congruences, support in the paper's domain suffices.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

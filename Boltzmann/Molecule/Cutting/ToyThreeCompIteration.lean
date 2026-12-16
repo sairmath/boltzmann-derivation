@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompLoopGain
-import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompLoopGain
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPartition
 
 /-!
 # Section 11: complete 3COMPUP upper execution
@@ -8,6 +10,8 @@ The complete source algorithm iterates its proved loops by the number of
 remaining atoms. The potential telescopes along those actual survivor sets;
 its gain is counted on the same ordered elementary cut list.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

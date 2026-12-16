@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteTally
-import Boltzmann.Estimates.Prop1215OptionTwoNumericSourceCost
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualCompleteTally
+public import Boltzmann.Estimates.Prop1215OptionTwoNumericSourceCost
 
 /-!
 # Original numerical Four bound for one complete actual Option 2 tally
@@ -9,6 +11,8 @@ Its three source charges are bounded by 30 C5^-1 rhoThird, giving the
 printed 100 C5^-1 rhoThird + G budget as well, without any native cost or
 complete tally assumption. Original-V shapes and physical gain are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

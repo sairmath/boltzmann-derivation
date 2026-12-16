@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75AtomKindRetag
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.Definition75AtomKindRetag
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # Proposition 14.2: the actual kind-changing involution
@@ -12,6 +14,8 @@ change of overlap count are proved here. The integral identity and the
 cancellation over the original molecule classes are separate obligations;
 this structural module does not claim the complete Proposition 14.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

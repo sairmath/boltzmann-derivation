@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExtendedReductionOpenGapExclusion
-import Boltzmann.Molecule.ActualCollisionOpenGapGate
+module
+
+public import Boltzmann.HardSphere.ExtendedReductionOpenGapExclusion
+public import Boltzmann.Molecule.ActualCollisionOpenGapGate
 
 /-!
 # Actual E-frontiers satisfy the literal open-gap contact gate
@@ -26,6 +28,8 @@ reversed open gap is harmless. This is a necessary actual-frontier constraint,
 not a converse realization theorem, source-flow existence, E/O comparison,
 selected-flow uniqueness, or measurable/disjoint chronological partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

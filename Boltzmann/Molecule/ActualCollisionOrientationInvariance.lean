@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
-import Boltzmann.Molecule.Definition73LocalSwapCovariance
+module
+
+public import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
+public import Boltzmann.Molecule.Definition73LocalSwapCovariance
 
 /-!
 # Orientation independence of genuine actual two-line collisions
@@ -18,6 +20,8 @@ This is source-restricted orientation independence, not a global claim
 about arbitrary off-domain extensions. It supplies no canonical event
 ordering, disjoint branch partition, selected-flow existence or L1 law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

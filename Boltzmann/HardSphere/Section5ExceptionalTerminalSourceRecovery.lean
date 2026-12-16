@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
-import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
-import Boltzmann.HardSphere.ExactDefinition57Definition320ErrorFBaseBridge
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
-import Boltzmann.Molecule.Section5LayerCutNaturality
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalCut
+public import Boltzmann.HardSphere.Section15TerminalAnchoredRoots
+public import Boltzmann.HardSphere.ExactDefinition57Definition320ErrorFBaseBridge
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+public import Boltzmann.Molecule.Section5LayerCutNaturality
 
 /-!
 # Recover the original prefix interface at a fixed error terminal
@@ -19,6 +21,8 @@ The recovered interface squares feed the existing regular-prefix source
 faithfulness theorem. No outer orbit is reindexed here: the original error
 class, nonroot permutations and inverse factorial remain unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalSourceRecovery

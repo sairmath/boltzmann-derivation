@@ -1,7 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Boltzmann.Molecule.Cutting.ToyAffineCrossing
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Boltzmann.Molecule.Cutting.ToyAffineCrossing
 
 /-!
 # Trigonometric crossing time of the polygon ghost lines
@@ -12,6 +14,8 @@ Its cosine, the time scale, and the velocity scale are explicitly nonzero;
 Lean's totalized tangent at a pole is not treated as an actual crossing.
 These are scalar identities, without collision-order or trajectory claims.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

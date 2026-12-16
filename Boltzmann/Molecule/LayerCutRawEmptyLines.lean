@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LayerCutRawIncidence
+module
+
+public import Boltzmann.Molecule.LayerCutRawIncidence
 
 /-!
 # Complete actual empty-line fibers in temporal raw incidence
@@ -14,6 +16,8 @@ The source well-formedness certificate and supplied raw link count remain
 explicit. No global LineEndWellFormed, FormsOrientedLinePath, completed
 target molecule, or existence of any such empty line is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

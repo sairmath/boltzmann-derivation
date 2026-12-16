@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
-import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
+module
+
+public import Boltzmann.Molecule.Definition814TerminalFreeLineEmbedding
+public import Boltzmann.Molecule.Definition73TerminalRawChartIntegration
 
 /-!
 # The actual terminal free output's complete backward law
@@ -19,6 +21,8 @@ This is not yet commutation with the actual raw cut-output map, nor native
 free/fixed singular composition. In particular the discarded original
 spectators are not reconstructed by this free restriction alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -135,6 +139,14 @@ private theorem singletonBackwardRegularState_map {M : RawIncidence}
       (⟨0, by omega⟩ : Fin M.atomCount) one.symm pair.2))
     (hQ.comp ((terminalRawChart schedule hpath presentations
       (⟨0, by omega⟩ : Fin M.atomCount) one.symm).measurable.comp measurable_snd))
+  letI : StandardBorelSpace (PhasePoint d) := inferInstance
+  letI : StandardBorelSpace (Definition73LocalPhaseTimeOutput d) :=
+    StandardBorelSpace.prod
+  letI : StandardBorelSpace (Definition73BottomEndPhaseConfiguration d M) :=
+    StandardBorelSpace.pi_countable
+  letI : StandardBorelSpace (Fin 0 → Definition73LocalPhaseTimeOutput d) :=
+    StandardBorelSpace.pi_countable
+  haveI : MeasurableSingletonClass (Definition73GrowingHistoryPrefix d M 0) := inferInstance
   simpa only [backwardPrefixZero, Kernel.deterministic_apply, lintegral_dirac,
     singletonStepState] using iterated.symm
 

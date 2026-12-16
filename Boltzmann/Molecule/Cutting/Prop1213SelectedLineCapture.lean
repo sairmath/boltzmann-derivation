@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1213YComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1213YComponents
 
 /-!
 # The original S2 and S3 lines are captured by the actual Y
@@ -9,6 +11,8 @@ to another crossing line and connections to a cycle in that higher
 interval. A middle component met by S2 therefore satisfies exactly the
 original Definition 12.13 selection predicate and is contained in Y.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

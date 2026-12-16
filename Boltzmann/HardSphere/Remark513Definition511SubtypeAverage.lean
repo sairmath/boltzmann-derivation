@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
-import Boltzmann.HardSphere.Remark513Definition511PointwiseAverage
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+public import Boltzmann.HardSphere.Remark513Definition511PointwiseAverage
 
 /-!
 # Subtype-valued Remark 5.13 averages
@@ -19,6 +21,8 @@ representative subtype.
 No concrete equation-(5.32) term, integrability oracle, or outer equation-
 (5.34) summability is supplied here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -164,7 +168,7 @@ theorem definition57ExactFRemark513ExtendedPointwiseTerm_physicalInvariant
         Definition57ExactIsFRepresentative parameters ell s target :=
       predicateIff.mpr sourceRepresentative
     simpa only [definition57ExactFRemark513ExtendedPointwiseTerm,
-      dif_pos sourceRepresentative, dif_pos targetRepresentative] using
+      dite_eq_left sourceRepresentative, dite_eq_left targetRepresentative] using
       rawInvariant parameter ⟨source, sourceRepresentative⟩
         ⟨target, targetRepresentative⟩ iso
   · have targetNotRepresentative :
@@ -172,7 +176,7 @@ theorem definition57ExactFRemark513ExtendedPointwiseTerm_physicalInvariant
       intro targetRepresentative
       exact sourceRepresentative (predicateIff.mp targetRepresentative)
     simp only [definition57ExactFRemark513ExtendedPointwiseTerm,
-      dif_neg sourceRepresentative, dif_neg targetNotRepresentative]
+      dite_eq_right sourceRepresentative, dite_eq_right targetNotRepresentative]
 
 /-- The corresponding zero-extension theorem for exact error
 representatives. -/
@@ -192,7 +196,7 @@ theorem
         Definition57ExactIsFErrorRepresentative parameters ell s target :=
       predicateIff.mpr sourceRepresentative
     simpa only [definition57ExactFErrorRemark513ExtendedPointwiseTerm,
-      dif_pos sourceRepresentative, dif_pos targetRepresentative] using
+      dite_eq_left sourceRepresentative, dite_eq_left targetRepresentative] using
       rawInvariant parameter ⟨source, sourceRepresentative⟩
         ⟨target, targetRepresentative⟩ iso
   · have targetNotRepresentative :
@@ -200,7 +204,7 @@ theorem
       intro targetRepresentative
       exact sourceRepresentative (predicateIff.mp targetRepresentative)
     simp only [definition57ExactFErrorRemark513ExtendedPointwiseTerm,
-      dif_neg sourceRepresentative, dif_neg targetNotRepresentative]
+      dite_eq_right sourceRepresentative, dite_eq_right targetNotRepresentative]
 
 /-! ## Definition-5.11 subtype averages -/
 
@@ -265,7 +269,7 @@ theorem
   change definition57ExactFRemark513ExtendedPointwiseTerm parameters ell s
       rawTerm relabeled.1 parameter = rawTerm relabeled parameter
   simp only [definition57ExactFRemark513ExtendedPointwiseTerm,
-    dif_pos relabeled.2]
+    dite_eq_left relabeled.2]
 
 /-- The analogous exact permutation formula for the error subtype. -/
 theorem
@@ -300,7 +304,7 @@ theorem
       parameters ell s rawTerm relabeled.1 parameter =
     rawTerm relabeled parameter
   simp only [definition57ExactFErrorRemark513ExtendedPointwiseTerm,
-    dif_pos relabeled.2]
+    dite_eq_left relabeled.2]
 
 end
 

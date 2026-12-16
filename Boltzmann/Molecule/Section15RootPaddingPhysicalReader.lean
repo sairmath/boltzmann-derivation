@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section15RootPaddingRegularState
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingRegularState
 
 /-!
 # Original physical labels and initial phases of root spectators
@@ -9,6 +11,8 @@ embed every padded line into the SAME ambient particle sector. The new
 empty lines read those particles' original initial phases. This does not
 assert that these spectators satisfy the unrestricted E collision law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

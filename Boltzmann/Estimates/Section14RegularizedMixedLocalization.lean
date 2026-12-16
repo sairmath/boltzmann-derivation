@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14MixedInputLocalization
-import Boltzmann.Estimates.Section14RegularizedLocalizationBound
+module
+
+public import Boltzmann.Estimates.Section14MixedInputLocalization
+public import Boltzmann.Estimates.Section14RegularizedLocalizationBound
 
 /-!
 # Actual regularized mixed-input localization in the Bol norm
@@ -10,6 +12,8 @@ pointwise domination to the actual normalized densities; the original Bol
 supremum and lattice sum give the same summable coefficient bound. These
 are the localized subcases to which the Section 9 estimates are applied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

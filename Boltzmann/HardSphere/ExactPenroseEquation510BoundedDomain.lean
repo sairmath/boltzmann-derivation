@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitness
-import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
-import Boltzmann.HardSphere.PenroseOperatorBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitness
+public import Boltzmann.HardSphere.ExactPenroseEquation510PermutedCoherence
+public import Boltzmann.HardSphere.PenroseOperatorBridge
 
 /-!
 # The fixed-N bounded molecule domain
@@ -22,6 +24,8 @@ uniform boundary, relabeling, canonical-witness, permuted-coherence, Penrose
 family, and equation-(5.15) interfaces.  It does not yet migrate the
 factorized equation-(5.29) wiring to the bounded domain.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

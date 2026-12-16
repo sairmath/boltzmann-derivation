@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ODeletionExactLayerSeparation
-import Boltzmann.Molecule.ODeletionExactLayerClusterRank
-import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
+module
+
+public import Boltzmann.Molecule.ODeletionExactLayerSeparation
+public import Boltzmann.Molecule.ODeletionExactLayerClusterRank
+public import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 
 /-!
 # Actual zero-component fibers survive a layer-refining deletion
@@ -16,6 +18,8 @@ No forest, fullness, unaffected-component, target-rank or owner-correspondence
 premise is supplied. This is one actual step, not yet prefix composition,
 the atom-bearing zero-thin count, root incidence, or full P12.9.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedDistinctLayerShortGain
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedDistinctLayerShortGain
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Signed short-window gain for the original incoming mixed native source
@@ -29,6 +31,8 @@ and negative totalization. No L1, source identity, profile measurability,
 contact, alignment, ambient-AE trace or every-physical-fiber premise is
 supplied. This is one short-window branch, not complete P9.3 or Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

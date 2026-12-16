@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalRootGrouping
-import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
-import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
+module
+
+public import Boltzmann.Molecule.ActualTerminalRootGrouping
+public import Boltzmann.Molecule.Definition818ActualComponentProductCoordinates
+public import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
 
 /-!
 # Whole original chain source in actual terminal order, with every signed clock
@@ -18,6 +20,8 @@ chains and earlier-root copies with the paper's native terminal operators,
 and their common remaining-profile limit, are separate obligations.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -34,12 +38,12 @@ noncomputable section
 
 variable {data : MoleculeData} {wf : data.WellFormed} (tree : CutTree data wf) (d : ℕ)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod
     (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
@@ -114,12 +118,12 @@ def terminalMeasure (terminal : TerminalComponent tree) :
   (terminalPhaseMeasure tree d terminal).prod
     (volume : Measure (Definition73RealAtomTimes (terminalData tree terminal).incidence))
 
-private instance terminalPhaseMeasure_sigmaFinite (terminal : TerminalComponent tree) :
+instance terminalPhaseMeasure_sigmaFinite (terminal : TerminalComponent tree) :
     SigmaFinite (terminalPhaseMeasure tree d terminal) := by
   unfold terminalPhaseMeasure
   infer_instance
 
-private instance terminalMeasure_sigmaFinite (terminal : TerminalComponent tree) :
+instance terminalMeasure_sigmaFinite (terminal : TerminalComponent tree) :
     SigmaFinite (terminalMeasure tree d terminal) := by
   unfold terminalMeasure
   infer_instance

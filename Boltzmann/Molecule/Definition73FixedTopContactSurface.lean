@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73CollisionJointReversal
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
-import Mathlib.MeasureTheory.Measure.WithDensity
+module
+
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # One fixed original top phase and its genuine contact-surface source
@@ -25,6 +27,8 @@ This local regular-contact statement does not construct an ordinary kernel
 at simultaneously prescribed bottom and top phases. It does not identify
 unrestricted Delta, perform cross-atom reordering, or close Proposition 8.14.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,11 +106,11 @@ def anchoredSurfaceMeasure (epsilon : ℝ) (anchor : PhasePoint d) :
     Measure (ContactJoint d) :=
   (surfaceParameterMeasure epsilon anchor).map (surfaceDecoder epsilon anchor)
 
-private instance radialContact_finite (epsilon : ℝ) :
+instance radialContact_finite (epsilon : ℝ) :
     IsFiniteMeasure (definition73RadialContactMeasure d epsilon) :=
   ⟨lt_top_iff_ne_top.mpr (definition73RadialContactMeasure_mass d epsilon).2⟩
 
-private instance phaseVolume_sigmaFinite :
+instance phaseVolume_sigmaFinite :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance

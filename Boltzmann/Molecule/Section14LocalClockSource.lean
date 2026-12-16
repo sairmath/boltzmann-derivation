@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Definition73CollisionJointReversal
-import Boltzmann.Molecule.Definition73SerialClockOrigin
+module
+
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Definition73CollisionJointReversal
+public import Boltzmann.Molecule.Definition73SerialClockOrigin
 
 /-!
 # Actual local sources under the clock change used in (14.2)
@@ -12,6 +14,8 @@ measure identities supply the local steps of the original backward
 recursion needed to change the layer origin at every fixed root.
 No new integral kernel or prescribed-flow identity is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

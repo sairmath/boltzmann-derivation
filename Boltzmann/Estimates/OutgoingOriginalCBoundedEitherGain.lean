@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OutgoingOriginalCLogGain
-import Boltzmann.Estimates.OutgoingOriginalCDistinctLayerLogGain
+module
+
+public import Boltzmann.Estimates.OutgoingOriginalCLogGain
+public import Boltzmann.Estimates.OutgoingOriginalCDistinctLayerLogGain
 
 /-!
 # Finite bounded original C-source gain under either paper hypothesis
@@ -28,6 +30,8 @@ essential norm. There is no new endpoint-speed, source-law, contact or L1
 premise. Arbitrary G kind, signed original clocks and native measures
 remain; other orientations, physical Delta and full P9.3 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderTruncatedComponentUpdate
-import Boltzmann.HardSphere.AlexanderBackwardWord
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedComponentUpdate
+public import Boltzmann.HardSphere.AlexanderBackwardWord
 
 /-!
 # The truncation invariant on genuine collision-word carriers
@@ -15,6 +17,8 @@ branches of the particle-count truncation gate preserve both component bounds.
 The final connection to a history-local governing property is separate; this
 module does not assert that an arbitrary actual trajectory obeys this gate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

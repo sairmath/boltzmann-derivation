@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
+module
+
+public import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
 
 /-!
 # Partial-dynamics support layer for equation (5.28)
@@ -30,6 +32,8 @@ base molecule, identify the partial-flow operators and multiplier with the
 operators prescribed by equation (5.10), and prove compatibility with the
 retained/discarded extraction and rerooting constructions.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

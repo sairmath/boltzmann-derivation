@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
-import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalActualErrorPaperRootMajorant
+public import Boltzmann.HardSphere.Proposition512Equation538IntegralTsum
 
 /-!
 # Zero-extended normalized tails for physical actual error
@@ -16,6 +18,8 @@ measurability of the normalized actual terms, and an L1 boundary for the
 normalized zero-extended majorant terms.  Product-norm summability and the
 integral--series interchange for the actual terms are derived.
 -/
+
+@[expose] public section
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -27,7 +31,7 @@ set_option maxRecDepth 10000
 
 noncomputable section
 
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+private noncomputable instance moleculeNonrootVolume_sigmaFinite_local
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by

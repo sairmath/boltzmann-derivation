@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition317RelativeAnchoredLineClocks
-import Boltzmann.Molecule.TrajectoryPiecePrefixVirtualPhase
-import Boltzmann.Molecule.AssociatedReductionVirtualPhases
+module
+
+public import Boltzmann.Molecule.Definition317RelativeAnchoredLineClocks
+public import Boltzmann.Molecule.TrajectoryPiecePrefixVirtualPhase
+public import Boltzmann.Molecule.AssociatedReductionVirtualPhases
 
 /-!
 # Actual local-clock phases at every port of an earlier-anchored atom
@@ -12,6 +14,8 @@ atom reads the SAME original local-clock edge phase, on either side and
 even on the atom's other particle line. Both incoming and outgoing germs
 are used literally; the terminal incoming convention remains unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,7 +115,7 @@ theorem actual_local_phase_at_anchored_atom_port
   exact candidatePiece.virtualPhase_eq_of_same_side_closed_history originalPiece
     (fun time before => by
       funext particle
-      simp only [historyFreeContinuation, dif_pos before, restrictTrajectory])
+      simp only [historyFreeContinuation, dite_eq_left before, restrictTrajectory])
     sameParticle inside side candidateGerm originalGerm
 
 /-- ONE original physical-input conull set fixes all retained port phases

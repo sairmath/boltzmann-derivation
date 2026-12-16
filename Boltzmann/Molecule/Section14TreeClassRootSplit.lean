@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14TreeRootPresentation
+module
+
+public import Boltzmann.Molecule.Section14TreeRootPresentation
 
 /-! # Proposition 14.4: actual ordered child classes of the original tree
 
@@ -7,6 +9,8 @@ is the actual descendant molecule with the paper's fixed-root convention.
 The order identity and strict reduction are proved on these original
 classes. Injectivity of the root/children data is not assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

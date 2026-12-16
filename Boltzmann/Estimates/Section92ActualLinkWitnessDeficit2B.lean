@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB
-import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
-import Boltzmann.Estimates.Section92Eq954InputsB
+module
+
+public import Boltzmann.Estimates.Section92ActualLinkWitnessDeficitB
+public import Boltzmann.Estimates.Section92ActualNinePointTwoDeficitAssembly
+public import Boltzmann.Estimates.Section92Eq954InputsB
 
 /-!
 # The deficit chain of Section 9.2 at incoming-witness choices
@@ -56,6 +58,8 @@ suffixed `W`; the private helpers of the originals are copied verbatim).
 No node or terminal transfer is produced, at witness choices or otherwise, and
 neither of the two other named producers of Theorem 1 is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -187,7 +191,7 @@ private theorem measurableSet_originalEndRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (originalEndRadiusSector (d := d) X) := by
   unfold originalEndRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -456,6 +460,7 @@ private theorem measurePreserving_wordPartnerCoordinatesB
   funext i
   simp [Function.comp_def, scalarName, MeasurableEquiv.coe_piCongrLeft,
     Equiv.piCongrLeft, Equiv.piCongrLeft']
+  rfl
 
 /-- **The outer integral of a link-weighted word-sector bound at incoming-witness
 choices, at one lattice label.** The statement of
@@ -547,9 +552,9 @@ theorem actual_word_end_radius_outer_of_weighted_sector_boundW
     funext obs
     by_cases inside : ∀ edge : ↥source.molecule.data.incidence.endEdges,
         ‖(obs.2.1 edge.1).2‖ ≤ X edge
-    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside]
-    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_setOf_eq, inside,
-        if_false]
+    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside]
+    · simp only [weightedRadiusTestB, originalEndRadiusSector, Set.mem_ofPred_eq, inside,
+        ite_false]
   suffices normalized :
       (∫⁻ theta, F theta ∂selectedAngleMeasureB (outputCoSpineBCore output leaf select noTwo).2 d) ≤
         C * Ybound * volume (ActualProjectedClockDomain.projectedDomain
@@ -1160,7 +1165,7 @@ private theorem measurableSet_endRadiusSector
     (X : ↥source.molecule.data.incidence.endEdges → ℝ) :
     MeasurableSet (endRadiusSector (source := source) (d := d) X) := by
   unfold endRadiusSector
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   apply measurableSet_le _ measurable_const
@@ -1177,7 +1182,7 @@ private def fullVelocityCap (Cv : ℝ) :
 private theorem measurableSet_fullVelocityCap (Cv : ℝ) :
     MeasurableSet (fullVelocityCap (p := p) (source := source) (d := d) Cv) := by
   unfold fullVelocityCap
-  rw [Set.setOf_forall]
+  rw [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le
@@ -1369,7 +1374,7 @@ private theorem sectorOriginalTest_evalB
       Section92ActualCoveredWordGaussianAmplitude.coveredWeightedPlusPayload p hd two f0 finite
         input beta obs.2 := by
   unfold Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB
-  rw [if_pos graph]
+  rw [ite_eq_left graph]
   show (∏ atom ∈ sourceSelectedAtomsB output leaf select noTwo, definition73IncomingFlux p.epsilon
       (obs.2.2 atom, (input.presentations atom).incomingPhasePair obs.2.1)) *
     (Section92ActualCoveredOriginalPlusSpatialBox.plusBottomCellSector input alpha ∩
@@ -1435,11 +1440,15 @@ private theorem graphTest_le_tsum_task1Test_posB
     Section92ActualCoveredOriginalPlusSpatialBox.plusBottomCellSector_cover input obs.2
   have cell : obs.2 ∈ Section92ActualCoveredOriginalPlusSpatialBox.plusBottomCellSector
       input alpha ∩ fullVelocityCap (p := p) (source := source) (d := d) Cv := ⟨inside, cap⟩
-  rw [if_pos graph, cappedRadiusPayload_eval (input := input) p hd two f0 finite X Cv beta obs.2
+  rw [ite_eq_left graph, cappedRadiusPayload_eval (input := input) p hd two f0 finite X Cv beta obs.2
     radius cap]
   exact (le_of_eq (sectorOriginalTest_evalB p hd two f0 finite output leaf select noTwo choices
     orientations theta Cv beta alpha obs graph cell).symm).trans
-    ((le_of_eq (if_pos radius).symm).trans (ENNReal.le_tsum alpha))
+    ((le_of_eq (ite_eq_left radius).symm).trans (ENNReal.le_tsum
+      (f := fun alpha : source.molecule.data.incidence.BottomEnd → (Fin d → ℤ) =>
+        if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
+          Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB p hd two f0 finite output
+            leaf select noTwo choices orientations theta beta alpha Cv obs else 0) alpha))
 
 -- copy of the private graphTest_le_tsum_task1Test_zero_of_notCapB in
 -- Section92ActualCoveredWord975AssemblyB
@@ -1468,7 +1477,7 @@ private theorem graphTest_le_tsum_task1Test_zero_of_notCapB
         if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
           Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB p hd two f0 finite output
             leaf select noTwo choices orientations theta beta alpha Cv obs else 0 := by
-  rw [if_pos graph, cappedRadiusPayload_zero_of_notCap (input := input) p hd two f0 finite
+  rw [ite_eq_left graph, cappedRadiusPayload_zero_of_notCap (input := input) p hd two f0 finite
       X Cv beta obs.2 notCap, mul_zero]
   exact bot_le
 
@@ -1497,7 +1506,7 @@ private theorem graphTest_le_tsum_task1Test_zero_of_notGraphB
         if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
           Section92ActualCoveredWordSpeedGaussianB.sectorOriginalTestB p hd two f0 finite output
             leaf select noTwo choices orientations theta beta alpha Cv obs else 0 := by
-  rw [if_neg notGraph, mul_zero]
+  rw [ite_eq_right notGraph, mul_zero]
   exact bot_le
 
 -- copy of the private graphTest_le_tsum_task1Test_zero_of_notRadiusB in
@@ -1530,9 +1539,9 @@ private theorem graphTest_le_tsum_task1Test_zero_of_notRadiusB
   by_cases graph : (parameterProjectionB (outputCoSpineBCore output leaf select noTwo).2 d theta,
       obs.2) ∈ wordReadbackGraphB output leaf select noTwo choices orientations
         input.presentations
-  · rw [if_pos graph, mul_zero]
+  · rw [ite_eq_left graph, mul_zero]
     exact bot_le
-  · rw [if_neg graph, mul_zero]
+  · rw [ite_eq_right graph, mul_zero]
     exact bot_le
 
 -- copy of the private graphTest_le_tsum_task1TestB in Section92ActualCoveredWord975AssemblyB

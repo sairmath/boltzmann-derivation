@@ -1,12 +1,16 @@
-import Boltzmann.Molecule.Section14OriginalTreeCode
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeCode
 
 /-! # Proposition 14.4: the actual original class code is injective -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.Molecule
-open Classical Combinatorics
+open Classical _root_.Boltzmann.Combinatorics
 noncomputable section
 
 /-- The code of actual original branch classes is injective. Exact code

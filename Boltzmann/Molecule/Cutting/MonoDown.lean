@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Mono
-import Boltzmann.Molecule.Cutting.Down
+module
+
+public import Boltzmann.Molecule.Cutting.Mono
+public import Boltzmann.Molecule.Cutting.Down
 
 /-!
 # Proposition 12.2(1) for the dual algorithm DOWN
@@ -60,6 +62,8 @@ The supporting facts of `Mono` are stated in an undirected or explicitly
 two-sided form, so they are reused verbatim; only the two order lemmas for
 `ancestorsIn` are new here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

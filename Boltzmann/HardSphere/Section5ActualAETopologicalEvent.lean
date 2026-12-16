@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
-import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
-import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
+public import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
+public import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
 
 /-!
 # The topological event in the body of Definition 5.3(1)
@@ -16,6 +18,8 @@ completed-atom gate detects the actual collision law on the closed window,
 without forcing every precollision to collide. This is not yet the (5.2)
 partition producer or the converse for arbitrary geometric relative prefixes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

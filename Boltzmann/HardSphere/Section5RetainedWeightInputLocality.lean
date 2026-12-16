@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5PaperWeightInputLocality
-import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
-import Boltzmann.HardSphere.Section5RetainedComplementCreation
+module
+
+public import Boltzmann.HardSphere.Section5PaperWeightInputLocality
+public import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
+public import Boltzmann.HardSphere.Section5RetainedComplementCreation
 
 /-!
 # A local representative of the complete retained Penrose weight
@@ -9,6 +11,8 @@ Retain the original sign, full chronological paper event and every allowed
 prime factor. The already proved intrinsic retained C-base formula places
 all noninteraction inputs on the same retained physical labels.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.LayerTraversalRestriction
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.LayerTraversalRestriction
 
 /-!
 # Actual cut end selectors name the specified source layer boundaries
@@ -16,6 +18,8 @@ assume its target boundary names, end forms, or target well-formedness.
 Source: Definitions 3.1, 3.18 and 3.19, printed pages 25--32, and the merge
 following (5.87)--(5.88), pages 57--58, of locked arXiv:2408.07818v3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

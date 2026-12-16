@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
-import Boltzmann.Estimates.Definition93ActualThirtyThreeASharpAmbientGain
-import Boltzmann.Molecule.Definition93ActualThirtyThreeAProfileLimitRNOutput
+module
+
+public import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+public import Boltzmann.Estimates.Definition93ActualThirtyThreeASharpAmbientGain
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeAProfileLimitRNOutput
 
 /-!
 # Actual complete {33A} component sharp gain and common-profile pairing
@@ -30,6 +32,8 @@ are untouched. This is the continuous compact sharp-input regular-source
 distributional endpoint, not an arbitrary Borel trace, every-fixed physical
 fiber, unrestricted Delta or complete Proposition9.3/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

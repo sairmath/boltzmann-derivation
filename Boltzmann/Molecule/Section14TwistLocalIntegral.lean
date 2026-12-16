@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition715LocalContactIdentity
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proposition 14.2: equality after integrating the two outgoing phases
@@ -15,6 +17,8 @@ This local result does not identify an arbitrary physical integral oracle
 with the regular-contact construction, descend the twist to molecule classes,
 or by itself prove the complete cancellation (14.5).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

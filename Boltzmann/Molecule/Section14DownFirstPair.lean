@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RegularizedRecordedDown
+module
+
+public import Boltzmann.Molecule.Section14RegularizedRecordedDown
 
 /-!
 # The first actual pair is preceded only by degree-three singleton cuts
@@ -7,6 +9,8 @@ This identifies the priorRun used in Section 14 Point 5's fixed-end creator
 argument. The existing degree lower-bound propagation rules out a two-piece
 before the first pair, and the actual no-four result rules out four-pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

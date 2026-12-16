@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
 
 /-!
 # Upper-component budget for actual UD-boundary operations
@@ -10,6 +12,8 @@ upper layer crosses the removed subset, so at least one whole upper
 component disappears. This strict potential telescopes on the already
 constructed actual trace and bounds its UD-boundary counter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -93,7 +97,7 @@ theorem p1218_stageFour_free_upper_component_potential
   let components : free.incidence.BondComponent W.upper ↪ data.incidence.BondComponent U.upper :=
     p1218_stageFour_free_layer_component_original data wf hbond U.upper A boundary
   by_cases connection : data.incidence.proposition1217IsUDConnection U e.val
-  · rw [if_pos connection]
+  · rw [ite_eq_left connection]
     obtain ⟨removed, contained⟩ := p1218_stageFour_ud_boundary_removes_upper_component data.incidence hbond U A inside boundary connection
     have absent : removed ∉ Set.range components := by
       rintro ⟨c, equal⟩
@@ -106,7 +110,7 @@ theorem p1218_stageFour_free_upper_component_potential
         ⟨(atoms representative.val).val, (Finset.mem_filter.mp representative.property).2⟩).mpr originalEq
       exact (Finset.mem_compl.mp (of_decide_eq_true (atoms representative.val).property)) (contained originalMember)
     exact Fintype.card_lt_of_injective_of_notMem components components.injective absent
-  · rw [if_neg connection, Nat.add_zero]
+  · rw [ite_eq_right connection, Nat.add_zero]
     exact Fintype.card_le_of_embedding components
 
 /-- The UD-boundary count of any recorded actual fixed execution and its

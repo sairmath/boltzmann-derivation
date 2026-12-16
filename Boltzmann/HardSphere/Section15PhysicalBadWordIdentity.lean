@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15PhysicalBadWordSource
-import Boltzmann.HardSphere.Section15ComponentCapsTransport
-import Boltzmann.Molecule.Section15ExtendedWordIdentityAE
+module
+
+public import Boltzmann.HardSphere.Section15PhysicalBadWordSource
+public import Boltzmann.HardSphere.Section15ComponentCapsTransport
+public import Boltzmann.Molecule.Section15ExtendedWordIdentityAE
 
 /-!
 # The measurable E bad domain is exactly actual component-cap failure
@@ -17,6 +19,8 @@ bad set is a genuine physical event, not a freely chosen error domain.
 Its monotonicity in the query follows from actual prefix caps. No molecular
 sum, generating-history majorant or equation (3.20) is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

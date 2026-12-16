@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantPrefixCounts
-import Boltzmann.Molecule.Section14OriginalBranchOwnerPartition
+module
+
+public import Boltzmann.Molecule.Section14DescendantPrefixCounts
+public import Boltzmann.Molecule.Section14OriginalBranchOwnerPartition
 
 /-!
 # Proposition 14.4: complete child prefixes and separation of outside steps
@@ -8,6 +10,8 @@ Every child step is before its entering parent. Before the original root,
 an original step outside this child is in the other actual particle branch
 and cannot change either of this child's coordinates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

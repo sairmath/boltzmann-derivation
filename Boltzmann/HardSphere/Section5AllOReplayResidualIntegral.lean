@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5AllOReplayResidualMass
-import Boltzmann.HardSphere.Section5AllOReplayIntegral
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayResidualMass
+public import Boltzmann.HardSphere.Section5AllOReplayIntegral
 
 /-!
 # Literal equation-(7.8) weight on the original ordered residual source
@@ -23,6 +25,8 @@ distributional representation of the existing literal full regular integral,
 not sharp-D single-scale convergence, every-fixed-root AE, or an identification
 of the printed minus convention with the separate plus convention of (3.13).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -114,9 +118,9 @@ theorem section5AllOFullRegularAssociatedLIntegral_literalEquation78_eq_orderedR
   change event.indicator _ initial =
     _ * ENNReal.ofReal (if initial ∈ event then (1 : ℝ) else 0)
   by_cases member : initial ∈ event
-  · rw [Set.indicator_of_mem member, if_pos member]
+  · rw [Set.indicator_of_mem member, ite_eq_left member]
     simp only [ENNReal.ofReal_one, mul_one]
-  · rw [Set.indicator_of_notMem member, if_neg member]
+  · rw [Set.indicator_of_notMem member, ite_eq_right member]
     simp only [ENNReal.ofReal_zero, mul_zero]
 
 end

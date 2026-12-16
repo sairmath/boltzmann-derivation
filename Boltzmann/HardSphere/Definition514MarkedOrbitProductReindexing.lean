@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
-import Boltzmann.HardSphere.Definition514PermutationRobustReconstruction
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedPenroseRawTermProvenance
+public import Boltzmann.HardSphere.Definition514PermutationRobustReconstruction
 
 /-!
 # Finite product reindexing for the marked component orbits in (5.61)
@@ -30,6 +32,8 @@ chosen component-list orders is demanded.  These are the exact missing
 carrier-level certificates; no equivalence is inferred from cardinalities or
 from aggregate class identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

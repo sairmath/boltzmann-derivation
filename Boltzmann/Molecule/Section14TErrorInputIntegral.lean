@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14ErrorRetainedComparison
-import Boltzmann.Molecule.Section14ErrorInputComparison
-import Boltzmann.Molecule.Section14RootBoundaryInput
-import Boltzmann.Molecule.Section14PhysicalPrefactor
+module
+
+public import Boltzmann.Molecule.Section14ErrorRetainedComparison
+public import Boltzmann.Molecule.Section14ErrorInputComparison
+public import Boltzmann.Molecule.Section14RootBoundaryInput
+public import Boltzmann.Molecule.Section14PhysicalPrefactor
 
 /-!
 # The actual Section 14 error input at every fixed root
@@ -11,6 +13,8 @@ input. Whole-domain descent and the actual bottom bijection supply the
 pointwise inequality on the original contact support. The original
 integer epsilon factor agrees across the error/source pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

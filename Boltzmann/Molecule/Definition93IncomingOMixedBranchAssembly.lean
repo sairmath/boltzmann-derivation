@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedHalfAxisGain
-import Boltzmann.Molecule.Definition93IncomingOMixedScaledHighSpeedGain
-import Boltzmann.Molecule.Definition93IncomingOMixedSmallAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedHalfAxisGain
+public import Boltzmann.Molecule.Definition93IncomingOMixedScaledHighSpeedGain
+public import Boltzmann.Molecule.Definition93IncomingOMixedSmallAxisGain
 
 /-!
 # Original incoming mixed-O branch assembly
@@ -26,6 +28,8 @@ No branch-case, contact, source law, profile measurability, AE, L1 or
 individual fixed-speed premise is supplied. This is a nonnegative native
 source bound, not a signed, every-physical-fiber or full P9.3 assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -249,9 +253,9 @@ theorem lintegral_backward_density_original_alternative_le
                 ENNReal.ofReal (tau.1 : ℝ) := small_bound
         _ = _ := by
           by_cases firstSlot : slot = 0
-          · simp only [Ksmall, if_pos firstSlot]
+          · simp only [Ksmall, ite_eq_left firstSlot]
             ac_rfl
-          · simp only [Ksmall, if_neg firstSlot]
+          · simp only [Ksmall, ite_eq_right firstSlot]
             ac_rfl
     have splitQ : Qhalf + Qsmall = Q := Set.indicator_self_add_compl large Q
     letI : IsSFiniteKernel backward := isSFiniteKernel_backwardRegularStateKernel

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
-import Boltzmann.HardSphere.Section14ActualOriginalExtraContactInsertionQualifications
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
-import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
-import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
+module
+
+public import Boltzmann.HardSphere.Section14ActualOriginalOAtomNaturalContactReadback
+public import Boltzmann.HardSphere.Section14ActualOriginalExtraContactInsertionQualifications
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+public import Boltzmann.HardSphere.Section5ActualPossibleOverlapChronology
+public import Boltzmann.Molecule.ActualContactORegularExtensionMajorant
 
 /-!
 # Original ALprime failures produce qualified extra contacts
@@ -16,6 +18,8 @@ old clock. Original maximal pieces then supply the original two edges,
 their cells, strict upper endpoints and strict incoming radius condition.
 No old interaction, truncation guard or trajectory matching is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -102,7 +106,7 @@ private theorem ambientInitial_quasiMeasurePreserving {N ell d : ℕ}
     (bounds : ∀ line, M.molecule.labels line ∈ Finset.Icc 1 N) (tau : PositiveLayerWidth)
     (schedule : M.molecule.data.incidence.Definition73AtomLinearization)
     (presentations : M.molecule.data.incidence.Definition73AtomBranchPresentationFamily) (epsilon : ℝ) :
-    Measure.QuasiMeasurePreserving (ambientInitial M bounds (d := d) tau)
+    MeasureTheory.QuasiMeasurePreserving (ambientInitial M bounds (d := d) tau)
       (((schedule.definition73ScheduledRegularJointMeasure presentations epsilon).restrict
         {state | state.2 ∈ definition73RealAssociatedTimeDomain M.molecule.data.layers tau}).prod volume) volume := by
   let domain : Set (Definition73AllEdgeRealAssociatedVariables d M.molecule.data.incidence) :=
@@ -123,7 +127,7 @@ private theorem ambientInitial_quasiMeasurePreserving {N ell d : ℕ}
   have same : Fintype.ofFinite M.molecule.data.incidence.BottomEnd =
       Subtype.fintype M.molecule.data.incidence.IsBottomEnd := Subsingleton.elim _ _
   rw [same] at law
-  have bottomQMP : Measure.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
+  have bottomQMP : MeasureTheory.QuasiMeasurePreserving bottom (joint.restrict domain) volume := by
     refine ⟨measurable_definition73BottomEndPhaseRestriction.comp measurable_fst, ?_⟩
     rw [law]
     exact Measure.absolutelyContinuous_restrict
@@ -581,7 +585,7 @@ theorem ae_originalRegular_BODY_allowedPrime_failure_qualifiedContact
       M.molecule.wellFormed.linePathWellFormed presentations epsilon)
   have distinctAE : ∀ᵐ state ∂joint.restrict domain, Function.Injective state.2 := by
     rw [ae_restrict_iff' measurableDomain, ae_iff]
-    simpa only [domain, Set.mem_setOf_eq, Classical.not_imp] using
+    simpa only [domain, Set.mem_ofPred_eq, Classical.not_imp] using
       linearization.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null
         M.molecule.wellFormed.linePathWellFormed presentations (by omega : 0 < d)
         positive M.molecule.data.layers tau

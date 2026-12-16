@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalThreeNativeSource
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeNativeSource
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Original literal input through the actual native normal-three fixed child
@@ -13,6 +15,8 @@ operator levels; the fixed-child factor is not replaced by one.
 Geometry is chosen before dimension, epsilon and every literal input.
 No event descent, source identity, alignment or mass premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

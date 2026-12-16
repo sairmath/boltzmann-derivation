@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.DeletedClusterGraph
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.DeletedClusterGraph
 
 /-! An incidence equivalence fixes the ports and all full edge forms. This
 is a construction used by the physical reduction uniqueness proof. -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule

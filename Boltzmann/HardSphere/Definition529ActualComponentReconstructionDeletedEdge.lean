@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition529ActualComponentReconstructionEdgeAncestry
-import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
-import Boltzmann.HardSphere.Definition57DisjointUnionDeletedEdge
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentReconstructionEdgeAncestry
+public import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
+public import Boltzmann.HardSphere.Definition57DisjointUnionDeletedEdge
 
 /-!
 # Exact deleted-edge ancestry of actual reconstructed cluster comparisons
@@ -18,6 +20,8 @@ source-deleted-edge law, never line identity or cardinality alone.
 No joined-pair indexing, overlap-order or prescribed-flow factorization is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

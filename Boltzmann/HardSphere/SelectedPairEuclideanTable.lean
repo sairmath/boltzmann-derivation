@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.EuclideanPairWallDerivative
-import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
+module
+
+public import Boltzmann.HardSphere.EuclideanPairWallDerivative
+public import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
 
 /-!
 # The actual Euclidean table of selected unordered physical pairs
@@ -24,6 +26,8 @@ pair still strictly overlaps. Zero time, transition cuts and all other
 cell endpoints are retained. No separation-persistence, finite-history,
 billiard-reflection or BFK collision-count premise is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -117,7 +121,7 @@ theorem isClosed_selectedPairEuclideanTable {d N : ℕ} (epsilon : ℝ)
       ⋂ pair, ⋂ (_ : pair ∈ selected),
         {positions | epsilon ≤ euclideanUnorderedPairDistance (d := d) pair positions} := by
     ext positions
-    simp only [mem_selectedPairEuclideanTable, mem_iInter, mem_setOf_eq]
+    simp only [mem_selectedPairEuclideanTable, mem_iInter, mem_ofPred_eq]
   rw [table]
   exact isClosed_iInter fun pair => isClosed_iInter fun _ =>
     isClosed_le continuous_const (continuous_euclideanUnorderedPairDistance pair)

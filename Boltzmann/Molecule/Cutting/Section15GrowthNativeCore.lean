@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryContinuation
-import Boltzmann.Molecule.Cutting.Section15GrowthExecutionComplete
+module
+
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryContinuation
+public import Boltzmann.Molecule.Cutting.Section15GrowthExecutionComplete
 
 /-!
 # Actual reader/tree attachment for the Section 15 growth execution
@@ -10,6 +12,8 @@ tree consists of literal native cuts, with common-source readers and the
 saved final fixed leaf retained. Composition grafts only at that exact
 final reader. No arbitrary output list is assumed to possess such a tree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

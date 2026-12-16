@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14AngularDraw
+module
+
+public import Boltzmann.Molecule.Section14AngularDraw
 
 /-!
 # Section 14: the native angular flux is bounded by the original pair speed
@@ -7,6 +9,8 @@ C reverses both velocities and O retains them; either original anchored
 slot gives the same relative speed. Cauchy--Schwarz on the actual unit
 sphere bounds the single native flux without contact or density premises.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
-import Boltzmann.Molecule.Definition818ActualComponentNormalization
+module
+
+public import Boltzmann.Molecule.Definition818ActualComponentCarrierPartition
+public import Boltzmann.Molecule.Definition818ActualComponentNormalization
 
 /-!
 # Block partitions of the actual complete components: carriers and normalization
@@ -21,6 +23,8 @@ connectivity or nonemptiness premise is imposed. The two-block case
 
 These are finite-carrier and scalar statements only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -229,8 +233,8 @@ theorem cond_mem_iff (data : MoleculeData)
     ∀ c (b : Bool), c ∈ cond b S T ↔ decide (c ∈ S) = b := by
   intro c b
   cases b
-  · simp only [cond_false, hT, decide_eq_false_iff_not]
-  · simp only [cond_true, decide_eq_true_iff]
+  · simp only [Bool.cond_false, hT, decide_eq_false_iff_not]
+  · simp only [Bool.cond_true, decide_eq_true_iff]
 
 /-- The printed factor splits over an arbitrary complementary pair of
 component sets `S, T` (`c ∈ T ↔ c ∉ S`), for nonzero epsilon. -/

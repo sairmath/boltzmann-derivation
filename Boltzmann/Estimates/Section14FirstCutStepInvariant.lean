@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutInitialPins
-import Boltzmann.Estimates.Section14FirstCutPendingCUpdate
+module
+
+public import Boltzmann.Estimates.Section14FirstCutInitialPins
+public import Boltzmann.Estimates.Section14FirstCutPendingCUpdate
 
 /-!
 # First-cut seed, actual ordered output and pending-step source invariant
@@ -10,6 +12,8 @@ pins. The original actual reverse step almost surely retains the lower
 pending pins, proved from EVERY C draw and the unchanged O live tuple.
 These feed the SAME full-history backward-prefix source induction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ private theorem live_read_of_pin
     firstCutLive data wf schedule last fixed live line =
       live (outputOldLine data wf selection false line) := by
   by_cases member : ((fixedPath).lineEnds.bottomEndOf line).val ∈ (Fixed).fixedEndEdges
-  · simp only [firstCutLive, firstCutBottomReader, dif_pos member]
+  · simp only [firstCutLive, firstCutBottomReader, dite_eq_left member]
     exact pin member
   · obtain ⟨original, _, inherited⟩ := nonfixed_remainder_bottom_inherited
       data wf schedule last ((fixedPath).lineEnds.bottomEndOf line) member
@@ -229,7 +233,7 @@ private theorem measurableSet_step_pending_pins
     (count : ℕ) (fixed : Definition73FixedPhaseConfiguration d (Fixed)) :
     MeasurableSet {step : ℝ × Definition73LinePhaseConfiguration d data.incidence |
       PendingOverlapPins data wf schedule last presentations count fixed step.2} := by
-  simp only [PendingOverlapPins, Set.setOf_forall]
+  simp only [PendingOverlapPins, Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro index
   apply MeasurableSet.iInter

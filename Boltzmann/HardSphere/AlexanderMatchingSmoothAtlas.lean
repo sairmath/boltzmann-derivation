@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingForwardTransition
-import Boltzmann.HardSphere.AlexanderMatchingBackwardTransition
-import Mathlib.Geometry.Manifold.IsManifold.Basic
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingForwardTransition
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardTransition
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Smooth compatibility of the actual matching atlas
@@ -19,6 +21,8 @@ No alternate atlas or assumed transition regularity is used. Separation,
 countability and the regularity of the invariant physical flow are
 distinct conclusions proved in their own modules.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

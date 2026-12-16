@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 
 /-!
 # Native UP tally for an actual isolated upper output
@@ -9,6 +11,8 @@ condition then restricts to the isolated subset, and the shared actual
 fixed-output UP producer generates its native complete tally and exact
 ordered counters. No degree-four hypothesis on the isolated subset is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

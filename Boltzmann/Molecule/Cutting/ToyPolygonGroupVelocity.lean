@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
-import Boltzmann.Molecule.Cutting.ToyPolygonPairOrder
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairOrder
 
 /-!
 # Signed velocity sums and separation of actual within-group pair times
@@ -12,6 +14,8 @@ original pairs' crossing times, and hence separates every two distinct
 same-parity atom indices within a group. No cross-group stability, physical
 rank assignment or trajectory correspondence is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

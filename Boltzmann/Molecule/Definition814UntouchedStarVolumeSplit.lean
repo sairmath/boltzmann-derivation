@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition814ActualCutStarVectorSplit
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Native volume splitting on the actual untouched original star edges
@@ -18,6 +20,8 @@ need no separate nonemptiness premise. Original fixed-end parameters are
 not in this integrated carrier. No contact/radial measure or full source
 law is identified here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -106,11 +110,11 @@ theorem untouchedPhaseSplit_symm_fixed
   rw [untouchedPhaseSplit_apply] at readers
   exact congrFun (congrArg Prod.snd readers) edge
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance untouchedSideVolume_sigmaFinite (side : Bool) :
+instance untouchedSideVolume_sigmaFinite (side : Bool) :
     SigmaFinite (volume : Measure
       (UntouchedOnSide data wellFormed selection side → PhasePoint d)) := by
   rw [volume_pi]

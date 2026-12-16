@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNormalization
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalIntegratedNormalizedTailReindexing
 
 /-!
 # Actual equation-(5.17) source bridge to the post-L1 tail marginal
@@ -26,6 +28,8 @@ The endpoint retains the complete nonconstant permutation orbit.  It makes
 no signed-error or upper-error identification, assumes no placement
 constancy, and performs no infinite integral--series interchange.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

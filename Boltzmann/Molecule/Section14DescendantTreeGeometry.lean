@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
-import Boltzmann.Molecule.Section14TreeParticleCount
-import Boltzmann.Molecule.Cutting.MultigraphCycle
+module
+
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
+public import Boltzmann.Molecule.Section14TreeParticleCount
+public import Boltzmann.Molecule.Cutting.MultigraphCycle
 
 /-!
 # Original descendant-tree geometry for the Section 14 integration chart
@@ -11,6 +13,8 @@ The paper's root boundary convention preserves individual bond witnesses,
 the forest and all descendants. These are producers from original geometry,
 not additional certificates for the desired integral estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedStep
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedStep
 
 /-!
 # Terminating actual-carrier iteration of Stage 4 unique-boundary fixed cuts
@@ -13,6 +15,8 @@ This handles the unique-boundary fixed-cut rule, not the isolated-subset
 rule or phase-dependent weak degeneracy. It does not yet bound the number
 of UD-boundary steps by the initial upper-component budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -106,9 +110,9 @@ theorem p1218_stageFour_actual_fixed_iteration
       · simp only [List.map_cons, List.sum_cons]
         omega
       · by_cases boundaryUD : data.incidence.proposition1217IsUDConnection U e.val
-        · rw [if_pos boundaryUD] at loss ⊢
+        · rw [ite_eq_left boundaryUD] at loss ⊢
           omega
-        · rw [if_neg boundaryUD] at loss ⊢
+        · rw [ite_eq_right boundaryUD] at loss ⊢
           omega
     · refine ⟨data, wf, U, [], 0, .nil data U, whole, regular, noTwo, ud, noTop, proper, ?_, ?_, ?_, ?_⟩
       · intro A inside full e boundary

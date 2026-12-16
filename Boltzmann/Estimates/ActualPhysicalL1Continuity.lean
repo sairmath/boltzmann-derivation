@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualCharacteristicL1Continuity
-import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
+module
+
+public import Boltzmann.Estimates.ActualCharacteristicL1Continuity
+public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
 
 /-!
 # Strong L1 continuity of the actual physical solution slices
@@ -26,6 +28,8 @@ trace has the earlier explicit Lipschitz estimate. This is not an
 epsilon-small remainder estimate or a change to the finite
 interval-classical solution convention.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514GeneralPrescriptionNoCrossComponentCollisions
-import Boltzmann.HardSphere.Definition514GenericProjectedDynamicsCertificate
+module
+
+public import Boltzmann.HardSphere.Definition514GeneralPrescriptionNoCrossComponentCollisions
+public import Boltzmann.HardSphere.Definition514GenericProjectedDynamicsCertificate
 
 /-!
 # Actual component certificates for general molecule prescriptions
@@ -16,6 +18,8 @@ prove complement independence or general component-flow conjugacy.
 All-O-deletion/component compatibility and actual local oracle agreement
 remain distinct obligations. No source C-molecule context is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

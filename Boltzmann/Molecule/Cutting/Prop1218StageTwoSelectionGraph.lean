@@ -1,8 +1,10 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Logic.Relation
-import Lean.Elab.Tactic.Omega
+module
+
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Logic.Relation
+public import Lean.Elab.Tactic.Omega
 
 /-!
 # Finite acyclic selection of a connected closed set with two marks
@@ -18,6 +20,8 @@ Otherwise maximize a connected closed set with at most one mark. Global
 connectivity supplies a boundary edge, and adjoining the reachable set of
 its outside endpoint gives the required two-mark set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -222,11 +226,11 @@ theorem exists_two_marked_reachable
       have inserted := Finset.card_insert_le a
         (((successors r a).biUnion (reachableAtoms r)) ∩ T)
       have capacity := hbranch a
-      simp only [if_pos marked] at capacity
+      simp only [ite_eq_left marked] at capacity
       omega
     · rw [Finset.insert_inter_of_notMem marked]
       have capacity := hbranch a
-      simp only [if_neg marked] at capacity
+      simp only [ite_eq_right marked] at capacity
       omega
   exact ⟨a, Nat.le_antisymm upper (Finset.mem_filter.mp ha).2⟩
 

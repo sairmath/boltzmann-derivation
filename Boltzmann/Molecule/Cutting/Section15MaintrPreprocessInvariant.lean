@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocess
-import Boltzmann.Molecule.Cutting.Section15TransInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocess
+public import Boltzmann.Molecule.Cutting.Section15TransInvariant
 
 /-!
 # Section 15: genuine port invariant of MAINTR preprocessing
@@ -10,6 +12,8 @@ fixed end: the original upper seed has no parent in the base, and a degree-two
 cleanup atom with two nonfixed bottom ports has no surviving parent. The
 pre-state witness for every recorded cleanup atom retains the exact carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

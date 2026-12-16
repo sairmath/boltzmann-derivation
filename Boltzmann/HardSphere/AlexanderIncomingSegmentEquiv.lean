@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderIncomingEdgeEquiv
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingEdgeEquiv
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Actual maximal ov-segments and incoming maximal physical pieces
@@ -15,6 +17,8 @@ The codomain remains the explicit INCOMING physical carrier. This is not
 the closed-terminal TopologicalReduction: outgoing terminal germs, physical
 observation layers and the printed governing-rule comparison remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

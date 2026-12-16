@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TerminalTest
-import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
+module
+
+public import Boltzmann.Molecule.Section14TerminalTest
+public import Boltzmann.Estimates.Prop1217ActualTerminalThreeMeasurableBound
 
 /-!
 # Native Three bounds for the actual Section 14 terminal tests
@@ -12,6 +14,8 @@ logarithmic bound at every supplied boundary. The readback to the original
 observable is pointwise on the actual causal fixed fiber; no whole-source
 cut composition is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

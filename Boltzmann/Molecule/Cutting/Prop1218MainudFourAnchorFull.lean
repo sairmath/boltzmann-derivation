@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudFourAnchorX1
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudFourAnchorX1
 
 /-!
 # The full original upper-component alternative for MAINUD anchors
@@ -9,6 +11,8 @@ full in the whole current state, so the exact full-component preservation
 law identifies it with its original upper component and transports fullness
 back to the original whole state. No component budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

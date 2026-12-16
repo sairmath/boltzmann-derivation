@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualLeafUniformStrongReflection
-import Boltzmann.Estimates.Prop97PrimitiveExceptionFamily
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
-import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafUniformStrongReflection
+public import Boltzmann.Estimates.Prop97PrimitiveExceptionFamily
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+public import Boltzmann.Estimates.Prop1218ActualPrefixNoTwo
 
 /-!
 # The exact profile exception family on the original qualified leaf
@@ -16,6 +18,8 @@ remain explicit. This does not construct their graft into the global word
 or identify this bad index count with the original molecule's badCount.
 Uniform ports hold on the exact profile preimage inside the original leaf.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -131,7 +135,7 @@ theorem actual_leaf_primitive_exception_family_reflection
     refine ⟨embedding n, embedding n', ?_, ?_, reflected.1, reflected.2⟩
     · intro equal
       exact different (embedding.injective equal)
-    · simp only [carrier, Finset.image_insert, Finset.image_singleton]
+    · rw [carrier, Finset.image_insert, Finset.image_singleton]
 
 end
 end Boltzmann.HardSphere.Proposition97Qualified

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
-import Boltzmann.Molecule.Definition73ProductUpdateDomination
-import Boltzmann.Molecule.Definition73CollisionOutgoingNonsingularity
-import Boltzmann.Molecule.Definition73OverlapOutgoingNonsingularity
+module
+
+public import Boltzmann.Molecule.Definition73TwoLinePhaseCoordinates
+public import Boltzmann.Molecule.Definition73ProductUpdateDomination
+public import Boltzmann.Molecule.Definition73CollisionOutgoingNonsingularity
+public import Boltzmann.Molecule.Definition73OverlapOutgoingNonsingularity
 
 /-!
 # The actual regular C/O update on two original particle lines
@@ -29,6 +31,8 @@ with a scheduled or stopped historical frontier kernel. No actual history
 input domination, fixed-bottom absolute continuity, first-tie nullity,
 physical indicator or ordinary-time replacement is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

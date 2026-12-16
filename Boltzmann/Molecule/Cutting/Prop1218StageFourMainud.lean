@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
-import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
+public import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
 
 /-!
 # The actual Stage 4 output feeds the same complete MAINUD execution
@@ -11,6 +13,8 @@ together with the same MAINUD P, L, T and all their literal trace facts.
 The additional crossing estimate is explicitly the weaker six-and-two
 bound. No choice rule, Stage 6 constant or original closure claim changes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

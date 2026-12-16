@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
-import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
+public import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 
 /-!
 # Exact selected-piece qualification after conditional cut recovery
@@ -21,6 +23,8 @@ Source: Definitions 3.1--3.3, pages 25--27; the complete Definition 5.7(3)
 conditions, pages 40--42; Definition 5.11 and the arbitrary-root substitution
 in (5.87)--(5.88), pages 47--48 and 57--58 of the locked paper.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

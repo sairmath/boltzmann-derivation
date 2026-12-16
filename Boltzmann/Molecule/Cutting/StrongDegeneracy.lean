@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Definition94
+module
+
+public import Boltzmann.Molecule.Cutting.Definition94
 
 /-!
 # Definition 12.4: strongly degenerate and primitive atom pairs
@@ -34,6 +36,8 @@ degenerate pair cut as free from the whole molecule is a good `{44}`
 molecule, the observation opening Choice 1 in the proof of Proposition 12.5
 (page 133).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

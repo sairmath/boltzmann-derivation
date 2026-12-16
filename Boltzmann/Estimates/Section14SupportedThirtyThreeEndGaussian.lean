@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14FixedBottomGaussian
-import Boltzmann.Estimates.Section14SupportedCausalNormal
-import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
-import Boltzmann.Molecule.Section14CausalSupportEnvelope
-import Boltzmann.Molecule.Section14CausalFarEnvelope
+module
+
+public import Boltzmann.Estimates.Section14FixedBottomGaussian
+public import Boltzmann.Estimates.Section14SupportedCausalNormal
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
+public import Boltzmann.Molecule.Section14CausalSupportEnvelope
+public import Boltzmann.Molecule.Section14CausalFarEnvelope
 
 /-!
 # The actual original 33A Gaussian factor with its exact fixed-bottom cost
@@ -14,6 +16,8 @@ The EXACT fixed-bottom Maxwellian remains on the left. No logarithmic
 energy upper bound, Gaussian payment, whole-source law or target rate is
 assumed. Consumer: the weighted reverse integration for14.28/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

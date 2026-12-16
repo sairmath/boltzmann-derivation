@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5OriginalForestClassWeight
+module
+
+public import Boltzmann.HardSphere.Section5OriginalForestClassWeight
 
 /-!
 # Complete original created-class sum over each actual Penrose forest
@@ -8,6 +10,8 @@ contact uniqueness excludes every other supported class over that forest.
 The existing physical created-class carrier is finite. Thus the COMPLETE
 class sum equals the original full forest weight with coefficient one.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -79,7 +83,7 @@ theorem ae_originalForestCreatedClassWeight_unique :
   by_contra nonzero
   have member : originalForestCreatedClassHasTrace base.1 forest other := by
     by_contra absent
-    exact nonzero (if_neg absent)
+    exact nonzero (ite_eq_right absent)
   obtain ⟨otherTarget, rfl⟩ := member
   have sourceNonzero : physicalSourceWeight hd positive two tau.1
       ⟨base.1, forest, otherTarget⟩ initial ≠ 0 := by

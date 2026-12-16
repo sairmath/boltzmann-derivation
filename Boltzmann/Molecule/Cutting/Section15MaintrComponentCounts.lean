@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsRank
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessRank
-import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCountsRank
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentCore
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessRank
+public import Boltzmann.Molecule.Cutting.Section15MaintrPreprocessBoundary
 
 /-!
 # Section 15: the selected-union bound for actual componentwise SELECT2
@@ -14,6 +16,8 @@ degree-three seed counts sum to the original preprocessing seed, not an
 unrelated collection of current degrees. Extra marks remain a supplied
 set, not an identification with the source's physical Y1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualFirstCUnitKernel
-import Boltzmann.Molecule.ActualLastCUnitKernel
-import Boltzmann.Molecule.ActualFirstCExternalClockGain
-import Boltzmann.Molecule.ActualLastCExternalClockGain
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualFirstCUnitKernel
+public import Boltzmann.Molecule.ActualLastCUnitKernel
+public import Boltzmann.Molecule.ActualFirstCExternalClockGain
+public import Boltzmann.Molecule.ActualLastCExternalClockGain
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # Actual FIRST/LAST C time gain inside the retained boxed word
@@ -18,6 +20,8 @@ no replacement-time or finite-continuation premise is assumed. The exact
 2*epsilon^upsilon window replaces the ordinary tau factor. Classification
 of a physical good component and other event alternatives remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

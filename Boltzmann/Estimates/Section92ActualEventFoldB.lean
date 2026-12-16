@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
+module
+
+public import Boltzmann.Estimates.Section92ActualCanonicalCThreeNativeEventB
 
 /-!
 # The extended fold with per-node costs
@@ -29,6 +31,8 @@ Event transfers (the (9.78) per-step bounds) enter as further instances of
 
 Nonclaims: no event bound is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -285,7 +289,7 @@ theorem actual_prefix_default_transferB
         a b (fun scalar state nonzero => (sourceSupport scalar state nonzero).2)
         center radius boxed (|Real.log p.epsilon| ^ Cv) capped M thirtyThreeBMass
         C headInventory nodeRead.2.2.2.2
-  simpa only [actualPrefixGaussianStepCostB, dif_pos more, R, exposed, node,
+  simpa only [actualPrefixGaussianStepCostB, dite_eq_left more, R, exposed, node,
     a, b, center, radius] using folded
 
 end

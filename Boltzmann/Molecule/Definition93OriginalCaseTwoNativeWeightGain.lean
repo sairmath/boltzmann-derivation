@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalCaseTwoWeightAbsorption
-import Boltzmann.HardSphere.NativeCentralHeightBound
+module
+
+public import Boltzmann.Molecule.Definition93OriginalCaseTwoWeightAbsorption
+public import Boltzmann.HardSphere.NativeCentralHeightBound
 
 /-!
 # Literal Case 2 native-height weight gain
@@ -17,6 +19,8 @@ after the original epsilon^(d-1) prefactor are proved. No source measure,
 conditional trace, support-to-measure identity or physical Delta conclusion
 is assumed or asserted. Real exponents and the d=2 density are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

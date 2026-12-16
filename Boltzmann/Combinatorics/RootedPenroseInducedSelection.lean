@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedParents
-import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedParents
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
 
 /-!
 # Actual regular Penrose selection under complete-component restriction
@@ -20,6 +22,8 @@ by restriction can change the global stopping rule. The local forbidden
 and AL-prime membership correspondence and the arbitrary-root physical
 molecule adapter remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

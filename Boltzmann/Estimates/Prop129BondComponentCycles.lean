@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop129WholeLineGraphCycles
+module
+
+public import Boltzmann.Estimates.Prop129WholeLineGraphCycles
 
 /-!
 # Exact component graph readers for Definition 3.19
@@ -8,6 +10,8 @@ the original induced bond graph have equivalent vertex and bond carriers.
 This gives a componentwise rank identity, including parallel bonds, and
 reads the original line-cycle predicate at the SAME incident atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalFiniteIntervalTransition
-import Boltzmann.HardSphere.AlexanderOriginalIntervalTransitionVolume
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalFiniteIntervalTransition
+public import Boltzmann.HardSphere.AlexanderOriginalIntervalTransitionVolume
 
 /-!
 # Actual finite-time local volume-preserving diffeomorphisms
@@ -16,6 +18,8 @@ inverts the already constructed actual partial map and uses the same
 original witnesses with exchanged observations. It does not reverse an
 incoming phase path incorrectly or assume an inverse physical solution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

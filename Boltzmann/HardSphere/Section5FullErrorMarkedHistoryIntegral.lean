@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5FullErrorMarkedHistory
+module
+
+public import Boltzmann.HardSphere.Section5FullErrorMarkedHistory
 
 /-!
 # Exceptional marked history at the original molecule root
@@ -8,6 +10,8 @@ and nonroot volume. The complete signed paper kernel integrates its lower
 history legally, then its nonnegative input is bounded by the SAME geometric
 operator in the joint positive integral. The upper integral may be infinite.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

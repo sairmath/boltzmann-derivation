@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionStatement
-import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
-import Boltzmann.Molecule.Section14RootBoundaryGeometry
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionStatement
+public import Boltzmann.Molecule.Definition814TerminalCutTopCoordinates
+public import Boltzmann.Molecule.Section14RootBoundaryGeometry
 
 /-!
 # Fixed-top mixed C/O cut composition (Stage B): statement
@@ -52,6 +54,8 @@ assumed anywhere. No signed, `L¹`, positive/negative or forest/class
 statement is made, and no estimate.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -97,7 +101,7 @@ theorem measurable_generalCutFixedPhaseFromFree_pair :
     Measurable (fun pair : Definition73FixedPhaseConfiguration d data.incidence ×
         Definition73StarPhaseConfiguration d (Out true).incidence =>
       generalCutFixedPhaseFromFree data wf selection d pair.1 pair.2) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   unfold generalCutFixedPhaseFromFree
   cases generalCutFixedEdgeEquiv wf.linePathWellFormed wf.parentAcyclic selection edge with

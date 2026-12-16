@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualThreeNativeOConsumer
-import Boltzmann.Molecule.ActualLiteralOAngularIntegral
+module
+
+public import Boltzmann.Molecule.ActualThreeNativeOConsumer
+public import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 
 /-!
 # Literal Q_M 1_P in an actual whole-{3} native one-fixed O operator
@@ -22,6 +24,8 @@ literal-input application of the actual native operator identity, not full
 terminal-order composition, full P8.18, or physical prescribed acceptance.
 Ignored draft, uncompiled; ROOT owns verification and promotion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

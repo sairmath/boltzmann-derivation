@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualComponentGrowth
+module
+
+public import Boltzmann.Estimates.Prop1213ActualComponentGrowth
 
 /-!
 # Exact component and atom accounting on the actual prefix
@@ -8,6 +10,8 @@ rank identity. Globally every certified O-deletion removes exactly one
 atom. These identities prepare a total exceptional-component budget without
 charging the same deletion separately at every physical layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

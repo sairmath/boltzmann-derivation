@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOriginalEdgeEnergy
-import Boltzmann.Estimates.ActualEndDyadicGaussian
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Estimates.ActualOriginalEdgeEnergy
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Proposition 14.3: velocity decomposition on the actual retained source
@@ -11,6 +13,8 @@ The published Gaussian dyadic inequality therefore decomposes the actual
 retained integral into velocity-cutoff inputs, with explicit decaying
 coefficients. No ambient-AE restriction to a fixed slice is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,7 +48,7 @@ theorem section14_retained_velocity_dyadic_bound {M : RawIncidence} {d : ℕ}
   have hcutoff (index) : Measurable (cutoff index) := by
     have region : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d M |
         ∀ edge, ‖(state.1 edge).2‖ ≤ (2 : ℝ) ^ index} := by
-      simp only [Set.setOf_forall]
+      simp only [Set.ofPred_forall]
       exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
     have hr : Measurable raised :=
       (show Measurable (fun state => ENNReal.ofReal (Real.exp ((gamma / 2) * energy state))) by
@@ -79,7 +83,7 @@ theorem section14_retained_velocity_dyadic_bound {M : RawIncidence} {d : ℕ}
             exact pow_le_pow_left₀ (Real.sqrt_nonneg _) member 2
           have velocities := ActualOriginalEdgeEnergy.original_edge_velocity_le_of_regularContact
             M schedule path presentations epsilon state regular ((2 : ℝ) ^ index) (by positivity) bottom
-          exact le_of_eq (congrArg (fun value => weight index * value) (if_pos velocities).symm)
+          exact le_of_eq (congrArg (fun value => weight index * value) (ite_eq_left velocities).symm)
         · rw [Set.indicator_of_notMem (show Real.sqrt (energy state) ∉ {r : ℝ | r ≤ (2 : ℝ) ^ index} from member), zero_mul]
           exact zero_le
   calc

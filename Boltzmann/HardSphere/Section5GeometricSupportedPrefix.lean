@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualGeometricPrefix
-import Boltzmann.HardSphere.Section5GeometricSupportedAssembly
+module
+
+public import Boltzmann.HardSphere.Section5ActualGeometricPrefix
+public import Boltzmann.HardSphere.Section5GeometricSupportedAssembly
 
 /-!
 # Genuine whole geometric prefixes assembled from original piece supports
@@ -14,6 +16,8 @@ remain exactly those of the genuine original geometric source stages.
 The reverse geometric gate and membership in whole SELECTED geometric
 support are not consequences asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

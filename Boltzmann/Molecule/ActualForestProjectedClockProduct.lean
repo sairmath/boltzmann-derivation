@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualAlternatingForestPartition
-import Boltzmann.Molecule.ActualForestAncestorBlockClock
-import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
+module
+
+public import Boltzmann.Molecule.ActualAlternatingForestPartition
+public import Boltzmann.Molecule.ActualForestAncestorBlockClock
+public import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
 
 /-!
 # Actual alternating forest projected-clock product
@@ -15,6 +17,8 @@ This is the single-layer forest clock estimate, before multiplication by
 the Gaussian prefactor, removal of recollisions and multilayer assembly.
 Empty atom carriers are included; no empty edges are erased or integrated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -109,7 +113,7 @@ theorem exists_partition_projected_clock_product_bound
           data wellFormed wellFormed.parentAcyclic forest surviving connected chosen chosenMember
           tau layer (fun atom _ => singleLayer atom) omitted
   exact (volume_projectedDomain_le_block_product data.layers tau pieces Prod.snd
-    cover disjoint omitted).trans (Finset.prod_le_prod' localBound)
+    cover disjoint omitted).trans (Finset.prod_le_prod localBound)
 
 end
 

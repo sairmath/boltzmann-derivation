@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.NativePrefixMeasurability
+module
+
+public import Boltzmann.Molecule.NativePrefixMeasurability
 
 /-!
 # The exact jointly measurable actual finite-prefix density
@@ -13,6 +15,8 @@ The final integral bridge is definitional. These declarations supply the
 actual measurable input for Tonelli and the angular-prefix split; no source
 identity, independence or limit premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

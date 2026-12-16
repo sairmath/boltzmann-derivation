@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualMixedTwoUnitKernel
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualMixedTwoUnitKernel
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # One actual mixed-two O step retains CURRENT spatial boxes
@@ -24,6 +26,8 @@ finite-tail, support or readback premise is added. The next trace may still
 be infinite; this is one constructor inequality, not a whole-word or sharp
 (9.77) estimate, physical coverage or an angular-integral bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

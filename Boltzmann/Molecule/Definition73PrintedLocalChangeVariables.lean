@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73PrintedLocalJacobian
+module
+
+public import Boltzmann.Molecule.Definition73PrintedLocalJacobian
 
 /-!
 # Actual phase-and-time change of variables for the printed residuals
@@ -20,6 +22,8 @@ comparison, grazing-null claim, fixed-end disintegration or physical-indicator
 identification is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -30,7 +34,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private instance printedPhaseTimeVolume_isAddHaar {d : ℕ} :
+instance printedPhaseTimeVolume_isAddHaar {d : ℕ} :
     Measure.IsAddHaarMeasure (volume : Measure ((PhasePoint d × PhasePoint d) × ℝ)) := by
   letI : Measure.IsAddHaarMeasure (volume : Measure (PhasePoint d)) := by
     change Measure.IsAddHaarMeasure

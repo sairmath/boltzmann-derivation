@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyTrajectorySerialOutput
-import Boltzmann.Molecule.Cutting.ToyGoodnessCollision
-import Mathlib.Topology.MetricSpace.Infsep
+module
+
+public import Boltzmann.Molecule.Cutting.ToyTrajectorySerialOutput
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCollision
+public import Mathlib.Topology.MetricSpace.Infsep
 
 /-!
 # Uniform outgoing reader separation from a fixed finite velocity range
@@ -16,6 +18,8 @@ positive separation bound. The bound is chosen before the trajectory,
 diameter, and reduction; repeated velocity values in different branches or
 blocks are allowed. No trajectory existence or goodness assumption is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

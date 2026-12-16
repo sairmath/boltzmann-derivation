@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedAtomCarrierGluing
 
 /-!
 # Projected occurrence pushforwards for Definition 5.14
@@ -16,6 +18,8 @@ cover, collision occurrences, event incidence, and a complete associated
 reduction certificate are separate obligations; no equation (5.59), equation
 (5.60), or Proposition 5.16 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

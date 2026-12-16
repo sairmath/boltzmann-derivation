@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
-import Boltzmann.HardSphere.Definition529ActualComponentPaperTimePullback
+module
+
+public import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
+public import Boltzmann.HardSphere.Definition529ActualComponentPaperTimePullback
 
 /-!
 # Paper-order product for actual pullbacks of one given time realization
@@ -18,6 +20,8 @@ pullback construction. Local times are not independently chosen.
 This neither proves choice independence of original paper times nor
 identifies the paper event with the certified whole-trajectory order factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

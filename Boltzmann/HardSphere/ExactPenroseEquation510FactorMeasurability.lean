@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation529SubdomainL1
-import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation529SubdomainL1
+public import Boltzmann.HardSphere.Proposition512SubsetConfigurationMeasure
 
 /-!
 # Measurability of the certified (5.10) factors from measurable events
@@ -14,6 +16,8 @@ event.  Measurability of those events is a property of the dynamics; from
 it every normalized factor is measurable, which is the remaining hypothesis
 of CYCLE 341's integrability of the (5.29) output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem measurable_definition57ExactEquation510CarrierChart_symm {ell : ℕ}
     {M : Definition57OneLayerMolecule ell}
     (boundary : Definition57ExactEquation510CarrierBoundary N ell M) :
     Measurable (definition57ExactEquation510CarrierChart (d := d) boundary).symm :=
-  measurable_pi_lambda _ fun _ => measurable_pi_apply _
+  Measurable.of_eval fun _ => measurable_pi_apply _
 
 /-- The merge of a chart image with the zero complement is measurable. -/
 theorem measurable_definition57ExactEquation510AmbientLift {ell : ℕ}

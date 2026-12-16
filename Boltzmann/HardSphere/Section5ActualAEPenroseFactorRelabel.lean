@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ActualAECanonicalComponentRelabel
-import Boltzmann.HardSphere.Section5ActualAEInteractionRelabel
-import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
-import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
+module
+
+public import Boltzmann.HardSphere.Section5ActualAECanonicalComponentRelabel
+public import Boltzmann.HardSphere.Section5ActualAEInteractionRelabel
+public import Boltzmann.HardSphere.Section5ActualAEInteractionSwap
+public import Boltzmann.HardSphere.Definition537PossibleOverlapRelabelEquiv
 
 /-!
 # Physical relabeling of the original actual Penrose overlap factors
@@ -12,6 +14,8 @@ identify the first case; the proved actual interaction slot symmetry
 handles the second. Both branches consume the same genuine actual
 interaction event, with no supplied factor equality or replacement family.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

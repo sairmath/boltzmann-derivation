@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequencePushout
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequencePushout
 
 /-!
 # Original-label continuity gives the actual adjacent-interface kernel
@@ -16,6 +18,8 @@ root descent only controls component connectivity, not label reappearance.
 No freshening of physical labels, new gluing relation, terminal regularity,
 final label kernel premise or physical majorant is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

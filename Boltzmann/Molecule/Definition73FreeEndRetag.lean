@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.OvSegment
+module
+
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.OvSegment
 
 /-!
 # Free-end retagging on unchanged raw molecular carriers
@@ -22,6 +24,8 @@ This is not RawIncidenceIso, whose edgeForm_map must preserve end status.
 Layer/link data, reduction transport and any associated integral are left
 to subsequent consumers, not supplied as hypotheses here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

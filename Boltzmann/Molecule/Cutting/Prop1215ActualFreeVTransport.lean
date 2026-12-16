@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeRegionComponents
-import Boltzmann.Molecule.Cutting.UDMolecule
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeRegionComponents
+public import Boltzmann.Molecule.Cutting.UDMolecule
 
 /-!
 # Definition 12.14's original V survives on the actual free band
@@ -10,6 +12,8 @@ Their original joining bond also lifts to an actual native joining bond.
 Thus every retained original V atom belongs to native V. This is the
 direction needed to transport the original bottom segment zone Y union V.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CreationTraceRerooting
-import Boltzmann.HardSphere.Section5TopologicalFixedRootUniqueness
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+module
+
+public import Boltzmann.HardSphere.Section5CreationTraceRerooting
+public import Boltzmann.HardSphere.Section5TopologicalFixedRootUniqueness
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525PaperRootCarrier
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
 
 /-!
 # Fixed rerooting on the existing physical created quotient
@@ -11,6 +13,8 @@ Thus the existing created carrier, rather than a new quotient, supports this
 operation. The old physical reroot isomorphism proves presentation independence
 and the old single-layer recovery proves the fixed-root inverse law.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

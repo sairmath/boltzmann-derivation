@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutDeletion
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutDeletion
 
 /-!
 # Later deletions on the actual standalone free output
@@ -8,6 +10,8 @@ The selected raw cut's deletion law passes through the complete-component
 restriction. Deleting selected atoms from this same standalone output
 preserves the source fixed-port predicate and degree after that deletion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

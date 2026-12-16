@@ -1,6 +1,8 @@
-import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromCandidateLeafSum
-import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
-import Boltzmann.Main.Proposition61ThroughHolds
+module
+
+public import Boltzmann.Main.BlueprintActualCoveredTheoremOneFromCandidateLeafSum
+public import Boltzmann.Estimates.Section92ActualNinePointTwoClosure
+public import Boltzmann.Main.Proposition61ThroughHolds
 
 /-!
 # Proposition 6.2 holds (actual objects, covered induction hypothesis)
@@ -132,6 +134,8 @@ covered P6.2 composition and the Section 9.2 closure (and, for
 the physical width is claimed. Every published module is unchanged; this
 module is additive.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

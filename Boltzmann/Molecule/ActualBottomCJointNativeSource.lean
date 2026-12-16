@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCJointReadback
-import Boltzmann.Molecule.ActualNormalCNativeSource
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+module
+
+public import Boltzmann.Molecule.ActualNormalCJointReadback
+public import Boltzmann.Molecule.ActualNormalCNativeSource
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
 
 /-!
 # Bottom-C joint native source and literal free-continuation consumer
@@ -22,6 +24,8 @@ schedule. Original source schedule/presentations, free spectators/empty
 components, original clocks and the entire joint test are retained. This
 is not a general bottom fixed-tree or Proposition 8.18 closure claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

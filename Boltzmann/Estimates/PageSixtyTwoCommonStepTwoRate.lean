@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
-import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Molecule.CumulantFormula
+module
+
+public import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
+public import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Molecule.CumulantFormula
 
 /-!
 # Representation-neutral page-62 Step-2 rate boundary
@@ -38,6 +40,8 @@ The five lexical imports name the direct owners of the common equation-(3.19)
 iteration, neutral page-62 Step 2, common context, neutral estimate bundle,
 and paper-configuration carriers used below.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

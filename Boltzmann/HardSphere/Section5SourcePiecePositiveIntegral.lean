@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
-import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceUnsignedQIntegral
+public import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
 
 /-!
 # Original positive piece-product integral and the actual whole Q integral
@@ -11,6 +13,8 @@ literal line readback retained. A single root conull set is chosen before
 all density and boundary choices. Nonnegative integrals may be infinite;
 no real-integral totalization or supplied convergence premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
-import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
+public import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # The two original C cross-position pairs share one actual-source bound
@@ -28,6 +30,8 @@ mass remain unchanged. No source-law, L1 or ambient-AE premise is added.
 O cross pairs, other fixed orientations, unrestricted Delta and complete
 Proposition 9.2 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
-import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairProduct
-import Boltzmann.HardSphere.Definition529CertifiedOrderProjectedSupport
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentClusterProduct
+public import Boltzmann.HardSphere.Definition529ActualComponentJoinedPairProduct
+public import Boltzmann.HardSphere.Definition529CertifiedOrderProjectedSupport
 
 /-!
 # The complete retained multiplier with projected component order support
@@ -17,6 +19,8 @@ the component multiplier below is not asserted to be a local certified
 truncated multiplier, to depend only on local initial coordinates, or to
 complete the physical operator identities (5.14)/(5.59).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

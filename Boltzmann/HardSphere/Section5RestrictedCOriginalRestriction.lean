@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RestrictedCComponentCharts
-import Boltzmann.HardSphere.Section5TopologicalActualRestriction
-import Boltzmann.Molecule.ComponentRestrictionTargetIso
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedCComponentCharts
+public import Boltzmann.HardSphere.Section5TopologicalActualRestriction
+public import Boltzmann.Molecule.ComponentRestrictionTargetIso
 
 /-!
 # Original components are genuine restrictions of the selected C-base
@@ -9,6 +11,8 @@ Postcompose the existing canonical component restriction with the already
 proved complete flattening isomorphism. This retains the original physical
 labels and lets the existing actual restriction theorem compare paths.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

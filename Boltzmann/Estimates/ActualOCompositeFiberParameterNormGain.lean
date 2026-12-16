@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
 
 /-!
 # Original legal O-event support with fixed-fiber-dependent external parameters
@@ -16,6 +18,8 @@ ambient-norm gain. No measurability of the parameter functions is needed:
 the final integrand is Q, not a parameterized test family. This remains
 the actual one-O retained-bottom source, not unrestricted Delta.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -135,7 +139,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedBottomPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

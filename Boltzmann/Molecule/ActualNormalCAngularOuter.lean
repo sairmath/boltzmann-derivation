@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCFreeRawAngular
-import Boltzmann.Molecule.ActualNormalThreeAngularChart
-import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
+module
+
+public import Boltzmann.Molecule.ActualNormalCFreeRawAngular
+public import Boltzmann.Molecule.ActualNormalThreeAngularChart
+public import Boltzmann.Molecule.Definition73RegularConstructionChoiceIndependence
 
 /-!
 # A genuine normal-C angular variable outside the actual free raw source
@@ -16,6 +18,8 @@ last-C chart and its complete original continuation, with one incoming flux.
 This is the bottom-last single-C extraction needed by finite mixed extraction,
 not a proof of arbitrary selected-terminal coverage or copied-fixed readback.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

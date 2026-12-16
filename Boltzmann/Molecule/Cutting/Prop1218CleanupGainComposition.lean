@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Append the same zero-Four cleanup to its complete gain tally
@@ -7,6 +9,8 @@ The actual cleanup uses only Two, Three and 33A pieces. Its zero Four cost
 and nonnegative good count preserve the following tally's gain under the
 same physical D. The literal append has neither 33B nor 44 pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

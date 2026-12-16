@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.CutDirection
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Boltzmann.Molecule.Cutting.CutDirection
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Section 13: ov-component counts on a selected current-state carrier
@@ -17,6 +19,8 @@ type together with the added atoms onto the new component type. The same
 state `S` is used throughout; no monotonicity of component counts under
 arbitrary vertex inclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

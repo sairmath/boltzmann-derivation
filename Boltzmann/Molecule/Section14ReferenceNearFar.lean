@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14RecordedFreeReference
+module
+
+public import Boltzmann.Molecule.Section14RecordedFreeReference
 
 /-!
 # The two actual reference subcases give a good piece
@@ -8,6 +10,8 @@ later reference piece is good, or the common piece has two nonserial free
 ends. In the far case the actual 33A fixed ends are far by the proved phase
 identification. The root reference may be initially fixed in origin.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

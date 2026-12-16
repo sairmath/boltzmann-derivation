@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15CausalWordGate
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+module
+
+public import Boltzmann.Molecule.Section15CausalWordGate
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 
 /-!
 # Preserve an actual E word when its literal preceding-event gates hold
@@ -12,6 +14,8 @@ Application to actual E histories separately proves these static gates
 from their original component caps and supplies the genuine canonical
 open-gap word. No output equality or error estimate is assumed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

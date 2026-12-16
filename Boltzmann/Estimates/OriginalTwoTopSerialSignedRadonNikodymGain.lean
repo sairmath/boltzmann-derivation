@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
-import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
-import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopBoundaryDensity
+public import Boltzmann.Estimates.OriginalTwoTopSerialScaledUniformLogGain
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 /-!
 # Original serial two-top signed boundary RN logarithmic gain
@@ -28,6 +30,8 @@ Only pointwise bounded Q is used; no ambient essential-input restriction
 to singular fibers or unrestricted physical Delta identity is asserted.
 Remaining orientations/fullP9.3/P9.7/Section6 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -169,7 +173,7 @@ theorem measurable_ae_eq_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_
     exact congrArg (fun value : ℝ => factor * value)
       (integral_eq_lintegral_pos_part_sub_lintegral_neg_part (gain originalFixed).1).symm
   refine ⟨measurableRQ, actualEquality, ?_⟩
-  rw [eLpNorm_exponent_top]
+  rw [eLpNorm_exponent_top measurableRQ.aestronglyMeasurable]
   apply eLpNormEssSup_le_of_ae_bound
   filter_upwards [actualEquality] with originalFixed equality
   rw [equality]

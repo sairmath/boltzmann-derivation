@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.PenroseExpansion
-import Boltzmann.Molecule.CumulantFormula
-import Mathlib.Combinatorics.SimpleGraph.Finite
+module
+
+public import Boltzmann.Combinatorics.PenroseExpansion
+public import Boltzmann.Molecule.CumulantFormula
+public import Mathlib.Combinatorics.SimpleGraph.Finite
 
 /-!
 # A coherent conditional Penrose support carrier around equation (5.79)
@@ -45,6 +47,8 @@ repair the non-strict contact boundary pointwise, establish an integral or
 summability estimate, prove an initial cumulant bound or Proposition 5.18,
 or derive a zero-time correlation rate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

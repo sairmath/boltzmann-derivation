@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
+module
+
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryCoordinates
 
 /-!
 # Exact atom-output history update coordinates
@@ -16,6 +18,8 @@ restriction. No independent incoming phase is introduced. These are exact
 representation identities, not kernel conjugacy, a history-measure identity,
 a chronological restriction, or identification of the global Delta product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

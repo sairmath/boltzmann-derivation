@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
-import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+public import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
 
 /-!
 # Actual interaction-factor naturality for equation (5.25)
@@ -13,6 +15,8 @@ Remark 3.9's proved witness independence compares the independently selected
 interaction contexts. Both local fields of the old AL-factor boundary are
 therefore theorems; created-core dynamics remain a separate boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,14 +80,14 @@ theorem section5_interactionEvent_iff (z0 : Definition51FullConfiguration d N) :
       have independent := definition57FixedInteractionContext_edgeInteraction_iff
         transported targetContext (second.realizedEdge overlap'.firstEdge)
           (second.realizedEdge overlap'.secondEdge)
-      rw [interactionEvent, interactionEvent, dif_pos firstGood, dif_pos firstGood',
-        dif_pos secondGood, dif_pos secondGood']
+      rw [interactionEvent, interactionEvent, dite_eq_left firstGood, dite_eq_left firstGood',
+        dite_eq_left secondGood, dite_eq_left secondGood']
       exact natural.symm.trans independent
     · have secondBad' : ¬ second.secondComponentEvent overlap' z0 := fun h => secondGood (secondEvent.mpr h)
-      simp only [interactionEvent, dif_pos firstGood, dif_pos firstGood',
-        dif_neg secondGood, dif_neg secondBad']
+      simp only [interactionEvent, dite_eq_left firstGood, dite_eq_left firstGood',
+        dite_eq_right secondGood, dite_eq_right secondBad']
   · have firstBad' : ¬ second.firstComponentEvent overlap' z0 := fun h => firstGood (firstEvent.mpr h)
-    simp only [interactionEvent, dif_neg firstGood, dif_neg firstBad']
+    simp only [interactionEvent, dite_eq_right firstGood, dite_eq_right firstBad']
 
 include iso firstEdgeMap secondEdgeMap in
 /-- The actual zero-one noninteraction factor agrees for ALL initial

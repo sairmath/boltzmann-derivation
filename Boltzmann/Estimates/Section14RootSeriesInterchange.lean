@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14RootGaussianIntegrable
-import Boltzmann.Estimates.Section14FiniteCoefficientRootIntegral
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Boltzmann.Estimates.Section14RootGaussianIntegrable
+public import Boltzmann.Estimates.Section14FiniteCoefficientRootIntegral
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-! # Proposition 14.4: the actual infinite class series commutes with the root integral -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

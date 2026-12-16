@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.FiniteTailResidualTransport
-import Boltzmann.Molecule.ActualScheduledStepTransport
+module
+
+public import Boltzmann.Molecule.FiniteTailResidualTransport
+public import Boltzmann.Molecule.ActualScheduledStepTransport
 
 /-!
 # Actual complementary residual transport on every measurable strict event
@@ -23,6 +25,8 @@ is supplied by the caller. No density division, ambient AE restriction,
 printed-flux cancellation or profile-limit conclusion is asserted here.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -41,7 +45,7 @@ noncomputable section
 
 variable {M : RawIncidence} {d : ℕ}
 
-private instance block_standardBorel (mask : Finset Bool) :
+instance block_standardBorel (mask : Finset Bool) :
     StandardBorelSpace (CompressedOutput d mask) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace ((Remaining mask → PhasePoint d) × ℝ)

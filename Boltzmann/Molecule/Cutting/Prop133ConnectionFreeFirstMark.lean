@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
 
 /-!
 # The first original lower degree-three atom on an upper crossing
@@ -10,6 +12,8 @@ choose its highest degree-three atom on that same segment. It satisfies
 the literal original M1 intermediate-atom clause. Thus a component with
 no original connections has no degree-three upper-crossing atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

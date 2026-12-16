@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyUpSigma
-import Boltzmann.Molecule.Cutting.ToyCutExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpSigma
+public import Boltzmann.Molecule.Cutting.ToyCutExecution
 
 /-!
 # Remark 10.7: original atoms cannot return after cutting
@@ -17,6 +19,8 @@ fixed side after freeing a set, or retaining the free side after fixing its
 complement. Output degrees are always degrees of that actual output; no
 equality of free-side and fixed-side boundary degrees is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

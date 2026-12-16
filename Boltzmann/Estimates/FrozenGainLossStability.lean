@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.FrozenGainLossFlow
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Boltzmann.Estimates.FrozenGainLossFlow
+public import Mathlib.Analysis.Calculus.MeanValue
 
 /-!
 # Stability of two literal frozen gain--loss flows
@@ -17,6 +19,8 @@ interval L1 integral. No product of two arbitrary L1 functions is treated
 as integrable. This is a Cauchy prerequisite, not an iteration/convergence,
 spatial regularity, Gaussian-reserve, or clipping theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeSourceMarks
-import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCrossing
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeSourceMarks
+public import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCrossing
 
 /-!
 # A genuine two-mark component after the whole upper cut
@@ -12,6 +14,8 @@ the source, contradicting either reason why the crossing is good.
 Degree control is proved only on the selected connection-free component;
 no global lower no-two or SELECT separation premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

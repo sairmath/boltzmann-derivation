@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
-import Boltzmann.Molecule.Cutting.ToyRegionTree
-import Boltzmann.Molecule.Cutting.ToyThreeCompRemote
+module
+
+public import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
+public import Boltzmann.Molecule.Cutting.ToyRegionTree
+public import Boltzmann.Molecule.Cutting.ToyThreeCompRemote
 
 /-!
 # Section 11: the aggregate component-charge estimate
@@ -10,6 +12,8 @@ The proof counts original marked atoms over the actual disjoint cuts and
 uses sigma only for an aggregate identity. It does not deduce pointwise
 uniqueness of charge targets from that identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

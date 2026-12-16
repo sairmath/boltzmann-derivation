@@ -1,10 +1,12 @@
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
-import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
-import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
-import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
-import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
-import Mathlib.Data.List.Nodup
+module
+
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRun
+public import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+public import Boltzmann.Estimates.Prop1217OriginalPairFamilyComponents
+public import Boltzmann.Estimates.Prop1217OriginalLayerSelectedFamily
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
+public import Mathlib.Data.List.Nodup
 
 /-!
 # One original Choice1 Run for the original primitive pair family
@@ -15,6 +17,8 @@ the original local Run. Terminal SELECT isolation rebases those same Runs
 and preserves their initial FortyFour pieces and zero Four cost.
 The exact ledger records every original head and every mapped block.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

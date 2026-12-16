@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AmbientReductionIndicatorFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514AmbientReductionIndicatorFactorization
 
 /-!
 # Signed component-flow factorization from coordinatewise summability
@@ -20,6 +22,8 @@ are still arbitrary.  Thus these results remove a separate analytic
 hypothesis from the Definition-5.14 route, but they do not prove equation
 (5.59), equation (5.60), or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

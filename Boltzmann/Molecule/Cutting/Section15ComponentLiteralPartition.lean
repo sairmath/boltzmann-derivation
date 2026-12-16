@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ComponentNativeSource
-import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
-import Boltzmann.Molecule.Cutting.Section15FinalInputTimeOrder
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ComponentNativeSource
+public import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
+public import Boltzmann.Molecule.Cutting.Section15FinalInputTimeOrder
 
 /-!
 # Original literal-input cutting on one actual component of the ambient history
@@ -19,6 +21,8 @@ ambient connectedness, or source-support time-order premise is introduced
 by the literal client. This does not identify the restricted input with a
 factor in (3.20), construct a top-layer window, or discard spectator roots.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

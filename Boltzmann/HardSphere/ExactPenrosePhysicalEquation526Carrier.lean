@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseEquation525526
-import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation525526
+public import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Physical quotient carrier for equation (5.26)
@@ -23,6 +25,8 @@ No equation-(5.26) bijection or retained/discarded splitting theorem is
 asserted here.  Establishing such a theorem requires a separate physical
 restriction construction and its uniqueness proof.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

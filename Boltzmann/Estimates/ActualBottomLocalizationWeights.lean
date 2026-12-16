@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualApproximationBolBound
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Definition818FinitePiDensity
-import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+module
+
+public import Boltzmann.Estimates.ActualApproximationBolBound
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Definition818FinitePiDensity
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 /-!
 # Summable coefficients on the actual original bottom ends
@@ -17,6 +19,8 @@ No spatial coverage, pointwise Q decomposition, compact localization, or
 high-velocity-tail estimate follows here. All original bottom ends,
 including isolated empty ends, are retained; an empty carrier is allowed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem tsum_bottomLocalizationCoefficient_le_of_earlier
   rw [tsum_bottomLocalizationCoefficient]
   calc
     _ ≤ ∏ _bottom : data.incidence.BottomEnd, (ENNReal.ofReal B + 1) := by
-      apply Finset.prod_le_prod'
+      apply Finset.prod_le_prod
       intro bottom _member
       let previous := (data.layers.startLayerOfBottomEnd bottom).1 - 1
       have startPositive : 1 ≤ (data.layers.startLayerOfBottomEnd bottom).1 :=

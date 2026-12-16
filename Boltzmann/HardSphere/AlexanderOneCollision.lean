@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Contact
-import Boltzmann.Kinetic.FreeTransport
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import Boltzmann.HardSphere.Contact
+public import Boltzmann.Kinetic.FreeTransport
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-!
 # An explicit nongrazing one-collision branch
@@ -17,6 +19,8 @@ other pairs is a separate branch-selection condition.
 The results here do not assume or assert volume preservation of this
 configuration-dependent collision map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -296,18 +300,18 @@ theorem contDiffOn_oneCollisionBranch {d N : ℕ} (epsilon t : ℝ) (i j : Fin N
   apply contDiffAt_pi.mpr
   intro k
   by_cases hki : k = i
-  · simp only [oneCollisionBranch, if_pos hki]
+  · simp only [oneCollisionBranch, ite_eq_left hki]
     unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
       collisionCoefficient Boltzmann.position Boltzmann.velocity
     dsimp only
     fun_prop
   · by_cases hkj : k = j
-    · simp only [oneCollisionBranch, if_neg hki, if_pos hkj]
+    · simp only [oneCollisionBranch, ite_eq_right hki, ite_eq_left hkj]
       unfold freeTransport phaseCollisionMap postVelocity postPartnerVelocity
         collisionCoefficient Boltzmann.position Boltzmann.velocity
       dsimp only
       fun_prop
-    · simp only [oneCollisionBranch, if_neg hki, if_neg hkj]
+    · simp only [oneCollisionBranch, ite_eq_right hki, ite_eq_right hkj]
       unfold freeTransport
       fun_prop
 

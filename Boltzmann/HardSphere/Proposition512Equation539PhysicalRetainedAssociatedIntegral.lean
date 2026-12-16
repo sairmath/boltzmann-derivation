@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedNormalizedCoordinates
-import Boltzmann.HardSphere.Remark513Equation532Definition511
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537RetainedDefinition511Fibers
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalRetainedNormalizedCoordinates
+public import Boltzmann.HardSphere.Remark513Equation532Definition511
 
 /-!
 # Physical retained slices as equation-(5.32) associated integrals
@@ -16,6 +18,8 @@ The result is a coordinate identity only.  It does not identify an
 equation-(5.17) discarded-complement fiber sum with this pullback, and it does
 not choose a representative of a retained quotient class.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

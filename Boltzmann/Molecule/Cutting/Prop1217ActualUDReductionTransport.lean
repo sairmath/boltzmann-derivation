@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.UDMolecule
-import Boltzmann.Molecule.Cutting.Prop1217
+module
+
+public import Boltzmann.Molecule.Cutting.UDMolecule
+public import Boltzmann.Molecule.Cutting.Prop1217
 
 /-!
 # The actual Proposition 12.15 UD object supplies the Section 13 representation
@@ -15,6 +17,8 @@ This representation bridge does not construct or reprove the physical
 Option 1 execution or its source predicates. It can be applied to the
 already produced opt1UDMolecule and those original producer conclusions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

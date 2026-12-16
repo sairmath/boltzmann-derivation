@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CandidateSourceRelativeHistory
-import Boltzmann.Molecule.Definition317CandidateSourceGate
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceRelativeHistory
+public import Boltzmann.Molecule.Definition317CandidateSourceGate
 
 /-!
 # The genuine local geometric prefix and next-atom test
@@ -16,6 +18,8 @@ test. No local witness, history correspondence, support implication or
 whole-to-piece dynamics equality is a premise. Identifying a query's next
 atom as current and recovering the Fig. 11 piece remain consumer tasks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ theorem candidateFinalLayerSource_geometricPrefix
         (labels ((ambient.layerCutLineEquivIdentity originalLayer).symm (cutLabels.symm particle)).1) =
       gamma (time.1 + start)
         (labels ((ambient.layerCutLineEquivIdentity originalLayer).symm (cutLabels.symm particle)).1)
-    simp only [historyFreeContinuation, dif_pos boundedQuery, restrictTrajectory]
+    simp only [historyFreeContinuation, dite_eq_left boundedQuery, restrictTrajectory]
   rw [same] at geometric
   exact geometric
 

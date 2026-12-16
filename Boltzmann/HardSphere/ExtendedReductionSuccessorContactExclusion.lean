@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
-import Boltzmann.HardSphere.ExtendedReductionSuccessorPositionReader
-import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
+module
+
+public import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
+public import Boltzmann.HardSphere.ExtendedReductionSuccessorPositionReader
+public import Boltzmann.HardSphere.ExtendedReductionEventUpdateRigidity
 
 /-!
 # No strict contact at an actual E-successor's own lower endpoint
@@ -29,6 +31,8 @@ reduction supplies positive epsilon. This proves one successor-endpoint
 constraint, not global separation, recursive branch classification or a
 converse E-realization theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

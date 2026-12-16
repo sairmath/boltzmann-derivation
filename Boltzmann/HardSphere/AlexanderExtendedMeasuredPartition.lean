@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedChronologyMeasurability
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedChronologyMeasurability
 
 /-!
 # A genuine measurable branch partition for the invariant E flow
@@ -10,6 +12,8 @@ branch for the SAME raw representative. The source sets need not be open.
 The actual branch differential, injectivity and unit Jacobian are derived,
 not supplied by a caller or inferred from almost-everywhere map equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

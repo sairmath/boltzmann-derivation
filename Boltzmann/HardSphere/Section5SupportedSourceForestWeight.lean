@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5SupportedCreationTraceUniqueness
+module
+
+public import Boltzmann.HardSphere.Section5SupportedCreationTraceUniqueness
 
 /-!
 # Supported original sources retain the complete Penrose forest weight
@@ -7,6 +9,8 @@ Paper support reads back to the original component and selected-edge
 events. Its three zero-one factors equal one there, so the original source
 weight equals the complete original forest weight, with sign and AL intact.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -24,7 +28,7 @@ private theorem clusterSupport_eq_one_of_ne_zero
   unfold clusterSupportIndicator
   apply Finset.prod_eq_one
   intro cluster _
-  exact if_pos ((clusterSupportIndicator_ne_zero_iff M boundary hd positive Lambda Gamma tau initial).mp
+  exact ite_eq_left ((clusterSupportIndicator_ne_zero_iff M boundary hd positive Lambda Gamma tau initial).mp
     supported cluster)
 
 /-- All three original factors are exactly one on nonzero paper support. -/
@@ -41,7 +45,7 @@ theorem paperWeight_eq_one_of_ne_zero
   unfold paperWeight at supported ⊢
   split at supported
   next existsTimes =>
-    rw [dif_pos existsTimes]
+    rw [dite_eq_left existsTimes]
     have ordered : Definition57OverlapOrderEvent M (Classical.choice existsTimes).overlapTime := by
       have orderNonzero := (mul_ne_zero_iff.mp supported).2
       by_contra noOrder

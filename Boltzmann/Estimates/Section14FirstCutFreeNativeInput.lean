@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14FirstCutComplementVolume
-import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
+module
+
+public import Boltzmann.Estimates.Section14FirstCutComplementVolume
+public import Boltzmann.Molecule.Definition814TerminalFreeNativeStep
 
 /-!
 # SAME actual free native input for the first mixed cut
@@ -12,6 +14,8 @@ SAME state for EACH supplied complementary remainder tuple.
 This is the necessary free-side input for assembling the original physical
 14.28/P6.1/Theorem1 cut source, without an allC hypothesis.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

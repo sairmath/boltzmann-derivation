@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalOJointStep
-import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
+module
+
+public import Boltzmann.Molecule.ActualNormalOJointStep
+public import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
 
 /-!
 # Actual affected classes after deleting an unselected O atom
@@ -16,6 +18,8 @@ This supplies the class split in the actual free-output carrier comparison
 for Definition 8.12 / P8.14. It proves no contact-measure or native-word law.
 All maximal classes, including isolated empty ones, stay in the carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
-import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
+module
+
+public import Boltzmann.Molecule.Definition814ConsumedBranchLocalCompression
+public import Boltzmann.Molecule.Definition73ReducedOverlapPrefix
 
 /-!
 # Actual compressed local laws retain exactly the unconsumed branches
@@ -17,6 +19,8 @@ or independent-phase premise. The separate finite original clock block
 will restore one radial/flux factor and signed time per selected O atom.
 No full contact law or future killing mass is normalized here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,7 +89,7 @@ theorem map_compressedLocal_decode_eq_reduced (epsilon : ℝ)
   · have member : index ∈ actualSelectedOverlapIndices
         schedule hpath presentations selection :=
       (mem_actualSelectedOverlapIndices schedule hpath presentations selection index).2 touched
-    rw [compressedLocalKernel, if_pos touched, Kernel.comap_apply,
+    rw [compressedLocalKernel, ite_eq_left touched, Kernel.comap_apply,
       map_selectedCompressedKernel_decodeOutput,
       reducedLocalKernel_of_mem schedule hpath presentations
         (actualSelectedOverlapIndices schedule hpath presentations selection) index epsilon member,
@@ -97,7 +101,7 @@ theorem map_compressedLocal_decode_eq_reduced (epsilon : ℝ)
       exact touched ((mem_actualSelectedOverlapIndices
         schedule hpath presentations selection index).1 member)
     have empty : mask = ∅ := Finset.not_nonempty_iff_eq_empty.mp touched
-    rw [compressedLocalKernel, if_neg touched,
+    rw [compressedLocalKernel, ite_eq_right touched,
       Kernel.map_apply _ (measurable_compressOutput mask),
       reducedLocalKernel_of_not_mem schedule hpath presentations
         (actualSelectedOverlapIndices schedule hpath presentations selection) index epsilon absent]

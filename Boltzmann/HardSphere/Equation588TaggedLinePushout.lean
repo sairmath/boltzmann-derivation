@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ExceptionalSequence
+module
+
+public import Boltzmann.HardSphere.Section15ExceptionalSequence
 
 /-!
 # Tagged line pushout before equation (5.88)
@@ -17,6 +19,8 @@ kernel condition rather than assumed.  The file does not remove matched end
 edges, insert bonds, construct incidence data or lifespans, or claim the
 equation-(5.88) merged molecule.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

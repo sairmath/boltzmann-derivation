@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalNondegenerateFrontierNullity
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+module
+
+public import Boltzmann.Molecule.OriginalNondegenerateFrontierNullity
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
 
 /-!
 # Signed common-profile limits on the original nondegenerate event and its complement
@@ -19,6 +21,8 @@ positive-scale integrability are derived in the provider, not assumed.
 No arbitrary Borel limit, finite-total-source, ambient AE restriction,
 algorithmic cell selection or every-prescribed-fixed-fiber law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderExceptionalMeagreness
-import Boltzmann.HardSphere.AlexanderNonoverlapSupport
-import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalMeagreness
+public import Boltzmann.HardSphere.AlexanderNonoverlapSupport
+public import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
 
 /-!
 # A residual two-sided regular witness in the actual nonoverlap carrier
@@ -16,6 +18,8 @@ preimage under actual velocity reversal. It is a witness, not a new
 definition of the original invariant carrier. Its inclusion in that
 carrier requires the separate genuine reverse-prefix splice theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

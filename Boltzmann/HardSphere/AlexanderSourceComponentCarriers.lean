@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Literal deleted clusters and collision-graph components
@@ -13,6 +15,8 @@ O-atoms are allowed: their two serial branches are not joined by an edge
 of the collision graph. The line-path and both two-port laws remain
 explicit. This module makes no claim about bond-based recollision ranks.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakTallyBPortForms
-import Boltzmann.Estimates.Prop1217ActualNonweakThirtyThreeBNondegenerateTransport
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakTallyBPortForms
+public import Boltzmann.Estimates.Prop1217ActualNonweakThirtyThreeBNondegenerateTransport
 
 /-!
 # Actual atom-bearing B carriers of one recorded historical/direct step
@@ -13,6 +15,8 @@ all preceding whole-source EMPTY components remain exterior.
 This module does not identify the whole historical free output with the
 direct twice-cut output, and does not assert a source or signed-Q law.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Definition514SingleClassMarkedEmbedding
-import Boltzmann.HardSphere.Definition514RealizedRetainedClassFiber
-import Boltzmann.HardSphere.Definition514RealizedComponentRootRestriction
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+module
+
+public import Boltzmann.HardSphere.Definition514SingleClassMarkedEmbedding
+public import Boltzmann.HardSphere.Definition514RealizedRetainedClassFiber
+public import Boltzmann.HardSphere.Definition514RealizedComponentRootRestriction
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
 
 /-!
 # Independent-choice factors of the actual component class product
@@ -23,6 +25,8 @@ This is a quotient and coordinate identity for the actual finite product.
 It does not assert invariance of a raw average, identify an operator with
 a product, assume physical compatibility, or regroup an infinite sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

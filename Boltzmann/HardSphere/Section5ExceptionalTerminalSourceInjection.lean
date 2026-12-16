@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
-import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
-import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalClassPrefixFaithfulness
+public import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+public import Boltzmann.HardSphere.ExactDefinition320FErrorRootFiberFinite
 
 /-!
 # The original full error sources inject into the exact error root fiber
@@ -19,6 +21,8 @@ permutations, or equality between bounded and unbounded error families. The
 original orbit average and the actual positive-integral comparison are
 separate consumers; neither is replaced here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ private theorem roots_read (source : ErrorSource) (index : CumulantLayerIndex el
   change (if bounded : index.1 ≤ ell.1 - 1 then
     (priorSequence selectors two source).roots
       ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, bounded⟩⟩ else Finset.Icc 1 s) = _
-  rw [dif_pos lower]
+  rw [dite_eq_left lower]
 
 private theorem piece_read (source : ErrorSource)
     (piece : PositiveCumulantLayerIndex ell.1) (before : piece.1 < ell.1) :
@@ -198,20 +202,20 @@ theorem sourceToErrorRootFiber_injective :
   apply Subtype.ext
   exact errorClassPrefixChoice_eq_of_wholeIso selectors two first.1 second.1 first.2 second.2 iso
 
-private instance marksFintype (labels : Finset ℕ) :
+instance marksFintype (labels : Finset ℕ) :
     Fintype {previous : Finset ℕ // previous ⊆ labels} :=
   Fintype.subtype labels.powerset (fun _ => Finset.mem_powerset)
 
-private instance priorFinite (layer : ℕ) (roots : Finset ℕ) :
+instance priorFinite (layer : ℕ) (roots : Finset ℕ) :
     Finite (SourceChoice selectors layer roots) := sourceChoice_finite selectors layer roots
 
-private instance sourceFinite : Finite ErrorSource := by
+instance sourceFinite : Finite ErrorSource := by
   letI : Finite (Definition511FError (parameters.definition57ParametersAt ell) ell.1 s) :=
     definition511FError_finite
   infer_instance
 
-private instance fullSourceFintype : Fintype FullErrorSource := Fintype.ofFinite _
-private instance targetFintype : Fintype ErrorTarget := Fintype.ofFinite _
+instance fullSourceFintype : Fintype FullErrorSource := Fintype.ofFinite _
+instance targetFintype : Fintype ErrorTarget := Fintype.ofFinite _
 
 /-- Nonnegative weighted image enlargement into the entire existing exact
 error root fiber, with coefficient one and without reverse coverage. -/

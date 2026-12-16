@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
-import Mathlib.MeasureTheory.Integral.Marginal
+module
+
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
+public import Mathlib.MeasureTheory.Integral.Marginal
 
 /-!
 # An actual empty-edge phase factor of the regular scheduled source
@@ -18,6 +20,8 @@ and every other bottom phase, all atom clocks and the complete joint test.
 No independence, normalization, source identification or contact support
 certificate is passed by a caller. This is not a native-cut-word identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -66,7 +70,7 @@ private theorem regularContact_emptyUpdate_iff
   have read (port : M.Port) :
       Function.update state.1 edge phase (M.portEdge port) = state.1 (M.portEdge port) :=
     Function.update_of_ne (different port) phase state.1
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq,
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq,
     incomingPhasePair, outgoingPhasePair, read]
 
 /-- Changing one genuine empty bottom phase pushes the actual raw fiber

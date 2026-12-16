@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
 
 /-!
 # Actual oriented bonds of the all-line raw atom prefix
@@ -16,6 +18,8 @@ requires no descendant closure, target path or target well-formedness.
 No layer, initial-link endpoint, full molecule, history oracle or physical
 trajectory is assigned by this raw orientation result.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideAtoms
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutLayerOutsideAtoms
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
 
 /-!
 # Directed fixed-end conditions on the actual outside outputs
@@ -11,6 +13,8 @@ monotonicity show that the relevant directed edges were never cut. A second
 free-side crossing can only create a free end. No output fullness, original
 line carrier, or unproved output condition is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -62,7 +66,7 @@ theorem toyCutLayerOutside_free_noCTopFixedEnd (data : MoleculeData)
     .nonemptyEnd .free else R.incidence.edgeForm (R.incidence.portEdge q)) ≠ _
   split_ifs
   · simp
-  · rw [data.toyCutOutput_port_edgeForm hdata W false q, if_neg hnot]
+  · rw [data.toyCutOutput_port_edgeForm hdata W false q, ite_eq_right hnot]
     exact data.incidence.isFull_iff_no_fixedEnd.mp hfull _
 
 /-- The saved actual low fixed remainder has no C-bottom fixed end, as
@@ -103,9 +107,9 @@ theorem toyCutLayerOutside_fixed_noCBottomFixedEndIn (data : MoleculeData)
   rw [RawIncidence.portForm_univ]
   change (R.toyCutOutput hR S false).incidence.edgeForm
     ((R.toyCutOutput hR S false).incidence.portEdge p) ≠ _
-  rw [R.toyCutOutput_port_edgeForm hR S false p, if_neg hnotSecond]
+  rw [R.toyCutOutput_port_edgeForm hR S false p, ite_eq_right hnotSecond]
   change R.incidence.edgeForm (R.incidence.portEdge q) ≠ _
-  rw [data.toyCutOutput_port_edgeForm hdata W false q, if_neg hnotFirst]
+  rw [data.toyCutOutput_port_edgeForm hdata W false q, ite_eq_right hnotFirst]
   exact data.incidence.isFull_iff_no_fixedEnd.mp hfull _
 
 end

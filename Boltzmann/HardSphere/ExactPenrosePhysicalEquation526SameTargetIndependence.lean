@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
-import Boltzmann.HardSphere.RootedPenroseSameTargetRestrictionIndependence
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526CanonicalRestriction
+public import Boltzmann.HardSphere.RootedPenroseSameTargetRestrictionIndependence
 
 /-!
 # Same-target schedule and trace independence for equation (5.26)
@@ -14,6 +16,8 @@ This theorem does not yet compare distinct but physically isomorphic target
 presentations.  Consequently it is a genuine cross-schedule/trace result for
 one raw source, but not the full quotient-level split-naturality criterion.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

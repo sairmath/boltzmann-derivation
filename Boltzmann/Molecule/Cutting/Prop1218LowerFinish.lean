@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinishCycle
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinishCycle
 
 /-!
 # Complete general C/O lower finishing with the original Four budget
@@ -9,6 +11,8 @@ The resulting original tally exhausts the source. Every cycle and every
 intermediate elementary state remains recorded; the Four budget telescopes
 against the actual original full-component count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

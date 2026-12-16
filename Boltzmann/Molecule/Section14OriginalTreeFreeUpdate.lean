@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
-import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
+module
+
+public import Boltzmann.Molecule.Section14OriginalTreeFreeOwners
+public import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
 
 /-!
 # Section 14: actual free-owner updates in the original two-slot chart
@@ -8,6 +10,8 @@ The original tree itself selects the free owner and the other anchored
 slot. The chart formula holds for every complete background live tuple;
 no alignment is assumed and the actual branch presentation is unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,7 +81,7 @@ theorem section14OriginalTree_free_update_chart {d : ℕ}
         (Function.update_of_ne distinct.symm phase base).symm
     · have second : freeLine = owners.2 := owner.resolve_left first
       simp only [show ¬ M.section14OriginalTreeFreeOwner uniqueRoot connected hasAtom allDescendants rhoZero schedule index =
-          (actualBottomOwnerPair schedule presentations index).1 from first, if_false]
+          (actualBottomOwnerPair schedule presentations index).1 from first, ite_false]
       change topAtSlot 0 (base owners.1) phase =
         (Function.update base freeLine phase owners.1, Function.update base freeLine phase owners.2)
       rw [second]

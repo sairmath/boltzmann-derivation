@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
-import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
-import Boltzmann.Molecule.ExactDefinition320
+module
+
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+public import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
+public import Boltzmann.Molecule.ExactDefinition320
 
 /-!
 # Atom-free line boundary for all-line lifespan coverage
@@ -14,6 +16,8 @@ used unchanged after that paper-facing boundary is imposed.
 No empty end is forbidden here: an atom-free line with a nonempty lifespan is
 still allowed.  The failure is exactly endpoint order and layer coverage.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

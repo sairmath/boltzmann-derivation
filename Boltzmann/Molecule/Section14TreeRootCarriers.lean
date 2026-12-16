@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14TreeRootEdgeForms
-import Boltzmann.Molecule.Section14OriginalBranchLines
+module
+
+public import Boltzmann.Molecule.Section14TreeRootEdgeForms
+public import Boltzmann.Molecule.Section14OriginalBranchLines
 
 /-! # Proposition 14.4: original root and child incidence carriers
 
@@ -7,6 +9,8 @@ The two branch edge sets contain actual child edges, or the actual bottom
 end for an empty branch. Together with the two root top ends they exhaust
 the original edge carrier. Original ports split by their original atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,8 +79,8 @@ theorem root_port_partition :
 zero-order case. No synthetic edge is added to the original carrier. -/
 def rootBranchEdges (slot : Fin 2) : Finset M.data.incidence.Edge :=
   match M.section14OriginalChildAtSlot (R) tree.rootPresentation slot with
-  | none => {M.data.incidence.portEdge
-      (if slot = 0 then tree.rootPresentation.bottomFirst else tree.rootPresentation.bottomSecond)}
+  | none => {(M.data.incidence.portEdge
+      (if slot = 0 then tree.rootPresentation.bottomFirst else tree.rootPresentation.bottomSecond))}
   | some child => Finset.univ.filter (EdgeMeetsAtomSubmolecule M.data (M.data.incidence.descendantsOf child))
 
 private theorem branch_edge_owner (slot : Fin 2) {edge : M.data.incidence.Edge}

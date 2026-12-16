@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
-import Mathlib.Order.Interval.Set.OrdConnectedComponent
+module
+
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
+public import Mathlib.Order.Interval.Set.OrdConnectedComponent
 
 /-!
 # Actual global maximal extensions of original trajectory pieces
@@ -14,6 +16,8 @@ This construction needs no regularity or finiteness assumption. Those
 properties are needed later to identify an explicit interval carrier and
 its event endpoints, not for existence of the original maximal extension.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

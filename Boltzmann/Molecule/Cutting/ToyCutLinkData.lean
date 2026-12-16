@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.InitialLink
+module
+
+public import Boltzmann.Molecule.InitialLink
 
 /-!
 # All initial links retained by a cut
@@ -14,6 +16,8 @@ The link equivalence retains every original link identity. Well-formedness
 uses the inherited lower layer bound and start layers at the retained bottom
 ends; it does not require a bijection between old and new particle lines.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

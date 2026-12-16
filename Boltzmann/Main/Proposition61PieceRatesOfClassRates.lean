@@ -1,6 +1,8 @@
-import Boltzmann.Main.Proposition61ClassRateSums
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
+module
+
+public import Boltzmann.Main.Proposition61ClassRateSums
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 
 /-!
 # The contextual Proposition 6.1 piece-rates from the per-class heads
@@ -44,6 +46,8 @@ and `s = upsilon/(20 Gamma)` or `s = 9 upsilon/20 - theta_0 > 0`. Then:
 
 The five heads are hypotheses; none is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

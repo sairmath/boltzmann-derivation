@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalThreeFixedFamily
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeFixedFamily
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # An original live top port at the second actual O site
@@ -9,6 +11,8 @@ The original record is the second literal remainder of a free piece, not
 the remainder of the whole molecule on the second singleton. No earlier
 record list, fixed-three correspondence or counted gain is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

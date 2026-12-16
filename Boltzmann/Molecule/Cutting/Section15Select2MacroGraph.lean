@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2MacroDegree
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # Section 15: original bond identities in the current free macro
@@ -12,6 +14,8 @@ The graph isomorphism below retains every literal bond identity and both
 original endpoints, including parallel bonds. No raw-prototype path
 certificate or supplied graph correspondence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ theorem section15RefinementPiece_parentVia
     have intactA := M.toy_segmentIntact_of_parentVia path allC via
       (M.toyFreeAtomEquiv A n).property (M.toyFreeAtomEquiv A m).property
     change (if M.SegmentIntact S (M.toyFreeEdgeEquiv A e).val then _ else _) = _
-    rw [if_pos (intactA.mono subset)]
+    rw [ite_eq_left (intactA.mono subset)]
     exact free.1
 
 private def section15RefinementDecodedBond
@@ -112,8 +116,8 @@ def section15RefinementBondEquiv
     have intactA := M.toy_segmentIntact_of_parentVia path allC
       (orientation.parentVia_endpoints e.val) endpoints.1 endpoints.2
     change (if M.SegmentIntact S (M.toyFreeEdgeEquiv A f).val then _ else _) = _
-    rw [decode, if_pos (intactA.mono subset), M.toyFreePiece_edgeForm, decode,
-      if_pos intactA]
+    rw [decode, ite_eq_left (intactA.mono subset), M.toyFreePiece_edgeForm, decode,
+      ite_eq_left intactA]
     exact e.val.property
   left_inv e := by
     apply Subtype.ext

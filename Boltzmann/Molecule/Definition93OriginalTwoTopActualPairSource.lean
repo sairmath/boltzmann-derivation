@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopComplementChart
-import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
-import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopComplementChart
+public import Boltzmann.Molecule.Definition93OriginalTwoTopFixedPairVolume
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomSchedule
 
 /-!
 # Actual dependent backward pair source with two original fixed tops
@@ -22,6 +24,8 @@ clocks. No independent G input, alignment, source identity, contact,
 positivity, integrability or almost-everywhere premise is supplied. This
 is not a molecule-wide time reversal or a completed Proposition 9.3 gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

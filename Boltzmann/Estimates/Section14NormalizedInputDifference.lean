@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SurfaceDifferenceUniformBol
-import Boltzmann.Estimates.Section14NormalizedInputLimit
+module
+
+public import Boltzmann.Estimates.Section14SurfaceDifferenceUniformBol
+public import Boltzmann.Estimates.Section14NormalizedInputLimit
 
 /-! # P14.5: quantitative comparison of the original retained and zero-tree integrals -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

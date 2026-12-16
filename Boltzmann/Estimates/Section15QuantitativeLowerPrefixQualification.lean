@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerQuantities
-import Boltzmann.Estimates.Section15QuantitativeCountReader
-import Boltzmann.Estimates.Prop97BlueprintInterface
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeLowerPrefixLayerQuantities
+public import Boltzmann.Estimates.Section15QuantitativeCountReader
+public import Boltzmann.Estimates.Prop97BlueprintInterface
 
 /-!
 # Section 15, Case 1: `M<ℓ` is an actual source of Proposition 9.7 at layer `ℓ − 1`
@@ -34,6 +36,8 @@ proved here; the remaining fields of the Proposition 9.7 source input (labels,
 widths, densities, initial-link factor, branch presentations) are not
 constructed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -187,16 +191,16 @@ theorem lower_clauseD (layer : AtomLayer (lowerData M.molecule.wellFormed input)
   · have originalBottom : originalLayer input layer = M.molecule.data.layers.bounds.bottom := by
       have values := congrArg Subtype.val bottom
       exact Subtype.ext values
-    rw [if_pos originalBottom] at clause
-    rw [if_pos bottom]
+    rw [ite_eq_left originalBottom] at clause
+    rw [ite_eq_left bottom]
     exact lower_clauseDBottom M input clause
   · have originalBottom : originalLayer input layer ≠ M.molecule.data.layers.bounds.bottom := by
       intro equal
       apply bottom
       have values := congrArg Subtype.val equal
       exact Subtype.ext values
-    rw [if_neg originalBottom] at clause
-    rw [if_neg bottom]
+    rw [ite_eq_right originalBottom] at clause
+    rw [ite_eq_right bottom]
     obtain ⟨previous, above⟩ := clause
     exact ⟨_, lower_clauseDAbove layer previous above⟩
 

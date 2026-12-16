@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryProduct
+module
+
+public import Boltzmann.HardSphere.Section5FullSourceGeometricHistoryProduct
 
 /-!
 # The original full PAPER source bounded by the same geometric whole Q
@@ -9,6 +11,8 @@ product with the already constructed structural nonroot coordinates. The
 pointwise history/product reader is applied before the positive integral;
 no geometric measurability or integrability premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

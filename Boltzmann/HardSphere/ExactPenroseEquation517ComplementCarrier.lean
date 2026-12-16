@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517RetainedFibers
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517RetainedFibers
 
 /-!
 # Physical complement carriers for equation (5.17)
@@ -16,6 +18,8 @@ molecule as a `Definition53OneLayerCMolecule`.  Its particle subset is then
 proved to be the literal complement, inside `[N]`, of the retained
 molecule's canonically constructed subset.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

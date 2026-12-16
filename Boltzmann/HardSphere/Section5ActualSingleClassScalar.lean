@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualMarkedClassScalar
-import Boltzmann.HardSphere.Definition514RootPhaseProjection
-import Boltzmann.HardSphere.Definition514SingleClassMarkedEmbedding
+module
+
+public import Boltzmann.HardSphere.Section5ActualMarkedClassScalar
+public import Boltzmann.HardSphere.Definition514RootPhaseProjection
+public import Boltzmann.HardSphere.Definition514SingleClassMarkedEmbedding
 
 /-!
 # Actual single-component scalar at its original root phase
@@ -16,6 +18,8 @@ uses the proved singleton root chart, not evaluation of a general root-AE
 identity on a prescribed slice. No equation-(5.15) certificate, L1 premise,
 or constancy of a nonroot permutation orbit is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

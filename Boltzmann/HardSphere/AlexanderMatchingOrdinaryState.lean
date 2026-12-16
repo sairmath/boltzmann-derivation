@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
-import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingChronologyDomain
+public import Boltzmann.HardSphere.AlexanderOrdinaryIncomingNormalForm
 
 /-!
 # Ordinary incoming states of the actual matching candidate
@@ -15,6 +17,8 @@ The resulting lift uses the existing ordinary nonoverlap carrier and its
 actual quotient projection. Continuity of that quotient-valued evaluation
 as initial data vary remains a separate gluing theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

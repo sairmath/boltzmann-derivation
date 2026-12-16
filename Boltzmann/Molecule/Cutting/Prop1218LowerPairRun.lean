@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperPair
-import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperCut
-import Boltzmann.Molecule.Cutting.Option1Run
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperPair
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperCut
+public import Boltzmann.Molecule.Cutting.Option1Run
 
 /-!
 # The actual lower adjacent-pair repair of Definition 13.12(4)
@@ -10,6 +12,8 @@ actual 33 piece for general C/O atoms. Record that cut in the original Run.
 The source pair geometry supplies the connected-cut invariant internally:
 its actual remainder remains a forest with only degrees three and four.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalBoundarySource
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalBoundarySource
 
 /-!
 # Original u and S from the complete boundary domain
@@ -8,6 +10,8 @@ avoidance counts, selected lines and rhoSecond. A physical layer is still
 an original AtomLayer. Positive inputs read the existing definitions
 literally; H0 is never represented by a fictitious atom layer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

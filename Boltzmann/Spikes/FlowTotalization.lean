@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # M0 spike: almost-everywhere flow totalization
@@ -6,6 +8,8 @@ import Mathlib
 This generic structure tests the conull-set and totalized-flow interface. It is
 not the final specification of paper Proposition 1.2 or an external axiom.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Spikes
 

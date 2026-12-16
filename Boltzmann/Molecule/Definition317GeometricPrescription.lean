@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.CompletedPrescribedReduction
-import Boltzmann.Molecule.GoverningSoundness
-import Boltzmann.Molecule.HistoryFreeContinuation
+module
+
+public import Boltzmann.Molecule.CompletedPrescribedReduction
+public import Boltzmann.Molecule.GoverningSoundness
+public import Boltzmann.Molecule.HistoryFreeContinuation
 
 /-!
 # The geometric history predicate of Definition 3.17
@@ -24,6 +26,8 @@ This defines the actual history property; it is not an existence or
 uniqueness theorem for relative reductions. Constructing witnesses and
 comparing the resulting dynamics with replay are separate theorems.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14CyclicClusterOriginalGood
-import Boltzmann.Molecule.Section14ClusterBlockConcatenation
-import Boltzmann.Molecule.Section14CyclicClusterRanks
+module
+
+public import Boltzmann.Molecule.Section14CyclicClusterOriginalGood
+public import Boltzmann.Molecule.Section14ClusterBlockConcatenation
+public import Boltzmann.Molecule.Section14CyclicClusterRanks
 
 /-!
 # Actual original blocks with one good certificate at every cyclic rank
@@ -10,6 +12,8 @@ root pieces. At each rank occupied by a positive original exact cluster,
 use its proved original good block. Distinct clusters have distinct ranks,
 so this constructs one compatible whole run with all good certificates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

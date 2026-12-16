@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedGeometry
+module
+
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedGeometry
 
 /-!
 # The childless fixed cut at every top configuration
@@ -22,6 +24,8 @@ fixed backward law at the copied boundary, with the complete original state
 recovered (`topFiber`). Every fixed tuple is used; no almost-everywhere
 statement is restricted to a fiber, and no Liouville step is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -603,7 +607,7 @@ theorem topFiber (childless : Childless data site) (fixedAreTop : FixedEndsAreTo
         ((fun edge : FixedTopEdge (OutF) =>
           copiedBoundaryAt data wf S d fixed free ⟨edge.1.1, edge.2⟩), otherL)) :=
     (topSplit fixedPath).symm.measurable.comp
-      ((measurable_pi_lambda _ fun edge =>
+      ((Measurable.of_eval fun edge =>
         (measurable_pi_apply _).comp (measurable_copiedBoundaryAt data wf S fixed)).prodMk
         measurable_const)
   have hOuter : Measurable (fun free : Definition73AllEdgeRealAssociatedVariables d (OutT) =>

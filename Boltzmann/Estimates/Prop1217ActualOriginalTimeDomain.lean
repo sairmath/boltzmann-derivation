@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Boltzmann.Molecule.ActualPartialDeletionJointDomination
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
-import Boltzmann.Molecule.Cutting.Lemma126
+module
+
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Boltzmann.Molecule.ActualPartialDeletionJointDomination
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
+public import Boltzmann.Molecule.Cutting.Lemma126
 
 /-!
 # Lemma 12.6 clocks produced from the original physical domain
@@ -17,6 +19,8 @@ The original (7.5) membership is a physical support condition. It is not
 deduced for arbitrary SplittingData from regular contact at individual
 atoms, and no target time-order premise is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

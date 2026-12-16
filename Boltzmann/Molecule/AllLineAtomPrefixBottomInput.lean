@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixBottomPhase
-import Boltzmann.Molecule.AllLineAtomPrefixInitialLinkFactor
-import Boltzmann.Molecule.Definition73InputSignIsolation
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixBottomPhase
+public import Boltzmann.Molecule.AllLineAtomPrefixInitialLinkFactor
+public import Boltzmann.Molecule.Definition73InputSignIsolation
 
 /-!
 # Exact normalized bottom input of the COMPLETE original-bounds prefix
@@ -26,6 +28,8 @@ SAME equation-(3.13) input; it does not equate its plus shift with the
 different printed minus shift of (7.8), replace separate magnitudes by
 an unsigned product, transport an integral, or identify prescribed flow.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

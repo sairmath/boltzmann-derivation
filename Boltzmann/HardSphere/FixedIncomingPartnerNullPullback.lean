@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
-import Mathlib.Analysis.InnerProductSpace.TwoDim
+module
+
+public import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Two-dimensional fixed-incoming second-outgoing null-set pullback
@@ -18,6 +20,8 @@ so an all-dimensional statement would be false. Higher-dimensional
 rotational averaging is not asserted or supplied by this two-dimensional
 argument. No velocity-pair AE result is restricted to a fixed fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -78,7 +82,7 @@ theorem measurePreserving_collisionNormalMapIsometry
   congr 1
   exact R.measurePreserving.measure_preimage_emb R.toHomeomorph.measurableEmbedding _
 
-private instance velocityTwo_finrank : Fact (Module.finrank ℝ (Boltzmann.Velocity 2) = 2) :=
+instance velocityTwo_finrank : Fact (Module.finrank ℝ (Boltzmann.Velocity 2) = 2) :=
   ⟨finrank_euclideanSpace_fin⟩
 
 private def planarQuarterTurn : Boltzmann.Velocity 2 ≃ₗᵢ[ℝ] Boltzmann.Velocity 2 :=
@@ -119,12 +123,12 @@ at every fixed incoming velocity. The quarter-turn of the full sphere
 identifies it exactly with the already-proved first outgoing map. -/
 theorem quasiMeasurePreserving_postPartnerVelocity_fixedIncoming_two
     (v : Boltzmann.Velocity 2) :
-    Measure.QuasiMeasurePreserving
+    MeasureTheory.QuasiMeasurePreserving
       (fun p : Boltzmann.Velocity 2 × CollisionNormal 2 => postPartnerVelocity v p.1 p.2)
       ((volume : Measure (Boltzmann.Velocity 2)).prod (collisionSphereMeasure 2))
       volume := by
   have hrot := MeasureTheory.QuasiMeasurePreserving.prodMap
-    (Measure.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity 2)))
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity 2)))
       (measurePreserving_collisionNormalMapIsometry planarQuarterTurn).quasiMeasurePreserving
   have h := (quasiMeasurePreserving_postVelocity_fixedIncoming v).comp hrot
   have heq : (fun p : Boltzmann.Velocity 2 × CollisionNormal 2 => postPartnerVelocity v p.1 p.2) =

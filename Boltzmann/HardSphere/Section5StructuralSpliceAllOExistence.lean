@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.Molecule.ODeletionAdmissibleNormalization
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.Molecule.ODeletionAdmissibleNormalization
 
 /-!
 # Actual complete O-deletion of the structural splice
@@ -12,6 +14,8 @@ candidate. The already proved exact local normalization theorem then
 constructs a genuine complete O-deletion of the whole candidate from the
 pieces' actual deletions. No Full premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

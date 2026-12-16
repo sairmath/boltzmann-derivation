@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutOutputData
-import Boltzmann.Molecule.Cutting.ToyCutRawForms
-import Boltzmann.Molecule.Cutting.ToyRefinementPiece
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOutputData
+public import Boltzmann.Molecule.Cutting.ToyCutRawForms
+public import Boltzmann.Molecule.Cutting.ToyRefinementPiece
 
 /-!
 # Actual fixed output and the original residual port carrier
@@ -16,6 +18,8 @@ These primitive identities retain every already fixed port form. They do
 not assert a complete multi-step cutting history or transfer the raw
 prototype's particle-line or link naming to the standalone output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

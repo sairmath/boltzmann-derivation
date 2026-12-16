@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBLeafScores
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
-import Boltzmann.Estimates.Prop97QualifiedGainLedger
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBLeafScores
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoWord
+public import Boltzmann.Estimates.Prop97QualifiedGainLedger
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
 
 /-!
 # The three kinds of new leaves of Case B (cc, P12.11)
@@ -25,6 +27,8 @@ file reads every new leaf of each kind:
 
 Nonclaims: no choice of plan and no payment.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

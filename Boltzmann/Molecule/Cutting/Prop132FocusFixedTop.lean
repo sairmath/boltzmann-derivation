@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop132FocusForest
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132FocusForest
 
 /-!
 # Fixed top ports created during an original 2CONNUP focus phase
@@ -9,6 +11,8 @@ only through a focus ancestor. The direct parent on that same segment
 also belongs to the live focus, including serial O intermediates.
 The original forest then bounds actual fixed top ports by one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

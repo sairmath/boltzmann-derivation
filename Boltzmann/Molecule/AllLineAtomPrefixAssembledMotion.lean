@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AllLineAtomPrefixLinePath
-import Boltzmann.Molecule.AllLineAtomPrefixRegularState
-import Boltzmann.Molecule.Definition73AssembledFreeFlightLaw
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+public import Boltzmann.Molecule.AllLineAtomPrefixRegularState
+public import Boltzmann.Molecule.Definition73AssembledFreeFlightLaw
 
 /-!
 # Actual admissible motion assembled on every original prefix line
@@ -25,6 +27,8 @@ This does NOT yet identify the target trajectory with the source history's
 free continuation. No layer completion, associated reduction, governing
 oracle, nonoverlap or prescribed-trajectory identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

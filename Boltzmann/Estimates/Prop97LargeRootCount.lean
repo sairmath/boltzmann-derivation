@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97LargeRootNineTop
-import Boltzmann.Molecule.Cutting.Prop123Run
-import Boltzmann.Molecule.Cutting.InitialGainGoodness
+module
+
+public import Boltzmann.Estimates.Prop97LargeRootNineTop
+public import Boltzmann.Molecule.Cutting.Prop123Run
+public import Boltzmann.Molecule.Cutting.InitialGainGoodness
 
 /-!
 # Proposition 12.3, large root: equation (12.3) with initial gains
@@ -41,6 +43,8 @@ initial-link forest; it is not derived here.
 Nonclaims: no good molecule is constructed here (see `Prop97LargeRootGoods`),
 and nothing about Proposition 9.7 or the large-root producer is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

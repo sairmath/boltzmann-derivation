@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RerootedPaperWeight
-import Boltzmann.HardSphere.Section5PhysicalCreatedRerooting
-import Boltzmann.HardSphere.Section5OriginalSourceFlowBridge
+module
+
+public import Boltzmann.HardSphere.Section5RerootedPaperWeight
+public import Boltzmann.HardSphere.Section5PhysicalCreatedRerooting
+public import Boltzmann.HardSphere.Section5OriginalSourceFlowBridge
 
 /-!
 # Fixed rerooting retains the complete physical source weight and product
@@ -10,6 +12,8 @@ transport. On the literal trace, root changes preserve all paper factors,
 the forest sign and the entire original AL multiplier. Physical product
 maps agree pointwise because their original particle subsets are unchanged.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

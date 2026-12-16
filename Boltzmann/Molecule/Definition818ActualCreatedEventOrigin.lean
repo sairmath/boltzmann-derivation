@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
+module
+
+public import Boltzmann.Molecule.Definition818ActualCreatedFixedOrigin
 
 /-!
 # Actual creation events retain specified earlier terminal edge origins
@@ -21,6 +23,8 @@ components are retained. This does not identify the singleton-lowest-C
 anchor with the printed external bottom edge or assert a native singular
 cut law or unrestricted Proposition 8.18.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

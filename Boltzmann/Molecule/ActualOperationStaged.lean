@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualOperationWord
-import Boltzmann.Molecule.ActualOperationRefinement
+module
+
+public import Boltzmann.Molecule.ActualOperationWord
+public import Boltzmann.Molecule.ActualOperationRefinement
 
 /-!
 # actual staged operation sequences and their normal form
@@ -29,6 +31,8 @@ exact branch correspondence and `cells_toBranch` the equality of every
 cumulative cell.  The final identity `literal_indicator_eq_sum_staged`
 consumes them in `literal_indicator_eq_sum_word`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

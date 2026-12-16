@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutRegularSequence
-import Boltzmann.Molecule.LayerCutInitialLinkLabels
+module
+
+public import Boltzmann.HardSphere.LayerCutRegularSequence
+public import Boltzmann.Molecule.LayerCutInitialLinkLabels
 
 /-!
 # The actual cut sequence has the exact initial-link pregluing boundary
@@ -12,6 +14,8 @@ sequence or its initial boundary. Source: (5.87)--(5.88), printed pages
 57--58, with Definition 3.20(1d) and Definition 5.14. Reassembly, inverse
 isomorphism, source-class descent and the equation itself remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
-import Boltzmann.Molecule.ActualSingleFixedNativeChart
-import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
-import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
+public import Boltzmann.Molecule.ActualSingleFixedNativeChart
+public import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
+public import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
 
 /-!
 # Actual whole-{3} C components: original composite-event gain
@@ -37,6 +39,8 @@ is used. Unselected components, including isolated empty edges, remain.
 This is not an O-case, arbitrary Borel trace, physical Delta identity,
 fixed-fiber profile convergence or full Proposition9.2 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -173,6 +177,9 @@ theorem exists_actual_joint_kernel_and_composite_sharp_gain
         exact Filter.Eventually.of_forall fun fixed => by
           simpa only [Real.norm_eq_abs, edgeRead, side, ite_true, Kernel.comap_apply] using
             (facts.2.2.1 (chart fixed)).2
+        exact Measurable.aestronglyMeasurable (by
+          simpa only [edgeRead, Function.comp_def, Kernel.comap_apply] using
+            facts.2.1.comp chart.measurable)
   · let chart := ActualSingleFixedNativeChart.fixedBottomChart
       atom presentations fixed_shape d
     have edgeRead : (presentations atom).bottomEdgeAtSlot 0 = target.incidence.portEdge port :=
@@ -198,6 +205,9 @@ theorem exists_actual_joint_kernel_and_composite_sharp_gain
         exact Filter.Eventually.of_forall fun fixed => by
           simpa only [Real.norm_eq_abs, ActualCompositeWeakEvent.event, edgeRead, side,
             reduceCtorEq, ite_false, Kernel.comap_apply] using (facts.2.2.1 (chart fixed)).2
+        exact Measurable.aestronglyMeasurable (by
+          simpa only [ActualCompositeWeakEvent.event, edgeRead, Function.comp_def,
+            Kernel.comap_apply] using facts.2.1.comp chart.measurable)
 
 end
 

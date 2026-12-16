@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeWeightedKernel
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThirtyThreeANativeWeightedKernel
 
 /-!
 # Genuine native-kernel gains from uniformly bounded finite-source truncations
@@ -12,6 +14,8 @@ convergence give the finite complete absolute integral and the real
 signed integral bound. No finite ALL-fixed marginal, assumed kernel L1,
 or inference from the real value of an infinite density is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
 
 /-!
 # Literal prefactor partition for actual general-cut outputs
@@ -11,6 +13,8 @@ fullness or atom-nonemptiness assumption is used. Splitting arbitrary
 integer powers at epsilon zero is not asserted; nonzero epsilon is the
 precise algebraic premise and includes the paper's positive diameter.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

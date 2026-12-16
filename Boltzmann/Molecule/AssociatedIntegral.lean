@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedTransport
-import Boltzmann.Molecule.InitialLinkFactor
+module
+
+public import Boltzmann.Molecule.AssociatedTransport
+public import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
 # Associated integrals from Definition 3.23
@@ -25,6 +27,8 @@ flow-fiber series and Bochner integrability of both non-root integrands are
 explicit hypotheses, preventing the fallback values of `tsum` and `integral`
 outside their source domains.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

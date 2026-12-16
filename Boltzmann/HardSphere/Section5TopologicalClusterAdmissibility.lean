@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEClusterSupport
-import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEClusterSupport
+public import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
 
 /-!
 # Actual body-event cluster admissibility
@@ -10,6 +12,8 @@ Only the genuine topological reduction and its actual particle reader are
 needed for independent event times and the product collision law; no
 ungated no-precollision clause is present or inferred.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

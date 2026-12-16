@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5MarkedActualAllowedNaturality
-import Boltzmann.HardSphere.Section5OrderedLabeledPenroseIso
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualAllowedNaturality
+public import Boltzmann.HardSphere.Section5OrderedLabeledPenroseIso
 
 /-!
 # Actual marked AL-prime under the ordered maps needed by (5.61)
@@ -10,6 +12,8 @@ transfer the supplied full line order and external-root membership. The
 components' own O-atoms then transport their genuine selection forests and
 complete AL-prime sets, without a separate alignment hypothesis.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -62,7 +66,7 @@ private theorem carrier_allowed_map (source target : LabeledMolecule) (s t : ℕ
   let ordered := carrierOrdered source target s t carrier
   have ambient : ordered.mapEdges Finset.univ = Finset.univ := by
     change Finset.univ.map carrier.edgeOrderIso.toEquiv.toEmbedding = Finset.univ
-    simp
+    exact Finset.map_univ_equiv _
   apply Finset.ext
   intro overlap
   obtain ⟨original, rfl⟩ := carrier.edgeOrderIso.toEquiv.surjective overlap

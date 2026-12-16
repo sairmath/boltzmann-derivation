@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalConsumedMask
-import Boltzmann.Molecule.UnionComplementVectorCoordinates
+module
+
+public import Boltzmann.Molecule.ActualTerminalConsumedMask
+public import Boltzmann.Molecule.UnionComplementVectorCoordinates
 
 /-!
 # Actual retained original coordinates of a complete cut tree
@@ -11,6 +13,8 @@ these are an exact labelled basis, including single-bond and empty cases.
 The same retained edges are precisely all original bottoms and unconsumed
 ordered atom/Bool TOP coordinates. No source law is inferred from support.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
 
 /-!
 # Actual UP outputs through the existing main cut executor
@@ -15,6 +17,8 @@ The three original shape predicates are compared at each position of the
 filtered original record. No replacement run, new executor, terminal-state
 assumption, or final-count argument is used to establish those comparisons.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -75,12 +79,12 @@ theorem ToyUpRun.toyCut_outputs_shapes {M : RawIncidence}
         have hfold : ops.foldl (fun T op => T \ op.atoms) st.remaining =
             (op :: ops).foldl (fun T op => T \ op.atoms) st.remaining := by
           simp only [List.foldl_cons, hopEmpty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hopEmpty]
+        rw [toyCutMainActions, dite_eq_left hopEmpty]
         rw [result_cast_outputs M hfold (congrArg M.ToyCutMainResult hfold.symm)]
         simpa [hempty] using ih' data hdata stateMap
       · have hopNe : op.atoms ≠ ∅ := fun he => hempty (hcode.1.symm.trans he)
         have href : op.refinement = [A] := by
-          simpa only [if_neg hempty] using hcode.2
+          simpa only [ite_eq_right hempty] using hcode.2
         have hpairwise : op.refinement.Pairwise Disjoint := by simp [href]
         have hcut : op.atoms ⊆ st.remaining := by
           rw [hcode.1]
@@ -90,14 +94,14 @@ theorem ToyUpRun.toyCut_outputs_shapes {M : RawIncidence}
         have hlocal := M.toyCutMainAction_shapes st.remaining stateMap hpath hC hdata
           st.focus st.anchor op hcut hpairwise
         change List.Forall₂ _ _ (op.entries st) at hlocal
-        rw [if_neg hopNe, hentries] at hlocal
+        rw [ite_eq_right hopNe, hentries] at hlocal
         rw [toyUpStep_remaining_eq_sdiff step, ← hatoms] at ih'
         let actualA := M.toyCutStateSelection st.remaining stateMap op.atoms
         let innerCuts := op.refinement.dropLast.map (M.toyCutStateSelection st.remaining stateMap)
         have hlater := ih' (data.toyCutMacroExecution hdata actualA innerCuts).2
           (data.toyCutMacroExecution_wellFormed hdata actualA innerCuts).2
           (M.toyCutStateTransition st.remaining stateMap hC hdata op.atoms)
-        rw [toyCutMainActions, dif_neg hopNe]
+        rw [toyCutMainActions, dite_eq_right hopNe]
         simpa [hempty] using List.rel_append hlocal hlater
 
 end

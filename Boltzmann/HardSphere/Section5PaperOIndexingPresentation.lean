@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
-import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
-import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
-import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510PaperOrderFactorBoundary
+public import Boltzmann.HardSphere.ExactPenroseEquation510JoinedPairTransport
+public import Boltzmann.HardSphere.Definition57DisjointUnionTerminalReconstruction
+public import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 
 /-!
 # Original paper O indexing and order under presentation isomorphism
@@ -13,6 +15,8 @@ maximal segments. Existing incidence and parent-order transport are reused.
 Actual contact-time realization is supplied by the separate actual dynamics
 consumer, not by the purely structural time function in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

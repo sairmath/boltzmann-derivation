@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFixedTopWeakPositionEventGain
-import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+module
+
+public import Boltzmann.Estimates.ActualFixedTopWeakPositionEventGain
+public import Boltzmann.Estimates.ActualOneFixedTopLayerBound
 
 /-!
 # Literal original C position-pair weights on the actual fixed-top source
@@ -25,6 +27,8 @@ law, finite mass, supplied L1 or ambient-AE trace is introduced. This
 is the C weighted original pair regular-source estimate, not O, an
 own-norm/profile theorem, physical operation identity or full P9.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

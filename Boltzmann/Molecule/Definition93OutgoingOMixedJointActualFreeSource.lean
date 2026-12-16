@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedNativeFixedDisintegration
-import Boltzmann.Molecule.Definition93OutgoingOMixedActualFreeSource
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedNativeFixedDisintegration
+public import Boltzmann.Molecule.Definition93OutgoingOMixedActualFreeSource
 
 /-!
 # The original mixed-fixed joint law through the actual free source
@@ -21,6 +23,8 @@ L1, positivity, alignment or extra source-law premise is introduced. This
 is an actual regular joint-test identity, not an every-fiber physical or
 unrestricted Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

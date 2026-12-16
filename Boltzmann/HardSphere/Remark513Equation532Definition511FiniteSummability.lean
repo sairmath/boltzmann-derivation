@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
-import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition57ParticleCountBound
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
+public import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition57ParticleCountBound
 
 /-!
 # Definition-5.11 finiteness and equation-(5.32) summability
@@ -16,6 +18,8 @@ The final summability theorem retains the existing realization, naturality,
 density invariance, and integrability data.  It removes only the previously
 separate combinatorial finiteness premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

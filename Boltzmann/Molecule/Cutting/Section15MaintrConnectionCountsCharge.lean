@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsPotential
-import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCounts
-import Boltzmann.Molecule.Cutting.ToyMainGain
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCountsPotential
+public import Boltzmann.Molecule.Cutting.Section15MaintrConnectionCounts
+public import Boltzmann.Molecule.Cutting.ToyMainGain
 
 /-!
 # Original cross-bond charges of the actual MAINTR core
@@ -11,6 +13,8 @@ existing Section 11 distinct-port charge bounds and lower potential give
 the stronger estimate `live connections <= 5 * pair events + components`.
 No desired connection gain or final pair-count inequality is an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -60,27 +64,27 @@ theorem Section15MaintrCoreStep.connection_charge
   cases step with
   | @upperSingle n _ lowest _ =>
       simp only [ToyMainAction.atoms, ToyMainAction.isLowerSingleChange,
-        ToyMainAction.isPairOrGreedy, Bool.false_eq_true, if_false, mul_zero, add_zero]
+        ToyMainAction.isPairOrGreedy, Bool.false_eq_true, ite_false, mul_zero, add_zero]
       by_cases neighbor : ∃ m ∈ S ∩ A, M.BondAdjacent n m
-      · rw [if_pos neighbor]
+      · rw [ite_eq_left neighbor]
         exact M.toy_upperSingle_cross_le_one orientation sides cross (upper lowest.1)
-      · rw [if_neg neighbor, M.toy_upperSingle_cross_eq_zero_of_no_neighbor orientation sides
+      · rw [ite_eq_right neighbor, M.toy_upperSingle_cross_eq_zero_of_no_neighbor orientation sides
           (upper lowest.1) (by simpa using neighbor)]
         simp
   | upperPair _ lowest member adjacent _ =>
       have bound := M.toy_crossPair_cross_le_two orientation top (S := S) sides cross direction
         (upper lowest.1) (Finset.mem_inter.mp member).2 adjacent
       simpa only [ToyMainAction.atoms, ToyMainAction.isLowerSingleChange,
-        ToyMainAction.isPairOrGreedy, if_false, if_true, mul_one, zero_add] using bound.trans (by omega : 2 ≤ 4)
+        ToyMainAction.isPairOrGreedy, ite_false, ite_true, mul_one, zero_add] using bound.trans (by omega : 2 ≤ 4)
   | @repair action _ legal =>
       cases action with
       | pair r s =>
           have bound := M.toy_greedyPair_cross_bound orientation top sides legal
           simpa only [ToyMainAction.atoms, ToyGreedyAction.atoms, ToyMainAction.isLowerSingleChange,
-            ToyMainAction.isPairOrGreedy, if_false, if_true, mul_one, zero_add] using bound.trans (by omega : 3 ≤ 4)
+            ToyMainAction.isPairOrGreedy, ite_false, ite_true, mul_one, zero_add] using bound.trans (by omega : 3 ≤ 4)
       | triple r s t =>
           simpa only [ToyMainAction.atoms, ToyGreedyAction.atoms, ToyMainAction.isLowerSingleChange,
-            ToyMainAction.isPairOrGreedy, if_false, if_true, mul_one, zero_add] using
+            ToyMainAction.isPairOrGreedy, ite_false, ite_true, mul_one, zero_add] using
             M.toy_greedyTriple_cross_bound orientation top sides legal.2
   | finalSingle _ exhausted _ _ =>
       have empty : S ∩ (S₀ ∩ U) = ∅ := by
@@ -125,7 +129,7 @@ theorem Section15MaintrCoreRun.connection_charge
       have later := ih (show T ⊆ S₀ by rw [step.remaining_eq]; exact Finset.sdiff_subset.trans subset)
       by_cases single : op.isLowerSingleChange S A <;>
         by_cases paired : op.isPairOrGreedy <;>
-          simp only [single, paired, Bool.false_eq_true, if_true, if_false,
+          simp only [single, paired, Bool.false_eq_true, ite_true, ite_false,
             add_zero, zero_add, mul_zero, mul_one] at head <;>
           simp [single, paired] <;> omega
 

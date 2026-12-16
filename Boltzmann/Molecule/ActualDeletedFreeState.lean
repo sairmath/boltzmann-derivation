@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
-import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
+module
+
+public import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
+public import Boltzmann.Molecule.Definition812GeneralCutOutputVolume
 
 /-!
 # Complete actual free-output states after deleting an unselected O
@@ -10,6 +12,8 @@ Their measurable product chart preserves the literal port/edge decoders,
 not just dimensions. It is the state map for the two-direction regular
 extension proof and raw zero/Dirac comparison; it asserts no source equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
-import Boltzmann.HardSphere.Definition514AssembledInitialLinkCoverage
-import Boltzmann.HardSphere.Definition514NormalizedIndependentRHSRealization
+module
+
+public import Boltzmann.HardSphere.Definition514LaterLayerOuterClassEquiv
+public import Boltzmann.HardSphere.Definition514AssembledInitialLinkCoverage
+public import Boltzmann.HardSphere.Definition514NormalizedIndependentRHSRealization
 
 /-!
 # Independence of the actual assembled marked class from its realization
@@ -22,6 +24,8 @@ This is a representative-replacement theorem for actual assemblies, not
 injectivity on arbitrary first-layer marked molecules or invariance of old
 raw Penrose orbit averages. No weighted or operator identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

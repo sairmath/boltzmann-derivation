@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15CausalFreeGap
-import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
+module
+
+public import Boltzmann.HardSphere.Section15CausalFreeGap
+public import Boltzmann.Molecule.Section15PrescribedHistoryGoverning
 
 /-!
 # The computed prescribed rule on an actual collision-free interval
@@ -16,6 +18,8 @@ be collisions; only the open gap excludes contact. Regularity and the
 outgoing limit belong to the supplied actual trajectory, with no AE
 specialization or assumed whole-flow realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

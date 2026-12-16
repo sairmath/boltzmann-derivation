@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5InitialGainForestWeight
-import Mathlib.MeasureTheory.Integral.Pi
+module
+
+public import Boltzmann.HardSphere.Section5InitialGainForestWeight
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Actual corrected initial input: positivity and L1
@@ -8,6 +10,8 @@ The original tensor L1 theorem applies after retaining every edge factor and
 the one isolated-vertex factor. All those weights are measurable and in [0,1]
 in the original small-epsilon regime. No output integrability is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,8 +69,8 @@ theorem initialGainForestInput_nonnegative_integrable {d : ℕ} {H0 : Finset ℕ
       · rw [far.2]
         exact Real.rpow_le_one positive.le small (initialLinkUpsilon_pos d).le
     exact ⟨mul_nonneg gainNonnegative (Finset.prod_nonneg fun edge _ => edgeNonnegative edge),
-      mul_le_one₀ gainBound (Finset.prod_nonneg fun edge _ => edgeNonnegative edge)
-        (Finset.prod_le_one (fun edge _ => edgeNonnegative edge) (fun edge _ => edgeBound edge))⟩
+      (mul_le_of_le_one_left (Finset.prod_nonneg fun edge _ => edgeNonnegative edge) gainBound).trans
+        (Finset.prod_le_one₀ (fun edge _ => edgeNonnegative edge) (fun edge _ => edgeBound edge))⟩
   have inputBounds (phases : LabelConfiguration d H0) :
       0 ≤ tensor phases * weight phases ∧ tensor phases * weight phases ≤ tensor phases :=
     ⟨mul_nonneg (tensorNonnegative phases) (bounds phases).1,

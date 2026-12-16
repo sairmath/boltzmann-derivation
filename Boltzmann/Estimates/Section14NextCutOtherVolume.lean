@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutOtherCoverage
-import Boltzmann.Estimates.Section14FirstCutComplementVolume
+module
+
+public import Boltzmann.Estimates.Section14NextCutOtherCoverage
+public import Boltzmann.Estimates.Section14FirstCutComplementVolume
 
 /-!
 # Scalar-one ALL-fixed Other volume for the actual next cut
@@ -10,6 +12,8 @@ covered by actual inherited TOPs; no fixed-BOTTOM line is integrated as
 an extra old TOP complement. This chart supplies the original physical
 14.28/P6.1/Theorem1 continuation with coefficient exactly one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -211,7 +215,7 @@ theorem next_other_fixed_readback
     (nextFixedOtherLineEquiv data wf schedule last nextSchedule nextLast hlast fixedAreTop nextTerminal selectedC)
     phases line
 
-private instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phase_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 

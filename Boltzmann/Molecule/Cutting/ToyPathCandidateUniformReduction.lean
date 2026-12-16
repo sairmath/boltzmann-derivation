@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEvents
-import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEventDomain
-import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEvents
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEventDomain
+public import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
 
 /-!
 # Actual native candidate reduction uniform in all later scale parameters
@@ -14,6 +16,8 @@ Definition 7.3 time domain, original edge-owner particle labels, and global
 non-overlap. No exchange of parameter-dependent existential quantifiers or
 cross-parameter molecule identification is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

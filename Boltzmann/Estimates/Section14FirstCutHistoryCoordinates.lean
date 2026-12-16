@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14FirstCutInternalBottom
-import Boltzmann.Molecule.ActualCutCopyStarCoverage
-import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+module
+
+public import Boltzmann.Estimates.Section14FirstCutInternalBottom
+public import Boltzmann.Molecule.ActualCutCopyStarCoverage
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
 
 /-!
 # Actual first-cut history coordinates retaining all original clocks
@@ -13,6 +15,8 @@ ordered phase pairs and signed times at the SAME numerical index.
 This is the concrete H(phi,k) coordinate map for the original 14.28
 backward source exchange; a reverse-step source equality is still separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -137,18 +141,18 @@ def firstCutHistory (count : ℕ)
 theorem measurable_firstCutHistory (count : ℕ) :
     Measurable (firstCutHistory (d := d) data wf schedule last count) := by
   apply Measurable.prodMk _ ((measurable_snd).comp measurable_snd)
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro bottom
   by_cases member : bottom.val ∈ (Fixed).fixedEndEdges
   · change Measurable (fun pair : Definition73FixedPhaseConfiguration d (Fixed) ×
       Definition73GrowingHistoryPrefix d data.incidence count =>
         firstCutBottomReader data wf schedule last pair.1 pair.2.1 bottom)
-    simp only [firstCutBottomReader, dif_pos member]
+    simp only [firstCutBottomReader, dite_eq_left member]
     exact (measurable_pi_apply (⟨bottom.val, member⟩ : Definition73FixedEdge Fixed)).comp measurable_fst
   · change Measurable (fun pair : Definition73FixedPhaseConfiguration d (Fixed) ×
       Definition73GrowingHistoryPrefix d data.incidence count =>
         firstCutBottomReader data wf schedule last pair.1 pair.2.1 bottom)
-    simp only [firstCutBottomReader, dif_neg member]
+    simp only [firstCutBottomReader, dite_eq_right member]
     exact (measurable_pi_apply (inheritedBottom data wf schedule last bottom member)).comp
       (measurable_fst.comp measurable_snd)
 
@@ -159,7 +163,7 @@ theorem first_cut_history_fixed_bottom_readback (count : ℕ)
     (bottom : (Fixed).BottomEnd) (member : bottom.val ∈ (Fixed).fixedEndEdges) :
     (firstCutHistory data wf schedule last count (fixed, history)).1 bottom =
       fixed ⟨bottom.val, member⟩ := by
-  simp only [firstCutHistory, firstCutBottomReader, dif_pos member]
+  simp only [firstCutHistory, firstCutBottomReader, dite_eq_left member]
 
 /-- Literal inherited bottom identity makes the routing choice unique. -/
 theorem first_cut_history_inherited_bottom_readback (count : ℕ)
@@ -174,7 +178,7 @@ theorem first_cut_history_inherited_bottom_readback (count : ℕ)
   have unique := (generalCutBottomEndEmbedding hp ha selection).injective
     (chosenRead.symm.trans inherited)
   change firstCutBottomReader data wf schedule last fixed history.1 bottom = _
-  rw [firstCutBottomReader, dif_neg nonfixed]
+  rw [firstCutBottomReader, dite_eq_right nonfixed]
   exact congrArg history.1 unique
 
 /-- Actual append commutes with this SAME fixed tuple and complete history. -/

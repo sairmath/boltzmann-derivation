@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93TwoContactTimeSeparation
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Boltzmann.Molecule.Definition93TwoContactTimeSeparation
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The literal epsilon-power consequence of two original contacts
@@ -20,6 +22,8 @@ original C/O angular readback and keeps the actual second contact.
 These are pointwise bounds only: no source law, volume gain, forbidden-O
 pair removal, two-atom cutting equality or full Proposition 9.3 is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

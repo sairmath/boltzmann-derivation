@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PartialDynamics
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.HardSphere.PartialDynamics
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Interaction indicators for partial dynamics
@@ -31,6 +33,8 @@ of `M`, but also prohibits pre-collisional configurations not represented by
 `Definition53MoleculeReductionWitness`; it is not inferred from the
 overlap-injective topological-reduction interface.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -875,7 +879,7 @@ theorem definition53EdgeInteractionIndicator_le_naturalOverlapIndicator
   by_cases hnoninteraction :
       Definition53EdgeNoninteraction context firstEdge secondEdge
   · simp only [definition53EdgeInteractionIndicator,
-      definition53NaturalEdgeOverlapIndicator, hnoninteraction, if_true]
+      definition53NaturalEdgeOverlapIndicator, hnoninteraction, ite_true]
     positivity
   · have hinteraction :
         Definition53EdgeInteraction context firstEdge secondEdge :=

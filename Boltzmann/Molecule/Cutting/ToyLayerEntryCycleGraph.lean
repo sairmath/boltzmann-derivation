@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycleGraph
 
 /-!
 # Extracting an actual redundant edge from positive circuit rank
@@ -8,6 +10,8 @@ Positive rank leaves an edge outside this map. Every vertex still reaches
 its original component root using selected edges, so the endpoints of that
 unused edge remain connected after deleting exactly that edge identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

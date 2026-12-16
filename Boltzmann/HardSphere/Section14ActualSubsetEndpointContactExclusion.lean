@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
-import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
+public import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
 
 /-!
 # Fixed-endpoint contact exclusion on the original subset inputs
@@ -16,6 +18,8 @@ absence of collisions alone would not exclude disabled precontacts in the
 ungated Footnote 7 condition. The query is fixed before AE; no all-times
 exclusion, arbitrary fixed-fiber restriction or BODY implication is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,14 +51,14 @@ private theorem actualCausalAERealization_query {d K : ℕ} (hd : 2 ≤ d)
       ModifiedDynamicsAERealization.flowMapWithFallback,
       ModifiedDynamicsRegularRealization.trajectory,
       ModifiedDynamicsRegularRealization.extendTrajectory,
-      alexanderModifiedDynamicsRegularRealization, dif_pos outside, dif_neg outside]
+      alexanderModifiedDynamicsRegularRealization, dite_eq_left outside, dite_eq_right outside]
   · have inside : initial ∈ alexanderDynamicalExceptionalSet d K epsilon :=
       not_not.mp outside
     simp only [actualCausalAERealization, ModifiedDynamicsAERealization.flowMap,
       ModifiedDynamicsAERealization.flowMapWithFallback,
       ModifiedDynamicsRegularRealization.trajectory,
       ModifiedDynamicsRegularRealization.extendTrajectory,
-      alexanderModifiedDynamicsRegularRealization, dif_neg outside, dif_pos inside]
+      alexanderModifiedDynamicsRegularRealization, dite_eq_right outside, dite_eq_left inside]
 
 private theorem ae_actualCausalQuery_noContact {d K : ℕ} (hd : 2 ≤ d)
     {epsilon : ℝ} (positive : 0 < epsilon) (Lambda Gamma : ℕ) (query : ℝ≥0) :

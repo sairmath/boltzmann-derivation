@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ErrorDeletionReduction
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
-import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
+module
+
+public import Boltzmann.Molecule.Section14ErrorDeletionReduction
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
+public import Boltzmann.Molecule.Definition73ODeletionRetainedRegularity
 
 /-!
 # The deleted physical reduction reads the actual retained contact state
@@ -10,6 +12,8 @@ absolute retained clock. Its reduction therefore has the regular contacts
 already proved for the actual upper-representative deletion. No target
 physical realization or target-contact premise is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

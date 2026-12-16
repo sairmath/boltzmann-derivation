@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14RootSegmentStar
-import Boltzmann.Molecule.Cutting.Prop122Down
-import Boltzmann.Molecule.Cutting.Prop122Three
-import Boltzmann.Molecule.Cutting.UpSigma
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Molecule.Section14RootSegmentStar
+public import Boltzmann.Molecule.Cutting.Prop122Down
+public import Boltzmann.Molecule.Cutting.Prop122Three
+public import Boltzmann.Molecule.Cutting.UpSigma
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # The actual root-segment split preserves the DOWN counting potential
@@ -14,6 +16,8 @@ original atom connectivity its value is minus the original recollision
 number. This supplies the positive-rho 33A witness in Point 5 through the
 published DOWN counting identity, without assuming a cycle survives.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,6 @@ theorem incidence_sigmaCount (M : RawIncidence) (root : FixedTopEdge M)
   unfold RawIncidence.sigmaCount
   rw [initial_boFr_count (incidence root) (incidence_linePathWellFormed root path acyclic),
     initial_boFr_count M path, star_card, empty_card]
-  rfl
 
 /-- The original one-fixed-root potential is minus its original raw rho.
 Together with split invariance this detects cycles broken by Point 4. -/

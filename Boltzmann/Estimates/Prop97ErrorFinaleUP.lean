@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97LargeRootProducer
+module
+
+public import Boltzmann.Estimates.Prop97LargeRootProducer
 
 /-!
 # The `F^err` finale of Proposition 9.7, part (a): UP when `ρ ≲ C*|H|`
@@ -42,6 +44,8 @@ regular-family case and no Proposition 9.7 is asserted. The links context of
 the input, the PLUS magnitude, `τ` and the caps are not used by this
 combinatorial step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

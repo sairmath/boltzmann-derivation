@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
-import Boltzmann.Molecule.Definition73RegularJointHistoryAssembly
+module
+
+public import Boltzmann.Molecule.Definition73GrowingHistoryRecursion
+public import Boltzmann.Molecule.Definition73RegularJointHistoryAssembly
 
 /-!
 # Actual regular integrals from the independent growing construction
@@ -20,6 +22,8 @@ an independently defined simultaneous residual-Dirac pullback or the physical
 indicator. Global Jacobian, exceptional sets and fixed-end disintegration
 remain separate. Every real diameter and natural dimension is retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

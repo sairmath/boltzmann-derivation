@@ -1,5 +1,9 @@
-import Boltzmann.Molecule.Definition75DynamicLowerWindowKernel
-import Boltzmann.Molecule.Definition75WindowedAtomStateSupport
+module
+
+public import Boltzmann.Molecule.Definition75DynamicLowerWindowKernel
+public import Boltzmann.Molecule.Definition75WindowedAtomStateSupport
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

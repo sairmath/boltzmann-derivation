@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.HardSphereEvolution
-import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
+module
+
+public import Boltzmann.Statistical.HardSphereEvolution
+public import Boltzmann.HardSphere.Proposition512Equation538ConfigurationHeadTailFubini
 
 /-!
 # Finite factorial moments of the original grand-canonical evolution
@@ -15,6 +17,8 @@ conclusion is almost-everywhere finiteness, not pointwise finiteness of the
 chosen marginal representatives. No Theorem 1 rate estimate is asserted.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Statistical
 
 open MeasureTheory
@@ -25,7 +29,7 @@ noncomputable section
 set_option autoImplicit false
 set_option warningAsError true
 
-private instance configuration_sigmaFinite (d N : ℕ) :
+instance configuration_sigmaFinite (d N : ℕ) :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d N)) := by
   change SigmaFinite (Measure.pi
     (fun _ : Fin N ↦ (volume : Measure (Boltzmann.PhasePoint d))))

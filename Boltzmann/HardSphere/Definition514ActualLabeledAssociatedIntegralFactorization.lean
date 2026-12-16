@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
-import Boltzmann.HardSphere.Definition514FixedRootComponentLocality
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentIntegralFactorization
+public import Boltzmann.HardSphere.Definition514FixedRootComponentLocality
 
 /-!
 # Fixed-root factorization of the actual labeled associated integral
@@ -18,6 +20,8 @@ actual prescribed component flows and the inherited outside-`Hprev` input.
 It is not the arbitrary-input Penrose operator-composition identity (5.59),
 and hence is not claimed as equation (5.60) or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderExtendedTimeShift
-import Boltzmann.HardSphere.AlexanderFixedTimeNullity
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedTimeShift
+public import Boltzmann.HardSphere.AlexanderFixedTimeNullity
 
 /-!
 # The actual extended-flow semigroup and an invariant regular domain
@@ -19,6 +21,8 @@ fallback and is not falsely supplied with hard-sphere certificates.
 Measurability, injectivity, volume preservation and transfer-operator laws
 remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -152,7 +156,7 @@ theorem alexanderExtendedInvariantFlowMap_add
     change realization.flowMap (t + s) Z = realization.flowMap t (realization.flowMap s Z)
     have hfixed (u : ℝ≥0) : realization.flowMap u Z = Z := by
       change realization.extendTrajectory (fun initial _ => initial) Z u = Z
-      simp only [ModifiedDynamicsRegularRealization.extendTrajectory, dif_pos exceptional]
+      simp only [ModifiedDynamicsRegularRealization.extendTrajectory, dite_eq_left exceptional]
     rw [hfixed (t + s), hfixed s, hfixed t]
 
 /-- The invariant-domain representative agrees with the originally

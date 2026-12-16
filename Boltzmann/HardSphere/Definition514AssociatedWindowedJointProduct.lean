@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedRegularJointProduct
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedRegularJointProduct
 
 /-!
 # Exact strict time windows on the actual regular joint product
@@ -21,6 +23,8 @@ These are actual singular regular measures, with no all-state Lebesgue
 substitution or extra flux factor. No integrability, dynamics, arbitrary
 fixed-end integral or full Proposition-7.5 identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

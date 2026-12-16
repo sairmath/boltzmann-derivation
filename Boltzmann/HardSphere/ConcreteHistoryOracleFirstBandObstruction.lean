@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.HistoryOracleFirstLayerObstruction
-import Boltzmann.Molecule.Definition73HeadOnCollisionExample
-import Boltzmann.Molecule.AssociatedPrescribedRelayer
+module
+
+public import Boltzmann.HardSphere.HistoryOracleFirstLayerObstruction
+public import Boltzmann.Molecule.Definition73HeadOnCollisionExample
+public import Boltzmann.Molecule.AssociatedPrescribedRelayer
 
 /-!
 # An inhabited colliding first-layer history after the author correction
@@ -11,6 +13,8 @@ oracle input. The old semantic-unsoundness corollary is retired. Below we
 also construct its full prescribed reduction with the original width and
 the exact partial horizon, retaining the real collision and all particles.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

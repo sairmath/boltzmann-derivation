@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation533PhysicalConcreteSource
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation533PhysicalConcreteSource
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Pointwise equation-(5.33) boundary from finite error classes
@@ -14,6 +16,8 @@ existing concrete-source boundary.  It fills only the formerly explicit
 upper-orbit summability field and adds no positivity or uniform-in-root
 premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.SegmentLinear
+module
+
+public import Boltzmann.Molecule.Cutting.SegmentLinear
 
 /-!
 # Counting the bonds of a maximal ov-segment
@@ -13,6 +15,8 @@ The result here is only that local counting kernel.  It does not prove
 equation (12.1) or Proposition 12.2(3), whose global counting arguments require
 additional input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

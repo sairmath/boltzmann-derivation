@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.ActualRootClockFubini
+module
+
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.ActualRootClockFubini
 
 /-!
 # Original projected clocks over a finite atom partition
@@ -23,6 +25,8 @@ does not assume a block-volume estimate or close general Proposition9.8.
 Original empty edges and fixed/free statuses are untouched by atom clocks.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -56,7 +60,7 @@ theorem isOpen_blockClockDomain
     {M : RawIncidence} (layers : LayerData M) (tau : PositiveLayerWidth)
     (block : Finset M.Atom) : IsOpen (blockClockDomain layers tau block) := by
   unfold blockClockDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom =>
     isOpen_iInter_of_finite fun _ => ?_).inter ?_
   · exact (isOpen_lt continuous_const (continuous_apply atom)).inter

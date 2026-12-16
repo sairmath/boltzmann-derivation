@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.LayerCutRawRelations
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.LayerCutRawRelations
 
 /-!
 # Actual cut boundary names of an original cross-layer bond
@@ -16,6 +18,8 @@ rule of Definition 8.1(3), pages 67--68. This is not Definition 8.3's
 asymmetric fixed/free operation. No shared-boundary or edge-isomorphism
 hypothesis is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

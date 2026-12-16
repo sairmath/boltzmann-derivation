@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
+module
+
+public import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
 
 /-!
 # Genuine pointwise spatial regularity of the physical collision operator
@@ -21,6 +23,8 @@ of the actual physical Q at EVERY fixed velocity, with a coefficient
 linear in the given Lipschitz constant. No velocity regularity, ordinary
 Bol norm, lattice cover, time evolution, or candidate equation is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.NormalAffineTubeVelocitySlice
-import Boltzmann.HardSphere.CollisionPolarDyadicSlices
+module
+
+public import Boltzmann.HardSphere.NormalAffineTubeVelocitySlice
+public import Boltzmann.HardSphere.CollisionPolarDyadicSlices
 
 /-!
 # Actual joint sphere and velocity volume of a normal affine tube
@@ -20,6 +22,8 @@ explicit bound, including zero radii and arbitrary fixed affine center.
 This is the normal-component joint volume, not a two-atom source identity,
 an asymptotic epsilon/log estimate, or complete Proposition 9.3 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Cutting.UpRunSequence
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Cutting.UpRunSequence
 
 /-!
 # The actual component list and its earlier atoms
@@ -10,6 +12,8 @@ order used by the physical data implies membership in the actual earlier
 component list, including when the prior atom was specified in a subset
 of an earlier piece.  No new cutting sequence or physical data is chosen.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

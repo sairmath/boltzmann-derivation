@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition322EndDecoration
-import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
-import Boltzmann.HardSphere.Section5Equation588InitialForestWeight
+module
+
+public import Boltzmann.HardSphere.Definition322EndDecoration
+public import Boltzmann.HardSphere.Definition514MarkedPenroseSummandNaturality
+public import Boltzmann.HardSphere.Section5Equation588InitialForestWeight
 
 /-!
 # Original marked inputs in the geometric C-source term
@@ -20,6 +22,8 @@ representatives form the same class, or that any concrete value is nonzero.
 The real integrals retain their usual Bochner totalization when not
 integrable; no unproved integrability or outer reindexing is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -198,7 +202,7 @@ theorem iteratedSourceWeight_freeEndRetag
   induction n with
   | zero => rfl
   | succ n ih =>
-      simp only [iteratedSourceWeight, if_true, Bool.false_eq_true, if_false]
+      simp only [iteratedSourceWeight, ite_true, Bool.false_eq_true, ite_false]
       rw [ih (by omega)]
       exact sourceStep_freeMolecule _ _ _ _ _ _ _ _ _ _ _
 

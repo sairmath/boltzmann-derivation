@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveLiveFocus
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveLiveFocus
 
 /-!
 # The first actual cut of a Stage 5 upper phase
@@ -9,6 +11,8 @@ in the original Run at the unchanged whole state. The pair is 33A: erase
 its child in the defining shape test, leaving degree two at its parent
 with all C-fixed ports on the bottom side.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

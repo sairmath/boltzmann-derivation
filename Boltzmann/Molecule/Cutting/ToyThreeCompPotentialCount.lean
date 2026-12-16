@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
-import Boltzmann.Molecule.Cutting.ToyThreeCompEquation
-import Mathlib.Tactic.Linarith
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompPotentialCarriers
+public import Boltzmann.Molecule.Cutting.ToyThreeCompEquation
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Model II: equations (11.13)--(11.15)
@@ -9,6 +11,8 @@ The original marked components removed by the closure and the actual
 boundary atoms retained after cleanup determine both component differences.
 The finite insertion estimate is applied to the literal final marked carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

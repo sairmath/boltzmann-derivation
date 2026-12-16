@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RegularFactorization
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RegularFactorization
 
 /-!
 # Support-only physical equation-(5.17) factorization
@@ -18,6 +20,8 @@ silently derived from image support.
 For downstream compatibility, the aggregate regular result is zero-extended
 back to the existing broad retained type.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -606,7 +610,7 @@ def broadPhysicalRetainedOperators
     else 0
 
 @[simp]
-private theorem broadPhysicalRetainedOperators_apply_supported
+theorem broadPhysicalRetainedOperators_apply_supported
     (boundary : Definition510Equation517PhysicalPaperRootRegularFactorizationFamilyBoundary
       source penroseBlock)
     (retained : Definition510Equation517PhysicalPaperRootRealizedRegularRetainedClass

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreeCutProfiles
-import Boltzmann.Estimates.Prop97ActualRecLargeSelectedMarkedTally
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreeCutProfiles
+public import Boltzmann.Estimates.Prop97ActualRecLargeSelectedMarkedTally
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
 
 /-!
 # Replay the same marked tally on its original physical carrier
@@ -11,6 +13,8 @@ recorded cuts once. Its literal replay keeps the original complement,
 Four count and raw 33A credit, and excludes 33B. Fullness supplies genuine
 regularity; no raw count is identified with physical goodness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

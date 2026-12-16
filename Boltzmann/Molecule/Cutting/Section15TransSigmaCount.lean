@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15TransSigmaState
-import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Section15TransSigmaState
+public import Boltzmann.Molecule.Cutting.Section15TransInvariantCharge
 
 /-!
 # Proposition 15.6: restricted sigma conservation on the actual prefix
@@ -11,6 +13,8 @@ in the sigma potential restricted to `A` is zero, not the full ambient
 increment one. The identity below keeps that distinction explicit and
 counts the source's actual recorded pieces.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,10 +117,10 @@ theorem Section15TransDnStep.baseSigma {M : RawIncidence}
     omega
   | chooseThree =>
     have shapes := empty_not_two_or_four M st.remaining
-    simp only [if_neg shapes.1, if_neg shapes.2, sub_self]
+    simp only [ite_eq_right shapes.1, ite_eq_right shapes.2, sub_self]
   | chooseFour =>
     have shapes := empty_not_two_or_four M st.remaining
-    simp only [if_neg shapes.1, if_neg shapes.2, sub_self]
+    simp only [ite_eq_right shapes.1, ite_eq_right shapes.2, sub_self]
   | cutSingle lowest _ =>
     have member := inv.carrier lowest.1
     have sigma := M.section15BaseSigma_erase path acyclic hC noExterior member
@@ -138,7 +142,7 @@ theorem Section15TransDnStep.baseSigma {M : RawIncidence}
       intro shape
       have := M.card_eq_one_of_pieceIsFour shape
       omega
-    simp only [if_neg notTwo, if_neg notFour, sub_self]
+    simp only [ite_eq_right notTwo, ite_eq_right notFour, sub_self]
     exact sub_eq_zero.mpr sigma
 
 /-- The restricted conservation law telescopes along the original recorded
@@ -220,7 +224,7 @@ theorem Section15TransDnRun.internal_base_pair_count_eq_zero {M : RawIncidence}
   induction run with
   | nil => simp
   | cons step _ ih =>
-    simp only [section15TransCount_cons, if_neg step.no_internal_base_pair, zero_add, ih]
+    simp only [section15TransCount_cons, ite_eq_right step.no_internal_base_pair, zero_add, ih]
 
 /-- The printed restricted conservation formula, with its internal-base
 pair term made explicit and distinguished from the ambient pair outputs. -/

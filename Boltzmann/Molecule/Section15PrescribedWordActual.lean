@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PrescribedWordMatcher
-import Boltzmann.Molecule.Definition73AssembledChronologicalCollisionAtoms
+module
+
+public import Boltzmann.Molecule.Section15PrescribedWordMatcher
+public import Boltzmann.Molecule.Definition73AssembledChronologicalCollisionAtoms
 
 /-!
 # The actual assembled collision word computes its original strict past
@@ -15,6 +17,8 @@ This proves the unlayered computation. No legacy zero-layer oracle,
 selected governing Boolean, physical indicator or AE specialization is
 identified here; Footnote 6's first-band annotation remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

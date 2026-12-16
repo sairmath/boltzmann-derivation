@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodComponents
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoGoodComponents
 
 /-!
 # Old marked components after removing their good closure
@@ -19,6 +21,8 @@ This finite quotient statement does not assert that `G \ B` survives in
 facts of the actual single-component suffix. No execution, forest, or
 numerical certificate is an input here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOutputFactors
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Actual one-atom joint transitions on the two general-cut outputs
@@ -19,6 +21,8 @@ both outputs. No contact, independence, fullness or fixed-end compatibility
 premise is added. This is not the pre-cut source measure identity, a
 fixed-top disintegration or the full Proposition 8.14 operator equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -202,7 +206,7 @@ theorem generalCutOutputState_update_inactive {side other : Bool}
         (Function.update state.1 ((Whole).portEdge (original originalAtom).topFirst) output.1.1)
         ((Whole).portEdge (original originalAtom).topSecond) output.1.2
         (generalCutOutputEdgeEquiv data wellFormed selection other edge).val = _
-    simp only [Function.update_apply, first, second, if_false]
+    simp only [Function.update_apply, first, second, ite_false]
     rfl
   · funext otherAtom
     have differentAtom := atomDecoder_ne_other data wellFormed selection different atom otherAtom

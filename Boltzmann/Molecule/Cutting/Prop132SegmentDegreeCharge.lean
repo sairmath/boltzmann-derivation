@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132BoundaryCounts
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132BoundaryCounts
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 /-!
 # Proposition 13.2: charge selected-segment degrees to original M2 edges
@@ -9,6 +11,8 @@ endpoints, a boundary edge has only one endpoint in the broken family, and
 an outside edge has none. Restricting further to the selected subfamily
 therefore gives the degree-sum bound needed for the second part of (13.2).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

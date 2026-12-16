@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
-import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
+public import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # The same complete lower tally with its original physical goodness
@@ -9,6 +11,8 @@ original carrier imply Definition 9.4 goodness of every actual 33B output
 under the same splitting data D. The original trace, complete tally and
 Four budget are retained; 44 outputs are excluded by the actual shapes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -30,9 +34,9 @@ private theorem count_good {d : ℕ} (D : M.SplittingData d)
       simp only [List.countP_cons]
       by_cases shape : M.PieceIsThirtyThreeB sa.1 sa.2
       · have head := good sa (List.mem_cons_self) shape
-        simp only [shape, head, decide_true, if_true]
+        simp only [shape, head, decide_true, ite_true]
         omega
-      · simp only [shape, decide_false, Bool.false_eq_true, if_false]
+      · simp only [shape, decide_false, Bool.false_eq_true, ite_false]
         split <;> omega
 
 /-- Original proper source and zero weak degeneracies construct one complete

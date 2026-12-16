@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition83AffectedSegmentPorts
-import Boltzmann.Molecule.ODeletionCSkeleton
-import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
-import Boltzmann.Molecule.Cutting.SegmentLinear
-import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
+module
+
+public import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+public import Boltzmann.Molecule.ODeletionCSkeleton
+public import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
+public import Boltzmann.Molecule.Cutting.SegmentLinear
+public import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 
 /-!
 # Actual original opposite ports and consecutive canonical atoms
@@ -21,6 +23,8 @@ This is the original all-selected/untouched case needed when deletion
 removes a class's last unselected atom. It is not a cut-edge or source-law
 identity, and it imposes no affectedness or independent alignment premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

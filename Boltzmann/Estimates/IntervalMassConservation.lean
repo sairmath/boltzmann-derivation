@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.IntervalDuhamelAE
-import Boltzmann.HardSphere.MassConservation
-import Boltzmann.Estimates.CollisionVelocityCancellation
+module
+
+public import Boltzmann.Estimates.IntervalDuhamelAE
+public import Boltzmann.HardSphere.MassConservation
+public import Boltzmann.Estimates.CollisionVelocityCancellation
 
 /-!
 # Interval-local mass conservation from the essential Maxwellian bound
@@ -19,6 +21,8 @@ the time integral, AE-time whole-phase collision integrability, and solution
 integrability are all derived. No every-point mild solution or physical
 collision finiteness outside the existing solution interval is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

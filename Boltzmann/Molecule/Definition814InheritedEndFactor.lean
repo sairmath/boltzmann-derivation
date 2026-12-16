@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814SingletonFirstAnchor
-import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
-import Boltzmann.Molecule.Cutting.CutEffect
+module
+
+public import Boltzmann.Molecule.Definition814SingletonFirstAnchor
+public import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+public import Boltzmann.Molecule.Cutting.CutEffect
 
 /-!
 # The inherited bottom-end factor at the singleton-first anchor
@@ -19,6 +21,8 @@ in any Definition 7.3 presentation and integrates that original kernel,
 including the other branch factor. Nothing here applies to the C-endpoint
 case or proves the full general-cut carrier or singular-operator identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
-import Boltzmann.Molecule.AssociatedReductionAdjacency
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+public import Boltzmann.Molecule.AssociatedReductionAdjacency
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Initial bottom phases of an actual normalized-count associated reduction
@@ -28,6 +30,8 @@ global admissibility, positive interval, shortened horizon, prescribed
 trajectory, input-sign identification or physical-indicator claim is
 assumed or introduced. Original start-layer metadata are unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

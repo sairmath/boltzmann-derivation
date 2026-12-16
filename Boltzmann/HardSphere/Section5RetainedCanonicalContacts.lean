@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RestrictedActualContacts
-import Boltzmann.HardSphere.Section5RetainedOriginalOrder
-import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5RestrictedActualContacts
+public import Boltzmann.HardSphere.Section5RetainedOriginalOrder
+public import Boltzmann.HardSphere.Section5CanonicalPhysicalPaperWeight
 
 /-!
 # The actual retained molecule's own ordered paper contacts
@@ -9,6 +11,8 @@ Use the existing canonical source split and actual restricted deletion.
 All original O atoms survive in the retained part; its own joined pairs
 and original order are precisely the original source's timed contacts.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

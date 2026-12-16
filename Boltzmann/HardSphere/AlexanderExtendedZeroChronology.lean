@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedFiniteFibers
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedFiniteFibers
 
 /-!
 # The actual E no-collision chronology on a compact time window
@@ -9,6 +11,8 @@ locus and compactness of the literal free-flight interval. Recognition
 uses the least actual collision and the proved incoming free-flight law.
 No caller supplies branch equality or a measurable selection premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionInput
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionInput
 
 /-!
 # The original finite profile family is a disjoint splitting
@@ -14,6 +16,8 @@ Only this finite original profile subdivision is asserted. No new cutting
 operation type, branch gain assumption, or substitute error function is
 introduced, and no exact-root equation (3.20) application is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

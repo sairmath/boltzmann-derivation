@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionWellFormed
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionWellFormed
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # A complete component restriction realizes its actual selected atom set
@@ -14,6 +16,8 @@ Target empty lines and internal links stay in the actual complete-component
 molecule; the atom-submolecule relation neither discards nor specifies them.
 No target realization or completeness premise is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

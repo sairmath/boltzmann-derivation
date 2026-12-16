@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
-import Boltzmann.Molecule.Cutting.ToyTwoConnFour
-import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
+module
+
+public import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
+public import Boltzmann.Molecule.Cutting.ToyTwoConnFour
+public import Boltzmann.Molecule.Cutting.ToyUpAtomAccounting
 
 /-!
 # Model II: DOWN inside the lower piece cut as free
@@ -12,6 +14,8 @@ then gives only `{3}` and `{4}` pieces, with exactly one `{4}`. Atom
 accounting is pointwise on the original retained identity, not inferred from
 an aggregate total.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -29,7 +33,7 @@ theorem toyUpCutAtomCount_singleton (M : RawIncidence) (n : M.Atom)
   induction steps with
   | nil => simp [toyUpCount_nil]
   | cons entry steps ih =>
-      rw [M.toyUpCutAtomCount_cons, if_pos trivial, M.toyUpCount_cons]
+      rw [M.toyUpCutAtomCount_cons, ite_eq_left trivial, M.toyUpCount_cons]
       by_cases hn : n ∈ entry.2 <;> simp [hn, ih, Nat.add_comm]
 
 /-- A completed actual UP trace cuts each original atom exactly once. -/

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73NativeFixedTopComplementSplit
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+module
+
+public import Boltzmann.Molecule.Definition73NativeFixedTopComplementSplit
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
 
 /-!
 # The retained fixed-top chart is the actual two-line live chart
@@ -17,6 +19,8 @@ on contact support and not a substituted source marginal. All dimensions
 and empty remaining/spectator carriers are included. There is no volume,
 contact, clock, Markov, source reconstruction or conditional-density claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,8 +48,8 @@ theorem assembleTop_eq_of_ne_first (fixed : FixedTopPhase d M)
     assembleTop hpath first hfirst fixed phase remaining line =
       assembleTop hpath first hfirst fixed otherPhase remaining line := by
   by_cases hfixed : (hpath.lineEnds.topEndOf line).1 ∈ M.fixedEndEdges
-  · simp only [assembleTop_apply, dif_pos hfixed]
-  · simp only [assembleTop_apply, dif_neg hfixed, dif_neg hne]
+  · simp only [assembleTop_apply, dite_eq_left hfixed]
+  · simp only [assembleTop_apply, dite_eq_right hfixed, dite_eq_right hne]
 
 /-- The second original line phase, read from the SAME assembled fixed and
 remaining parameters. Its independence of the zero first phase is proved. -/
@@ -62,25 +66,25 @@ theorem measurable_anchor (fixed : FixedTopPhase d M) :
   change Measurable (fun remaining : Remaining =>
     assembleTop hpath first hfirst fixed 0 remaining second)
   by_cases hfixed : (hpath.lineEnds.topEndOf second).1 ∈ M.fixedEndEdges
-  · simp_rw [assembleTop_apply, dif_pos hfixed]
+  · simp_rw [assembleTop_apply, dite_eq_left hfixed]
     exact measurable_const
   · by_cases same : second = first
-    · simp_rw [assembleTop_apply, dif_neg hfixed, dif_pos same]
+    · simp_rw [assembleTop_apply, dite_eq_right hfixed, dite_eq_left same]
       exact measurable_const
-    · simp_rw [assembleTop_apply, dif_neg hfixed, dif_neg same]
+    · simp_rw [assembleTop_apply, dite_eq_right hfixed, dite_eq_right same]
       exact measurable_pi_apply (⟨second, hfixed, same⟩ : RemainingTopLine hpath first)
 
 theorem measurable_spectators (fixed : FixedTopPhase d M) :
     Measurable (spectators hpath first second hfirst fixed) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro line
   change Measurable (fun remaining : Remaining =>
     assembleTop hpath first hfirst fixed 0 remaining line.1)
   have hne : line.1 ≠ first := fun same => line.2 (Or.inl same)
   by_cases hfixed : (hpath.lineEnds.topEndOf line.1).1 ∈ M.fixedEndEdges
-  · simp_rw [assembleTop_apply, dif_pos hfixed]
+  · simp_rw [assembleTop_apply, dite_eq_left hfixed]
     exact measurable_const
-  · simp_rw [assembleTop_apply, dif_neg hfixed, dif_neg hne]
+  · simp_rw [assembleTop_apply, dite_eq_right hfixed, dite_eq_right hne]
     exact measurable_pi_apply (⟨line.1, hfixed, hne⟩ : RemainingTopLine hpath first)
 
 /-- The same anchor is read at EVERY chosen first phase. -/
@@ -108,7 +112,7 @@ theorem anchor_eq_fixed
     (fixed : FixedTopPhase d M) (remaining : Remaining) :
     anchor hpath first second hfirst fixed remaining =
       fixed ⟨hpath.lineEnds.topEndOf second, hsecond⟩ := by
-  simp only [anchor, assembleTop_apply, dif_pos hsecond]
+  simp only [anchor, assembleTop_apply, dite_eq_left hsecond]
 
 /-- Otherwise the anchor is the SAME original second coordinate in the
 remaining complementary tuple, not an independently chosen parameter. -/
@@ -117,7 +121,7 @@ theorem anchor_eq_remaining (distinct : first ≠ second)
     (fixed : FixedTopPhase d M) (remaining : Remaining) :
     anchor hpath first second hfirst fixed remaining =
       remaining ⟨second, hsecond, distinct.symm⟩ := by
-  simp only [anchor, assembleTop_apply, dif_neg hsecond, dif_neg distinct.symm]
+  simp only [anchor, assembleTop_apply, dite_eq_right hsecond, dite_eq_right distinct.symm]
 
 /-- Exact full original-line chart equality, not merely equality of an
 active pair or an agreement of outputs after integrating the spectators. -/

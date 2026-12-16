@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
 
 /-!
 # Lower degrees after cutting the actual SELECT union
@@ -18,6 +20,8 @@ remaining lower carrier. Short-path separation and the maximal-segment
 charge required for Proposition 13.11 remain separate obligations. In
 particular no post-cut lower no-bottom or canonical invariant is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

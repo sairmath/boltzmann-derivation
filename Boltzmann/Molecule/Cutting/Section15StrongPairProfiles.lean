@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15StrongSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section15StrongSplitting
 
 /-!
 # Literal strong-pair end witnesses in the finite original profile
@@ -10,6 +12,8 @@ whole cell. If they are not both true, one fixed coordinate is far on the
 whole cell, as required by (9.47). This does not yet identify the fixed
 ends of an arbitrary later thirty-three output with this eligible test.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

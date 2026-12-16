@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.OutgoingAllBottomCrudeSourceBound
-import Boltzmann.Molecule.Definition93OutgoingOriginalBoundaryDensity
-import Boltzmann.Estimates.StrongClosePhasePairVolume
+module
+
+public import Boltzmann.Estimates.OutgoingAllBottomCrudeSourceBound
+public import Boltzmann.Molecule.Definition93OutgoingOriginalBoundaryDensity
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
 
 /-!
 # Literal all-bottom strong-close joint integration
@@ -15,6 +17,8 @@ are unrestricted; no conditional measure or integrability is assumed.
 Marking whole44, physical Delta and other orientations are separate.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

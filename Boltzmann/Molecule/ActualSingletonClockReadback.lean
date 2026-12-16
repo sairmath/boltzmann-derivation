@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73HistoricalClockProduct
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+module
+
+public import Boltzmann.Molecule.Definition73HistoricalClockProduct
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
 
 /-!
 # The actual singleton historical clock on the original complete state
@@ -10,6 +12,8 @@ that atom's signed clock changes in the test; every edge phase and every
 other clock stays original. The singleton Pi law contributes scalar one,
 not a normalization of the overlap clock or the remaining source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

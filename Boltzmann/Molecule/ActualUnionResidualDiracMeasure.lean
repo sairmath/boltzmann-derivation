@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualUnionResidualImage
-import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.ActualUnionResidualImage
+public import Boltzmann.Molecule.Definition73ResidualDiracInverseValue
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Independent actual union residual-Dirac measure
@@ -26,6 +28,8 @@ actual measure identity, not by extending weak convergence to indicators.
 This is not the independent FF/FX/X native mixed-fixed operator join, an
 arbitrary original-fixed-parameter law, or an unrestricted Delta theory.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ private theorem measurable_decode
 extra image, inverse or injectivity premise. -/
 theorem measurableEmbedding_strictReducedResidual (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) :
-    MeasurableEmbedding ((S bottom).restrict (R epsilon bottom)) := by
+    MeasurableEmbedding ((S bottom).domRestrict (R epsilon bottom)) := by
   have measurableResidual : Measurable (R epsilon bottom) :=
     (measurable_reducedResidual_joint schedule hpath presentations first second epsilon).comp
       (g := fun input : Definition73BottomEndPhaseConfiguration d M × U =>
@@ -79,14 +83,14 @@ theorem measurableEmbedding_strictReducedResidual (epsilon : ℝ)
     exact point.property
   have image := measurableSet_reducedResidual_image schedule hpath presentations first second
     epsilon bottom ((Subtype.val : S bottom → U) '' event) measurableOriginal inclusion
-  simpa only [Set.image_image, Set.restrict_def, Function.comp_def] using image
+  simpa only [Set.image_image, Set.domRestrict_def, Function.comp_def] using image
 
 /-- Independent strict residual-Dirac pullback on the exact union carrier.
 The original printed flux is retained, not replaced by a unit density. -/
 def reducedDiracMeasure (epsilon : ℝ)
     (bottom : Definition73BottomEndPhaseConfiguration d M) : Measure U :=
   Measure.map (Subtype.val : S bottom → U)
-    (((Measure.dirac (0 : U)).comap ((S bottom).restrict (R epsilon bottom))).withDensity
+    (((Measure.dirac (0 : U)).comap ((S bottom).domRestrict (R epsilon bottom))).withDensity
       (fun coordinate =>
         (definition73FixedBottomRadialJacobianProduct hpath presentations bottom
           (D bottom coordinate.val))⁻¹ *
@@ -138,13 +142,14 @@ theorem reducedDiracMeasure_eq_dirac_of_residual (epsilon : ℝ)
     schedule hpath presentations first second epsilon bottom
   have mapped :
       (Measure.dirac (⟨coordinate, strict⟩ : S bottom)).map
-        ((S bottom).restrict (R epsilon bottom)) = Measure.dirac (0 : U) := by
+        ((S bottom).domRestrict (R epsilon bottom)) = Measure.dirac (0 : U) := by
     rw [Measure.map_dirac' embedded.measurable]
     exact congrArg Measure.dirac zero
-  have pulled : (Measure.dirac (0 : U)).comap ((S bottom).restrict (R epsilon bottom)) =
+  have pulled : (Measure.dirac (0 : U)).comap ((S bottom).domRestrict (R epsilon bottom)) =
       Measure.dirac (⟨coordinate, strict⟩ : S bottom) := by
     rw [← mapped, embedded.comap_map]
-  rw [reducedDiracMeasure, pulled, dirac_withDensity, Measure.map_smul,
+  rw [reducedDiracMeasure, pulled, dirac_withDensity,
+    Measure.map_smul _ measurable_subtype_coe.aemeasurable,
     Measure.map_dirac' measurable_subtype_coe]
   change ((definition73FixedBottomRadialJacobianProduct hpath presentations bottom
     (D bottom coordinate))⁻¹ * definition73FixedBottomPrintedFluxProduct
@@ -161,13 +166,13 @@ theorem reducedDiracMeasure_eq_zero_of_not_mem_image (epsilon : ℝ)
     reducedDiracMeasure schedule hpath presentations first second epsilon bottom = 0 := by
   have embedded := measurableEmbedding_strictReducedResidual
     schedule hpath presentations first second epsilon bottom
-  have notRange : (0 : U) ∉ Set.range ((S bottom).restrict (R epsilon bottom)) := by
+  have notRange : (0 : U) ∉ Set.range ((S bottom).domRestrict (R epsilon bottom)) := by
     rintro ⟨coordinate, zero⟩
     exact absent ⟨coordinate.val, coordinate.property, zero⟩
-  have pulled : (Measure.dirac (0 : U)).comap ((S bottom).restrict (R epsilon bottom)) = 0 := by
+  have pulled : (Measure.dirac (0 : U)).comap ((S bottom).domRestrict (R epsilon bottom)) = 0 := by
     apply Measure.measure_univ_eq_zero.mp
     rw [embedded.comap_apply, Set.image_univ]
-    exact (dirac_eq_zero_iff_not_mem embedded.measurableSet_range).mpr notRange
+    exact (dirac_eq_zero_iff_notMem embedded.measurableSet_range).mpr notRange
   simp only [reducedDiracMeasure, pulled, withDensity_zero_left, Measure.map_zero]
 
 /-- The actual decoder sends the independent reduced residual-Dirac
@@ -192,7 +197,7 @@ theorem map_reducedDiracMeasure_decodedOutputs (epsilon : ℝ)
       epsilon bottom coordinate strict zero,
       Measure.map_dirac' (measurable_decode schedule hpath presentations first second bottom),
       definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image
-        schedule hpath presentations epsilon bottom, if_pos fullZero, inverse]
+        schedule hpath presentations epsilon bottom, ite_eq_left fullZero, inverse]
   · have fullAbsent : (0 : M.Atom → Definition73LocalPhaseTimeOutput d) ∉
         definition73FixedBottomLiteralPrintedResidual hpath presentations epsilon bottom ''
           definition73FixedBottomPrintedStrictStratum hpath presentations bottom := by
@@ -206,7 +211,7 @@ theorem map_reducedDiracMeasure_decodedOutputs (epsilon : ℝ)
     rw [reducedDiracMeasure_eq_zero_of_not_mem_image schedule hpath presentations first second
       epsilon bottom existsZero, Measure.map_zero,
       definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image
-        schedule hpath presentations epsilon bottom, if_neg fullAbsent]
+        schedule hpath presentations epsilon bottom, ite_eq_right fullAbsent]
 
 /-- SAME joint nonnegative measurable test, at every original bottom.
 Indicators are allowed directly; no continuity, compactness or L1 premise

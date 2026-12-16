@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
-import Boltzmann.Molecule.Cutting.ToyDown
-import Boltzmann.Molecule.Cutting.ToyModelIILower
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
+public import Boltzmann.Molecule.Cutting.ToyDown
+public import Boltzmann.Molecule.Cutting.ToyModelIILower
 
 /-!
 # Pointwise original-atom accounting for native component DOWN
@@ -11,6 +13,8 @@ and cuts every atom outside that component zero times. This is proved for
 each original atom before any aggregate count, using the existing singleton
 trace conservation theorem and the actual inverse atom map.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ theorem toy_layerComponent_down_original_atom_count (data : MoleculeData)
     (fun _ cut => atom ∈ cut.image (fun n => (E n).val)) steps =
       (if atom ∈ C then 1 else 0)
   by_cases hmem : atom ∈ C
-  · rw [if_pos hmem]
+  · rw [ite_eq_left hmem]
     let original : data.incidence.AtomIn C := ⟨atom, hmem⟩
     have hcut (cut : Finset G.Atom) :
         atom ∈ cut.image (fun n => (E n).val) ↔ E.symm original ∈ cut := by
@@ -62,7 +66,7 @@ theorem toy_layerComponent_down_original_atom_count (data : MoleculeData)
           congrArg Subtype.val (E.apply_symm_apply original)⟩
     exact (G.toyDown_count_congr _ _ (fun _ cut => hcut cut) steps).trans
       (hrun.each_atom_once G.toyReverse hfin (E.symm original))
-  · rw [if_neg hmem]
+  · rw [ite_eq_right hmem]
     have hcut (cut : Finset G.Atom) :
         ¬ atom ∈ cut.image (fun n => (E n).val) := by
       intro h

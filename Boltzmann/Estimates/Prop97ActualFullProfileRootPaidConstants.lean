@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97ActualFullProfileHalfConstants
+module
+
+public import Boltzmann.Estimates.Prop97ActualFullProfileHalfConstants
 
 /-!
 # The exact original-root and Gamma recollision payments
@@ -7,6 +9,8 @@ Consume one prior full-profile numerical choice, then derive the two
 payments for the same root-paid remainder. No constant is selected again
 and no source count, gain, or deletion budget is supplied.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

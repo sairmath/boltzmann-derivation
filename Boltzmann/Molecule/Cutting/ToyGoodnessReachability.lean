@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # Goodness on the raw outputs of all disjoint chronological cut records
@@ -19,6 +21,8 @@ is the image of the same original support under the existing reader. No
 full-input or physical-support identification is imposed, and no equivalence
 with the full paper's operational scope is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

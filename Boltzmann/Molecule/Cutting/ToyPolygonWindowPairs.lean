@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonWindow
-import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonWindow
+public import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
 
 /-!
 # Every original pair in the window has one original native index
@@ -9,6 +11,8 @@ coverage are combined without constructing any correspondence from counts.
 The index is the original `(group, atom)`, and both possible orientations
 of the original distinct label pair remain in the conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -20,11 +24,11 @@ private theorem toy_group_residue_value (m : ℕ) (hm : 2 ≤ m) (group : Fin 4)
       if group.val = 0 then 2 * m + 1 else group.val - 1 := by
   have hg := group.isLt
   by_cases hzero : group.val = 0
-  · rw [if_pos hzero, hzero]
+  · rw [ite_eq_left hzero, hzero]
     simp only [Nat.zero_add]
     rw [Nat.mod_eq_of_lt (by omega)]
     omega
-  · rw [if_neg hzero,
+  · rw [ite_eq_right hzero,
       show group.val + (2 * m + 2) - 1 = (group.val - 1) + (2 * m + 2) by omega,
       Nat.add_mod_right, Nat.mod_eq_of_lt (by omega)]
 

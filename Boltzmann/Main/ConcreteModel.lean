@@ -1,6 +1,8 @@
-import Boltzmann.Main.StatementCandidate
-import Boltzmann.Kinetic.PaperSolution
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Main.StatementCandidate
+public import Boltzmann.Kinetic.PaperSolution
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Legacy incomplete instance of the Theorem-1 representation model
@@ -57,6 +59,8 @@ Nothing here asserts `MainConditionalStatement`.  It remains a `Prop`-valued
 definition with no theorem claiming it holds, and this file adds no connection
 between the Theorem-1 statement and Proposition 5.12, which is still open.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

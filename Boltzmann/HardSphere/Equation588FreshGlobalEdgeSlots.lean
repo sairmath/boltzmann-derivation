@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588FreshPushoutLineEquiv
-import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
-import Boltzmann.HardSphere.Equation588FreshTaggedCarriers
+module
+
+public import Boltzmann.HardSphere.Equation588FreshPushoutLineEquiv
+public import Boltzmann.HardSphere.Equation588GlobalEdgeSlotCarrier
+public import Boltzmann.HardSphere.Equation588FreshTaggedCarriers
 
 /-!
 # Complete edge-slot transport under coherent freshening
@@ -22,6 +24,8 @@ with exact edge-form and line-owner laws. No edge identity or ambient line
 is recovered from a cardinality, and no full molecule isomorphism or
 arbitrary source-class compatibility is asserted in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

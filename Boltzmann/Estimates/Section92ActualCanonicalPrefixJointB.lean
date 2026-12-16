@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
-import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
-import Boltzmann.Estimates.Section92ActualWordPairingB
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualWordBuildPrefixB
+public import Boltzmann.Estimates.Section92ActualCanonicalPrefixJoint
+public import Boltzmann.Estimates.Section92ActualWordPairingB
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBNode
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # The same original masked Q through the actual extended build prefix
@@ -25,6 +27,8 @@ of its fixed output, exactly as a kept node.
 
 Nonclaims: no estimate; the analytic `{33B}` step is not used here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -327,14 +331,14 @@ theorem CPSAtB.support {target : MoleculeData} {dimension : ℕ}
     funext b original
     by_cases hQ : Q original = 0
     · simp only [hQ, zero_mul]
-    · rw [if_pos (originalSupport original hQ)]
+    · rw [ite_eq_left (originalSupport original hQ)]
   have same := joint (fun b state original => if regular state then H b original else 0)
     scalar state
   rw [← gate] at same
   have vanishes : current.lift
       (fun b original => Q original * (if regular state then H b original else 0))
       scalar state = 0 := by
-    simpa only [if_neg outside, mul_zero] using zero scalar state
+    simpa only [ite_eq_right outside, mul_zero] using zero scalar state
   exact nonzero (same.trans vanishes)
 
 /-- An integration node with the free-input readback keeps zero and joint. -/

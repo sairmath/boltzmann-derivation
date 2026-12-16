@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualAEComposedAdmissibility
-import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEComposedAdmissibility
+public import Boltzmann.HardSphere.Section5TopologicalPenroseSource
 
 /-!
 # Native governing semantics of all actual interaction factors
@@ -12,6 +14,8 @@ it does not infer domain membership from positivity or impose a context
 certificate as input. Exceptional raw representatives retain their explicit
 fallback and are not asserted to be pointwise paper dynamics there.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

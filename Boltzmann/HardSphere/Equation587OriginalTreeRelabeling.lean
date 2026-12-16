@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
-import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
-import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
-import Boltzmann.HardSphere.Section5InitialForestRelabeling
-import Boltzmann.HardSphere.Equation571InitialForestUniqueness
+module
+
+public import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
+public import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
+public import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
+public import Boltzmann.HardSphere.Section5InitialForestRelabeling
+public import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 
 /-!
 # Recursive transport through actual incoming root carriers
@@ -15,6 +17,8 @@ transport preserves and reflects the original first-forest realization
 condition, restricting this to the entire original SourceChoice carrier.
 No weight law is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

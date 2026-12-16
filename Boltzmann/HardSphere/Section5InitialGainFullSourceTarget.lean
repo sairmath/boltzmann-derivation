@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.InitialGainIsomorphismQuotient
-import Boltzmann.HardSphere.Section5InitialGainWholeSourceFaithfulness
-import Boltzmann.HardSphere.Section5InitialGainCandidateQualification
-import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
+module
+
+public import Boltzmann.Molecule.InitialGainIsomorphismQuotient
+public import Boltzmann.HardSphere.Section5InitialGainWholeSourceFaithfulness
+public import Boltzmann.HardSphere.Section5InitialGainCandidateQualification
+public import Boltzmann.HardSphere.Section5InitialGainFullSourcePaperSum
 
 /-!
 # Actual full corrected sources inject into the gain-preserving target
@@ -13,6 +15,8 @@ entire source. The resulting finite-image reindexing has coefficient one.
 Only a weight already defined on the target classes is reindexed here;
 no coordinate function or integral is assumed to descend to that quotient.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -29,11 +33,11 @@ variable {parameters : Proposition325Parameters}
   {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
   (terminalCap : H.card ≤ parameters.A ell.1)
 
-private instance sourceFinite : Finite (FullSource parameters ell H) := by
+instance sourceFinite : Finite (FullSource parameters ell H) := by
   letI := sourceChoice_finite (normalizedSections parameters) ell.1 H
   infer_instance
 
-private instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
+instance sourceFintype : Fintype (FullSource parameters ell H) := Fintype.ofFinite _
 
 /-- The actual representative, including its original isolated gains. -/
 def fullSourceTargetRepresentative (source : FullSource parameters ell H) :

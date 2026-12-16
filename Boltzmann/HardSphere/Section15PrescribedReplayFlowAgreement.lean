@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PrescribedReplayReconciliation
-import Boltzmann.HardSphere.AlexanderFiniteSelectionAgreement
+module
+
+public import Boltzmann.Molecule.Section15PrescribedReplayReconciliation
+public import Boltzmann.HardSphere.AlexanderFiniteSelectionAgreement
 
 /-!
 # Reuse the actual Chapter-5 flow for the constructed prescribed selector
@@ -12,6 +14,8 @@ flow, before all nonnegative queries. Neither governing identity nor flow
 agreement is a premise. The separate geometric Definition-3.17 oracle and
 printed input-sign issue are not identified by this result.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

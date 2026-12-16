@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualUniformGoodFour
-import Boltzmann.Estimates.Prop1217ActualUniformGoodPairA
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformGoodFour
+public import Boltzmann.Estimates.Prop1217ActualUniformGoodPairA
 
 /-!
 # Uniform original witnesses on an actual component
@@ -9,6 +11,8 @@ its fixed original witness gives genuine support-wide Definition 9.4
 goodness.  The excluded shapes are explicit geometric obligations, not
 discarded alternatives or a new choice of cutting sequence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

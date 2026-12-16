@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5OrderedCreationTraceUniqueness
-import Boltzmann.HardSphere.Section5ActualCreationPaperWeight
+module
+
+public import Boltzmann.HardSphere.Section5OrderedCreationTraceUniqueness
+public import Boltzmann.HardSphere.Section5ActualCreationPaperWeight
 
 /-!
 # Actual paper support determines the physical creation target
@@ -9,6 +11,8 @@ deletions and time choices. Nonzero original paper weight supplies genuine
 ordered contacts. Original edge-contact uniqueness identifies their times,
 and the established reconstruction identifies the complete physical target.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

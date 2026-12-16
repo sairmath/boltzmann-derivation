@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
-import Boltzmann.Estimates.Prop1217RemovedCNeighbor
+module
+
+public import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
+public import Boltzmann.Estimates.Prop1217RemovedCNeighbor
 
 /-!
 # Charge each original weak pair to its actual later singleton
@@ -11,6 +13,8 @@ then forces a Three with an actual fixed end. Under the original D's
 explicit Definition 8.16 order faithfulness for this very tree, the time
 witness makes that later piece good. No PriorAtom witness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalRetainedNormalizationPermutation
+module
+
+public import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalRetainedNormalizationPermutation
 
 /-!
 # The equation-(5.37) normalization as a Definition-5.7(2c) relabeling
@@ -25,6 +27,8 @@ does not supply equation (5.15) itself: that is the realization boundary
 `subset_eq_normalized` of the integrated reindexing boundary is likewise
 untouched here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

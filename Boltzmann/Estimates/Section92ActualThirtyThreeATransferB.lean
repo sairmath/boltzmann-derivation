@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualPrefixClockSupportB
-import Boltzmann.Estimates.Section92ActualPrefixPortIdentificationB
-import Boltzmann.Estimates.Section92ActualEventDispatchB
+module
+
+public import Boltzmann.Estimates.Section92ActualPrefixClockSupportB
+public import Boltzmann.Estimates.Section92ActualPrefixPortIdentificationB
+public import Boltzmann.Estimates.Section92ActualEventDispatchB
 
 /-!
 # The `{3}` node of a good `{33A}` component on the extended fold
@@ -42,6 +44,8 @@ estimate.
 
 Nonclaims: no other block kind, no rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,8 +143,8 @@ theorem refineComponentB_three_atoms_of_thirtyThreeA {s : Bool} {k : ℕ} {X : M
     · exact not_isFour_of_thirtyThreeA pair four
     · exact not_isFortyFour_of_thirtyThreeA pair fortyFour
   unfold refineComponentB at member
-  rw [if_neg (not_isTwo_of_thirtyThreeA pair), if_neg (not_isThree_of_thirtyThreeA pair),
-    if_neg notIso, dif_pos pair] at member
+  rw [ite_eq_right (not_isTwo_of_thirtyThreeA pair), ite_eq_right (not_isThree_of_thirtyThreeA pair),
+    ite_eq_right notIso, dite_eq_left pair] at member
   rcases List.mem_cons.mp member with first | second
   · rw [first]
   · rw [List.mem_singleton.mp second] at three

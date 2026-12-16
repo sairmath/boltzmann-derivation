@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Definition73AtomLinearization
-import Boltzmann.Molecule.Definition73CompatibleOutputInsertion
-import Mathlib.Probability.Kernel.Composition.CompProd
+module
+
+public import Boltzmann.Molecule.Definition73AtomLinearization
+public import Boltzmann.Molecule.Definition73CompatibleOutputInsertion
+public import Mathlib.Probability.Kernel.Composition.CompProd
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition83GeneralCutParent
-import Boltzmann.Molecule.Definition83GeneralCutSerial
-import Boltzmann.Molecule.Cutting.ToyCutLinePath
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutParent
+public import Boltzmann.Molecule.Definition83GeneralCutSerial
+public import Boltzmann.Molecule.Cutting.ToyCutLinePath
 
 /-!
 # Actual serial-component paths for the general cut
@@ -15,6 +17,8 @@ Atom valence is inherited from the same original ports. Layer/link data,
 free/fixed component partition, prescribed
 phase assignment and integral operators remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

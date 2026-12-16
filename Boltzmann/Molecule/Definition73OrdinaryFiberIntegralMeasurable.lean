@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
-import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Boltzmann.Molecule.Definition73UnrestrictedResidualIntegralTransport
+public import Boltzmann.Molecule.Definition73JointCompactTestMeasurability
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # Strong measurability of the ORIGINAL ordinary fiber integral
@@ -30,6 +32,8 @@ critical-fiber nullity or physical-indicator identity. Positive epsilon is
 used by the proved unrestricted transport, while the scale need only be
 nonzero. All dimensions, empty carriers and genuine original volumes remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -91,7 +95,7 @@ theorem stronglyMeasurable_integral_definition73LiteralResidual_scaledPrintedFlu
       (fun residual : M.Atom → Definition73LocalPhaseTimeOutput d =>
         profile (scale • residual)) =ᵐ[originalVolume]
       (fun residual => representative (scale • residual)) :=
-    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq hprofile.ae_eq_mk
+    (Measure.quasiMeasurePreserving_smul originalVolume hscale).ae_eq_comp hprofile.ae_eq_mk
   let fiber := fun (currentProfile : (M.Atom → Definition73LocalPhaseTimeOutput d) → ℝ)
       (bottom : Definition73BottomEndPhaseConfiguration d M) =>
     ∫ outputs,

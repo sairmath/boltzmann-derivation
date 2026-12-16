@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Clusters
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.Clusters
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Extension-invariance target for molecule-prescribed dynamics
@@ -33,6 +35,8 @@ Definition 8.1(3) induced-submolecule realization, empty-line allocation, and
 history-local uniqueness all remain ordinary proof obligations carried by the
 certificate below.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

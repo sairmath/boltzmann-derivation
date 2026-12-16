@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSolutionCharacteristicL1
-import Mathlib.Topology.MetricSpace.Lipschitz
+module
+
+public import Boltzmann.Estimates.ActualSolutionCharacteristicL1
+public import Mathlib.Topology.MetricSpace.Lipschitz
 
 /-!
 # The actual characteristic trace is Lipschitz into L1
@@ -23,6 +25,8 @@ No common phase-AE set for uncountably many times, lattice cover, dimension
 restriction, gradient bound, or restarted solution is assumed. This result
 is O(|t-s|), not an epsilon-small molecule remainder estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFortyFourFixedCarriers
-import Boltzmann.Molecule.FixedEndMarkMoleculeData
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.ActualFortyFourFixedCarriers
+public import Boltzmann.Molecule.FixedEndMarkMoleculeData
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Literal incoming-mixed marks in an actual whole-{44} molecule
@@ -22,6 +24,8 @@ an incoming-mixed source with a retained-top source or classify the
 marked molecule as {33A}.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedOriginalFamily
-import Boltzmann.Estimates.Prop1217InitialGainSourceABCUniformChoice13Runs
-import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
-import Boltzmann.Molecule.ActualODeletionNoTwo
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualPrimitivePortRetainedOriginalFamily
+public import Boltzmann.Estimates.Prop1217InitialGainSourceABCUniformChoice13Runs
+public import Boltzmann.Estimates.Prop1218ActualPrefixPhysicalState
+public import Boltzmann.Molecule.ActualODeletionNoTwo
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 The same original E leaf supplies its actual retained owner family to the
@@ -16,6 +18,8 @@ one-case cut programs, keeping their exact remaining components. The
 global witness inventory still carries its original deletion debt; the
 completed-layer consumer makes no claim to pay that debt or unchosen fibers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

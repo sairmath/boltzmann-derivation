@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
-import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
-import Boltzmann.Molecule.ODeletionGlobalConfluence
-import Boltzmann.Molecule.AssociatedSupportNaturality
-import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
+module
+
+public import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
+public import Boltzmann.Molecule.Definition73AllODeletionLiteralCoordinates
+public import Boltzmann.Molecule.ODeletionGlobalConfluence
+public import Boltzmann.Molecule.AssociatedSupportNaturality
+public import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 
 /-!
 # Actual original mixed AllO replay under a genuine molecule isomorphism
@@ -15,6 +17,8 @@ of complete ORIGINAL mixed reductions preserves their named particle
 owners. No supplied flow/support identity or total certified dynamics is
 used, and empty particle lines remain in the configuration carriers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

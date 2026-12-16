@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
 
 /-!
 # The same original constants pay the connection-free half of 13.3
@@ -8,6 +10,8 @@ printed hundredth powers. Since 0 < upsilon < 1, the component DOWN gain
 coefficient upsilon/4 exceeds the connection-containing coefficient,
 and its upper Four cost is smaller. No stronger source threshold is needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

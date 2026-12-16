@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1218ActualRealizedEntry
-import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
+module
+
+public import Boltzmann.Estimates.Prop1218ActualRealizedEntry
+public import Boltzmann.Estimates.Prop1218ActualPrefixSplittingData
 
 /-!
 # Identify the same original D with an actual physical realization
@@ -12,6 +14,8 @@ prefix transport then equals the actual physical state transport, with
 physical target layers and links. No replacement D or target alignment is
 assumed and no cut history is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

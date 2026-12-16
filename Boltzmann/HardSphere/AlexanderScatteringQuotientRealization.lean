@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.AlexanderScatteringQuotientDomain
-import Boltzmann.HardSphere.AlexanderScatteringCompletion
-import Boltzmann.HardSphere.AlexanderFiniteWindowShiftPhysical
-import Boltzmann.HardSphere.AlexanderScatteringTailCoverage
-import Boltzmann.HardSphere.AlexanderInvariantQuotientGDelta
+module
+
+public import Boltzmann.HardSphere.AlexanderScatteringQuotientDomain
+public import Boltzmann.HardSphere.AlexanderScatteringCompletion
+public import Boltzmann.HardSphere.AlexanderFiniteWindowShiftPhysical
+public import Boltzmann.HardSphere.AlexanderScatteringTailCoverage
+public import Boltzmann.HardSphere.AlexanderInvariantQuotientGDelta
 
 /-!
 # Physical realization and conull coverage of the open scattering domain
@@ -19,6 +21,8 @@ incoming-carrier topology and a globally nonsimultaneous open subcarrier
 remain separate obligations. In particular this ordinary quotient domain
 can include disjoint simultaneous matching collisions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

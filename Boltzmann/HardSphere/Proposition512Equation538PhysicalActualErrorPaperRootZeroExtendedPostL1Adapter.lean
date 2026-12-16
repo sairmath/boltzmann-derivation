@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1Assembly
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1Assembly
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly
 
 /-!
 # Zero-extended normalized-tail post-L1 adapters
@@ -16,6 +18,8 @@ legacy sector majorant and are never inferred from normalization or absence
 of links.  No positivity, orbit coverage, or final equation-(5.39) consumer
 closure is asserted here.
 -/
+
+@[expose] public section
 namespace Boltzmann.HardSphere
 
 open Boltzmann.Molecule
@@ -27,7 +31,7 @@ set_option maxRecDepth 10000
 
 noncomputable section
 
-private noncomputable instance moleculeNonrootVolume_sigmaFinite
+private noncomputable instance moleculeNonrootVolume_sigmaFinite_local
     {d : ℕ} {moleculeData : MoleculeData} :
     SigmaFinite
       (volume : Measure (MoleculeNonrootConfiguration d moleculeData)) := by
@@ -91,7 +95,7 @@ theorem zeroExtendedMajorant_eq_sectorPhysicalMajorant
     definition536Equation517PhysicalActualErrorPaperRootSectorFamily
       sources unsignedBlocks realizedSupport majorants fullFlow M support k
   rw [definition536Equation517PhysicalActualErrorPaperRootZeroExtendedMajorant,
-    dif_pos supportAtSource]
+    dite_eq_left supportAtSource]
   let retained :=
     definition536Equation517PhysicalActualErrorRetainedRepresentative
       M support.1 support.2 k

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualLinkSingletonGood
-import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
+module
+
+public import Boltzmann.Estimates.Prop1217ActualLinkSingletonGood
+public import Boltzmann.Estimates.Prop1217StartingPhysicalHistory
 
 /-!
 # An original inherited link gives a good actual first-segment cut
@@ -10,6 +12,8 @@ ports. Equal cuts use the own-piece link clause; different cuts use the
 later piece and the earlier port's actual recorded history. A 33A is paid
 by the original physical Reduction 1. No distance restriction is imposed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

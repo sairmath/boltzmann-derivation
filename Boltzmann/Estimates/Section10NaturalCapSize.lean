@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Molecule.Section10.InitialLinkRho
+module
+
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Molecule.Section10.InitialLinkRho
 
 /-!
 # Proposition 10.4(1) and the actual rho on the existing natural-cap family
@@ -14,6 +16,8 @@ the terminal logarithm is floored before that model iterates powers. No
 equality with the unrestricted paper real-scale family is claimed. The
 displayed Gamma/epsilon condition makes the exponent depend only on d,L.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

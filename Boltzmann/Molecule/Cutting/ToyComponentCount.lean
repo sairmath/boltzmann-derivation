@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyForest
-import Boltzmann.Molecule.Cutting.ToyModels
+module
+
+public import Boltzmann.Molecule.Cutting.ToyForest
+public import Boltzmann.Molecule.Cutting.ToyModels
 
 /-!
 # Section 11: induced component counts after a connected cut
@@ -11,6 +13,8 @@ The attachment equivalence is obtained from actual boundary atoms and induced
 paths. Cardinality conclusions are derived only after the maps and their
 injectivity and surjectivity have been proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

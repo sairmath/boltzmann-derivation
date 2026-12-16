@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ExactClusterIsomorphism
+module
+
+public import Boltzmann.Molecule.ExactClusterIsomorphism
 
 /-!
 # Deleted-cluster graph transport under exact incidence isomorphism
@@ -13,6 +15,8 @@ distinct parallel O-atoms remain distinct.  Endpoint commutation is proved
 from the two serial branches through each O-atom, rather than from graph
 cardinalities.  Consequently loops are preserved as loops as well.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

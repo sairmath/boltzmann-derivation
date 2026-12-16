@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Cutting.LayerSelection
-import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Cutting.LayerSelection
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
 
 /-!
 The actual SOME sparse owner producer has the coefficient
@@ -9,6 +11,8 @@ already selected common powers pay that coefficient and the same
 chosen-layer owner completion.  No physical point, new constants,
 execution, classification or final gain is supplied as a public premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

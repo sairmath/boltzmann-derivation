@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
 
 /-!
 # Weak degeneracy under the actual isolated-output physical reader
@@ -8,6 +10,8 @@ Associated positions and velocities use the existing physical output reader;
 atom clocks retain the literal original atom. All auxiliary splitting history
 is restricted through the same original edge, atom and port identities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

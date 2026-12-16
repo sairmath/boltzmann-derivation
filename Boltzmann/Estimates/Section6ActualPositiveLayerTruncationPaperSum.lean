@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointSource
-import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
-import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
+module
+
+public import Boltzmann.Estimates.Section6ActualPositiveLayerTruncationJointSource
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
+public import Boltzmann.HardSphere.Remark513Equation532PaperCoordinates
 
 /-!
 # The actual positive truncation PAPER sum reaches the same approved PLUS
@@ -12,6 +14,8 @@ Each term consumes the published joint source bound with the same full
 corrected prefix, appended molecule, initial gain, epsilon and layer width.
 The original actual preceding residual remains in the final estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -29,16 +33,16 @@ open Section6ActualPositiveLayerTruncationJointSource
 open scoped NNReal ENNReal BigOperators
 noncomputable section
 
-private instance splitRetainedFintype (q : ℕ) : Fintype (RetainedSets q) :=
+instance splitRetainedFintype (q : ℕ) : Fintype (RetainedSets q) :=
   Fintype.subtype (Finset.Icc 1 q).powerset (fun _ => Finset.mem_powerset)
 
-private instance splitFullSourceFinite (parameters : Proposition325Parameters)
+instance splitFullSourceFinite (parameters : Proposition325Parameters)
     (i : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Finite (FullSource parameters i H) := by
   letI := sourceChoice_finite (normalizedSections parameters) i.1 H
   infer_instance
 
-private instance splitFullSourceFintype (parameters : Proposition325Parameters)
+instance splitFullSourceFintype (parameters : Proposition325Parameters)
     (i : PositiveCumulantLayerIndex parameters.L) (H : Finset ℕ) :
     Fintype (FullSource parameters i H) := Fintype.ofFinite _
 
@@ -107,7 +111,8 @@ private theorem actualRetainedSourcePaperTerm_integrable
     (paperConfigurationMeasurableEquiv d q)
   change Integrable (fun current : Configuration d q =>
     retainedComplementTensor H factor current * paper (retainedRootConfiguration H current))
-  convert preserving.integrable_comp_of_integrable tensorL1 using 1 <;> rfl
+  convert preserving.integrable_comp_of_integrable tensorL1 using 1
+  rfl
 
 private theorem actualRetainedSourcePaperTerm_aemeasurable
     (H : RetainedSets q) (source : FullSource parameters i H.1) :

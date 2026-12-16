@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionWeightFactorization
-import Boltzmann.Estimates.BolCollisionLocalization
+module
+
+public import Boltzmann.Estimates.CollisionWeightFactorization
+public import Boltzmann.Estimates.BolCollisionLocalization
 
 /-!
 # Actual gain and loss localization with one explicit partner bound
@@ -20,6 +22,8 @@ The literal Euclidean unit-ball covering premise, positive time gap, weight
 ordering and decrease rate are explicit. No finite Bol-norm, continuity,
 AE-to-pointwise upgrade, complete collision bound, or (A.5) is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ReverseLiveContactSupport
-import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
-import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
+module
+
+public import Boltzmann.Molecule.Definition73ReverseLiveContactSupport
+public import Boltzmann.Molecule.Definition73GrowingHistoryTruncation
+public import Boltzmann.Molecule.Definition73RegularJointBackwardAssembly
 
 /-!
 # Every backward growing history satisfies all visited original contacts
@@ -26,6 +28,8 @@ restricted to a fixed fiber; no new kernel or support assumption is used.
 Mixed fixed-bottom/top conditioning, unrestricted Delta and the complete
 fixed-end/star operator of Proposition 8.14 remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem measurableSet_prefixContactSet
     (count : ℕ) (hcount : count ≤ M.atomCount) :
     MeasurableSet (prefixContactSet (d := d) schedule hpath presentations epsilon count hcount) := by
   unfold prefixContactSet
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   apply MeasurableSet.iInter
   intro visited
   let index : Fin M.atomCount := ⟨visited.val, Nat.lt_of_lt_of_le visited.isLt hcount⟩
@@ -123,7 +127,7 @@ theorem prefixContactSet_append_iff
             ‖incoming.1.1 - incoming.2.1 + output.2 • (incoming.1.2 - incoming.2.2)‖ = epsilon ∧
               output.1 = definition73SerialOutput (M.atomKind (schedule.atomAt index)) epsilon
                 (output.2, incoming)) := by
-  simp only [prefixContactSet, Set.mem_setOf_eq]
+  simp only [prefixContactSet, Set.mem_ofPred_eq]
   constructor
   · intro hcontact
     refine ⟨?_, ?_⟩
@@ -245,7 +249,7 @@ theorem prefixProjection_mem_prefixContactSet_iff
           (presentations (schedule.atomAt
             ⟨visited.val, Nat.lt_of_lt_of_le visited.isLt hcount⟩)).definition73RegularContactStateSet
             epsilon := by
-  simp only [prefixContactSet, Set.mem_setOf_eq]
+  simp only [prefixContactSet, Set.mem_ofPred_eq]
   apply forall_congr'
   intro visited
   let index : Fin M.atomCount := ⟨visited.val, Nat.lt_of_lt_of_le visited.isLt hcount⟩

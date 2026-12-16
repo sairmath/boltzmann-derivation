@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledClosedCollisionOccurrences
-import Boltzmann.Molecule.Definition73AssembledChronologicalCollisionAtoms
+module
+
+public import Boltzmann.Molecule.Definition73AssembledClosedCollisionOccurrences
+public import Boltzmann.Molecule.Definition73AssembledChronologicalCollisionAtoms
 
 /-!
 # Exact coherence of closed, strict and chronological original C-atom readers
@@ -21,6 +23,8 @@ not identified. No new event enumeration, arbitrary equal-cardinality
 map, governing certificate, layer convention, measurability or terminal
 outgoing-germ equality is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14GeneralTreeRealization
-import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
-import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
-import Mathlib.MeasureTheory.Integral.Marginal
+module
+
+public import Boltzmann.Molecule.Section14GeneralTreeRealization
+public import Boltzmann.Molecule.Section14BackwardPrefixSlotsAngular
+public import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+public import Mathlib.MeasureTheory.Integral.Marginal
 
 /-!
 # Section 14: the two local steps of the pinned-line backward prefix identity
@@ -24,6 +26,8 @@ Proposition 14.3 Part 3, Definition 7.3, (7.15) and Remark 7.7.
 
 No source or target identity is assumed; every kernel is the existing one.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,7 +75,7 @@ theorem lmarginal_congr_outside (S : Finset M.Line) {f g : Lines → ℝ≥0∞}
   intro y
   apply same
   intro line outside
-  simp only [Function.updateFinset_def, dif_neg outside]
+  simp only [Function.updateFinset_def, dite_eq_right outside]
 
 /-- Updating a pinned coordinate commutes with the marginal. -/
 theorem lmarginal_comp_update (S : Finset M.Line) {f : Lines → ℝ≥0∞} (hf : Measurable f)

@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Section14ActualThirtyThreeNormalBound
-import Boltzmann.Estimates.Section14FixedBottomGaussian
-import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
-import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.Estimates.Section14ActualThirtyThreeNormalBound
+public import Boltzmann.Estimates.Section14FixedBottomGaussian
+public import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # The actual regular 33A original Gaussian needs no fixed-bottom payment
@@ -13,6 +15,8 @@ atom and its serial law cancels the fixed end. Actual terminal geometry
 supplies the anchored presentation and no-empty condition internally.
 Consumer: the original undamped 33A factor in (14.28)/Proposition 6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -337,7 +341,7 @@ theorem factor_bound {data : MoleculeData} {wf : data.WellFormed}
     have energy := signed_energy_nonnegative tree terminal shape regular p epsilon state support.2
     have denominator : 1 ≤ (∏ atom : (terminalData tree terminal).incidence.Atom,
         ((1 : ℝ) + ‖(state.1 ((p atom).bottomEdgeAtSlot 0)).2 - (state.1 ((p atom).bottomEdgeAtSlot 1)).2‖)) := by
-      apply Finset.one_le_prod
+      apply Finset.one_le_prod₀
       intro atom _
       exact le_add_of_nonneg_right (norm_nonneg _)
     have positiveDenominator : 0 < (∏ atom : (terminalData tree terminal).incidence.Atom,

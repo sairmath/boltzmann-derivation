@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
-import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
+public import Boltzmann.Molecule.Cutting.ToyFreePieceGraph
 
 /-!
 # Actual cut outputs have the original induced atom bond graphs
@@ -10,6 +12,8 @@ output side. The new serial-component line carrier is retained, and native
 bond-component equivalences are constructed from graph reachability before
 any cardinality statement is derived.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

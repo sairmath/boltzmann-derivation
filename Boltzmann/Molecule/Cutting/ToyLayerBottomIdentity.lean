@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
-import Boltzmann.Molecule.Cutting.ToyLayerBottomCycle
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomTransport
+public import Boltzmann.Molecule.Cutting.ToyLayerBottomCycle
 
 /-!
 # The bottom connection identity from exact source layer clauses
@@ -8,6 +10,8 @@ Root descent and ascent use original line identities. If the two ascending
 routes return to the same root, the separated-slab cycle theorem supplies
 the cycle in that root's actual component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,13 +63,13 @@ private theorem toy_prefix_roots_alternative
       have hlocalUpper := data.layers.toyConnectionAtoms_contains_layer hcurrentUpper
       have hclause := hD current hcurrentUpper
       by_cases hbottom : current = data.layers.bounds.bottom
-      · rw [Definition320ClauseDAt, if_pos hbottom] at hclause
+      · rw [Definition320ClauseDAt, ite_eq_left hbottom] at hclause
         rcases hclause line (hbottom ▸ hline) with ⟨other, ho, hne, hconn⟩ | ⟨linked, hlink, _⟩ | hlink
         · refine Or.inl ⟨other, hbottom.symm ▸ ho, hne, ?_⟩
           exact data.incidence.toy_linesConnectedVia_mono hlocalNext (hbottom.symm ▸ hconn)
         · exact False.elim (hnoInitial linked hlink)
         · exact False.elim (hnoInitial line hlink)
-      · rw [Definition320ClauseDAt, if_neg hbottom] at hclause
+      · rw [Definition320ClauseDAt, ite_eq_right hbottom] at hclause
         obtain ⟨previous, hprevious, hclause⟩ := hclause
         rcases hclause line hline with hother | hold
         · obtain ⟨other, ho, hne, hconn⟩ := hother

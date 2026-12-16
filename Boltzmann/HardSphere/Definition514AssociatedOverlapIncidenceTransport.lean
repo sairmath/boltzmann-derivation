@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedEventOrderGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedEventOrderGluing
 
 /-!
 # General overlap-incidence transport for Definition 5.14
@@ -13,6 +15,8 @@ The construction retains arbitrary Definition-5.7 overlap atoms.  It does
 not use a C-molecule specialization, an empty overlap carrier, or a
 cardinality replacement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

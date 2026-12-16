@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualClockWordSectorGain
-import Boltzmann.Estimates.ActualCappedSourceSectorSum
+module
+
+public import Boltzmann.Estimates.ActualClockWordSectorGain
+public import Boltzmann.Estimates.ActualCappedSourceSectorSum
 
 /-!
 # The complete actual clock-word product in the original source-sector sum
@@ -12,6 +14,8 @@ earlier-P6.1 localization sum supply the remainder internally. No supplied
 word-gain estimate, finite remainder, physical goodCount, uniform sharp
 terminal cost or cap/uncovered-tail closure is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -47,7 +51,7 @@ private theorem measurable_clock_event {d : ℕ} (data : MoleculeData)
             ((measurable_pi_apply window.2.1).comp measurable_snd)).abs measurable_const
       convert one.inter ih using 1
       ext input
-      simp only [Set.mem_setOf_eq, Set.mem_inter_iff, clockWindowsHold, List.mem_cons,
+      simp only [Set.mem_ofPred_eq, Set.mem_inter_iff, clockWindowsHold, List.mem_cons,
         forall_eq_or_imp]
 
 /-- The literal finite clock-window event in the original capped source
@@ -188,9 +192,10 @@ theorem exists_original_clock_word_source_gain_bound {d : ℕ}
         ac_rfl
       _ ≤ ENNReal.ofReal yBase * ∏ _edge : ↥M.data.incidence.endEdges, p := by
         apply mul_le_mul' le_rfl
-        apply Finset.prod_le_prod'
+        apply Finset.prod_le_prod
         intro edge _member
-        exact ENNReal.le_tsum (n edge)
+        exact ENNReal.le_tsum (f := fun k : ℕ => ENNReal.ofReal (Real.exp (-(gamma / 16) * ((2 : ℝ) ^ k) ^ 2)) *
+          ENNReal.ofReal (((2 : ℝ) ^ k) ^ d)) (n edge)
       _ = _ := by simp only [Finset.prod_const, Finset.card_univ, Fintype.card_coe]
   have normalFinite : normals Set.univ < ∞ := by
     dsimp only [normals]

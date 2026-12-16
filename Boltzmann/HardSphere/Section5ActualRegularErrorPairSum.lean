@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
+module
+
+public import Boltzmann.HardSphere.Section5ActualRealizedPairFactors
 
 /-!
 # Actual regular/error expansion on the complete realized pair image
@@ -9,6 +11,8 @@ sum is bounded by the actual unsigned retained/discarded operators. All
 sums retain the original pair image; complementary C-dynamics summation
 and passage to the broader printed pair carrier remain separate steps.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -65,13 +69,13 @@ theorem ae_actualPair_regular_error_decomposition :
       with output equality
     intro density
     simp only [actualRegularPairTerm, actualErrorPairTerm, actualErrorPairMajorant,
-      dif_pos regular, if_pos regular, add_zero, abs_zero, le_refl, and_true]
+      dite_eq_left regular, ite_eq_left regular, add_zero, abs_zero, le_refl, and_true]
     exact equality density
   · filter_upwards [ae_actualRealizedPairOperator_abs_le_retained_comp_discarded two hd positive tau pair]
       with output bound
     intro density
     simp only [actualRegularPairTerm, actualErrorPairTerm, actualErrorPairMajorant,
-      dif_neg regular, if_neg regular, zero_add, true_and]
+      dite_eq_right regular, ite_eq_right regular, zero_add, true_and]
     exact bound density
 
 /-- Actual truncated dynamics splits into the regular actual retained

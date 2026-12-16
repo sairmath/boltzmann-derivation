@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73BottomIntegratedCompactResidualApproximation
-import Boltzmann.Molecule.Definition73JointOrdinaryIntegrandIntegrable
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Boltzmann.Molecule.Definition73BottomIntegratedCompactResidualApproximation
+public import Boltzmann.Molecule.Definition73JointOrdinaryIntegrandIntegrable
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # The actual product-volume compact-test residual approximation
@@ -26,6 +28,8 @@ or physical indicators, noncompact tests, arbitrary fixed ends or the full
 Proposition 7.5. Empty atom and bottom carriers remain included, with no
 finite-carrier or volume-instance replacement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
-import Boltzmann.Molecule.Section14CausalSupportEnvelope
-import Boltzmann.Molecule.Section14CausalFarEnvelope
-import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
+module
+
+public import Boltzmann.Estimates.Section14TerminalThirtyThreeNormalGain
+public import Boltzmann.Molecule.Section14CausalSupportEnvelope
+public import Boltzmann.Molecule.Section14CausalFarEnvelope
+public import Boltzmann.Molecule.OriginalNonserialCCNativeWeight
 
 /-!
 # SAME actual 33A kernel integrates normal and far causal support factors
@@ -14,6 +16,8 @@ far integration retains the original upsilon, common threshold and log.
 Consumer: retaining normal and selected factors in reverse14.28/P6.1.
 No arbitrary whole mixed cut-spine identity is supplied as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

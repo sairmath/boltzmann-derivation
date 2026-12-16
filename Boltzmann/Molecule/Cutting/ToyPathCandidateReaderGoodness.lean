@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyReductionReaderVelocityGap
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonVelocityRange
-import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTimeGap
-import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
+module
+
+public import Boltzmann.Molecule.Cutting.ToyReductionReaderVelocityGap
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonVelocityRange
+public import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTimeGap
+public import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
 
 /-!
 # Goodness of the original reader of an actual path reduction
@@ -19,6 +21,8 @@ clock. It neither assumes a synthetic reader nor constructs a prescribed
 operator contribution. Identification of physical scalars with later source
 parameter fields and existence of the reduction remain separate results.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215ActualComponentMiddleEntry
-import Boltzmann.Estimates.Prop1215ActualEndpointCutGuards
-import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
-import Boltzmann.Molecule.Cutting.Prop1213YForest
+module
+
+public import Boltzmann.Estimates.Prop1215ActualComponentMiddleEntry
+public import Boltzmann.Estimates.Prop1215ActualEndpointCutGuards
+public import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
+public import Boltzmann.Molecule.Cutting.Prop1213YForest
 
 /-!
 # The absent-lower branch has its own forest entry
@@ -12,6 +14,8 @@ cutting the unselected strict-lower components leaves exactly upper union Y.
 Thin order proves its no-C-top-fixed-end condition, while component closure
 keeps every Y port nonfixed. No empty lowest-thin-fiber premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

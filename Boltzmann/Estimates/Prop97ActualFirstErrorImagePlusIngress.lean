@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
-import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
+module
+
+public import Boltzmann.Estimates.Prop97ActualSourceFamilyQualification
+public import Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral
 
 /-!
 # The attained first-error image enters its original magnitude PLUS
@@ -9,6 +11,8 @@ roots. Its finite-product root chart preserves volume, so the existing
 Proposition 7.5 bounds the same whole geometric integral by its approved PLUS.
 This is the first-error ingress for the class-rate consumer, not a numerical rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

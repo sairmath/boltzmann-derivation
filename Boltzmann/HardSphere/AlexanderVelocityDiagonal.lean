@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderGrazingBadSet
+module
+
+public import Boltzmann.HardSphere.AlexanderGrazingBadSet
 
 /-!
 # Nullity of actual equal-velocity particle diagonals
@@ -10,6 +12,8 @@ The resulting common full-measure set has pairwise distinct velocities.
 This is a fixed-configuration statement, not an assertion at every real
 time along a physical trajectory. Zero dimension is explicitly excluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -40,7 +44,7 @@ theorem volume_alexander_equalVelocity_phaseFiber
   have carrier : {z : Boltzmann.PhasePoint d | z.2 = v} =
       (univ : Set (Boltzmann.Position d)) ×ˢ {v} := by
     ext z
-    simp only [mem_setOf_eq, mem_prod, mem_univ, mem_singleton_iff, true_and]
+    simp only [mem_ofPred_eq, mem_prod, mem_univ, mem_singleton_iff, true_and]
   rw [carrier, Boltzmann.phasePoint_volume_eq_prod, Measure.prod_prod, singleton, mul_zero]
 
 /-- The target velocity may vary with all other continuously represented

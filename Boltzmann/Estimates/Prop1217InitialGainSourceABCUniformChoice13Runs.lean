@@ -1,11 +1,13 @@
-import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
-import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
-import Boltzmann.Molecule.InitialGainErrorRepresentative
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop1217ActualUniformExceptionRunBudget
+public import Boltzmann.Estimates.Prop1217CompletedLayerComponentCap
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
 
 /-!
 # SAME original uniform Choice13 Runs from the original SourceABC fields
@@ -28,6 +30,8 @@ No density, final charge tree, target component cap or final gain budget
 is supplied, and the original error top condition and epsilon loss stay
 unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -357,10 +361,10 @@ private theorem up_components {M : RawIncidence} (T : M.proposition1217Tally)
       obtain ⟨st, A⟩ := entry
       by_cases empty : A = ∅
       · subst A
-        rw [p1218_upCutSteps_cons_empty, upRunPieces, if_pos rfl]
+        rw [p1218_upCutSteps_cons_empty, upRunPieces, ite_eq_left rfl]
         exact ih
       · rw [p1218_upCutSteps_cons_nonempty st empty rest, List.map_cons,
-          upRunPieces, if_neg empty, ih]
+          upRunPieces, ite_eq_right empty, ih]
 
 
 private theorem uniform_component_numeric
@@ -765,7 +769,7 @@ theorem q1217_source_abc_uniform_completed_original_family_choice13_run
       have hA : carrier c ∈ G := Finset.mem_image.mpr ⟨c, hc, rfl⟩
       have same : Classical.choose (owner (carrier c) hA) = c :=
         injective (Classical.choose_spec (owner (carrier c) hA)).2
-      simp only [Q, dif_pos hA, same]
+      simp only [Q, dite_eq_left hA, same]
     let f := fun A : Finset source.Atom => (Q A).fourCount
     let g := fun A : Finset source.Atom => ctx.goodCount ((Q A).steps.map piece)
     obtain ⟨three, threeStart, threeEnd, threeFour, threeCuts, threeRaw, threeNormal, credit⟩ :=

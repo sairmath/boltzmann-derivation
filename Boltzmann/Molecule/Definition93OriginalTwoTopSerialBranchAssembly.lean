@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialHalfAxisGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialScaledHighSpeedGain
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialSmallAxisGain
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialHalfAxisGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialScaledHighSpeedGain
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialSmallAxisGain
 
 /-!
 # Original serial two-fixed-top branch assembly
@@ -21,6 +23,8 @@ displayed; arbitrary ENNReal B is admitted, including infinite bounds.
 No contact/source/AE/L1 or branch-case premise is introduced. This is not
 physical Delta, finite exhaustive orientation reduction or full P9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

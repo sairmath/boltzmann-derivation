@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514AssociatedCarrierGluing
+module
+
+public import Boltzmann.HardSphere.Definition514AssociatedCarrierGluing
 
 /-!
 # General Definition 5.14 collision-occurrence embeddings
@@ -14,6 +16,8 @@ may carry overlap atoms.  The result is deliberately only an embedding.  A
 surjective equivalence additionally needs an exact hypothesis saying that
 every ambient collision belongs to one selected component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

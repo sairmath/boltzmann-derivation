@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualCSurface
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedDecoder
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSurfaceIntegral
-import Boltzmann.Molecule.Definition93OriginalTwoTopNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialActualCSurface
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedDecoder
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSurfaceIntegral
+public import Boltzmann.Molecule.Definition93OriginalTwoTopNormalization
 
 /-!
 # Original serial-bond normalized source in local reflected angular coordinates
@@ -23,6 +25,8 @@ passed to the terminal decoder. All integrals may be infinite. No source,
 alignment, measurable-profile, integrability or global reversal premise is
 added. This is not an analytic gain or unrestricted Delta identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -149,7 +153,7 @@ theorem lintegral_retainedFixedTopKernel_normalized_reflected_angular
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

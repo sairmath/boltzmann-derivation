@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LayerCutRootConditions
-import Boltzmann.Molecule.LayerCutConnections
+module
+
+public import Boltzmann.HardSphere.LayerCutRootConditions
+public import Boltzmann.Molecule.LayerCutConnections
 
 /-!
 # Track B: the Definition 3.19 converse bridge for exact layer components
@@ -25,6 +27,8 @@ relation, the single-layer Definition-5.7 bridge characterizes equal
 component owners there, and the cut reflects `LinesConnectedVia` through the
 selected layer atom set.  No new connectivity mathematics is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualComponentFlow
-import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
-import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
+module
+
+public import Boltzmann.HardSphere.Section5ActualComponentFlow
+public import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+public import Boltzmann.Molecule.FiniteCollisionReachabilityPartition
 
 /-!
 # Actual component products have null images on their body support
@@ -11,6 +13,8 @@ partition theorem combines in the original absolute clock. The resulting
 null-image law holds on ALL supported inputs, including simultaneous clocks
 in different components. It uses no later estimate or total realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

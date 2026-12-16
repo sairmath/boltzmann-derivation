@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ODeletionTimeDomain
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
-import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
-import Boltzmann.Molecule.ODeletionAutomaticNormalization
+module
+
+public import Boltzmann.Molecule.Definition73ODeletionTimeDomain
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+public import Boltzmann.Molecule.Definition73ScheduledRegularJointMeasure
+public import Boltzmann.Molecule.ODeletionAutomaticNormalization
 
 /-!
 # Actual regular joint-measure domination under one O-deletion
@@ -31,6 +33,8 @@ fixed-end disintegrations or the unrestricted printed Delta operator.
 Full Proposition 8.13, physical-indicator identification and prescribed
 history correspondence are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -68,7 +72,7 @@ theorem measurable_definition73RealAssociatedStateTransport
     Measurable (deletion.definition73RealAssociatedStateTransport (d := d)) := by
   apply Measurable.prodMk
   · exact (deletion.measurable_upperRepresentativePhaseTransport d).comp measurable_fst
-  · exact measurable_pi_lambda _ (fun atom =>
+  · exact Measurable.of_eval (fun atom =>
       (measurable_pi_apply (deletion.atomEquiv.symm atom).1).comp measurable_snd)
 
 /-- The bottom reader commutes with the literal state deletion on actual regular states. -/

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterPieceDegrees
+module
+
+public import Boltzmann.Molecule.Section14ClusterPieceDegrees
 
 /-!
 # The first Choice 2 cluster is C-only with one degree-three atom
@@ -8,6 +10,8 @@ its C-atoms include the endpoint of the original root ov-segment. All
 initial fixed C-ports are top ports on that one segment, so the original
 segment endpoint uniqueness makes this its only degree-three C-atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ theorem root_piece_all_c (atom : M.data.incidence.Atom) (inside : atom ∈ piece
       have notC : M.data.incidence.atomKind atom ≠ .C := by rw [kind]; decide
       have owner := (Finset.mem_filter.mp inside).2
       have isRoot : oOwner M member ⟨atom, kind⟩ = rootCluster := by
-        simpa only [atomOwner, dif_neg notC] using owner
+        simpa only [atomOwner, dite_eq_right notC] using owner
       exact False.elim ((oOwner_fibers M member).1 ⟨atom, kind⟩ isRoot)
 
 private theorem root_cluster_c_port (atom : M.data.incidence.CAtom)

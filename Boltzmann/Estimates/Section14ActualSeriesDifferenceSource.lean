@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14ActualSeriesGaussianBound
-import Boltzmann.Estimates.Section14PrescribedRootEquation
+module
+
+public import Boltzmann.Estimates.Section14ActualSeriesGaussianBound
+public import Boltzmann.Estimates.Section14PrescribedRootEquation
 
 /-! # Proposition 14.4: polarization of the actual series/prescribed-solution root difference -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -99,7 +103,7 @@ theorem section14ActualSeries_root_difference_bound
           (F (pair .O).1 * F (pair .O).2 - Q (pair .O).1 * Q (pair .O).2)| := congrArg abs (by ring)
       _ ≤ _ := (abs_sub _ _).trans ((add_le_add (branch .C) (branch .O)).trans_eq (by ring))
   dsimp only [section14ActualGainLossIntegrand]
-  rw [if_pos clock, ← mul_sub, abs_mul, abs_of_nonneg (collisionKernel_nonneg _ _ _)]
+  rw [ite_eq_left clock, ← mul_sub, abs_mul, abs_of_nonneg (collisionKernel_nonneg _ _ _)]
   exact (mul_le_mul_of_nonneg_left difference (collisionKernel_nonneg _ _ _)).trans_eq (by ring)
 
 end

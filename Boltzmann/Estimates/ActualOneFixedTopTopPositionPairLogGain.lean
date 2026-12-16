@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairBound
-import Boltzmann.Estimates.BottomPositionLogCoefficient
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+module
+
+public import Boltzmann.Estimates.ActualOneFixedTopTopPositionPairBound
+public import Boltzmann.Estimates.BottomPositionLogCoefficient
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 
 /-!
 # Actual fixed-top top-position pair logarithmic gains
@@ -20,6 +22,8 @@ upsilon remain. No source law, L1, fixed-speed, norm or readback premise is
 supplied. Other pairs, a full position union and full P9.2/Section6 remain
 separate; no unrestricted Delta or every-fixed profile convergence is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

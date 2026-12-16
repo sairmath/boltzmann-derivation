@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
+module
+
+public import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
 
 /-!
 # Two original contact times and relative velocity
@@ -18,6 +20,8 @@ two-atom source decomposition, the collision indicator, wedge volumes,
 the paper's quantitative gain, or Proposition 9.3. In particular, the O
 serial exclusion required for a gain is not removed by these inequalities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

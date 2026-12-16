@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedNativeFixedDisintegration
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedNativeFixedDisintegration
 
 /-!
 # Explicit native kernel for the opposite mixed fixed-boundary source
@@ -12,6 +14,8 @@ is proved for the SAME kernel and arbitrary nonnegative Borel tests.
 No native-volume null set is evaluated on another boundary law, and no
 arbitrary ancestor or recursive fixed-tail identity is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

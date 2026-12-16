@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNewChildClass
-import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
+module
+
+public import Boltzmann.Molecule.ActualNewChildClass
+public import Boltzmann.Molecule.Definition814ActualClassConditionalMeasure
 
 /-!
 # The genuine original chain of a newly affected class is the child chain
@@ -16,6 +18,8 @@ and dimension zero. No class/anchor/source compatibility is a hypothesis.
 This is the newly affected class step of the whole ordered union-source
 disintegration, not yet the finite class-family/untouched volume product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

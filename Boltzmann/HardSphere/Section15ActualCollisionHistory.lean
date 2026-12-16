@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section15CollisionPartition
-import Boltzmann.HardSphere.RegularTrajectory
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.HardSphere.Section15CollisionPartition
+public import Boltzmann.HardSphere.RegularTrajectory
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Section 15's partition on literal closed collision occurrences
@@ -24,6 +26,8 @@ almost-everywhere BFK/Alexander conclusion is used, no subsystem dynamics
 certificate is postulated, and this module does not close the molecular
 statement of Proposition 15.2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

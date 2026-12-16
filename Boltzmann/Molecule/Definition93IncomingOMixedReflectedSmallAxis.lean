@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
-import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
-import Boltzmann.Molecule.Definition93OriginalTwoTopSerialReflectedSmallAxis
-import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSmallAxis
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedContactWitness
+public import Boltzmann.Molecule.Definition93IncomingOMixedFixedPairVolume
+public import Boltzmann.Molecule.Definition93OriginalTwoTopSerialReflectedSmallAxis
+public import Boltzmann.Molecule.Definition93OriginalTwoTopReflectedSmallAxis
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
 
 /-!
 # Actual incoming mixed support in the reflected small-axis branch
@@ -31,6 +33,8 @@ implication is not a volume/source gain or a physical conditional-fiber
 identification. The local output uses the actual F kind, specialized by
 hC, rather than changing any original fixed flag or incidence label.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

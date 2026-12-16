@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricPieceOperators
-import Boltzmann.HardSphere.Section5GeometricSourceNullImages
+module
+
+public import Boltzmann.HardSphere.Section5GeometricPieceOperators
+public import Boltzmann.HardSphere.Section5GeometricSourceNullImages
 
 /-!
 # Ordered original source-piece operators and the actual lifespan shears
@@ -9,6 +11,8 @@ arbitrary real inputs. Each indicator is evaluated at its actual prefix
 input. This is the actual finite-fiber expansion of the geometric piece
 product; the whole selected geometric operator comparison is separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -159,7 +163,7 @@ private theorem operatorPrefix_eq_rawTransport {X : Type*} {total : ℕ} (flows 
       (supportPrefix flows supports initialChart 0 (by omega)).indicator (density ∘ initialChart) initial.1
     have supportEq : supportPrefix flows supports initialChart 0 (by omega) = univ := by
       ext initial
-      simp only [supportPrefix, mem_setOf_eq, IsEmpty.forall_iff, mem_univ]
+      simp only [supportPrefix, mem_ofPred_eq, IsEmpty.forall_iff, mem_univ]
     rw [supportEq]
     simp only [indicator_univ, Function.comp_apply]
     symm
@@ -288,7 +292,7 @@ theorem ae_operatorProduct_density_congr
       (equation593InitialShearDuration _ (tau.1 : ℝ) (labels.symm particle))
   let bad := {initial | first (shear initial) ≠ second (shear initial)}
   have badNull : volume bad = 0 := measure_eq_zero_iff_ae_notMem.mpr (by
-    simpa only [bad, mem_setOf_eq, not_not] using preserving.quasiMeasurePreserving.ae equal)
+    simpa only [bad, mem_ofPred_eq, not_not] using preserving.quasiMeasurePreserving.ae equal)
   have imageNull := Section5GeometricSourceNullImages.volume_stage_image_of_null
     sequence deleted labels pieceLabels hd positive tau ell.1 le_rfl bad badNull
   filter_upwards [measure_eq_zero_iff_ae_notMem.mp imageNull] with output outside

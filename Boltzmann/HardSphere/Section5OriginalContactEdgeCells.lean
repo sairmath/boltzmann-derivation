@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualMixedChronology
-import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
-import Boltzmann.Molecule.CMoleculeCSkeleton
+module
+
+public import Boltzmann.HardSphere.Section5ActualMixedChronology
+public import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
+public import Boltzmann.Molecule.CMoleculeCSkeleton
 
 /-!
 # Original component contacts retain their ambient edge time cells
@@ -11,6 +13,8 @@ C-only maximal piece has its literal singleton edge. Thus an original
 selected contact is located on the same original ambient edge, without
 choosing another edge on its particle line.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

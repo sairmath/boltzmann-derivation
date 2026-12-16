@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.AEWeightedCollisionFactors
-import Boltzmann.Kinetic.FreeTransport
+module
+
+public import Boltzmann.Estimates.AEWeightedCollisionFactors
+public import Boltzmann.Kinetic.FreeTransport
 
 /-!
 # Individual weighted-factor AE bounds on the actual characteristic
@@ -17,6 +19,8 @@ restriction or pointwise substitution into an AE-position event. The time
 shift is any real number. No positivity, mass, finite-density, or additional
 regularity assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

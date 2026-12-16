@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
+module
+
+public import Boltzmann.Estimates.ActualFixedTopCCompositeSharpAmbientNormGain
 
 /-!
 # Fixed-TOP-dependent parameters for the same sharp four-event C gain
@@ -27,6 +29,8 @@ mass or global-D support is added. This continuous compact sharp subclass
 is not an O theorem, arbitrary physical Q, profile/Delta identification
 or complete Proposition9.2/Section6 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -148,7 +152,7 @@ theorem measurable_output_and_ambient_norm_gain
         have original : Q state ≠ 0 := by
           simpa only [sharpQ, Set.indicator_of_mem timeMember] using nonzero
         have member : state ∈ event := by
-          simpa only [event, Set.mem_setOf_eq, atom, readback] using
+          simpa only [event, Set.mem_ofPred_eq, atom, readback] using
             (support state original timeMember).2
         exact Set.indicator_of_mem member sharpQ
       · have zero : sharpQ state = 0 := not_ne_iff.mp nonzero
@@ -171,7 +175,7 @@ theorem measurable_output_and_ambient_norm_gain
   refine ⟨ambientFacts.1, measurableOutput, pointwise, ?_⟩
   have bounded : eLpNorm output ∞ (volume : Measure (FixedTopPhase d M)) ≤
       ENNReal.ofReal (gain * B) := by
-    rw [eLpNorm_exponent_top]
+    rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
     apply eLpNormEssSup_le_of_ae_bound
     exact Filter.Eventually.of_forall fun fixed => by
       simpa only [Real.norm_eq_abs] using (pointwise fixed).2

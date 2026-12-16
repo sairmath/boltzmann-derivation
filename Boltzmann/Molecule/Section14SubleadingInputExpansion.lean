@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14InputTwist
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Boltzmann.Molecule.Section14InputTwist
+public import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!
 # The actual remainder-input subsets of Section 14.3, Point 1
@@ -9,6 +11,8 @@ and strict time domain, over the literal subsets of original bottom ends.
 Each subset records exactly the factors replaced by the preceding-layer
 remainder. No extra phase carrier or integral source is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

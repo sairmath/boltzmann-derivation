@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15WeakSplitting
+module
+
+public import Boltzmann.Molecule.Cutting.Section15WeakSplitting
 
 /-!
 # Reusing one original weak profile on every selected base
@@ -9,6 +11,8 @@ decides the tests on every later selected base; no independent phase
 choices or extra adaptive splitting are needed. This is a restriction of
 the original test carrier, not a reversal or a new physical realization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

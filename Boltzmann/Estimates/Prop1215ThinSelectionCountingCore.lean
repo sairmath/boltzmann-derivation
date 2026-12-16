@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213HalfSomeOriginalBoundary
-import Boltzmann.Molecule.Cutting.Prop1215Counting
+module
+
+public import Boltzmann.Estimates.Prop1213HalfSomeOriginalBoundary
+public import Boltzmann.Molecule.Cutting.Prop1215Counting
 
 /-!
 # The selected-line combinatorial proof with only its actual thin hypotheses
@@ -11,6 +13,8 @@ positive-only rho field or erroneous bottom-layer stopping rule is assumed.
 The unchanged combinatorial proofs are replayed with these smaller inputs.
 The actual half-selector adapter is supplied separately.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -531,7 +535,7 @@ theorem q1215Corepartner_spec (sel : q1215ThinUpper data hbond Rf gamma K)
           (q1215CorePartner sel zeta p) := by
   classical
   unfold q1215CorePartner
-  rw [dif_pos h]
+  rw [dite_eq_left h]
   exact h.choose_spec
 
 noncomputable def q1215CoreS3 (sel : q1215ThinUpper data hbond Rf gamma K)

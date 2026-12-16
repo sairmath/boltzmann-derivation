@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.BolNorm
-import Boltzmann.Kinetic.CollisionOperator
+module
+
+public import Boltzmann.Kinetic.BolNorm
+public import Boltzmann.Kinetic.CollisionOperator
 
 /-!
 # Exact Gaussian weight factorization of the actual collision integrands
@@ -16,6 +18,8 @@ Every equality is in ENNReal and remains valid for infinite densities.
 No division by a density, real totalization, measurability, regularity,
 Gaussian bound, time integrability, or propagation premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

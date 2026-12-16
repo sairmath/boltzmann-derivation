@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ActualEmptyCutCollapse
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
-import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
-import Boltzmann.Molecule.DisjointUnionComponents
-import Boltzmann.Molecule.EdgeEquivOfPortKernel
+module
+
+public import Boltzmann.Molecule.ActualEmptyCutCollapse
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionBranchPresentation
+public import Boltzmann.Molecule.Definition73IncidenceIsoRegularState
+public import Boltzmann.Molecule.DisjointUnionComponents
+public import Boltzmann.Molecule.EdgeEquivOfPortKernel
 
 /-!
 # The actual sole complete component of a small no-empty molecule
@@ -16,6 +18,8 @@ every actual carrier and has the literal inverse restriction decoders.
 This is incidence and coordinate geometry only. No independent retained-law
 identity, chronological execution identity, or empty-edge mass is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

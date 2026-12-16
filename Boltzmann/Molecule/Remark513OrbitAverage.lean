@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.NonrootLabelPermutations
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Real.Basic
+module
+
+public import Boltzmann.Molecule.NonrootLabelPermutations
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Real.Basic
 
 /-!
 # The fixed-carrier orbit average in Remark 5.13
@@ -18,6 +20,8 @@ including the case with no non-root lines.  It does not descend the average to
 arbitrary molecule-data isomorphisms.  Nor does this file identify the orbit
 with a quotient fiber or assume covariance of a paper transport operator.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

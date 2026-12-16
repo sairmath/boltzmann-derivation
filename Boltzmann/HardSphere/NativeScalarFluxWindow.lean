@@ -1,5 +1,7 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+module
+
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 /-!
 # A native scalar positive-flux window bound
@@ -15,6 +17,8 @@ Every real R is permitted, including zero and negative radii. No source,
 test, integrability or finite-measure hypothesis is added. This is only
 the scalar window bound, not an original collision-source estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

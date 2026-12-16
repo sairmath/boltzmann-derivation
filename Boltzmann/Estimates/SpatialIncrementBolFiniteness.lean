@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BolLocalizationMultiplicity
-import Boltzmann.Kinetic.CollisionSpatialIncrement
+module
+
+public import Boltzmann.Estimates.BolLocalizationMultiplicity
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
 
 /-!
 # Static ordinary Bol-norm control of actual spatial increments
@@ -24,6 +26,8 @@ premise or inferred lattice summability from a position-uniform bound.
 In particular, this does not provide a bound proportional to `‖h‖`, a
 uniform difference-quotient bound, or a gradient Bol-norm estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition91ActualEmptyEndSource
+module
+
+public import Boltzmann.Molecule.Definition91ActualEmptyEndSource
 
 /-!
 # The actual single-empty-end source is its original ambient volume
@@ -12,6 +14,8 @@ empty time volume and the exact existing full-real chart. This is not an
 ambient AE transport for a singular collision source, nor a general claim
 about all molecules or arbitrary source distributions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -67,7 +71,7 @@ theorem fullRegularAssociatedMeasure_eq_ambient
         (fun phase => definition73BottomSeed (fun _ : M.BottomEnd => phase)) := by
     have constantMeasurable : Measurable
         (fun phase : PhasePoint d => fun _ : M.Edge => phase) :=
-      measurable_pi_lambda _ fun _ => measurable_id
+      Measurable.of_eval fun _ => measurable_id
     have pairMeasurable : Measurable
         (fun phases : Definition73AllEdgePhaseConfiguration d M =>
           (phases, fun _ : M.Atom => (0 : ℝ))) := measurable_prodMk_right
@@ -77,7 +81,7 @@ theorem fullRegularAssociatedMeasure_eq_ambient
     funext phase
     apply Prod.ext
     · funext other
-      simp only [Function.comp_apply, definition73BottomSeed, dif_pos (allBottom other)]
+      simp only [Function.comp_apply, definition73BottomSeed, dite_eq_left (allBottom other)]
     · rfl
   apply MeasurableEquiv.map_measurableEquiv_injective E
   rw [schedule.definition73FullRegularAssociatedMeasure_map_allEdge

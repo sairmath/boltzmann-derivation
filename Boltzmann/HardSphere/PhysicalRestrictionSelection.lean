@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PhysicalRestrictionCarrierIso
-import Boltzmann.Combinatorics.RootedPenroseCarrierForest
+module
+
+public import Boltzmann.HardSphere.PhysicalRestrictionCarrierIso
+public import Boltzmann.Combinatorics.RootedPenroseCarrierForest
 
 /-!
 # Actual physical restriction selection and selected-forest carriers
@@ -26,6 +28,8 @@ AL-prime, physical factor, multiplier or operator identity is claimed.
 The existing definitions are compared at every natural capacity without
 claiming fidelity to the paper's algorithm at capacity zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -51645,7 +51645,6 @@ import Boltzmann.Main.Proposition62Holds
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.NativeRealizes.portAtom_eq
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.RealizedOutput.mk.inj
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.NativeRealizes.portSide_eq
-#print axioms Boltzmann.Estimates.Section15QuantitativeTree.realizedLeaves_output.match_1_1
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.NativeRealizes.exists_port_iff
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.RealizedOutput.mk.sizeOf_spec
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.RealizedOutput.rec
@@ -51735,7 +51734,6 @@ import Boltzmann.Main.Proposition62Holds
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.survivors
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.mk
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.legacyState_univ
-#print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.legacyState_remainder.match_1_5
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.image_output
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.portSide_eq
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.mem_image_iff
@@ -51746,12 +51744,10 @@ import Boltzmann.Main.Proposition62Holds
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.legacyState_isFour_iff
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.noConfusionType
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.legacyState_isFortyFour_iff
-#print axioms Boltzmann.Estimates.Section15QuantitativeTree.NativeRealizes.piecePortForm_eq.match_1_1
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.legacy_piecePortForm
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.NativeRealizes.sdiff_union_decodeSet_univ
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.outputLegacyMatch_port
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.legacyState_piece
-#print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.legacyState_remainder.match_1_7
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.exists_seen_iff
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.NativeRealizes.pieceMatch
 #print axioms Boltzmann.Estimates.Section15QuantitativeTree.BaseCorrespondence.atomOf

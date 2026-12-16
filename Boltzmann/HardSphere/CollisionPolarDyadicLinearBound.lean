@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CollisionPolarDyadicSlices
+module
+
+public import Boltzmann.HardSphere.CollisionPolarDyadicSlices
 
 /-!
 # A linear finite-depth bound for the actual polar inverse integral
@@ -18,6 +20,8 @@ C is assumed finite or nonzero; N=0 and every ENNReal boundary case are
 retained. No epsilon rounding, infinite dyadic limit, logarithmic asymptotic,
 additional cap premise, source-measure identity or P9.3 closure is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

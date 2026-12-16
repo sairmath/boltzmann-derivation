@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Exact raw bond/line circuit-rank correspondence
@@ -14,6 +16,8 @@ circuit ranks; no equality of cardinalities is used to identify components.
 This is a global raw-incidence statement, not yet the per-cluster
 C-skeleton or physical trajectory bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

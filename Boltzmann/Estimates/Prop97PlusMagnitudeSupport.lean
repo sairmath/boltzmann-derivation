@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97BlueprintInterface
+module
+
+public import Boltzmann.Estimates.Prop97BlueprintInterface
 
 /-!
 # The same corrected PLUS support on the magnitude carrier
@@ -8,6 +10,8 @@ HUB's nonnegative full-input carrier, with the original gain factor paid
 once. Both retain the same density, bottom ends, initial links and clocks.
 No equality with the printed-minus formula is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ theorem support_eq_magnitude (input : SourceInput source d epsilon) (positive : 
         ∀ atom, definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv input.full state ∈
           (input.presentations atom).definition73RegularContactStateSet epsilon} := by
   ext state
-  simp only [SourceInput.support, Set.mem_setOf_eq,
+  simp only [SourceInput.support, Set.mem_ofPred_eq,
     originalPlusMagnitudeENNReal_ne_zero_iff input positive]
 
 end

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
-import Boltzmann.HardSphere.Section5ActualSourceErrorOperator
-import Boltzmann.HardSphere.Section5ActualFullPairExpansion
+module
+
+public import Boltzmann.HardSphere.Section5RetainedActualPenroseOperator
+public import Boltzmann.HardSphere.Section5ActualSourceErrorOperator
+public import Boltzmann.HardSphere.Section5ActualFullPairExpansion
 
 /-!
 # Actual regular and error factors on the original paper-root pair image
@@ -11,6 +13,8 @@ physically isomorphic to its printed retained coordinate. Regular terms
 factor through the actual retained Penrose operator; all error terms obey
 the actual unsigned retained bound. The realized image is kept explicit.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

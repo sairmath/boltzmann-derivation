@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
-import Boltzmann.HardSphere.Section5RetainedNativeContraction
-import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5MarkedActualNativeLocal
+public import Boltzmann.HardSphere.Section5RetainedNativeContraction
+public import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Preserve the native PAPER kernel when bounding the actual marked term
@@ -17,6 +19,8 @@ epsilon-scaled absolute signed marginal. No geometric integral or output
 L1 premise is used. This is the per-presentation comparison needed before
 the original marked class average is bounded by the full prefix history.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -96,7 +100,7 @@ private theorem abs_nativeWeight_le_paper
       hd positive tau.1 point none| ≤ 1 := by
     unfold markedActualAllowedMultiplier
     rw [Finset.abs_prod]
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro overlap _
       exact abs_nonneg _
     · intro overlap _

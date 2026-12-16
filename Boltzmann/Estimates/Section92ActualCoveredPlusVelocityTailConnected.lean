@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusVelocityTail
-import Boltzmann.Main.Section92ActualCoveredPlusVelocityPropagation
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusVelocityTail
+public import Boltzmann.Main.Section92ActualCoveredPlusVelocityPropagation
 
 /-!
 # The covered PLUS velocity tail with the actual source-side propagation
@@ -13,6 +15,8 @@ propagation premise. The only side condition is `1 ≤ lineCount`, which the
 downstream covered-rate assembly discharges from the actual source's
 original atoms.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

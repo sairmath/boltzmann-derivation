@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
-import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
+public import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
 
 /-!
 # Original port decoders through actual state cuts
@@ -11,6 +13,8 @@ No line equivalence, support assertion, or target correspondence is
 assumed. The private cast helper only spells out the public refinement
 functor at a propositionally equal selected atom set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

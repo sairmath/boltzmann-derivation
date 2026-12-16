@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
 
 /-!
 # Actual full-traversal independence of the Definition 7.3 phase path
@@ -22,6 +24,8 @@ line path on ALL real queries. An empty line still has its original free
 transport path and admits no spurious nonempty traversal. No trajectory
 admissibility, clock restriction, layer or physical-indicator claim follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -108,7 +112,7 @@ theorem definition73LinePhasePath_eq_of_fullTraversal (hpath : M.LinePathWellFor
     intro bond
     have endMember := ((M.isTopEnd_iff _).mp (hpath.lineEnds.topEndOf line).2).1
     simp [bond] at endMember
-  rw [definition73LinePhasePath, dif_neg nonempty]
+  rw [definition73LinePhasePath, dite_eq_right nonempty]
   exact (hpath.definition73CertifiedLineTraversal line nonempty).2.1.definition73PhasePath_eq_of_nonbond_terminal
     hpath phases times nonbond walk
 

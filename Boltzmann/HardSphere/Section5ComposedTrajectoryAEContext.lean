@@ -1,10 +1,12 @@
-import Boltzmann.HardSphere.Section5ComposedTrajectoryEventRegularity
-import Boltzmann.HardSphere.Definition51DisjointPairConfigurationMeasure
-import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
-import Boltzmann.HardSphere.AlexanderLinearBadSet
-import Boltzmann.Molecule.PhysicalCollisionWordIncidence
-import Boltzmann.Statistical.ConfigurationAppendMeasure
-import Boltzmann.HardSphere.PenroseMolecules
+module
+
+public import Boltzmann.HardSphere.Section5ComposedTrajectoryEventRegularity
+public import Boltzmann.HardSphere.Definition51DisjointPairConfigurationMeasure
+public import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
+public import Boltzmann.HardSphere.AlexanderLinearBadSet
+public import Boltzmann.Molecule.PhysicalCollisionWordIncidence
+public import Boltzmann.Statistical.ConfigurationAppendMeasure
+public import Boltzmann.HardSphere.PenroseMolecules
 
 /-!
 # Actual composed trajectories and conditional interaction contexts almost everywhere
@@ -20,6 +22,8 @@ The resulting contexts are conditional on the two complete molecule events.
 This AE conclusion does not construct the old every-state context builders,
 the supplied truncated realization, global covariance, or Proposition 3.25.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -310,7 +314,7 @@ private theorem actualSubsetPair_eventTimes_ae_disjoint
   have coordinates :=
     measurePreserving_definition51DisjointPairConfigurationMeasurableEquiv
       d first second hdisjoint
-  have pullback : Measure.QuasiMeasurePreserving
+  have pullback : MeasureTheory.QuasiMeasurePreserving
       (fun z0 : Definition51FullConfiguration d N =>
         (definition51SubsetConfigurationEquiv d first
           (definition51RestrictConfiguration first z0),

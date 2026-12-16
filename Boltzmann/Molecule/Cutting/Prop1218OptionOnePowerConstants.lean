@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixPowerConstants
 
 /-!
 # Original powers pay the earlier Option 1 cost in (12.11)
@@ -9,6 +11,8 @@ cost while leaving at least half of cFour inverse. Beyond the exceptional
 layer-selection growth, only cFive <= cEight is needed here. The original
 hundredth powers cNine, cTen and cEleven then give the printed final gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

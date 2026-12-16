@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
-import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
+public import Boltzmann.Molecule.Definition73ODeletionAssembledTrajectory
 
 /-!
 # Actual assembled trajectory after canonical smallest-atom removal
@@ -36,6 +38,8 @@ incoming value, whereas the target bottom datum already uses upper phases.
 No governing oracle, prescribed-flow continuation, mixed raw/all-O gate
 identification, or physical-indicator recursion is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

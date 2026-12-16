@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutRun
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutRun
 
 /-!
 # Actual complete outputs of qualified closure cleanup
@@ -10,6 +12,8 @@ two-molecule, and the exact final original carrier is preserved. The
 global-lowest source-order identification and physical goodness are not
 asserted by these statements.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,7 +75,9 @@ theorem Section15ClosureCutRun.output_twos {h : M.BondOrientationWellFormed}
   induction run with
   | nil =>
       intro data wf stateMap
-      simp [toyCutMainActions]
+      dsimp only
+      rw [List.map_nil, toyCutMainActions]
+      simp
   | @cons C D n rest choice tail ih =>
       intro data wf stateMap
       have active := choice.active base
@@ -93,7 +99,7 @@ theorem Section15ClosureCutRun.output_twos {h : M.BondOrientationWellFormed}
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition (Finset.univ \ C) stateMap allC wf {n})
       dsimp only
-      rw [List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append,
         List.length_cons]

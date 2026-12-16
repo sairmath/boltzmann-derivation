@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73FixedEventTimeNullity
+module
+
+public import Boltzmann.Molecule.Definition73FixedEventTimeNullity
 
 /-!
 # Regular layer endpoint avoidance for ordinary almost-every bottom data
@@ -25,6 +27,8 @@ indicator, resolve unrelated event ties, or identify the two input signs.
 Positive lowest layer remains necessary separately for the source positive
 orthant interpretation; the real-domain equivalence itself does not need it.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

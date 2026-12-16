@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualGivenTerminalBlockCap
-import Boltzmann.Molecule.ActualPrefixClusterCap
-import Boltzmann.Estimates.ActualOffLayerPrefixCap
-import Boltzmann.Estimates.ActualFiniteLayerRefinement
+module
+
+public import Boltzmann.Estimates.ActualGivenTerminalBlockCap
+public import Boltzmann.Molecule.ActualPrefixClusterCap
+public import Boltzmann.Estimates.ActualOffLayerPrefixCap
+public import Boltzmann.Estimates.ActualFiniteLayerRefinement
 
 /-!
 # Component caps on the SAME completed finite-layer target
@@ -17,6 +19,8 @@ This supplies the missing simultaneous cap input to the existing thin-index
 construction. The thin indices, original per-layer exception bounds and
 full P12.9/P12.18 remain separate. All occurring empty components remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutFreeRouteReadback
-import Boltzmann.Molecule.ActualCutTreeRegularContact
+module
+
+public import Boltzmann.Molecule.ActualCutFreeRouteReadback
+public import Boltzmann.Molecule.ActualCutTreeRegularContact
 
 /-!
 # Genuine-source readback for the actual global free-origin decoder
@@ -18,6 +20,8 @@ clocks and empty components remain. No all-node diagonal, readback law,
 anchor injection or independent terminal source is assumed. This is not
 the arbitrary selected-terminal-only assignment scope of Proposition 9.9.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

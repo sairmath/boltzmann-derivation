@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73RegularClockCoordinates
-import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
-import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition73RegularClockCoordinates
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
+public import Boltzmann.Molecule.Definition73RegularJointScheduleIndependence
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Fixed-event-time nullity from actual regular clock covariance
@@ -31,6 +33,8 @@ molecule indicator nor establishes absence of grazing or equality-time
 ties between unrelated atoms. The common clock shift does not preserve
 the numerical layer windows, and no such invariance is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

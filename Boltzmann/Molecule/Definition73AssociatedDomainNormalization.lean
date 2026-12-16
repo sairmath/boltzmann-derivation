@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedIntegral
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.AssociatedIntegral
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Definition 7.3 associated-variable carriers and Proposition 7.5 normalization
@@ -28,6 +30,8 @@ No Dirac distribution `Delta_n`, associated operator, input `Q_M`, equation
 (7.7), equation (7.8), or change-of-variables identity (7.10)--(7.15) is
 asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -314,7 +318,7 @@ theorem isOpen_definition73AssociatedTimeDomain {M : RawIncidence}
     (layers : LayerData M) (tau : PositiveLayerWidth) :
     IsOpen (definition73AssociatedTimeDomain layers tau) := by
   unfold definition73AssociatedTimeDomain
-  simp only [Set.setOf_and, Set.setOf_forall]
+  simp only [Set.ofPred_and, Set.ofPred_forall]
   refine (isOpen_iInter_of_finite fun atom ↦ ?_).inter ?_
   · exact (isOpen_lt continuous_const (by fun_prop)).inter
       (isOpen_lt (by fun_prop) continuous_const)

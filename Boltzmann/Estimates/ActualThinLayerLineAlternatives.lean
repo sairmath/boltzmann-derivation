@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualZeroThinRoot
-import Boltzmann.Estimates.ActualExceptionalLineSurvival
+module
+
+public import Boltzmann.Estimates.ActualZeroThinRoot
+public import Boltzmann.Estimates.ActualExceptionalLineSurvival
 
 /-!
 # Actual single-layer line alternatives with the original exception bound
@@ -16,6 +18,8 @@ This is the single-refined-layer application. No multiple-layer total is
 substituted for its original per-layer budget. The distinct single-root
 connection/cycle count in P12.9(8) is not implied or asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

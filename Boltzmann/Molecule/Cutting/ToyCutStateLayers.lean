@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
-import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
+public import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
 
 /-!
 # Original atom layers through actual state cuts
@@ -11,6 +13,8 @@ the actual output's inherited atom layer.  Only the natural layer value
 is compared: no equality of the two molecules' layer-count types, line
 lifespans, goodness predicates, or support measures is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

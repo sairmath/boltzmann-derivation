@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Section14InputTwist
-import Boltzmann.Molecule.Definition73RegularExtensionIntegral
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
-import Mathlib.MeasureTheory.Integral.Pi
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Section14InputTwist
+public import Boltzmann.Molecule.Definition73RegularExtensionIntegral
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+public import Mathlib.MeasureTheory.Integral.Pi
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Signed integrability of the original Section 14 input
@@ -20,6 +22,8 @@ the single-C branch. No conull set is restricted to an arbitrary fixed
 fiber, and no every-fixed integrability is asserted. The actual recursive
 g receives its input qualifications from strictly earlier Proposition 6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

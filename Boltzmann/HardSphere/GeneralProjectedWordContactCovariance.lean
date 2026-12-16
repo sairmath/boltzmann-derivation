@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.GeneralProjectedWordPorts
-import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
-import Boltzmann.Molecule.Definition73RegularPresentationInvariance
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordPorts
+public import Boltzmann.HardSphere.CanonicalCollisionWordRegularState
+public import Boltzmann.Molecule.Definition73RegularPresentationInvariance
 
 /-!
 # Literal atom-local contact and flux covariance of projected words
@@ -26,6 +28,8 @@ local-oracle agreement or future-flight hypothesis is introduced. The two
 weights are NOT identified off the contact surface. This is not a global
 Jacobian, product-measure transport, associated integral or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -210,7 +214,7 @@ theorem definition514GeneralProjectedWord_regularContactStateSet_pullback_iff
     ((Mapped) atom ((LocalPresentation) atom))
     ((AmbientPresentation) ((AtomEquiv) atom).1) testDiameter
   rw [← sameSet]
-  simp only [definition73RegularContactStateSet, Set.mem_setOf_eq]
+  simp only [definition73RegularContactStateSet, Set.mem_ofPred_eq]
   rw [mappedPresentation_incoming M Hprev context ambientLabels z0 certificate part
     componentLabels regular atom ((LocalPresentation) atom) state,
     mappedPresentation_outgoing M Hprev context ambientLabels z0 certificate part

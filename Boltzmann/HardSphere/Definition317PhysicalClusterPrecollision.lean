@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5PhysicalClusterProductAdmissible
-import Boltzmann.HardSphere.Section5CanonicalPaperSupportReduction
-import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
-import Boltzmann.Molecule.AllODeletionRetainedCAtomCoordinates
+module
+
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductAdmissible
+public import Boltzmann.HardSphere.Section5CanonicalPaperSupportReduction
+public import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
+public import Boltzmann.Molecule.AllODeletionRetainedCAtomCoordinates
 
 /-!
 # Original Footnote-7 precollisions in the actual cluster product
@@ -13,6 +15,8 @@ trajectory. The all-time physical line chart then transfers the actual
 cluster collision to the same original product. Global admissibility is
 provided by the already-proved ONE physical-input AE theorem.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

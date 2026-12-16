@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrSelectedState
-import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrSelectedState
+public import Boltzmann.Molecule.Cutting.Section15TransFinalNoTwo
 
 /-!
 # Section 15: no assumed current-state map in SELECT2/core initialization
@@ -14,6 +16,8 @@ As in `Section15MaintrSelectedState`, this is the whole-working-macro
 SELECT2 implementation, not yet the source componentwise cut-S/DOWN
 interleaving or the complete quantitative Proposition 15.10 algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

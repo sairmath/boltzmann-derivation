@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualPriorCoordinateCausality
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualPriorCoordinateCausality
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryMeasurability
 
 /-!
 # Measurable original prior parameters from the actual terminal prefix
@@ -10,6 +12,8 @@ filled with zero only in this coordinate evaluation; prefix causality proves
 that they are never read. No zero measure or off-support contact is used.
 Genuine contact reads the original ordered port phases from this state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -33,13 +37,13 @@ private def fillPrefix {data : MoleculeData} {wf : data.WellFormed}
 private theorem measurable_fillPrefix {data : MoleculeData} {wf : data.WellFormed}
     (tree : ActualProfileCutTree.CutTree data wf) (d : ℕ) (current : TerminalComponent tree) :
     Measurable (fillPrefix tree d current) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro t
   by_cases before : terminalEquivFin tree t < terminalEquivFin tree current
-  · simpa only [fillPrefix, dif_pos before] using
+  · simpa only [fillPrefix, dite_eq_left before] using
       (measurable_pi_apply (⟨t, before⟩ : {t : TerminalComponent tree //
         terminalEquivFin tree t < terminalEquivFin tree current}))
-  · simpa only [fillPrefix, dif_neg before] using
+  · simpa only [fillPrefix, dite_eq_right before] using
       (measurable_const : Measurable (fun _ :
         (earlier : {t : TerminalComponent tree // terminalEquivFin tree t < terminalEquivFin tree current}) →
           Definition73RealAssociatedVariables d (terminalData tree earlier.val).incidence =>
@@ -96,10 +100,10 @@ private theorem prior_measurable_readers
     have equalFixed := terminalFixedParameters_eq_of_prefix tree d fixed
       (fillPrefix tree d current (fun earlier => terminalMeasurableEquiv tree d input earlier.val))
       (terminalMeasurableEquiv tree d input) terminal
-      (fun earlier earlierBefore => by simp only [fillPrefix, dif_pos (lt_trans earlierBefore prior)])
+      (fun earlier earlierBefore => by simp only [fillPrefix, dite_eq_left (lt_trans earlierBefore prior)])
     dsimp only [stateReader, terminalState]
     rw [equalFixed]
-    simp only [fillPrefix, dif_pos prior, N]
+    simp only [fillPrefix, dite_eq_left prior, N]
   let targetPresentation := terminalPresentations tree presentations terminal atom
   have portRead (p : {p : data.incidence.Port // data.incidence.portAtom p = old}) :
       ∃ q : N.Port, ∀ (epsilon : ℝ) (fixed : Definition73FixedPhaseConfiguration d data.incidence)
@@ -153,7 +157,7 @@ private theorem prior_measurable_readers
   let phaseReader : Parameter → {p : data.incidence.Port // data.incidence.portAtom p = old} → PhasePoint d :=
     fun z p => (stateReader z).1 (N.portEdge (portRead p).choose)
   refine ⟨timeReader, phaseReader, (measurable_pi_apply atom).comp measurableState.snd, ?_, ?_⟩
-  · apply measurable_pi_lambda
+  · apply Measurable.of_eval
     intro p
     exact (measurable_pi_apply (N.portEdge (portRead p).choose)).comp measurableState.fst
   · intro epsilon fixed input contact

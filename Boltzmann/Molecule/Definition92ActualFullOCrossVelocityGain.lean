@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition92ActualFullIncomingVelocityGain
-import Boltzmann.Molecule.Definition92ActualFullAngularSourceSupport
-import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
+module
+
+public import Boltzmann.Molecule.Definition92ActualFullIncomingVelocityGain
+public import Boltzmann.Molecule.Definition92ActualFullAngularSourceSupport
+public import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
 
 /-!
 # Original full-source gain for either legal O cross-velocity pair
@@ -24,6 +26,8 @@ integrability premise, ambient-AE restriction or speed bound on the second
 incoming phase. The forbidden O serial pairs, other pairs, unrestricted
 Delta and complete Proposition 9.2 are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

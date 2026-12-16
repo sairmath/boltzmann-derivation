@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97ODeletionSeesAtom
-import Boltzmann.Molecule.Cutting.CutComponent
+module
+
+public import Boltzmann.Estimates.Prop97ODeletionSeesAtom
+public import Boltzmann.Molecule.Cutting.CutComponent
 
 /-!
 # Whole-pair port geometry through an actual O deletion
@@ -10,6 +12,8 @@ deleted O atom. Segment membership of the fixed retained atom determines
 brokenness, while directed visibility determines continuation on the free
 piece. A bond/free splice preserves outer port form rather than edge form.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

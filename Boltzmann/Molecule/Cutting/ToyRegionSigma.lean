@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
-import Boltzmann.Molecule.Cutting.ToyUpCriterion
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompLoop
+public import Boltzmann.Molecule.Cutting.ToyUpCriterion
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # Section 11: the sigma gain forced by two marked atoms in a connected region
@@ -12,6 +14,8 @@ port-fiber count then bounds the number of removed edges, retaining both
 incidences of every internal bond. This derives a positive sigma increment
 for the selected two-mark region before using any execution count identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -310,9 +314,9 @@ theorem toyRegionPorts_handshake (M : RawIncidence)
       obtain ⟨b, _, hbe⟩ := Finset.mem_image.mp hi
       have hcard := hpath.bondOrientation.bondsHaveTwoPorts e (hbe ▸ b.2)
       have hc := Finset.card_le_card hsub
-      simp only [if_pos (show e ∈ I from Finset.mem_image.mpr ⟨b, by assumption, hbe⟩)]
+      simp only [ite_eq_left (show e ∈ I from Finset.mem_image.mpr ⟨b, by assumption, hbe⟩)]
       omega
-    · simp only [if_neg hi, Nat.add_zero]
+    · simp only [ite_eq_right hi, Nat.add_zero]
       apply Finset.card_le_one.mpr
       intro p hp q hq
       by_contra hne

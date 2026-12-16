@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1215OptionTwoActualComponentStep
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoActualComponentStep
 
 /-!
 # A terminating sequence on the changing actual component carrier
@@ -9,6 +11,8 @@ The trace counts its actual free decisions, and the same native tallies
 have exactly this total Four count. Identification of these changing
 decisions with the unchanged original G is a separate transport step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

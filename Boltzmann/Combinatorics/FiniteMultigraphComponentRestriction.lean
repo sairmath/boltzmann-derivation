@@ -1,6 +1,8 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Boltzmann.Combinatorics.FiniteMultigraph
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
 # Circuit rank is additive over connected components
@@ -18,6 +20,8 @@ graph.
 This is the arithmetic behind any divide-and-conquer bound on the circuit rank:
 a bound proved component by component adds up to a bound on the whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

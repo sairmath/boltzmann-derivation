@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
-import Boltzmann.Estimates.Prop97QualifiedInterface
-import Boltzmann.Molecule.Definition73Equation78PlusInput
+module
+
+public import Boltzmann.Estimates.Section92CanonicalNormalCOriginalObservable
+public import Boltzmann.Estimates.Prop97QualifiedInterface
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
 
 /-!
 # Original PLUS clock support before the canonical C estimate
@@ -18,6 +20,8 @@ restricted to a fixed fiber, and no unrelated native kernel is chosen.
 These support producers do not provide the weighted amplitude, the later
 word's mark/refinement dispatch, or the whole integral rate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,7 +52,7 @@ theorem original_plus_gain_nn_time_domain
   by_contra outside
   apply nonzero
   rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight,
-    if_neg outside, ENNReal.ofReal_zero, mul_zero]
+    ite_eq_right outside, ENNReal.ofReal_zero, mul_zero]
 
 /-- Both qualified families and every actual leaf retain the SAME original
 time-domain indicator. Neither leaf eligibility nor support is assumed. -/
@@ -66,7 +70,7 @@ theorem qualified_leaf_nn_time_domain
   by_contra outside
   have zero : input.originalPlusQ state = 0 := by
     unfold Proposition97Qualified.QualifiedSourceInput.originalPlusQ
-    rw [if_neg outside, mul_zero]
+    rw [ite_eq_right outside, mul_zero]
   apply nonzero
   by_cases inside : state ∈ Proposition97Qualified.originalCell input word leaf
   · rw [Set.indicator_of_mem inside, zero, ENNReal.ofReal_zero]

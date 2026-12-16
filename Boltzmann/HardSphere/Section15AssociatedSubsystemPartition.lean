@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15AssociatedCollisionGeometry
+module
+
+public import Boltzmann.HardSphere.Section15AssociatedCollisionGeometry
 
 /-!
 # Actual associated-source active-subsystem intervals
@@ -22,6 +24,8 @@ ignored contacts, a fixed billiard table, nor a numerical BFK estimate
 is inferred. Those physical qualifications are separate from collision
 isolation and local admissibility.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -146,7 +150,9 @@ theorem selectedGap_time_image_eq_subsystem_collisions_on
     obtain ⟨outside, sameGap⟩ :=
       (occurrence_mem_collisionGapWindow_iff _ anchor anchorOutside event).mp inWindow
     have inGap : event ∈ gapEvents (boundaryEvents actualTouches selected) index :=
-      Finset.mem_filter.mpr ⟨Finset.mem_univ _, outside, sameGap.trans anchorIndex⟩
+      by
+        simp only [gapEvents, Finset.mem_filter, Finset.mem_univ, true_and]
+        exact ⟨outside, sameGap.trans anchorIndex⟩
     have selectedMem : event ∈ selected :=
       active_touch_selected actualTouches selected convex inGap
         (particleSetEmbedding_mem active first) ⟨_, ambientNormal, ambientCollision⟩
@@ -225,7 +231,9 @@ theorem associatedActiveParticles_subset_original
       (data.incidence.section15ParticipatingLines selected).image reduction.lineParticleEquiv := by
   letI := reduction.section15LocalPrescribedReduction.collisionEventFintype
   rw [← associatedSelectedEvents_participating_eq_image reduction allC selected]
-  exact Finset.filter_subset _ _
+  intro particle member
+  simp only [associatedActiveParticles, activeParticles, Finset.mem_filter] at member
+  exact member.1
 
 /-- Every active subsystem has at most q actual particles, with q the
 unchanged original bottom-boundary edge count. -/

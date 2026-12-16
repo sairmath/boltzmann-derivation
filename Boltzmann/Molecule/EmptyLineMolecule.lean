@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LinePath
-import Boltzmann.Molecule.Core
-import Boltzmann.Molecule.Clusters
+module
+
+public import Boltzmann.Molecule.LinePath
+public import Boltzmann.Molecule.Core
+public import Boltzmann.Molecule.Clusters
 
 /-!
 # The one-line, atom-free incidence carrier
@@ -18,6 +20,8 @@ This module builds the carrier, the layer data, the molecule and its
 well-formedness.  It does not build a labeled molecule, does not form any
 coproduct, and makes no claim about Definition-3.20 representatives.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

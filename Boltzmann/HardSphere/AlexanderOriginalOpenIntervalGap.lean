@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalOrdinaryLocus
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalOrdinaryLocus
 
 /-!
 # Genuine right contact-free gaps for local original trajectories
@@ -16,6 +18,8 @@ inside that interval. No global trajectory extension, local-finiteness,
 no-simultaneity, dimension lower bound, or strict-incoming premise is
 introduced. Full local uniqueness is not asserted in this module.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

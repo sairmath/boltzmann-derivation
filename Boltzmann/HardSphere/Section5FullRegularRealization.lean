@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5RegularTraceSelection
+module
+
+public import Boltzmann.HardSphere.Section5RegularTraceSelection
 
 /-!
 # Realize full regular forest targets by the original selected construction
@@ -7,6 +9,8 @@ The target's own static clauses produce a bounded physical base, its actual
 Penrose selection forest, and a genuine original creation trace. Isolated
 rootless C-components are allowed. All hypotheses concern the given target.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere

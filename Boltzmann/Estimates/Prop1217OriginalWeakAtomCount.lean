@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
-import Boltzmann.Estimates.Prop1215ActualRegionalSingletonComposition
-import Boltzmann.Molecule.Cutting.Prop1217Proof
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
+public import Boltzmann.Estimates.Prop1215ActualRegionalSingletonComposition
+public import Boltzmann.Molecule.Cutting.Prop1217Proof
 
 /-!
 # Count original physical weak atoms in their actual singleton tally
@@ -11,6 +13,8 @@ velocity witnesses make every chosen step good. Thus the original weak
 atom count is paid by the same tally's original-D good count, without a
 bounded-fibre or goodness-witness record.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem q1217_original_weak_atom_count_le_good
   let step (n : M.Atom) := if member : n ∈ weak then Classical.choose (witness n member) else (∅, ∅)
   have facts (n : M.Atom) (member : n ∈ weak) :
       step n ∈ T.steps ∧ (step n).2 = {n} ∧ M.IsGoodPiece (step n).1 (step n).2 D := by
-    simpa only [step, dif_pos member] using Classical.choose_spec (witness n member)
+    simpa only [step, dite_eq_left member] using Classical.choose_spec (witness n member)
   have injective : Set.InjOn step (weak : Set M.Atom) := by
     intro a ha b hb equal
     apply Finset.singleton_inj.mp

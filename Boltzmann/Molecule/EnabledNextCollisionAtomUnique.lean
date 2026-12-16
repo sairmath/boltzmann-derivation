@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.LineCollisionGraph
-import Mathlib.Data.List.Chain
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.LineCollisionGraph
+public import Mathlib.Data.List.Chain
 
 /-!
 # Uniqueness of the enabled atom for a physical collision pair
@@ -18,6 +20,8 @@ no trajectory, prefix oracle, C-only molecule, fullness, chronology, or
 independent descendant-closure premise is needed. This is a structural
 finite-history decoding theorem, not construction or acceptance of an oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

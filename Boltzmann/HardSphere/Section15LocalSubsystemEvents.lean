@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section15ActualCollisionHistory
+module
+
+public import Boltzmann.HardSphere.Section15ActualCollisionHistory
 
 /-!
 # Local admissibility and the actual Section-15 subsystem events
@@ -21,6 +23,8 @@ global E governing rule nor constructs a subsystem billiard certificate.
 In particular, ignored contacts and overlap events are not excluded,
 and no BFK estimate or Proposition-15.2 bound is assumed or concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

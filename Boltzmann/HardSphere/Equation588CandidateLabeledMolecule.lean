@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateMoleculeData
-import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateMoleculeData
+public import Boltzmann.HardSphere.Equation588CoherentLabelFreshening
 
 /-!
 # Conditional labeling of the equation-(5.88) candidate
@@ -14,6 +16,8 @@ second declaration instantiates that boundary only after coherent freshening
 from the weaker required-label kernel.  Nothing here proves equation (5.88)
 or a Definition 3.20 representative statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

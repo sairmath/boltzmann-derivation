@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CanonicalModifiedCollisionWord
+module
+
+public import Boltzmann.HardSphere.CanonicalModifiedCollisionWord
 
 /-!
 # Genuine incoming and outgoing phases at each original collision
@@ -18,6 +20,8 @@ This supplies local geometric data for a future converse construction;
 it is not a molecule, layer assignment, global maximal-piece equivalence,
 flow partition, or measurable selection of event codes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

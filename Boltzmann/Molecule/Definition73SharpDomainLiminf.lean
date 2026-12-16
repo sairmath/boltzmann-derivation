@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73CanonicalLowerApproximation
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+module
+
+public import Boltzmann.Molecule.Definition73CanonicalLowerApproximation
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
 
 /-!
 # Sharp-domain lower bounds for actual canonical cut approximants
@@ -26,6 +28,8 @@ composition, general O-segment surgery, unrestricted Delta, Proposition
 normalizations are unchanged. See docs/SHARP_DOMAIN_LIMINF_C546.md.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -47,10 +51,10 @@ theorem definition73WholeRealDomainCutoff_mul_le_indicator
     definition73WholeRealDomainCutoff layers tau n input.2 * Q input ≤
       (Prod.snd ⁻¹' definition73RealAssociatedTimeDomain layers tau).indicator Q input := by
   by_cases member : input.2 ∈ definition73RealAssociatedTimeDomain layers tau
-  · simp only [Set.indicator, Set.mem_preimage, member, if_true]
+  · simp only [Set.indicator, Set.mem_preimage, member, ite_true]
     exact mul_le_of_le_one_left (nonnegativeQ input)
       (definition73WholeRealDomainCutoff_mem_Icc layers tau n input.2).2
-  · simp only [Set.indicator, Set.mem_preimage, member, if_false]
+  · simp only [Set.indicator, Set.mem_preimage, member, ite_false]
     rw [definition73WholeRealDomainCutoff_eq_zero layers tau n input.2 member, zero_mul]
 
 /-- The unchanged sharp-domain regular integral is a LOWER bound for

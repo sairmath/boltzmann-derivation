@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeInjectivity
-import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
+module
+
+public import Boltzmann.Molecule.Definition93ActualThirtyThreeATimeInjectivity
+public import Boltzmann.Molecule.Definition73UnwindowedTimeDomainBoundary
 
 /-!
 # Null boundary of the original whole33A strict time domain
@@ -17,6 +19,8 @@ No restriction to D is used in either nullity input. This is boundary
 nullity for the genuine regular source, not a physical Delta identity,
 an arbitrary prescribed-fiber theorem, or a profile-convergence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

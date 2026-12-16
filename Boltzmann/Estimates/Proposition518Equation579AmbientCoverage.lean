@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation580IntegratedCardinality
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580IntegratedCardinality
 
 /-!
 # Ambient coverage boundary around equation (5.79)
@@ -31,6 +33,8 @@ does not resolve the printed non-strict contact convention or the `z` versus
 position notation, identify `f^A(0)` with an initial density, sum forest
 terms, prove Proposition 5.18, or produce a zero-time correlation estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

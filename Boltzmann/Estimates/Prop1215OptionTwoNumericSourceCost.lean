@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
-import Boltzmann.Estimates.Prop1215ActualOuterSourceBudget
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
+public import Boltzmann.Estimates.Prop1215ActualOuterSourceBudget
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 
 /-!
 # Numerical original-region cost of Option 2
@@ -10,6 +12,8 @@ UP/DOWN is paid by the upper tail and original full components in the
 complement. The same actual selector and original trace bound these three
 source counts by 30 C5^-1 rhoThird, before the separate exact G term.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

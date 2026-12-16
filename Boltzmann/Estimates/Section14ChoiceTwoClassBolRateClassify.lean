@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyOrder
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateTallyOrder
 
 /-!
 # Every terminal of a tally spine is a `{3}` or a `{2}` leaf (node B5)
@@ -10,6 +12,8 @@ terminal is a `ThreeLeaf` or a `TwoLeaf` (`tally_terminal_leaf`), never both
 (`threeLeaf_not_twoLeaf`), and the terminals have one atom each
 (`tally_terminal_one`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

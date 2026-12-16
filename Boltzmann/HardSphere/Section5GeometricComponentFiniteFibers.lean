@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5GeometricComponentProductNullImage
-import Boltzmann.HardSphere.Section5GeometricPieceOperators
+module
+
+public import Boltzmann.HardSphere.Section5GeometricComponentProductNullImage
+public import Boltzmann.HardSphere.Section5GeometricPieceOperators
 
 /-!
 # Finite fibers of the actual geometric component product
@@ -11,6 +13,8 @@ Finite preimages are therefore retained at EVERY output, without support
 or genericity assumptions. Finite signed Penrose sums may then be moved
 through the literal raw operator without a summability premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

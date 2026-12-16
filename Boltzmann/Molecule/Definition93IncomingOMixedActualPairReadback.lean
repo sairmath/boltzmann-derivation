@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomSchedule
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedTopChart
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomSchedule
 
 /-!
 # Actual dependent pair readers for the incoming mixed orientation
@@ -22,6 +24,8 @@ states or retag that original fixed end. Both bond slots are retained.
 No contact, source law, alignment, measure, positivity or AE premise is
 assumed, and no phase other than the two explicit owner updates is changed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

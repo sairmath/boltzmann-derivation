@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1217ThinNonweakActualGain
-import Boltzmann.Estimates.Prop1213OriginalHalfYForest
-import Boltzmann.Estimates.Prop1218ActualBoundaryWholeEquation
-import Boltzmann.Estimates.Prop1217OptionTwoActualHalfOriginalGain
+module
+
+public import Boltzmann.Estimates.Prop1217ThinNonweakActualGain
+public import Boltzmann.Estimates.Prop1213OriginalHalfYForest
+public import Boltzmann.Estimates.Prop1218ActualBoundaryWholeEquation
+public import Boltzmann.Estimates.Prop1217OptionTwoActualHalfOriginalGain
 
 /-!
 # The corrected half-selector some-lower combinatorial core
@@ -15,6 +17,8 @@ The statement assumes neither weak branch nor remaining alternative.
 Original Reduction 1, original selected-source laws, and the some-lower
 case remain the explicit scope; other reductions are not declared closed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

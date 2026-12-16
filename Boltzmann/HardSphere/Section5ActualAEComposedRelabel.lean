@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
-import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
-import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
+module
+
+public import Boltzmann.HardSphere.Section5ActualAEPartialRelabel
+public import Boltzmann.HardSphere.Section5ActualAERawGateRelabel
+public import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 
 /-!
 # Actual disjoint composition and interaction guards under relabeling
@@ -13,6 +15,8 @@ times. The concrete raw interaction Boolean is then transported on the
 SAME actual composed path and the SAME physical pair of represented edges.
 No total realization or supplied flow/rule covariance is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -76,7 +80,7 @@ theorem ae_ambientComposedPartialFlowMap_relabel
       rintro ⟨index, member⟩
       obtain ⟨current, currentMember, equal⟩ := Finset.mem_image.mp member
       exact active ⟨index, sigma.injective equal ▸ currentMember⟩
-    simp only [ambientComposedPartialFlowMap, dif_neg active, dif_neg inactive]
+    simp only [ambientComposedPartialFlowMap, dite_eq_right active, dite_eq_right inactive]
 
 /-- The actual two-component union trajectory uses exactly the existing
 physical union-index equivalence, uniformly over all original pairs. -/

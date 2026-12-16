@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FixedTopPeelCertificate
-import Boltzmann.Molecule.Section14RootSegmentInput
-import Boltzmann.Molecule.Section14RootSegmentNoTwo
-import Boltzmann.Molecule.AtomBearingComponentNoEmpty
+module
+
+public import Boltzmann.Molecule.Section14FixedTopPeelCertificate
+public import Boltzmann.Molecule.Section14RootSegmentInput
+public import Boltzmann.Molecule.Section14RootSegmentNoTwo
+public import Boltzmann.Molecule.AtomBearingComponentNoEmpty
 
 /-!
 # The peel certificate of the Section 14 regularized molecule (node B4)
@@ -28,6 +30,8 @@ end). So every certificate step is read off the shape of the cutting step:
 
 No law and no estimate is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

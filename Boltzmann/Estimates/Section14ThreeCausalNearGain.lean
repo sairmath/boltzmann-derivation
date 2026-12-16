@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14CThreeCausalNearGain
-import Boltzmann.Estimates.Section14OThreeCausalNearGain
+module
+
+public import Boltzmann.Estimates.Section14CThreeCausalNearGain
+public import Boltzmann.Estimates.Section14OThreeCausalNearGain
 
 /-!
 # The common C/O gain for one actual causal Three envelope
@@ -9,6 +11,8 @@ factory is reused; its source is selected before the analytical envelope.
 Both literal admissibility alternatives and the O nonserial exclusions
 remain. Consumer: the actual recorded near-reference envelope in (14.28).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -45,10 +49,10 @@ private theorem near_exponent_le (d : ℕ) (dimension : 2 ≤ d) (Cv : ℝ)
   have sideBound : ((d : ℝ) + 1) * max 0 Cv + (if side = .top then 3 else 2) ≤
       ((d : ℝ) + 1) * max 0 Cv + 3 := by split_ifs <;> linarith
   by_cases kindC : kind = .C
-  · simp only [if_pos kindC]
+  · simp only [ite_eq_left kindC]
     have bound := max_le first (max_le inner sideBound)
     linarith
-  · simp only [if_neg kindC]
+  · simp only [ite_eq_right kindC]
     have bound := max_le first (max_le (by nlinarith : (1 : ℝ) ≤ ((d : ℝ) + 1) * max 0 Cv + 3)
         (by linarith : ((d : ℝ) + 1) * max 0 Cv + 2 ≤ ((d : ℝ) + 1) * max 0 Cv + 3))
     linarith

@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.AllLineAtomPrefixValence
-import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
-import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
-import Boltzmann.Molecule.LinePathFromTraversalAlternatives
-import Boltzmann.Molecule.LineTraversalBoundaryEnds
+module
+
+public import Boltzmann.Molecule.AllLineAtomPrefixValence
+public import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
+public import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
+public import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+public import Boltzmann.Molecule.LineTraversalBoundaryEnds
 
 /-!
 # Complete actual particle-line paths of a descendant-closed raw prefix
@@ -23,6 +25,8 @@ layer bounds, lifespans and initial-link endpoints have not been assigned.
 In particular no shortened Footnote 6 convention, history-reduction oracle,
 prescribed trajectory or Proposition 7.5 is asserted by this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

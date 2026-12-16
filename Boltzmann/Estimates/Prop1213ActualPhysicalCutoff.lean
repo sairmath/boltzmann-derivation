@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualCrossingSelector
+module
+
+public import Boltzmann.Estimates.Prop1213ActualCrossingSelector
 
 /-!
 # Fix the original physical refinement cutoff before deleting O atoms
@@ -9,6 +11,8 @@ and adjacent physical layer can therefore be chosen on the original M.
 Every selector on the later actual refinement has these SAME physical layers.
 This permits the original algorithm to refine precisely through that cutoff.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

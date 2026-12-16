@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1217
-import Boltzmann.Molecule.Cutting.Prop124
-import Boltzmann.Molecule.Cutting.BondCountBridge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1217
+public import Boltzmann.Molecule.Cutting.Prop124
+public import Boltzmann.Molecule.Cutting.BondCountBridge
 
 /-!
 # Original physical weak atoms give good singleton pieces
@@ -10,6 +12,8 @@ Thus the two original incident edges witnessing weak degeneracy are ends
 of that same piece. Degree three supplies its actual fixed end; degree
 four uses the corresponding original velocity alternative directly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

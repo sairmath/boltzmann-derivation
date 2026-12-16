@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5SourcePieceOperatorComposition
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceOperatorComposition
 
 /-!
 # Actual unsigned operators do not depend on the auxiliary AllO choices
@@ -10,6 +12,8 @@ the SAME original whole operator. Each statement concerns the operators
 with their OWN original mixed indicators, on one output conull set before
 all real input densities. No equality of bare raw fibers is inferred.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

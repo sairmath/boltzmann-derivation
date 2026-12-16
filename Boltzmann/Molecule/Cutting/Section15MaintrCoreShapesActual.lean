@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapes
-import Boltzmann.Molecule.Cutting.Section15TransCentralActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrCoreShapes
+public import Boltzmann.Molecule.Cutting.Section15TransCentralActual
 
 /-!
 # Shape and NoTwo transport through the original MAINTRUP core executor
@@ -11,6 +13,8 @@ a greedy triple. Full source wrappers derive the initial port invariant
 from actual preprocessing and component selections. No source NoTwo or
 physical goodness conclusion is inferred from an output-shape name.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -44,22 +48,22 @@ theorem Section15MaintrCoreRun.actual_action_shapes
   induction run with
   | nil =>
       intro data wf stateMap
-      simp only [List.map_nil, toyCutMainActions, section15MaintrCoreRefinements, List.flatMap_nil]
+      rw [List.map_nil, toyCutMainActions]
       exact List.Forall₂.nil
   | @cons S T V op steps step tail ih =>
       intro data wf stateMap
       have nonempty := step.atoms_nonempty.ne_empty
       have localShapes := M.toyCutMainAction_shapes S stateMap path allC wf ∅ ∅ op
         (step.atoms_subset.trans Finset.inter_subset_left) step.refinement_pairwise
-      rw [if_neg nonempty] at localShapes
+      rw [ite_eq_right nonempty] at localShapes
       rw [step.remaining_eq] at ih
       let selection := M.toyCutStateSelection S stateMap op.atoms
       let inside := op.refinement.dropLast.map (M.toyCutStateSelection S stateMap)
       have later := ih (data.toyCutMacroExecution wf selection inside).2
         (data.toyCutMacroExecution_wellFormed wf selection inside).2
         (M.toyCutStateTransition S stateMap allC wf op.atoms)
-      simp only [List.map_cons, section15MaintrCoreRefinements, List.flatMap_cons]
-      rw [toyCutMainActions, dif_neg nonempty]
+      simp only [section15MaintrCoreRefinements, List.flatMap_cons]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right nonempty]
       exact List.rel_append localShapes later
 
 /-- The exact selected core replay inherits original NoTwo on every

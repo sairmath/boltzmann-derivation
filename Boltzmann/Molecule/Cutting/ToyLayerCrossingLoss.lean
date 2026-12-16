@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
 
 /-!
 # Pointwise accounting for missing counted-line partners
@@ -9,6 +11,8 @@ charged to an actual omitted counted line in its original component.
 Component uniqueness makes that charge injective. The original counted
 carrier is the domain throughout; it is never replaced in a source count.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,7 +92,7 @@ theorem toyConnectedCrossings_pruning_embedding (data : LayerData M)
     intro q q' heq
     by_cases hk : q.1 ∈ K
     · by_cases hk' : q'.1 ∈ K
-      · simp only [tag, dif_pos hk, dif_pos hk', Sum.inl.injEq] at heq
+      · simp only [tag, dite_eq_left hk, dite_eq_left hk', Sum.inl.injEq] at heq
         exact Subtype.ext (congrArg (fun z : ↥K => z.1) heq)
       · by_cases hg' : q'.1 ∈ G <;>
           simp [tag, hk, hk', hg'] at heq
@@ -97,19 +101,19 @@ theorem toyConnectedCrossings_pruning_embedding (data : LayerData M)
           simp [tag, hk, hk', hg] at heq
       · by_cases hg : q.1 ∈ G
         · by_cases hg' : q'.1 ∈ G
-          · simp only [tag, dif_neg hk, dif_neg hk', dif_pos hg, dif_pos hg',
+          · simp only [tag, dite_eq_right hk, dite_eq_right hk', dite_eq_left hg, dite_eq_left hg',
               Sum.inr.injEq, Prod.mk.injEq] at heq
             exact Subtype.ext (congrArg (fun z : ↥E => z.1) (charge_injective heq.1))
           · have htags := congrArg (fun z : ↥K ⊕ (↥B × Fin 2) =>
                 match z with | .inl _ => 2 | .inr b => b.2.val) heq
-            simp only [tag, dif_neg hk, dif_neg hk', dif_pos hg, dif_neg hg'] at htags
+            simp only [tag, dite_eq_right hk, dite_eq_right hk', dite_eq_left hg, dite_eq_right hg'] at htags
             contradiction
         · by_cases hg' : q'.1 ∈ G
           · have htags := congrArg (fun z : ↥K ⊕ (↥B × Fin 2) =>
                 match z with | .inl _ => 2 | .inr b => b.2.val) heq
-            simp only [tag, dif_neg hk, dif_neg hk', dif_neg hg, dif_pos hg'] at htags
+            simp only [tag, dite_eq_right hk, dite_eq_right hk', dite_eq_right hg, dite_eq_left hg'] at htags
             contradiction
-          · simp only [tag, dif_neg hk, dif_neg hk', dif_neg hg, dif_neg hg',
+          · simp only [tag, dite_eq_right hk, dite_eq_right hk', dite_eq_right hg, dite_eq_right hg',
               Sum.inr.injEq, Prod.mk.injEq] at heq
             exact Subtype.ext (congrArg (fun z : ↥B => z.1) heq.1)
   exact ⟨⟨tag, htag⟩⟩

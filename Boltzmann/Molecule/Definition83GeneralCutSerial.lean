@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition83GeneralCutRaw
-import Boltzmann.Molecule.DeletedClusterGraphComponents
+module
+
+public import Boltzmann.Molecule.Definition83GeneralCutRaw
+public import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # Actual local serial pairing in the general cut
@@ -9,6 +11,8 @@ line owners. The existing original path therefore supplies each serial
 partner and its uniqueness. No new output path or seriality certificate is
 assumed. Connected output lines and global parent acyclicity are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

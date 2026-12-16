@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section15QuantitativeTreeTransportStatement
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeTreeTransportStatement
 
 /-!
 # Section 15 tree, file 12: the particle-large branch (statements)
@@ -51,6 +53,8 @@ Nonclaims: no Proposition 9.7 output, class rate, time integration or
 (6.4)-type estimate is constructed or assumed here, and Proposition 6.3 is
 not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

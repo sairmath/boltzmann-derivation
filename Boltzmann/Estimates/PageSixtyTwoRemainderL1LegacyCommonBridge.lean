@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
-import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+public import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 
 /-!
 # Legacy/common page-62 remainder compatibility
@@ -20,6 +22,8 @@ formula package from a consumer view, and proves no all-dimensional remainder
 estimate.  In particular, it performs no aggregate-to-termwise inference The author radius correction discharges the lattice-cover premise in every
 dimension through the separate geometric coverage theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

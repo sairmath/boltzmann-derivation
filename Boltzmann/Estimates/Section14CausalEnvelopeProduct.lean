@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14SelectedCausalGainFamily
+module
+
+public import Boltzmann.Estimates.Section14SelectedCausalGainFamily
 
 /-!
 # The actual product majorant for the SAME Section 14 subcase
@@ -10,6 +12,8 @@ The entire strictly earlier product is unchanged during later integration,
 and every factor retains its genuine native gain. Consumer: the ordered
 integral step of (14.28)/P6.1. No coupled-integral product identity is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

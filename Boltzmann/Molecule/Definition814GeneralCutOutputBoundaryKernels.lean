@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814GeneralCutOutputScheduleAlignment
-import Boltzmann.Molecule.Definition814GeneralCutSourceComponentJoint
+module
+
+public import Boltzmann.Molecule.Definition814GeneralCutOutputScheduleAlignment
+public import Boltzmann.Molecule.Definition814GeneralCutSourceComponentJoint
 
 /-!
 # Genuine bottom-boundary kernels of the actual general-cut outputs
@@ -20,6 +22,8 @@ clock coordinates, empty carriers, and actual zero or infinite masses remain.
 No independent bottom volume, arbitrary-original-fixed-end operator,
 conditioned fixed-top operator, or Proposition 8.14 conclusion is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,7 +75,7 @@ def generalCutOutputBottomConfiguration (side : Bool)
 
 theorem measurable_generalCutOutputBottomConfiguration (side : Bool) :
     Measurable (generalCutOutputBottomConfiguration (d := d) data wellFormed selection side) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact measurable_pi_apply (generalCutOutputBottomEndDecoder data wellFormed selection side edge)
 

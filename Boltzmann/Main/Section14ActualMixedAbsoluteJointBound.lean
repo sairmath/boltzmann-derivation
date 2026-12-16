@@ -1,5 +1,7 @@
-import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
-import Boltzmann.Molecule.Section14ActualInputIntegrability
+module
+
+public import Boltzmann.Main.Section14ActualMixedMaskedJointReadback
+public import Boltzmann.Molecule.Section14ActualInputIntegrability
 
 /-!
 # Absolute whole-input domination of the actual mixed orbit
@@ -20,6 +22,8 @@ masked-joint readback. No fixed-fiber AE restriction is used.
 Consumer: the original native subleading terms in (14.3)-(14.4), before
 their actual cut, flux and Gaussian rates are integrated and summed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ private theorem marked_component_weight_abs_le_one
       hd positive tau.1 initial part| ≤ 1 := by
     unfold markedActualAllowedMultiplier
     rw [Finset.abs_prod]
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro overlap _
       exact abs_nonneg _
     · intro overlap _
@@ -64,7 +68,7 @@ private theorem marked_component_weight_abs_le_one
     (by norm_num : (1 : ℝ) * 1 ≤ 1)
   · unfold clusterSupportIndicator
     rw [Finset.abs_prod]
-    apply Finset.prod_le_one
+    apply Finset.prod_le_one₀
     · intro cluster _
       exact abs_nonneg _
     · intro cluster _
@@ -141,7 +145,7 @@ private theorem absoluteRootInput_zero_outside {d : ℕ} (tau : PositiveLayerWid
     actualMixedOrbitAbsoluteRootInput M tau g s state = 0 := by
   have notIn : state.2 ∉ definition73RealAssociatedTimeDomain M.1.data.layers tau := outside
   unfold actualMixedOrbitAbsoluteRootInput MoleculeData.section14InputQ
-  rw [if_neg notIn, abs_zero]
+  rw [ite_eq_right notIn, abs_zero]
   split_ifs <;> rfl
 
 private theorem absoluteRootInput_integrable {d : ℕ} (tau : PositiveLayerWidth)
@@ -215,11 +219,11 @@ theorem actualMixedOrbitRootJointTest_abs_le {d : ℕ} (hd : 2 ≤ d) {epsilon :
       M.1.data.section14InputQ tau g state else 0| ≤ _
   unfold actualMixedOrbitAbsoluteRootInput
   by_cases member : originalRootPhase M tau state ∈ s
-  · simp only [if_pos member, abs_mul]
+  · simp only [ite_eq_left member, abs_mul]
     exact (mul_le_mul_of_nonneg_right
       (actualMixedOrbitMask_abs_le_one M two supported permutation hd positive tau state)
       (abs_nonneg _)).trans_eq (one_mul _)
-  · simpa only [if_neg member, abs_zero] using (le_rfl : (0 : ℝ) ≤ 0)
+  · simpa only [ite_eq_right member, abs_zero] using (le_rfl : (0 : ℝ) ≤ 0)
 
 /-- The ENNReal whole-joint bound requires no measurability or L1 of g
 and allows infinity. Its right side is explicitly the original whole D

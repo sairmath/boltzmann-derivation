@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTwoNormalThreeAngular
-import Boltzmann.Molecule.ActualNativeFreeSpine
+module
+
+public import Boltzmann.Molecule.ActualTwoNormalThreeAngular
+public import Boltzmann.Molecule.ActualNativeFreeSpine
 
 /-!
 # Two angular variables outside an actual native remaining tree
@@ -11,6 +13,8 @@ Both child fullness facts and every schedule/presentation are constructed.
 It is the two-node actual free-spine instance of (9.66), not arbitrary-terminal
 coverage, a supremum bound or the complete Section 9 estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

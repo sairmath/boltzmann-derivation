@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73Equation78PlusInput
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # Pointwise compatibility of the original PLUS magnitude with literal backends
@@ -14,6 +16,8 @@ literal support backends only through this explicit compatibility theorem.
 The corrected initial-gain scalar is multiplied once on both sides. No
 AE assertion is moved to a fixed-root or fixed-normal fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

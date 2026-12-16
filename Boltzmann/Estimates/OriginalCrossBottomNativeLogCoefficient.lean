@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.NativePerpendicularBallVolume
-import Boltzmann.Estimates.ActualSupportLogPowers
-import Boltzmann.Molecule.AssociatedTransport
-import Mathlib.MeasureTheory.Constructions.HaarToSphere
+module
+
+public import Boltzmann.HardSphere.NativePerpendicularBallVolume
+public import Boltzmann.Estimates.ActualSupportLogPowers
+public import Boltzmann.Molecule.AssociatedTransport
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Exact original cross-bottom native logarithmic coefficient
@@ -21,6 +23,8 @@ threshold chosen before Cstar and upsilon. The separate Case 2 threshold
 epsilon <= 1/64 is not needed for this scalar conversion. No source,
 support, density or prescribed-physical-fiber assertion is made here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

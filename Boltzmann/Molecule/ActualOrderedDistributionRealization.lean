@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
-import Boltzmann.Molecule.NonfullJointRadonCharacterization
+module
+
+public import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
+public import Boltzmann.Molecule.NonfullJointRadonCharacterization
 
 /-!
 # Positive joint realization of the actual ordered hybrid profile limit
@@ -19,6 +21,8 @@ restrictions have a genuine positive-measure consumer, without claiming
 indicator-weighted profile convergence or a classical law at every fixed
 tuple. No source/L1/alignment/limit premise is supplied by the caller.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,22 +54,22 @@ local notation "Free" => MoleculeData.incidence FreeData
 local notation "Joint" => Definition73RealAssociatedVariables d M ×
   Definition73FixedPhaseConfiguration d M
 
-private instance jointBorel : BorelSpace (Joint) := by
+instance jointBorel : BorelSpace (Joint) := by
   change BorelSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance
 
-private instance jointLocallyCompact : LocallyCompactSpace (Joint) := by
+instance jointLocallyCompact : LocallyCompactSpace (Joint) := by
   change LocallyCompactSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance
 
-private instance jointPseudoMetrizable : PseudoMetrizableSpace (Joint) := by
+instance jointPseudoMetrizable : PseudoMetrizableSpace (Joint) := by
   change PseudoMetrizableSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance
 
-private instance jointSigmaCompact : SigmaCompactSpace (Joint) := by
+instance jointSigmaCompact : SigmaCompactSpace (Joint) := by
   change SigmaCompactSpace (((Definition73StarEdge M → PhasePoint d) × ((M).Atom → ℝ)) ×
     (Definition73FixedEdge M → PhasePoint d))
   infer_instance

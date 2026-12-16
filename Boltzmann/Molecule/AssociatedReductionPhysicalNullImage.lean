@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.AssociatedReductionPhysicalQueryReachability
-import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
-import Boltzmann.Kinetic.Mass
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.AssociatedReductionPhysicalQueryReachability
+public import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+public import Boltzmann.Kinetic.Mass
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Physical initial null sets have null images under actual normalized reductions
@@ -29,6 +31,8 @@ closed-window endpoints are retained. This is a relational image theorem,
 not coverage by an independently selected prescribed flow, a flow uniqueness
 theorem, an L1 integral law, or a physical-indicator identification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

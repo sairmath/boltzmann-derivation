@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.LayerCutOccurrenceFibers
-import Boltzmann.HardSphere.LayerCutEmptyOccurrences
-import Boltzmann.Molecule.LayerBearingLineTraversals
-import Boltzmann.HardSphere.Equation588GlobalEmptyRunPartition
+module
+
+public import Boltzmann.HardSphere.LayerCutOccurrenceFibers
+public import Boltzmann.HardSphere.LayerCutEmptyOccurrences
+public import Boltzmann.Molecule.LayerBearingLineTraversals
+public import Boltzmann.HardSphere.Equation588GlobalEmptyRunPartition
 
 /-!
 # Original cross-layer bonds induce actual maximal compression runs
@@ -17,6 +19,8 @@ Source: Definition 3.1(2),(5c), pages 25--27; Definition 3.18, pages
 31--32; and the same-line merge preceding (5.88), pages 57--58. Neither a
 gap, a target edge, nor an original-to-candidate edge equivalence is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
-import Boltzmann.HardSphere.HistoryFreeContinuationAmbientOccurrences
-import Boltzmann.Molecule.AssociatedTopologicalReduction
+module
+
+public import Boltzmann.HardSphere.CanonicalCollisionWordMoleculeData
+public import Boltzmann.HardSphere.HistoryFreeContinuationAmbientOccurrences
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
 
 /-!
 # Actual associated events of the canonical collision-word molecule
@@ -25,6 +27,8 @@ equivalence, full associated reduction or original-future equality is
 asserted. The supplied regularity is for the original trajectory at its
 query horizon, not an assumed regularity certificate for the continuation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

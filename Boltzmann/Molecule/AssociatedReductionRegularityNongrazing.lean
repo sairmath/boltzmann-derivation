@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.HardSphere.CollisionQuotient
+module
+
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.HardSphere.CollisionQuotient
 
 /-!
 # Actual overlap nongrazing and all-atom regularity
@@ -23,6 +25,8 @@ This is a pointwise conditional geometric result, not a grazing-null
 theorem, a strict time-domain conclusion, a prescribed-dynamics indicator
 identity, or an identification of an unrestricted physical measure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
+module
+
+public import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
 
 /-!
 # Actual fixed-child joint native source and original-profile L1 transport
@@ -11,6 +13,8 @@ signed integrals. No aggregate inverse, extra embedding or assumed source
 law is required; the explicit Integrable premise is the existing original
 profile consumer's output, not a replacement for that proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -45,21 +49,21 @@ local notation "Times" => Definition73RealAtomTimes data.incidence
 abbrev NativeBlock := BF × (RF × UX)
 local notation "NB" => NativeBlock data wf selection childSelection d
 
-private instance freeRootMeasureSpace : MeasureSpace RF :=
+instance freeRootMeasureSpace : MeasureSpace RF :=
   Measure.prod.measureSpace
     (α := SecondFree data wf selection childSelection → PhasePoint d)
     (β := ChildClassFamily data wf selection false childSelection → PhasePoint d)
 
-private instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
+instance phaseVolume_sigmaFinite : SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
+instance indexedVolume_sigmaFinite (I : Type*) [Fintype I] :
     SigmaFinite (volume : Measure (I → PhasePoint d)) := by
   rw [volume_pi]
   exact Measure.pi.sigmaFinite _
 
-private instance parentMeasure_sigmaFinite :
+instance parentMeasure_sigmaFinite :
     SigmaFinite (freeBlockMeasure data wf selection second d) := by
   letI := sigmaFinite_freeChains data wf selection second d
   unfold freeBlockMeasure
@@ -70,7 +74,7 @@ def nativeBlockMeasure : Measure NB :=
   (freeBlockMeasure data wf selection second d).prod
     ((volume : Measure RF).prod (volume : Measure UX))
 
-private instance nativeBlockMeasure_sigmaFinite :
+instance nativeBlockMeasure_sigmaFinite :
     SigmaFinite (nativeBlockMeasure data wf selection childSelection d) := by
   unfold nativeBlockMeasure
   infer_instance

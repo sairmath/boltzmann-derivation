@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72RealTruncationRootFiber
+module
+
+public import Boltzmann.Estimates.Proposition72RealTruncationRootFiber
 
 /-!
 # A proved weighted original-class summation bound at the real scales
@@ -9,6 +11,8 @@ in the finite double sum. Only per-class weights remain for a geometric
 integral estimate; no finiteness, enumeration or counting premise is added.
 All ENNReal weights, including infinity, are allowed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

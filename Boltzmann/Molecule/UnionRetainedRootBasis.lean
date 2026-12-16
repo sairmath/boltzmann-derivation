@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.OriginalUnionStarSource
-import Boltzmann.Molecule.ActualComplementVectorTransport
+module
+
+public import Boltzmann.Molecule.OriginalUnionStarSource
+public import Boltzmann.Molecule.ActualComplementVectorTransport
 
 /-!
 # The literal retained root basis for two original consumed masks
@@ -21,6 +23,8 @@ This file proves geometry and literal coordinate readback only. Native
 phase-volume transport, the union causal decoder and profile convergence
 remain separate consumers; no new normalization is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

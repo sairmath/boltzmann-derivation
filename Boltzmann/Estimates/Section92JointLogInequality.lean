@@ -1,4 +1,6 @@
-import Mathlib.Tactic
+module
+
+public import Mathlib.Tactic
 
 /-!
 # The per-leaf joint logarithmic inequality of (9.80)–(9.81)
@@ -19,6 +21,8 @@ ends (exponents `KY z`, `Klocal n`), and a case logarithm `Kcase ρ`. Once
 Nonclaims: scalar arithmetic only; the counts and their (9.54) bounds are the
 caller's (the (9.54) chain's `Eq954LeafCountBound`).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

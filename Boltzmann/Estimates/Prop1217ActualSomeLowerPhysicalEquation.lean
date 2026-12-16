@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualNonweakGeneratedHistory
-import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1211
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNonweakGeneratedHistory
+public import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1211
 
 /-!
 # The selected some-lower branch with both actual physical cases discharged
@@ -13,6 +15,8 @@ The statement assumes neither weak branch nor remaining alternative.
 Original Reduction 1, original selected-source laws, and the some-lower
 case remain the explicit scope; other reductions are not declared closed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
 
 /-!
 # Exact source recovery and image of the actual general-cut phase reader
@@ -17,6 +19,8 @@ continuous and measurable. This gives source recovery for arbitrary
 tests, not equality of source/cut measures or of singular operators.
 The endpoint-complete implemented anchor is retained unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -48,13 +52,13 @@ def originalEdgeInCut (edge : M.Edge) : (Cut).Edge :=
 theorem originalEdgeInCut_star (edge : Definition73StarEdge M) :
     originalEdgeInCut hpath hacyclic selection edge.val =
       ((generalCutStarEdgeEquiv hpath hacyclic selection).symm edge).val := by
-  simp only [originalEdgeInCut, dif_pos edge.property]
+  simp only [originalEdgeInCut, dite_eq_left edge.property]
 
 theorem originalEdgeInCut_fixed (edge : Definition73FixedEdge M) :
     originalEdgeInCut hpath hacyclic selection edge.val =
       ((generalCutFixedEdgeEquiv hpath hacyclic selection).symm (Sum.inl edge)).val := by
   have notStar := (M.not_mem_starEdges_iff_mem_fixedEndEdges edge.val).mpr edge.property
-  simp only [originalEdgeInCut, dif_neg notStar]
+  simp only [originalEdgeInCut, dite_eq_right notStar]
 
 /-- Recover every original raw edge from its exact retained coordinate. -/
 def recoverOriginalPhases (d : ℕ)
@@ -69,7 +73,7 @@ theorem continuous_recoverOriginalPhases (d : ℕ) :
 
 theorem measurable_recoverOriginalPhases (d : ℕ) :
     Measurable (recoverOriginalPhases hpath hacyclic selection d) :=
-  measurable_pi_lambda _ fun edge =>
+  Measurable.of_eval fun edge =>
     measurable_pi_apply (originalEdgeInCut hpath hacyclic selection edge)
 
 /-- Exact recovery on original star coordinates. -/
@@ -147,7 +151,7 @@ theorem continuous_generalCutPhaseReader (d : ℕ) :
 
 theorem measurable_generalCutPhaseReader (d : ℕ) :
     Measurable (generalCutPhaseReader hpath hacyclic selection d) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   simp_rw [generalCutPhaseReader_eq_label]
   exact measurable_pi_apply _

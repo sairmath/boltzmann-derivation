@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # Literal clock-window filtering through one actual co-singleton cut
@@ -15,6 +17,8 @@ site. It returns the actual surviving other atom and unchanged exponent,
 with no default atom. Its original inequality follows in either orientation.
 No kernel estimate, desired gain, physical count or finite-tail field occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

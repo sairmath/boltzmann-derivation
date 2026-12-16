@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossIterates
-import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianStability
-import Boltzmann.Estimates.PhysicalGaussianInvariantTime
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossIterates
+public import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianStability
+public import Boltzmann.Estimates.PhysicalGaussianInvariantTime
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-!
 # Geometric differences and pointwise Cauchy property of actual iterates
@@ -20,6 +22,8 @@ distances give a genuine Cauchy sequence at EVERY admitted phase point.
 No Cauchy/contraction hypothesis, derivative limit, ordinary Bol bound,
 mild equation, or identification with an existing solution is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

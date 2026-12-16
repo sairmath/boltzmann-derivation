@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Literal fixed-top and complementary native-volume transport
@@ -8,6 +10,8 @@ The existing incidence isomorphism supplies actual edge/line reindexings.
 This proves the fixed/complement chart and coefficient-one native volume
 step; it is not a retained-contact kernel identity or source premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

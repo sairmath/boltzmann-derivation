@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15FinalScaleFormula
+module
+
+public import Boltzmann.Molecule.Cutting.Section15FinalScaleFormula
 
 /-!
 # The Section 15 largeness threshold for `Γ`
@@ -14,6 +16,8 @@ the final parameter selection takes `Γ` at least the maximum of all such
 `d`-dependent thresholds.  This module only records the numeric condition; it
 does not choose the parameters of Theorem 1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

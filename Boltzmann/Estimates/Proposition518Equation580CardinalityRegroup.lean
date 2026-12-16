@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition518Equation580Pointwise
+module
+
+public import Boltzmann.Estimates.Proposition518Equation580Pointwise
 
 /-!
 # Cardinality slices of the candidate sum in equation (5.80)
@@ -22,6 +24,8 @@ Boltzmann--Grad activity, cancel the partition function, connect to the
 factorial tail in (5.82), or prove Proposition 5.18.  The spatial-position
 interpretation and the source's `z` notation ambiguity are unchanged.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

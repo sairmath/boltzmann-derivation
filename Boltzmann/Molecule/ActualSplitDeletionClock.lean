@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Original block clocks and the actual split-line deletion output
@@ -23,6 +25,8 @@ source-measure premise is needed. Particle lines, all empty edges and the
 original cut construction remain untouched.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -123,7 +127,7 @@ private theorem extendClock_apply
     (atom : ↥selected) :
     extendClock data hdata selected times atom.1 =
       times (selectedEquiv data hdata selected atom) := by
-  simp only [extendClock, dif_pos atom.2]
+  simp only [extendClock, dite_eq_left atom.2]
 
 private theorem clockReader_extendClock
     (data : MoleculeData) (hdata : data.WellFormed)

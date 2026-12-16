@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderExceptionalSet
-import Mathlib.Topology.Compactness.SigmaCompact
-import Mathlib.Topology.Compactness.LocallyCompact
-import Mathlib.Topology.ContinuousOn
+module
+
+public import Boltzmann.HardSphere.AlexanderExceptionalSet
+public import Mathlib.Topology.Compactness.SigmaCompact
+public import Mathlib.Topology.Compactness.LocallyCompact
+public import Mathlib.Topology.ContinuousOn
 
 /-!
 # Topology of the exact local rational-word exceptional carriers
@@ -13,6 +15,8 @@ The locally compact second-countable source ensures sigma-compactness of
 each open subtype, while Hausdorffness of the target makes compact pieces
 closed. These hypotheses are needed for the local pullback argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,11 +38,11 @@ theorem isSigmaCompact_preimage_inter_of_isOpen
   letI : LocallyCompactSpace D := hD.locallyCompactSpace
   obtain ⟨K, hK, hcover⟩ := hB
   have pieces (n : ℕ) : IsSigmaCompact ((f ⁻¹' K n) ∩ D) := by
-    have closed : IsClosed (D.restrict f ⁻¹' K n) :=
-      (hK n).isClosed.preimage hf.restrict
-    have compact : IsSigmaCompact (D.restrict f ⁻¹' K n) :=
+    have closed : IsClosed (D.domRestrict f ⁻¹' K n) :=
+      (hK n).isClosed.preimage hf.domRestrict
+    have compact : IsSigmaCompact (D.domRestrict f ⁻¹' K n) :=
       isSigmaCompact_univ.of_isClosed_subset closed (subset_univ _)
-    have imageEq : (Subtype.val : D → X) '' (D.restrict f ⁻¹' K n) =
+    have imageEq : (Subtype.val : D → X) '' (D.domRestrict f ⁻¹' K n) =
         (f ⁻¹' K n) ∩ D := by
       ext x
       constructor

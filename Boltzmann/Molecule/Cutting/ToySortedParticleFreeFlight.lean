@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToySortedFreeFlight
-import Mathlib.Topology.Connected.TotallyDisconnected
+module
+
+public import Boltzmann.Molecule.Cutting.ToySortedFreeFlight
+public import Mathlib.Topology.Connected.TotallyDisconnected
 
 /-!
 # Free flight of one physical rank across unrelated events
@@ -10,6 +12,8 @@ continuous, it is constant. Injectivity then fixes that particle's original
 ghost label, so its actual position has the same velocity as its affine
 slope. Other physical ranks may collide anywhere in the set.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoIncidence
-import Boltzmann.Molecule.Section10.SegmentEventTimes
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoIncidence
+public import Boltzmann.Molecule.Section10.SegmentEventTimes
 
 /-!
 # No repeated intersection for a regular realized molecule
@@ -17,6 +19,8 @@ atom, contradicting its derived strict regular contact sign. This uses
 Euclidean free flight, as specified by footnote 11. No overlap surjectivity,
 global event-time injectivity, or no-repeat assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

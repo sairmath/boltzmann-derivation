@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogCoefficient
-import Boltzmann.Estimates.OriginalTwoTopUniformLogCoefficient
+module
+
+public import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogCoefficient
+public import Boltzmann.Estimates.OriginalTwoTopUniformLogCoefficient
 
 /-!
 # Exact incoming mixed slot coefficients and uniform logarithmic gain
@@ -21,6 +23,8 @@ angular logarithms and all real powers remain, yielding coefficient one
 at exponent ((d+1)*max(0,Cstar)+3). This is only coefficient control, not
 an L1/source/physicalDelta or complete P9.3/Section6 assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

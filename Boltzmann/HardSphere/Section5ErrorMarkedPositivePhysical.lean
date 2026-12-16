@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ErrorMarkedPositivePermutationAverage
-import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
+module
+
+public import Boltzmann.HardSphere.Section5ErrorMarkedPositivePermutationAverage
+public import Boltzmann.HardSphere.Section5ActualErrorClassCorrelation
 
 /-!
 # Actual error marked positive rows in the same physical root coordinates
@@ -17,6 +19,8 @@ aligned orbit transport when changing the normalized anchor). No residual
 term is transported or averaged by this result.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -27,7 +31,7 @@ open Definition322323GeometricDynamicsIntegral
 open scoped NNReal BigOperators ENNReal
 noncomputable section
 
-private instance positivePhysicalMarksFintype {incidence : RawIncidence}
+instance positivePhysicalMarksFintype {incidence : RawIncidence}
     (labels : LineLabeling incidence ℕ) :
     Fintype {H : Finset ℕ // H ⊆ labels.labelSet} :=
   Fintype.subtype labels.labelSet.powerset (fun _ => Finset.mem_powerset)

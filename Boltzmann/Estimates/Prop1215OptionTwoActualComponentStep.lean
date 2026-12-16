@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop1215OptionTwoCurrentComponentGeometry
-import Boltzmann.Estimates.Prop1215OptionTwoFixedRemainder
-import Boltzmann.Estimates.Prop1215OptionTwoFixedSingletonDown
-import Boltzmann.Estimates.Prop1215OptionTwoLocalFullFreeTree
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoCurrentComponentGeometry
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedRemainder
+public import Boltzmann.Estimates.Prop1215OptionTwoFixedSingletonDown
+public import Boltzmann.Estimates.Prop1215OptionTwoLocalFullFreeTree
 
 /-!
 # One actual sequential Option 2 component step
@@ -12,6 +14,8 @@ other output used next. Its producer derives all branch geometry and
 preserves the invariants on that changing carrier. The actual carrier
 strictly shrinks, supplying termination for sequential composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

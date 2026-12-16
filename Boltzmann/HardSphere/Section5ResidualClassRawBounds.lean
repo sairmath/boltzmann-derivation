@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
-import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Definition57GlobalCollisionBound
+public import Boltzmann.HardSphere.Remark513Equation532FixedCountRawCountReduction
 
 /-!
 # Linear raw-carrier bounds for the residual class count
@@ -10,6 +12,8 @@ cluster bound over its actual particle fibers. The existing raw-count
 reduction then gives linear atom, edge, port and line bounds. This does not
 yet assert the class-cardinality estimate or its epsilon absorption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.Section5ActualSymmetricDensityRepresentative
-import Boltzmann.HardSphere.Section5ActualNextLayerScalars
-import Boltzmann.HardSphere.Section5ActualEmptyMarkedScalar
-import Boltzmann.HardSphere.Definition514Remark517CardinalityCumulant
-import Boltzmann.HardSphere.Section5ActualRawCumulantAESymmetry
+module
+
+public import Boltzmann.HardSphere.Section5ActualSymmetricDensityRepresentative
+public import Boltzmann.HardSphere.Section5ActualNextLayerScalars
+public import Boltzmann.HardSphere.Section5ActualEmptyMarkedScalar
+public import Boltzmann.HardSphere.Definition514Remark517CardinalityCumulant
+public import Boltzmann.HardSphere.Section5ActualRawCumulantAESymmetry
 
 /-!
 # The normalized representative of the actual next cumulant
@@ -13,6 +15,8 @@ construction. Identification with the original raw values requires the
 actual cross-carrier AE law; pointwise symmetry of this construction is
 not a substitute for that identification.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -35,8 +39,8 @@ private theorem canonicalRepresentative_symmetric (n : ℕ)
     canonicalRepresentative (ell := ell) two hd positive tau fA cumulant n (fun label => z (names label)) =
       canonicalRepresentative (ell := ell) two hd positive tau fA cumulant n z := by
   by_cases empty : n = 0
-  · simp only [canonicalRepresentative, if_pos empty]
-  · simp only [canonicalRepresentative, if_neg empty]
+  · simp only [canonicalRepresentative, ite_eq_left empty]
+  · simp only [canonicalRepresentative, ite_eq_right empty]
     exact symmetricDensityRepresentative_symmetric _ names z
 
 private def cardinalValue (n : ℕ) (z : Configuration d n) : ℝ :=
@@ -100,7 +104,7 @@ private theorem canonicalRepresentative_ae_eq (n : ℕ) :
     change actualNextLayerRawCumulant parameters ell two hd positive tau fA cumulant ∅ (chart z) = 1 at emptyOne
     rw [chartRead] at emptyOne
     exact (normalization.trans emptyOne).symm
-  · rw [canonicalRepresentative, if_neg empty]
+  · rw [canonicalRepresentative, ite_eq_right empty]
     exact symmetricDensityRepresentative_ae_eq _
       (ae_actualNextLayerRawCumulant_Icc_symmetric two hd positive tau fA cumulant
         ellPositive f0 finite factorL1 previousL1 n)

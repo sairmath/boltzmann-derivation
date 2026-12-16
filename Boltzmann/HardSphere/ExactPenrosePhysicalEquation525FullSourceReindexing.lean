@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalReconstruction
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherenceNaturality
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSums
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalReconstruction
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceCoherenceNaturality
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525ExtensionalSums
 
 /-!
 # Full source-operator reindexing in equation (5.25)
@@ -38,6 +40,8 @@ unconditionally, and it reaches the consumers through
 multiplier is still not claimed to be an intrinsic target-side construction
 of `AL(F)`.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualThreeKernelSource
-import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
+module
+
+public import Boltzmann.Estimates.Prop1217ActualThreeKernelSource
+public import Boltzmann.Molecule.Definition818ActualTerminalPrefixBoundary
 
 /-!
 # Genuine correlated complement kernel with the current terminal removed
@@ -14,6 +16,8 @@ The kernel is constructed from the real rest source and is S-finite. Its
 test formula is exact, with unchanged mass. No independent fixed-tail law
 or replacement of original fixed parameters is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -87,7 +91,7 @@ theorem q1217_actual_native_complement_kernel
     (measurable_definition73RestrictFixedPhase d data.incidence).comp measurable_fst
   have herase : Measurable erase := by
     refine hfixed.prodMk ?_
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro other
     exact (measurable_pi_apply other.val).comp hinputs
   have hpast : Measurable (fun context : Context =>
@@ -95,7 +99,7 @@ theorem q1217_actual_native_complement_kernel
           terminalEquivFin tree part < terminalEquivFin tree terminal} =>
         context.2 ⟨earlier.val,
           fun equal => (ne_of_lt earlier.property) (congrArg (terminalEquivFin tree) equal)⟩) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro earlier
     exact (measurable_pi_apply (⟨earlier.val,
       fun equal => (ne_of_lt earlier.property) (congrArg (terminalEquivFin tree) equal)⟩ :

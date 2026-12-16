@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532UpperDefinition511
 
 /-!
 # Outer upper-class summability criteria for equation (5.32)
@@ -16,6 +18,8 @@ No declaration here inhabits an outer class envelope.  In particular,
 different grand-canonical particle-tail `n`-series from Definition 4.8; it
 does not supply summability over `Definition511FError` classes.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

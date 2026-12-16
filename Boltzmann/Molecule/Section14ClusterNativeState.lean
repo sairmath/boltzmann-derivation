@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14RootClusterDegrees
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+module
+
+public import Boltzmann.Molecule.Section14RootClusterDegrees
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedComponents
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
 
 /-!
 # The actual standalone Choice 2 free piece has one degree-three atom
@@ -10,6 +12,8 @@ then cut the assigned cluster piece as free. Compose the existing atom
 decoders and degree laws for these exact two outputs. The unique joining
 O-atom has degree three and every other native atom is C of degree four.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

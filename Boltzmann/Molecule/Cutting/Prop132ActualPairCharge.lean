@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop132ActualCrossingDegree
-import Boltzmann.Molecule.Cutting.Prop132LowerPairTrigger
+module
+
+public import Boltzmann.Molecule.Cutting.Prop132ActualCrossingDegree
+public import Boltzmann.Molecule.Cutting.Prop132LowerPairTrigger
 
 /-!
 # The original 2CONNUP pair charge on the same actual phase
@@ -9,6 +11,8 @@ other segment is already broken, forces 33A at its actual upper cutting
 step unless that step produces Four. Both selected degrees and all local
 geometry are derived from the same canonical input and literal trace.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

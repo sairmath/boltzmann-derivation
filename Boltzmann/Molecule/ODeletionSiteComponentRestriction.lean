@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # An actual selected O-deletion site in a component restriction
@@ -21,6 +23,8 @@ target, and it neither adds splice admissibility nor asserts the full
 surgery/restriction square. The restriction remains one complete union,
 with its existing exact internal initial-link carrier unchanged.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

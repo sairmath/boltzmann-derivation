@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedSeparationFinite
-import Boltzmann.HardSphere.Proposition45
-import Boltzmann.HardSphere.ExtendedPairSeparationAE
+module
+
+public import Boltzmann.HardSphere.ExtendedSeparationFinite
+public import Boltzmann.HardSphere.Proposition45
+public import Boltzmann.HardSphere.ExtendedPairSeparationAE
 
 /-!
 # Remark 4.2 on the regular extended trajectories
@@ -26,6 +28,8 @@ The earlier finite-horizon and original-set pointwise lemmas with matching
 contact hypotheses remain as sufficient conditional results for compatibility.
 Their hypotheses are not used by the strengthened AE conclusions below.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

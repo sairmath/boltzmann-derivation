@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
-import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
+public import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 /-!
 # Genuine geometric boundary laws on actual original mixed histories
@@ -10,6 +12,8 @@ original mixed trajectory. Terminal rejection needs no future-germ
 comparison. The empty-past reverse law uses strict interior queries when
 transporting actual collision germs back to the original path.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

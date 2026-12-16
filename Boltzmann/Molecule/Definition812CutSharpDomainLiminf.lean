@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SharpDomainLiminf
-import Boltzmann.Molecule.Definition812CutProfileOrderedIntegral
+module
+
+public import Boltzmann.Molecule.Definition73SharpDomainLiminf
+public import Boltzmann.Molecule.Definition812CutProfileOrderedIntegral
 
 /-!
 # Sharp-domain lower bounds for actual canonical cut approximants
@@ -25,6 +27,8 @@ composition, general O-segment surgery, unrestricted Delta, Proposition
 8.14, Sections 1--8 or Theorem 1 closure is asserted. Existing epsilon
 normalizations are unchanged. See docs/SHARP_DOMAIN_LIMINF_C546.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

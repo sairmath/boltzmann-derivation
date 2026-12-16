@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73RegularContactSupport
-import Boltzmann.Molecule.LineTraversalAtomOrder
+module
+
+public import Boltzmann.Molecule.Definition73RegularContactSupport
+public import Boltzmann.Molecule.LineTraversalAtomOrder
 
 /-!
 # Literal free-transport paths along original particle-line traversals
@@ -21,6 +23,8 @@ yet an assembled particle configuration or topological reduction. Empty
 lines remain a separate singleton-edge case. No time-domain, measure,
 physical-indicator or Proposition 7.5 claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ theorem definition73PhasePath_of_le {incoming top : M.Edge} {start : M.Atom}
     (hquery : query ≤ times start) :
     walk.definition73PhasePath phases times query =
       Kinetic.freeTransport query (phases incoming) := by
-  cases walk <;> simp only [definition73PhasePath, if_pos hquery]
+  cases walk <;> simp only [definition73PhasePath, ite_eq_left hquery]
 
 /-- Before the next actual parent event, the outgoing head edge is read
 literally. No contact equation is needed for this exact local path reader. -/
@@ -85,7 +89,7 @@ theorem definition73PhasePath_right_germ {incoming top : M.Edge} {start : M.Atom
   | finish serial =>
       filter_upwards [self_mem_nhdsWithin] with query hquery
       change times _ < query at hquery
-      simp only [definition73PhasePath, headUpperEdge, if_neg (not_le_of_gt hquery)]
+      simp only [definition73PhasePath, headUpperEdge, ite_eq_right (not_le_of_gt hquery)]
   | @step incoming bond top child parent serial parentVia rest =>
       have hbefore := horder parent start ⟨bond, parentVia⟩
       filter_upwards [self_mem_nhdsWithin,
@@ -93,7 +97,7 @@ theorem definition73PhasePath_right_germ {incoming top : M.Edge} {start : M.Atom
           (Iio_mem_nhds hbefore)] with query hquery hparent
       change times start < query at hquery
       change query < times parent at hparent
-      simp only [definition73PhasePath, headUpperEdge, if_neg (not_le_of_gt hquery)]
+      simp only [definition73PhasePath, headUpperEdge, ite_eq_right (not_le_of_gt hquery)]
       exact rest.definition73PhasePath_of_le phases times hparent.le
 
 /-- The genuine outgoing phase limit on the literal real event clock. -/
@@ -197,8 +201,8 @@ theorem continuous_position_definition73PhasePath_of_regular
       apply hglued.congr
       intro query
       by_cases hquery : query ≤ state.2 atom
-      · simp only [definition73PhasePath, id_eq, if_pos hquery]
-      · simp only [definition73PhasePath, id_eq, if_neg hquery]
+      · simp only [definition73PhasePath, id_eq, ite_eq_left hquery]
+      · simp only [definition73PhasePath, id_eq, ite_eq_right hquery]
   | @step incoming bond top child parent serial parentVia rest ih =>
       have hjoin := position_join_of_regular_serial hpath (presentations child)
         epsilon state (hC child) (hregular child) serial
@@ -217,8 +221,8 @@ theorem continuous_position_definition73PhasePath_of_regular
       apply hglued.congr
       intro query
       by_cases hquery : query ≤ state.2 child
-      · simp only [definition73PhasePath, id_eq, if_pos hquery]
-      · simp only [definition73PhasePath, id_eq, if_neg hquery]
+      · simp only [definition73PhasePath, id_eq, ite_eq_left hquery]
+      · simp only [definition73PhasePath, id_eq, ite_eq_right hquery]
 
 /-- Literal restriction to physical nonnegative time reads the same incoming
 edge and the same real event time; no truncation or clock shift is applied. -/

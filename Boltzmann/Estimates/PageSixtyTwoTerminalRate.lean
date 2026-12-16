@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwo
+module
+
+public import Boltzmann.Estimates.MaxwellianDensity
+public import Boltzmann.Estimates.PageSixtyTwo
 
 /-!
 # The page-62 terminal Step-3 and Step-5 rate boundaries
@@ -14,6 +16,8 @@ bound these explicit terms by a specified power of `epsilon`.  Accordingly,
 this module exposes those terminal comparisons as hypotheses; it does not
 construct them from the qualitative parameter hierarchy.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

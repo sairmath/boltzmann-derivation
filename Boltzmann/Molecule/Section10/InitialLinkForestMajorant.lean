@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section10.InitialLinkTreeMajorant
-import Boltzmann.Molecule.Section10.InitialLinkComponentAssembly
+module
+
+public import Boltzmann.Molecule.Section10.InitialLinkTreeMajorant
+public import Boltzmann.Molecule.Section10.InitialLinkComponentAssembly
 
 /-!
 # Proposition 10.1 on the entire original initial-link forest
@@ -18,6 +20,8 @@ result derives that condition from any fixed logarithmic support bound.
 No endpoint-preserving equivalence between old and new edge carriers, target
 normalization, or Proposition 7.2 counting assertion is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -129,7 +133,7 @@ theorem exists_initialLinkForest_majorant
   change (∏ c : graph.Component, ∏ edge : graph.ComponentEdge c, _) ≤
     ∏ pair ∈ (initialLinkComponentReplacement graph family).pairs, contribution pair
   rw [newProduct]
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro c _
     exact Finset.prod_nonneg (fun edge _ => (initialLinkDistanceFactor_pos _ positive).le)
   · intro c _

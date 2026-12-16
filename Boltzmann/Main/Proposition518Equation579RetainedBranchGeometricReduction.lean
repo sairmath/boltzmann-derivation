@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeExactClauseCSource
-import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeExactClauseCSource
+public import Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer
 
 /-!
 # Retained-branch geometric reduction for equation (5.79)
@@ -34,6 +36,8 @@ preservation for the supplied source maps nor surjectivity onto all paper
 forests.  It does not prove the full equation (5.82), Proposition 5.18, an
 epsilon-decaying rate, or Theorem 1.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 
@@ -275,7 +279,7 @@ private theorem initialLinkFactor_le_one
     (z : Boltzmann.Configuration d molecule.incidence.lineCount) :
     initialLinkFactor wellFormed labels boundary epsilon z ≤ 1 := by
   unfold initialLinkFactor
-  apply Finset.prod_le_one
+  apply Finset.prod_le_one₀
   · intro link _
     exact (initialLinkDistanceFactor_pos (boundary link) hepsilon).le
   · intro link _

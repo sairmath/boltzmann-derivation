@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
+module
+
+public import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
 
 /-!
 # Factorization of localized partial-dynamics blocks
@@ -17,6 +19,8 @@ no two-order Fubini witness, is needed for this factorization.  The input list
 is required to be duplicate-free so that a component multiplier is never
 moved through its own flow.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

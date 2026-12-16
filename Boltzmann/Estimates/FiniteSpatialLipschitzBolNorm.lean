@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.BolLocalSupSpatialBridge
-import Mathlib.Topology.MetricSpace.Lipschitz
+module
+
+public import Boltzmann.Estimates.BolLocalSupSpatialBridge
+public import Mathlib.Topology.MetricSpace.Lipschitz
 
 /-!
 # Exact ordinary Bol norm representation for a finite spatial Lipschitz density
@@ -15,6 +17,8 @@ version, through the existing explicit closed-cell representation bridge.
 This does not identify the norm of two merely phase-a.e.-equal densities,
 replace the ordinary norm by phase essSup, or prove norm finiteness.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5ExceptionalTerminalWholeGeometricSupport
-import Boltzmann.HardSphere.Section5GeometricOperatorProductBound
-import Boltzmann.HardSphere.Section5SourcePieceForestIntegral
-import Boltzmann.HardSphere.Section5FullSourceDeletion
+module
+
+public import Boltzmann.HardSphere.Section5ExceptionalTerminalWholeGeometricSupport
+public import Boltzmann.HardSphere.Section5GeometricOperatorProductBound
+public import Boltzmann.HardSphere.Section5SourcePieceForestIntegral
+public import Boltzmann.HardSphere.Section5FullSourceDeletion
 
 /-!
 # The original positive-integral majorant for an exceptional terminal
@@ -14,6 +16,8 @@ powers. Its whole absolute-Q majorant retains every original initial link.
 No terminal regular qualification, reverse support or finite-integral
 premise is introduced. The original outer source sum remains separate.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section15StructuralEngine.Section5ExceptionalTerminalPositiveIntegral
@@ -264,7 +268,7 @@ theorem geometricSourcePiece_literalForest_positive_majorant
           (assembleMoleculeConfiguration labels (root, nonroot)))) ≤
       geometricUnsignedIntegral globalDeleted labels (by exact Nat.le_refl 1)
         hd positive tau fA globalBoundary root := by
-    simpa only [unsigned, sheared, geometricUnsignedIntegral] using ordered
+    simpa only [structural, unsigned, sheared, geometricUnsignedIntegral] using ordered
   rw [← inputs] at result
   have prefactor :
       (∏ piece : PositiveCumulantLayerIndex ell.1,

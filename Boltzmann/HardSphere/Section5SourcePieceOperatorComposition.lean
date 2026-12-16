@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5SourcePieceOperators
-import Boltzmann.HardSphere.Section5SourcePieceRawFiberTransport
+module
+
+public import Boltzmann.HardSphere.Section5SourcePieceOperators
+public import Boltzmann.HardSphere.Section5SourcePieceRawFiberTransport
 
 /-!
 # Ordered original source-piece operators and the actual lifespan shears
@@ -9,6 +11,8 @@ arbitrary real inputs. Each indicator is evaluated at its actual prefix
 input. The original whole-support comparison then gives equation (5.92)
 on one output conull set before all input densities.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -160,7 +164,7 @@ private theorem operatorPrefix_eq_rawTransport {X : Type*} {total : ℕ} (flows 
       (supportPrefix flows supports initialChart 0 (by omega)).indicator (density ∘ initialChart) initial.1
     have supportEq : supportPrefix flows supports initialChart 0 (by omega) = univ := by
       ext initial
-      simp only [supportPrefix, mem_setOf_eq, IsEmpty.forall_iff, mem_univ]
+      simp only [supportPrefix, mem_ofPred_eq, IsEmpty.forall_iff, mem_univ]
     rw [supportEq]
     simp only [indicator_univ, Function.comp_apply]
     symm

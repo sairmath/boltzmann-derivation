@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop97QualifiedGainLedger
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssembly
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop97QualifiedGainLedger
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop97ActualLeafPhaseWordAssemblySourceClauses
 
 /-!
 # Execute the supplied whole-start Runs on the same original leaf cells
@@ -17,6 +19,8 @@ restriction. Its output is the recorded pieces followed by the literal
 optional remainder. Legality supplies the original once-gain ledger. No
 classification of that remainder or terminal gain estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

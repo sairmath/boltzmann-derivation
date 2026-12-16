@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.ComponentRestrictionContactCovariance
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
-import Boltzmann.Molecule.Definition73AssembledClockCovariance
-import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionContactCovariance
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+public import Boltzmann.Molecule.Definition73AssembledClockCovariance
+public import Boltzmann.Molecule.Definition73ConstructedReductionInitialCoordinates
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 
 /-!
 # Actual associated histories under complete component restriction
@@ -19,6 +21,8 @@ reduction from the original state's regular contacts and strict clocks.
 No target trajectory, support equality or target regularity is assumed.
 Selecting the components of a particular source piece remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition812CutStarCarrier
+module
+
+public import Boltzmann.Molecule.Definition812CutStarCarrier
 
 /-!
 # Exact ordinary-cut integration carriers and variable volumes
@@ -18,6 +20,8 @@ volume is not the singular contact distribution. No full operator Fubini,
 whole-time-domain factorization, physical acceptance or Proposition 8.14
 closure is asserted. See docs/CUT_INTEGRATION_CARRIERS_C540.md.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -70,7 +74,7 @@ integrated block,with the original fixed block held fixed. -/
 theorem measurable_toyCutFixedPhaseReader (d : ℕ)
     (fixed : Definition73FixedPhaseConfiguration d M) :
     Measurable (M.toyCutFixedPhaseReader A d fixed) := by
-  apply measurable_pi_lambda
+  apply Measurable.of_eval
   intro edge
   exact (measurable_pi_apply _).comp (measurable_definition73GlueFixedPhase d M fixed)
 

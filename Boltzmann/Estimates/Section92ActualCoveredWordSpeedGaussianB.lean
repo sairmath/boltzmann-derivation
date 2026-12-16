@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
-import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
-import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtomsB
-import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeedB
-import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredWordSpeedGaussian
+public import Boltzmann.Estimates.Section92ActualCoveredWordGaussianAmplitudeB
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordB
+public import Boltzmann.Estimates.Section92ActualOriginalPrefixUnpaidSpeedAtomsB
+public import Boltzmann.Estimates.Section92ActualCanonicalOriginalHeadSpeedB
+public import Boltzmann.Estimates.MixedFixedRootCompositionThirtyThreeBCore
 
 /-!
 # One original speed budget in the actual weighted extended word
@@ -40,6 +42,8 @@ Nonclaims: no finite mass of the remaining CPS kernels, no high-velocity
 tail, no lattice summability beyond the original `lattice_modulation_spec`,
 no full word rate, and no `NoThirtyThreeB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -136,7 +140,7 @@ private theorem selected_flux_times_complement_speed {M : RawIncidence} {d : ℕ
         ENNReal.ofReal (∏ atom ∈ selected, originalSpeed presentations raw atom) := by
     calc
       _ ≤ ∏ atom ∈ selected, ENNReal.ofReal (originalSpeed presentations raw atom) :=
-        Finset.prod_le_prod' fun atom _ =>
+        Finset.prod_le_prod fun atom _ =>
           incomingFlux_le_originalSpeed presentations epsilon positive raw regular atom
       _ = _ := (ENNReal.ofReal_prod_of_nonneg
         (fun atom _ => zero_le_one.trans (originalSpeed_one presentations raw atom))).symm
@@ -188,7 +192,7 @@ private theorem remainingSpeed_oneB (output : PerLeafCore constants input)
     (noTwo : source.molecule.data.incidence.NoTwoOvSegments)
     (raw : Definition73AllEdgeRealAssociatedVariables d source.molecule.data.incidence) :
     1 ≤ remainingSpeedB p output leaf select noTwo raw :=
-  Finset.one_le_prod fun atom _ => originalSpeed_one input.presentations raw atom
+  Finset.one_le_prod₀ fun atom _ => originalSpeed_one input.presentations raw atom
 
 private theorem remainingSpeed_positiveB (output : PerLeafCore constants input)
     (leaf : Leaf output.word) (select : ℕ → Bool)
@@ -217,7 +221,7 @@ private theorem measurableSet_cappedSector
     MeasurableSet (cappedSector (input := input) p alpha Cv) := by
   have cap : MeasurableSet {raw : Definition73AllEdgeRealAssociatedVariables d
       source.molecule.data.incidence | ∀ edge, ‖(raw.1 edge).2‖ ≤ |Real.log p.epsilon| ^ Cv} := by
-    rw [Set.setOf_forall]
+    rw [Set.ofPred_forall]
     apply MeasurableSet.iInter
     intro edge
     apply measurableSet_le _ measurable_const
@@ -751,7 +755,7 @@ private theorem prefix_unpaid_speed_le_remainingB
       apply Finset.prod_congr rfl
       intro atom _
       exact congrArg (fun r : ℝ => 1 + r) (speeds atom)
-    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le subset
+    _ ≤ _ := Finset.prod_le_prod_of_subset_of_one_le₀ subset
       (fun atom _ => zero_le_one.trans (originalSpeed_one input.presentations raw atom))
       (fun atom _ _ => originalSpeed_one input.presentations raw atom)
 
@@ -785,7 +789,7 @@ private theorem sector_gaussian_actual_prefix_unpaid_boundB
           (prefix_unpaid_speed_le_remainingB p output leaf select noTwo choices orientations theta
             0 (Or.inl rfl) obs.2 graph)) _)
   · unfold sectorSpeedGaussianTestB
-    rw [if_neg (fun paid => graph paid.1)]
+    rw [ite_eq_right (fun paid => graph paid.1)]
     exact bot_le
 
 /-- The ZERO prefix of the actual extended build retains every future unpaid
@@ -1009,7 +1013,7 @@ private theorem sector_original_le_lattice_paid_testB
   · by_cases cap : obs.2 ∈ cappedSector (input := input) p alpha Cv
     · by_cases nonzero : coveredWeightedPlusPayload p hd two f0 finite input beta obs.2 ≠ 0
       · unfold sectorOriginalTestB sectorSpeedGaussianTestB
-        rw [if_pos graph, Set.indicator_of_mem cap, if_pos ⟨graph, cap, nonzero⟩]
+        rw [ite_eq_left graph, Set.indicator_of_mem cap, ite_eq_left ⟨graph, cap, nonzero⟩]
         have paid := selected_lattice_payload_times_remaining_le_reservedB p hd two f0 finite
           output leaf select noTwo choices orientations theta beta betaPositive q ell before
             highest T horizon Bq BqNonnegative solutionBound B gamma bOne gammaReserve alpha
@@ -1023,13 +1027,13 @@ private theorem sector_original_le_lattice_paid_testB
               ENNReal.ofReal (remainingSpeedB p output leaf select noTwo obs.2) := ratio
           _ = _ := by rw [ENNReal.div_eq_inv_mul, ENNReal.div_eq_inv_mul]; ac_rfl
       · unfold sectorOriginalTestB sectorSpeedGaussianTestB
-        rw [if_pos graph, Set.indicator_of_mem cap, not_ne_iff.mp nonzero, mul_zero]
+        rw [ite_eq_left graph, Set.indicator_of_mem cap, not_ne_iff.mp nonzero, mul_zero]
         exact bot_le
     · unfold sectorOriginalTestB
-      rw [if_pos graph, Set.indicator_of_notMem cap, mul_zero]
+      rw [ite_eq_left graph, Set.indicator_of_notMem cap, mul_zero]
       exact bot_le
   · unfold sectorOriginalTestB
-    rw [if_neg graph, mul_zero]
+    rw [ite_eq_right graph, mul_zero]
     exact bot_le
 
 /-- The SAME complete original speed and projected-clock producer pays
@@ -1115,7 +1119,7 @@ theorem exists_sector_word_lattice_radius_speed_gaussian_paymentB
       {obs | ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge}
     have measurableSector : MeasurableSet sector := by
       dsimp only [sector]
-      rw [Set.setOf_forall]
+      rw [Set.ofPred_forall]
       apply MeasurableSet.iInter
       intro edge
       apply measurableSet_le _ measurable_const
@@ -1145,12 +1149,12 @@ theorem exists_sector_word_lattice_radius_speed_gaussian_paymentB
         if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
           original obs else 0 := by
       funext obs
-      simp only [Set.indicator_apply, sector, Set.mem_setOf_eq]
+      simp only [Set.indicator_apply, sector, Set.mem_ofPred_eq]
     have gaussianEq : sector.indicator gaussian = fun obs =>
         if ∀ edge : ↥source.molecule.data.incidence.endEdges, ‖(obs.2.1 edge.1).2‖ ≤ X edge then
           gaussian obs else 0 := by
       funext obs
-      simp only [Set.indicator_apply, sector, Set.mem_setOf_eq]
+      simp only [Set.indicator_apply, sector, Set.mem_ofPred_eq]
     rw [originalEq, gaussianEq] at pairing
     exact pairing
 

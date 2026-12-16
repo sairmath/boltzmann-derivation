@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73ClosedHistoryAtomDecoding
+module
+
+public import Boltzmann.Molecule.Definition73ClosedHistoryAtomDecoding
 
 /-!
 # The literal retained atom clocks are determined by the incoming history
@@ -15,6 +17,8 @@ and future atoms are not identified. No future agreement, terminal exclusion,
 fullness, dimension bound, oracle, candidate or supplied matching is assumed.
 The original lowest-layer-one hypothesis derives nonnegative retained times.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

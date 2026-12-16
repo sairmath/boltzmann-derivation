@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73ReverseContactSupport
-import Boltzmann.Molecule.Definition73BackwardPrefixReadback
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.Definition73ReverseContactSupport
+public import Boltzmann.Molecule.Definition73BackwardPrefixReadback
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Every actual reverse live step satisfies its original forward contact law
@@ -21,6 +23,8 @@ fiber, external-volume exceptional set, or probability normalization is
 assumed. These are local support inputs for the backward-prefix induction,
 not a claim that its entire history or the fixed-end operator is closed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

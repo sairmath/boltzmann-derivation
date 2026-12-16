@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessRigidity
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessRigidity
 
 /-!
 # Proposition 5.12 / Equation (5.37): tail-residual faithfulness
@@ -18,6 +20,8 @@ nonconstant Remark 5.13 orbit with a cardinality-only transport.  The rooted
 component hypothesis is essential: normalized labels alone do not rule out
 permutations of disconnected nonroot components.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

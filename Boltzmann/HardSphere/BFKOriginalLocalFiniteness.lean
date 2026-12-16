@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalLocalGap
-import Mathlib.Topology.Instances.NNReal.Lemmas
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+public import Mathlib.Topology.Instances.NNReal.Lemmas
 
 /-!
 # Local finiteness forced by the literal original trajectory laws
@@ -15,6 +17,8 @@ No-simultaneity is needed only for the final passage to the exactly-two
 collision law and the numerical BFK bound. The actual original collision
 carrier and the incoming value at time zero are retained throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,7 +114,7 @@ theorem OriginalHardSphereTrajectory.isClosed_originalCollisionTimes
       ⋃ i : Fin N, ⋃ j : Fin N,
         {t : ℝ≥0 | i ≠ j ∧ dist (γ t i).1 (γ t j).1 = ε} := by
     ext t
-    simp only [Set.mem_iUnion, Set.mem_setOf_eq]
+    simp only [Set.mem_iUnion, Set.mem_ofPred_eq]
     exact original.originalCollisionAt_iff_exists_dist_eq hε
   rw [carrier]
   apply isClosed_iUnion_of_finite

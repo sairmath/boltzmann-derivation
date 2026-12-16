@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PrescribedReplayRawTransfer
-import Boltzmann.HardSphere.ModifiedAEConditionalRawLIntegral
+module
+
+public import Boltzmann.HardSphere.Section5PrescribedReplayRawTransfer
+public import Boltzmann.HardSphere.ModifiedAEConditionalRawLIntegral
 
 /-!
 # Nonnegative extended transfer for the same actual Chapter-5 replay
@@ -9,6 +11,8 @@ exact regular-to-AE adapter supply the nonnegative raw-transfer law.
 This interface allows null-measurable molecular supports and weights of
 infinite mass, without an additional integrability hypothesis.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

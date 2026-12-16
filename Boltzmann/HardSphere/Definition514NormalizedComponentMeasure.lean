@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514SingleComponentExactT
-import Boltzmann.HardSphere.Definition514ComponentProductMeasure
+module
+
+public import Boltzmann.HardSphere.Definition514SingleComponentExactT
+public import Boltzmann.HardSphere.Definition514ComponentProductMeasure
 
 /-!
 # Product measure on the normalized Definition-5.7 T components
@@ -17,6 +19,8 @@ the required inverse-swap formula.  This file asserts no Penrose-operator
 locality, integral factorization of a product integrand, (5.58), (5.61), or
 Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

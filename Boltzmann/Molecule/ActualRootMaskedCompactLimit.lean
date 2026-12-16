@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.OriginalTerminalMaskedProfileSourceLimit
+module
+
+public import Boltzmann.Molecule.OriginalTerminalMaskedProfileSourceLimit
 
 /-!
 # The original compact common limit on the actual ROOT source
@@ -18,6 +20,8 @@ sides by the same original associated epsilon factor. No singular native
 composition, discontinuous-test convergence or full P8.18 is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

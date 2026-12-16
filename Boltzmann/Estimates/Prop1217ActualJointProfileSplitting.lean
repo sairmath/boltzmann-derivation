@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualFarProfileCost
-import Boltzmann.Estimates.Prop1217ActualGoodProfileSplitting
-import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFarProfileCost
+public import Boltzmann.Estimates.Prop1217ActualGoodProfileSplitting
+public import Boltzmann.Estimates.Prop1217ActualOutputStateMeasurability
 
 /-!
 # Actual good/far profiles on the original source domain
@@ -12,6 +14,8 @@ on original phases and clocks. Its explicit cost is at most
 good count and far identities while keeping the SAME physical output and
 cut history. Uniform existential goodness witnesses remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

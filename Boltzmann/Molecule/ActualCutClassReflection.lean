@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutPhaseReader
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
 
 /-!
 # Original class of every actual cut coordinate
@@ -15,6 +17,8 @@ phase evaluation is exactly the existing actual generalCutPhaseReader.
 This supplies label compatibility for deeper anchor propagation, not a
 measure identity, arbitrary conditional kernel, or complete P8.18 closure.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSeparation
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSeparation
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
 
 /-!
 # Actual current-state ov-properness after SELECT
@@ -25,6 +27,8 @@ and component isolation reduce to the existing one-mark component bound.
 The final source consumes the same previously produced G and n exactly
 once. The maximal-segment charge of Proposition 13.11(2) remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -139,7 +143,7 @@ theorem p1218_selectOutput_proper
         invariant.lowerForest invariant.noReverse hH family terminal hx
       have boundary : x ∈ M.proposition1218StageTwoOvBoundary U.state H C := by
         by_contra absent
-        rw [if_neg absent, Nat.add_zero] at law
+        rw [ite_eq_right absent, Nat.add_zero] at law
         change M.degreeIn S x = M.degreeIn U.state x at law
         omega
       obtain ⟨_, a, haC, adjacent⟩ := (p1218_mem_stageTwoOvBoundary U.state H C x).mp boundary

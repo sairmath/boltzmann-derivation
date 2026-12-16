@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderIncomingScatteringRealization
+module
+
+public import Boltzmann.HardSphere.AlexanderIncomingScatteringRealization
 
 /-!
 # Closed null exceptional set in the literal ambient phase space
@@ -8,6 +10,8 @@ proved AE nonsimultaneous quotient coverage therefore lands in exactly the
 raw regular set defined by the closed exceptional set, not an AE substitute.
 Containment in nonoverlap then promotes restricted nullity to ambient nullity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

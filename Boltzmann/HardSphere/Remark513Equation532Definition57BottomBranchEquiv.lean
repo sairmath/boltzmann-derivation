@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Remark513Equation532Definition57CAtomRecollisionReduction
+module
+
+public import Boltzmann.HardSphere.Remark513Equation532Definition57CAtomRecollisionReduction
 
 /-!
 # Literal bottom-branch equivalence for the Definition-5.7 cluster bound
@@ -16,6 +18,8 @@ remain distinct.  The equivalence closes the conditional incidence reduction
 and proves the per-cluster C-atom bound used toward Remark 5.13, equation
 (5.32), without adding a new premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

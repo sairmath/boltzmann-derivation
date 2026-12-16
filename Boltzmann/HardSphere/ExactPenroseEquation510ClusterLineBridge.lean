@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510DeletionChainNaturality
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510DeletionChainNaturality
 
 /-!
 # The source-quotient line equivalence of the canonical reconstruction
@@ -15,6 +17,8 @@ of the interface holds definitionally.
 
 Everything except the named transport law is proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

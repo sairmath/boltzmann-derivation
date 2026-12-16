@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73OriginalEdgeAnchor
+module
+
+public import Boltzmann.Molecule.Definition73OriginalEdgeAnchor
 
 /-!
 # Native-null phase sets at a literal original edge
@@ -16,6 +18,8 @@ an ambient almost-everywhere statement to a singular source is used. These
 are one-edge nullity statements, not a fixed-fiber formula or a result about
 relative-position or relative-velocity boundaries on two selected edges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

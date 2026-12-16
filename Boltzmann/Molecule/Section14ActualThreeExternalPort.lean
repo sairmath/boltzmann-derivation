@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section14ActualFixedThreePhase
-import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
-import Boltzmann.Molecule.Cutting.Prop125Choice3
+module
+
+public import Boltzmann.Molecule.Section14ActualFixedThreePhase
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+public import Boltzmann.Molecule.Cutting.Prop125Choice3
 
 /-!
 # The original external Three witness is legal after the actual fixed cut
@@ -11,6 +13,8 @@ reverses. A different original free port, nonserial with the fixed port at
 O-atoms, therefore stays different and nonserial with the actual fixed
 port. This is the external-edge exclusion used by Section 14's near gain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

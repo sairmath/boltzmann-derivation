@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
+module
+
+public import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
 
 /-!
 # Exact uniqueness of literal equation-(5.71) forest summands
@@ -13,6 +15,8 @@ one realizing forest on a fixed H0. Finiteness concerns only these literal
 forest summands on fixed H0, not molecule representatives or root fibers.
 No forest or realization existence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

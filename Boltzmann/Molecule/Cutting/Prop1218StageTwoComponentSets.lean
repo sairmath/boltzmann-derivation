@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoComponentIsolation
 
 /-!
 # Actual lower component sets under cuts in one original component
@@ -14,6 +16,8 @@ C. These two finite collections are disjoint, giving a balanced component
 count without natural-number subtraction. No forest, boundary bijection,
 marked-component count, or detached molecule is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

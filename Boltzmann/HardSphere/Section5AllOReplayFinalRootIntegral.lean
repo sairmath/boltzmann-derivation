@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5AllOReplayReduction
-import Boltzmann.Molecule.ActualReductionSupportTransferIntegral
-import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
+module
+
+public import Boltzmann.HardSphere.Section5AllOReplayReduction
+public import Boltzmann.Molecule.ActualReductionSupportTransferIntegral
+public import Boltzmann.Molecule.AssociatedIntegralRootNonrootFubini
 
 /-!
 # Actual all-O replay transport and its FINAL root marginal
@@ -18,6 +20,8 @@ root marginal is L1-bounded by the original support-restricted input norm.
 The signed integral and absolute-density integral are separately retained.
 No initial-root split is substituted, and no every-fixed-root claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

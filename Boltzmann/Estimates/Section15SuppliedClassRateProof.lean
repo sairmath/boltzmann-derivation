@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section15SuppliedClassRateClassBound
-import Boltzmann.Estimates.Section15ExportDownStatement
+module
+
+public import Boltzmann.Estimates.Section15SuppliedClassRateClassBound
+public import Boltzmann.Estimates.Section15ExportDownStatement
 
 /-!
 # Section 15: the per-class rate on the supplied truncation classes (proof)
@@ -36,6 +38,8 @@ exported DOWN statement `Section15QuantitativeTreeAssembly.downBranchExportedSta
 
 Proposition 6.3 itself is assembled elsewhere (the (6.5) assembly consumes this rate).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

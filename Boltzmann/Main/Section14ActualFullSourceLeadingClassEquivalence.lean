@@ -1,7 +1,9 @@
-import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
-import Boltzmann.Molecule.Section14RootBoundaryIso
-import Boltzmann.Molecule.Section14TreeClassEmbedding
-import Boltzmann.Molecule.Definition71IsomorphismInvariance
+module
+
+public import Boltzmann.Main.Section14ActualLeadingFullSourceBridge
+public import Boltzmann.Molecule.Section14RootBoundaryIso
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
+public import Boltzmann.Molecule.Definition71IsomorphismInvariance
 
 /-!
 # Original full-source leading classes and fixed-root leading classes
@@ -20,6 +22,8 @@ never identified with an edge-form-preserving DataIso.
 This supplies the actual class reindexing needed by the regular leading
 paper sum. It does not assert regular-value equality or a rate budget.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -176,7 +180,7 @@ private def formAt (data : MoleculeData) (index : ℕ) : EdgeForm :=
 private theorem formAt_read (data : MoleculeData) (edge : data.incidence.Edge) :
     formAt data edge.val.val = data.incidence.edgeForm edge := by
   unfold formAt
-  rw [dif_pos edge.val.isLt]
+  rw [dite_eq_left edge.val.isLt]
   rfl
 
 private theorem noLink_false (raw : RawIncidence) (noLinks : raw.linkCount = 0)
@@ -247,9 +251,9 @@ private theorem boundary_free_form_core (M : LabeledMolecule)
   simp only [Finset.mem_singleton]
   by_cases same : edge = (M.wellFormed.lineEndWellFormed.topEndOf
       (M.section14RootLine root)).val
-  · rw [if_pos same]
+  · rw [ite_eq_left same]
     exact ((fixedRootEnd edge).mpr same).symm
-  · rw [if_neg same]
+  · rw [ite_eq_right same]
     cases form : M.data.incidence.edgeForm edge with
     | bond => rfl
     | emptyEnd => rfl

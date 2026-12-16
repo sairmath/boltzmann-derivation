@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualFullIndexedPositionPairLogGain
-import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
+module
+
+public import Boltzmann.Estimates.ActualFullIndexedPositionPairLogGain
+public import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
 
 /-!
 # Original full-source weighted position-pair gain
@@ -28,6 +30,8 @@ at least two. No retained-fixed orientation, ambient essential-supremum
 transfer, unrestricted Delta, complete Proposition 9.2/9.7 or Section 6
 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

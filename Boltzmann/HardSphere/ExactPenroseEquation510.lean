@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenroseClusters
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.OCreationDeletedClusters
+module
+
+public import Boltzmann.HardSphere.ExactPenroseClusters
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.OCreationDeletedClusters
 
 /-!
 # Certified semantic boundary for equation (5.10)
@@ -51,6 +53,8 @@ isomorphism of the iterated all-O deletion and component extraction, so the
 boundary-relative indicator below is not claimed to be a canonical function
 of `M` alone.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

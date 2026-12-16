@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualSelectedSpineAllEndGaussian
-import Boltzmann.Estimates.ActualEndDyadicGaussian
+module
+
+public import Boltzmann.Estimates.ActualSelectedSpineAllEndGaussian
+public import Boltzmann.Estimates.ActualEndDyadicGaussian
 
 /-!
 # Dyadic localization for the actual finite selected spine
@@ -17,6 +19,8 @@ not equality with a rounded finite logarithmic cap. No source-AE angular
 transfer, trace linearity package, singleton V/T/domain or general
 (9.66)/P9.9/P8.18 closure is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -49,7 +53,7 @@ private def localized {d : ℕ} (M : RawIncidence) (gamma : ℝ)
 
 private theorem measurable_dyadicDomain {d : ℕ} (M : RawIncidence)
     (n : ↥M.endEdges → ℕ) : MeasurableSet (dyadicDomain (d := d) M n) := by
-  simp only [dyadicDomain, setOf_forall]
+  simp only [dyadicDomain, ofPred_forall]
   apply MeasurableSet.iInter
   intro edge
   exact measurableSet_le

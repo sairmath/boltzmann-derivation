@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
-import Boltzmann.Estimates.Prop1215ActualOrderedRegionReaders
-import Boltzmann.Estimates.Prop1215ActualPartitionOrder
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
+public import Boltzmann.Estimates.Prop1215ActualOrderedRegionReaders
+public import Boltzmann.Estimates.Prop1215ActualPartitionOrder
 
 /-!
 # Original weak counts control the same actual band and surviving lower set
@@ -12,6 +14,8 @@ literal terminal lower set and every retained subset lie in that same V.
 Monotonicity therefore pays their count with the original physical count,
 without a native weak-count or remaining-alternative oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

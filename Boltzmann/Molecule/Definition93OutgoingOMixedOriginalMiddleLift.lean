@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
-import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
+public import Boltzmann.Molecule.Definition93OrientedTwoAtomFixedEnds
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition75HeadBoundaryInvariance
 
 /-!
 # Literal original intermediate lift with a mixed-fixed phase pair
@@ -24,6 +26,8 @@ original mixed fixed-end shape; no agreement of its bottom0 with z1 is
 assumed or inferred on arbitrary free states. This is a pointwise state
 identity only, with no contact, radius, kind, source or AE premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderCMoleculeComponentRecollision
-import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
-import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
+module
+
+public import Boltzmann.HardSphere.AlexanderCMoleculeComponentRecollision
+public import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
+public import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 
 /-!
 # The source exact-cluster recollision number as collision Euler excess
@@ -18,6 +20,8 @@ count is substituted for an atom count, and no carrier is constructed from
 equality of cardinalities. The C-only and molecule well-formedness hypotheses
 remain explicit; no physical trajectory or truncation bound is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

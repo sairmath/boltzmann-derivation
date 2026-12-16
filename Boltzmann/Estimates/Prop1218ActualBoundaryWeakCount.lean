@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1215ActualOrderedRegionReaders
-import Boltzmann.Estimates.Prop1215ActualLowerSourceComponents
-import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
+module
+
+public import Boltzmann.Estimates.Prop1215ActualOrderedRegionReaders
+public import Boltzmann.Estimates.Prop1215ActualLowerSourceComponents
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
 
 /-!
 # The actual boundary survivor has no more weak degeneracies than original V
@@ -11,6 +13,8 @@ to this original V because the isolated selection has been removed. Actual
 convex physical transport creates no new weak atoms or pairs. Monotonicity
 then bounds the same cleanup lower carrier by original V, under the SAME D.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

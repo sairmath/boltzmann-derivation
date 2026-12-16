@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualPaperWeightIntegrability
-import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
+module
+
+public import Boltzmann.HardSphere.Section5ActualPaperWeightIntegrability
+public import Boltzmann.HardSphere.Section5RetainedCanonicalOperator
 
 /-!
 # Actual complete Penrose input multipliers are integrable
@@ -10,6 +12,8 @@ measurable. This gives every original finite AL/AL-prime product and the
 complete signed retained input weight, without assuming input measurability.
 No output-transfer integrability is asserted in this module.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -34,8 +38,7 @@ theorem aemeasurable_actualPossibleOverlapNoninteractionFactor
     AEMeasurable (fun _ : Definition51FullConfiguration d N => (1 : ℝ)) volume).sub indicator using 1
   funext initial
   simp only [possibleOverlapNoninteractionFactor, PossibleOverlapInteraction,
-    definition57PropositionIndicator, Set.indicator_apply, Set.mem_setOf_eq, Pi.sub_apply]
-  rfl
+    definition57PropositionIndicator, Set.indicator_apply, Set.mem_ofPred_eq, Pi.sub_apply]
 
 /-- Every finite original AL or AL-prime carrier gives an AE measurable
 product of its actual noninteraction factors. -/

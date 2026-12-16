@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NativeTerminalPositionMarginal
-import Mathlib.Data.ENNReal.Inv
+module
+
+public import Boltzmann.Molecule.NativeTerminalPositionMarginal
+public import Mathlib.Data.ENNReal.Inv
 
 /-!
 # The actual weighted terminal-position gain on the native branch
@@ -24,6 +26,8 @@ This is an ordinary native-volume bound. The original full source,
 scalar-flux/window integrations and four disjoint hemisphere branches
 remain separate; no physical fixed-boundary fiber law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

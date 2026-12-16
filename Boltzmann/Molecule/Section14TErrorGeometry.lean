@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ExactDefinition320TError
-import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Molecule.Section14RegularizedPairCount
-import Boltzmann.Molecule.Section14TreeClassEmbedding
+module
+
+public import Boltzmann.Molecule.ExactDefinition320TError
+public import Boltzmann.Molecule.ODeletionSelectedComponentCarriers
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Molecule.Section14RegularizedPairCount
+public import Boltzmann.Molecule.Section14TreeClassEmbedding
 
 /-!
 # The actual one-O error input in Section 14.3 Point 5
@@ -12,6 +14,8 @@ lines, retains connectivity, and adds exactly one atom. Thus the original
 rho increases by exactly one. These are the actual inputs needed to apply
 the existing whole-molecule DOWN tree when the source rho is zero.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

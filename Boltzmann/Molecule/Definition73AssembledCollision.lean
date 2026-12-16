@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73AssembledDiscontinuityTimes
-import Boltzmann.Molecule.Definition73AssembledTrajectoryEventReaders
-import Mathlib.Topology.Order.DenselyOrdered
+module
+
+public import Boltzmann.Molecule.Definition73AssembledDiscontinuityTimes
+public import Boltzmann.Molecule.Definition73AssembledTrajectoryEventReaders
+public import Mathlib.Topology.Order.DenselyOrdered
 
 /-!
 # Genuine C-collisions of the actual all-line trajectory
@@ -21,6 +23,8 @@ is supplied. Only this atom is assumed regular and C. The event may be
 zero. No same-component tie-nullity, full admissibility, prescribed-flow
 indicator, topological reduction, or Proposition 7.5 equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -53,7 +57,7 @@ theorem velocityContinuousAt_definition73AssembledTrajectory_of_ne_presentation_
     (⟨times atom, hzero⟩ : ℝ≥0)
   simp_rw [hpath.definition73AssembledTrajectory_line]
   by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
-  · simp only [definition73LinePhasePath, dif_pos hempty]
+  · simp only [definition73LinePhasePath, dite_eq_left hempty]
     exact continuousAt_const
   · let chosen := hpath.definition73CertifiedLineTraversal line hempty
     have haway : ∀ other ∈ chosen.2.1.atoms, times atom ≠ times other := by
@@ -80,7 +84,7 @@ theorem velocityContinuousAt_definition73AssembledTrajectory_of_ne_presentation_
         apply congrArg labels
         rw [← hedge, second] at owner
         exact owner.symm
-    simp only [definition73LinePhasePath, dif_neg hempty]
+    simp only [definition73LinePhasePath, dite_eq_right hempty]
     exact chosen.2.1.velocityContinuousAt_definition73PhasePath_nonnegative_of_notMem
       phases times ⟨times atom, hzero⟩ haway
 

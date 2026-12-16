@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualSparseFarSplitting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparseFarSplitting
 
 /-!
 # Sparse actual output cost paid by original atom counts
@@ -9,6 +11,8 @@ cannot exceed the output atom carrier. Consequently the bounded-slot code
 base is at most 1920 times the seventh power of the original atom count,
 plus one. This is a proved carrier bound, not an assumed splitting cost.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

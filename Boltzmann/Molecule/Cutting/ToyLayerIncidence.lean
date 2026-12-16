@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyLayerForest
-import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerForest
+public import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
 
 /-!
 # Exact line-boundary uniqueness for Section 11.6
@@ -9,6 +11,8 @@ bond leaving the chosen top layer downwards. This is discharged here from the
 existing actual layer-cut line-end selector: two such bonds give the same
 unique bottom end, and the existing retained-edge naming map is injective.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

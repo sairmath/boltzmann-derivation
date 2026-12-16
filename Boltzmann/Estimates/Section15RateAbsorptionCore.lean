@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15QuantitativeCombination
+module
+
+public import Boltzmann.Molecule.Cutting.Section15QuantitativeCombination
 
 /-!
 # Section 15 rate absorption: the pure-real core
@@ -58,6 +60,8 @@ Arithmetic only.  No Output, leaf sum, removal identity, class count or Proposit
 constructed or asserted here; the ledgers, the deficit, the `ρ` bound and the size certificate are
 hypotheses.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

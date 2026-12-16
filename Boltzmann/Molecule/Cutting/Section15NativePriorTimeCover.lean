@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15NonprimitiveNativeGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NonprimitiveNativeGoodness
 
 /-!
 # Original-time coverage by genuinely earlier native outputs
@@ -11,6 +13,8 @@ It does not suppose any goodness or numerical gain. The trace adapter
 constructs it from the existing original-piece certificates; the initial
 full state has the invariant without any earlier output.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

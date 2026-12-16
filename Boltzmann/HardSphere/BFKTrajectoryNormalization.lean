@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.BFKFiniteTrajectory
+module
+
+public import Boltzmann.HardSphere.BFKFiniteTrajectory
 
 /-!
 # Radius and speed normalization of actual finite hard-sphere paths
@@ -9,6 +11,8 @@ derived from the pair update. Scaling positions by `ε⁻¹` and velocities by
 the reciprocal speed produces the normalized certificate without changing
 any collision, particle label, or unordered collision-word entry.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73AssembledLineTrajectory
-import Boltzmann.Molecule.Definition73LineTraversalEventReaders
+module
+
+public import Boltzmann.Molecule.Definition73AssembledLineTrajectory
+public import Boltzmann.Molecule.Definition73LineTraversalEventReaders
 
 /-!
 # Literal free flight on each original parent bond
@@ -21,6 +23,8 @@ assumed. Real event times are not clamped; the physical query is nonnegative.
 This is the complete bond-interval reader, not a maximality proof, segment
 equivalence, topological reduction or Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -71,16 +75,16 @@ theorem definition73PhasePath_bond_interval
       rcases member with rfl | rfl
       · have equal := hpath.eq_atom_of_edgeAtAtomOnSide serial.1 bond.2.1
         have hbefore : query ≤ times start := by simpa only [equal] using hparent
-        simp only [definition73PhasePath, if_pos hbefore]
+        simp only [definition73PhasePath, ite_eq_left hbefore]
       · have equal := hpath.eq_atom_of_edgeAtAtomOnSide serial.2.1 bond.2.2
         have hafter : times start < query := by simpa only [equal] using hchild
-        simp only [definition73PhasePath, if_neg (not_le_of_gt hafter)]
+        simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hafter)]
   | @step incoming next top start nextAtom serial parentVia rest ih =>
       by_cases equal : edge = incoming
       · subst edge
         have same := hpath.eq_atom_of_edgeAtAtomOnSide serial.1 bond.2.1
         have hbefore : query ≤ times start := by simpa only [same] using hparent
-        simp only [definition73PhasePath, if_pos hbefore]
+        simp only [definition73PhasePath, ite_eq_left hbefore]
       · have restMember : edge ∈ rest.edges := by
           simpa only [edges, List.mem_cons, equal, false_or] using member
         have atomMember : child ∈ (LineTraversal.step serial parentVia rest).atoms := by
@@ -93,7 +97,7 @@ theorem definition73PhasePath_bond_interval
         have hafter : times start < query :=
           ((LineTraversal.step serial parentVia rest).time_start_le_recorded
             times horder atomMember).trans_lt hchild
-        simp only [definition73PhasePath, if_neg (not_le_of_gt hafter)]
+        simp only [definition73PhasePath, ite_eq_right (not_le_of_gt hafter)]
         exact ih restMember
 
 end LineTraversal
@@ -129,7 +133,7 @@ theorem definition73AssembledTrajectory_bond_interval
     exact (M.mem_edgesOfLine line edge).mpr rfl
   rw [hpath.definition73AssembledTrajectory_line]
   change hpath.definition73LinePhasePath line phases times (query : ℝ) = _
-  simp only [definition73LinePhasePath, dif_neg hnonempty]
+  simp only [definition73LinePhasePath, dite_eq_right hnonempty]
   exact chosen.2.1.definition73PhasePath_bond_interval hpath phases times horder bond member
     (query : ℝ) hchild hparent
 

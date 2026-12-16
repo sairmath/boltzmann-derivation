@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionPrefix
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionReselect
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFinish
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionPrefix
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionReselect
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionFinish
 
 /-!
 # One complete current upper region cycle in the fixed original hull
@@ -10,6 +12,8 @@ Its same original Run is followed by the actual current single-three
 component finishing in the fixed original hull. Whole-component confinement
 keeps every cut in that hull. The first anchor deletion gives strict descent.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

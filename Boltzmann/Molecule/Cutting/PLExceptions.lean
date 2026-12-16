@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Recollision
-import Mathlib.SetTheory.Cardinal.Finite
-import Mathlib.Algebra.BigOperators.Intervals
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Real.Basic
+module
+
+public import Boltzmann.Molecule.Recollision
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Real.Basic
 
 /-!
 # The post-refining (PL) argument with exceptions
@@ -121,6 +123,8 @@ input is supplied by the caller from Remark 10.5.
    restriction to components containing some `X_j` is put back by the caller
    (`Proposition1211.p1211ComponentNumber`).
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -368,7 +372,7 @@ theorem plexcAscentDataOfPick {β γ : Type*} [DecidableEq β] {n : ℕ}
         (by rw [hex.choose_spec.2]; exact hbexc)
     refine ⟨hex.choose, hcarr, hex.choose_spec.2, ?_⟩
     simp only [hstepdef]
-    exact dif_pos hex
+    exact dite_eq_left hex
   refine ⟨⟨fun k => (A.carr k).image (A.pick k), A.exc, step, ?_, ?_⟩,
     fun _ => rfl, fun _ => rfl⟩
   · intro k hkn b hb hbexc

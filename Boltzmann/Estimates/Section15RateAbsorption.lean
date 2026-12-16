@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section15QuantitativeClassSum
-import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
-import Boltzmann.Estimates.Section15RateAbsorptionCore
+module
+
+public import Boltzmann.Estimates.Section15QuantitativeClassSum
+public import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
+public import Boltzmann.Estimates.Section15RateAbsorptionCore
 
 /-!
 # Section 15 rate absorption: the class rate of one leaf and of one Output
@@ -52,6 +54,8 @@ No Output, leaf sum, candidate decomposition, removal identity or class statemen
 here; the per-leaf data, the ledgers, the deficits, the `ρ` bound, the leaf count and the size
 certificate are hypotheses.  Proposition 6.3 is not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

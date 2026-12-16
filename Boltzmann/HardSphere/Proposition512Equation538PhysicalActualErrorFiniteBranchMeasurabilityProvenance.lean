@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517PaperRootSupport
 
 /-!
 # Provenance of one physical actual-error measurable branch
@@ -23,6 +25,8 @@ their branch measurability requires a separate explicit representation
 bridge and is not inferred from finite enumeration, summability,
 integrability, or a Definition-1.6(7) estimate.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

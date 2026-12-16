@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72SingleLayerEdgeDecoding
-import Boltzmann.Molecule.LineEquivOfLocalPortIncidence
+module
+
+public import Boltzmann.HardSphere.Proposition72SingleLayerEdgeDecoding
+public import Boltzmann.Molecule.LineEquivOfLocalPortIncidence
 
 /-!
 # Actual single-layer code equality recovers every original particle line
@@ -11,6 +13,8 @@ complete original line equivalence and its exact owner law. In particular,
 empty particle lines remain present without artificial incident ports.
 Initial links, root labels and layer lifespan data are separate fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

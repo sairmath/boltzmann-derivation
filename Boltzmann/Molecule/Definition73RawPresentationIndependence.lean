@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73RawAtomStateKernel
+module
+
+public import Boltzmann.Molecule.Definition73RawAtomStateKernel
 
 /-!
 # Definition 7.3: presentation independence of actual raw state kernels
@@ -24,6 +26,8 @@ not compare different execution orders, erase fixed-output compatibility,
 normalize any mass, impose time windows, identify the paper's global Delta,
 or assert a physical-indicator or Proposition 7.5 conclusion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

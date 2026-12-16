@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.PrescribedLayerBand
-import Boltzmann.Molecule.CMoleculeReduction
-import Boltzmann.Molecule.OSurgery
-import Boltzmann.Molecule.Submolecule
+module
+
+public import Boltzmann.Molecule.PrescribedLayerBand
+public import Boltzmann.Molecule.CMoleculeReduction
+public import Boltzmann.Molecule.OSurgery
+public import Boltzmann.Molecule.Submolecule
 
 /-!
 # Molecule-prescribed governing dynamics
@@ -42,6 +44,8 @@ C-molecule obtained by a finite sequence of certified Definition 3.10
 O-deletions.  This is relational because existence and uniqueness of a
 canonical all-O-deleted `MoleculeData` have not been proved.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

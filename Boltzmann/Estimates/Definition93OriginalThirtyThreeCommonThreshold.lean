@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Tactic.Linarith
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Tactic.Linarith
 
 /-!
 # A common threshold for the original thirty-three source estimates
@@ -17,6 +19,8 @@ original layer parameters.  No source identity or orientation equivalence is
 asserted here.  The last theorem only enlarges the final logarithmic exponent
 from `p + 2` to `p + 3` under this common threshold.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

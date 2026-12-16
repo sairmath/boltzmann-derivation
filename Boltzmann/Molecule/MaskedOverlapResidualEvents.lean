@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.MaskedOverlapResidualTransport
+module
+
+public import Boltzmann.Molecule.MaskedOverlapResidualTransport
 
 /-!
 # Complementary O residual transport on genuine joint events
@@ -19,6 +21,8 @@ not restriction of an ambient determinant identity to a singular zero slice.
 No global causal-history or hybrid-source transport is asserted.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -33,18 +37,18 @@ noncomputable section
 
 variable {d : ℕ}
 
-private instance phasePolish : PolishSpace (PhasePoint d) := by infer_instance
+instance phasePolish : PolishSpace (PhasePoint d) := by infer_instance
 
-private instance remainingPolish (mask : Finset Bool) :
+instance remainingPolish (mask : Finset Bool) :
     PolishSpace (RemainingPhases d mask) := by
   change PolishSpace (Remaining mask → PhasePoint d)
   infer_instance
 
-private instance outputPolish (mask : Finset Bool) :
+instance outputPolish (mask : Finset Bool) :
     PolishSpace (CompressedOutput d mask) := by
   constructor
 
-private instance remainingSigmaFinite (mask : Finset Bool) :
+instance remainingSigmaFinite (mask : Finset Bool) :
     SigmaFinite (volume : Measure (RemainingPhases d mask)) := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by infer_instance
   rw [volume_pi]
@@ -96,7 +100,7 @@ theorem measurableEmbedding_residualCoordinates (mask : Finset Bool) (epsilon : 
     MeasurableEmbedding
       ((Prod.snd ⁻¹' definition73IncomingTimes
         (incoming.1.1 - incoming.2.1) (incoming.1.2 - incoming.2.2) :
-          Set (CompressedOutput d mask)).restrict
+          Set (CompressedOutput d mask)).domRestrict
         (residualCoordinates mask epsilon incoming)) := by
   exact ContinuousOn.measurableEmbedding
     ((measurable_incomingTimes _ _).preimage measurable_snd)

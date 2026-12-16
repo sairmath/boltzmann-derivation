@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73FixedTopSlotSurface
-import Boltzmann.Molecule.Definition73LiveLineJointReversal
+module
+
+public import Boltzmann.Molecule.Definition73FixedTopSlotSurface
+public import Boltzmann.Molecule.Definition73LiveLineJointReversal
 
 /-!
 # Reverse live collision is independent of the two-owner enumeration
@@ -20,6 +22,8 @@ measure, including a singular one, because the equality is pointwise.
 This is not a change to an atom presentation family and does not assert a
 mixed fixed-end operator or unrestricted Delta identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

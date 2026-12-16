@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ScheduledFrontierEdges
-import Boltzmann.Molecule.Definition73EdgeTimeCells
+module
+
+public import Boltzmann.Molecule.Definition73ScheduledFrontierEdges
+public import Boltzmann.Molecule.Definition73EdgeTimeCells
 
 /-!
 # Literal scheduled frontiers at a strict-past time cut
@@ -19,6 +21,8 @@ phase regularity, generic initial-condition, or null-set premise.
 This module does not construct a chronological schedule or identify
 a physical trajectory with the frontier; those are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

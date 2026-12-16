@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseBound
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
-import Boltzmann.Estimates.StrongCloseNormalizedVolume
+module
+
+public import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseBound
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+public import Boltzmann.Estimates.StrongCloseNormalizedVolume
 
 /-!
 # The printed strong-close gain on the actual two-top whole-{44} source
@@ -20,6 +22,8 @@ two-top orientation of the actual regular joint source, not all possible
 orientations, physical Delta or the complete Proposition9.3/Section6.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

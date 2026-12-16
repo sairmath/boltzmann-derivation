@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
-import Boltzmann.Molecule.NativePositionResidualReadback
-import Boltzmann.HardSphere.PerpendicularOutputReadback
+module
+
+public import Boltzmann.Molecule.Definition93OpposedCCJointPairSource
+public import Boltzmann.Molecule.NativePositionResidualReadback
+public import Boltzmann.HardSphere.PerpendicularOutputReadback
 
 /-!
 # Original Case 3 speed support bounds both partner flux coordinates
@@ -23,6 +25,8 @@ are replaced. No clock gap, positive radius, measurable Q, supplied
 orthogonality, contact, source, AE or fixed-fiber law is assumed. The
 coordinate argument is independent of the particular fixed-end shape.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

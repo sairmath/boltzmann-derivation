@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Bridge
 
 /-!
 # Support-aware paper-root regular bridge to equation (5.39)
@@ -21,6 +23,8 @@ the flattened Remark-5.13 orbit.  In particular, no orbit constancy,
 unrealized-placement coverage, full-flow identification, or equation-(5.6)
 bridge is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -356,7 +360,7 @@ theorem rootRescaling_mul_shiftedOrbitTerm_eq_targetKTerm
           exact Equiv.sum_comp orbitEquiv targetIntegral
     rw [
       definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-      dif_pos supported]
+      dite_eq_left supported]
     dsimp only
     unfold
       Definition537PhysicalPaperRootRealizedRegularPlacementOrbitBoundary.normalizedOrbitAverage
@@ -409,7 +413,7 @@ theorem rootRescaling_mul_shiftedOrbitTerm_eq_targetKTerm
         rw [integral_tailSummand_eq_inverseFactorial_mul_unweighted]
   · rw [
       definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-      dif_neg supported,
+      dite_eq_right supported,
       boundary.targetK_eq_zero_of_not_realizedSupport definition511Class k
         supported,
       mul_zero]

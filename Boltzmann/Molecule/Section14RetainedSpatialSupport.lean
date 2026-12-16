@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14LineDisplacement
-import Boltzmann.Molecule.Definition73FixedTopContactSupport
+module
+
+public import Boltzmann.Molecule.Section14LineDisplacement
+public import Boltzmann.Molecule.Definition73FixedTopContactSupport
 
 /-!
 # Section 14: actual retained-source spatial support at every fixed top
@@ -11,6 +13,8 @@ cutoffs to the transported fixed top. The whole retained integral vanishes
 outside that ball. No fixed-slice AE restriction, assumed readback, or
 pointwise state replacement is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

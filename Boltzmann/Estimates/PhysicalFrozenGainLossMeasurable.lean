@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalFrozenGainLossStep
-import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
+module
+
+public import Boltzmann.Estimates.PhysicalFrozenGainLossStep
+public import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
 
 /-!
 # Joint measurability of the actual physical frozen step
@@ -18,6 +20,8 @@ integral is not thereby integrable, nor a physical real coefficient finite.
 There is no Gaussian, time continuity, velocity continuity, derivative,
 iteration invariant, convergence, or existence claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

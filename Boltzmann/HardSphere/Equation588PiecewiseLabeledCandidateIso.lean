@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
-import Boltzmann.HardSphere.Equation588PiecewiseRootLabels
-import Boltzmann.HardSphere.Equation588LabeledInterfaceCompatibility
+module
+
+public import Boltzmann.HardSphere.Equation588PiecewiseCandidateMoleculeIso
+public import Boltzmann.HardSphere.Equation588PiecewiseRootLabels
+public import Boltzmann.HardSphere.Equation588LabeledInterfaceCompatibility
 
 /-!
 # Full labeled candidate compatibility under actual compatible piece maps
@@ -22,6 +24,8 @@ derive interface compatibility from bare root-label source classes,
 make a kernel universal, assert a forest or H0 equality, prove reverse
 coverage or enumeration, or establish the full (5.88) sum identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

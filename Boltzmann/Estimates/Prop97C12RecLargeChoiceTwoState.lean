@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoOrder
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoLine
-import Boltzmann.Molecule.Cutting.AtomPorts
-import Boltzmann.Molecule.Cutting.RunDecomposition
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoOrder
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoLine
+public import Boltzmann.Molecule.Cutting.AtomPorts
+public import Boltzmann.Molecule.Cutting.RunDecomposition
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvComponents
 
 /-!
 # Choice 2 on one layer component: pieces, states and degrees (cc, P12.11)
@@ -33,6 +35,8 @@ C-atom of that cluster, or, for an empty end, its own joining O-atom).
 
 Nonclaims: no cut, run, good, Four or count statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,13 +120,13 @@ def ownerOf (a : data.incidence.Atom) (h : data.layers.atomLayer a = X.layer) :
 theorem ownerOf_C {a : data.incidence.Atom} (h : data.layers.atomLayer a = X.layer)
     (hc : data.incidence.atomKind a = .C) :
     X.ownerOf a h = data.exactLayerClusterOfCAtom X.wf X.layer ⟨⟨a, hc⟩, h⟩ := by
-  simp only [ownerOf, dif_pos hc]
+  simp only [ownerOf, dite_eq_left hc]
 
 theorem ownerOf_O {a : data.incidence.Atom} (h : data.layers.atomLayer a = X.layer)
     (ho : data.incidence.atomKind a = .O) :
     X.ownerOf a h = X.owner ⟨⟨a, ho⟩, h⟩ := by
   have hc : ¬ data.incidence.atomKind a = .C := by rw [ho]; decide
-  simp only [ownerOf, dif_neg hc]
+  simp only [ownerOf, dite_eq_right hc]
 
 /-- The owner rank of an atom (zero off the layer). -/
 def ownerRank (a : data.incidence.Atom) : ℕ :=
@@ -130,7 +134,7 @@ def ownerRank (a : data.incidence.Atom) : ℕ :=
 
 theorem ownerRank_of_layer {a : data.incidence.Atom} (h : data.layers.atomLayer a = X.layer) :
     X.ownerRank a = X.order (X.ownerOf a h) := by
-  simp only [ownerRank, dif_pos h]
+  simp only [ownerRank, dite_eq_left h]
 
 /-- The atoms of the component. -/
 def atoms : Finset data.incidence.Atom :=

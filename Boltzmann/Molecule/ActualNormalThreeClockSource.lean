@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalThreeComplementSource
-import Boltzmann.Molecule.ActualSingletonClockReadback
+module
+
+public import Boltzmann.Molecule.ActualNormalThreeComplementSource
+public import Boltzmann.Molecule.ActualSingletonClockReadback
 
 /-!
 # The actual normal-three source with an explicit original signed clock
@@ -13,6 +15,8 @@ No source, mass, alignment, clock-domain or contact premise is introduced.
 This removes the opaque clock-block observable, not the remaining native
 angular identification or the complete ordered-word problem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15ClosureOrderConvex
-import Boltzmann.Molecule.Section15BoundaryLines
+module
+
+public import Boltzmann.Molecule.Section15ClosureOrderConvex
+public import Boltzmann.Molecule.Section15BoundaryLines
 
 /-!
 # The exact bottom boundary of the upper closure
@@ -15,6 +17,8 @@ new collision bound. No fullness, NoTwo, or desired cardinal estimate is
 assumed. Identification of the raw closure with the source two-target-atom
 closure remains subject to the existing explicit endpoint bridge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

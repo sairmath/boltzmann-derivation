@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
-import Boltzmann.Molecule.Cutting.UpSigma
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
+public import Boltzmann.Molecule.Cutting.UpSigma
 
 /-!
 # Original counted lower seeds survive the same cleanup
@@ -14,6 +16,8 @@ The supplied keep/forms facts are outputs of the actual cleanup run. No new
 run is chosen here. The finite injection giving the component bound G, and
 the separate selected-line rhoThird/4 bound, remain downstream work.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

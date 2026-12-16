@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualNormalCCarriers
-import Boltzmann.Molecule.Definition814TerminalFixedLine
-import Boltzmann.Molecule.Definition83GeneralCutLayers
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.ActualNormalCCarriers
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
+public import Boltzmann.Molecule.Definition83GeneralCutLayers
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # The genuinely omitted original line of a normal-C complement
@@ -19,6 +21,8 @@ No measure identity, source alignment, line independence or new geometry
 premise is supplied. Both fixed-port sides and all mixed retained atoms
 are covered.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

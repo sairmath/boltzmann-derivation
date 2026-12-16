@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.RootedPenroseComponentExtraction
+module
+
+public import Boltzmann.HardSphere.RootedPenroseComponentExtraction
 
 /-!
 # Initial-link preservation in exact Penrose creation traces
@@ -20,6 +22,8 @@ realization exists.  In particular, on the initial layer `ell = 1`, absence
 of initial links remains an explicit hypothesis; well-formedness supplies it
 automatically only away from that layer.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

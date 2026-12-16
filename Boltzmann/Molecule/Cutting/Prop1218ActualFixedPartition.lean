@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
-import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
 
 /-!
 # The actual retained fixed-output partition of a current UD state
@@ -9,6 +11,8 @@ cutting the complement of the current state as free. Current ov-parenthood
 is equivalent under this decoder; local UD directions, degrees and C-top
 fixed ends therefore transfer without assuming a whole original state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

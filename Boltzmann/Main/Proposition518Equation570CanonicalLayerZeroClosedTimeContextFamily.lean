@@ -1,6 +1,8 @@
-import Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
-import Boltzmann.Main.Proposition518Equation570CanonicalFiniteCorrelationTarget
-import Boltzmann.Main.Proposition518Equation579RawAggregateClosedTimeContextFamily
+module
+
+public import Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
+public import Boltzmann.Main.Proposition518Equation570CanonicalFiniteCorrelationTarget
+public import Boltzmann.Main.Proposition518Equation579RawAggregateClosedTimeContextFamily
 
 /-!
 # Canonical exact layer-zero override
@@ -93,6 +95,8 @@ the allowed dependencies of `L` or `Cstar14`, the missing `B0` estimate, or
 Theorem 1.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Main
 
 open Boltzmann.Estimates Boltzmann.Kinetic Boltzmann.Molecule
@@ -125,7 +129,7 @@ private theorem canonicalExactLayerZeroTarget_paper
   have hne : paperParticleLabelSet s ≠ ∅ :=
     Finset.nonempty_iff_ne_empty.mp
       ⟨1, by simp [paperParticleLabelSet, hs]⟩
-  rw [canonicalExactLayerZeroTarget, if_neg hne,
+  rw [canonicalExactLayerZeroTarget, ite_eq_right hne,
     equation570CanonicalCorrelationTarget_paperParticleLabelSet]
 
 private noncomputable def canonicalExactLayerZeroData
@@ -203,7 +207,7 @@ private theorem canonicalExactLayerZeroData_equation315
     rw [show parameters.layerTime ell.1 = 0 by
       simp [Proposition325Parameters.layerTime, hell]]
     simp only [canonicalExactLayerZeroData,
-      proposition325DependenciesWithEquation570Cumulant_zero, if_true]
+      proposition325DependenciesWithEquation570Cumulant_zero, ite_true]
     change data.correlation s 0 z =
       equation570Expansion (data.fA 0)
         (equation570CumulantFamilyOfCorrelation (data.fA 0)
@@ -509,7 +513,7 @@ private theorem
     rw [show parameters.layerTime ell.1 = 0 by
       simp [Proposition325Parameters.layerTime, hell]]
     simp only [canonicalExactLayerZeroData,
-      proposition325DependenciesWithEquation570Cumulant_zero, if_true]
+      proposition325DependenciesWithEquation570Cumulant_zero, ite_true]
     change data.correlation s 0 z =
       equation570Expansion (data.fA 0)
         (equation570CumulantFamilyOfCorrelation (data.fA 0)

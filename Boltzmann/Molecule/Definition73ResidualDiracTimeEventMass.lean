@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73ResidualDiracTimeRestriction
-import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
+module
+
+public import Boltzmann.Molecule.Definition73ResidualDiracTimeRestriction
+public import Boltzmann.Molecule.Definition73RegularExtensionMeasurability
 
 /-!
 # Exact residual-Dirac mass of an all-atom time event
@@ -28,6 +30,8 @@ ends including empty ends and the empty atom case, and do not identify
 regular extensions with physical trajectories or the molecule indicator.
 No normalization, endpoint deletion or grazing-null assertion is added.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -101,12 +105,12 @@ theorem definition73FixedBottomResidualDiracMeasure_apply_time_eq_indicator
   rw [hmass]
   by_cases hevent : bottom ∈
       definition73RegularTimeExtensionBottomSet presentations epsilon timeSet
-  · rw [if_pos hevent]
+  · rw [ite_eq_left hevent]
     obtain ⟨state, hbottom, hregular, htime⟩ := hevent
     rw [schedule.definition73RawBottomBoundaryKernel_eq_dirac_of_regularContact
       hpath presentations epsilon bottom state hbottom hregular]
     exact Measure.dirac_apply_of_mem htime
-  · rw [if_neg hevent]
+  · rw [ite_eq_right hevent]
     by_cases hextension : ∃ state : Definition73AllEdgeRealAssociatedVariables d M,
         definition73BottomEndPhaseRestriction state.1 = bottom ∧
           ∀ atom : M.Atom,

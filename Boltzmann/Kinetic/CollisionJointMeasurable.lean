@@ -1,5 +1,7 @@
-import Boltzmann.Kinetic.CollisionRealIntegral
-import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
+module
+
+public import Boltzmann.Kinetic.CollisionRealIntegral
+public import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
 
 /-!
 # Joint measurability of the actual collision operator
@@ -21,6 +23,8 @@ already a theorem, not an additional premise. These specializations retain
 the literal closed-time subtype, including empty and singleton intervals.
 No time-integral finiteness or pointwise Maxwellian estimate is concluded.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

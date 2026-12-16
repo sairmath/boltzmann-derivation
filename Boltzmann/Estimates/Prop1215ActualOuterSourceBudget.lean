@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ActualRootNumeric
-import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+module
+
+public import Boltzmann.Estimates.Prop1213ActualRootNumeric
+public import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 
 /-!
 # Numerical cost of the actual complementary outer branch
@@ -9,6 +11,8 @@ components contained in its complement. The latter form a literal subset
 of all current whole atom components. The SAME actual first two root-ascent
 bounds therefore give a 20 C5^-1 rhoThird source charge.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

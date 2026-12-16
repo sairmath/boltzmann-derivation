@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.IndependentRegularStateAtomTimes
-import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Definition73AllODeletionStateTransport
-import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
+module
+
+public import Boltzmann.Molecule.IndependentRegularStateAtomTimes
+public import Boltzmann.HardSphere.Definition53DisjointPhysicalInitialBottomAE
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Definition73AllODeletionStateTransport
+public import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
 
 /-!
 # Actual C-event times of disjoint physical clusters are distinct almost everywhere
@@ -20,6 +22,8 @@ clusters, before choosing any family of reduction witnesses. This supplies
 the time-separation step for the actual cluster product; it does not itself
 assemble a global admissibility or original mixed-reduction certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

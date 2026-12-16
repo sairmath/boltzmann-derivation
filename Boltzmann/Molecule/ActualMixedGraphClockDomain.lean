@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualMixedParameterCoordinates
-import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
-import Boltzmann.Molecule.ActualSelectedSpineClockDomain
+module
+
+public import Boltzmann.Molecule.ActualMixedParameterCoordinates
+public import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
+public import Boltzmann.Molecule.ActualSelectedSpineClockDomain
 
 /-!
 # Literal mixed selected clocks retain the original projected domain
@@ -13,6 +15,8 @@ Omitted clocks remain existential and every original parent inequality
 is retained. This is the time-support input to the SAME T/Y application;
 no fixed-omitted-clock box, new volume estimate or arbitrary-tree claim.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.DisjointUnion
-import Boltzmann.Molecule.PhysicalLabelIsomorphism
+module
+
+public import Boltzmann.Molecule.DisjointUnion
+public import Boltzmann.Molecule.PhysicalLabelIsomorphism
 
 /-!
 # Naturality of canonical molecular disjoint unions
@@ -16,6 +18,8 @@ physical particle-line label.  These are isomorphisms between specified
 canonical disjoint unions; no claim is made that an arbitrary molecule is a
 disjoint union.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # M0 spike: shared main-estimate context
@@ -6,6 +8,8 @@ import Mathlib
 The four main estimates must share all dependent data. This prototype tests
 that ownership pattern only; it does not state Propositions 3.25 or 6.1-6.3.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Spikes
 

@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.ToyMainElementary
-import Boltzmann.Molecule.Cutting.ToyMainPotential
-import Boltzmann.Molecule.Cutting.ToyMainTermination
-import Boltzmann.Molecule.Cutting.ToyMainFour
-import Boltzmann.Molecule.Cutting.ToyCrossBounds
-import Mathlib.Tactic.Linarith
+module
+
+public import Boltzmann.Molecule.Cutting.ToyMainElementary
+public import Boltzmann.Molecule.Cutting.ToyMainPotential
+public import Boltzmann.Molecule.Cutting.ToyMainTermination
+public import Boltzmann.Molecule.Cutting.ToyMainFour
+public import Boltzmann.Molecule.Cutting.ToyCrossBounds
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Proposition 11.7 and equations (11.2)--(11.4)
@@ -13,6 +15,8 @@ The proof combines the actual output refinement count, the actual lower
 potential telescope, and the actual first-break cross-bond charge. All
 quantities are functions of the same recorded complete main execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -43,11 +47,11 @@ theorem ToyMainStep.cross_charge_modelI {M : RawIncidence}
   | choosePlusAny hkind => cases hkind
   | @upperSingle n _ hn _ =>
       simp only [ToyMainAction.atoms, ToyMainAction.isLowerSingleChange,
-        ToyMainAction.isPairOrGreedy, Bool.false_eq_true, if_false, mul_zero, add_zero]
+        ToyMainAction.isPairOrGreedy, Bool.false_eq_true, ite_false, mul_zero, add_zero]
       by_cases hex : ∃ m ∈ st.up.remaining ∩ D, M.BondAdjacent n m
-      · rw [if_pos hex]
+      · rw [ite_eq_left hex]
         exact M.toy_upperSingle_cross_le_one orientation hdis hcross (Finset.mem_inter.mp (hf hn.1)).2
-      · rw [if_neg hex, M.toy_upperSingle_cross_eq_zero_of_no_neighbor orientation hdis
+      · rw [ite_eq_right hex, M.toy_upperSingle_cross_eq_zero_of_no_neighbor orientation hdis
           (Finset.mem_inter.mp (hf hn.1)).2 (by simpa using hex)]
         simp
   | upperPair _ hn hm hadj _ _ =>
@@ -91,7 +95,7 @@ theorem ToyMainRun.cross_charge_modelI {M : RawIncidence}
         (fun e he => hnosplit e (List.mem_cons_of_mem _ he))
       by_cases ha : op.isLowerSingleChange st.up.remaining D <;>
         by_cases hg : op.isPairOrGreedy <;>
-          simp only [ha, hg, Bool.false_eq_true, if_true, if_false, add_zero, zero_add, mul_zero, mul_one] at hlocal <;>
+          simp only [ha, hg, Bool.false_eq_true, ite_true, ite_false, add_zero, zero_add, mul_zero, mul_one] at hlocal <;>
           simp [ha, hg] <;> omega
 
 /-- Every greedy macro is one of the pair-or-greedy events counted as a

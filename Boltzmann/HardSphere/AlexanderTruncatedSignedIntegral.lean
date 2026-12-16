@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderTruncatedMeasuredPartition
-import Boltzmann.HardSphere.AlexanderModifiedNullImages
-import Boltzmann.HardSphere.AlexanderSignedPartitionIntegration
+module
+
+public import Boltzmann.HardSphere.AlexanderTruncatedMeasuredPartition
+public import Boltzmann.HardSphere.AlexanderModifiedNullImages
+public import Boltzmann.HardSphere.AlexanderSignedPartitionIntegration
 
 /-!
 # The actual concrete truncated signed all-preimage integral theorem
@@ -15,6 +17,8 @@ Identification of the computed particle graph with the source layered
 C-molecule and its prescribed-history constraints remains separate; no
 equality with the different printed atom-count gate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

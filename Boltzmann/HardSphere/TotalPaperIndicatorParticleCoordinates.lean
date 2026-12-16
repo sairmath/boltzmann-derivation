@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.TotalPaperIndicatorInitialConfigurationLocalityAE
+module
+
+public import Boltzmann.HardSphere.TotalPaperIndicatorInitialConfigurationLocalityAE
 
 /-!
 # Actual particle-coordinate representatives of the total PAPER multiplier
@@ -20,6 +22,8 @@ No measurability of these representatives, pointwise equality between
 arbitrary frozen-complement representatives at every local configuration,
 or certified/PAPER multiplier identification is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

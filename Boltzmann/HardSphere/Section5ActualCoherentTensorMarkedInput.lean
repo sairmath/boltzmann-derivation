@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
-import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
-import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
+module
+
+public import Boltzmann.HardSphere.Section5ActualCoherentTensorInput
+public import Boltzmann.HardSphere.Section5CanonicalProductCoordinates
+public import Boltzmann.HardSphere.Definition514LiteralOverlapOrderSplit
 
 /-!
 # The original tensor input in the actual marked molecule coordinates
@@ -9,6 +11,8 @@ At its native particle count the actual molecule uses every original
 particle label. Its literal line-label bijection reindexes the unchanged
 finite tensor sum into the original marked inputs of equation (5.42).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,8 +63,8 @@ private theorem marked_input_read (H : Marks M) (fA : PhasePoint d → ℝ)
         line.val = initial ⟨M.1.labels line, bounds line⟩ :=
       canonicalPhysicalInput_line (definition514ExactFAtRootOneLayerMolecule M) bounds initial line
     by_cases belongs : M.1.labels line ∈ H.val
-    · simp only [if_pos belongs]
-    · simpa only [if_neg belongs] using congrArg fA read
+    · simp only [ite_eq_left belongs]
+    · simpa only [ite_eq_right belongs] using congrArg fA read
   · apply congrArg (cumulant.coherent.value H.val)
     funext label
     change canonicalPhysicalInput (definition514ExactFAtRootOneLayerMolecule M) bounds initial

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
 # Original complete-component carriers in the all-atom line graph
@@ -16,6 +18,8 @@ and all-atom line-graph components. Atomless lines and empty atom carriers
 are included without a C-only, nonemptiness or restriction-existence premise.
 No physical history, oracle, recollision-rank or measurability claim is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,11 @@
-import Boltzmann.Estimates.Section14SignedNormalizedSurface
-import Boltzmann.Estimates.Section14SignedSurfaceIntegralLimit
+module
+
+public import Boltzmann.Estimates.Section14SignedNormalizedSurface
+public import Boltzmann.Estimates.Section14SignedSurfaceIntegralLimit
 
 /-! # Section 14: the actual normalized retained input tends to the zero-tree integral -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -51,10 +55,11 @@ private theorem input_measurable (tau : PositiveLayerWidth) (time : ℝ)
         Definition73RealAtomTimes (B).data.incidence)))
         (measurable_const : Measurable (fun _ : State => time))) using 1
     ext state
-    simp only [Set.mem_iInter, Set.mem_setOf_eq]
+    simp only [Set.mem_iInter, Set.mem_ofPred_eq]
     rfl
-  apply Measurable.ite ((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage
-    measurable_snd |>.inter cutoff)
+  refine Measurable.ite (p := fun state : State => state.2 ∈ definition73RealAssociatedTimeDomain (B).data.layers tau ∧
+      ∀ atom, state.2 atom < time) ((measurableSet_definition73RealAssociatedTimeDomain (B).data.layers tau).preimage
+    measurable_snd |>.inter cutoff) ?_ ?_
   · apply Finset.measurable_prod
     intro edge _
     exact (measurable edge).comp ((measurable_pi_apply edge.val).comp measurable_fst)

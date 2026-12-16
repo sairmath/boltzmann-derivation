@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217Remark102NoneWholeGain
+module
+
+public import Boltzmann.Estimates.Prop1217Remark102NoneWholeGain
 
 /-!
 # Proposition 12.17 none branch with the original constant powers
@@ -9,6 +11,8 @@ source-paid Four cost, genuine generated history, physical good pairs,
 and actual Remark 10.2 good count yielding the unchanged original rho/C11.
 This is only the no-lower-layer combinatorial branch, not all Chapter 12.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

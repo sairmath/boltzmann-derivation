@@ -1,8 +1,10 @@
-import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreePortGeometry
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
-import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
-import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
-import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
+module
+
+public import Boltzmann.Estimates.Prop97ActualRecLargeMarkedFreePortGeometry
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
+public import Boltzmann.Molecule.Cutting.ToyCutLayerPortBounds
+public import Boltzmann.Molecule.Cutting.ToyCutOutputGraph
 
 /-!
 # Literal marked free ports on the actual general-cut carrier
@@ -16,6 +18,8 @@ This is a port correspondence, not an identification of whole molecules
 or a transport of the marked tally. Atom-free edge and subsequent cut
 history transport remain separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -110,12 +114,12 @@ private theorem convex_selected_cut_form
         rintro ⟨_, q, same, outside⟩
         have equal : q = p := M.nonemptyEnd_unique_port path original same rfl
         exact outside (by simpa only [equal] using selected)
-      rw [if_neg noCross]
+      rw [ite_eq_right noCross]
       simpa only [original] using generalCutRaw_inherited_portForm path acyclic A p
         (by rw [original]; intro impossible; cases impossible)
   | bond =>
       by_cases cross : M.ToyCutCrosses A (M.portEdge p)
-      · rw [if_pos cross]
+      · rw [ite_eq_left cross]
         have notBond : N.edgeForm (N.portEdge p) ≠ .bond := by
           intro actualBond
           obtain ⟨_, q, same, outside⟩ := cross
@@ -137,7 +141,7 @@ private theorem convex_selected_cut_form
             cases status with
             | fixed => exact False.elim (notFixed current)
             | free => rfl
-      · rw [if_neg cross]
+      · rw [ite_eq_right cross]
         let C := (CutComponent.whole M).piece A
         obtain ⟨q, same, opposite⟩ := M.exists_other_port_of_bond path original
         have qSelected : M.portAtom q ∈ A := by

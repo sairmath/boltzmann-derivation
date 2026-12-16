@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
-import Boltzmann.Estimates.ActualComponentClusterRank
-import Boltzmann.Molecule.ActualLayerThinFiberTransport
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoRootLedger
+public import Boltzmann.Estimates.ActualComponentClusterRank
+public import Boltzmann.Molecule.ActualLayerThinFiberTransport
 
 /-!
 The localized positive-cluster rank for the actual J1 component carrier.
@@ -9,6 +11,8 @@ existing per-component forest rank identity, and reindex the same arbitrary
 prefix owner fiber. The original bounded-family Gamma caps pay that positive
 fiber, including empty selections, empty positive fibers and Gamma = 0.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,10 +54,10 @@ private theorem jOne_raw_component_recollision_eq_cut_owner
         (Finset.mem_filter.mp member).2
       by_cases inB : atom ∈ B
       · exact inB
-      · have impossible : (1 : ℕ) = 0 := (if_neg inB).symm.trans zero
+      · have impossible : (1 : ℕ) = 0 := (ite_eq_right inB).symm.trans zero
         omega
     · intro member
-      exact Finset.mem_filter.mpr ⟨Finset.mem_univ _, if_pos member⟩
+      exact Finset.mem_filter.mpr ⟨Finset.mem_univ _, ite_eq_left member⟩
   have named : namedThinFiber N.data N.wellFormed layer index 0 =
       N.data.incidence.componentOfClass (N.data.layers.atomsAt layer) component := by
     change (Finset.univ.filter fun atom => index atom = 0).image
@@ -150,7 +154,7 @@ private theorem jOne_current_owner_sum_eq_original_positive
     intro cluster _
     by_cases positive :
         0 < M.data.exactLayerClusterRecollisionNumber M.wellFormed one cluster
-    · simp only [if_pos positive]
+    · simp only [ite_eq_left positive]
     · have nonnegative :=
         M.data.exactLayerClusterRecollisionNumber_nonneg M.wellFormed one cluster
       have zero :

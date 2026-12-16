@@ -1,7 +1,9 @@
-import Boltzmann.Combinatorics.FiniteMultigraph
-import Boltzmann.Molecule.Clusters
-import Boltzmann.Molecule.Connections
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraph
+public import Boltzmann.Molecule.Clusters
+public import Boltzmann.Molecule.Connections
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # The molecule classes in paper Definition 3.20
@@ -35,6 +37,8 @@ its finite induced bond multigraph.  The generic multigraph theorem proves
 both `rho = #bond - #C-atom + 1` and Remark 3.14 nonnegativity, so no extra
 membership premise is imposed on Definition 3.20 representatives.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 
@@ -243,7 +247,7 @@ noncomputable def layerCSkeletonBondLowerCAtom (data : MoleculeData)
     (bond : data.LayerCSkeletonBond h layer) : data.incidence.CAtom :=
   let segment := data.incidence.orientedCSkeletonEdge
     h.linePathWellFormed bond.1.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose ((Finset.card_pos (s := data.incidence.cAtomsAtEdgeSide segment.firstEdge .top)).mp (by
     rw [(data.layerCSkeletonBond_boundary_cards h layer bond).1]
     omega))
 
@@ -253,7 +257,7 @@ noncomputable def layerCSkeletonBondUpperCAtom (data : MoleculeData)
     (bond : data.LayerCSkeletonBond h layer) : data.incidence.CAtom :=
   let segment := data.incidence.orientedCSkeletonEdge
     h.linePathWellFormed bond.1.1
-  Classical.choose (Finset.card_pos.mp (by
+  Classical.choose ((Finset.card_pos (s := data.incidence.cAtomsAtEdgeSide segment.lastEdge .bottom)).mp (by
     rw [(data.layerCSkeletonBond_boundary_cards h layer bond).2]
     omega))
 
@@ -264,7 +268,8 @@ theorem layerCSkeletonBondLowerCAtom_mem (data : MoleculeData)
       h.linePathWellFormed bond.1.1
     data.layerCSkeletonBondLowerCAtom h layer bond ∈
       data.incidence.cAtomsAtEdgeSide segment.firstEdge .top := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  exact Classical.choose_spec ((Finset.card_pos (s := data.incidence.cAtomsAtEdgeSide
+    (data.incidence.orientedCSkeletonEdge h.linePathWellFormed bond.1.1).firstEdge .top)).mp (by
     rw [(data.layerCSkeletonBond_boundary_cards h layer bond).1]
     omega))
 
@@ -275,7 +280,8 @@ theorem layerCSkeletonBondUpperCAtom_mem (data : MoleculeData)
       h.linePathWellFormed bond.1.1
     data.layerCSkeletonBondUpperCAtom h layer bond ∈
       data.incidence.cAtomsAtEdgeSide segment.lastEdge .bottom := by
-  exact Classical.choose_spec (Finset.card_pos.mp (by
+  exact Classical.choose_spec ((Finset.card_pos (s := data.incidence.cAtomsAtEdgeSide
+    (data.incidence.orientedCSkeletonEdge h.linePathWellFormed bond.1.1).lastEdge .bottom)).mp (by
     rw [(data.layerCSkeletonBond_boundary_cards h layer bond).2]
     omega))
 

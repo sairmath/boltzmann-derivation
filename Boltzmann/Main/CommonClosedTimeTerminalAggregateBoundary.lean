@@ -1,13 +1,15 @@
-import Boltzmann.Basic.Definition16Sequences
-import Boltzmann.Estimates.PositiveTimeCommonContextFamily
-import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
-import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
-import Boltzmann.Kinetic.PaperSolution
-import Boltzmann.Main.CommonClosedTimeContextFamily
-import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
-import Boltzmann.Main.ZeroTimeCorrelationBoundary
-import Boltzmann.Molecule.CumulantFormula
-import Boltzmann.Statistical.CorrelationError
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Boltzmann.Estimates.PositiveTimeCommonContextFamily
+public import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+public import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+public import Boltzmann.Kinetic.PaperSolution
+public import Boltzmann.Main.CommonClosedTimeContextFamily
+public import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+public import Boltzmann.Main.ZeroTimeCorrelationBoundary
+public import Boltzmann.Molecule.CumulantFormula
+public import Boltzmann.Statistical.CorrelationError
 
 /-!
 # Common closed time from a terminal layer-zero aggregate boundary
@@ -69,6 +71,8 @@ Theorem 1.  They introduce no legacy payload, perform no reverse
 representation or Formulae reconstruction, and infer no individual cumulant
 or termwise fact from the whole aggregate bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

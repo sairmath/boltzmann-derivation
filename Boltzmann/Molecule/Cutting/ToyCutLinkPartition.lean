@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyLayerSource
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerSource
 
 /-!
 # Section 11's empty initial-link support has no link identities
@@ -9,6 +11,8 @@ pointwise exclusion of linked lines eliminates the entire link carrier. Thus
 the Section 11 specialization has no cross-part links to discard after a cut.
 This does not impose a zero-link hypothesis on general Definition 8.3 cuts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

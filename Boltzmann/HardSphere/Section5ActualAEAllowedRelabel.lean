@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5PenroseRegularRelabel
-import Boltzmann.HardSphere.Section5ActualAEPenroseFactorRelabel
+module
+
+public import Boltzmann.HardSphere.Section5PenroseRegularRelabel
+public import Boltzmann.HardSphere.Section5ActualAEPenroseFactorRelabel
 
 /-!
 # Original actual Penrose AL and AL-prime products under regular relabeling
@@ -14,6 +16,8 @@ original regular forests and closed time windows. This is an INITIAL-domain
 product theorem; no exceptional initial set is removed from a raw output
 fiber, and no output-domain operator assertion is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

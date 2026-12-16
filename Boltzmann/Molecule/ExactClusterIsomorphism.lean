@@ -1,6 +1,8 @@
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.Molecule.DeletedClusterGraph
-import Boltzmann.Molecule.Isomorphism
+module
+
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.Molecule.DeletedClusterGraph
+public import Boltzmann.Molecule.Isomorphism
 
 /-!
 # Exact component and deleted-cluster transport under molecule isomorphism
@@ -15,6 +17,8 @@ These transports preserve raw identity only up to the supplied carrier
 renaming.  They do not identify physically different labelings and do not
 assert any equation-(5.25) or equation-(5.26) reindexing.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

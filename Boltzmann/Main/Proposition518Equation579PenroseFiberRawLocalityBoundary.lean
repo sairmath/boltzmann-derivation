@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
-import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
+module
+
+public import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
+public import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
 
 /-!
 # Raw Penrose-fiber `H0` locality boundary
@@ -54,6 +56,8 @@ of isolated ambient labels with `H0`.  No unconditional full equation (5.79),
 printed equation (5.81), complete equation (5.82), Proposition 5.18,
 estimate, rate, zero-time correlation bound, or Theorem 1 follows.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

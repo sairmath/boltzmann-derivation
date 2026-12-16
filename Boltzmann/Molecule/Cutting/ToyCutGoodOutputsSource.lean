@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutUpGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCutDownGoodOutputs
-import Boltzmann.Molecule.Cutting.ToyCutMainReaderCompose
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutUpGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutDownGoodOutputs
+public import Boltzmann.Molecule.Cutting.ToyCutMainReaderCompose
 
 /-!
 # UP and DOWN goodness on a common original source
@@ -10,6 +12,8 @@ input support is the image of the original support under its actual reader.
 Reader composition transports the same run's pointwise goodness and exact
 good-thirty-three count to the common original source domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

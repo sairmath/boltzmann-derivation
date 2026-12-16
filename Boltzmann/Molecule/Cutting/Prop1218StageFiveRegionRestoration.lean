@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionRestoration
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRegionRestoration
 
 /-!
 # Original exterior restoration along the given upper region Run
@@ -10,6 +12,8 @@ the test after restoring the original exterior. The literal recorded
 pre-state consequently has the same region port forms and region degrees.
 No restored state is asserted to be another valid cutting execution.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

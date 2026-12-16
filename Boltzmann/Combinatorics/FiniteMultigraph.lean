@@ -1,6 +1,8 @@
-import Mathlib.Combinatorics.SimpleGraph.Metric
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Sym.Sym2
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Sym.Sym2
 
 /-!
 # Finite undirected multigraph circuit rank
@@ -23,6 +25,8 @@ once, while every component has exactly one root.  Thus loops and redundant
 parallel edges make the predicate fail without first collapsing them to a
 simple graph.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 
@@ -241,14 +245,14 @@ theorem rootedForestMap_of_representative
     (G : FiniteUndirectedMultigraph Vertex Edge) (vertex : Vertex)
     (hvertex : vertex = G.vertexComponentRepresentative vertex) :
     G.rootedForestMap vertex = Sum.inr (G.componentOf vertex) := by
-  simp only [rootedForestMap, dif_pos hvertex]
+  simp only [rootedForestMap, dite_eq_left hvertex]
 
 theorem rootedForestMap_of_nonrepresentative
     (G : FiniteUndirectedMultigraph Vertex Edge) (vertex : Vertex)
     (hvertex : vertex ≠ G.vertexComponentRepresentative vertex) :
     G.rootedForestMap vertex =
       Sum.inl (G.edgeDescent vertex hvertex).edge := by
-  simp only [rootedForestMap, dif_neg hvertex]
+  simp only [rootedForestMap, dite_eq_right hvertex]
 
 /-- The rooted-forest map is always injective.  If two non-root vertices
 selected the same edge from opposite endpoints, their two strict distance

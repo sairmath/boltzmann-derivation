@@ -1,13 +1,15 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalTailOriginalHeadBudget
-import Boltzmann.Estimates.Prop1217ActualChoiceOneSelectedComponentNormalTally
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestTree
-import Boltzmann.Estimates.Prop1217ActualPairEmptySameQ
-import Boltzmann.Estimates.Prop1217ActualEmptyBoxMass
-import Boltzmann.Molecule.ActualThinComponentOwner
-import Boltzmann.Molecule.ActualEmptyComponentGeometry
-import Boltzmann.Molecule.ActualDeletedFreeCutEdges
-import Boltzmann.Molecule.ComponentRestrictionTimeDomain
-import Boltzmann.Molecule.Definition818FinitePiDensity
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalTailOriginalHeadBudget
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneSelectedComponentNormalTally
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestTree
+public import Boltzmann.Estimates.Prop1217ActualPairEmptySameQ
+public import Boltzmann.Estimates.Prop1217ActualEmptyBoxMass
+public import Boltzmann.Molecule.ActualThinComponentOwner
+public import Boltzmann.Molecule.ActualEmptyComponentGeometry
+public import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+public import Boltzmann.Molecule.ComponentRestrictionTimeDomain
+public import Boltzmann.Molecule.Definition818FinitePiDensity
 
 /-!
 # Choice1's atomic normal-tail budget with the shared EMPTY factor cancelled
@@ -27,6 +29,8 @@ measure-preservation, phase-constancy or positive-box-mass premise is used.
 This file compares one actual component with its actual head; identifying
 it with a part of a union-selected cut remains a separate geometry step.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -245,14 +249,14 @@ private def partBoxTest (data : MoleculeData) (d : ℕ) (L : ℝ) :
 private theorem measurable_emptyPositionTest (data : MoleculeData) (d : ℕ) :
     Measurable (emptyPositionTest data d) := by
   apply measurable_const.indicator
-  simp only [Set.setOf_forall]
+  simp only [Set.ofPred_forall]
   exact MeasurableSet.iInter fun e => MeasurableSet.iInter fun _ => measurableSet_le
     (((measurable_pi_apply e).comp measurable_fst).fst.norm) measurable_const
 
 private theorem measurable_partBoxTest (data : MoleculeData) (d : ℕ) (L : ℝ) :
     Measurable (partBoxTest data d L) := by
   apply measurable_const.indicator
-  simp only [Set.setOf_forall, Set.setOf_and]
+  simp only [Set.ofPred_forall, Set.ofPred_and]
   exact MeasurableSet.iInter fun e =>
     (measurableSet_le (((measurable_pi_apply e).comp measurable_fst).fst.norm)
       measurable_const).inter
@@ -268,7 +272,7 @@ private theorem measurable_clock_cap_unit (data : MoleculeData) (d : ℕ)
       measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d
       data.incidence | ∀ edge, ‖(state.1 edge).2‖ ≤ L}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le
       (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
 
@@ -467,7 +471,7 @@ private theorem clock_empty_product
           ‖((states other.1).1 e).2‖ ≤ L) := by
     simp only [forall_and]
   simp only [emptyPositionTest, q1217ActualClockCapUnit, partBoxTest,
-    Set.indicator_apply, Set.mem_setOf_eq]
+    Set.indicator_apply, Set.mem_ofPred_eq]
   rw [Fintype.prod_boole]
   change
     ((if ∀ e : data.incidence.Edge,
@@ -497,7 +501,7 @@ private theorem clock_empty_product
       ∀ e : (componentRestrictionData data wf {other.1}).incidence.Edge,
         ‖((states other.1).1 e).2‖ ≤ L <;>
     simp only [t, a, x, v, forall_true_iff, and_self, and_false, false_and,
-      if_false, zero_mul, mul_zero]
+      ite_false, zero_mul, mul_zero]
 
 private theorem spectator_box_integral
     (data : MoleculeData) (wf : data.WellFormed) (n : data.incidence.Atom)
@@ -515,7 +519,7 @@ private theorem spectator_box_integral
       phaseBoxStateSet part d edge 0 1 L := by
     ext s
     simp only [phaseBoxStateSet, Set.mem_preimage, Set.mem_prod, Metric.mem_closedBall,
-      dist_zero_right, Set.mem_setOf_eq]
+      dist_zero_right, Set.mem_ofPred_eq]
     exact ⟨fun h => h edge, fun h e => by simpa only [only e] using h⟩
   rw [partBoxTest, box, lintegral_indicator_const
     (measurableSet_phaseBoxStateSet part d edge 0 1 L), one_mul]
@@ -823,8 +827,8 @@ private theorem measurable_atomicFreeReader
     (h : (generalCutOutputData data wf A true).incidence.Atom) (d : ℕ) :
     Measurable (atomicFreeReader data wf full n allAtoms A h d) := by
   unfold atomicFreeReader
-  exact (measurable_pi_lambda _ fun _ => (measurable_pi_apply _).comp measurable_fst).prodMk
-    (measurable_pi_lambda _ fun _ => (measurable_pi_apply _).comp measurable_snd)
+  exact (Measurable.of_eval fun _ => (measurable_pi_apply _).comp measurable_fst).prodMk
+    (Measurable.of_eval fun _ => (measurable_pi_apply _).comp measurable_snd)
 
 private theorem atomicFreeReader_square
     (data : MoleculeData) (wf : data.WellFormed) (full : data.IsFull)
@@ -908,7 +912,7 @@ private theorem emptyPositionTest_freeReader
     · intro boxed e empty
       rw [freeReader_empty data wf A d state ⟨e, empty⟩]
       exact boxed _ (freeCutEmptyOriginalEquiv data wf A ⟨e, empty⟩).property
-  simp only [emptyPositionTest, Set.indicator_apply, Set.mem_setOf_eq, iff]
+  simp only [emptyPositionTest, Set.indicator_apply, Set.mem_ofPred_eq, iff]
 
 private theorem emptyBoxMass_ne_zero
     (d : ℕ) (epsilon L : ℝ) (positive : 0 < epsilon) (capPositive : 0 < L) :

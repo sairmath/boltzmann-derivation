@@ -1,8 +1,12 @@
-import Boltzmann.Molecule.Section14DescendantSurfaceInput
-import Boltzmann.Molecule.Section14OriginalTreeSurfaceBottom
-import Boltzmann.Molecule.Section14OriginalParticlePartition
+module
+
+public import Boltzmann.Molecule.Section14DescendantSurfaceInput
+public import Boltzmann.Molecule.Section14OriginalTreeSurfaceBottom
+public import Boltzmann.Molecule.Section14OriginalParticlePartition
 
 /-! # Proposition 14.4: actual independent child input product decomposition -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

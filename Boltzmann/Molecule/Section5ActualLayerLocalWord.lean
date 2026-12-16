@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section5ActualLayerCollisionWord
-import Boltzmann.Molecule.LayerCutMolecule
+module
+
+public import Boltzmann.Molecule.Section5ActualLayerCollisionWord
+public import Boltzmann.Molecule.LayerCutMolecule
 
 /-!
 # The actual physical layer subword on the native cut line carrier
@@ -17,6 +19,8 @@ coordinates, with the original clock origin and strict incoming convention.
 No local word, output identity, target dynamics or orbit bijection is given.
 Identification with selected prescribed layer flows remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5ActualInitialCorrelationDomination
-import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
+module
+
+public import Boltzmann.HardSphere.Section5ActualInitialCorrelationDomination
+public import Boltzmann.HardSphere.Section5ActualFullErrorPaperPriorSum
 
 /-!
 # The first actual error PAPER input is bounded by the initial tensor
@@ -9,6 +11,8 @@ label set as its previous set. This preserves the original native weight,
 flow, epsilon and nonroot integral. The only prior bound is the actual
 initial correlation domination; no initial cumulant forest bound is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -59,7 +63,7 @@ private theorem initial_allLabels_input (M : LabeledMolecule) {d : ℕ}
   funext initial
   have present (line : M.data.incidence.Line) : M.labels line ∈ M.labels.labelSet :=
     (M.labels.mem_labelSet _).mpr ⟨line, rfl⟩
-  simp only [sourceInput, present, if_true, Finset.prod_const_one, one_mul]
+  simp only [sourceInput, present, ite_true, Finset.prod_const_one, one_mul]
   apply congrArg input
   funext particle
   rw [initialLabelChart_apply]

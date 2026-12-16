@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyBottomBoundary
-import Boltzmann.Molecule.EmptyRetainedBottomSource
-import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
+module
+
+public import Boltzmann.Molecule.ActualEmptyBottomBoundary
+public import Boltzmann.Molecule.EmptyRetainedBottomSource
+public import Boltzmann.Molecule.Definition814GeneralCutRawStateRecovery
 
 /-!
 # Actual empty-cut retained-bottom source and native composition
@@ -17,6 +19,8 @@ does the genuine bottom zero-block theorem give unit Dirac. This yields the
 literal FREE-before-FIXED integral, without a top-law substitution, source
 matching premise, alignment premise, finite-mass cancellation or new kernel.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -35,7 +39,7 @@ def allFixedToFixedBottom (d : ℕ) (M : RawIncidence)
 
 theorem measurable_allFixedToFixedBottom (d : ℕ) (M : RawIncidence) :
     Measurable (allFixedToFixedBottom d M) :=
-  measurable_pi_lambda _ fun edge =>
+  Measurable.of_eval fun edge =>
     measurable_pi_apply (⟨edge.val.val, edge.property⟩ : Definition73FixedEdge M)
 
 /-- Projecting the proved bottom-only expansion returns the SAME supplied

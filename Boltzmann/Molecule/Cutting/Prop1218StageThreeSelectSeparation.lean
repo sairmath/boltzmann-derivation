@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
 
 /-!
 # Short current paths between terminal SELECT parts
@@ -14,6 +16,8 @@ original lower component. If its two endpoints touch terminal SELECT
 parts, the original touching atoms and path junctions give a bridge of
 length at most four. The terminal condition then identifies those parts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedIncidence
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedIncidence
 
 /-!
 # Literal edges and physical phases of both actual isolated outputs
@@ -8,6 +10,8 @@ edge subtype. Compose that decoder with the original whole-cut equivalence:
 all native edges inject into original edges, preserving literal port incidence
 and forms. Restrict the existing physical phase reader to that same subtype.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

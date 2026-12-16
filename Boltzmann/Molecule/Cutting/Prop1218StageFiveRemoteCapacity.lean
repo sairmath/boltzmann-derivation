@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemoteContact
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCapacity
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemoteContact
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoRemoteCapacity
 
 /-!
 # Upper top-port capacity for actual remote contacts
@@ -11,6 +13,8 @@ remote classes have distinct chosen segments, so at most two can pass
 through a region atom. Actual first contact meets A and gives the capacity
 twice the number of selected cut atoms, not two per arbitrary pair.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

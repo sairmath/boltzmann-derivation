@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompAllRound
-import Boltzmann.Molecule.Cutting.ToyThreeCompIteration
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAllRound
+public import Boltzmann.Molecule.Cutting.ToyThreeCompIteration
 
 /-!
 # Counts for every complete 3COMPUP execution
@@ -8,6 +10,8 @@ The induction follows the supplied trace, splitting off its first actual
 round and applying the same argument to its actual suffix. The potential
 therefore telescopes on the given surviving carriers and output order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.SegmentCount
-import Boltzmann.Basic.PhaseSpace
-import Mathlib.Data.List.NodupEquivFin
+module
+
+public import Boltzmann.Molecule.Cutting.SegmentCount
+public import Boltzmann.Basic.PhaseSpace
+public import Mathlib.Data.List.NodupEquivFin
 
 /-!
 # Original high-to-low bond coordinates on an oriented ov-segment
@@ -16,6 +18,8 @@ statements. For a maximal acyclic segment, two distinct actual incident atoms
 force a nonempty bond carrier by the existing exact path count. This does
 not define the general O-cut or the assignments of Definition 8.12(3).
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -121,9 +125,9 @@ theorem measurePreserving_bondPhaseMeasurableEquiv (segment : M.OvSegment) (d : 
       (volume : Measure (OriginalBond segment → Boltzmann.PhasePoint d))
       (volume : Measure (Fin (bondEdgesHighToLow segment).length → Boltzmann.PhasePoint d)) := by
   classical
-  exact volume_measurePreserving_piCongrLeft
+  exact @volume_measurePreserving_piCongrLeft _ _ _ _
     (fun _ : Fin (bondEdgesHighToLow segment).length => Boltzmann.PhasePoint d)
-    (bondIndexEquiv segment).symm
+    (bondIndexEquiv segment).symm (fun _ => inferInstance) (fun _ => inferInstance)
 
 /-- The ordinary coordinate pushforward is the native product volume. -/
 theorem map_volume_bondPhaseMeasurableEquiv (segment : M.OvSegment) (d : ℕ) :

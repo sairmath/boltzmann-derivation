@@ -1,4 +1,8 @@
-import Boltzmann.Molecule.Definition73FixedStateMutation
+module
+
+public import Boltzmann.Molecule.Definition73FixedStateMutation
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -84,7 +88,7 @@ theorem definition75ScheduledPreviousIndex_eq_some_iff
       dsimp only at hval
       omega
     · rintro ⟨_, hvalue⟩
-      rw [definition75ScheduledPreviousIndex, dif_neg hzero]
+      rw [definition75ScheduledPreviousIndex, dite_eq_right hzero]
       congr 1
       apply Fin.ext
       dsimp only

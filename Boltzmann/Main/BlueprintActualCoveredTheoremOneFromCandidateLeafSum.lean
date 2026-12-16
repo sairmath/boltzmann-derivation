@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualCandidateLeafSum
+module
+
+public import Boltzmann.Estimates.Section92ActualCandidateLeafSum
 
 /-!
 # Theorem 1 from the per-candidate (9.81) leaf sum (positive-root rooted rates)
@@ -32,6 +34,8 @@ The original modules are unchanged; this module is additive.  Nonclaims:
 none of the three named inputs (the leaf-sum producer, the covered through
 producer and the P6.3 producer) is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

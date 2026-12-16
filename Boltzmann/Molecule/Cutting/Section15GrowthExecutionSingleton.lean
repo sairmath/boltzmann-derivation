@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15ClosureCutAfterPartner
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ClosureCutAfterPartner
 
 /-!
 # The singleton terminal growth phase
@@ -10,6 +12,8 @@ cut singly. Its degree-three property and actual complete output type are
 proved from the full original carrier and the genuine unique prefix bond.
 This adapter does not assume an exterior atom outside the terminal base.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,10 @@ theorem Section15OneBondGrowth.singleton_output_threes
     outputs.length = added.length ∧ ∀ output ∈ outputs,
       output.incidence.PieceIsThree Finset.univ Finset.univ := by
   induction growth generalizing data with
-  | nil => simp [toyCutMainActions]
+  | nil =>
+      dsimp only
+      rw [List.map_nil, toyCutMainActions]
+      simp
   | @cons C B rest n fresh bond attached unique transversal tail ih =>
       have inS : n ∈ Finset.univ \ C := by simp [fresh]
       have degree := M.section15GrowthCut_degree_eq_three h path acyclic allC full top bottom
@@ -83,7 +90,7 @@ theorem Section15OneBondGrowth.singleton_output_threes
         (data.toyCutMacroExecution_wellFormed wf selected []).2
         (M.toyCutStateTransition (Finset.univ \ C) stateMap allC wf {n})
       dsimp only
-      rw [List.map_cons, toyCutMainActions, dif_neg (by simp [ToyMainAction.atoms])]
+      rw [List.map_cons, toyCutMainActions, dite_eq_right (by simp [ToyMainAction.atoms])]
       simp only [ToyMainAction.refinement, ToyMainAction.atoms, List.dropLast_singleton,
         List.map_nil, MoleculeData.toyCutMacroExecution_nil, List.singleton_append,
         List.length_cons]

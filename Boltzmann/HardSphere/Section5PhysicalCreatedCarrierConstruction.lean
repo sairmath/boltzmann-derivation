@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
-import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
-import Boltzmann.HardSphere.RootedPenroseCreationDeletion
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
+public import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+public import Boltzmann.HardSphere.RootedPenroseCreationDeletion
 
 /-!
 # Constructing the geometric boundary of an actual physical created source
@@ -14,6 +16,8 @@ target's actual full physical label set. No geometric boundary is an input.
 This constructs the geometric part of the source producer. It does not
 construct the legacy total prescribed-flow or universal-summability fields.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
+module
+
+public import Boltzmann.Estimates.Prop1217ActualFarProfileSplitting
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 /-!
 # Quantitative cost of the actual OWN far-profile splitting
@@ -11,6 +13,8 @@ size. Restricting to the actual reached identities cannot increase it.
 The literal far-profile splitting thus has at most 2^support cases.
 No degree bound for the raw InitialLinkData.Link carrier is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

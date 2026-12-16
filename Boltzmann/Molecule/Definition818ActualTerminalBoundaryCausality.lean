@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
-import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
-import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
+module
+
+public import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
+public import Boltzmann.Molecule.Definition812GeneralCutFreeFixedParameters
+public import Boltzmann.Molecule.Definition818ActualComponentProfileDensity
 
 /-!
 # Actual terminal fixed parameters depend only on earlier terminal coordinates
@@ -18,6 +20,8 @@ It does not yet identify each copied end with a literal earlier terminal
 edge/bond in Remark 8.17; the inherited singleton-lowest-C printed-bottom
 anchor correspondence remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

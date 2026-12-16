@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeConnections
-import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeConnections
+public import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 
 /-!
 # At most two good connections lost in an actual Stage 4 fixed cut
@@ -10,6 +12,8 @@ its degree-three witness, if any, would survive. Two such surviving bonds
 would be connected to each other through the unchanged lower component,
 so they cannot both become non-good. The counting uses actual bond images.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -158,13 +162,13 @@ theorem p1218_stageFour_free_goodUD_loss
       exact connected_via_common hbond (lostCompanion c cLost cNe).2 (lostCompanion d dLost dNe).2
   have lostBound : lost.card ≤ if M.proposition1217IsUDConnection U e.val then 2 else 0 := by
     by_cases boundaryUD : M.proposition1217IsUDConnection U e.val
-    · rw [if_pos boundaryUD]
+    · rw [ite_eq_left boundaryUD]
       by_cases member : e ∈ lost
       · have card := Finset.card_erase_add_one member
         omega
       · rw [Finset.erase_eq_of_notMem member] at survivorsLost
         omega
-    · rw [if_neg boundaryUD]
+    · rw [ite_eq_right boundaryUD]
       apply Nat.le_zero.mpr
       apply Finset.card_eq_zero.mpr
       apply Finset.eq_empty_iff_forall_notMem.mpr

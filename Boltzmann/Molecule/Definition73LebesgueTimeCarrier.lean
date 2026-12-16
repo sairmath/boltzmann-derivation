@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73InputMeasurability
+module
+
+public import Boltzmann.Molecule.Definition73InputMeasurability
 
 /-!
 # Definition 7.3 Lebesgue time carrier and strict-domain integration
@@ -46,6 +48,8 @@ integrability predicate on the paper carrier.
 This module does not define any associated distribution `Delta_n`, their
 product, `I_M`, equation (7.10), or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -814,14 +818,14 @@ theorem mem_definition73NonnegativeTimeOrthant_iff
 theorem measurable_definition73AtomTimeCoe (M : RawIncidence) :
     Measurable (definition73AtomTimeCoe M) := by
   unfold definition73AtomTimeCoe
-  exact measurable_pi_lambda _ fun atom ↦
+  exact Measurable.of_eval fun atom ↦
     measurable_coe_nnreal_real.comp (measurable_pi_apply atom)
 
 /-- Coordinatewise `Real.toNNReal` is measurable. -/
 theorem measurable_definition73AtomTimeToNNReal (M : RawIncidence) :
     Measurable (definition73AtomTimeToNNReal M) := by
   unfold definition73AtomTimeToNNReal
-  exact measurable_pi_lambda _ fun atom ↦
+  exact Measurable.of_eval fun atom ↦
     measurable_real_toNNReal.comp (measurable_pi_apply atom)
 
 /-- The finite-dimensional nonnegative orthant is Borel measurable. -/

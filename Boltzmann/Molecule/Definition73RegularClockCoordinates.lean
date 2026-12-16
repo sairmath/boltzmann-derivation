@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedReductionResidualContact
-import Boltzmann.Molecule.Definition73RegularContactSupport
+module
+
+public import Boltzmann.Molecule.AssociatedReductionResidualContact
+public import Boltzmann.Molecule.Definition73RegularContactSupport
 
 /-!
 # Exact regular-state clock covariance on the original carriers
@@ -23,6 +25,8 @@ bottom volume and a real shift parameter, not an assertion that ambient
 time-null sets pull back through a Dirac measure. No exceptional-set,
 physical-indicator, global flow or input-sign identification is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -52,9 +56,9 @@ def definition73BottomClockOriginMeasurableEquiv (origin : ℝ) :
         funext edge
         change Kinetic.freeTransport (-origin) (Kinetic.freeTransport origin (bottom edge)) = _
         rw [← Kinetic.freeTransport_add, neg_add_cancel, Kinetic.freeTransport_zero] }
-  measurable_toFun := measurable_pi_lambda _ fun edge ↦
+  measurable_toFun := Measurable.of_eval fun edge ↦
     (Kinetic.measurable_freeTransport (-origin)).comp (measurable_pi_apply edge)
-  measurable_invFun := measurable_pi_lambda _ fun edge ↦
+  measurable_invFun := Measurable.of_eval fun edge ↦
     (Kinetic.measurable_freeTransport origin).comp (measurable_pi_apply edge)
 
 /-- The simultaneous original-edge and all-real-time clock change. -/

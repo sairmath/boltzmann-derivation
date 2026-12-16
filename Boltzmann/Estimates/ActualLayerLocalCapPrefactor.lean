@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualFeedbackRawClockWitness
-import Boltzmann.Estimates.ActualFeedbackBlockComponent
-import Boltzmann.Estimates.ActualPointwiseWholeClock
-import Boltzmann.Estimates.ActualLayerFeedbackPrefactor
+module
+
+public import Boltzmann.Estimates.ActualFeedbackRawClockWitness
+public import Boltzmann.Estimates.ActualFeedbackBlockComponent
+public import Boltzmann.Estimates.ActualPointwiseWholeClock
+public import Boltzmann.Estimates.ActualLayerFeedbackPrefactor
 
 /-!
 # The actual layer prefactor needs only the original local component cap
@@ -27,6 +29,8 @@ deletion budget, atomsAt incoming product, and incident native layer-end
 velocities are zero only for the speed bound; all empty components remain.
 This is a per-layer endpoint, not multilayer assembly or full Proposition9.8.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
-import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
-import Boltzmann.Molecule.LineCollisionGraph
+module
+
+public import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
+public import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
+public import Boltzmann.Molecule.LineCollisionGraph
 
 /-!
 # The constructed incidence has the literal physical collision-word graph
@@ -16,6 +18,8 @@ This is the actual graph of the newly constructed raw incidence, with
 atom arity proved rather than supplied. It is not a line-path, layer,
 recollision-bound or topological-reduction existence theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

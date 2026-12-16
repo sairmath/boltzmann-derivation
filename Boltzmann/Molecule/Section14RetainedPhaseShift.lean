@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14RawPhaseShift
-import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
+module
+
+public import Boltzmann.Molecule.Section14RawPhaseShift
+public import Boltzmann.Molecule.Definition73RetainedFixedTopDisintegration
 
 /-!
 # Common phase translation of the actual retained source at every root
@@ -10,6 +12,8 @@ retained kernel, at every fixed top tuple. Fixed and complementary line
 identities, including empty lines, remain. This is the retained-source
 covariance required for the fixed-root localization before (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

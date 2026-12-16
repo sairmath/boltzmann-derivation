@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
-import Boltzmann.Estimates.CharacteristicGainUpperBound
-import Boltzmann.Estimates.GaussianGainReserve
+module
+
+public import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
+public import Boltzmann.Estimates.CharacteristicGainUpperBound
+public import Boltzmann.Estimates.GaussianGainReserve
 
 /-!
 # Original fixed-velocity Gaussian preliminary estimate
@@ -24,6 +26,8 @@ The position exception may depend on target time and fixed velocity. No
 common-all-velocity position event or all-position bound is inferred.
 Zero target time and a singleton physical interval are included.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

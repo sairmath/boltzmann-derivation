@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
-import Boltzmann.Molecule.ActualTerminalPresentationLift
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.ActualMixedTwoFreeReadback
-import Boltzmann.Molecule.ActualODeletionReducedSource
+module
+
+public import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
+public import Boltzmann.Molecule.ActualTerminalPresentationLift
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.ActualMixedTwoFreeReadback
+public import Boltzmann.Molecule.ActualODeletionReducedSource
 
 /-!
 # Actual mixed-two copied-anchor and presentation readback
@@ -17,6 +19,8 @@ is supplied almost everywhere by the actual free-source readback, not by an
 ambient fixed-volume trace.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -197,11 +201,6 @@ theorem anchored_fixed_tuple_eq_actual_reader_of_free_readback
       selection d sourceState.1) wholeEdge.val
   rw [anchorRead]
   rw [generalCutPhaseReader_fixed]
-  change sourceState.1 _ =
-    generalCutFixedBlockPhase wf.linePathWellFormed wf.parentAcyclic
-      selection d sourceState.1
-        (generalCutFixedEdgeEquiv wf.linePathWellFormed wf.parentAcyclic
-          selection wholeEdge)
   rw [named]
   rfl
 

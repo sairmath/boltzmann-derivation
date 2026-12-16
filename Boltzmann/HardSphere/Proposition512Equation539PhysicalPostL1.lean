@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation539PenrosePostL1
-import Boltzmann.HardSphere.Proposition512Equation539PhysicalRetainedAssociatedIntegral
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation539PenrosePostL1
+public import Boltzmann.HardSphere.Proposition512Equation539PhysicalRetainedAssociatedIntegral
 
 /-!
 # Equation-(5.39) post-L1 identity on physical retained coordinates
@@ -15,6 +17,8 @@ collapse.  It does not assert that the original discarded-complement fiber
 series, its outer tail sum, or the actual error orbit has already been
 identified with this post-L1 pullback.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

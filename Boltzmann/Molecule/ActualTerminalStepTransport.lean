@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualTerminalResidualRows
-import Boltzmann.Molecule.FiniteTailResidualAlgebra
-import Boltzmann.Molecule.PiCoordinateEventTransport
+module
+
+public import Boltzmann.Molecule.ActualTerminalResidualRows
+public import Boltzmann.Molecule.FiniteTailResidualAlgebra
+public import Boltzmann.Molecule.PiCoordinateEventTransport
 
 /-!
 # One actual complete-tree residual substitution
@@ -16,6 +18,8 @@ bottom labels, fixed/empty ends, remaining branches and signed clocks remain,
 with exactly one radial factor. This is one finite induction step, not a
 global source or profile-limit theorem and not a new Delta construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -34,13 +38,13 @@ noncomputable section
 
 variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}
 
-private instance block_standardBorel (mask : Finset Bool) :
+instance block_standardBorel (mask : Finset Bool) :
     StandardBorelSpace (CompressedOutput d mask) := by
   letI : StandardBorelSpace (PhasePoint d) := by infer_instance
   change StandardBorelSpace ((Remaining mask → PhasePoint d) × ℝ)
   infer_instance
 
-private instance block_sigmaFinite (mask : Finset Bool) :
+instance block_sigmaFinite (mask : Finset Bool) :
     SigmaFinite (volume : Measure (CompressedOutput d mask)) := by
   letI : SigmaFinite (volume : Measure (PhasePoint d)) := by
     change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))

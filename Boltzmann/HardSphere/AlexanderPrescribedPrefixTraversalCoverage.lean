@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixSourceTraversal
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixTraversalTransport
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixLineCarriers
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixSourceTraversal
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixTraversalTransport
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixLineCarriers
 
 /-!
 # Complete literal particle-line fibers in the actual prefix traversal
@@ -11,6 +13,8 @@ filter proves exact retained atom exhaustion. Decoding a synthetic vacant
 edge on this line contradicts the actual retained-atom witness. No target
 coverage, target path or boundary-end certificate is supplied as input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

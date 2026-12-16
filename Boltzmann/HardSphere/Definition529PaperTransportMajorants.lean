@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition529PaperInputMajorants
-import Boltzmann.HardSphere.ExactPenroseEquation517Series
+module
+
+public import Boltzmann.HardSphere.Definition529PaperInputMajorants
+public import Boltzmann.HardSphere.ExactPenroseEquation517Series
 
 /-!
 # Pointwise majorants through the SAME retained raw transport
@@ -23,6 +25,8 @@ prescription compatibility, existence of the supplied transport boundary,
 integrability, measurable representative, certified/PAPER identification,
 Lemma 5.9 or closure of physical equations (5.12)--(5.13) is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

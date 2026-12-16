@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianSolutionBolControl
-import Boltzmann.Estimates.MildSpatialGradientBolControl
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianSolutionBolControl
+public import Boltzmann.Estimates.MildSpatialGradientBolControl
 
 /-!
 # Local construction from the original joint initial regularity
@@ -24,6 +26,8 @@ at every admitted point. No derivative continuity, velocity regularity,
 mass conservation, old/new solution identification, continuation or
 general Theorem 1 equivalence is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

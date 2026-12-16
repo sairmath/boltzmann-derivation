@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial
-import Boltzmann.HardSphere.Proposition512Equation538TailShift
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial
+public import Boltzmann.HardSphere.Proposition512Equation538TailShift
 
 /-!
 # Support-aware class-first regular series for equation (5.38)
@@ -19,6 +21,8 @@ equivalence.
 No broad integrated covariance boundary, unrealized-placement coverage,
 full-flow bridge, or equation-(5.6) identification is used.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -409,7 +413,7 @@ theorem
       data i family sources z penroseBlock factorization orbitFamily
       definition511Class k = 0 := by
   rw [definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-    dif_neg notSupported]
+    dite_eq_right notSupported]
 
 /-- On realized support, the shifted term displays exactly the two factorial
 coefficients from equation (5.38), while retaining the complete generally
@@ -464,7 +468,7 @@ theorem
               boundary.representative.1) := by
   let boundary := orbitFamily definition511Class k supported
   rw [definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-    dif_pos supported]
+    dite_eq_left supported]
   change definition48InverseFactorialReal k *
       boundary.fullOrbit.normalizedOrbitAverage
         (definition537PhysicalPaperRootSupportedFactorizedRetainedPlacementIntegral
@@ -525,7 +529,7 @@ private theorem definition538PhysicalPaperRootRealizedRegularAmbientClassTerm_sh
         definition511Class k
   · let boundary := orbitFamily definition511Class k supported
     rw [definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-      dif_pos supported]
+      dite_eq_left supported]
     change
       definition538PhysicalPaperRootRealizedRegularAmbientClassTerm data i family
           sources z penroseBlock factorization
@@ -563,7 +567,7 @@ private theorem definition538PhysicalPaperRootRealizedRegularAmbientClassTerm_sh
         boundary.fullOrbit
   · rw [
       definition538PhysicalPaperRootRealizedRegularZeroExtendedShiftedOrbitTerm,
-      dif_neg supported]
+      dite_eq_right supported]
     unfold definition538PhysicalPaperRootRealizedRegularAmbientClassTerm
       definition538PhysicalPaperRootRealizedRegularRawClassTerm
     apply mul_eq_zero_of_right

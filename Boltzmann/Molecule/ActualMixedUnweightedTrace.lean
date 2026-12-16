@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualMixedFluxObservation
+module
+
+public import Boltzmann.Molecule.ActualMixedFluxObservation
 
 /-!
 # Selected-weight insertion into the unchanged mixed retained word
@@ -15,6 +17,8 @@ measurable ENNReal lintegral law, including zero and infinity. No division,
 unweighted free-reader identity, physical original-flux identification,
 chronological reordering or arbitrary-cut-tree coverage is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,8 +1,10 @@
-import Boltzmann.HardSphere.CanonicalStrictCollisionLinePair
-import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
-import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.HardSphere.CanonicalStrictCollisionLinePair
+public import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
+public import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
+public import Mathlib.Data.List.OfFn
 
 /-!
 # The canonical actual strict-past word realizes a modified trajectory
@@ -26,6 +28,8 @@ noncollision premise nor a molecule reduction or a quantitative bound.
 It does not prove any governing-dependent source converse, oracle
 soundness, measurable choice, T-map measurability or flow partition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

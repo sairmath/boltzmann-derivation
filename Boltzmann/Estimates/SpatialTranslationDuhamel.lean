@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.IntervalDuhamelAE
-import Boltzmann.Kinetic.CollisionSpatialIncrement
-import Mathlib.MeasureTheory.Group.Measure
+module
+
+public import Boltzmann.Estimates.IntervalDuhamelAE
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Actual spatial-translation differences of the AE Duhamel formula
@@ -22,6 +24,8 @@ No linearized equation, desired translation modulus, ordinary norm bound,
 evolved spatial regularity, or separate time-integrability premise is used.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -41,7 +45,7 @@ private theorem ae_spatialTranslation {P : Boltzmann.PhasePoint d → Prop}
   have transported := (MeasureTheory.QuasiMeasurePreserving.prodMap
     (measurePreserving_add_right
       (volume : Measure (Boltzmann.Position d)) h).quasiMeasurePreserving
-    (Measure.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hP
+    (MeasureTheory.QuasiMeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))).ae hP
   simpa only [Prod.map, id_eq] using transported
 
 /-- At every admitted integration time, the difference is the actual

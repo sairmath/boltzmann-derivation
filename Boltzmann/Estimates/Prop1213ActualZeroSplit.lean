@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1213ComponentAtomSelection
-import Boltzmann.Estimates.Prop1213ActualAscentInventory
+module
+
+public import Boltzmann.Estimates.Prop1213ComponentAtomSelection
+public import Boltzmann.Estimates.Prop1213ActualAscentInventory
 
 /-!
 # Split the actual zero thin fiber by literal crossing incidence
@@ -9,6 +11,8 @@ witness. The other part consists of whole zero-thin components and costs
 at most the already counted zero-root defect. Neither part changes the
 refinement, molecule, actual deletion trace, or particle-line identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73RadialContactMeasure
-import Boltzmann.HardSphere.ActualOutputNormal
-import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+module
+
+public import Boltzmann.Molecule.Definition73RadialContactMeasure
+public import Boltzmann.HardSphere.ActualOutputNormal
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 /-!
 # Native radial incidence weight in ambient coordinates
@@ -12,6 +14,8 @@ are retained. This consumes the existing genuine native polar map law.
 The direction at zero is totalized explicitly, but the open positive
 radius domain excludes it. No finite integral or conditional law is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ theorem lintegral_radial_weight_eq_ambient {d : ℕ} (hd : 2 ≤ d)
         if c < r then ENNReal.ofReal (r⁻¹) * P (n, r) else 0 := by
     have direction : outputNormal n0 0 (r • (n : Velocity d)) = n := by
       simpa only [zero_add] using outputNormal_add_pos_smul n0 n 0 hr
-    simp only [Q, S, Set.indicator, Set.mem_setOf_eq, norm_smul,
+    simp only [Q, S, Set.indicator, Set.mem_ofPred_eq, norm_smul,
       Real.norm_eq_abs, abs_of_pos hr, CollisionNormal.norm_coe, mul_one, direction]
   have domain : Ioi c ∩ Ioi (0 : ℝ) = Ioi c :=
     inter_eq_left.mpr (fun _ hr => lt_of_le_of_lt hc hr)
@@ -94,9 +98,9 @@ theorem lintegral_radial_weight_eq_ambient {d : ℕ} (hd : 2 ≤ d)
           dsimp only
           rw [ray n hr]
           by_cases bound : c < r
-          · rw [if_pos bound, indicator_of_mem (show r ∈ Ioi c from bound),
+          · rw [ite_eq_left bound, indicator_of_mem (show r ∈ Ioi c from bound),
               ← mul_assoc, coefficient hr]
-          · rw [if_neg bound, indicator_of_notMem (show r ∉ Ioi c from bound), mul_zero]
+          · rw [ite_eq_right bound, indicator_of_notMem (show r ∉ Ioi c from bound), mul_zero]
         _ = _ := by rw [setLIntegral_indicator measurableSet_Ioi, domain]
 
 end

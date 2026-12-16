@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition317CandidateSourceLocalIncidence
-import Boltzmann.Molecule.Section5LayerCutPhysicalGate
+module
+
+public import Boltzmann.Molecule.Definition317CandidateSourceLocalIncidence
+public import Boltzmann.Molecule.Section5LayerCutPhysicalGate
 
 /-!
 # Restriction of an actual current-layer next-atom witness
@@ -13,6 +15,8 @@ No equality between aliases and actual collisions is asserted. No claim
 that an arbitrary enabled atom belongs to this layer is made; the current
 atom supplied here is the actual witness to be localized by a consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

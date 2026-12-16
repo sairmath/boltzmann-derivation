@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition72ActualForestPorts
-import Boltzmann.HardSphere.Proposition72DecoratedPortTransport
+module
+
+public import Boltzmann.HardSphere.Proposition72ActualForestPorts
+public import Boltzmann.HardSphere.Proposition72DecoratedPortTransport
 
 /-!
 # The actual decorated decoder preserves selected-edge port incidence
@@ -10,6 +12,8 @@ the actual incoming marker recovers the same original decoded edge. These
 two cases cover every original port of every selected forest edge. The
 original side arity then proves the reverse incidence implication too.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

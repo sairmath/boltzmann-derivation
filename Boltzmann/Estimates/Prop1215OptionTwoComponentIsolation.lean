@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
 
 /-!
 # Removing one lower component does not affect the others
@@ -9,6 +11,8 @@ component. A cut supported on the other lower components therefore leaves
 every degree in a retained lower component unchanged. This is the local
 independence needed for the sequential component cuts of Option 2.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

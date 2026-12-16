@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Lemma126
-import Boltzmann.Molecule.Cutting.Prop123Run
+module
+
+public import Boltzmann.Molecule.Cutting.Lemma126
+public import Boltzmann.Molecule.Cutting.Prop123Run
 
 /-!
 # Proposition 12.5, Choice 1, on one component
@@ -36,6 +38,8 @@ molecule (cutting `Q` as free, then `M_{>ℓ′}` and `M_{<ℓ′} ∪ (M_{ℓ�
 is not formalized here: the algorithm UP is only formalized on the remainder
 of the whole molecule, not on a free piece.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -218,7 +222,7 @@ theorem exists_step_of_mem_upRunPieces (M : RawIncidence) :
       intro X hX
       obtain ⟨st, A⟩ := e
       by_cases hA : A = ∅
-      · simp only [upRunPieces, hA, if_true] at hX
+      · simp only [upRunPieces, hA, ite_true] at hX
         obtain ⟨st', A', hmem, hA', rfl⟩ := ih hX
         exact ⟨st', A', List.mem_cons_of_mem _ hmem, hA', rfl⟩
       · rw [M.upRunPieces_cons_of_ne st hA] at hX

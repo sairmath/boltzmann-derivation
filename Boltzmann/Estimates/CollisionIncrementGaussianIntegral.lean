@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionTimeGaussianKernel
-import Boltzmann.Estimates.CollisionLocalizationIntegral
+module
+
+public import Boltzmann.Estimates.CollisionTimeGaussianKernel
+public import Boltzmann.Estimates.CollisionLocalizationIntegral
 
 /-!
 # The Gaussian collision integral for spatial increments
@@ -16,6 +18,8 @@ dyadic decomposition, localization exponential, or time-horizon constant.
 No density bound, increment estimate, Duhamel comparison, propagation, or
 pointwise upgrade of an essential bound is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

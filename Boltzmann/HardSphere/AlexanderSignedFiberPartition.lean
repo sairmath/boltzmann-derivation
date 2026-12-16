@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderSignedLocalChangeOfVariables
+module
+
+public import Boltzmann.HardSphere.AlexanderSignedLocalChangeOfVariables
 
 /-!
 # Exact signed fiber decomposition over a disjoint source partition
@@ -7,6 +9,8 @@ The equivalence remembers the actual source point and its unique partition
 index. Finite actual fibers justify the signed sigma sum. No preimages or
 multiplicities are discarded, and no equality is inferred from counts.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

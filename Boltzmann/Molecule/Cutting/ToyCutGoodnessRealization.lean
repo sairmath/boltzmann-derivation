@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
-import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutOperationSecondShapes
 
 /-!
 # Uniform source goodness tested on actual complete two-cut outputs
@@ -13,6 +15,8 @@ is about actual well-formed molecules, not merely raw cut records.
 It tests this two-cut family; goodness along the chosen macro-first main
 execution still uses its own composed-reader correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

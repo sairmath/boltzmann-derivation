@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15NativeCounts
-import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeCounts
+module
+
+public import Boltzmann.Molecule.Cutting.Section15NativeCounts
+public import Boltzmann.Molecule.Cutting.Section15OptionOneWeakGoodNativeCounts
 
 /-!
 # Sufficient weak-good positions inject into actual component counts
@@ -10,6 +12,8 @@ has one component or none at each leaf; the genuine fixed port of a weak
 three supplies its actual native component. No arbitrary same-data output
 is selected, and no weak criterion is renamed as full GoodThree.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

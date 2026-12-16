@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
-import Boltzmann.HardSphere.AlexanderRealTimeNonsimultaneity
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalRealTimeVolume
+public import Boltzmann.HardSphere.AlexanderRealTimeNonsimultaneity
 
 /-!
 # Actual almost-everywhere real-time nonsimultaneity and the BFK bound
@@ -20,6 +22,8 @@ almost every initial state, not only the selected flow representative.
 The finite equal-sphere Euclidean scope, dimension at least two, positive
 diameter and literal nonoverlap-restricted volume are explicit throughout.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

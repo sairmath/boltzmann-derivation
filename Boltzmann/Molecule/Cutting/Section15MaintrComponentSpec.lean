@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrComponentExecution
-import Mathlib.Data.Finset.Pairwise
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrComponentExecution
+public import Mathlib.Data.Finset.Pairwise
 
 /-!
 # Section 15: exact componentwise execution carrier and intact components
@@ -13,6 +15,8 @@ the literal union of the recorded choices. All physical states and maps
 remain those of the constructed execution, and no global-choice equality
 or output-count premise is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

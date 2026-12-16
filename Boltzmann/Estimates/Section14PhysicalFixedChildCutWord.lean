@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section14OriginalFixedChildCutWord
+module
+
+public import Boltzmann.Estimates.Section14OriginalFixedChildCutWord
 
 /-!
 # EACH original root keeps its literal mixed Q through the fixed-child word
@@ -10,6 +12,8 @@ inside the full recovered test. Consumer: physical source side of14.28/P6.1.
 The two correlated raw bottom images remain; native terminal substitution
 and the final rate are separate remaining obligations.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.Molecule.Section14PhysicalFixedChildCutWord
@@ -42,7 +46,7 @@ private theorem measurable_weightedInput {d : ℕ} (source : MoleculeData)
     Measurable (weightedInput source tau root speed rootWeight f remainder V) := by
   have cutoff : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d source.incidence |
       ∀ edge : source.incidence.Edge, ‖(state.1 edge).2‖ ≤ speed} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
   have gaussian : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d source.incidence =>
       Real.exp (rootWeight * ‖(state.1 root).2‖ ^ 2)) := by fun_prop

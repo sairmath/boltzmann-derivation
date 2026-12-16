@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14FirstLayerNormalization
-import Boltzmann.Molecule.Section14DescendantTreeClass
+module
+
+public import Boltzmann.Molecule.Section14FirstLayerNormalization
+public import Boltzmann.Molecule.Section14DescendantTreeClass
 
 /-!
 # Original descendant trees enter the actual first-layer class family
@@ -11,6 +13,8 @@ No substitute tree family, new quotient relation or multiplicity is used.
 This is the representative-level input to the leading-family identification
 in Proposition 6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

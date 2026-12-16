@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
-import Boltzmann.Molecule.Cutting.LayerSelection
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+public import Boltzmann.Molecule.Cutting.LayerSelection
 
 /-!
 # The actual free band's isolated family charges to the original family
@@ -10,6 +12,8 @@ reader. If the target region is also retained, every original bond to it
 lifts to a native bond. Consequently a native isolated component charges
 to a distinct original isolated component of the same original regions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

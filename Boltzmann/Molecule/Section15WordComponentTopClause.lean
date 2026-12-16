@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section15RootPaddingTopClause
-import Boltzmann.Molecule.Section15RootPaddingWord
-import Boltzmann.Molecule.Section15ComponentQualification
-import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingTopClause
+public import Boltzmann.Molecule.Section15RootPaddingWord
+public import Boltzmann.Molecule.Section15ComponentQualification
+public import Boltzmann.Molecule.Cutting.ToyWholeAtomComponents
 
 /-!
 # Original word components supply the exceptional top structure
@@ -17,6 +19,8 @@ after adding the missing original root particles.
 This does not identify a structural component with an E trajectory or
 assert the multi-layer truncation predicate before temporal splicing.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

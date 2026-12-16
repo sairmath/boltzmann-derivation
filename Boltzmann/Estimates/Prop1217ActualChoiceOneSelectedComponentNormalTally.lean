@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
-import Boltzmann.Estimates.ActualLayerPrefixPreservation
-import Boltzmann.Molecule.ActualNativeKeptFreeReadback
+module
+
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTally
+public import Boltzmann.Estimates.ActualLayerPrefixPreservation
+public import Boltzmann.Molecule.ActualNativeKeptFreeReadback
 
 /-!
 # The SAME chosen pair's normal tally on its actual selected component
@@ -19,6 +21,8 @@ whole-cut prescription followed by the true free-output reader. It makes
 no assertion that arbitrary physical port phases agree, and supplies no
 source-map, integral bound, or measure-preservation premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -149,7 +153,7 @@ private theorem selected_component_head_and_normal_tail
       (fun sa => decide (M.PieceIsFortyFour sa.1 sa.2)) = 0 := by
     change T.steps.countP (fun sa => decide (M.PieceIsFortyFour sa.1 sa.2)) = 1 at one44
     rw [split, List.countP_cons] at one44
-    simp only [first, headShape, decide_true, if_true] at one44
+    simp only [first, headShape, decide_true, ite_true] at one44
     omega
   have noFour : T.steps.countP (fun sa => decide (M.PieceIsFour sa.1 sa.2)) = 0 := four
   refine ⟨headShape, ?_⟩

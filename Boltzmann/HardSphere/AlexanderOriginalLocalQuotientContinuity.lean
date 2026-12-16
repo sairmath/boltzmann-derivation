@@ -1,9 +1,11 @@
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalIncoming
-import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
-import Boltzmann.HardSphere.AlexanderOrdinaryMatchingWindow
-import Boltzmann.HardSphere.AlexanderMatchingEndcaps
-import Boltzmann.HardSphere.AlexanderMatchingQuotientContinuity
-import Mathlib.Topology.Order.ProjIcc
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalIncoming
+public import Boltzmann.HardSphere.AlexanderOriginalOpenIntervalCenteredComparison
+public import Boltzmann.HardSphere.AlexanderOrdinaryMatchingWindow
+public import Boltzmann.HardSphere.AlexanderMatchingEndcaps
+public import Boltzmann.HardSphere.AlexanderMatchingQuotientContinuity
+public import Mathlib.Topology.Order.ProjIcc
 
 /-!
 # Genuine quotient continuity for a merely local original trajectory
@@ -20,6 +22,8 @@ Clamping the comparison clock only supplies a total continuous comparison
 map outside that neighborhood. The proof removes the clamp on its actual
 interior window before making any physical trajectory equality assertion.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

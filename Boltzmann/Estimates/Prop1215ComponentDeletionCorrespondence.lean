@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section122
-import Boltzmann.Molecule.Cutting.Definition128
+module
+
+public import Boltzmann.Molecule.Cutting.Section122
+public import Boltzmann.Molecule.Cutting.Definition128
 
 /-!
 # Removing one whole component preserves every other component
@@ -8,6 +10,8 @@ The induced region after deleting a component embeds into the original
 component quotient. Its range is exactly the other component classes,
 and the member sets are literally equal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -149,10 +153,10 @@ theorem q1215_component_sdiff_filtered_count
   change S.card = _ + _
   rw [count]
   by_cases chosen : P (M.componentOfClass D removed)
-  · rw [if_pos chosen]
+  · rw [ite_eq_left chosen]
     have member : removed ∈ S := Finset.mem_filter.mpr ⟨Finset.mem_univ _, chosen⟩
     exact (Finset.card_erase_add_one member).symm
-  · rw [if_neg chosen, Nat.add_zero, Finset.erase_eq_of_notMem]
+  · rw [ite_eq_right chosen, Nat.add_zero, Finset.erase_eq_of_notMem]
     exact fun member => chosen (Finset.mem_filter.mp member).2
 
 end Boltzmann.HardSphere

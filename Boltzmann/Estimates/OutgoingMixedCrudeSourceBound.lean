@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
-import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
-import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
-import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedNormalization
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSupportTransport
+public import Boltzmann.Molecule.Definition93OutgoingOMixedSignedSource
+public import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomNormalization
 
 /-!
 # Crude actual outgoing mixed source bound from the original layer
@@ -31,6 +33,8 @@ This is a native mixed slice, not yet an all-fixed joint integral bound,
 a whole-{44} transfer, physical Delta or full Proposition 9.3.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutStateShapes
-import Boltzmann.Molecule.Cutting.ToyCutMacroShapes
-import Boltzmann.Molecule.Cutting.ToyMainCount
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutStateShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMacroShapes
+public import Boltzmann.Molecule.Cutting.ToyMainCount
 
 /-!
 # Per-action shapes on the actual macro-first output list
@@ -11,6 +13,8 @@ refinement entry. The last binary output is the actual inner fixed
 remainder. This proves pointwise predicate equivalence, not a total count
 argument or a new algorithm.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

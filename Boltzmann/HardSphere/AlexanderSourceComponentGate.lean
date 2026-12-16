@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderCMoleculeComponentRecollision
-import Boltzmann.HardSphere.AlexanderClusterGraphTransport
+module
+
+public import Boltzmann.HardSphere.AlexanderCMoleculeComponentRecollision
+public import Boltzmann.HardSphere.AlexanderClusterGraphTransport
 
 /-!
 # Exact source component predicates and the collision graph
@@ -14,6 +16,8 @@ agree with the graph gate. No component equality or count is an extra
 premise. The printed atom-count alternative is not identified with this
 particle-count statement. No physical reduction existence is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -118,7 +122,6 @@ theorem Definition43PositiveCMoleculePrefixView.alexander_orderedGate_iff_lineGr
       view.wellFormed.atomsHaveTwoTopPorts view.wellFormed.atomsHaveTwoBottomPorts view.isCMolecule,
     view.isCMolecule.alexanderLineComponent_eq_iff view.wellFormed.linePathWellFormed
       view.wellFormed.atomsHaveTwoTopPorts view.wellFormed.atomsHaveTwoBottomPorts]
-  rfl
 
 /-- Keeping only the C-atom subtype preserves this same source predicate
 through the carrier-exact graph isomorphism. -/

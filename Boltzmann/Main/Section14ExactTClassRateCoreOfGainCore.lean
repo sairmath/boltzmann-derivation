@@ -1,7 +1,9 @@
-import Boltzmann.Main.Section14ExactTClassRateCore
-import Boltzmann.Main.Section14CoveredLayerInputSplit
-import Boltzmann.Estimates.Section14ChoiceTwoGainPackageInstance
-import Boltzmann.HardSphere.Section14TErrorCounting
+module
+
+public import Boltzmann.Main.Section14ExactTClassRateCore
+public import Boltzmann.Main.Section14CoveredLayerInputSplit
+public import Boltzmann.Estimates.Section14ChoiceTwoGainPackageInstance
+public import Boltzmann.HardSphere.Section14TErrorCounting
 
 /-!
 # The exact-`T` per-representative core from the generic gain core (node B5)
@@ -33,6 +35,8 @@ representative `M` with NoTwo and `rho > 0`:
 The core `Section14GainCoreStatement` is node B5's open obligation; it is a
 hypothesis here, not an axiom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceFiniteSummability
-import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
-import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrenceFiniteSummability
+public import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
+public import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 
 /-!
 # Automatic inputs of the Proposition-5.12 recurrence at paper layer `1`
@@ -22,6 +24,8 @@ verbatim, and the source assembly is still the field that transitively
 contains the open covariance, regular-tail, and actual-branch data.
 Proposition 5.12 is not made unconditional here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

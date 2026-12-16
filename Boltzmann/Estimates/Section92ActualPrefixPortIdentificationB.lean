@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
-import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
+module
+
+public import Boltzmann.Estimates.Section92ActualGoodThreeTransfersB
+public import Boltzmann.Estimates.Section92ActualIsolatedEventTransfersB
 
 /-!
 # Definition 9.4 ports of a block against the ports of its peel node
@@ -45,6 +47,8 @@ readings at the ports of a singleton block.
 Nonclaims: no estimate, no measure statement; no claim about blocks that are
 not singletons, and no claim about the second block of a `{33A}` component.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -161,7 +165,7 @@ theorem sameMaximalOvSegment_of_dead (hpath : M.LinePathWellFormed)
           have rFixed : X.portForm r = .nonemptyEnd .fixed := by
             rw [rForm]
             unfold brokenForm
-            rw [rAt, kind, if_neg (fun h => AtomKind.noConfusion h), side]
+            rw [rAt, kind, ite_eq_right (fun h => AtomKind.noConfusion h), side]
             rfl
           rw [unique r rAt rFixed]
           exact M.sameMaximalOvSegment_refl _
@@ -178,7 +182,7 @@ theorem sameMaximalOvSegment_of_dead (hpath : M.LinePathWellFormed)
           have bFixed : X.portForm b = .nonemptyEnd .fixed := by
             rw [X.portForm_of_dead bDead]
             unfold brokenForm
-            rw [bAt, kind, if_neg (fun h => AtomKind.noConfusion h), bSide]
+            rw [bAt, kind, ite_eq_right (fun h => AtomKind.noConfusion h), bSide]
             rfl
           rw [← unique b bAt bFixed]
           exact same
@@ -640,8 +644,8 @@ theorem block_three_free_port_intactB (output : PerLeafCore constants input)
       ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.portAtom P) =
         a := by
     rw [(actualBuildPrefixFreeRemainderB output leaf select noTwo n).portAtom P, portEq, eAt]
-  have atomsEq : B.atoms = {(actualBuildPrefixFreeRemainderB output leaf select noTwo n).atom
-      ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.portAtom P)} := by
+  have atomsEq : B.atoms = {((actualBuildPrefixFreeRemainderB output leaf select noTwo n).atom
+      ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).data.incidence.portAtom P))} := by
     rw [blockAtoms, atomsX, siteAt]
   have notDead : ¬ X.dead ((output.word.target leaf.1).incidence.portEdge
       ((actualBuildPrefixFreeRemainderB output leaf select noTwo n).port P)) := by

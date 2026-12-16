@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
+module
+
+public import Boltzmann.Molecule.Definition73PhysicalLabeledReductionExistence
 
 /-!
 # Exact residual time mass at physical initial configurations
@@ -24,6 +26,8 @@ Actual existence is not the molecule-prescribed indicator of (3.8):
 governing dynamics, fixed-end parameters and the separate printed input
 sign are not identified, and Proposition 7.5 is not claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

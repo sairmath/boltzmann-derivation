@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Collision
-import Boltzmann.HardSphere.SphereMeasure
-import Boltzmann.HardSphere.CollisionNormalReversal
+module
+
+public import Boltzmann.HardSphere.Collision
+public import Boltzmann.HardSphere.SphereMeasure
+public import Boltzmann.HardSphere.CollisionNormalReversal
 
 /-!
 # Hard-sphere Boltzmann collision operator
@@ -11,6 +13,8 @@ real-valued gain-minus-loss operator can only be formed from an explicit
 finiteness certificate, so nonintegrable expressions are not silently mapped
 to zero.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Kinetic
 

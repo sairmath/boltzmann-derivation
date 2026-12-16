@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance
-import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalFixedRootNonrootFubini
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance
+public import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualFaithfulnessProved
 
 /-!
 # Source-coherent physical actual-error Fubini for equation (5.38)
@@ -20,6 +22,8 @@ aligned residual and the original source-tail marginal bridge without a new
 analytic premise.  No arbitrary permutation-cardinality equivalence,
 placement constancy, coverage, or full-flow hypothesis is introduced here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -149,7 +153,7 @@ private def definition538PhysicalActualErrorSourceTailFubini_actualErrorOrbitRet
     omega
 
 @[simp]
-private theorem definition538PhysicalActualErrorSourceTailFubini_actualErrorOrbitRetainedRepresentativeAtSourceAmbient_val
+theorem definition538PhysicalActualErrorSourceTailFubini_actualErrorOrbitRetainedRepresentativeAtSourceAmbient_val
     {s : ℕ} {parameters : Definition48Parameters}
     {i : Fin parameters.L}
     (definition511Class : Definition511FError
@@ -530,7 +534,7 @@ private theorem definition538PhysicalActualErrorSourceTailFubini_fixedRootHeadSt
       apply Fin.ext
       rfl
     rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-      dif_pos rootCoordinate, Function.comp_apply, cast_eq,
+      dite_eq_left rootCoordinate, Function.comp_apply, cast_eq,
       Boltzmann.Statistical.appendConfiguration_castAdd]
   · have nonrootCoordinate :
         index.1 - s < M.data.incidence.lineCount - s := by
@@ -543,7 +547,7 @@ private theorem definition538PhysicalActualErrorSourceTailFubini_fixedRootHeadSt
       change index.1 = s + (index.1 - s)
       omega
     rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-      dif_neg rootCoordinate, Function.comp_apply, cast_eq,
+      dite_eq_right rootCoordinate, Function.comp_apply, cast_eq,
       Boltzmann.Statistical.appendConfiguration_natAdd]
 
 /-- After adjoining the discarded `k`-tail, the fixed-root standard block
@@ -602,7 +606,7 @@ private theorem definition538PhysicalActualErrorSourceTailFubini_append_fixedRoo
         apply Fin.ext
         rfl
       rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-        dif_pos rootCoordinate, Function.comp_apply, sourceIndex_eq,
+        dite_eq_left rootCoordinate, Function.comp_apply, sourceIndex_eq,
         Boltzmann.Statistical.appendConfiguration_castAdd]
     · have nonrootCoordinate :
           retainedIndex.1 - s < M.data.incidence.lineCount - s := by
@@ -616,7 +620,7 @@ private theorem definition538PhysicalActualErrorSourceTailFubini_append_fixedRoo
         change retainedIndex.1 = s + (retainedIndex.1 - s)
         omega
       rw [definition538PhysicalNormalizedFixedRootHeadStandardConfiguration,
-        dif_neg rootCoordinate, Function.comp_apply, sourceIndex_eq,
+        dite_eq_right rootCoordinate, Function.comp_apply, sourceIndex_eq,
         Boltzmann.Statistical.appendConfiguration_natAdd,
         Boltzmann.Statistical.appendConfiguration_castAdd]
   · have tailCoordinate :

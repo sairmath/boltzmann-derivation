@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectHighest
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
-import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectHighest
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
+public import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
 
 /-!
 # Original maximal-segment charge for the actual SELECT union
@@ -17,6 +19,8 @@ actual restricted component count. The same SELECT output supplies its
 added atoms, yielding the bound in Proposition 13.11(2). No capacity,
 matching, chosen representative count or independent SELECT run is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

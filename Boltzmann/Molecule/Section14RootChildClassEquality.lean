@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14RootChildMolecule
-import Boltzmann.Molecule.Section14TreeClassRootSplit
+module
+
+public import Boltzmann.Molecule.Section14RootChildMolecule
+public import Boltzmann.Molecule.Section14TreeClassRootSplit
 
 /-! # Proposition 14.4: actual child isomorphisms from original class equality -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

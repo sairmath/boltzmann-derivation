@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73AssembledAssociatedReduction
-import Boltzmann.Molecule.AssociatedReductionCompletedBefore
-import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
-import Boltzmann.Molecule.Definition715LocalContactIdentity
+module
+
+public import Boltzmann.Molecule.Definition73AssembledAssociatedReduction
+public import Boltzmann.Molecule.AssociatedReductionCompletedBefore
+public import Boltzmann.Molecule.Definition73AssembledEdgeCellReader
+public import Boltzmann.Molecule.Definition715LocalContactIdentity
 
 /-!
 # The actual collision gate evaluated on strictly completed atoms
@@ -27,6 +29,8 @@ No statement identifies completedBefore with the unresolved history oracle,
 constructs prescribed dynamics, removes grazing or time ties, changes the
 printed input weight, or proves the physical indicator or Proposition 7.5.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

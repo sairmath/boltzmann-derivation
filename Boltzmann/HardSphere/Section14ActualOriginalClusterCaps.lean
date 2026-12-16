@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5CanonicalDeletedBounds
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionData
-import Boltzmann.Molecule.ComponentRestrictionLineGraph
-import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
+module
+
+public import Boltzmann.HardSphere.Section5CanonicalDeletedBounds
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterReconstructionData
+public import Boltzmann.Molecule.ComponentRestrictionLineGraph
+public import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
 
 /-!
 # Original exact cluster bounds on the genuine reconstructed C clusters
@@ -12,6 +14,8 @@ particle count and circuit rank, then bound every local component by the
 whole reconstructed graph. Only the original exact cluster bounds are used.
 No physical event, BODY witness or trajectory agreement is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

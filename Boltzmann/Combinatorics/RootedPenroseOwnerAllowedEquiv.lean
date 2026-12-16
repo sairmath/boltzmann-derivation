@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Recomputed local Penrose AL-prime for arbitrary component owners
@@ -23,6 +25,8 @@ original indices or assume a local carrier correspondence. For finite
 slots it gives the genuine finite product of these recomputed local sets.
 No Case-2, physical molecule/order adapter or operator identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

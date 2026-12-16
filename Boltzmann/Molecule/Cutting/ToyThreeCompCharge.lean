@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompGain
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompGain
 
 /-!
 # Section 11: actual attachment maps for the component charge
@@ -9,6 +11,8 @@ actual marked atoms. The other components are charged through actual boundary
 parents and top ports of their children in the region. Thus each child can
 receive at most two component charges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

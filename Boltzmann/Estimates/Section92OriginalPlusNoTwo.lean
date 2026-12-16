@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
-import Boltzmann.Molecule.Definition73Equation78PlusInput
-import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
-import Boltzmann.Molecule.InitialGainWeight
+module
+
+public import Boltzmann.Molecule.Section10.PhysicalNoTwoMeasure
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
+public import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
+public import Boltzmann.Molecule.InitialGainWeight
 
 /-!
 # NoTwo eligibility for the original complete PLUS contribution
@@ -13,6 +15,8 @@ functional, with the original epsilon prefactor and one original initial
 gain scalar, is zero. Regular and error classes use this same collision
 measure, so no new class qualification or fixed-fiber null premise occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,7 +67,7 @@ theorem original_plus_gain_lintegral_eq_zero_of_not_noTwo
       have outside : input.2 ∉ definition73RealAssociatedTimeDomain data.layers tau := inside
       dsimp only [Q]
       rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight,
-        if_neg outside, ENNReal.ofReal_zero, mul_zero]
+        ite_eq_right outside, ENNReal.ofReal_zero, mul_zero]
   have zero := wf.setLIntegral_definition73FullRegularAssociatedMeasure_eq_zero_of_not_noTwoOvSegments
     dimension lowest labels presentations tau positive domain (fun _ member => member)
     schedule measurableDomain full failure Q

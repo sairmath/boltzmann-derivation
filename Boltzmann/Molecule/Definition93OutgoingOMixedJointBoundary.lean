@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
-import Boltzmann.Molecule.Definition73ScheduledOriginalOSerialReadback
-import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOMixedBottomChart
+public import Boltzmann.Molecule.Definition73ScheduledOriginalOSerialReadback
+public import Boltzmann.Molecule.Definition93OutgoingTwoAtomForwardSource
 
 /-!
 # Original mixed-fixed O boundary with both native forward contacts
@@ -22,6 +24,8 @@ positive radius, contact-support or source-law premise is assumed. This
 is a joint-measure formula, not an every-mixed-fixed-fiber assertion or an
 unrestricted Delta/physical identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -116,7 +120,8 @@ theorem lintegral_joint_allFixed_test_eq_three_bottom_two_forward
       ((volume : Measure (PhasePoint d)).prod
         ((volume : Measure (PhasePoint d)).prod (volume : Measure (PhasePoint d)))) := by
     convert measurePreserving_originalBottomTripleChart data wellFormed F G different
-      exhaustive presentations bond bondForm uniqueBond secondBond noEmpty d using 1 <;> congr 2
+      exhaustive presentations bond bondForm uniqueBond secondBond noEmpty d using 1
+    congr 2
     exact Subsingleton.elim _ _
   have reads (phases : PhasePoint d × (PhasePoint d × PhasePoint d)) :
       ((bottomChart.symm phases) first,

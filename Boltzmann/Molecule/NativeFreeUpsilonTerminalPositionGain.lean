@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
-import Boltzmann.HardSphere.NativeResidualSmallScaleIntegral
+module
+
+public import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
+public import Boltzmann.HardSphere.NativeResidualSmallScaleIntegral
 
 /-!
 # The actual terminal-position gain for every printed separation exponent
@@ -23,6 +25,8 @@ The existing NativeTerminalPositionMarginal.lintegral_clock_smul theorem
 supplies the complete proved Haar transport. Its proof is reused below
 through a visibility-only export, without a duplicated transport proof.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

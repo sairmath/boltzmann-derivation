@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213HalfUpperCrossingLoss
+module
+
+public import Boltzmann.Estimates.Prop1213HalfUpperCrossingLoss
 
 /-!
 # Original full-rho bookkeeping for every corrected half selector
@@ -9,6 +11,8 @@ constant relations are reused; no legacy selector or positive-only rho
 is constructed. The same actual roots, recollisions, crossing and next
 avoidance counts are bounded for both lower-choice branches.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualEmptyCutCollapse
-import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
-import Boltzmann.Molecule.Definition73RawScheduleIndependence
+module
+
+public import Boltzmann.Molecule.ActualEmptyCutCollapse
+public import Boltzmann.Molecule.Definition73RetainedFixedBottomDisintegration
+public import Boltzmann.Molecule.Definition73RawScheduleIndependence
 
 /-!
 # The genuine bottom source on an actually empty index block
@@ -12,6 +14,8 @@ We then use the independently constructed bottom raw kernel's regular-state
 Dirac theorem and the literal empty complement volume, not the top source
 or support alone. Original isolated empty-edge components are not collapsed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

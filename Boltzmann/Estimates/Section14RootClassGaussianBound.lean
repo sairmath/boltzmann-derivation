@@ -1,8 +1,12 @@
-import Boltzmann.Estimates.Section14TreeClassRootIntegrable
-import Boltzmann.Estimates.Section14TreeClassInputBound
-import Boltzmann.Estimates.GaussianCollisionMoment
+module
+
+public import Boltzmann.Estimates.Section14TreeClassRootIntegrable
+public import Boltzmann.Estimates.Section14TreeClassInputBound
+public import Boltzmann.Estimates.GaussianCollisionMoment
 
 /-! # Proposition 14.4: an actual Gaussian majorant for physical class-root sums -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,7 +108,7 @@ theorem section14TreeClassRootIntegrand_abs_bound {n : ℕ} (treeClass : Section
     have bound := mul_le_mul_of_nonneg_left product
       (le_max_right ⟪rootPhase.2 - parameters.2.2, (parameters.2.1 : Velocity d)⟫_ℝ 0)
     change |(if split.1 = .O then -1 else 1 : ℝ) * _ * _| ≤ _
-    simp only [section14RootGaussianIntegrand, if_pos member, abs_mul,
+    simp only [section14RootGaussianIntegrand, ite_eq_left member, abs_mul,
       signAbs, one_mul, abs_of_nonneg (le_max_right ⟪rootPhase.2 - parameters.2.2, (parameters.2.1 : Velocity d)⟫_ℝ (0 : ℝ))]
     apply bound.trans_eq
     have powers : (K ^ a * H ^ (a + 1)) * (K ^ b * H ^ (b + 1)) = K ^ n * H ^ (n + 2) := by
@@ -116,7 +120,7 @@ theorem section14TreeClassRootIntegrand_abs_bound {n : ℕ} (treeClass : Section
           (max ⟪rootPhase.2 - parameters.2.2, (parameters.2.1 : Velocity d)⟫_ℝ 0 *
             (Real.exp (-sigma * ‖pair.1.2‖ ^ 2) * Real.exp (-sigma * ‖pair.2.2‖ ^ 2))) := by ring
       _ = _ := by rw [powers, pairGaussian]; ring
-  · simp only [section14TreeRootClassIntegrand, section14RootGaussianIntegrand, if_neg member, mul_zero, abs_zero, le_refl]
+  · simp only [section14TreeRootClassIntegrand, section14RootGaussianIntegrand, ite_eq_right member, mul_zero, abs_zero, le_refl]
 
 end
 end Boltzmann.Molecule

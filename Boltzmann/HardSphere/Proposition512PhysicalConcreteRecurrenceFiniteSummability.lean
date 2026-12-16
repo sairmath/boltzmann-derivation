@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrence
-import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
+module
+
+public import Boltzmann.HardSphere.Proposition512PhysicalConcreteRecurrence
+public import Boltzmann.HardSphere.Remark513Equation532Definition511FiniteSummability
 
 /-!
 # Proposition-5.12 recurrence boundary from finite error orbits
@@ -15,6 +17,8 @@ covariance, density covariance, regular and upper integrability, and upper
 naturality inputs.  Only the former `forall z` upper-class summability input
 is removed.  Positivity of `epsilon` is not used in this finite-index route.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5Equation561RetainedOrbitOrder
-import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
+module
+
+public import Boltzmann.HardSphere.Section5Equation561RetainedOrbitOrder
+public import Boltzmann.HardSphere.Definition514MarkedDataIsoWeight
 
 /-!
 # The original (5.15) instance on the actual retained orbit
@@ -11,6 +13,8 @@ interface. The component permutation is retained. Equation (5.15) itself
 remains an explicit physical input until constructed for the actual Penrose
 operator; neither this file nor its naming claims that construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Section5ActualRegularAggregateRootCovariance
-import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
-import Boltzmann.HardSphere.Section5ActualSectorAESymmetry
+module
+
+public import Boltzmann.HardSphere.Section5ActualRegularAggregateRootCovariance
+public import Boltzmann.HardSphere.Section5ActualRegularClassCorrelation
+public import Boltzmann.HardSphere.Section5ActualSectorAESymmetry
 
 /-!
 # Root symmetry of the original complete regular correlation class sum
@@ -12,6 +14,8 @@ sector symmetry. The actual previous density, original class/particle
 series interchange and whole nonroot correlation orbit supply the final
 class-sum identity, including the zero absent and nonfull branches.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

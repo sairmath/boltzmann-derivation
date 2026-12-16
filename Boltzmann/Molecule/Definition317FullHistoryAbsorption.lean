@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
 
 /-!
 # Geometric absorption after a complete actual C-history
@@ -10,6 +12,8 @@ retained subset to exhaust the ambient finite atom carrier. Consequently
 the original geometric governing rule cannot enable any further atom.
 No restriction is placed on the extension after the original horizon.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

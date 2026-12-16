@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderReductionLineParticles
-import Boltzmann.Molecule.TrajectoryPieceUniqueness
+module
+
+public import Boltzmann.HardSphere.AlexanderReductionLineParticles
+public import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
 # Closing actual maximal pieces at regular phase values
@@ -14,6 +16,8 @@ does not control the right position germ.
 This is a physical continuity lemma, not an assumed line-particle bijection.
 It locates any possible change of represented line at an actual collision.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

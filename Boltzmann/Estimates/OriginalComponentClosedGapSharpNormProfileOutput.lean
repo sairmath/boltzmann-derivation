@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.OriginalComponentFreeUpsilonAllSerialCasesSignedOutput
-import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
-import Boltzmann.Molecule.OriginalTwoContactGapBoundary
-import Boltzmann.Molecule.Definition73OriginalTwoAtomTimeDomainBoundary
-import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
-import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
+module
+
+public import Boltzmann.Estimates.OriginalComponentFreeUpsilonAllSerialCasesSignedOutput
+public import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
+public import Boltzmann.Molecule.OriginalTwoContactGapBoundary
+public import Boltzmann.Molecule.Definition73OriginalTwoAtomTimeDomainBoundary
+public import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
+public import Boltzmann.Molecule.Definition93TwoAtomSevenEdgeNoEmpty
 
 /-!
 # Original whole-{33B} closed-gap selection: own sharp norm and profile output
@@ -36,6 +38,8 @@ trace is assumed. The complementary branch is NOT discarded or given
 this gain. No algorithmic cell selection or whole Proposition9.3 claim
 is made; unselected components, including isolated empty edges, remain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ private theorem closed_gap_geometry {M : RawIncidence} {d : ℕ}
         r < ‖(state.1 edge).2 - (state.1 edge').2‖}
   have closed : IsClosed event := by
     dsimp only [event]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isClosed_le continuous_const (by fun_prop)).inter ?_
     refine isClosed_iInter fun atom =>
       isClosed_iInter fun edge =>
@@ -85,7 +89,7 @@ private theorem closed_gap_geometry {M : RawIncidence} {d : ℕ}
     exact isClosed_le continuous_const (by fun_prop)
   have opened : IsOpen strict := by
     dsimp only [strict]
-    simp only [Set.setOf_and, Set.setOf_forall]
+    simp only [Set.ofPred_and, Set.ofPred_forall]
     refine (isOpen_lt continuous_const (by fun_prop)).inter ?_
     refine isOpen_iInter_of_finite fun atom =>
       isOpen_iInter_of_finite fun edge =>

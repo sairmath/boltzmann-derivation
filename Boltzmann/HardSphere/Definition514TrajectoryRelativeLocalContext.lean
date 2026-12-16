@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ProjectedDynamicsCertificate
+module
+
+public import Boltzmann.HardSphere.Definition514ProjectedDynamicsCertificate
 
 /-!
 # A standard local-context interface for the trajectory-relative projection
@@ -17,6 +19,8 @@ certificate.  Consequently the resulting standard-form context and
 certificate still do not establish independent component-flow selection,
 equation (5.59), the physical Penrose factorization, or Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

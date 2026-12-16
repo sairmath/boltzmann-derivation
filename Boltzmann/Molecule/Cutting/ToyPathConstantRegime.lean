@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
 
 /-!
 # The explicit two-layer constant regime on the original candidate counts
@@ -9,6 +11,8 @@ roots small compared with rho and v-star. A separate scalar choice realizes
 any prescribed finite hierarchy multiplier; it does not claim one fixed C
 works for every unbounded later C'.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutFixedLines
-import Boltzmann.Molecule.ActualNestedConsumedMask
+module
+
+public import Boltzmann.Estimates.Section14NextCutFixedLines
+public import Boltzmann.Molecule.ActualNestedConsumedMask
 
 /-!
 # Actual continued fixed inputs retain their native true TOP readback
@@ -11,6 +13,8 @@ Internal copies retain the existing serial O proof. This pointwise native
 geometry supplies EACH fixed-input contact readback for the continued
 physical14.28/P6.1/Theorem1 source, before any volume or test is integrated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.LayerCutRawLinePath
-import Boltzmann.Molecule.LayerCutInitialLinkCarrier
+module
+
+public import Boltzmann.Molecule.LayerCutRawLinePath
+public import Boltzmann.Molecule.LayerCutInitialLinkCarrier
 
 /-!
 # Actual initial-link endpoints of the temporal raw incidence
@@ -10,6 +12,8 @@ the proved bottom-end/line equivalence of the actual temporal raw
 incidence. No forest, matching, endpoint-distinctness, layer-data
 certificate or target initial-link well-formedness is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

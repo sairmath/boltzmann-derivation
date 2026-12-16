@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # The actual erased-singleton piece in a complete-component restriction
@@ -17,6 +19,8 @@ here is the erased-singleton auxiliary piece. No general SeesAtom
 transport, target shape, target degree, absence of empty edges or successful
 cutting run is supplied. Other source components remain in the source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -163,7 +167,7 @@ theorem p1217_erase_singleton_piecePortForm
   have eraseLaw := intact_erase_iff r p.edge removed
   have singletonLaw := intact_singleton_iff r p.edge survivor
   unfold RawIncidence.piecePortForm RawIncidence.portForm
-  rw [if_neg noNativeNext, if_neg noOriginalNext]
+  rw [ite_eq_right noNativeNext, ite_eq_right noOriginalNext]
   simp only [r.portEdge_map, eraseLaw, singletonLaw, r.edgeForm_map,
     r.portAtom_map, r.atomKind_map, r.portSide_map]
   rfl

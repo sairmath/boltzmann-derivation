@@ -1,4 +1,8 @@
-import Boltzmann.Estimates.Prop1217ClassifiedFamilyDenseLayer
+module
+
+public import Boltzmann.Estimates.Prop1217ClassifiedFamilyDenseLayer
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

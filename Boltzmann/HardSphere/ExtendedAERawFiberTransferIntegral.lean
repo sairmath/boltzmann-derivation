@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
-import Boltzmann.HardSphere.ExtendedAEIntegrableBranchSeries
-import Boltzmann.Molecule.SigmaBranchFiberSummability
+module
+
+public import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
+public import Boltzmann.HardSphere.ExtendedAEIntegrableBranchSeries
+public import Boltzmann.Molecule.SigmaBranchFiberSummability
 
 /-!
 # Integrable raw E-flow preimage sums on the original carrier
@@ -26,6 +28,8 @@ fiber bound, T-flow law, semigroup, or complete Proposition 4.5 is claimed.
 The legacy total-realization transport is not silently identified with
 this guarded-realization raw preimage sum.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

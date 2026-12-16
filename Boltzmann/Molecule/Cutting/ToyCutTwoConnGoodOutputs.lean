@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodness
-import Boltzmann.Molecule.Cutting.ToyCutTwoConnShapes
-import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodness
+public import Boltzmann.Molecule.Cutting.ToyCutTwoConnShapes
+public import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
 
 /-!
 # Good actual two-connection outputs with the original exact counter
@@ -11,6 +13,8 @@ uniform goodness is applied to each legal cut before counting. Every actual
 output uses the literal composed reader image of the one original support.
 No new run, cut executor, or output-goodness assumption is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

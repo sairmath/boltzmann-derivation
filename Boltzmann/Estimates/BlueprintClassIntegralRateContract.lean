@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping
-import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
+module
+
+public import Boltzmann.Estimates.Section6FirstErrorAttainedIntegralGrouping
+public import Boltzmann.HardSphere.Section5ActualMeasurableLayerApproximation
 
 /-!
 # I1: the missing rates on the three actual class images
@@ -20,6 +22,8 @@ named upstream obligations. Uniform existence of the constants and epsilon
 threshold will use the NATIVE I3 contract; it is not asserted here from an
 arbitrary measurable representative or from these rate predicates alone.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

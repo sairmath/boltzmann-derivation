@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.UDMolecule
-import Boltzmann.Molecule.Cutting.ForestUnion
-import Boltzmann.Molecule.Cutting.MonoDown
-import Boltzmann.Molecule.Cutting.Definition128
+module
+
+public import Boltzmann.Molecule.Cutting.UDMolecule
+public import Boltzmann.Molecule.Cutting.ForestUnion
+public import Boltzmann.Molecule.Cutting.MonoDown
+public import Boltzmann.Molecule.Cutting.Definition128
 
 /-!
 # Definition 12.14 run as a cutting execution
@@ -232,6 +234,8 @@ the structural condition to the forest property, so the forest clause of
   proves; "each component of `Y` is a tree" is likewise a hypothesis here,
   taken from Proposition 12.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

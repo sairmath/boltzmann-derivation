@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.SphereMeasure
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+module
+
+public import Boltzmann.HardSphere.SphereMeasure
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Uniform volume of a translated normal-velocity slab
@@ -21,6 +23,8 @@ AE restriction to a singular fiber. It does NOT bound the collision flux
 by delta: a shifted slab does not imply that bound. Original speed support,
 signed-time decomposition and an actual-source integral proof remain needed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -73,7 +77,7 @@ theorem volume_shifted_normal_velocity_le
     have coordinates (j : Fin d) : lower j ≤ T v₂ j ∧ T v₂ j ≤ upper j := by
       by_cases hj : j = i
       · subst j
-        simp only [lower, upper, if_pos rfl, T]
+        simp only [lower, upper, ite_eq_left rfl, T]
         change center - delta ≤ (A.symm v₂) i ∧ (A.symm v₂) i ≤ center + delta
         dsimp only [center]
         obtain ⟨left, right⟩ := abs_le.mp slab
@@ -82,10 +86,10 @@ theorem volume_shifted_normal_velocity_le
           simpa only [Real.norm_eq_abs] using
             (PiLp.norm_apply_le (A.symm v₂) j).trans
               ((A.symm.norm_map v₂).le.trans hv₂.1)
-        simpa only [lower, upper, if_neg hj, T] using abs_le.mp bounded
+        simpa only [lower, upper, ite_eq_right hj, T] using abs_le.mp bounded
     exact ⟨fun j => (coordinates j).1, fun j => (coordinates j).2⟩
   have principal_length : upper i - lower i = 2 * delta := by
-    simp only [upper, lower, if_pos rfl]
+    simp only [upper, lower, ite_eq_left rfl]
     ring
   have transverse_product :
       (∏ j ∈ Finset.univ.erase i, ENNReal.ofReal (upper j - lower j)) =
@@ -96,7 +100,7 @@ theorem volume_shifted_normal_velocity_le
         intro j hj
         have different : j ≠ i := (Finset.mem_erase.mp hj).1
         congr 1
-        simp only [upper, lower, if_neg different]
+        simp only [upper, lower, ite_eq_right different]
         ring
       _ = _ := by
         rw [Finset.prod_const, Finset.card_erase_of_mem (Finset.mem_univ i)]

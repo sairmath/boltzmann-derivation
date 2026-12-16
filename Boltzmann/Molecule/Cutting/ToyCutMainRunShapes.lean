@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
-import Boltzmann.Molecule.Cutting.ToyCutMainExecution
-import Boltzmann.Molecule.Cutting.ToyRefinementEntries
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutMainActionShapes
+public import Boltzmann.Molecule.Cutting.ToyCutMainExecution
+public import Boltzmann.Molecule.Cutting.ToyRefinementEntries
 
 /-!
 # Positional shape correspondence along the same actual main run
@@ -11,6 +13,8 @@ fixed remainder, using the current original-atom map at each step. It proves
 the three shape equivalences before any filtered counts are taken. It does
 not choose a different run or assert a quantitative Model I bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -53,16 +57,18 @@ theorem ToyMainRun.toyCut_outputs_shapes {M : RawIncidence}
   induction run with
   | nil st =>
       intro hf data hdata stateMap
-      simp only [List.map_nil, toyCutMainActions, toyMainEntries, List.flatMap_nil]
+      rw [List.map_nil, toyCutMainActions]
+      simp only [toyMainEntries, List.flatMap_nil]
       exact List.Forall₂.nil
   | @cons st st' fin op steps step run ih =>
       intro hf data hdata stateMap
       have hlocal := M.toyCutMainAction_shapes st.up.remaining stateMap hpath hC hdata
         st.up.focus st.up.anchor op (step.atoms_subset hf) (step.refinement_pairwise hdis hf)
       have ih' := ih (step.focus_subset hdis hf)
-      simp only [List.map_cons, toyMainEntries, List.flatMap_cons]
+      simp only [toyMainEntries, List.flatMap_cons]
+      rw [List.map_cons]
       by_cases hempty : op.atoms = ∅
-      · simp only [if_pos hempty] at hlocal
+      · simp only [ite_eq_left hempty] at hlocal
         have hentries : op.entries st.up = [] := List.forall₂_nil_left_iff.mp hlocal
         rw [hentries, List.nil_append]
         have hremaining : st'.up.remaining = st.up.remaining := by
@@ -71,10 +77,10 @@ theorem ToyMainRun.toyCut_outputs_shapes {M : RawIncidence}
         have hfold : (steps.map Prod.snd).foldl (fun T op => T \ op.atoms) st.up.remaining =
             (op :: steps.map Prod.snd).foldl (fun T op => T \ op.atoms) st.up.remaining := by
           simp only [List.foldl_cons, hempty, Finset.sdiff_empty]
-        rw [toyCutMainActions, dif_pos hempty]
+        rw [toyCutMainActions, dite_eq_left hempty]
         rw [result_cast_outputs M hfold (congrArg M.ToyCutMainResult hfold.symm)]
         exact ih' data hdata stateMap
-      · simp only [if_neg hempty] at hlocal
+      · simp only [ite_eq_right hempty] at hlocal
         rw [step.remaining_eq] at ih'
         let A := M.toyCutStateSelection st.up.remaining stateMap op.atoms
         let innerCuts := op.refinement.dropLast.map
@@ -82,7 +88,7 @@ theorem ToyMainRun.toyCut_outputs_shapes {M : RawIncidence}
         have hlater := ih' (data.toyCutMacroExecution hdata A innerCuts).2
           (data.toyCutMacroExecution_wellFormed hdata A innerCuts).2
           (M.toyCutStateTransition st.up.remaining stateMap hC hdata op.atoms)
-        rw [toyCutMainActions, dif_neg hempty]
+        rw [toyCutMainActions, dite_eq_right hempty]
         exact List.rel_append hlocal hlater
 
 end

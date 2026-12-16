@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSelectedOReadback
-import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
-import Boltzmann.Molecule.ActualRecoveredClockCapDescent
-import Boltzmann.Molecule.ActualRawTerminalFreeDescent
-import Boltzmann.Molecule.ActualMixedCommonScalar
+module
+
+public import Boltzmann.Molecule.ActualSelectedOReadback
+public import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
+public import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+public import Boltzmann.Molecule.ActualRawTerminalFreeDescent
+public import Boltzmann.Molecule.ActualMixedCommonScalar
 
 /-!
 # Actual selected-O unit trace preserves current spatial boxes
@@ -15,6 +17,8 @@ epsilon factor. Current fields, empty edges, full clocks and cap are kept.
 This serves actual boxed-word finiteness, not the sharp gain or angular
 integration required for the complete paper estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

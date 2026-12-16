@@ -1,7 +1,11 @@
-import Boltzmann.Molecule.Section14TreeRootEdgePartition
-import Boltzmann.Molecule.Section14OriginalParticlePartition
+module
+
+public import Boltzmann.Molecule.Section14TreeRootEdgePartition
+public import Boltzmann.Molecule.Section14OriginalParticlePartition
 
 /-! # Proposition 14.4: exact original carrier charts for reconstruction -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

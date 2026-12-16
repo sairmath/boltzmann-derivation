@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
+public import Mathlib.Analysis.Calculus.MeanValue
 
 /-!
 # Spatial Lipschitz control of a specified actual Gaussian iterate limit
@@ -24,6 +26,8 @@ here, and no measurability, derivative convergence, everywhere derivative,
 mild equation, ordinary Bol norm, mass or old-solution identification
 is inferred. The uniform-in-time Lipschitz bound B is also retained.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

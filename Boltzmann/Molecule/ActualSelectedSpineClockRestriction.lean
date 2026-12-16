@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualSelectedSpineClockDomain
+module
+
+public import Boltzmann.Molecule.ActualSelectedSpineClockDomain
 
 /-!
 # The literal dyadic native trace integrates on the actual projected clocks
@@ -13,6 +15,8 @@ No source-AE assertion is transferred to the unweighted trace. This is the
 time-domain step of the actual T/Y application, not its velocity volume or
 the remaining native estimates.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -111,11 +115,11 @@ theorem lintegral_literal_dyadic_graph_eq_projectedClock_restrict
             exact notIn (selectedClocks_mem_projectedDomain_of_graph_literal_ne_zero
               mask orientations full d lowest labels tau fA epsilon initialLinks event
               presentations theta obs graph nonzero)
-          rw [if_pos graph]
+          rw [ite_eq_left graph]
           by_cases radius : obs.2 ∈ dyadic
           · rw [Set.indicator_of_mem radius, zero, zero_mul, mul_zero]
           · rw [Set.indicator_of_notMem radius, mul_zero]
-        · rw [if_neg graph]
+        · rw [ite_eq_right graph]
       _ = 0 := trace_zero mask d epsilon full choices theta
   rw [← lintegral_indicator measurableT J]
   apply lintegral_congr

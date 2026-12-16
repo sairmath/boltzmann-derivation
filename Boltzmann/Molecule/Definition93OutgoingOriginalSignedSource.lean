@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OutgoingOriginalActualFreeSource
-import Boltzmann.Molecule.Definition73OriginalRawAtomAbsoluteIntegral
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+module
+
+public import Boltzmann.Molecule.Definition93OutgoingOriginalActualFreeSource
+public import Boltzmann.Molecule.Definition73OriginalRawAtomAbsoluteIntegral
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 /-!
 # Genuine original L1 and signed outgoing source transport
@@ -19,6 +21,8 @@ Bochner integrals being zero otherwise. No L1, source, normalization,
 positivity, contact or support premise is added; L1 itself is not asserted
 unconditionally. Every original fixed phase, label and signed clock stays.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

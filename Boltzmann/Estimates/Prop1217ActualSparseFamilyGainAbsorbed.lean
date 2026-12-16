@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217SparseLogGainAbsorption
+module
+
+public import Boltzmann.Estimates.Prop1217SparseLogGainAbsorption
 
 /-!
 # Uniform absorption of the complete actual sparse OWN family
@@ -10,6 +12,8 @@ summing every OWN candidate and every sparse/far cell. Original real
 atom/rho size estimates remain explicit pending their real-scale source
 connection; no final family or integral estimate is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

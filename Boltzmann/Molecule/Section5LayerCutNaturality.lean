@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.LayerCutMolecule
-import Boltzmann.Molecule.Isomorphism
-import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
+module
+
+public import Boltzmann.Molecule.LayerCutMolecule
+public import Boltzmann.Molecule.Isomorphism
+public import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 
 /-!
 # Literal carrier naturality for actual temporal cuts
@@ -11,6 +13,8 @@ All maps below restrict the supplied molecule-data isomorphism to the
 actual retained atom, port, edge, occurring-line and initial-link carriers.
 Synthetic empty edges follow the actual occurring lines with no layer atom.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -433,9 +437,9 @@ def dataIso : MoleculeDataIso (source.layerCutMoleculeData sourceWF sourceLayer)
         FinishLayer.rootSentinel else FinishLayer.physical (target.layerCutSoleLayer targetLayer)) = _
     have crosses := lineCrossesAt_iff iso sourceLayer targetLayer sameLayer original.1
     by_cases sourceCrosses : source.layers.LineCrossesAt original.1 sourceLayer
-    · simp only [if_pos sourceCrosses, if_pos (crosses.mpr sourceCrosses)]
+    · simp only [ite_eq_left sourceCrosses, ite_eq_left (crosses.mpr sourceCrosses)]
       rfl
-    · simp only [if_neg sourceCrosses, if_neg (fun h => sourceCrosses (crosses.mp h))]
+    · simp only [ite_eq_right sourceCrosses, ite_eq_right (fun h => sourceCrosses (crosses.mp h))]
       exact congrArg some sameLayer.symm
   linkEnds_map link := by
     apply ((rawIso iso sourceLayer targetLayer sameLayer sourceWF targetWF).linkEnds_map_iff_linkLines_map

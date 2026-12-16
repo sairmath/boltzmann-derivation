@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.IncomingMixedCrudeSourceBound
-import Boltzmann.Molecule.Definition93IncomingOMixedBoundaryDensity
-import Boltzmann.Molecule.Definition93IncomingOMixedFiberReadback
-import Boltzmann.Estimates.StrongClosePhasePairVolume
+module
+
+public import Boltzmann.Estimates.IncomingMixedCrudeSourceBound
+public import Boltzmann.Molecule.Definition93IncomingOMixedBoundaryDensity
+public import Boltzmann.Molecule.Definition93IncomingOMixedFiberReadback
+public import Boltzmann.Estimates.StrongClosePhasePairVolume
 
 /-!
 # Strong-close original incoming-mixed endpoints in the actual joint source
@@ -27,6 +29,8 @@ physical conditional measure is used. Other kinds/orientations, marking
 normalization and the completed {44} gain are not claimed.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

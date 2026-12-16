@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section15PhysicalNoTwo
-import Boltzmann.Molecule.Governing
+module
+
+public import Boltzmann.Molecule.Section15PhysicalNoTwo
+public import Boltzmann.Molecule.Governing
 
 /-!
 # Pointwise NoTwo on the same prescribed terminal history
@@ -16,6 +18,8 @@ almost-everywhere specialization nor an assumed NoTwo condition is used.
 This proves no source realization, fullness, native connectedness or
 ordering of arbitrary all-edge inputs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

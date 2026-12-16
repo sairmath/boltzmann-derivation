@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section5TopologicalCreatedWeight
-import Boltzmann.HardSphere.Section5TopologicalSourceClassSum
+module
+
+public import Boltzmann.HardSphere.Section5TopologicalCreatedWeight
+public import Boltzmann.HardSphere.Section5TopologicalSourceClassSum
 
 /-!
 # Actual complete equation-(5.25) source-to-created operator reindexing
@@ -13,6 +15,8 @@ original bijection then reindexes the entire concrete operator sum.
 The separate paper-root restriction and Penrose evaluation are not inferred
 from this broad all-physical-label equality.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition93OrientedActualFreeBottomDisintegration
+module
+
+public import Boltzmann.Molecule.Definition93OrientedActualFreeBottomDisintegration
 
 /-!
 # Literal joint fixed-bottom test on the actual free source
@@ -18,6 +20,8 @@ exhaustive-two-atom, no-empty or cardinality premise is added. Empty
 spectators, signed clocks, the arbitrary actual schedule and real epsilon
 remain. This does not identify the original mixed-fixed source.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

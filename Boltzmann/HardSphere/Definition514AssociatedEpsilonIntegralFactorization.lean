@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedIntegralFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ActualLabeledAssociatedIntegralFactorization
 
 /-!
 # Epsilon-prefactor factorization for the actual associated integral
@@ -20,6 +22,8 @@ This remains a fixed-family labeled-associated counterpart of the
 factorization used in (5.60).  It neither establishes the arbitrary-input
 Penrose operator identity (5.59) nor completes Proposition 5.16.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

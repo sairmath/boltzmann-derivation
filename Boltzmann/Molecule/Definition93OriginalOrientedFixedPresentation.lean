@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalThirtyThreeAUniqueBond
-import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
+module
+
+public import Boltzmann.Molecule.Definition93OriginalThirtyThreeAUniqueBond
+public import Boltzmann.Molecule.Definition93OriginalFixedPortPresentation
 
 /-!
 # Original {33A} fixed coordinates in actual parent/child order
@@ -20,6 +22,8 @@ original fixed carrier and literal bottom/top bond slots are derived.
 No no-empty or seven-edge hypothesis, prescribed fixed shape, new source
 identity, reversal, contact or analytic premise is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

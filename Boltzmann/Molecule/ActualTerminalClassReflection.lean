@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualCutClassReflection
-import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
+module
+
+public import Boltzmann.Molecule.ActualCutClassReflection
+public import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 
 /-!
 # Same original class through every actual terminal embedding
@@ -11,6 +13,8 @@ component restriction. Prove its phase reading and class reflection, then
 identify it with the existing terminalOriginalEdge. No unrelated reader or
 new alignment hypothesis is given to the downstream consumer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -175,7 +179,7 @@ theorem terminalOriginalEdge_eq_sourceEdge {data : MoleculeData} {wf : data.Well
   rw [readback] at same
   have backward : sourceEdge tree terminal edge ≠ terminalOriginalEdge tree terminal edge :=
     Ne.symm different
-  exact distinct (by simpa only [phases, if_pos rfl, if_neg backward] using same)
+  exact distinct (by simpa only [phases, ite_eq_left rfl, ite_eq_right backward] using same)
 
 /-- Exact class compatibility for the ALREADY used terminal reader. This
 is the consumer form needed to align canonical terminal copied anchors. -/

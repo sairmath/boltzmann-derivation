@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75ChronologicalTimeSector
-import Boltzmann.Molecule.Definition73OriginalTargetPrefixRelativeRealization
+module
+
+public import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+public import Boltzmann.Molecule.Definition73OriginalTargetPrefixRelativeRealization
 
 /-!
 # Original strict-domain clocks bound retained layers at a grid horizon
@@ -21,6 +23,8 @@ fullness, regularity, complete D and injective clocks remain explicit;
 neither a retained-layer alignment premise nor an original upper-layer
 bound is needed. No history-oracle acceptance is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

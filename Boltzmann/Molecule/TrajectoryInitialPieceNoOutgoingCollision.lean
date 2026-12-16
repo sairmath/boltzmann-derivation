@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # A piece containing zero cannot be an outgoing collision piece
@@ -24,6 +26,8 @@ The actual CollisionAtPair already supplies the needed jump; no outgoing
 limit is replaced by an assumed incoming value. This does not establish
 that any independently chosen piece contains zero or is source-initial.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

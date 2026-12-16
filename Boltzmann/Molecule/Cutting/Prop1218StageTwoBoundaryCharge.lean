@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
-import Boltzmann.Molecule.Cutting.Remark106
-import Boltzmann.Molecule.Cutting.PieceShape
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoOvBoundary
+public import Boltzmann.Molecule.Cutting.Remark106
+public import Boltzmann.Molecule.Cutting.PieceShape
 
 /-!
 # Exact fixed-end charge at the boundary of a lower cut
@@ -12,6 +14,8 @@ for the affected maximal ov-segments, including their intermediate
 O-atoms. No assumption that a boundary atom originally had degree four
 is made.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -195,14 +199,14 @@ theorem p1218_boundary_newlyFixed_card
       if q ∈ M.proposition1218StageTwoOvBoundary U.state U.lower B then 1 else 0 := by
   classical
   by_cases boundary : q ∈ M.proposition1218StageTwoOvBoundary U.state U.lower B
-  · rw [if_pos boundary]
+  · rw [ite_eq_left boundary]
     have positive := Finset.card_pos.mpr
       ((p1218_boundary_newlyFixed_nonempty_iff hpath hreg
         (proposition1217_lower_subset_state U) hq).mpr boundary)
     have upper := p1218_boundary_newlyFixed_card_le_one hpath hacyclic hnoTwo hbond
       hforest hno hB hBne hconn hq
     omega
-  · rw [if_neg boundary, p1218_boundary_newlyFixed_eq_empty_of_not_mem hpath hreg
+  · rw [ite_eq_right boundary, p1218_boundary_newlyFixed_eq_empty_of_not_mem hpath hreg
       (proposition1217_lower_subset_state U) hq boundary, Finset.card_empty]
 
 /-- The degree changes by precisely the boundary indicator. In particular
@@ -319,7 +323,7 @@ theorem p1218_boundaryComponent_newlyFixed_sum
         (p1218_boundaryComponent_subset U.state U.lower B q hr) outside,
         Finset.card_empty])
   rw [sumEq, p1218_boundary_newlyFixed_card hpath hacyclic hreg hnoTwo hbond
-    hforest hno hB hBne hconn hqSurvives, if_pos hq]
+    hforest hno hB hBne hconn hqSurvives, ite_eq_left hq]
 
 /-- Inside any actual affected component of a smaller lower carrier, only
 its boundary anchor receives a new fixed end. The cut and both port forms

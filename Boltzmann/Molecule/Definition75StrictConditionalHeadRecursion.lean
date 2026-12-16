@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition75StrictHeadTailTimeDomain
-import Boltzmann.Molecule.Definition75ConditionalKernelHeadRecursion
+module
+
+public import Boltzmann.Molecule.Definition75StrictHeadTailTimeDomain
+public import Boltzmann.Molecule.Definition75ConditionalKernelHeadRecursion
 
 /-!
 # Proposition 7.5: strict-time recursion for the actual conditional kernel
@@ -26,6 +28,8 @@ or finite-mass assumption, probability normalization, ordinary-volume
 identification, global Delta formula, or physical-indicator recursion is
 asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,9 +1,13 @@
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoCompletionExpense
-import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerComplementUpperComponentBudget
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPaymentUpper
-import Boltzmann.Estimates.Prop97LargeRootProducer
-import Boltzmann.Estimates.Prop97QualifiedGainLedger
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerSmallBottomChoiceTwoCompletionExpense
+public import Boltzmann.Estimates.Prop97C12RecLargeSameOwnerComplementUpperComponentBudget
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoPaymentUpper
+public import Boltzmann.Estimates.Prop97LargeRootProducer
+public import Boltzmann.Estimates.Prop97QualifiedGainLedger
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

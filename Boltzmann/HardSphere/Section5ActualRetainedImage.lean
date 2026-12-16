@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Section5ActualComplementFiberPartition
+module
+
+public import Boltzmann.HardSphere.Section5ActualComplementFiberPartition
 
 /-!
 # Exact retained-class reindexing of the original actual pair sum
@@ -8,6 +10,8 @@ coordinate on actual full paper-root pairs. The existing finite created
 carrier makes this image and each actual fiber finite. Their sigma type is
 bijective with the original pair carrier, so every coefficient stays one.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological

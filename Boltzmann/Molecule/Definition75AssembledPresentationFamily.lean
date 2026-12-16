@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
+module
+
+public import Boltzmann.Molecule.Definition75SmallestAtomRetainedKernelBridge
 
 /-!
 # Proposition 7.5: assembling an exact source presentation family
@@ -10,6 +12,8 @@ family. Each retained presentation is exactly the original-source pullback,
 not an independent choice with an assumed equality. No family-independence
 or removed C/O kernel equality is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -60,7 +64,7 @@ theorem assembledPresentationFamily_retained
       input.pullbackDefinition73AtomBranchPresentation (presentations atom) := by
   have hne : (input.retainedAtomEquiv.symm atom).1 ≠ input.currentAtom :=
     (input.retainedAtomEquiv.symm atom).2
-  simp only [assembledPresentationFamily, dif_neg hne]
+  simp only [assembledPresentationFamily, dite_eq_right hne]
   apply eq_of_heq
   refine (eqRec_heq _ _).trans ?_
   change HEq

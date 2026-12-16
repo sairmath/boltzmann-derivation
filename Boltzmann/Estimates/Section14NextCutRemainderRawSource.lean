@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section14NextCutInitialPins
-import Boltzmann.Estimates.Section14FirstCutStandardRawSource
+module
+
+public import Boltzmann.Estimates.Section14NextCutInitialPins
+public import Boltzmann.Estimates.Section14FirstCutStandardRawSource
 
 /-!
 # The next actual ALL-fixed remainder consumes its full backward raw source
@@ -12,6 +14,8 @@ and signed clock. Its native terminal chart then gives the independently
 constructed next backwardRegularStateKernel. This is the actual raw
 source needed before recovering the original physical14.28 observable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

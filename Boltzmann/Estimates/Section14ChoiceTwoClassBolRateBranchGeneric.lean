@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClassify
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWordMeasurable
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeaves
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateClassify
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateWordMeasurable
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateLeaves
 
 /-!
 # The reverse integration of a gain branch of a sided spine (node B5, generic)
@@ -21,6 +23,8 @@ The retained clocks `genericThree` are the `{3}` leaves that are not gain
 terminals: each integrates its clock against the clock test with cost `mass`.
 A `{2}` leaf costs `1`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -63,14 +67,14 @@ theorem genericExtra_gain (injective : Function.Injective g) (i : I) (x : Inputs
     genericExtra g ind (g i) x = ind i x := by
   have exists_i : ∃ k, g k = g i := ⟨i, rfl⟩
   unfold genericExtra
-  rw [dif_pos exists_i]
+  rw [dite_eq_left exists_i]
   congr 1
   exact injective (Classical.choose_spec exists_i)
 
 theorem genericExtra_not_gain (t : TerminalComponent tree) (notGain : ¬ ∃ i, g i = t) (x : Inputs tree d) :
     genericExtra g ind t x = 1 := by
   unfold genericExtra
-  rw [dif_neg notGain]
+  rw [dite_eq_right notGain]
 
 /-- **The reverse integration of a gain branch.** -/
 theorem generic_branch_le {epsilon : ℝ}
@@ -184,14 +188,14 @@ theorem generic_branch_le {epsilon : ℝ}
     (fun t => by unfold B genericB; split_ifs <;> simp [finiteGain])
     (fun t member => by
       unfold B genericB
-      rw [if_neg]
+      rw [ite_eq_right]
       rintro ⟨i, rfl⟩
       exact gainNotThree i member)
     blocks steps
     (fun t single notThree x => by
       by_cases gain : ∃ i, g i = t
       · obtain ⟨i, rfl⟩ := gain
-        have value : B (g i) = gainValue := by unfold B genericB; rw [if_pos ⟨i, rfl⟩]
+        have value : B (g i) = gainValue := by unfold B genericB; rw [ite_eq_left ⟨i, rfl⟩]
         rw [value]
         simp_rw [eGain i]
         exact singleGain i single x
@@ -202,7 +206,7 @@ theorem generic_branch_le {epsilon : ℝ}
               obtain ⟨i, _, same⟩ := Finset.mem_image.mp member
               exact gain ⟨i, same⟩⟩)
         have two := (classify t).resolve_left notThreeLeaf
-        have value : B t = 1 := by unfold B genericB; rw [if_neg gain]
+        have value : B t = 1 := by unfold B genericB; rw [ite_eq_right gain]
         rw [value]
         simp_rw [eNotGain t gain]
         have integral := leafIntegral t x (fun _ => 1)
@@ -237,8 +241,8 @@ theorem generic_branch_le {epsilon : ℝ}
     (fun a b member x => by
       obtain ⟨⟨i, rfl⟩, two⟩ := pairShape _ b member
       have gain := notGainOfTwo b two
-      have valueA : B (g i) = gainValue := by unfold B genericB; rw [if_pos ⟨i, rfl⟩]
-      have valueB : B b = 1 := by unfold B genericB; rw [if_neg gain]
+      have valueA : B (g i) = gainValue := by unfold B genericB; rw [ite_eq_left ⟨i, rfl⟩]
+      have valueB : B b = 1 := by unfold B genericB; rw [ite_eq_right gain]
       rw [valueA, valueB, mul_one]
       simp_rw [eGain i, eNotGain b gain]
       exact pairGain i b member x)
@@ -263,11 +267,11 @@ theorem generic_branch_le {epsilon : ℝ}
       apply Finset.prod_eq_one
       intro t member
       unfold B genericB
-      rw [if_neg]
+      rw [ite_eq_right]
       rintro ⟨i, same⟩
       exact (Finset.mem_compl.mp member) (Finset.mem_image.mpr ⟨i, Finset.mem_univ _, same⟩)
     rw [outside, mul_one, Finset.prod_image (fun i _ j _ same => injective same)]
-    have each (i : I) : B (g i) = gainValue := by unfold B genericB; rw [if_pos ⟨i, rfl⟩]
+    have each (i : I) : B (g i) = gainValue := by unfold B genericB; rw [ite_eq_left ⟨i, rfl⟩]
     rw [Finset.prod_congr rfl (fun i _ => each i), Finset.prod_const, Finset.card_univ]
   have threeEq : (wordSteps blocks).toFinset ∩ three = three := by
     rw [stepsUniv, Finset.univ_inter]

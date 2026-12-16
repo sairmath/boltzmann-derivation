@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
-import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
-import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
+module
+
+public import Boltzmann.Molecule.Definition93OriginalTwoTopOAngularSource
+public import Boltzmann.Molecule.Definition93OriginalTwoTopContactWitness
+public import Boltzmann.Molecule.Definition93ActualIncomingScaledHighSpeedTimeVolume
 
 /-!
 # Original two-fixed-top O scaled-high-speed gain
@@ -27,6 +29,8 @@ There is no extra contact, time-window, profile-measurability, source-law,
 AE or integrability premise. No fixed flag, original time tuple or full
 test is replaced. This is not a full P9.3 or unrestricted Delta theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -250,7 +254,7 @@ theorem lintegral_retainedFixedTopKernel_scaled_high_speed_le
           (joint.2.2, joint.1)))
   have complementMeasurable : Measurable
       (fun joint : ContactJoint d => fun _ : ComplementTopLine hp => joint.2.2.2) :=
-    measurable_pi_lambda _ (fun _ => measurable_snd.snd.snd)
+    Measurable.of_eval (fun _ => measurable_snd.snd.snd)
   have topMeasurable : Measurable top :=
     (topSplit hp).symm.measurable.comp (measurable_const.prodMk complementMeasurable)
   have previousMeasurable : Measurable previous :=

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Up
+module
+
+public import Boltzmann.Molecule.Cutting.Up
 
 /-!
 # Definition 12.1: the dual algorithm DOWN
@@ -57,6 +59,8 @@ constructed, not postulated.
 The dual of Proposition 12.2 is deliberately not attempted here; this module
 contains the algorithm DOWN and its termination only.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -288,7 +292,7 @@ theorem DownStep.downMeasure_lt {st : DownState M} {A : Finset M.Atom}
   | @degTwo n hfocus hn _ =>
       have hcard : (st.remaining.erase n).card + 1 = st.remaining.card :=
         Finset.card_erase_add_one hn
-      simp only [downMeasure, if_pos hfocus]
+      simp only [downMeasure, ite_eq_left hfocus]
       split <;> omega
   | @chooseDegThree n hfocus _ hhigh =>
       have hn : n ∈ st.remaining := Finset.mem_of_mem_filter n hhigh.1
@@ -297,7 +301,7 @@ theorem DownStep.downMeasure_lt {st : DownState M} {A : Finset M.Atom}
         have hmem := M.mem_ancestorsIn_self hn
         rw [hEq] at hmem
         exact Finset.notMem_empty n hmem
-      simp only [downMeasure, if_neg hne, if_pos hfocus]
+      simp only [downMeasure, ite_eq_right hne, ite_eq_left hfocus]
       omega
   | @chooseAny n hfocus _ _ hhigh =>
       have hne : ¬ M.ancestorsIn st.remaining n = ∅ := by
@@ -305,7 +309,7 @@ theorem DownStep.downMeasure_lt {st : DownState M} {A : Finset M.Atom}
         have hmem := M.mem_ancestorsIn_self hhigh.1
         rw [hEq] at hmem
         exact Finset.notMem_empty n hmem
-      simp only [downMeasure, if_neg hne, if_pos hfocus]
+      simp only [downMeasure, ite_eq_right hne, ite_eq_left hfocus]
       omega
   | @cutSingle m hlow _ =>
       have hm : m ∈ st.remaining := hsub hlow.1
@@ -316,7 +320,7 @@ theorem DownStep.downMeasure_lt {st : DownState M} {A : Finset M.Atom}
         have := hlow.1
         rw [hEq] at this
         exact Finset.notMem_empty m this
-      simp only [downMeasure, if_neg hfocus]
+      simp only [downMeasure, ite_eq_right hfocus]
       split <;> omega
   | @cutPair m k hlow _ _ _ _ _ =>
       have hm : m ∈ st.remaining := hsub hlow.1
@@ -331,7 +335,7 @@ theorem DownStep.downMeasure_lt {st : DownState M} {A : Finset M.Atom}
         have := hlow.1
         rw [hEq] at this
         exact Finset.notMem_empty m this
-      simp only [downMeasure, if_neg hfocus]
+      simp only [downMeasure, ite_eq_right hfocus]
       split <;> omega
 
 /-! ## Progress -/

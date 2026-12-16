@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+module
+
+public import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
 
 /-!
 # The actual native O bottom pair is the copied root and selected partner
@@ -13,6 +15,8 @@ The original fixed tuple and every signed clock remain unchanged.
 This is a pointwise original-chain source readback, not a singular native
 composition law. Used by the actual complementary-row native decoder.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -100,11 +104,11 @@ theorem exists_incoming_root_pair
         ((presentations atom).bottomEdgeAtSlot 0) = _
     cases side with
     | bottom =>
-        simp only [if_true] at fixedSlot
+        simp only [ite_true] at fixedSlot
         rw [← fixedSlot]
         exact fixed_state_root tree terminal copy d fixed roots times
     | top =>
-        simp only [reduceCtorEq, if_false] at starSlot
+        simp only [reduceCtorEq, ite_false] at starSlot
         rw [← starSlot]
         exact star_state_root tree terminal copy d fixed roots times
   · change (terminalState tree d fixed

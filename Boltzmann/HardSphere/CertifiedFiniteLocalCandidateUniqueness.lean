@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.LocalGoverningCutoffCertificate
-import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+module
+
+public import Boltzmann.HardSphere.LocalGoverningCutoffCertificate
+public import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
 
 /-!
 # A finite local governing candidate agrees with the actual certified prefix
@@ -25,6 +27,8 @@ concrete finite-word candidate and discharging its local laws, as well as
 local-admissibility extension and measurable source partitions, remain
 separate obligations.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

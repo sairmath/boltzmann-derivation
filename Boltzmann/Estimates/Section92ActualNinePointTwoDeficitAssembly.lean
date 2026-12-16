@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualNinePointTwoAssembly
-import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
+module
+
+public import Boltzmann.Estimates.Section92ActualNinePointTwoAssembly
+public import Boltzmann.Estimates.Section92ActualLinkDeficitAbsorptionB
 
 /-!
 # The final Section 9.2 assembly with unpaid good empty ends
@@ -64,6 +66,8 @@ the payment width, as the published head requires).
 None of the named inputs (`CappedLeafSumDeficitInput`, the (9.54) counts `Eq954RegularInput`,
 `Eq954ErrorInputOn`, the covered through producer, the Proposition 6.3 producer) is proved here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

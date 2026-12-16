@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73OneCollisionFullReduction
-import Boltzmann.Molecule.Definition73OneCollisionVirtualPhases
-import Boltzmann.Molecule.AssociatedReductionClockOrigin
+module
+
+public import Boltzmann.Molecule.Definition73OneCollisionFullReduction
+public import Boltzmann.Molecule.Definition73OneCollisionVirtualPhases
+public import Boltzmann.Molecule.AssociatedReductionClockOrigin
 
 /-!
 # Actual edge-phase readers of the one-collision reductions
@@ -22,6 +24,8 @@ prescribed governing flow, operator equality or physical-indicator
 equivalence is used or claimed. The initial and terminal event germs are
 retained by the existing reductions.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderMatchingCenteredComparison
-import Boltzmann.HardSphere.AlexanderMatchingStableSectors
-import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingCenteredComparison
+public import Boltzmann.HardSphere.AlexanderMatchingStableSectors
+public import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
 
 /-!
 # Actual smooth chart transitions to a smaller matching radius
@@ -18,6 +20,8 @@ ambient neighborhood. No differentiable chart compatibility, inverse
 derivative, contact-free comparison or local realization is assumed.
 The larger-target inverse direction remains separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

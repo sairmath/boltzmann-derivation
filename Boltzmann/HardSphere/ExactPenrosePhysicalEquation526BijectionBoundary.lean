@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526SplitBoundary
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526SplitBoundary
 
 /-!
 # Conditional physical bijection boundary for equation (5.26)
@@ -25,6 +27,8 @@ not prove existence or uniqueness of retained/discarded restrictions, and
 it does not identify the strict all-physical-label quotient with the later
 Definition-3.3 quotient.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,12 +1,14 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOnePairFrontier
-import Boltzmann.Estimates.Prop1217ActualChoiceOneLineEmbedding
-import Boltzmann.Estimates.Prop1217ExactForestChoiceOne
-import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
-import Boltzmann.Molecule.Definition73ScheduledFrontierInput
-import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
-import Boltzmann.Molecule.Definition814TerminalFixedLine
-import Boltzmann.Molecule.Definition812GeneralCutStarEmptyPreservation
-import Boltzmann.Molecule.Cutting.Remark105
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOnePairFrontier
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneLineEmbedding
+public import Boltzmann.Estimates.Prop1217ExactForestChoiceOne
+public import Boltzmann.Molecule.Definition73WeakChronologicalLinearization
+public import Boltzmann.Molecule.Definition73ScheduledFrontierInput
+public import Boltzmann.Molecule.Definition73RegularOvSegmentPhases
+public import Boltzmann.Molecule.Definition814TerminalFixedLine
+public import Boltzmann.Molecule.Definition812GeneralCutStarEmptyPreservation
+public import Boltzmann.Molecule.Cutting.Remark105
 
 /-!
 # A genuine original prefix for the literal Choice1 head top
@@ -24,6 +26,8 @@ edge and are covered by the same equality. This is a pointwise source-chart
 producer. Neither line injectivity, an independent native marginal nor a
 source-kernel identity is supplied as a premise or claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -85,15 +89,15 @@ private theorem descendant_prefix_schedule
         base.indexOf_lt_of_parent edge
       exact_mod_cast indexed
     by_cases aIn : a ∈ S
-    · simp only [rank, if_pos aIn, if_pos (closed edge aIn)]
+    · simp only [rank, ite_eq_left aIn, ite_eq_left (closed edge aIn)]
       exact ordered
     · by_cases bIn : b ∈ S
-      · simp only [rank, if_pos bIn, if_neg aIn]
+      · simp only [rank, ite_eq_left bIn, ite_eq_right aIn]
         have below : ((base.indexOf b).val : ℝ) < (M.atomCount : ℝ) := by
           exact_mod_cast (base.indexOf b).isLt
         have nonnegative : 0 ≤ ((base.indexOf a).val : ℝ) := by positivity
         linarith
-      · simp only [rank, if_neg aIn, if_neg bIn]
+      · simp only [rank, ite_eq_right aIn, ite_eq_right bIn]
         linarith
   obtain ⟨schedule, ordered⟩ :=
     RawIncidence.exists_definition73WeakChronologicalLinearization rank order
@@ -104,7 +108,7 @@ private theorem descendant_prefix_schedule
     have comparison := ordered before
     dsimp only at comparison
     rw [schedule.atomAt_indexOf, schedule.atomAt_indexOf] at comparison
-    simp only [rank, if_neg outsideS, if_pos parentIn] at comparison
+    simp only [rank, ite_eq_right outsideS, ite_eq_left parentIn] at comparison
     have below : ((base.indexOf parent).val : ℝ) < (M.atomCount : ℝ) := by
       exact_mod_cast (base.indexOf parent).isLt
     have nonnegative : 0 ≤ ((base.indexOf atom).val : ℝ) := by positivity

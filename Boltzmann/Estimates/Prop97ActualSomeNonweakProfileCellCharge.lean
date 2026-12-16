@@ -1,21 +1,23 @@
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileAssembledWord
-import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeDichotomyNoFortyFour
-import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
-import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileGoodLedger
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileGainLedger
-import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
-import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
-import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
-import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
-import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
+module
+
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileAssembledWord
+public import Boltzmann.Estimates.Prop1217ActualSparseInitialChargeDichotomyNoFortyFour
+public import Boltzmann.Estimates.Prop97ActualFreeSparseStopping
+public import Boltzmann.Estimates.Prop97ActualSomeEmptySupportCharge
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileGoodLedger
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBProfileGainLedger
+public import Boltzmann.Estimates.Prop1213InitialGainActualFourBudgetSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainActualSourceSourceClauses
+public import Boltzmann.Estimates.Prop1213InitialGainOriginalHalfUpperSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualCertifiedChargeRefinementSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualPrimitivePortCellSplittingSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217ActualUniformDenseOwnedPairFamilySourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorNonweakProfileTalliesSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeNonweakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop1217InitialGainBoundedErrorSomeWeakPhysicalSourceSourceClauses
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
+public import Boltzmann.Estimates.Prop97ActualThirtyThreeBLowerNoWeakSourceClauses
 
 /-!
 # Sparse cells before the actual SOME owner refiner
@@ -30,6 +32,8 @@ The packet keeps the actual native program, its literal completed parent
 phase and the full owner family of each same output. Numerical case payment
 and assembly on the original physical word are separate consumers.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -121,7 +125,7 @@ private theorem sparse_source_output_domain {M N : LabeledMolecule}
   have originalDomain : point.2 ∈ definition73RealAssociatedTimeDomain M.data.layers input.tau := by
     by_contra outside
     have zero : input.originalPlusQ point = 0 := by
-      simp only [QualifiedSourceInput.originalPlusQ, if_neg outside, mul_zero]
+      simp only [QualifiedSourceInput.originalPlusQ, ite_eq_right outside, mul_zero]
     exact member.1 zero
   exact sparse_free_time_domain N A input.tau _
     (trace.stateTransport_mem_realTimeDomain input.tau
@@ -1114,7 +1118,7 @@ theorem q97_actual_some_nonweak_sparse_cells_of_source_clauses_with_budget_layer
       have contacts : MeasurableSet {state : Definition94Variables d band.incidence |
           ∀ atom, state ∈
             (bandWf.definition73AtomBranchPresentationFamily atom).definition73RegularContactStateSet D.eps} := by
-        simp only [Set.setOf_forall]
+        simp only [Set.ofPred_forall]
         exact MeasurableSet.iInter fun atom =>
           (bandWf.definition73AtomBranchPresentationFamily atom).measurableSet_definition73RegularContactStateSet D.eps
       have envelope := contacts.inter

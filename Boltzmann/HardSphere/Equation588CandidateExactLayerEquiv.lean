@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Equation588CandidateClauseB
-import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
+module
+
+public import Boltzmann.HardSphere.Equation588CandidateClauseB
+public import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
 
 /-!
 # Exact component and cluster carriers of the equation-(5.88) candidate
@@ -18,6 +20,8 @@ Definition 5.7(3b), printed page 41, then give the strict component cluster
 cap and the cluster particle cap at every candidate layer.  C-skeleton
 recollision and forest claims are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

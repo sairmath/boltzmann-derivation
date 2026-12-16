@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorSourceTailMarginalBridge
 
 /-!
 # Canonical-anchor provenance for the actual source-to-tail marginal
@@ -24,6 +26,8 @@ The final constructor is a sufficient canonical-anchor convenience.  It
 does not assert a reanchoring equivalence with an arbitrary pre-existing
 boundary, and it uses no coverage or full-flow premise.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

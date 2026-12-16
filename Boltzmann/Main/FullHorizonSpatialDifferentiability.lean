@@ -1,5 +1,7 @@
-import Boltzmann.Main.UniformClassicalRestart
-import Boltzmann.ForMathlib.UniformIntervalPropagation
+module
+
+public import Boltzmann.Main.UniformClassicalRestart
+public import Boltzmann.ForMathlib.UniformIntervalPropagation
 
 /-!
 # Genuine spatial differentiability on the full supplied horizon
@@ -18,6 +20,8 @@ assumption is used. The numerical bound, Gaussian control, normalization
 and spatial continuity remain explicit here; source-facing consumers must
 derive them from the original source before invoking this theorem.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

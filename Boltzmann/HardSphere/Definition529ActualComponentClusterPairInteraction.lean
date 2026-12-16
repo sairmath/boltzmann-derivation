@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.Definition529ActualComponentReconstructionIso
-import Boltzmann.HardSphere.ReductionWitnessComparison
-import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
+module
+
+public import Boltzmann.HardSphere.Definition529ActualComponentReconstructionIso
+public import Boltzmann.HardSphere.ReductionWitnessComparison
+public import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
 
 /-!
 # Actual component-cluster interactions on the original physical labels
@@ -21,6 +23,8 @@ separate joined-pair presentations still requires their source-edge ancestry.
 No multiplicity-free pair indexing, overlap-order product, independent local
 prescribed flow, or full equation-(5.14)/(5.59) factorization is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

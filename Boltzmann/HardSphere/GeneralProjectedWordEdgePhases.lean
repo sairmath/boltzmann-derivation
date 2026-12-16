@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
-import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
+module
+
+public import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
+public import Boltzmann.HardSphere.CanonicalCollisionWordEdgePhases
 
 /-!
 # Actual inverse-clock edge phases under general component projection
@@ -27,6 +29,8 @@ certificate is supplied. Query-time collisions are not executed by either
 strict word. This does not identify independently prescribed local flow or
 prove semantic component restriction closure or an operator factorization.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -143,7 +147,7 @@ theorem definition514GeneralProjectedComponentWordEdgePhases_eq
   rw [certificate.strictPastCollisionWordEdgePhases_naming regular]
   by_cases zeroGap : gap.val = 0
   · simp only [ModifiedDynamicsCertificate.strictPastCollisionWordGapPhase,
-      Fin.val_cast, dif_pos zeroGap]
+      Fin.val_cast, dite_eq_left zeroGap]
     rfl
   · have previousBound : gap.val - 1 < physicalCollisionWordTouchCount LocalWord particle := by
       have bound := gap.isLt
@@ -156,7 +160,7 @@ theorem definition514GeneralProjectedComponentWordEdgePhases_eq
     rw [definition514GeneralProjectedComponentWordAtomEquiv_touchAtom] at outgoing
     simp only [physicalCollisionWordTouchAtom, Equiv.symm_apply_apply] at outgoing
     simp only [ModifiedDynamicsCertificate.strictPastCollisionWordGapPhase,
-      Fin.val_cast, Fin.cast_mk, dif_neg zeroGap, physicalCollisionWordTouchEvent, previous]
+      Fin.val_cast, Fin.cast_mk, dite_eq_right zeroGap, physicalCollisionWordTouchEvent, previous]
       at outgoing ⊢
     exact outgoing
 

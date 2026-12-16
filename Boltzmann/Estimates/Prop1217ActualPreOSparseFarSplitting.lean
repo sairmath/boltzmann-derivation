@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1217ActualSparsePhysicalReaders
-import Boltzmann.Estimates.Prop1217ActualSparseOriginalFamilyCost
+module
+
+public import Boltzmann.Estimates.Prop1217ActualSparsePhysicalReaders
+public import Boltzmann.Estimates.Prop1217ActualSparseOriginalFamilyCost
 
 /-!
 # The actual sparse/far partition on the original pre-O state space
@@ -11,6 +13,8 @@ comes from the actual physical maps. The decoded original witnesses and
 far identities hold on each original cell, and the original family cost
 is unchanged. No measure transport or final integral estimate is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

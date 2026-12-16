@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
+module
+
+public import Boltzmann.Estimates.Prop1217ActualOutputOriginalLink
 
 /-!
 # An actual retained endpoint pair has its actual internal raw link
@@ -8,6 +10,8 @@ restriction, that very link belongs to the restriction's internal-link
 carrier.  Its genuine link equivalence produces the exact target pair.
 No edge-degree bound or OWN replacement enters this argument.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

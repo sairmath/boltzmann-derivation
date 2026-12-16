@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderPrescribedWordParse
-import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
-import Boltzmann.HardSphere.AlexanderBackwardWordExistence
-import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedWordParse
+public import Boltzmann.HardSphere.AlexanderTruncatedHistoryGate
+public import Boltzmann.HardSphere.AlexanderBackwardWordExistence
+public import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
 
 /-!
 # Prescribed parsing on actual incoming histories
@@ -20,6 +22,8 @@ Identifying this rule with the printed layered C-reduction definition is
 still separate. In particular this module neither asserts equality with
 the current zero-layer oracle nor silently repairs that oracle.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

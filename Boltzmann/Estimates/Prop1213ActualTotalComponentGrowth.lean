@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualPrefixExactCounts
+module
+
+public import Boltzmann.Estimates.Prop1213ActualPrefixExactCounts
 
 /-!
 # Count total physical-component growth only once per actual deletion
@@ -8,6 +10,8 @@ per-layer component/atom balance over the actual layer equivalence, then
 cancel the exact whole-atom deletion count. This avoids charging every
 physical layer the entire prefix length.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213OriginalHalfUpper
+module
+
+public import Boltzmann.Estimates.Prop1213OriginalHalfUpper
 
 /-!
 # Actual initially linked lines missing the entire lower cut band
@@ -11,6 +13,8 @@ rootless-component inventory of the SAME actual O-prefix. This bounds
 unreached possible partner lines from original source data, not from an
 assumed exception count, and includes the H0 boundary.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

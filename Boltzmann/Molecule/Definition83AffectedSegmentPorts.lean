@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
+module
+
+public import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
 
 /-!
 # Exact original port decomposition over affected maximal ov-segments
@@ -17,6 +19,8 @@ segments may share an atom, but cannot share the same original edge/port.
 No cardinality identification, assumed partition, output molecule, new
 incidence, or operator correspondence occurs here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -163,7 +167,7 @@ theorem originalPortEncode_decode (hpath : M.LinePathWellFormed)
   classical
   rcases entry with untouched | block
   · change originalPortEncode hpath selection untouched.val = Sum.inl untouched
-    rw [originalPortEncode, dif_neg untouched.property]
+    rw [originalPortEncode, dite_eq_right untouched.property]
   · rcases block with ⟨⟨edgeClass, classAffected⟩, ⟨port, portMember⟩⟩
     have classEq := original_class_of_canonical_bond_port hpath edgeClass ⟨port, portMember⟩
     change M.maximalOvSegmentOf (M.portEdge port) = edgeClass at classEq
@@ -172,7 +176,7 @@ theorem originalPortEncode_decode (hpath : M.LinePathWellFormed)
         ⟨⟨edgeClass, classAffected⟩, ⟨port, portMember⟩⟩
     change originalPortEncode hpath selection port =
       Sum.inr ⟨⟨edgeClass, classAffected⟩, ⟨port, portMember⟩⟩
-    rw [originalPortEncode, dif_pos affected]
+    rw [originalPortEncode, dite_eq_left affected]
     subst edgeClass
     rfl
 
@@ -216,7 +220,7 @@ theorem originalPortEncode_of_nonbond (hpath : M.LinePathWellFormed)
     originalPortEncode hpath selection port =
       Sum.inl ⟨port, fun affected => nonbond affected.1⟩ := by
   classical
-  rw [originalPortEncode, dif_neg (fun affected => nonbond affected.1)]
+  rw [originalPortEncode, dite_eq_right (fun affected => nonbond affected.1)]
 
 /-- A port whose original maximal class is unaffected remains untouched,
 including original bonds in completely selected or unselected classes. -/
@@ -227,7 +231,7 @@ theorem originalPortEncode_of_class_unaffected (hpath : M.LinePathWellFormed)
     originalPortEncode hpath selection port =
       Sum.inl ⟨port, fun affected => unaffected affected.2⟩ := by
   classical
-  rw [originalPortEncode, dif_neg (fun affected => unaffected affected.2)]
+  rw [originalPortEncode, dite_eq_right (fun affected => unaffected affected.2)]
 
 end
 end Boltzmann.Molecule.RawIncidence.OvSegment.AffectedSegmentPorts

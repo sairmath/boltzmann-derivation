@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCarrierBridges
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation510ClusterCarrierBridges
 
 /-!
 # Target-side equivalences of the canonical cluster reconstruction
@@ -15,6 +17,8 @@ naming lemmas.
 Everything here is proved; the remaining commuting laws and the
 source-quotient equivalences are later stages.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 
@@ -285,8 +289,8 @@ theorem definition57ExactClusterTargetBottomEnd_edge_map
       (definition57ExactClusterTargetEdgeEquiv M globalDeletion cluster
         endEdge.1).1 := by
   have h := bottomEndNaming_edge globalDeletion.wellFormed
-    (components := {definition57ExactClusterTargetComponent
-      M globalDeletion cluster})
+    (components := {(definition57ExactClusterTargetComponent M globalDeletion
+      cluster)})
     ((bottomEndNaming globalDeletion.wellFormed
       {definition57ExactClusterTargetComponent M globalDeletion
         cluster}).symm endEdge)
@@ -318,8 +322,8 @@ theorem definition57ExactClusterTargetTopEnd_edge_map
       (definition57ExactClusterTargetEdgeEquiv M globalDeletion cluster
         endEdge.1).1 := by
   have h := topEndNaming_edge globalDeletion.wellFormed
-    (components := {definition57ExactClusterTargetComponent
-      M globalDeletion cluster})
+    (components := {(definition57ExactClusterTargetComponent M globalDeletion
+      cluster)})
     ((topEndNaming globalDeletion.wellFormed
       {definition57ExactClusterTargetComponent M globalDeletion
         cluster}).symm endEdge)

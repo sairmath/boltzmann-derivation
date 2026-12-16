@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section92ActualWordComponentFactor
-import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
-import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
+module
+
+public import Boltzmann.Estimates.Section92ActualWordComponentFactor
+public import Boltzmann.Estimates.Prop97PerLeafCoreAdapter
+public import Boltzmann.Molecule.MixedFixedRootCompositionThirtyThreeBBlocksRun
 
 /-!
 # The (9.78) epsilon factors on the extended refined word, with no `{33B}` remainder
@@ -61,6 +63,8 @@ coSpineB chain) is not done here and nothing is assumed about it: the identity
 only places each `{33B}` factor on its own block. The private lemmas of the
 original module are copied, not re-exported.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -345,8 +349,8 @@ theorem componentFactorCore_of_isTwo (output : PerLeafCore constants input)
     componentFactorCore output leaf i = 1 := by
   classical
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_neg (component_not_isGood_of_isTwo _ _ two),
-    if_neg (not_isFour_of_isTwo two), mul_one]
+  rw [ite_eq_right (component_not_isGood_of_isTwo _ _ two),
+    ite_eq_right (not_isFour_of_isTwo two), mul_one]
 
 theorem componentFactorCore_of_good_three (output : PerLeafCore constants input)
     (leaf : Leaf output.word) {i : ℕ} {X : (output.word.target leaf.1).incidence.CutComponent}
@@ -356,8 +360,8 @@ theorem componentFactorCore_of_good_three (output : PerLeafCore constants input)
     componentFactorCore output leaf i = epsilon ^ upsilon d := by
   classical
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_pos ((component_isGood_iff_isGoodThree _ _ three).mpr good),
-    if_neg (not_isFour_of_isThree three), mul_one]
+  rw [ite_eq_left ((component_isGood_iff_isGoodThree _ _ three).mpr good),
+    ite_eq_right (not_isFour_of_isThree three), mul_one]
 
 theorem componentFactorCore_of_normal_three (output : PerLeafCore constants input)
     (leaf : Leaf output.word) {i : ℕ} {X : (output.word.target leaf.1).incidence.CutComponent}
@@ -375,7 +379,7 @@ theorem componentFactorCore_of_normal_three (output : PerLeafCore constants inpu
     · obtain ⟨n, hn, -⟩ := three
       exact (not_isThirtyThree_of_singleton hn pairA.1).elim
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_neg notGood, if_neg (not_isFour_of_isThree three), mul_one]
+  rw [ite_eq_right notGood, ite_eq_right (not_isFour_of_isThree three), mul_one]
 
 theorem componentFactorCore_of_thirtyThreeA (output : PerLeafCore constants input)
     (leaf : Leaf output.word) {i : ℕ} {X : (output.word.target leaf.1).incidence.CutComponent}
@@ -388,7 +392,7 @@ theorem componentFactorCore_of_thirtyThreeA (output : PerLeafCore constants inpu
   obtain ⟨thirtyThree, _⟩ := pair
   obtain ⟨m, k, different, atoms, _⟩ := thirtyThree
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_neg (not_isFour_of_pair different atoms), mul_one]
+  rw [ite_eq_right (not_isFour_of_pair different atoms), mul_one]
 
 theorem componentFactorCore_of_four (output : PerLeafCore constants input)
     (leaf : Leaf output.word) {i : ℕ} {X : (output.word.target leaf.1).incidence.CutComponent}
@@ -399,7 +403,7 @@ theorem componentFactorCore_of_four (output : PerLeafCore constants input)
       then epsilon ^ upsilon d else 1) * epsilon ^ (-((d : ℝ) - 1)) := by
   classical
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_pos four]
+  rw [ite_eq_left four]
 
 theorem componentFactorCore_of_fortyFour (output : PerLeafCore constants input)
     (leaf : Leaf output.word) {i : ℕ} {X : (output.word.target leaf.1).incidence.CutComponent}
@@ -409,7 +413,7 @@ theorem componentFactorCore_of_fortyFour (output : PerLeafCore constants input)
     componentFactorCore output leaf i = epsilon ^ upsilon d := by
   classical
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_pos good, if_neg (not_isFour_of_isFortyFour ff), mul_one]
+  rw [ite_eq_left good, ite_eq_right (not_isFour_of_isFortyFour ff), mul_one]
 
 /-- A `{33B}` component of a classified leaf is good (Definition 9.4(3c)) and
 not bad: its factor is exactly `epsilon ^ upsilon d`. -/
@@ -421,7 +425,7 @@ theorem componentFactorCore_of_thirtyThreeB (output : PerLeafCore constants inpu
   have good := classified_thirtyThreeB_good _ _ pairB (output.classified leaf i X lookup)
   obtain ⟨m, k, different, atoms, -⟩ := pairB.1
   simp only [componentFactorCore, lookup, GoodnessContext.IsBad]
-  rw [if_pos good, if_neg (not_isFour_of_pair different atoms), mul_one]
+  rw [ite_eq_left good, ite_eq_right (not_isFour_of_pair different atoms), mul_one]
 
 /-! ## Per-block values -/
 
@@ -571,7 +575,7 @@ private theorem refineComponentB_eq_two (select : Bool) (i : ℕ) {M : RawIncide
     {X : M.CutComponent} (two : X.IsTwo) :
     refineComponentB select i X = [⟨X.atoms, .two, false, i⟩] := by
   unfold refineComponentB
-  rw [if_pos two]
+  rw [ite_eq_left two]
 
 -- adapted from the private refineComponent_eq_three in Section92ActualWordComponentFactor
 -- (`refineComponent` replaced by `refineComponentB`)
@@ -579,7 +583,7 @@ private theorem refineComponentB_eq_three (select : Bool) (i : ℕ) {M : RawInci
     {X : M.CutComponent} (notTwo : ¬ X.IsTwo) (three : X.IsThree) :
     refineComponentB select i X = [⟨X.atoms, .three, select, i⟩] := by
   unfold refineComponentB
-  rw [if_neg notTwo, if_pos three]
+  rw [ite_eq_right notTwo, ite_eq_left three]
 
 -- adapted from the private refineComponent_eq_isolated in Section92ActualWordComponentFactor
 -- (`refineComponent` replaced by `refineComponentB`)
@@ -588,7 +592,7 @@ private theorem refineComponentB_eq_isolated (select : Bool) (i : ℕ) {M : RawI
     (fourOr44 : X.IsFour ∨ X.IsFortyFour) :
     refineComponentB select i X = [⟨X.atoms, .isolated, false, i⟩] := by
   unfold refineComponentB
-  rw [if_neg notTwo, if_neg notThree, if_pos fourOr44]
+  rw [ite_eq_right notTwo, ite_eq_right notThree, ite_eq_left fourOr44]
 
 -- adapted from the private refineComponent_eq_thirtyThreeA in Section92ActualWordComponentFactor
 -- (`refineComponent` replaced by `refineComponentB`)
@@ -599,7 +603,7 @@ private theorem refineComponentB_eq_thirtyThreeA (select : Bool) (i : ℕ) {M : 
       [⟨{thirtyThreeAFirst pair}, .three, select, i⟩,
         ⟨{thirtyThreeASecond pair}, .two, false, i⟩] := by
   unfold refineComponentB
-  rw [if_neg notTwo, if_neg notThree, if_neg notFourOr44, dif_pos pair]
+  rw [ite_eq_right notTwo, ite_eq_right notThree, ite_eq_right notFourOr44, dite_eq_left pair]
 
 /-- The refined blocks of one classified component multiply to that
 component's (9.78) factor; a `{33B}` component is its own block. Adapted from
@@ -739,9 +743,9 @@ private theorem prod_range_ite_pow {c : ℝ} {P : ℕ → Prop} [DecidablePred P
   | L + 1 => by
     rw [Finset.prod_range_succ, prod_range_ite_pow, List.range_succ, List.filter_append]
     by_cases h : P L
-    · rw [if_pos h]
+    · rw [ite_eq_left h]
       simp [h, List.length_append, pow_succ]
-    · rw [if_neg h]
+    · rw [ite_eq_right h]
       simp [h]
 
 -- copy of the private range_filter_exists_isBad_length in Section92ActualWordComponentFactor
@@ -773,19 +777,19 @@ private theorem range_filter_exists_isBad_length {M : RawIncidence} :
         ⟨x, lastLookup, hx⟩
       have lastTerm : (List.filter (fun i => decide (∃ X, (xs ++ [x])[i]? = some X ∧
           GoodnessContext.IsBad X)) [xs.length]) = [xs.length] := by
-        rw [List.filter_cons, List.filter_nil, if_pos (decide_eq_true_iff.mpr witness)]
+        rw [List.filter_cons, List.filter_nil, ite_eq_left (decide_eq_true_iff.mpr witness)]
       have lastRhs : (List.filter (fun X => decide X.IsFour) [x]) = [x] := by
-        rw [List.filter_cons, List.filter_nil, if_pos (decide_eq_true_iff.mpr hx)]
+        rw [List.filter_cons, List.filter_nil, ite_eq_left (decide_eq_true_iff.mpr hx)]
       simp [lastTerm, lastRhs]
     · have lastTerm : (List.filter (fun i => decide (∃ X, (xs ++ [x])[i]? = some X ∧
           GoodnessContext.IsBad X)) [xs.length]) = [] := by
-        rw [List.filter_cons, List.filter_nil, if_neg (fun h => absurd (decide_eq_true_iff.mp h) (by
+        rw [List.filter_cons, List.filter_nil, ite_eq_right (fun h => absurd (decide_eq_true_iff.mp h) (by
           rintro ⟨X, lookup, bad⟩
           rw [lastLookup, Option.some.injEq] at lookup
           subst lookup
           exact hx bad))]
       have lastRhs : (List.filter (fun X => decide X.IsFour) [x]) = [] := by
-        rw [List.filter_cons, List.filter_nil, if_neg (fun h => absurd (decide_eq_true_iff.mp h) hx)]
+        rw [List.filter_cons, List.filter_nil, ite_eq_right (fun h => absurd (decide_eq_true_iff.mp h) hx)]
       simp [lastTerm, lastRhs]
 
 -- copy of the private rpow_nat_pow_mul in Section92ActualWordComponentFactor
@@ -841,10 +845,14 @@ theorem componentFactorCore_prod (output : PerLeafCore constants input)
     rfl
   rw [goodAlign.symm, fourAlign.symm]
   congr 1
-  all_goals first
-    | rfl
-    | (congr 1; congr 1; congr 1; apply congrArg List.length; apply List.filter_congr;
-       intro x _; exact decide_eq_decide.mpr Iff.rfl)
+  all_goals
+    congr 1
+    congr 1
+    congr 1
+    apply congrArg List.length
+    apply List.filter_congr
+    intro x _
+    exact decide_eq_decide.mpr Iff.rfl
 
 /-! ## The empty-end product -/
 
@@ -863,9 +871,9 @@ private theorem prod_ite_eq_pow_filter {ι : Type*} [DecidableEq ι] {s : Finset
     {P : ι → Prop} [DecidablePred P] {c : ℝ} :
     (∏ i ∈ s, (if P i then c else 1)) = c ^ (s.filter P).card := by
   rw [← Finset.prod_filter_mul_prod_filter_not s P (fun i => if P i then c else (1 : ℝ))]
-  rw [Finset.prod_congr rfl (fun i hi => if_pos (Finset.mem_filter.mp hi).2 :
+  rw [Finset.prod_congr rfl (fun i hi => ite_eq_left (Finset.mem_filter.mp hi).2 :
       ∀ i ∈ s.filter P, (if P i then c else (1 : ℝ)) = c)]
-  rw [Finset.prod_congr rfl (fun i hi => if_neg (Finset.mem_filter.mp hi).2 :
+  rw [Finset.prod_congr rfl (fun i hi => ite_eq_right (Finset.mem_filter.mp hi).2 :
       ∀ i ∈ s.filter (fun i => ¬ P i), (if P i then c else (1 : ℝ)) = 1)]
   rw [Finset.prod_const, Finset.prod_const_one, mul_one]
 
@@ -883,13 +891,13 @@ private theorem emptyEndFactorCore_eq (output : PerLeafCore constants input)
   classical
   by_cases empty : (output.word.target leaf.1).incidence.edgeForm e = .emptyEnd
   · simp only [emptyEndFactorCore]
-    rw [if_pos empty, if_pos empty]
+    rw [ite_eq_left empty, ite_eq_left empty]
     by_cases good : (InitialGainGoodness.Component.IsGoodEmptyEnd
         (inheritedGain output.word leaf) (goodnessContext input output.word leaf) e)
-    · rw [if_pos good, if_pos (And.intro empty good)]
-    · rw [if_neg good, if_neg (not_and_of_not_right good)]
+    · rw [ite_eq_left good, ite_eq_left (And.intro empty good)]
+    · rw [ite_eq_right good, ite_eq_right (not_and_of_not_right good)]
   · simp only [emptyEndFactorCore]
-    rw [if_neg empty, if_neg empty, if_neg (not_and_of_not_left empty), mul_one]
+    rw [ite_eq_right empty, ite_eq_right empty, ite_eq_right (not_and_of_not_left empty), mul_one]
 
 /-- Core copy of `emptyEndFactor_prod`: every empty end is bad, and the
 initially linked empty ends are also good (Definition 9.4(2b)/(3f)). -/

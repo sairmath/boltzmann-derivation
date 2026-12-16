@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompAggregate
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompAggregate
 
 /-!
 # Section 11, equation (11.12): exact source lower bound
@@ -8,6 +10,8 @@ The displayed maximum and constants are retained exactly. An aggregate
 original-atom census proves a slightly stronger internal component bound;
 no per-piece uniqueness assertion is extracted from a sum identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

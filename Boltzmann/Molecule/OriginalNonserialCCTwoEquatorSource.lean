@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93OriginalNonserialCCJointSurface
-import Boltzmann.Molecule.NativeTwoPartnerEquatorSurface
+module
+
+public import Boltzmann.Molecule.Definition93OriginalNonserialCCJointSurface
+public import Boltzmann.Molecule.NativeTwoPartnerEquatorSurface
 
 /-!
 # The actual original nonserial C/C source after both native equator substitutions
@@ -19,6 +21,8 @@ This is a whole-source equality, not a law on each prescribed physical
 fixed boundary. The remaining physical-boundary/Jacobian argument of
 Case 3 and unrestricted Delta are not asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

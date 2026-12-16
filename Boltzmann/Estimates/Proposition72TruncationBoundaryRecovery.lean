@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Proposition72TruncationLifespanRecovery
+module
+
+public import Boltzmann.Estimates.Proposition72TruncationLifespanRecovery
 
 /-!
 # Recover the original initial links and terminal root labels
@@ -8,6 +10,8 @@ The entire unordered pair of its original line endpoints commutes with the
 same global line map. Only the terminal root-label graph is consumed; no
 intermediate or nonroot label equality is imposed.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 

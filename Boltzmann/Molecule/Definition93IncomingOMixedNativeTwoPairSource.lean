@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition93IncomingOMixedActualPairReadback
-import Boltzmann.Molecule.Definition93IncomingOMixedNativeFixedDisintegration
-import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
+module
+
+public import Boltzmann.Molecule.Definition93IncomingOMixedActualPairReadback
+public import Boltzmann.Molecule.Definition93IncomingOMixedNativeFixedDisintegration
+public import Boltzmann.Molecule.Definition93TwoAtomBackwardPairExpansion
 
 /-!
 # Two actual backward contacts over the original incoming mixed boundary
@@ -21,6 +23,8 @@ introduced. The formula is an integrated original-joint-source identity,
 not an equality with an independently defined physical fiber at every
 fixed tuple or a global reversal of the original clock domain.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

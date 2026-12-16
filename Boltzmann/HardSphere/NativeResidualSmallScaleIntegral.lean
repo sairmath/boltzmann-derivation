@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.NativePositionResidualChangeVariables
-import Boltzmann.HardSphere.NativeResidualRealPowerSmallness
-import Boltzmann.HardSphere.NativePositionResidualJacobian
+module
+
+public import Boltzmann.HardSphere.NativePositionResidualChangeVariables
+public import Boltzmann.HardSphere.NativeResidualRealPowerSmallness
+public import Boltzmann.HardSphere.NativePositionResidualJacobian
 
 /-!
 # The actual residual substitution at a uniform small scale
@@ -21,6 +23,8 @@ The two original endpoints, signed time difference and canonical normal
 are retained. This is a genuine ordinary-volume substitution theorem;
 it does not identify the physical fixed-boundary source or a Dirac fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

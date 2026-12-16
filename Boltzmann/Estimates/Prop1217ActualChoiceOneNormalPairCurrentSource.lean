@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestCurrentTransport
-import Boltzmann.Molecule.ActualNormalCRecoveredStep
-import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
+module
+
+public import Boltzmann.Estimates.Prop1217ActualChoiceOneNormalRestCurrentTransport
+public import Boltzmann.Molecule.ActualNormalCRecoveredStep
+public import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 
 /-!
 # Current C-two geometry and source reconstruction
@@ -16,6 +18,8 @@ The source constructions below retain the original causal prefix, current
 free history, copied boundary and signed clocks. Native own-volume estimates
 are not substituted for an ancestor source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -72,7 +76,7 @@ private theorem selected_original_edge_same_cut
   exact ⟨by omega, fun middle below above => by omega⟩
 
 
-private instance c_two_actualSource_sFinite (data : MoleculeData) (wellFormed : data.WellFormed)
+instance c_two_actualSource_sFinite (data : MoleculeData) (wellFormed : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) : SFinite (actualSource data wellFormed d epsilon) :=
   (canonicalSchedule wellFormed).sFinite_definition73ScheduledRegularJointMeasure
     (canonicalFamily wellFormed) epsilon
@@ -499,9 +503,9 @@ private theorem exists_last_schedule
       rank child < rank parent := by
     have childNe : child ≠ site := fun equal => noParent parent (equal ▸ relation)
     by_cases parentEq : parent = site
-    · simp only [rank, if_neg childNe, if_pos parentEq]
+    · simp only [rank, ite_eq_right childNe, ite_eq_left parentEq]
       exact_mod_cast (base.indexOf child).isLt
-    · simp only [rank, if_neg childNe, if_neg parentEq]
+    · simp only [rank, ite_eq_right childNe, ite_eq_right parentEq]
       have indexed : (base.indexOf child).val < (base.indexOf parent).val :=
         base.indexOf_lt_of_parent relation
       exact_mod_cast indexed
@@ -528,7 +532,7 @@ private theorem exists_last_schedule
     change (schedule.indexOf site).val = R.atomCount - 1 at value
     omega
   · have smaller : rank (schedule.atomAt last) < (R.atomCount : ℝ) := by
-      simp only [rank, if_neg atLast]
+      simp only [rank, ite_eq_right atLast]
       exact_mod_cast (base.indexOf (schedule.atomAt last)).isLt
     rw [siteRank] at monotone
     exact False.elim (not_lt_of_ge monotone smaller)
@@ -545,9 +549,9 @@ private theorem exists_first_schedule
       rank child < rank parent := by
     have parentNe : parent ≠ site := fun equal => noChild child (equal ▸ relation)
     by_cases childEq : child = site
-    · simp only [rank, if_pos childEq, if_neg parentNe]
+    · simp only [rank, ite_eq_left childEq, ite_eq_right parentNe]
       positivity
-    · simp only [rank, if_neg childEq, if_neg parentNe]
+    · simp only [rank, ite_eq_right childEq, ite_eq_right parentNe]
       have indexed : ((base.indexOf child).val : ℝ) <
           ((base.indexOf parent).val : ℝ) := by
         have ordered : (base.indexOf child).val < (base.indexOf parent).val :=
@@ -573,7 +577,7 @@ private theorem exists_first_schedule
       rw [← atFirst, schedule.indexOf_atomAt]
     exact ⟨schedule, congrArg Fin.val index⟩
   · have greater : 0 < rank (schedule.atomAt first) := by
-      simp only [rank, if_neg atFirst]
+      simp only [rank, ite_eq_right atFirst]
       positivity
     rw [siteRank] at monotone
     exact False.elim (not_lt_of_ge monotone greater)
@@ -815,7 +819,7 @@ private def cTwoContactKernel
           wf.linePathWellFormed (fwf).linePathWellFormed (Free).atomCount (fun _ => 0)).comp
           (measurable_freeHistoryOfRaw source wf site schedule presentations)))))
 
-private instance cTwoContactKernel_sFinite
+instance cTwoContactKernel_sFinite
     (full : source.IsFull) (kind : (M).atomKind site = .C)
     (shape : (Fixed).PieceIsTwo Finset.univ Finset.univ) (d : ℕ)
     (schedule : (M).Definition73AtomLinearization)
@@ -1097,7 +1101,7 @@ private def cTwoRecoveredKernel
     (cTwoContactKernel source wf site full kind shape d schedule last presentations epsilon)).map
       (cTwoRawRestore source wf site full kind shape schedule last presentations)
 
-private instance cTwoRecoveredKernel_sFinite
+instance cTwoRecoveredKernel_sFinite
     (full : source.IsFull) (kind : (M).atomKind site = .C)
     (shape : (Fixed).PieceIsTwo Finset.univ Finset.univ) (d : ℕ)
     (schedule : (M).Definition73AtomLinearization)
@@ -1125,7 +1129,7 @@ private theorem c_two_recovered_lintegral
   exact Kernel.lintegral_id_prod
     (hQ.comp (measurable_cTwoRawRestore source wf site full kind shape schedule last presentations)) _ state
 
-set_option maxHeartbeats 800000 in
+set_option maxHeartbeats 1600000 in
 private theorem c_two_source_joint
     (full : source.IsFull) (kind : (M).atomKind site = .C)
     (shape : (Fixed).PieceIsTwo Finset.univ Finset.univ)
@@ -1231,7 +1235,7 @@ private theorem c_two_measurable_clock_cap_unit (data : MoleculeData) (d : ℕ)
   · exact (measurableSet_definition73RealAssociatedTimeDomain data.layers tau).preimage measurable_snd
   · change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
       ∀ edge, ‖(state.1 edge).2‖ ≤ L}
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter fun edge => measurableSet_le
       (((measurable_pi_apply edge).comp measurable_fst).snd.norm) measurable_const
 

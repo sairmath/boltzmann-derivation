@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderSelected
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderTerminal
-import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
-import Boltzmann.Molecule.ActualProjectedClockDomain
-import Boltzmann.Molecule.Definition73Equation78PlusInput
+module
+
+public import Boltzmann.Estimates.MixedFixedRootCompositionReorderWordStatement
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderSelected
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderTerminal
+public import Boltzmann.Molecule.MixedFixedRootCompositionReorderRestoration
+public import Boltzmann.Molecule.ActualProjectedClockDomain
+public import Boltzmann.Molecule.Definition73Equation78PlusInput
 
 /-!
 # The (9.66) reordering on actual words: target-to-source readers (W3, W4)
@@ -49,6 +51,8 @@ time-zero extension puts the state in that time domain
 All conclusions are pointwise on the graph: no source identity, no AE
 transfer to a copied boundary or a fixed angle, and no estimate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -180,7 +184,7 @@ theorem timeDomain_of_plusTimeZeroExtension_ne_zero {d : ℕ} {data : MoleculeDa
   have inputOutside : ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
       hfull).symm state).2 ∉ definition73RealAssociatedTimeDomain data.layers tau := outside
   apply nonzero
-  rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight, if_neg inputOutside]
+  rw [definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight, ite_eq_right inputOutside]
 
 /-! ## The word graph -/
 

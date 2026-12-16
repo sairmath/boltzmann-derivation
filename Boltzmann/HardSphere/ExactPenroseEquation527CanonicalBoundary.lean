@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
-import Boltzmann.HardSphere.ExactPenroseEquation527
+module
+
+public import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
+public import Boltzmann.HardSphere.ExactPenroseEquation527
 
 /-!
 # The canonical equation-(5.27) interaction boundary
@@ -14,6 +16,8 @@ molecule events the interface supplies.  The only remaining named input
 is admissibility of the composed union trajectory at every possible
 overlap and initial configuration.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

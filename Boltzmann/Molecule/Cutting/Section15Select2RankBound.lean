@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Section15Select2RankGrowth
-import Boltzmann.Molecule.Cutting.Section15Select2RankMonotone
+module
+
+public import Boltzmann.Molecule.Cutting.Section15Select2RankGrowth
+public import Boltzmann.Molecule.Cutting.Section15Select2RankMonotone
 
 /-!
 # Proposition 15.8: the original SELECT2 cardinality bound
@@ -14,6 +16,8 @@ by the original ambient rank, with all literal bond identities retained.
 This proves the printed constant 10 for the actually constructed SELECT2
 output. The separate proper-forest conclusion is not asserted in this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

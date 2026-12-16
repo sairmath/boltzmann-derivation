@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualODeletionClockBlock
-import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
-import Boltzmann.Molecule.ActualEmptyPhaseProduct
+module
+
+public import Boltzmann.Molecule.ActualODeletionClockBlock
+public import Boltzmann.Molecule.Definition73LiteralRegularAssociatedIntegral
+public import Boltzmann.Molecule.ActualEmptyPhaseProduct
 
 /-!
 # Actual original source with a new empty phase and the removed clock restored
@@ -18,6 +20,8 @@ The literal consumer keeps the original equation-(7.8) input, strict-time
 zero extension, event and epsilon factor. It does not replace this input
 by target Q_M or identify the remaining marginal with a cut/native word.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

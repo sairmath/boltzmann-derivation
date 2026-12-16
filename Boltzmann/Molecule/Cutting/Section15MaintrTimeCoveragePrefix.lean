@@ -1,9 +1,11 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageCore
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryAccounting
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
-import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsComponentShapes
-import Boltzmann.Molecule.Cutting.Section15MaintrDnPreprocessCounts
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCountsActual
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrTimeCoverageCore
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryAccounting
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsPreprocess
+public import Boltzmann.Molecule.Cutting.Section15MaintrUpCountsComponentShapes
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnPreprocessCounts
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentCountsActual
 
 /-!
 # Genuine earlier-time coverage at the MAINTRUP / MAINTRDN core entrance
@@ -20,6 +22,8 @@ Accounting permutations are used only to recover the shape of a given
 literal leaf. The prior list is always the genuine interleaved native
 prefix, never the grouped output/residual accounting order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -74,7 +78,7 @@ theorem section15Maintr_native_prefix_time_cover
       reader hReader atom z
     have impossible : (1 : ℝ) = 0 := by
       have equality := currentTime.symm.trans (times z)
-      simpa only [z, original, if_neg different, if_pos rfl, id_eq, ite_true] using equality
+      simpa only [z, original, ite_eq_right different, ite_eq_left rfl, id_eq, ite_true] using equality
     norm_num at impossible
 
 variable (data : MoleculeData) (wf : data.WellFormed) (allC : data.IsCMolecule)

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualNormalCSourceReadback
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.ActualNormalCSourceReadback
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Scalar-one actual normal-C phase split and complete free-prefix source
@@ -20,6 +22,8 @@ This is still a prefix-source theorem. The last-C step, actual raw-cut
 reader and copied-fixed parameters remain downstream; no original raw
 source insertion or complete (9.66) is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -175,12 +179,12 @@ theorem assembleLive_readback (full : source.IsFull) (kind : (M).atomKind site =
   rw [phaseSplit_apply] at read
   exact read
 
-private instance phaseVolume_sigmaFinite (d : ℕ) :
+instance phaseVolume_sigmaFinite (d : ℕ) :
     SigmaFinite (volume : Measure (PhasePoint d)) := by
   change SigmaFinite ((volume : Measure (Position d)).prod (volume : Measure (Velocity d)))
   infer_instance
 
-private instance lineVolume_sigmaFinite (N : RawIncidence) (d : ℕ) :
+instance lineVolume_sigmaFinite (N : RawIncidence) (d : ℕ) :
     SigmaFinite (volume : Measure (Definition73LinePhaseConfiguration d N)) := by
   change SigmaFinite (Measure.pi fun _ : N.Line => (volume : Measure (PhasePoint d)))
   exact Measure.pi.sigmaFinite _

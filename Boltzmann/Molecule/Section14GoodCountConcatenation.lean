@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14GoodCountRestriction
+module
+
+public import Boltzmann.Molecule.Section14GoodCountRestriction
 
 /-!
 # Original good counts add across the chronological cluster blocks
@@ -7,6 +9,8 @@ A free-reference witness in an earlier component of its own block is
 still earlier after previous blocks are prepended. Thus concatenation
 preserves both blocks' counted good positions, with their literal order.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

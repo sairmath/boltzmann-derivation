@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
-import Boltzmann.Estimates.Section92ActualWordGaussianAllocation
+module
+
+public import Boltzmann.Estimates.Section92ActualCoveredOriginalPlusSource
+public import Boltzmann.Estimates.Section92ActualWordGaussianAllocation
 
 /-!
 # The weighted Covered source on the same actual word graph
@@ -15,6 +17,8 @@ The coefficient retains the original lineCount. This is the weighted-Q
 amplitude for the actual primitive and whole-J integral consumer, not a
 line-count payment, a whole word rate, or a new source measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -225,7 +229,7 @@ theorem coveredWeightedPlusPayload_graph_le_gaussian
   intro trace tree target transported fixed star
   by_cases graph : (parameterProjection (wordSpine output leaf no33B).2 d theta, raw) ∈
       wordReadbackGraph output leaf no33B choices orientations input.presentations
-  · rw [if_pos graph]
+  · rw [ite_eq_left graph]
     let M := source.molecule.data.incidence
     let E : ℝ := ∑ edge ∈ M.bottomEndEdges, ‖(raw.1 edge).2‖ ^ 2
     let C : ℝ := source.gain.factor d p.epsilon * (Bq + 1) ^ M.lineCount
@@ -247,7 +251,7 @@ theorem coveredWeightedPlusPayload_graph_le_gaussian
             ∑ edge ∈ (terminalData tree terminal).incidence.fixedEndEdges,
               ‖((terminalState tree d fixed star terminal).1 edge).2‖ ^ 2))))
       weighted allocationNN)
-  · rw [if_neg graph]
+  · rw [ite_eq_right graph]
     exact bot_le
 
 end

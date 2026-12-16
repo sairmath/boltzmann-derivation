@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
-import Boltzmann.HardSphere.ExtendedReductionOpenGapCollisionWord
-import Boltzmann.Molecule.PhysicalCollisionWordBranch
+module
+
+public import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
+public import Boltzmann.HardSphere.ExtendedReductionOpenGapCollisionWord
+public import Boltzmann.Molecule.PhysicalCollisionWordBranch
 
 /-!
 # Actual open-gap collision branches in original physical coordinates
@@ -26,6 +28,8 @@ atom count. This proves only actual-reduction coverage. The open-gap gate
 does not characterize endpoint or grazing behavior, construct an E-flow,
 prove branch disjointness, or make a selected physical flow measurable.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -89,7 +93,7 @@ theorem measurableSet_definition73PhysicalOpenGapCollisionWordBranch_source_join
   let State := (ℝ × ℝ) × Configuration d M.lineCount
   have chartMeasurable : Measurable (fun state : State =>
       definition73PhysicalLineClockMeasurableEquiv labels state.1.1 state.2) := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro line
     have particle : Measurable (fun state : State => state.2 (labels line)) :=
       (measurable_pi_apply (labels line)).comp measurable_snd
@@ -106,7 +110,7 @@ theorem measurableSet_definition73PhysicalOpenGapCollisionWordBranch_source_join
   have pulled := (measurableSet_definition73ActualCollisionWordOpenGapGate_joint
     (M := M) (d := d) he word).preimage coordinatesMeasurable
   simpa only [definition73PhysicalOpenGapCollisionWordBranch_source,
-    Set.mem_setOf_eq, Set.preimage_setOf_eq] using pulled
+    Set.mem_ofPred_eq, Set.preimage_ofPred_eq] using pulled
 
 /-- At fixed clocks both physical maps and both exact open-gap domains
 are measurable on the full configuration, with no selected-flow premise. -/

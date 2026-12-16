@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualJointZeroEarlierState
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+module
+
+public import Boltzmann.Molecule.ActualJointZeroEarlierState
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
 
 /-!
 # Joint zero in the existing actual free-before-fixed component order
@@ -16,6 +18,8 @@ order; it does not identify a singular measure or certify arbitrary lists
 as paper operation sequences. Original fixed parameters and all clocks
 are untouched by these ROOT-coordinate changes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

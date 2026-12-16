@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbedEvents
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
-import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationRanks
-import Boltzmann.Molecule.Cutting.ToySortedCollision
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbedEvents
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
+public import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationRanks
+public import Boltzmann.Molecule.Cutting.ToySortedCollision
 
 /-!
 # Actual collisions at the original native polygon ranks
@@ -12,6 +14,8 @@ supplies the precise scalar event hypothesis of the existing collision
 law. The perturbation bound is chosen before the ambient direction and
 sphere diameter. No collision or rank identity is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

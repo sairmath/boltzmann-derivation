@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Section15PhysicalBadWordSource
-import Boltzmann.HardSphere.Section15CausalFiberRestriction
+module
+
+public import Boltzmann.HardSphere.Section15PhysicalBadWordSource
+public import Boltzmann.HardSphere.Section15CausalFiberRestriction
 
 /-!
 # Actual E/T error restricted to the measurable physical bad-word domain
@@ -18,6 +20,8 @@ integral or final error-bound premise. Supplied AE certificate selections
 and finite histories remain explicit inputs. The particle-line cap reading
 is explicit. No molecular root-fiber (3.20) majorant is concluded.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814DiracCopyChain
-import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
+module
+
+public import Boltzmann.Molecule.Definition814DiracCopyChain
+public import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
 
 /-!
 # Proposition 8.14: normalized chain on the original bond carrier
@@ -17,6 +19,8 @@ is integrated for them. Mixed atom selection provides nonemptiness separately.
 Other local contact factors, inherited ends and the actual Definition 8.12(3)
 assignments remain outside this local normalization statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

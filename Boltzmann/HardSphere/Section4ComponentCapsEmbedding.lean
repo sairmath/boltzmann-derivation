@@ -1,4 +1,8 @@
-import Boltzmann.HardSphere.Section4ActualCapAgreement
+module
+
+public import Boltzmann.HardSphere.Section4ActualCapAgreement
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

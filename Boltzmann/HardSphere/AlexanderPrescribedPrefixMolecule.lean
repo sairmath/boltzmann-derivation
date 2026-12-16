@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderPrescribedPrefixInitialLinks
+module
+
+public import Boltzmann.HardSphere.AlexanderPrescribedPrefixInitialLinks
 
 /-!
 # An explicit ambient-layer completion of the parsed atom submolecule
@@ -13,6 +15,8 @@ bounds are those of an arbitrary incoming physical observation. In
 particular no horizon, event-time assignment, trajectory-piece bijection
 or topological-reduction certificate is asserted by this construction.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

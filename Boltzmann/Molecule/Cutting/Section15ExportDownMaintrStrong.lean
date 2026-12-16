@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Section15ExportDownDecoding
-import Boltzmann.Molecule.Cutting.Section15MaintrCore
-import Boltzmann.Molecule.Cutting.ToyGreedy
+module
+
+public import Boltzmann.Molecule.Cutting.Section15ExportDownDecoding
+public import Boltzmann.Molecule.Cutting.Section15MaintrCore
+public import Boltzmann.Molecule.Cutting.ToyGreedy
 
 /-!
 # Section 15 DOWN exports: the full (9.23) gaps of the non-upper MAINTR macros
@@ -19,6 +21,8 @@ gaps (9.23) of Proposition 9.3(2) (printed pp. 78–82).
 
 Nonclaims: no tree, block or count is constructed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

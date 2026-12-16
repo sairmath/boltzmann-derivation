@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualDescendantGaussianProduct
-import Boltzmann.Molecule.ActualOriginalProjectedClockBound
+module
+
+public import Boltzmann.Estimates.ActualDescendantGaussianProduct
+public import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 
 /-!
 # A common explicit prefactor for the rooted part of Proposition9.8
@@ -24,6 +26,8 @@ place of the projection, forest reduction, multilayer theorem or physical
 Delta identification is introduced. This is the rooted case only.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -94,7 +98,7 @@ theorem exists_common_velocity_projected_clock_prefactor
     have atomCard : Fintype.card M.Atom = M.atomCount := by
       simpa only [RawIncidence.atomFinset, Finset.card_univ] using M.card_atomFinset
     have productOne : 1 ≤ CT := by
-      apply Finset.one_le_prod
+      apply Finset.one_le_prod₀
       intro atom _
       exact_mod_cast ActualAncestorWeightSummability.one_le_descendant_count M atom
     have productPositive : 0 < CT := lt_of_lt_of_le zero_lt_one productOne

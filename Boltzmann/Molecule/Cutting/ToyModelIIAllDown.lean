@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
+module
+
+public import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
 
 /-!
 # Every complete legal lower DOWN run in Model II
@@ -9,6 +11,8 @@ which legal choices it makes. Counts use the original piece predicates at
 their recorded pre-cut states. Original lower atom identities are recovered
 through the existing free-piece equivalence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -113,7 +117,7 @@ theorem toyModelII_lower_output_atom_count (M : RawIncidence) (D : Finset M.Atom
   have hLower : (steps.filter fun entry =>
       atom ∈ M.toyModelIIOutputAtoms D (.inl entry)).length = if atom ∈ D then 1 else 0 := by
     by_cases hd : atom ∈ D
-    · rw [if_pos hd]
+    · rw [ite_eq_left hd]
       have hh := hrun.each_atom_once (M.toyFreePiece D).toyReverse hfin
         ((M.toyFreeAtomEquiv D).symm ⟨atom, hd⟩)
       have heq : (steps.filter fun entry =>
@@ -126,7 +130,7 @@ theorem toyModelII_lower_output_atom_count (M : RawIncidence) (D : Finset M.Atom
         intro entry _
         exact decide_eq_decide.mpr (M.toyModelIIOutput_lower_mem D entry ⟨atom, hd⟩)
       exact heq.trans hh
-    · rw [if_neg hd]
+    · rw [ite_eq_right hd]
       have hempty : steps.filter (fun entry =>
           atom ∈ M.toyModelIIOutputAtoms D (.inl entry)) = [] := by
         apply List.filter_eq_nil_iff.mpr
@@ -171,16 +175,8 @@ theorem toyModelII_lower_outputs_all (M : RawIncidence)
   · convert hfour using 1
     simp only [toyModelIIOutputs, List.map_nil, List.append_nil, List.filter_map,
       List.length_map, toyUpCount, Function.comp_def, toyModelIIOutputFour]
-    apply congrArg List.length
-    apply List.filter_congr
-    intro entry _
-    exact decide_eq_decide.mpr Iff.rfl
   · convert hzero using 1
     simp only [toyModelIIOutputs, List.map_nil, List.append_nil, List.filter_map,
       List.length_map, toyUpCount, Function.comp_def, toyModelIIOutputThirtyThree]
-    apply congrArg List.length
-    apply List.filter_congr
-    intro entry _
-    exact decide_eq_decide.mpr Iff.rfl
 
 end Boltzmann.Molecule.RawIncidence

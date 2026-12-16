@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.CollisionExchange
+module
+
+public import Boltzmann.HardSphere.CollisionExchange
 
 /-!
 # Mass conservation for a mild solution
@@ -23,6 +25,8 @@ the file, through the one implication between the two predicates that is proved:
 a paper solution is a mild one.  The converse is still not proved, so this is
 not a statement that the two notions coincide.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

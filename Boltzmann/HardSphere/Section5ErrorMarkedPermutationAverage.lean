@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
-import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
-import Boltzmann.HardSphere.TruncatedCorrelation
-import Boltzmann.Molecule.Remark513OrbitAverage
+module
+
+public import Boltzmann.HardSphere.Section5MarkedCoordinateRelabeling
+public import Boltzmann.HardSphere.Definition514MarkedNormalizedOrbitAverage
+public import Boltzmann.HardSphere.TruncatedCorrelation
+public import Boltzmann.Molecule.Remark513OrbitAverage
 
 /-!
 # The complete coherent error-mark row has the original factorial average
@@ -20,6 +22,8 @@ signed Penrose summand constant, or read an actual anchor into the chosen
 error representative. The latter physical AE transport remains separate.
 -/
 
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -29,7 +33,7 @@ open Section5MarkedCoordinateRelabeling
 open scoped BigOperators NNReal
 noncomputable section
 
-private instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
+instance marksFintype {incidence : RawIncidence} (labels : LineLabeling incidence ℕ) :
     Fintype {previous : Finset ℕ // previous ⊆ labels.labelSet} :=
   Fintype.subtype labels.labelSet.powerset (fun _ => Finset.mem_powerset)
 

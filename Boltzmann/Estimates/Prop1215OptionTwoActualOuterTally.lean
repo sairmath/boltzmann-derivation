@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoOuterGeometry
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoOuterGeometry
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
 
 /-!
 # The actual outer Option 2 branch, in its printed order
@@ -9,6 +11,8 @@ above/below sets. Construct the two actual outputs and one UP/DOWN
 execution on each. Preserve the same source tally, both literal replay
 lists, additive Four count and original component charges.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

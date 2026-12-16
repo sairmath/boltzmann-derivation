@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedTruncatedPenroseCapacity
-import Boltzmann.Combinatorics.RootedTruncatedPenroseForbidden
+module
+
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseCapacity
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseForbidden
 
 /-!
 # Forbidden-set regime produced by the rooted Penrose selection
@@ -10,6 +12,8 @@ kind of regime used on paper page 47.  If no rooted component of `Cl_G` has
 first oversized leader has an output component of exactly `Lambda` vertices;
 the finite discovery-rank theorem supplies its last cluster and chosen edge.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Combinatorics
 

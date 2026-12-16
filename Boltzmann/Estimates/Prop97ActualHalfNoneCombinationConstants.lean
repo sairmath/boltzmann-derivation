@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop97QualifiedInterface
+module
+
+public import Boltzmann.Estimates.Prop97QualifiedInterface
 
 /-!
 # Choose the actual half-NONE combination constants before epsilon
@@ -10,6 +12,8 @@ The fixed case base pays one original E split and one sparse continuation.
 These choices also retain the existing large-root numerical gain requirement.
 This numerical choice does not assert a selector or an operation-word producer.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

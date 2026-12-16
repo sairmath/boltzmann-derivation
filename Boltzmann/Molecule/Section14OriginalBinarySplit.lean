@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14OriginalChildren
-import Boltzmann.Molecule.Section14TreeTopFreePort
+module
+
+public import Boltzmann.Molecule.Section14OriginalChildren
+public import Boltzmann.Molecule.Section14TreeTopFreePort
 
 /-!
 # Proposition 14.4: the original root and its two descendant sets
@@ -9,6 +11,8 @@ disjoint child descendant sets plus the root. A missing child contributes
 the empty set. The exact k = k1+k2+1 identity is produced from the original
 zero-recollision tree, without an assumed binary-tree encoding.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

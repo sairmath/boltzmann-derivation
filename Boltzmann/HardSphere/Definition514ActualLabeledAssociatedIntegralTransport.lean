@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Definition514ComponentProductMeasure
-import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
+module
+
+public import Boltzmann.HardSphere.Definition514ComponentProductMeasure
+public import Boltzmann.HardSphere.Definition514LabeledAssociatedTransportFactorization
 
 /-!
 # Fixed-root integration of the actual labeled associated transport
@@ -16,6 +18,8 @@ not yet separate the right-hand side into a product of component integrals.
 That remaining locality/Fubini step is essential in equation (5.60), so neither
 (5.60) nor Proposition 5.16 is claimed here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

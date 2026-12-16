@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Main.Proposition518Equation579AmbientCoverageThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Main.Proposition518Equation579AmbientCoverageThreshold
 
 /-!
 # Logarithmic-range threshold for the ambient equation-(5.79) boundary
@@ -33,6 +35,8 @@ cumulant, or full equation-(5.79) identity is produced.  The current explicit
 lattice cover is available only through dimension four.  Proposition 5.18, a
 zero-time correlation estimate, and Theorem 1 remain outside this module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

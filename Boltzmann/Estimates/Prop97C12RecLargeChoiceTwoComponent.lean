@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoBlocks
-import Boltzmann.Molecule.Section14ClusterBlockConcatenation
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeChoiceTwoBlocks
+public import Boltzmann.Molecule.Section14ClusterBlockConcatenation
 
 /-!
 # Choice 2 on one layer component: the complete component run (cc, P12.11)
@@ -22,6 +24,8 @@ cyclic (`card_cyclic`).  The consumers pay with this weaker count.
 
 Nonclaims: no tree, word, leaf, inherited gain or payment statement.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

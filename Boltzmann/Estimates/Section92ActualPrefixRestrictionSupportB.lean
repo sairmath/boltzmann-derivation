@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeSeparationB
+module
+
+public import Boltzmann.Estimates.Section92ActualThirtyThreeBNodeSeparationB
 
 /-!
 # The goodness restriction on the support of the actual extended prefix lift
@@ -23,6 +25,8 @@ extended prefix, on the support of the SAME prefix lift.
 
 Nonclaims: no event mass and no integral bound.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

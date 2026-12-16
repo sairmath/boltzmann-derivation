@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTerminalSourceFactors
-import Boltzmann.Molecule.ActualTerminalAtomPartition
+module
+
+public import Boltzmann.Molecule.ActualTerminalSourceFactors
+public import Boltzmann.Molecule.ActualTerminalAtomPartition
 
 /-!
 # One literal original residual row at every actual terminal atom
@@ -22,6 +24,8 @@ partner-coordinate integration, contact-law identification or complete
 ordered native composition. No regular-contact or ambient-AE premise is
 used. The actual integral consumers below use this termwise source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

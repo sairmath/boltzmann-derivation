@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
+module
+
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517RetainedFibers
 
 /-!
 # Strict physical actual-error operator for equation (5.17)
@@ -14,6 +16,8 @@ signed equation-(5.32) auxiliary term.  Inner and outer summability are both
 derived from pointwise summability of the full strict physical error-pair
 family; no additional analytic or fiber-collapse boundary is introduced.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPostL1TonelliAssembly
-import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalActualErrorPostL1TonelliAssembly
+public import Boltzmann.HardSphere.Proposition512Equation538ActualErrorOrbitSupport
 
 /-!
 # The physical actual-error orbit supplied by the Tonelli assembly
@@ -15,6 +17,8 @@ sum with the resulting orbit sum.  That equality still requires the complete
 equation-(5.36)--(5.39) tail-placement reindexing and covariance argument.
 No regular Penrose term is used here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

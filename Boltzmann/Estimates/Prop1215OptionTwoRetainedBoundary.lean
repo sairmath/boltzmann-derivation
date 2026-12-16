@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Prop1215OptionTwoComponentIsolation
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondRange
+module
+
+public import Boltzmann.Estimates.Prop1215OptionTwoComponentIsolation
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedBondRange
 
 /-!
 # Exact retained boundaries for the changing component choices
@@ -9,6 +11,8 @@ intact bonds. Restrict it to boundary bonds to retain their exact count.
 Distinct lower components have disjoint intact maximal segments, so
 removing one cannot break a segment incident to any of the others.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

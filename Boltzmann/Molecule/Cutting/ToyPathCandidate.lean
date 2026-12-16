@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyPathSequence
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPathSequence
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
 
 /-!
 # The actual equation-(5.88) candidate of the two path pieces
@@ -10,6 +12,8 @@ the existing candidate. Its complete exact F predicate follows from the
 terminal three-root cap and the actual first-piece zero-link forest.
 Membership in a separate outer label-query domain is not asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

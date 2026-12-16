@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualFixedChildProfileLimit
-import Boltzmann.Molecule.ActualFixedChildParameterizedState
-import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
+module
+
+public import Boltzmann.Molecule.ActualFixedChildProfileLimit
+public import Boltzmann.Molecule.ActualFixedChildParameterizedState
+public import Boltzmann.Molecule.Definition812GeneralCutOutputNormalization
 
 /-!
 # Independently normalized actual F / XF / XX profile pairing
@@ -13,6 +15,8 @@ limits. Exact copy measures implement consumed deltas; the remaining
 vector/radial profiles share one scale. No positive-scale singular-source
 identity, everywhere-fixed L1, or indicator-profile convergence is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.Definition812GeneralCutOrderedCoordinates
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Same-Q ordered lower integrals for the actual whole general cut
@@ -23,6 +25,8 @@ profiles, all printed fluxes, signed clocks, real epsilon, infinite lower
 integrals and empty carriers. It is an ordinary regularized factor theorem,
 NOT pre-cut singular Proposition 8.14 or a contact-measure identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCFreeRawAngular
-import Boltzmann.Molecule.ActualNormalCFreeBottom
-import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
+module
+
+public import Boltzmann.Molecule.ActualNormalCFreeRawAngular
+public import Boltzmann.Molecule.ActualNormalCFreeBottom
+public import Boltzmann.Molecule.Definition814GeneralCutRegularContactSupport
 
 /-!
 # Complete actual free raw-cut readback of the bottom-C restoration
@@ -17,6 +19,8 @@ implies it by the existing mixed-C/O support theorem. Nothing here asserts
 that an original-source AE predicate holds on an unrelated angular product:
 that separate transfer must use the proved C2257 full source identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

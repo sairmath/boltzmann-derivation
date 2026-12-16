@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
-import Boltzmann.Estimates.Prop97ActualFullProfileRootPaidConstants
-import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
-import Boltzmann.Estimates.Prop97LargeRootProducer
+module
+
+public import Boltzmann.Estimates.Prop97C12RecLargeCaseBOutput
+public import Boltzmann.Estimates.Prop97ActualFullProfileRootPaidConstants
+public import Boltzmann.Estimates.Prop97ErrorFinaleGainDominant
+public import Boltzmann.Estimates.Prop97LargeRootProducer
 
 /-!
 # Reduction 1 closed (cc)
@@ -30,6 +32,8 @@ recollision-small producer, by Case A and by Case B of Proposition 12.11
 Nonclaims: Proposition 9.7 at the Chapter 15 caps (`section15Caps`) and the
 Section 9.2 consumers are outside this file.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

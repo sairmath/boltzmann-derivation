@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.CollisionDisplacementTail
-import Boltzmann.Estimates.DyadicDisplacementShell
+module
+
+public import Boltzmann.Estimates.CollisionDisplacementTail
+public import Boltzmann.Estimates.DyadicDisplacementShell
 
 /-!
 # Actual free-transport displacement shells with Gaussian decay
@@ -18,6 +20,8 @@ cover, regularity or norm-propagation premise. Every finite dimension,
 including dimension zero, is allowed. No natural/dyadic domain identity
 or full Appendix-A estimate is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

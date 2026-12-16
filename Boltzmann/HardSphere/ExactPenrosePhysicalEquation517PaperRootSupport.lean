@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation536PhysicalEquation517Source
 
 /-!
 # Paper-root realized support for physical equation (5.17)
@@ -13,6 +15,8 @@ zero extensions for downstream compatibility.  Their series are proved equal
 to the realized-support series, and their unsupported retained fibers vanish.
 No coverage of the broad printed-pair carrier is asserted.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

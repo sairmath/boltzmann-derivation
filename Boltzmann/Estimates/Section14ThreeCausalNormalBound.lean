@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14CausalSupportEnvelope
-import Boltzmann.Estimates.Section14TerminalThreeOriginalBound
+module
+
+public import Boltzmann.Molecule.Section14CausalSupportEnvelope
+public import Boltzmann.Estimates.Section14TerminalThreeOriginalBound
 
 /-!
 # The genuine normal Three bound on its causal support factor
@@ -10,6 +12,8 @@ existing signed/L1/absolute original-input theorem to the causal support
 indicator itself, with its entire original readback. This is the unselected
 Three factor used in reverse integration for (14.28)/P6.1.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

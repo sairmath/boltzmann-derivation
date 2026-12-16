@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition814SelectedBondReindex
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+
+public import Boltzmann.Molecule.Definition814SelectedBondReindex
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # An independent selected-chain / complement-copy joint measure
@@ -17,6 +19,8 @@ separate carrier theorems. No selected atom is silently assigned a missing
 child. The complement can be empty and the selected subset can be a
 singleton. This is VECTOR-ONLY normalization, not the full contact product.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

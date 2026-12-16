@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
-import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
-import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
+module
+
+public import Boltzmann.Estimates.Prop1217NativeKernelFiniteTruncationGain
+public import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
+public import Boltzmann.Molecule.Definition73RegularJointSigmaFinite
 
 /-!
 # Actual 33A native kernels have genuine measurable-test integral gains
@@ -17,6 +19,8 @@ native essential norm. No full-source L1, finite ALL-fixed marginal, fiber
 bound, source identity or ambient essential-input trace is assumed. This
 does not identify the actual ancestor joint source or canonical fixed tail.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -50,7 +54,7 @@ private theorem ae_abs_le_of_eLpNorm_top
     {X : Type*} [MeasurableSpace X] (mu : Measure X) (f : X → ℝ)
     {C : ℝ} (hC : 0 ≤ C) (bound : eLpNorm f ∞ mu ≤ ENNReal.ofReal C) :
     ∀ᵐ x ∂mu, |f x| ≤ C := by
-  rw [eLpNorm_exponent_top] at bound
+  replace bound := eLpNormEssSup_le_eLpNorm_top.trans bound
   filter_upwards [ae_le_eLpNormEssSup (f := f) (μ := mu)] with x hx
   have realBound := ENNReal.toReal_le_of_le_ofReal hC (hx.trans bound)
   simpa using realBound
@@ -183,8 +187,10 @@ theorem q1217_actual_terminal_thirtyThreeA_native_kernel_gain
       exact (le_abs_self _).trans hx
     filter_upwards [truncated finiteGains] with fixed facts
     exact facts
-  refine ⟨measurable_const.mul hQ.stronglyMeasurable.integral_kernel.measurable, actual, ?_⟩
-  rw [eLpNorm_exponent_top]
+  have measurableOutput : Measurable output :=
+    measurable_const.mul hQ.stronglyMeasurable.integral_kernel.measurable
+  refine ⟨measurableOutput, actual, ?_⟩
+  rw [eLpNorm_exponent_top measurableOutput.aestronglyMeasurable]
   exact eLpNormEssSup_le_of_ae_bound (actual.mono fun fixed facts => by
     simpa only [Real.norm_eq_abs] using facts.2.1)
 

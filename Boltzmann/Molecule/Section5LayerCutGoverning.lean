@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Governing
-import Boltzmann.Molecule.LayerCutAtomComponents
+module
+
+public import Boltzmann.Molecule.Governing
+public import Boltzmann.Molecule.LayerCutAtomComponents
 
 /-!
 # Actual current-layer readiness in the prescribed collision rule
@@ -17,6 +19,8 @@ It is restricted to a current-layer atom. It does NOT assert that every
 globally enabled atom is in the current layer, nor construct selected
 history views, time-restricted trajectories or the full flow composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

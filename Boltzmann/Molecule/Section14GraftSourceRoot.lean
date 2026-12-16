@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Section14GraftBranchDescendants
+module
+
+public import Boltzmann.Molecule.Section14GraftBranchDescendants
 
 /-! # Proposition 14.4: the actual intrinsic root of an occupied source branch -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -39,7 +43,7 @@ include occupied in
 theorem rootEdge_bond : edgeForm branch (rootEdge branch) = .bond := by
   cases branch with
   | none => exact False.elim (occupied rfl)
-  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [edgeForm, if_true]
+  | some branch => obtain ⟨n, treeClass⟩ := branch; simp only [edgeForm, ite_true]
 
 end
 end Boltzmann.Molecule.Section14GraftBranch

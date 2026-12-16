@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
+module
+
+public import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
 
 /-!
 # Pointwise composition of the original layer clock estimates
@@ -14,6 +16,8 @@ estimate is assumed. The native inequalities are an explicit intermediate
 premise supplied by the original-clause constructive consumer.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -46,7 +50,7 @@ theorem product_prefactors_mul_projected_volume_le_of_pointwise
             L ^ ((K + 1) * (omitted.card : ℝ))) := by
   have bNonnegative (layer : AtomLayer data.layers.bounds) : 0 ≤ B layer :=
     zero_le_one.trans (bOne layer)
-  refine ⟨Finset.one_le_prod (fun layer _ => bOne layer), ?_⟩
+  refine ⟨Finset.one_le_prod₀ (fun layer _ => bOne layer), ?_⟩
   intro omitted
   let mass := fun layer : AtomLayer data.layers.bounds =>
     volume (ActualProjectedClockDomain.projectedDomain
@@ -101,7 +105,7 @@ theorem product_prefactors_mul_projected_volume_le_of_pointwise
       rw [ENNReal.ofReal_prod_of_nonneg (fun layer _ => bNonnegative layer),
         Finset.prod_mul_distrib]
     _ ≤ ∏ layer : AtomLayer data.layers.bounds, ENNReal.ofReal (bound layer) :=
-      Finset.prod_le_prod' (fun layer _ => perLayer layer)
+      Finset.prod_le_prod (fun layer _ => perLayer layer)
     _ = ENNReal.ofReal (∏ layer : AtomLayer data.layers.bounds, bound layer) :=
       (ENNReal.ofReal_prod_of_nonneg (fun layer _ => boundNonnegative layer)).symm
     _ = _ := congrArg ENNReal.ofReal scalar

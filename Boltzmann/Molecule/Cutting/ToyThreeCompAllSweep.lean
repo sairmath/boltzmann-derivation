@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyThreeCompRun
+module
+
+public import Boltzmann.Molecule.Cutting.ToyThreeCompRun
 
 /-!
 # Definition 11.17: every legal fixed-region sweep
@@ -9,6 +11,8 @@ invariant is propagated through that very execution, and its projection is
 an actual UP trace on the same pre-cut states and original cut atoms.
 No output shape or numerical count is required as a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition317GeometricPrescription
+module
+
+public import Boltzmann.Molecule.Definition317GeometricPrescription
 
 /-!
 # Original line ownership and cut-boundary uniqueness of relative geometry
@@ -10,6 +12,8 @@ be the SAME original edge. This includes free crossing bonds and inherited
 ends with their original free/fixed status. No empty-line allocation or
 descendant closure of the selected subset is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

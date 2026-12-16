@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition93ActualIncomingHighSpeedTimeVolume
-import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
+module
+
+public import Boltzmann.Molecule.Definition93ActualIncomingHighSpeedTimeVolume
+public import Boltzmann.Molecule.Definition91ActualOneFixedBottomAngular
 
 /-!
 # The original incoming one-fixed source at high relative speed
@@ -25,6 +27,8 @@ unnormalized sphere mass and original epsilon factor remain unchanged.
 This is not a mixed-fixed two-atom cut identity, unrestricted Delta,
 an ambient essential-bound transfer or full Proposition 9.3.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -169,11 +173,11 @@ theorem lintegral_retainedFixedBottomKernel_incoming_high_speed_le
       ‖((input time omega v₂).1 secondEdge.1.1).2‖ ≤ R ∧
       (∃ t₂ : ℝ, ‖((input time omega v₂).1 secondEdge.1.1).1 - z₇.1 +
         t₂ • (((input time omega v₂).1 secondEdge.1.1).2 - z₇.2)‖ ≤ epsilon) at original
-    simpa only [time_read, second_read, second, event, Set.mem_setOf_eq] using original
+    simpa only [time_read, second_read, second, event, Set.mem_ofPred_eq] using original
   have hseed : Measurable seed :=
     measurable_definition73BottomSeed.comp
       ((bottomSplit d M).symm.measurable.comp
-        (measurable_const.prodMk (measurable_pi_lambda _ fun _ => measurable_id)))
+        (measurable_const.prodMk (Measurable.of_eval fun _ => measurable_id)))
   have hF : Measurable (fun p : (ℝ × HardSphere.CollisionNormal d) × Velocity d =>
       F p.1.1 p.1.2 p.2) := by
     have hsecond : Measurable (fun p : (ℝ × HardSphere.CollisionNormal d) × Velocity d =>

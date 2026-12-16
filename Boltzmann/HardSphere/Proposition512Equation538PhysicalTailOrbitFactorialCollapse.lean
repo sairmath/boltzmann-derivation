@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailFactorialCollapse
+module
+
+public import Boltzmann.HardSphere.Proposition512Equation538PhysicalTailFactorialCollapse
 
 /-!
 # Orbit-average physical tail factorial collapse in equation (5.38)
@@ -29,6 +31,8 @@ identify it with a Definition-5.11 class term, prove the required physical
 covariance or faithfulness, perform an integral--series interchange, or
 construct the global equation-(5.39) boundary.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.NonfullJointRadonCharacterization
+module
+
+public import Boltzmann.Molecule.NonfullJointRadonCharacterization
 
 /-!
 # Bounded Borel compact tests for the existing nonfull joint source
@@ -17,6 +19,8 @@ Continuity of the test is removed from these L1 conclusions only.
 The bound is pointwise and is not substituted for an ambient essential
 norm. No physical indicator identity or fixed-fiber law is asserted.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.FixedClockVectorExecution
-import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import Boltzmann.Molecule.FixedClockVectorExecution
+public import Boltzmann.Molecule.Definition73RawBottomBoundaryKernel
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Original bottom phases and signed clocks for the finite vector-only source
@@ -18,6 +20,8 @@ It introduces no radial factor, flux, epsilon scaling, chronological cutoff,
 or arbitrary fixed-top conditioning. This vector-only image is not identified
 with the full paper Delta distribution or the physical Q operator.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateFold
-import Boltzmann.Molecule.Section14SelectedNativeIntegration
-import Boltzmann.Molecule.Section14CausalNearEnvelope
-import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
+module
+
+public import Boltzmann.Estimates.Section14ChoiceTwoClassBolRateFold
+public import Boltzmann.Molecule.Section14SelectedNativeIntegration
+public import Boltzmann.Molecule.Section14CausalNearEnvelope
+public import Boltzmann.Molecule.Definition818ActualTerminalExecutionOrder
 
 /-!
 # The ordered terminal integral as a word fold (node B5)
@@ -24,6 +26,8 @@ step bounds of the fold (`lintegral_localFactor_update_self`).
 
 `ordered_word_le` is `block_clock_fold_le` for the ordered integral.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

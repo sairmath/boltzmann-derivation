@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517Series
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525526Sums
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517Series
+public import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525526Sums
 
 /-!
 # Physical strict-class operator reindexing toward equation (5.17)
@@ -19,6 +21,8 @@ pointwise summability of the source family, the descended operator series are
 equal.  No concrete Definition-5.7 operator family, regular/error split, or
 Definition-3.3 non-root-label averaging is constructed here.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

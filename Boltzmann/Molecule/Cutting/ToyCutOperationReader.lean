@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
-import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutOperationPorts
+public import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 
 /-!
 # The same original reader in actual consecutive cut outputs
@@ -15,6 +17,8 @@ information by a product of independently chosen images. No measure identity,
 source-factor recomputation, new goodness hypothesis or integral factorization
 is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

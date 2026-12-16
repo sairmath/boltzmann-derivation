@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.AlexanderExtendedTimeShift
+module
+
+public import Boltzmann.HardSphere.AlexanderExtendedTimeShift
 
 /-!
 # Literal nonnegative-time translation of original trajectories
@@ -10,6 +12,8 @@ to that endpoint. Ordered collision normals, particle participation,
 the actual event carrier, and the pointwise within-derivative law are
 transported directly, without a modified-dynamics certificate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

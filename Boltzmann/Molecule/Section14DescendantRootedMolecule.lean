@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
-import Boltzmann.HardSphere.SingleLayerRerooting
+module
+
+public import Boltzmann.Molecule.Section14DescendantSubmoleculeTree
+public import Boltzmann.HardSphere.SingleLayerRerooting
 
 /-!
 # Proposition 14.4: the original child bond determines the child root
@@ -10,6 +12,8 @@ using the existing rerooting operation. The intrinsic root atom of this
 labeled molecule is proved to be the original child. Incidence, original
 atom layers, start layers and initial links are kept by that operation.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -77,12 +81,12 @@ private def labels : LineLabeling (molecule source hWF child).incidence ℕ wher
         by_cases firstRoot : first = rootLine source hWF parent child edge via
         · by_cases secondRoot : second = rootLine source hWF parent child edge via
           · exact firstRoot.trans secondRoot.symm
-          · simp only [firstRoot, secondRoot, if_true, if_false] at equal
+          · simp only [firstRoot, secondRoot, ite_true, ite_false] at equal
             omega
         · by_cases secondRoot : second = rootLine source hWF parent child edge via
-          · simp only [firstRoot, secondRoot, if_true, if_false] at equal
+          · simp only [firstRoot, secondRoot, ite_true, ite_false] at equal
             omega
-          · simp only [firstRoot, secondRoot, if_false] at equal
+          · simp only [firstRoot, secondRoot, ite_false] at equal
             apply Identity.equivFin.injective
             apply Fin.ext
             exact Nat.add_right_cancel equal }
@@ -92,8 +96,8 @@ private theorem label_one (line : (molecule source hWF child).incidence.Line) :
       line = rootLine source hWF parent child edge via := by
   change (if line = rootLine source hWF parent child edge via then 1 else line.val.val + 2) = 1 ↔ _
   by_cases equal : line = rootLine source hWF parent child edge via
-  · simp only [equal, if_true, iff_self]
-  · rw [if_neg equal]
+  · simp only [equal, ite_true, iff_self]
+  · rw [ite_eq_right equal]
     constructor
     · intro impossible
       omega

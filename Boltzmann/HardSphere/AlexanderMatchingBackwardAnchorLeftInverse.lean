@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
-import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
-import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
-import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
+module
+
+public import Boltzmann.HardSphere.AlexanderMatchingBackwardAnchor
+public import Boltzmann.HardSphere.AlexanderMatchingOrdinaryState
+public import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
+public import Boltzmann.HardSphere.AlexanderOneCollisionPairCongruence
 
 /-!
 # The actual backward anchor recovers a matching window's center source
@@ -24,6 +26,8 @@ identity `Hδ(Y) = W` are derived, not supplied as premises. Empty matching,
 coincident disjoint roots, pair orientations and the center incoming value
 are retained. No quotient image, open mapping or global flow claim occurs.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -93,7 +97,7 @@ private theorem singlePair_center_before_or_at
     rw [raw.1]
     linarith only [domain.2.2.2]
   refine ⟨⟨raw.2.2.1, raw.2.2.2, Or.inl ⟨negative, rootBeforeOffset⟩⟩, ?_⟩
-  rw [if_pos negative, actual]
+  rw [ite_eq_left negative, actual]
   funext k
   change freeTransport (-δ) (freeTransport δ (W k)) = W k
   rw [← freeTransport_add, neg_add_cancel, freeTransport_zero]
@@ -138,7 +142,7 @@ private theorem singlePair_center_backward
       else oneCollisionInverse ε δ i j (oneCollisionRealCandidate ε i j W δ)) = W
     rw [actual]
     refine ⟨⟨speed, discriminant, Or.inr ⟨positive, reverseDomain.2.2.2⟩⟩, ?_⟩
-    rw [if_neg (not_lt_of_ge positive.le)]
+    rw [ite_eq_right (not_lt_of_ge positive.le)]
     exact oneCollisionInverse_leftInverse hε i j hij W shortDomain
 
 private theorem edgeDomain_of_selected_pair_eq
@@ -146,7 +150,7 @@ private theorem edgeDomain_of_selected_pair_eq
     (first : Y i = X i) (second : Y j = X j)
     (member : X ∈ matchingBackwardAnchorEdgeDomain ε δ i j) :
     Y ∈ matchingBackwardAnchorEdgeDomain ε δ i j := by
-  simpa only [matchingBackwardAnchorEdgeDomain, mem_setOf_eq, oneCollisionTime,
+  simpa only [matchingBackwardAnchorEdgeDomain, mem_ofPred_eq, oneCollisionTime,
     oneCollisionRelativePosition, oneCollisionRelativeVelocity,
     reverseConfigurationVelocities, contactNormalVelocityScalar,
     Boltzmann.position, Boltzmann.velocity, first, second] using member
@@ -163,14 +167,14 @@ private theorem signBranch_apply_eq_of_selected_pair_eq
     rw [first, second]
   rw [scalar]
   by_cases incoming : contactNormalVelocityScalar X i j < 0
-  · simp only [if_pos incoming]
+  · simp only [ite_eq_left incoming]
     have phase : Y k = X k := by
       rcases selected with rfl | rfl
       · exact first
       · exact second
     change freeTransport (-δ) (Y k) = freeTransport (-δ) (X k)
     rw [phase]
-  · simp only [if_neg incoming]
+  · simp only [ite_eq_right incoming]
     exact oneCollisionInverse_apply_eq_of_pair_eq ε δ i j k Y X first second selected
 
 /-- The literal ordinary midpoint of every genuine `2 * δ` matching

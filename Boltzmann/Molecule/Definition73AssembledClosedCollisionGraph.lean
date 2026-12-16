@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Definition73AssembledClosedCollisionOccurrences
+module
+
+public import Boltzmann.Molecule.Definition73AssembledClosedCollisionOccurrences
 
 /-!
 # Literal original C-atom graph of a closed assembled history
@@ -21,6 +23,8 @@ only C-atoms are collision edges. No governing certificate, oracle,
 layer-window assumption, reduction existence, gate estimate or
 measurability conclusion is introduced.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

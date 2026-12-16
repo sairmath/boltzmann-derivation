@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition73ActualSelectedClockContact
-import Boltzmann.Molecule.Definition814ActualRegularCompressedClockBlock
-import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
-import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
+module
+
+public import Boltzmann.Molecule.Definition73ActualSelectedClockContact
+public import Boltzmann.Molecule.Definition814ActualRegularCompressedClockBlock
+public import Boltzmann.Molecule.Definition73TerminalOriginalPhaseReadback
+public import Boltzmann.Molecule.Definition814GeneralCutOutputBoundaryKernels
 
 /-!
 # Actual cut-bottom marginal after exact original O clock normalization
@@ -22,6 +24,8 @@ physical indicator, unrestricted Delta or Proposition 8.14 is asserted.
 All atom kinds, natural dimensions, real radii and original bottom tuples
 are retained, with no positivity, fullness or normalization premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

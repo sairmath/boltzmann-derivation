@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Section14BackwardTwoTopAverage
-import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
+module
+
+public import Boltzmann.Molecule.Section14BackwardTwoTopAverage
+public import Boltzmann.Molecule.Definition73FixedTopLiveLineSurface
 
 /-!
 # Proposition 14.2: retain every other original line pointwise
@@ -11,6 +13,8 @@ test retains the full bottom-line configuration and signed time. This is a
 pointwise spectator identity for the existing local kernels, not yet a
 whole backward schedule or prescribed physical-flow identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

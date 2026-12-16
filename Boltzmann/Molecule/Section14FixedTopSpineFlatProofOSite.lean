@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Section14FixedTopCutStepLaw
-import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedGeometry
-import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
-import Boltzmann.Molecule.Cutting.CutRegular
+module
+
+public import Boltzmann.Molecule.Section14FixedTopCutStepLaw
+public import Boltzmann.Molecule.MixedFixedRootCompositionTopFixedGeometry
+public import Boltzmann.Molecule.Definition814GeneralCutOriginalFactors
+public import Boltzmann.Molecule.Cutting.CutRegular
 
 /-!
 # Flattening a sided spine, III: the fixed ends of an O-site leaf (node B4f)
@@ -26,6 +28,8 @@ needs to read back its fixed tuple. Also: `realization_serialPair` and
 `realization_portForm` (component restrictions decode serial pairs and edge
 forms) and `fixedOutput_atom_site`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

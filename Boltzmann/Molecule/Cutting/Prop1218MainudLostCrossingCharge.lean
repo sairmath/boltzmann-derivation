@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCrossingCount
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218MainudGoodCrossingCount
 
 /-!
 # Actual lost crossings are bounded by twice the removed lower atoms
@@ -9,6 +11,8 @@ Charging a lost crossing to an actual missing lower atom therefore gives
 a factor-two bound. This does not assert the factor-one charge needed by
 the printed proof of Proposition 13.13.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

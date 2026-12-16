@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleRoutes
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
-import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleAttachment
+module
+
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleRoutes
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleOutside
+public import Boltzmann.Molecule.Cutting.ToyLayerEntryCycleAttachment
 
 /-!
 # Entry routes from a cycle in the actual connection component
@@ -10,6 +12,8 @@ forest. Its actual middle atoms give a destination for a path avoiding a
 direct top-to-lower entry. The only upper-incidence assumption is stated
 explicitly on the original crossing-line identity.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

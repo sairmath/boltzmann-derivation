@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryComponentTree
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryStageIdentity
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryJoin
-import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
-import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoFullReaders
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryComponentTree
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryStageIdentity
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoNativeInventoryJoin
+public import Boltzmann.Molecule.Cutting.Section15OptionOneNativeInventoryTree
+public import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoFullReaders
 
 /-!
 # Actual MAINTRUP Option 2 native cut tree
@@ -12,6 +14,8 @@ the core run, and terminal sweeps are joined at the identical actual
 saved reader pairs. Inner residual leaves keep their free-before-fixed
 positions. This construction assumes no native output qualification.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

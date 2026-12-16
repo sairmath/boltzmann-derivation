@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.Section14FirstCutNativePhysicalIntegral
-import Boltzmann.Estimates.Section14CanonicalNextCutNativeSource
-import Boltzmann.Estimates.Section14PhysicalFixedChildCutWord
+module
+
+public import Boltzmann.Estimates.Section14FirstCutNativePhysicalIntegral
+public import Boltzmann.Estimates.Section14CanonicalNextCutNativeSource
+public import Boltzmann.Estimates.Section14PhysicalFixedChildCutWord
 
 /-!
 # Original weighted mixed Q in the actual first native source
@@ -11,6 +13,8 @@ native source. The original Gaussian, V, speed cutoff, signed layer
 domain and full recovered test remain inside the integral. This is the
 physical14.28/P6.1/Theorem1 consumer of that source, for a selected last C.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,7 +69,7 @@ private theorem measurable_weightedInput {d : ℕ} (source : MoleculeData)
     Measurable (weightedInput source tau root speed rootWeight f remainder V) := by
   have cutoff : MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d source.incidence |
       ∀ edge : source.incidence.Edge, ‖(state.1 edge).2‖ ≤ speed} := by
-    simp only [Set.setOf_forall]
+    simp only [Set.ofPred_forall]
     exact MeasurableSet.iInter (fun edge => measurableSet_le (by fun_prop) measurable_const)
   have gaussian : Measurable (fun state : Definition73AllEdgeRealAssociatedVariables d source.incidence =>
       Real.exp (rootWeight * ‖(state.1 root).2‖ ^ 2)) := by fun_prop

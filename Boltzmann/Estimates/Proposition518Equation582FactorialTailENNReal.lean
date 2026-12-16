@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518Equation582FactorialTail
-import Boltzmann.Statistical.GrandCanonicalFixedCardinality
+module
+
+public import Boltzmann.Estimates.Proposition518Equation582FactorialTail
+public import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 
 /-!
 # ENNReal domain bridge for the factorial tail in equation (5.82)
@@ -27,6 +29,8 @@ remainder is not absorbed, and no forest, cumulant, Proposition 5.18,
 zero-time rate, or common smallness threshold is proved.  In particular,
 this is not a proof of printed equation (5.82) as a whole.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

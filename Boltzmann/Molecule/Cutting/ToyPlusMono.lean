@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.ToyPlusInvariant
+module
+
+public import Boltzmann.Molecule.Cutting.ToyPlusInvariant
 
 /-!
 # MONO preservation through every actual model-I-plus transition
@@ -7,6 +9,8 @@ Locked source: arXiv:2408.07818v3, Definition 11.13 and Proposition 11.14.
 The selection tests establish the invariant; interleaved lower cuts preserve
 it by the original-X exclusion. No final MONO conclusion is a premise.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

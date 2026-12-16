@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Section14ClusterCConnectivity
+module
+
+public import Boltzmann.Molecule.Section14ClusterCConnectivity
 
 /-!
 # The joining O-atom connects to the C-atoms of its actual cluster piece
@@ -8,6 +10,8 @@ one: otherwise the C-free-segment lemma would make the whole cluster that
 segment. Apply this to the joining O-atom's current branch. Its cluster is
 not the root, so the branch survives the root split and stays intact.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

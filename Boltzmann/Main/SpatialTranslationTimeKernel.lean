@@ -1,6 +1,8 @@
-import Boltzmann.Main.SpatialTranslationEssSup
-import Boltzmann.Estimates.SpatialTranslationParameterMeasurable
-import Boltzmann.Estimates.SingularVolterra
+module
+
+public import Boltzmann.Main.SpatialTranslationEssSup
+public import Boltzmann.Estimates.SpatialTranslationParameterMeasurable
+public import Boltzmann.Estimates.SingularVolterra
 
 /-!
 # Actual spatial translation differences have an integrable singular time kernel
@@ -18,6 +20,8 @@ All measurability is restricted to the original closed time interval;
 no outside-interval solution values are constrained. The t = 0 endpoint
 and a zero-length interval are included. Propagation remains unproved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit
-import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
+module
+
+public import Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit
+public import Boltzmann.Molecule.Definition73WholeDomainInnerCutoff
 
 /-!
 # Mixed masked cut limits on the original whole strict domain
@@ -22,6 +24,8 @@ limit, not a limit exchange, sharp-domain single-scale result, arbitrary
 fixed-fiber law or identification with a physical event observable.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

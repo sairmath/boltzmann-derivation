@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCarrier
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
-import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCarrier
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+public import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
 
 /-!
 # SELECT on the actual retained Stage 1 source
@@ -23,6 +25,8 @@ SELECT on precisely that V, not on Q.remaining or T.remaining. The output
 specification is proved here and never requested as an input certificate.
 Post-cut properness and the maximal-segment charge remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

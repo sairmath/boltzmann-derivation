@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.ActualFinitePrefixIntegral
+module
+
+public import Boltzmann.Molecule.ActualFinitePrefixIntegral
 
 /-!
 # Joint measurability of the actual attached native polar prefix
@@ -14,6 +16,8 @@ integral, not source matching or independence assumptions. An actual finite
 retained carrier enters by the existing measurable `updateFinset` map before
 these maps; no outside angular completion or default normal is required.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -41,11 +45,11 @@ private theorem measurable_residualOffset
   change Measurable (fun residual : ↥active → PhasePoint d =>
     residualOffset tree active outgoing d coordinate residual)
   by_cases selected : coordinate ∈ Set.range outgoing
-  · simpa only [residualOffset, dif_pos selected] using
+  · simpa only [residualOffset, dite_eq_left selected] using
       (measurable_pi_apply (Classical.choose selected) :
         Measurable (fun residual : ↥active → PhasePoint d =>
           residual (Classical.choose selected)))
-  · simpa only [residualOffset, dif_neg selected] using
+  · simpa only [residualOffset, dite_eq_right selected] using
       (measurable_const : Measurable (fun _ : ↥active → PhasePoint d => (0 : PhasePoint d)))
 
 private theorem measurable_nativePolarStep_attached

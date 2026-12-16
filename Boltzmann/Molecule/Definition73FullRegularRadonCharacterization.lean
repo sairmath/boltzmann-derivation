@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition73FullRealCompactResidualApproximation
-import Mathlib.Topology.UrysohnsLemma
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+module
+
+public import Boltzmann.Molecule.Definition73FullRealCompactResidualApproximation
+public import Mathlib.Topology.UrysohnsLemma
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 
 /-!
 # Radon characterization of the existing full regular associated measure
@@ -33,6 +35,8 @@ the strict parent-order boundary, or prove the physical indicator in (7.10).
 Restriction of an identified measure and indicator-weighted approximation
 remain distinct operations. Fullness stays explicit for the star-edge chart.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

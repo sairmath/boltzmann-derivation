@@ -1,24 +1,26 @@
-import Boltzmann.Estimates.Prop97ActualNativePrimitivePortGain
-import Boltzmann.Estimates.Prop1217ActualTallyOperation
-import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
-import Boltzmann.Estimates.Prop97ActualRawPairGoodFortyFour
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
-import Boltzmann.Estimates.Prop1213ActualPLAscent
-import Boltzmann.Estimates.Prop1213ActualUpperRegions
-import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
-import Boltzmann.Molecule.LayerCutRegularClauses
-import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
-import Boltzmann.Molecule.Cutting.Definition94Toy
-import Boltzmann.Molecule.Section14GoodCountConcatenation
-import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
-import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
-import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
-import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
-import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
-import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
-import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
+module
+
+public import Boltzmann.Estimates.Prop97ActualNativePrimitivePortGain
+public import Boltzmann.Estimates.Prop1217ActualTallyOperation
+public import Boltzmann.Estimates.Prop1217ActualTallyShapeContext
+public import Boltzmann.Estimates.Prop97ActualRawPairGoodFortyFour
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudget
+public import Boltzmann.Estimates.Prop1213ActualPLAscent
+public import Boltzmann.Estimates.Prop1213ActualUpperRegions
+public import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+public import Boltzmann.Molecule.LayerCutRegularClauses
+public import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
+public import Boltzmann.Molecule.Cutting.Definition94Toy
+public import Boltzmann.Molecule.Section14GoodCountConcatenation
+public import Boltzmann.Estimates.Prop1217ActualTallyOperationSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217CompletedOriginalFamilyChoiceOneRunSourceClauses
+public import Boltzmann.Estimates.Prop1217OriginalComponentChoiceOneTallySourceClauses
+public import Boltzmann.Estimates.Prop97ActualClassAtomLogBoundSourceClauses
+public import Boltzmann.Estimates.Prop97ActualPrefixComponentEmptyBudgetSourceClauses
+public import Boltzmann.Estimates.Prop97ClassSizeBoundsSourceClauses
+public import Boltzmann.Estimates.Prop97PrimitivePortWitnessCaseCostSourceClauses
+public import Boltzmann.Estimates.Prop97C12NoThirtyThreeB
 
 /-!
 # Root-paid completion of the same selected physical-layer Run
@@ -29,6 +31,8 @@ therefore charges to original whole components. The upper cost is paid
 by the actual thin ascent, using original Clause B, forests and the same
 prefix's literal root defects. No regional or final budget is assumed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

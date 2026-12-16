@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalLemma56
-import Boltzmann.HardSphere.PartialToMoleculeOperatorBridge
+module
+
+public import Boltzmann.HardSphere.ExactPenroseEquation517SubsetLocalLemma56
+public import Boltzmann.HardSphere.PartialToMoleculeOperatorBridge
 
 /-!
 # Exact Definition-3.17 data for subset-local Lemma 5.6
@@ -24,6 +26,8 @@ unordered equation-(5.6) family.
 No context, prescribed dynamics, flow bridge, or source claim is constructed
 in this file; their physical existence remains explicit input data.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

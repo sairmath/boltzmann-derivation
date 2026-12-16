@@ -1,8 +1,10 @@
-import Boltzmann.Molecule.ActualSingleORetainedMeasure
-import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
-import Boltzmann.Molecule.Definition73InputSignIsolation
-import Boltzmann.Molecule.Section14InputTwist
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Boltzmann.Molecule.ActualSingleORetainedMeasure
+public import Boltzmann.Molecule.Definition73TerminalRawAppendReadback
+public import Boltzmann.Molecule.Definition73InputSignIsolation
+public import Boltzmann.Molecule.Section14InputTwist
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The original Section 14 input in the single-atom retained raw decoder
@@ -19,6 +21,8 @@ associated clock window times the two shifted serial phase factors. The
 original ellLo shift is kept. No atom-kind, contact, measure, integrability
 or input-regularity assumption is needed by this pointwise reader.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -152,7 +156,7 @@ theorem section14InputQ_singleORetainedRawDecode
   have ownerAtSurjective : Function.Surjective ownerAt := by
     intro line
     rcases lineCases line with first | second
-    · exact ⟨0, by simpa only [ownerAt, if_pos rfl] using first.symm⟩
+    · exact ⟨0, by simpa only [ownerAt, ite_eq_left rfl] using first.symm⟩
     · exact ⟨1, by simpa [ownerAt] using second.symm⟩
   let ownersEquiv : Fin 2 ≃ M.Line := Equiv.ofBijective ownerAt ⟨ownerAtInjective, ownerAtSurjective⟩
   have firstLive : live owners.1 = point.2.2.1 := by
@@ -186,9 +190,9 @@ theorem section14InputQ_singleORetainedRawDecode
       g (Kinetic.freeTransport origin point.2.2.2)
   rw [MoleculeData.section14InputQ, product]
   by_cases member : point.2.1 ∈ window
-  · rw [if_pos (domain.mpr member), Set.indicator_of_mem member]
+  · rw [ite_eq_left (domain.mpr member), Set.indicator_of_mem member]
     simp only [one_mul]
-  · rw [if_neg (fun inside => member (domain.mp inside)), Set.indicator_of_notMem member]
+  · rw [ite_eq_right (fun inside => member (domain.mp inside)), Set.indicator_of_notMem member]
     simp only [zero_mul]
 
 end

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.AssociatedTopologicalReduction
-import Boltzmann.HardSphere.RegularTrajectory
+module
+
+public import Boltzmann.Molecule.AssociatedTopologicalReduction
+public import Boltzmann.HardSphere.RegularTrajectory
 
 /-!
 # Finiteness supplied by the genuine associated reduction itself
@@ -11,6 +13,8 @@ separate finite-history assumption is needed on that window. Global
 admissibility is still explicit: the source reduction only supplies local
 admissibility and cannot justify a claim about an arbitrary future.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

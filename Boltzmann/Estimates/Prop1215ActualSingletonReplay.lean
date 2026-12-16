@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
-import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+public import Boltzmann.Molecule.Cutting.Prop1218LowerNativeShapes
 
 /-!
 # Exact Three/Four singleton shapes along both literal output replays
@@ -9,6 +11,8 @@ atoms and the fixed replay uses the literal state image. Their piece
 degrees agree with the original degrees, so Three/Four singletons retain
 their exact original classification. No phase assumption is involved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

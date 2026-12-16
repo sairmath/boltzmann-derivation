@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.ActualClockWindowDescent
-import Mathlib.Data.List.Basic
+module
+
+public import Boltzmann.Estimates.ActualClockWindowDescent
+public import Mathlib.Data.List.Basic
 
 /-!
 # The literal original window list as a finite family
@@ -8,6 +10,8 @@ The complete actual-word consumer uses these two exact list/index bridges.
 No windows, endpoint identifications, gain bounds or source laws are supplied
 as new premises. Both orientations and repeated list entries remain literal.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

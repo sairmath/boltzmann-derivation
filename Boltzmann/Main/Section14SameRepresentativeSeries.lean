@@ -1,7 +1,11 @@
-import Boltzmann.Main.FullHorizonGenuineRepresentative
-import Boltzmann.Estimates.Section14LayerTimeChoice
+module
+
+public import Boltzmann.Main.FullHorizonGenuineRepresentative
+public import Boltzmann.Estimates.Section14LayerTimeChoice
 
 /-! # P14.4 for the same genuine representative selected from the original inputs -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

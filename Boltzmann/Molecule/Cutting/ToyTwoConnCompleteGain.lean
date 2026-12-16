@@ -1,6 +1,8 @@
-import Mathlib.Tactic.Linarith
+module
 
-import Boltzmann.Molecule.Cutting.ToyTwoConnGain
+public import Mathlib.Tactic.Linarith
+
+public import Boltzmann.Molecule.Cutting.ToyTwoConnGain
 
 /-!
 # Proposition 11.22: the gain on the full two-phase execution
@@ -10,6 +12,8 @@ from that prefix remains an entry of the full chronological trace. Thus the
 lower-phase coverage proof applies directly to the source's final count,
 including its final UP phase.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

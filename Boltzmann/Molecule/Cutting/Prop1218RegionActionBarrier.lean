@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoClosureBarrier
-import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
+module
+
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoClosureBarrier
+public import Boltzmann.Molecule.Cutting.Prop1218StageTwoFirstTouch
 
 /-!
 # A geometric barrier for direction-independent region actions
@@ -9,6 +11,8 @@ selected cut and its degree-three partner. Its outside degree lower bound
 also excludes cleanup cuts. Induction follows the literal Run states and
 preserves the original complement without any choice-order assumption.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

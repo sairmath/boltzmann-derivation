@@ -1,5 +1,7 @@
-import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
-import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
+module
+
+public import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
+public import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 
 /-!
 # Empty-target normalization of the equation-(5.79) Penrose fiber
@@ -44,6 +46,8 @@ zero-time rate, a positive-time estimate, or Theorem 1.  It also introduces
 no contact-boundary approximation: the empty branch is an exact pointwise
 identity.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 
@@ -331,7 +335,7 @@ private theorem equation579_candidate_eq_empty_of_components
 private def equation579EmptyPaperLabelSubset (s : ℕ) : PaperLabelSubset s :=
   ⟨∅, by simp [paperParticleLabelSet]⟩
 
-@[simp] private theorem equation579EmptyPaperLabelSubset_val (s : ℕ) :
+@[simp] theorem equation579EmptyPaperLabelSubset_val (s : ℕ) :
     (equation579EmptyPaperLabelSubset s).1 = ∅ := rfl
 
 private noncomputable def equation579EmptyPenroseOutput (s : ℕ) :

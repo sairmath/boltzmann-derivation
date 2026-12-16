@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.BolNormTimeSpatialRegularity
-import Boltzmann.Estimates.WeightedLatticeLocalization
-import Boltzmann.Kinetic.CollisionSpatialIncrement
+module
+
+public import Boltzmann.Estimates.BolNormTimeSpatialRegularity
+public import Boltzmann.Estimates.WeightedLatticeLocalization
+public import Boltzmann.Kinetic.CollisionSpatialIncrement
 
 /-!
 # Time regularity of the literal ordinary spatial-increment Bol norm
@@ -24,6 +26,8 @@ even if their values are infinite. Real `toReal` measurability alone is not
 a finiteness assertion; static increment-norm finiteness is separate.
 No gradient Bol-norm bound or propagation estimate is asserted here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -65,14 +69,14 @@ theorem lowerSemicontinuous_bolLocalSup_spatialDensityIncrement_on_interval
   · intro w
     have hshift : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         (q s.1 ((freeTransport s.1 w).1 + h, w.2)).toReal) := by
-      have hc := (hchar (w.1 + h, w.2)).restrict
-      simpa only [Set.restrict_def, freeTransport, add_assoc, add_left_comm, add_comm] using hc
+      have hc := (hchar (w.1 + h, w.2)).domRestrict
+      simpa only [Set.domRestrict_def, freeTransport, add_assoc, add_left_comm, add_comm] using hc
     have hdelta : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         |spatialDensityIncrement (q s.1) h (freeTransport s.1 w).1 w.2|) :=
-      (hshift.sub (hchar w).restrict).abs
+      (hshift.sub (hchar w).domRestrict).abs
     have hweight : Continuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         Real.exp (eta s.1 * ‖w.2‖ ^ 2)) :=
-      (heta.restrict.mul_const _).rexp
+      (heta.domRestrict.mul_const _).rexp
     have hc := ENNReal.continuous_ofReal.comp (hweight.mul hdelta)
     apply (hc.congr _).lowerSemicontinuous
     intro s

@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.ActualOperationBranch
-import Boltzmann.Molecule.ActualSplittingOperationTree
-import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
-import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
+module
+
+public import Boltzmann.Molecule.ActualOperationBranch
+public import Boltzmann.Molecule.ActualSplittingOperationTree
+public import Boltzmann.Molecule.Definition818ActualTerminalCoordinateChart
+public import Boltzmann.Molecule.Definition818ActualTerminalBoundaryCausality
 
 /-!
 # in-place refinement, the actual terminal readers, and cut-stage splittings
@@ -38,6 +40,8 @@ schedule to that data-side execution.
    branch (`toCutTree_toBranch`) and the legacy legality of every branch
    (`legal_toBranch`, PRODUCED from the staged data, not assumed) are proved.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -92,7 +96,7 @@ theorem graftAt_eq_graftLeaf {data : MoleculeData} {wf : data.WellFormed} :
       show (if 0 = 0 ∧ (Finset.univ : Finset data.incidence.Atom) ≠ ∅ then
         CutTree.cut (Finset.univ.filter (· ∈ A)) (.leaf _ _) (.leaf _ _) else .leaf data wf) =
         CutTree.cut (Finset.univ.filter (· ∈ A)) (.leaf _ _) (.leaf _ _)
-      rw [if_pos ⟨rfl, hne⟩]
+      rw [ite_eq_left ⟨rfl, hne⟩]
   | .cut selection free fixed, k, hk, A => by
       by_cases hfree : k < (blocks free).length
       · have hgraft : graftAt (.cut selection free fixed) k A =
@@ -100,7 +104,7 @@ theorem graftAt_eq_graftLeaf {data : MoleculeData} {wf : data.WellFormed} :
           simp [graftAt, hfree]
         have hleaf : blockLeaf (.cut selection free fixed) k hk =
             Sum.inl (blockLeaf free k hfree) := by
-          simp only [blockLeaf, dif_pos hfree]
+          simp only [blockLeaf, dite_eq_left hfree]
         rw [hgraft, hleaf]
         show CutTree.cut selection (graftAt free k (childSelection _ _ selection true A)) fixed =
           CutTree.cut selection
@@ -116,7 +120,7 @@ theorem graftAt_eq_graftLeaf {data : MoleculeData} {wf : data.WellFormed} :
           simp [graftAt, hfree]
         have hleaf : blockLeaf (.cut selection free fixed) k hk =
             Sum.inr (blockLeaf fixed (k - (blocks free).length) hfixed) := by
-          simp only [blockLeaf, dif_neg hfree]
+          simp only [blockLeaf, dite_eq_right hfree]
         rw [hgraft, hleaf]
         show CutTree.cut selection free
             (graftAt fixed (k - (blocks free).length) (childSelection _ _ selection false A)) =

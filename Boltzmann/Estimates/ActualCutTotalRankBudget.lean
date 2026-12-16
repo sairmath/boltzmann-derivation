@@ -1,9 +1,11 @@
-import Boltzmann.Estimates.ActualAuxiliaryRankDecomposition
-import Boltzmann.Estimates.ActualLayerRecollisionBudget
-import Boltzmann.Molecule.ActualPrefixClusterRank
-import Boltzmann.Molecule.LayerCutAuxiliaryGraph
-import Boltzmann.HardSphere.LayerCutRootConditions
-import Boltzmann.Molecule.RecollisionMultigraph
+module
+
+public import Boltzmann.Estimates.ActualAuxiliaryRankDecomposition
+public import Boltzmann.Estimates.ActualLayerRecollisionBudget
+public import Boltzmann.Molecule.ActualPrefixClusterRank
+public import Boltzmann.Molecule.LayerCutAuxiliaryGraph
+public import Boltzmann.HardSphere.LayerCutRootConditions
+public import Boltzmann.Molecule.RecollisionMultigraph
 
 /-!
 # The actual post-refinement layer's original recollision budget
@@ -26,6 +28,8 @@ correspondence, all-C target, fullness or original cluster cap is assumed.
 This aggregate theorem does not infer any termwise identity from a sum and
 does not assert the zero-thin-layer count or a global thin-layer assembly.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

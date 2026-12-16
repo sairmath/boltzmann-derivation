@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualBothChildClassAllocation
-import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+module
+
+public import Boltzmann.Molecule.ActualBothChildClassAllocation
+public import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
 # Actual canonical child classes on either side of a cut
@@ -11,6 +13,8 @@ The inverse uses a real child bond port. Empty components and all fixed
 phases stay untouched. No supplied alignment, source law or whole-tree
 closure is asserted; the existing connectivity induction is reused.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

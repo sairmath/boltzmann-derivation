@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentShapes
+module
+
+public import Boltzmann.Molecule.Cutting.Section15MaintrDnComponentShapes
 
 /-!
 # MAINTRDN actual phase-(2) output shapes and original four budget
@@ -10,6 +12,8 @@ integer recollision rank. The original feedback set is constructed.
 Extra marks are not identified here with physical Y1; no native component
 count or physical-goodness conclusion follows from these atom shapes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
-import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
+module
+
+public import Boltzmann.HardSphere.AlexanderOriginalFinitePrefix
+public import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
 
 /-!
 # Contact-free comparison with an actual finite original prefix
@@ -8,6 +10,8 @@ A geometric affine prescription is compared with the given actual original
 trajectory by minimizing its source-proved-finite actual collision carrier.
 No freely continued comparison path is certified as a global original.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

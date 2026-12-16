@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualProposition98RealScale
-import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
-import Boltzmann.Estimates.Section6InitialGainProfile
-import Boltzmann.Molecule.InitialGainErrorRepresentative
+module
+
+public import Boltzmann.Estimates.ActualProposition98RealScale
+public import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+public import Boltzmann.Estimates.Section6InitialGainProfile
+public import Boltzmann.Molecule.InitialGainErrorRepresentative
 
 /-!
 # The common P9.8 prefactor on the actual bounded error family
@@ -17,6 +19,8 @@ local result does not assert the uniform-in-final-time I1 or I4 contract.
 The natural-cap source is kept explicitly; it is not identified with the
 paper's real recurrence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
+module
+
+public import Boltzmann.Estimates.Prop1217ActualNearBadThirtyThreeCount
 
 /-!
 # The same actual near tally retains its normal shapes and union charge
@@ -12,6 +14,8 @@ The normal shapes are retained from that actual construction. No
 Reduction1, raw-good transport count, near-count target or final-bad
 identification is supplied as an input.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

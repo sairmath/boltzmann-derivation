@@ -1,7 +1,9 @@
-import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
-import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
-import Boltzmann.Molecule.Definition73RawLocalFactorIntegral
-import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
+module
+
+public import Boltzmann.Molecule.Definition814OriginalChainBranchResidual
+public import Boltzmann.Molecule.Definition814OverlapFactorCompatibility
+public import Boltzmann.Molecule.Definition73RawLocalFactorIntegral
+public import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 
 /-!
 # Extract one actual original-bond copy factor from a true raw O step
@@ -27,6 +29,8 @@ global reordering of dependent radial measures or the independent full
 star-operator identity. A second consumed branch at the same atom must
 not introduce a second radial or flux factor.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

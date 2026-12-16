@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.TopologicalReduction
+module
+
+public import Boltzmann.Molecule.TopologicalReduction
 
 /-!
 # Literal same-piece transport between relevant observation horizons
@@ -9,6 +11,8 @@ extension still meets the OLD horizon, so the original maximality applies.
 Only the relevance proof changes. Particle identities and actual time sets
 remain literal; neither trajectory extension nor count matching is used.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
-import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
-import Mathlib.Data.List.OfFn
+module
+
+public import Boltzmann.Molecule.Definition818FiniteDependentUpdateIntegral
+public import Boltzmann.Molecule.Definition818FiniteOrderedJointIntegral
+public import Mathlib.Data.List.OfFn
 
 /-!
 # Complete independent coordinate updates are the same ordered integral
@@ -19,6 +21,8 @@ This is an algebraic equality of the same nested lower integrals, so it
 does not need sigma-finiteness, unit mass, finite mass or test measurability.
 It does not replace genuinely prefix-dependent laws by constant ones.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

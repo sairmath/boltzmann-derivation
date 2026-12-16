@@ -1,4 +1,6 @@
-import Boltzmann.Estimates.Prop1213ActualHalfTerminalAvoidance
+module
+
+public import Boltzmann.Estimates.Prop1213ActualHalfTerminalAvoidance
 
 /-!
 # Construct the corrected original upper selector
@@ -8,6 +10,8 @@ The chosen physical and thin layers still range over the original types.
 Only the two (12.23) thresholds change to rho/2. The first actual drop of
 the same avoidance counts supplies (12.24), including the lowest fiber.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

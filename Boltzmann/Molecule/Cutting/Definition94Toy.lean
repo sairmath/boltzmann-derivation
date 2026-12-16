@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Cutting.Definition94
-import Boltzmann.Molecule.Cutting.ToyGoodness
+module
+
+public import Boltzmann.Molecule.Cutting.Definition94
+public import Boltzmann.Molecule.Cutting.ToyGoodness
 
 /-!
 # The Section 11 goodness predicates are instances of Definition 9.4
@@ -16,6 +18,8 @@ The two `{33}` shapes of a piece of the remainder are also identified with
 the component shapes, completing the identification begun in
 `UpRunSequence`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

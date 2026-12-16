@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.ActualNormalCLiveReadback
-import Boltzmann.Molecule.ActualNormalCCarriers
-import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
+module
+
+public import Boltzmann.Molecule.ActualNormalCLiveReadback
+public import Boltzmann.Molecule.ActualNormalCCarriers
+public import Boltzmann.Molecule.Definition73AtomOutputHistoryUpdate
 
 /-!
 # Actual bottom-C fixed child equals its native retained-bottom update
@@ -16,6 +18,8 @@ weighted source. No C incoming/outgoing equality, supplied cut reader,
 native chart identity, or source equality is assumed. The copied boundary
 is the genuine Definition 8.12 tuple of the supplied actual free raw state.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

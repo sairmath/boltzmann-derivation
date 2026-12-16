@@ -1,5 +1,7 @@
-import Boltzmann.Statistical.OriginalCorrelationFinite
-import Boltzmann.Statistical.FiniteCorrelationError
+module
+
+public import Boltzmann.Statistical.OriginalCorrelationFinite
+public import Boltzmann.Statistical.FiniteCorrelationError
 
 /-!
 # Original-flow correlation certificate independence
@@ -22,6 +24,8 @@ an iff, with its finiteness conditions retained. No rate estimate, Boltzmann
 solution assumption, or new original-flow existence assertion is used.
 -/
 
+@[expose] public section
+
 namespace Boltzmann.Statistical
 
 open MeasureTheory
@@ -32,7 +36,7 @@ noncomputable section
 set_option autoImplicit false
 set_option warningAsError true
 
-private instance certificateIndependence_configurationSigmaFinite (d N : ℕ) :
+instance certificateIndependence_configurationSigmaFinite (d N : ℕ) :
     SigmaFinite (volume : Measure (Boltzmann.Configuration d N)) := by
   change SigmaFinite (Measure.pi
     (fun _ : Fin N ↦ (volume : Measure (Boltzmann.PhasePoint d))))

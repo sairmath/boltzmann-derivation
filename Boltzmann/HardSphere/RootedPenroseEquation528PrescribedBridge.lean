@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.PartialToMoleculeOperatorBridge
-import Boltzmann.HardSphere.RootedPenroseEquation528Equation510Bridge
+module
+
+public import Boltzmann.HardSphere.PartialToMoleculeOperatorBridge
+public import Boltzmann.HardSphere.RootedPenroseEquation528Equation510Bridge
 
 /-!
 # Molecule-prescribed regular bridge for equation (5.28)
@@ -30,6 +32,8 @@ initial equality from `S_{M_F} o 1_{M_F}^{Lambda,Gamma}` or an error-family
 analogue.  The retained transport is the separately certified associated
 transport on its exact ambient carrier.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.HardSphere
 

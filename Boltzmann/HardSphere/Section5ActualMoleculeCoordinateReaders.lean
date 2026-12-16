@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section5ActualAssociatedStateReader
-import Boltzmann.HardSphere.Section5ActualBodyMeasurability
-import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
+module
+
+public import Boltzmann.Molecule.Section5ActualAssociatedStateReader
+public import Boltzmann.HardSphere.Section5ActualBodyMeasurability
+public import Boltzmann.HardSphere.Section5TopologicalClusterAdmissibility
 
 /-!
 # Measurable original edge phases and event times on actual BODY support
@@ -11,6 +13,8 @@ clock is then undone to recover its genuine local virtual edge phases and
 event times. All actual witnesses are read simultaneously; their choice
 does not enter the measurable maps.
 -/
+
+@[expose] public section
 set_option autoImplicit false
 set_option warningAsError true
 namespace Boltzmann.HardSphere.Section5ActualAE.Topological
@@ -60,12 +64,12 @@ theorem exists_measurable_actualMolecule_edgePhases_and_eventTimes
   let times := fun initial : Definition51FullConfiguration d N => fun atom =>
     Real.toNNReal ((reader initial).2 atom - origin)
   have phasesMeasurable : Measurable phases := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro edge
     exact (Kinetic.measurable_freeTransport origin).comp
       ((measurable_pi_apply edge).comp measurableReader.fst)
   have timesMeasurable : Measurable times := by
-    apply measurable_pi_lambda
+    apply Measurable.of_eval
     intro atom
     exact (((measurable_pi_apply atom).comp measurableReader.snd).sub measurable_const).real_toNNReal
   refine ⟨phases, times, phasesMeasurable, timesMeasurable, ?_⟩

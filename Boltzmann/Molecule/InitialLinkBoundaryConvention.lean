@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.InitialLinkFactor
-import Boltzmann.Statistical.ContactBoundary
+module
+
+public import Boltzmann.Molecule.InitialLinkFactor
+public import Boltzmann.Statistical.ContactBoundary
 
 /-!
 # Almost-everywhere independence of initial-link boundary conventions
@@ -15,6 +17,8 @@ pointwise values and the relational source model remain unchanged.  It does
 not prove the pointwise identity used near equation (5.76), the forest or
 cumulant estimate of Proposition 5.18, or the zero-time correlation bound.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Molecule
 

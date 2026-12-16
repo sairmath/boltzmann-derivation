@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.Proposition518InitialCapRange
-import Boltzmann.Main.Proposition518Equation579AmbientCoverageSpatialDensityThreshold
+module
+
+public import Boltzmann.Estimates.Proposition518InitialCapRange
+public import Boltzmann.Main.Proposition518Equation579AmbientCoverageSpatialDensityThreshold
 
 /-!
 # Logarithmic-range spatial-density threshold for ambient equation-(5.79) coverage
@@ -43,6 +45,8 @@ ambient `z_s`; no `H0`, Penrose map, forest, sign, initial cumulant, or full
 equation-(5.79) identity is produced.  Proposition 5.18, a zero-time
 correlation estimate, and Theorem 1 remain outside this module.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Main
 

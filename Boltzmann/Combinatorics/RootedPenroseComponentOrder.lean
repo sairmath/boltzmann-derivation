@@ -1,5 +1,7 @@
-import Boltzmann.Combinatorics.RootedPenroseInducedSelection
-import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
+module
+
+public import Boltzmann.Combinatorics.RootedPenroseInducedSelection
+public import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 
 /-!
 # The regular Penrose construction uses only componentwise edge order
@@ -14,6 +16,8 @@ This is the order-locality step needed before applying physical relabeling.
 It is not a global order-isomorphism assumption, and it makes no Case-2
 claim. No dynamics or raw-fiber almost-everywhere conclusion occurs here.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -82,10 +86,10 @@ private theorem chosenParent_order_iff (root : Root) (cluster : Cluster) (edge :
       (b : data.IsParentCandidate F root cluster second) :
       firstOrder.le first second ↔ secondOrder.le first second := by
     have lower : firstOrder.le first second ↔ ¬ firstOrder.lt second first := by
-      letI := firstOrder
+      let := firstOrder
       exact not_lt.symm
     have upper : secondOrder.le first second ↔ ¬ secondOrder.lt second first := by
-      letI := secondOrder
+      let := secondOrder
       exact not_lt.symm
     exact lower.trans ((not_congr
       (orderWithin root second first (internal second b) (internal first a))).trans upper.symm)
@@ -115,11 +119,11 @@ theorem selection_case1_eq_of_componentOrder
   intro _
   have reachedFirst : (letI := firstOrder; data.SelectedByRoot Lambda F root cluster) ↔
       data.IsComponentLeader F root ∧ cluster ∈ data.rootComponentVertices F root := by
-    letI := firstOrder
+    let := firstOrder
     exact data.selectedByRoot_iff_of_allRootComponentsSmall small root cluster
   have reachedSecond : (letI := secondOrder; data.SelectedByRoot Lambda F root cluster) ↔
       data.IsComponentLeader F root ∧ cluster ∈ data.rootComponentVertices F root := by
-    letI := secondOrder
+    let := secondOrder
     exact data.selectedByRoot_iff_of_allRootComponentsSmall small root cluster
   rw [reachedFirst, reachedSecond]
   apply and_congr_right

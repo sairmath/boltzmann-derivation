@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.Definition73SlotZeroOutputIntegral
-import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
+module
+
+public import Boltzmann.Molecule.Definition73SlotZeroOutputIntegral
+public import Boltzmann.Molecule.Definition73SlotZeroOutputProfileMeasurable
 
 /-!
 # The actual first contact with native shared-phase volume
@@ -24,6 +26,8 @@ full first-contact joint level. It does NOT reverse a subsequent contact
 on a singular prescribed first-contact slice, nor assert an every-fixed
 physical density or the remaining Case 2 source composition.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

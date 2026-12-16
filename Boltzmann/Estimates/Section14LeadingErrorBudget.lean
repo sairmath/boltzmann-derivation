@@ -1,7 +1,11 @@
-import Boltzmann.Basic.Definition16Sequences
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+module
+
+public import Boltzmann.Basic.Definition16Sequences
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 /-! # The actual equation (1.34) exponents absorb the leading errors in (14.27) -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

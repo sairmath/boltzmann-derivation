@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.ComponentRestrictionPossibleOverlapOrder
-import Boltzmann.Combinatorics.RootedPenroseInducedCarrier
-import Boltzmann.Combinatorics.FiniteMultigraphIso
-import Boltzmann.HardSphere.ComponentRestrictionExternalRoots
+module
+
+public import Boltzmann.HardSphere.ComponentRestrictionPossibleOverlapOrder
+public import Boltzmann.Combinatorics.RootedPenroseInducedCarrier
+public import Boltzmann.Combinatorics.FiniteMultigraphIso
+public import Boltzmann.HardSphere.ComponentRestrictionExternalRoots
 
 /-!
 # Actual physical rooted graph of a component restriction
@@ -27,6 +29,8 @@ The separate generic induced selection/AL-prime theorems additionally use
 closure under the input/forest graph and Case-1 smallness; none is hidden
 as an alignment premise here. No multiplier or operator identity is claimed.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

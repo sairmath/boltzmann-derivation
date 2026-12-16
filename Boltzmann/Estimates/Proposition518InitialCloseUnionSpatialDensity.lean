@@ -1,5 +1,7 @@
-import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
-import Boltzmann.Estimates.Proposition518InitialCapLog
+module
+
+public import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+public import Boltzmann.Estimates.Proposition518InitialCapLog
 
 /-!
 # All-dimensional initial close-union boundary from spatial density
@@ -40,6 +42,8 @@ estimate; or close the missing connection to the conditional Main capstones.
 No gradient assumption is consumed.  The paper caller remains responsible
 for all additional scale restrictions and allowed-dependency choices.
 -/
+
+@[expose] public section
 
 namespace Boltzmann.Estimates
 

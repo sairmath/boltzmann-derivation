@@ -1,7 +1,9 @@
-import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
-import Boltzmann.Molecule.ActualLayerCycleReflection
-import Boltzmann.Molecule.ActualFeedbackClusterAlignment
-import Boltzmann.Molecule.ActualSplitDeletionForest
+module
+
+public import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
+public import Boltzmann.Molecule.ActualLayerCycleReflection
+public import Boltzmann.Molecule.ActualFeedbackClusterAlignment
+public import Boltzmann.Molecule.ActualSplitDeletionForest
 
 /-!
 # Actual single-layer feedback forest and original bond-energy budget
@@ -32,6 +34,8 @@ original layer-cluster recollision numbers. No layer aggregation, source
 identity, or physical Delta conclusion is asserted.
 
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,5 +1,7 @@
-import Boltzmann.Molecule.ActualTopCFreeHistoryReadback
-import Boltzmann.Molecule.ActualTopCSourceAngular
+module
+
+public import Boltzmann.Molecule.ActualTopCFreeHistoryReadback
+public import Boltzmann.Molecule.ActualTopCSourceAngular
 
 /-!
 # Pointwise complete post-first live and free-bottom readback
@@ -12,6 +14,8 @@ C2284 identifies the SAME first prefix inside the complete original raw
 restoration. No contact support, source law or compatibility is assumed.
 This is not yet the geometric actual cut-free bottom correspondence.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

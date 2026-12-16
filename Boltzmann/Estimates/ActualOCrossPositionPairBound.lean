@@ -1,6 +1,8 @@
-import Boltzmann.Estimates.ActualIncomingPositionPairBound
-import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
-import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
+module
+
+public import Boltzmann.Estimates.ActualIncomingPositionPairBound
+public import Boltzmann.Molecule.Definition92ActualAngularPositionPairIdentities
+public import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 
 /-!
 # Both legal O cross-position pairs retain the single incoming bound
@@ -24,6 +26,8 @@ No source law, ambient-AE restriction, all-state output identity or L1
 premise is supplied. Forbidden O serial pairs {1,3}/{2,4}, other fixed
 orientations, unrestricted Delta and complete Proposition 9.2 are separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,6 +1,8 @@
-import Boltzmann.HardSphere.AlexanderQuotientCountability
-import Boltzmann.HardSphere.AlexanderOrdinaryBoundedGluing
-import Mathlib.Topology.Separation.Regular
+module
+
+public import Boltzmann.HardSphere.AlexanderQuotientCountability
+public import Boltzmann.HardSphere.AlexanderOrdinaryBoundedGluing
+public import Mathlib.Topology.Separation.Regular
 
 /-!
 # Hausdorff separation of the actual ordinary collision quotient
@@ -17,6 +19,8 @@ homeomorphism premise is supplied by the caller. The existing coinduced
 topology and genuine elastic equivalence relation are unchanged. All
 ordinary disjoint simultaneous contact states remain in the carrier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

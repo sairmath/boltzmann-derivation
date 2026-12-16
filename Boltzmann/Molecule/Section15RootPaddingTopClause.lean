@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Section15RootPaddingRank
-import Boltzmann.Molecule.Section15RootPaddingTime
-import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+module
+
+public import Boltzmann.Molecule.Section15RootPaddingRank
+public import Boltzmann.Molecule.Section15RootPaddingTime
+public import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 
 /-!
 # The actual exceptional top-layer clause after root padding
@@ -16,6 +18,8 @@ constants and its particle-or-recollision violation. It is a top-layer
 theorem, not membership in the complete multi-layer truncation class;
 the earlier-layer splice and the physical reduction remain separate.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

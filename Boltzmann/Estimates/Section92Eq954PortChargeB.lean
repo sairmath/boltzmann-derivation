@@ -1,6 +1,8 @@
-import Boltzmann.Molecule.Cutting.CutSequenceInvariants
-import Boltzmann.Molecule.Cutting.CutDirection
-import Boltzmann.Molecule.Cutting.OvOrder
+module
+
+public import Boltzmann.Molecule.Cutting.CutSequenceInvariants
+public import Boltzmann.Molecule.Cutting.CutDirection
+public import Boltzmann.Molecule.Cutting.OvOrder
 
 /-!
 # The port charge `2·#fixed + #bond` after cutting, for (9.54)
@@ -38,6 +40,8 @@ bond of `σ` below it.
 No estimate is asserted; deletion, the initial bound and the elementary values
 are in `Section92Eq954MonovariantB`.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -88,9 +92,9 @@ theorem formCharge_portForm_of_live (hfull : M.IsFull) (X : M.CutComponent) {p :
     (hlive : ¬ X.dead (M.portEdge p)) :
     formCharge (X.portForm p) = if X.Continues p then 1 else 0 := by
   by_cases hc : X.Continues p
-  · rw [X.portForm_of_continues hlive hc, if_pos hc]
+  · rw [X.portForm_of_continues hlive hc, ite_eq_left hc]
     rfl
-  · rw [X.portForm_of_outer hlive hc, if_neg hc, formCharge_outerForm hfull]
+  · rw [X.portForm_of_outer hlive hc, ite_eq_right hc, formCharge_outerForm hfull]
 
 /-! ## Ports of one atom on one maximal ov-segment -/
 
@@ -188,10 +192,10 @@ theorem card_live_bottom_le (hpath : M.LinePathWellFormed) (hacyclic : M.ParentA
     ((segPortsAt M e a).filter fun p => X.Continues p ∧ M.portSide p = .bottom).card ≤
       if ∃ b ∈ X.atoms ∩ M.segmentAtoms e, M.Precedes b a then 1 else 0 := by
   by_cases h : ∃ b ∈ X.atoms ∩ M.segmentAtoms e, M.Precedes b a
-  · rw [if_pos h]
+  · rw [ite_eq_left h]
     exact card_sideSegPorts_le_one hpath hacyclic e a
       (fun p => X.Continues p ∧ M.portSide p = .bottom) .bottom fun _ hp => hp.2
-  · rw [if_neg h, Nat.le_zero, Finset.card_eq_zero, Finset.filter_eq_empty_iff]
+  · rw [ite_eq_right h, Nat.le_zero, Finset.card_eq_zero, Finset.filter_eq_empty_iff]
     rintro p hp ⟨⟨b, hbX, _, hsees⟩, hside⟩
     obtain ⟨hpa, hpe⟩ := mem_segPortsAt.mp hp
     apply h
@@ -213,10 +217,10 @@ theorem card_live_top_le (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyc
     | bottom => exact absurd hs hp
     | top => rfl
   by_cases h : ∃ b ∈ X.atoms ∩ M.segmentAtoms e, M.Precedes a b
-  · rw [if_pos h]
+  · rw [ite_eq_left h]
     exact card_sideSegPorts_le_one hpath hacyclic e a
       (fun p => X.Continues p ∧ ¬ M.portSide p = .bottom) .top fun p hp => htop p hp.2
-  · rw [if_neg h, Nat.le_zero, Finset.card_eq_zero, Finset.filter_eq_empty_iff]
+  · rw [ite_eq_right h, Nat.le_zero, Finset.card_eq_zero, Finset.filter_eq_empty_iff]
     rintro p hp ⟨⟨b, hbX, _, hsees⟩, hside⟩
     obtain ⟨hpa, hpe⟩ := mem_segPortsAt.mp hp
     apply h
@@ -283,7 +287,7 @@ theorem sum_exists_below_add_one_le (hacyclic : M.ParentAcyclic) {S : Finset M.A
   obtain ⟨m, hm, hmin⟩ :=
     (Finite.wellFounded_of_trans_of_irrefl fun x y : M.Atom => M.Precedes x y).has_min
       (S : Set M.Atom) (Finset.coe_nonempty.mpr hS)
-  rw [← Finset.add_sum_erase S _ hm, if_neg (by
+  rw [← Finset.add_sum_erase S _ hm, ite_eq_right (by
     rintro ⟨b, hb, hbm⟩
     exact hmin b hb hbm)]
   have hle : (∑ a ∈ S.erase m, if ∃ b ∈ S, M.Precedes b a then 1 else 0) ≤
@@ -304,7 +308,7 @@ theorem sum_exists_above_add_one_le (hacyclic : M.ParentAcyclic) {S : Finset M.A
   obtain ⟨m, hm, hmax⟩ :=
     (Finite.wellFounded_of_trans_of_irrefl fun x y : M.Atom => M.Precedes y x).has_min
       (S : Set M.Atom) (Finset.coe_nonempty.mpr hS)
-  rw [← Finset.add_sum_erase S _ hm, if_neg (by
+  rw [← Finset.add_sum_erase S _ hm, ite_eq_right (by
     rintro ⟨b, hb, hmb⟩
     exact hmax b hb hmb)]
   have hle : (∑ a ∈ S.erase m, if ∃ b ∈ S, M.Precedes a b then 1 else 0) ≤
@@ -324,14 +328,14 @@ theorem segCharge_add_two_le (hpath : M.LinePathWellFormed) (hacyclic : M.Parent
       2 * (X.atoms ∩ M.segmentAtoms e).card := by
   rw [segCharge_eq_sum_inter]
   by_cases hdead : X.dead e
-  · rw [if_neg fun h => h.1 hdead, mul_zero, add_zero]
+  · rw [ite_eq_right fun h => h.1 hdead, mul_zero, add_zero]
     calc ∑ a ∈ X.atoms ∩ M.segmentAtoms e, atomCharge X e a ≤
           ∑ _a ∈ X.atoms ∩ M.segmentAtoms e, 2 :=
         Finset.sum_le_sum fun a _ => atomCharge_le_of_dead hpath hacyclic X hdead a
       _ = 2 * (X.atoms ∩ M.segmentAtoms e).card := by
         rw [Finset.sum_const, smul_eq_mul, mul_comm]
   · by_cases hS : (X.atoms ∩ M.segmentAtoms e).Nonempty
-    · rw [if_pos ⟨hdead, hS⟩]
+    · rw [ite_eq_left ⟨hdead, hS⟩]
       have h1 := Finset.sum_le_sum fun a (_ : a ∈ X.atoms ∩ M.segmentAtoms e) =>
         atomCharge_le_of_live hpath hacyclic hfull X hdead a
       rw [Finset.sum_add_distrib] at h1
@@ -409,14 +413,14 @@ theorem card_hasBottomBond_le (hpath : M.LinePathWellFormed) (e : M.Edge) :
   · intro a ha
     have ha' : HasBottomBond M e a := (Finset.mem_filter.mp (Finset.mem_coe.mp ha)).2
     obtain ⟨_, _, hseg, hbond⟩ := ha'.choose_spec
-    have hg : g a = M.portEdge ha'.choose := dif_pos ha'
+    have hg : g a = M.portEdge ha'.choose := dite_eq_left ha'
     rw [Finset.mem_coe, hg, segBonds, Finset.mem_filter, M.mem_bondEdges]
     exact ⟨hbond, hseg⟩
   · intro a ha b hb hab
     have ha' : HasBottomBond M e a := (Finset.mem_filter.mp (Finset.mem_coe.mp ha)).2
     have hb' : HasBottomBond M e b := (Finset.mem_filter.mp (Finset.mem_coe.mp hb)).2
-    have hga : g a = M.portEdge ha'.choose := dif_pos ha'
-    have hgb : g b = M.portEdge hb'.choose := dif_pos hb'
+    have hga : g a = M.portEdge ha'.choose := dite_eq_left ha'
+    have hgb : g b = M.portEdge hb'.choose := dite_eq_left hb'
     rw [hga, hgb] at hab
     obtain ⟨hpa, hps, _, _⟩ := ha'.choose_spec
     obtain ⟨hqa, hqs, _, _⟩ := hb'.choose_spec
@@ -537,7 +541,7 @@ theorem sum_segCharge_le (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyc
         if ¬ Y.dead e ∧ (Y.atoms ∩ M.segmentAtoms e).Nonempty then 1 else 0).sum := by
       have hmem := List.le_sum_of_mem (List.mem_map_of_mem (f := fun Y : M.CutComponent =>
         if ¬ Y.dead e ∧ (Y.atoms ∩ M.segmentAtoms e).Nonempty then 1 else 0) hX)
-      rw [if_pos ⟨hlive, hmeet⟩] at hmem
+      rw [ite_eq_left ⟨hlive, hmeet⟩] at hmem
       exact hmem
     have hF4 := card_segmentAtoms_le hpath e
     omega

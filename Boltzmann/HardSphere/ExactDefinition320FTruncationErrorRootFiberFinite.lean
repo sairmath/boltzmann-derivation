@@ -1,5 +1,7 @@
-import Boltzmann.HardSphere.ExactDefinition320TFinite
-import Boltzmann.Molecule.ExactDefinition320TruncationSizeBound
+module
+
+public import Boltzmann.HardSphere.ExactDefinition320TFinite
+public import Boltzmann.Molecule.ExactDefinition320TruncationSizeBound
 
 /-!
 # Finite fixed-root fibers of a bounded corrected truncation-error subcarrier
@@ -35,6 +37,8 @@ by the same code as the regular family.
 No cardinality estimate, no equation (3.20), no integral realization, and no
 Proposition 3.25 statement follows.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -104,12 +108,12 @@ theorem ExactIsFTruncationErrorRepresentativeBounded.card_atomsAt_le
   classical
   unfold Definition320Parameters.truncationLayerAtomBound
   by_cases hlt : layer.1 < parameters.ell
-  · rw [if_pos hlt]
+  · rw [ite_eq_left hlt]
     exact card_atomsAt_le_of_bounded M layer
       (exactLayerCarrierBounded_of_clauseA parameters M.data M.wellFormed layer
         (hF.1.2.2.2.1 layer hlt))
       (hF.1.2.2.2.2.1 layer hlt) (hF.1.2.2.2.2.2.1 layer hlt)
-  · rw [if_neg hlt]
+  · rw [ite_eq_right hlt]
     have htop := hF.eq_top_of_not_lt hlt
     rw [htop]
     refine le_trans (card_atomsAt_le_of_capped_of_isCAtomSet M M.data.layers.bounds.top
@@ -273,7 +277,7 @@ theorem labeledMoleculeEquivalent_of_exactFTruncationErrorRepresentativeCode_eq
   apply labeledMoleculeEquivalent_of_eq_data_of_rootLabels
   intro line hroot
   have hline := congrFun hlabels' line
-  simp only [dif_pos hroot, Option.some.injEq, Subtype.mk.injEq] at hline
+  simp only [dite_eq_left hroot, Option.some.injEq, Subtype.mk.injEq] at hline
   exact hline.symm
 
 theorem exactFTruncationError_rootLabelSet_out_eq

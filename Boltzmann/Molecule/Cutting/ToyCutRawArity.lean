@@ -1,6 +1,10 @@
-import Boltzmann.Molecule.Cutting.ToyCutRaw
+module
+
+public import Boltzmann.Molecule.Cutting.ToyCutRaw
 
 /-! # Exact edge fibers and arities of the complete cut -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -145,17 +149,17 @@ theorem toyCutRaw_nonemptyEndArity (M : RawIncidence) (A : Finset M.Atom)
     rw [hp, Finset.card_singleton]
   · rw [M.toyCutRaw_portsOfEdge_of_not_crosses A hpath e hc]
     apply hpath.nonemptyEndArity _ status
-    simpa only [M.toyCutRaw_edgeForm, if_neg hc] using he
+    simpa only [M.toyCutRaw_edgeForm, ite_eq_right hc] using he
 
 theorem toyCutRaw_emptyEndArity (M : RawIncidence) (A : Finset M.Atom)
     (hpath : M.LinePathWellFormed) : (M.toyCutRaw A).EmptyEndsHaveNoPorts := by
   intro e he
   have hc : ¬ M.ToyCutCrosses A (M.toyCutEdgeEquiv A e).1.1 := by
     intro hc
-    simp only [if_pos hc] at he
+    simp only [ite_eq_left hc] at he
     contradiction
   rw [M.toyCutRaw_portsOfEdge_of_not_crosses A hpath e hc]
   apply hpath.emptyEndArity
-  simpa only [M.toyCutRaw_edgeForm, if_neg hc] using he
+  simpa only [M.toyCutRaw_edgeForm, ite_eq_right hc] using he
 
 end Boltzmann.Molecule.RawIncidence

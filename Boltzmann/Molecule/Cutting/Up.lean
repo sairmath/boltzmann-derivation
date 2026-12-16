@@ -1,4 +1,6 @@
-import Boltzmann.Molecule.Cutting.Elementary
+module
+
+public import Boltzmann.Molecule.Cutting.Elementary
 
 /-!
 # Definition 12.1: the algorithm UP
@@ -37,6 +39,8 @@ from which `exists_terminal_upRun` produces an actual finite execution that cuts
 the whole molecule.  Nothing here assumes the conclusion: the execution is
 constructed, not postulated.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
@@ -317,7 +321,7 @@ theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
   | @degTwo n hfocus hn _ =>
       have hcard : (st.remaining.erase n).card + 1 = st.remaining.card :=
         Finset.card_erase_add_one hn
-      simp only [upMeasure, if_pos hfocus]
+      simp only [upMeasure, ite_eq_left hfocus]
       split <;> omega
   | @chooseDegThree n hfocus _ hlow =>
       have hn : n ∈ st.remaining := Finset.mem_of_mem_filter n hlow.1
@@ -326,7 +330,7 @@ theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
         have hmem := M.mem_descendantsIn_self hn
         rw [hEq] at hmem
         exact Finset.notMem_empty n hmem
-      simp only [upMeasure, if_neg hne, if_pos hfocus]
+      simp only [upMeasure, ite_eq_right hne, ite_eq_left hfocus]
       omega
   | @chooseAny n hfocus _ _ hlow =>
       have hne : ¬ M.descendantsIn st.remaining n = ∅ := by
@@ -334,7 +338,7 @@ theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
         have hmem := M.mem_descendantsIn_self hlow.1
         rw [hEq] at hmem
         exact Finset.notMem_empty n hmem
-      simp only [upMeasure, if_neg hne, if_pos hfocus]
+      simp only [upMeasure, ite_eq_right hne, ite_eq_left hfocus]
       omega
   | @cutSingle m hhigh _ =>
       have hm : m ∈ st.remaining := hsub hhigh.1
@@ -345,7 +349,7 @@ theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
         have := hhigh.1
         rw [hEq] at this
         exact Finset.notMem_empty m this
-      simp only [upMeasure, if_neg hfocus]
+      simp only [upMeasure, ite_eq_right hfocus]
       split <;> omega
   | @cutPair m k hhigh _ _ _ _ _ =>
       have hm : m ∈ st.remaining := hsub hhigh.1
@@ -359,7 +363,7 @@ theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
         have := hhigh.1
         rw [hEq] at this
         exact Finset.notMem_empty m this
-      simp only [upMeasure, if_neg hfocus]
+      simp only [upMeasure, ite_eq_right hfocus]
       split <;> omega
 
 /-! ## Progress -/

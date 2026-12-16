@@ -1,7 +1,9 @@
-import Boltzmann.HardSphere.LayerCutPregluingData
-import Boltzmann.HardSphere.LayerCutPushoutRecovery
-import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
-import Boltzmann.Molecule.LayerCutInitialLinkGraph
+module
+
+public import Boltzmann.HardSphere.LayerCutPregluingData
+public import Boltzmann.HardSphere.LayerCutPushoutRecovery
+public import Boltzmann.HardSphere.Equation588CandidateTerminalRootCap
+public import Boltzmann.Molecule.LayerCutInitialLinkGraph
 
 /-!
 # The candidate reassembled from actual cuts is source-exact qualifying
@@ -20,6 +22,8 @@ cap, forest or qualifying candidate is an additional hypothesis. This
 does NOT identify the candidate's class with the original molecule's class,
 prove a gluing inverse, or descend a construction to arbitrary source classes.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

@@ -1,4 +1,6 @@
-import Boltzmann.HardSphere.Definition514MarkedLabelPreservingIso
+module
+
+public import Boltzmann.HardSphere.Definition514MarkedLabelPreservingIso
 
 /-!
 # The (5.42) weight naturality from equation (5.15) at one pair
@@ -15,6 +17,8 @@ chain with the single instance of (5.15) as its hypothesis, so that the
 full-bounded theorem can feed it.  The proofs are those of the global
 versions with the instance substituted for the quantifier.
 -/
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true
