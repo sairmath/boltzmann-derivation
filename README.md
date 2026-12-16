@@ -1,4 +1,11 @@
-# Theorem 1 of Deng–Hani–Ma in Lean
+# Long time derivation of the Boltzmann equation from hard sphere dynamics
+
+**[Paper](https://arxiv.org/abs/2408.07818v4)** ·
+**[GitHub](https://github.com/sairmath/boltzmann-derivation)** ·
+**[Blueprint](https://sairmath.github.io/boltzmann-derivation/blueprint/)** ·
+**[Dependency graph](https://sairmath.github.io/boltzmann-derivation/blueprint/dep_graph_document.html)**
+
+25 blueprint nodes · 34 cited declarations · 7,474 Lean modules · 1,695,384 lines of Lean
 
 A Lean 4 and Mathlib formalization of Theorem 1 of Yu Deng, Zaher Hani and
 Xiao Ma, *Long time derivation of the Boltzmann equation from hard sphere
@@ -9,9 +16,6 @@ Boltzmann equation with a Maxwellian bound exists. It extends Lanford's
 short-time theorem to arbitrarily long times and is a central result of
 kinetic theory and mathematical physics, part of the program of Hilbert's
 sixth problem.
-
-The project's website, with a blueprint of the proof and its dependency
-graph, is at <https://sairmath.github.io/boltzmann-derivation/>.
 
 The repository is laid out for [Palomar](https://palomar-registry.org/):
 
