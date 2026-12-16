@@ -1,0 +1,86 @@
+\chapter{Molecules and their integrals}\label{ch:molecules}
+
+Sections~7--10 of the paper: the integral \(I_M(Q_M)\) of a molecule, the
+cutting operations, the estimate of Section~9.2 and the preparations for the
+algorithm.
+
+\begin{proposition}[From correlations to molecule integrals; Prop.~7.5, (7.7), p.~68]\label{P-7.5}
+  \uses{P-3.26}
+  \lean{Boltzmann.HardSphere.Proposition75InitialGainGeometricPlusIntegral.proposition75_initialGainGeometricUnsignedIntegral_lintegral_le_fullPLUS}\leanok
+  For a full molecule \(M\) with root set \(H\),
+  \(\lVert|\mathrm{IN}_M|(z_H)\rVert_{L^1} = \eps^{(d-1)|H|}\, I_M(Q_M)\), where
+  \(Q_M\) collects the domain indicator, the initial link factor and the
+  factors \(f^A\) at the start layer of each particle.
+  \par\textbf{Formal form.} The formal statement is the inequality \(\le\)
+  that the estimates use.
+\end{proposition}
+\begin{proof}\leanok
+  A change of variables along the prescribed dynamics, which is a fixed
+  composition of collision maps (1.2).
+\end{proof}
+
+\begin{proposition}[Cutting does not decrease the integral; Prop.~8.18, (8.8)--(8.9), p.~78]\label{P-8.18}
+  \uses{P-7.5}
+  \lean{Boltzmann.Molecule.ActualProfileCutTree.P818.indicator_le_sum_sameOriginal}\leanok
+  For a full molecule \(M\) and \(Q \ge 0\), any cutting sequence gives
+  \(I_M(Q) \le I_{M'}(Q)\), and any operation sequence, including splittings
+  of the support of \(Q\), gives
+  \(I_M(Q) \le \sum_{\text{sub-cases}} I_{M'}(Q\cdot\mathbf 1_P)\).
+\end{proposition}
+\begin{proof}\leanok
+  Induction on the number of cuttings, with Proposition~8.14 for one cutting.
+\end{proof}
+
+\begin{proposition}[Normalization of the initial links; Prop.~10.1, (10.1), p.~101]\label{P-10.1}
+  \uses{P-3.26}
+  \lean{Boltzmann.Molecule.Section10.InitialGainNormalization.exists_normalization}\leanok
+  Let \(L_n\) be the initial forest on \(H_0\) of Proposition~5.18, with
+  isolated vertices \(G\). Then
+  \(\mathbf 1^\eps_{L_n} \le \eps^{\upsilon|G|} \sum_{\widetilde L_n} \mathbf 1^{\eps+}_{\widetilde L_n}\),
+  where \(\widetilde L_n\) runs over forests on \(H_0\) with the same
+  components as \(L_n\) in which each \(p \in H_0 \setminus G\) belongs to one
+  or two pairs.
+\end{proposition}
+\begin{proof}\leanok
+  For fixed positions, isolated vertices give the factor
+  \(\eps^{\upsilon|G|}\); on each tree with at least two vertices, a forest
+  \(\widetilde L_n\) is chosen from the links of length at most \(\eps\).
+\end{proof}
+
+\begin{proposition}[The combinatorial estimate; Prop.~9.7, (9.51), p.~89]\label{P-9.7}
+  \uses{P-10.1, P-12.3, P-12.11, R-RED1, P-13.2}
+  \lean{Boltzmann.HardSphere.Proposition97Qualified.c12_prop97_export,
+    Boltzmann.HardSphere.Proposition97Qualified.NoOBorn.c12_prop97_export}\leanok
+  Let \(M\) be a full molecule of the regular or the error class with
+  \(\mathbf 1_M \not\equiv 0\), no two atoms joined by two distinct
+  ov-segments, root set \(H\) and \(Q = Q_M\). There is an operation sequence
+  with at most \(C^{|M|}\lvert\log\eps\rvert^{C^*\rho}\) sub-cases such that in
+  each sub-case \(M'\) consists of good, normal and bad elementary molecules
+  and, for the regular class,
+  \[(\upsilon/2)\cdot\#_{\mathrm{good}} + (d-1)(|H| - \#_{\mathrm{bad}}) \ge (C^*_{13})^{-1}\rho;\]
+  for the error class the right side has an extra \(-C^*|H|\).
+  Molecules with two ov-segments between two atoms contribute zero, so they
+  are discarded before the proposition is applied.
+\end{proposition}
+\begin{proof}\leanok
+  Sections~10--13: the large-root case (Proposition~12.3), the case of many
+  recollisions (Proposition~12.11), Reduction~1 and the algorithm 2CONNUP of
+  Section~13 (Proposition~13.2).
+\end{proof}
+
+\begin{proposition}[The estimate of Section~9.2; (9.53), p.~90]\label{R-9.53}
+  \uses{P-7.5, P-8.18, P-9.7}
+  \lean{Boltzmann.Estimates.Section92ActualNinePointTwoClosure.uniformActualImageCandidateRateProducerScaledPositive_holds}\leanok
+  For every molecule \(M\) of the regular class and every sub-case of the
+  operation sequence of Proposition~9.7,
+  \[I_{M'}(Q') \le \tau^{|M|/9}\,\eps^{-(d-1)|H| + (2\upsilon/5) + (5C^*_{13})^{-1}\rho}\,\lvert\log\eps\rvert^{C^*\rho},\]
+  with an extra factor \(\eps^{-C^*|H|}\) for the error class.
+  Here \(\tau = t_{\mathrm{fin}}/L\) as in (1.30), also when the layers have
+  length \(t/L\) (footnote~5).
+\end{proposition}
+\begin{proof}\leanok
+  Parts 1--6 of Section~9.2: the local estimates of Propositions~9.1--9.3 for
+  each elementary molecule, composed along the operation sequence with
+  Proposition~8.18, and the counts of Proposition~9.7, which give (9.81) for
+  each sub-case.
+\end{proof}

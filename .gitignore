@@ -12,3 +12,12 @@ __pycache__/
 .DS_Store
 *.olean
 *.ilean
+/website/blueprint/web/
+/website/blueprint/print/
+/website/blueprint/lean_decls
+/website/blueprint/src/web.paux
+/website/blueprint/src/*.aux
+/website/blueprint/src/*.fdb_latexmk
+/website/blueprint/src/*.fls
+/website/blueprint/src/*.log
+/site/

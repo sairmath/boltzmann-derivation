@@ -1,0 +1,115 @@
+name: Build and deploy Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/pages.yml"
+      - "requirements-docs.txt"
+      - "scripts/check_blueprint_decls.py"
+      - "scripts/check_pages_site.py"
+      - "scripts/kpsewhich"
+      - "website/**"
+      - "Boltzmann/**"
+  pull_request:
+    paths:
+      - ".github/workflows/pages.yml"
+      - "requirements-docs.txt"
+      - "scripts/check_blueprint_decls.py"
+      - "scripts/check_pages_site.py"
+      - "scripts/kpsewhich"
+      - "website/**"
+      - "Boltzmann/**"
+
+# Pull-request builds stay read-only. Deployment permissions are granted only
+# to the deployment job, after the complete site build has passed.
+permissions:
+  contents: read
+
+jobs:
+  build_pages:
+    name: Build landing page and web blueprint
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: pages-build-${{ github.event.pull_request.number || github.ref }}
+      cancel-in-progress: true
+
+    steps:
+      - name: Check out project
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-docs.txt
+
+      - name: Install blueprint dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes graphviz libgraphviz-dev pkg-config
+          python -m pip install --disable-pip-version-check --requirement requirements-docs.txt
+
+      # The web blueprint is rendered from the LaTeX source alone, with the
+      # command that `leanblueprint web` runs. Its sources live in
+      # website/blueprint, not blueprint/: plasTeX writes the cited names to
+      # ../lean_decls, and blueprint/lean_decls is the declaration registry
+      # of scripts/check_decls.py. Declaration links point to the source on
+      # GitHub; generated API documentation would need the full Lean build
+      # and is not published.
+      - name: Build the web blueprint
+        working-directory: website/blueprint/src
+        run: plastex -c plastex.cfg web.tex
+
+      # Declaration links of the blueprint resolve through docs/find/, which
+      # maps every cited name to its source line.
+      - name: Stage landing page and declaration finder, verify site
+        run: |
+          mkdir -p site/blueprint
+          cp -a website/blueprint/web/. site/blueprint/
+          python scripts/check_blueprint_decls.py --emit-json site/docs/find/decls.json
+          install -m 0644 website/find.html site/docs/find/index.html
+          install -m 0644 website/index.html site/index.html
+          install -m 0644 website/styles.css site/styles.css
+          install -m 0644 website/og.png site/og.png
+          python scripts/check_pages_site.py site
+          if grep -R -I -n -E '(/Users/|/home/runner/|BEGIN (RSA |OPENSSH )?PRIVATE KEY|github[_-]token)' site; then
+            echo "Generated site contains a local path or credential-like text." >&2
+            exit 1
+          fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site
+          retention-days: 7
+
+  deploy_pages:
+    name: Deploy GitHub Pages
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    needs: build_pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages-production
+      cancel-in-progress: false
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0

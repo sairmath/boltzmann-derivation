@@ -1,0 +1,23 @@
+% Web version of the blueprint (processed by plasTeX and the leanblueprint plugin).
+
+\documentclass{report}
+
+\usepackage{amssymb, amsthm, amsmath}
+\usepackage{hyperref}
+\usepackage[showmore, dep_graph]{blueprint}
+
+\input{macros/common}
+\input{macros/web}
+
+\home{https://sairmath.github.io/boltzmann-derivation}
+\github{https://github.com/sairmath/boltzmann-derivation}
+% Declaration links resolve through docs/find/, which maps each name to its
+% source line on GitHub (the site does not host generated API documentation).
+\dochome{../docs}
+
+\title{Long Time Derivation of the Boltzmann Equation from Hard Sphere Dynamics: Formalization Blueprint}
+
+\begin{document}
+\maketitle
+\input{content}
+\end{document}

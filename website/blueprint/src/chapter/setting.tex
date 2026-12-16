@@ -1,0 +1,103 @@
+\chapter{The setting: hard spheres, the ensemble and the Boltzmann equation}\label{ch:setting}
+
+Section~1 of the paper and Appendix~A: the objects of Theorem~1. These are the
+declarations that the statement uses; they are copied verbatim into the
+\href{https://github.com/sairmath/boltzmann-derivation/blob/main/Verify.lean}{unfolded check}
+of the theorem.
+
+\begin{definition}[Hard-sphere dynamics; Def.~1.1, p.~3]\label{D-1.1}
+  \lean{Boltzmann.HardSphere.OriginalHardSphereTrajectory}\leanok
+  \(N\) spheres of diameter \(\eps\) in \(\R^d\) move on straight lines while
+  they do not touch, and two spheres in contact with
+  \(x_i - x_j = \eps\omega\), \(|\omega| = 1\), and approaching velocities
+  exchange the components of \(v_i - v_j\) along \(\omega\), by the collision
+  law (1.2). A trajectory starts at a non-overlapping configuration, stays in
+  the non-overlap set \(D_N\), has continuous positions and right-continuous
+  velocities, and changes velocity only at collisions.
+\end{definition}
+
+\begin{proposition}[Collision bound of Burago, Ferleger and Kononenko; cited in the proof of Prop.~1.2, p.~4]\label{P-BFK}
+  \uses{D-1.1}
+  \lean{Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound}\leanok
+  The number of collisions of a hard-sphere trajectory of \(N\) particles is
+  bounded by a constant that depends only on \(d\) and \(N\), not on the
+  initial configuration or on \(\eps\).
+  \par\textbf{Formal form.} Proved for the hard-sphere system only, following
+  Yu Deng's note on the theorem of Burago, Ferleger and Kononenko
+  (\texttt{latex/BFK.tex}). The strict form of the note's Lemma~2 is false as
+  stated; the development proves a counterexample and uses a corrected form.
+\end{proposition}
+\begin{proof}\leanok
+  The semi-dispersing billiard argument of Burago, Ferleger and Kononenko,
+  specialized to hard spheres.
+\end{proof}
+
+\begin{proposition}[The hard-sphere flow; Prop.~1.2, p.~4, and Appendix~A]\label{P-1.2}
+  \uses{D-1.1, P-BFK}
+  \lean{Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput,
+    Boltzmann.HardSphere.OriginalHardSphereRegularityInput,
+    Boltzmann.HardSphere.OriginalHardSphereFlowCertificate}\leanok
+  There is a Borel null set \(Z \subseteq D_N\) such that the hard-sphere
+  dynamics exists and is unique on \(D_N \setminus Z\), no two collisions
+  happen at the same time, and the flow maps \(H_N(t)\) are measure-preserving
+  Borel isomorphisms of \(D_N \setminus Z\) with \(H_N(t+s) = H_N(t)H_N(s)\).
+  \par\textbf{Formal form.} A stronger form, for all \(d\), \(N\) and
+  \(\eps\): the exceptional set is closed and Lebesgue-null, and every
+  trajectory has at most \(B(d, N)\) collisions, with \(B\) independent of
+  \(\eps\). Theorem~1 is proved for every flow input of this form, and one is
+  constructed.
+\end{proposition}
+\begin{proof}\leanok
+  Alexander's collision-by-collision argument, as in Appendix~A of the paper
+  and Yu Deng's note on the existence of the dynamics
+  (\texttt{latex/Alexander.tex}), with the collision bound of node~\ref{P-BFK}.
+\end{proof}
+
+\begin{definition}[Grand canonical ensemble and correlation functions; Def.~1.3, p.~5, (1.6)--(1.11)]\label{D-1.3}
+  \uses{P-1.2}
+  \lean{Boltzmann.Statistical.initialSectorDensity,
+    Boltzmann.Statistical.originalGrandCanonicalEvolution,
+    Boltzmann.Statistical.rescaledCorrelation,
+    Boltzmann.Statistical.correlationErrorL1}\leanok
+  The initial state is the grand canonical ensemble built from the probability
+  density \(f_0\) with activity \(\eps^{-(d-1)}\) (the Boltzmann--Grad scaling
+  (1.12)); it evolves by the hard-sphere flow, and \(f_s(t)\) is the rescaled
+  \(s\)-particle correlation function (1.11). The error of (1.18) is the
+  \(L^1\) distance between \(f_s(t)\) and \(f(t)^{\otimes s}\mathbf 1_{D_s}\).
+  \par\textbf{Formal form.} Densities take values in \([0, \infty]\); the
+  \(L^1\) distance is computed with truncated subtraction, and the conclusion
+  also states that both sides are finite almost everywhere.
+\end{definition}
+
+\begin{definition}[The Boltzmann equation and its solutions; Def.~1.4, p.~6, (1.13)--(1.17)]\label{D-1.4}
+  \lean{Boltzmann.Kinetic.IntervalClassicalBoltzmannSolution,
+    Boltzmann.Kinetic.bolNorm}\leanok
+  A solution of the hard-sphere Boltzmann equation (1.13) on \([0, T]\) along
+  characteristics: the gain and loss integrals are finite and
+  \(t \mapsto f(t, x + tv, v)\) is differentiable, one-sided at the end points,
+  with derivative given by the collision operator. The norm \(\Bol^{\beta}\)
+  of (1.15) is a weighted supremum over unit cells.
+  \par\textbf{Formal form.} The continuity \((f, \nabla_x f) \in C^0_{t,x,v}\)
+  of Theorem~1 is not assumed: only \(f_0\) is required to be finite and
+  differentiable in \(x\). Each \(f(t)\) is required to be measurable and
+  finite.
+\end{definition}
+
+\begin{proposition}[A regular version of the solution; (1.29), p.~14, and Prop.~A.1]\label{R-1.29}
+  \uses{D-1.4}
+  \lean{Boltzmann.Main.theoremOneClassical_exists_fullHorizon_genuine_gradient_bolRepresentative}\leanok
+  For a solution as in Theorem~1, \(\lVert f(t)\rVert_{\Bol^\beta} +
+  \lVert\nabla_x f(t)\rVert_{\Bol^\beta} \le B\) for all
+  \(t \in [0, t_{\mathrm{fin}}]\), with \(B\) depending only on
+  \((d, t_{\mathrm{fin}}, \beta, A, B_0)\).
+  \par\textbf{Formal form.} The bound holds for a representative of \(f\)
+  that agrees with \(f(t)\) almost everywhere, not for every version of
+  \(f\); the estimates are proved for this representative and transferred to
+  \(f\).
+\end{proposition}
+\begin{proof}\leanok
+  Proposition~A.1 with the weight exponent
+  \(3\beta/2 - \beta t/(2t_{\mathrm{fin}}+2)\), applied to a version of \(f\)
+  that is Lipschitz in \(x\); this version is built from (1.16)--(1.17) by
+  integrating (1.13) along characteristics.
+\end{proof}

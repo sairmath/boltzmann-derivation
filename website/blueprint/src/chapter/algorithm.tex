@@ -1,0 +1,57 @@
+\chapter{The cutting algorithm}\label{ch:algorithm}
+
+Sections~11--13 of the paper: the proof of Proposition~9.7. Section~11
+explains the algorithm on toy models; Section~12 treats the large-root case,
+the layer selection and the case of many recollisions; Section~13 runs the
+algorithm 2CONNUP.
+
+\begin{proposition}[Large roots; Prop.~12.3, p.~135]\label{P-12.3}
+  \uses{P-10.1}
+  \lean{Boltzmann.HardSphere.Proposition97LargeRoot.largeRoot_actualLargeRootProducer}\leanok
+  Proposition~9.7 holds when \(|H| \ge (C^*_{12}C^*_{13})^{-1/2}\rho\).
+\end{proposition}
+\begin{proof}\leanok
+  The whole molecule is cut by the algorithm UP; the bad molecules it
+  creates are paid for by the large root set.
+\end{proof}
+
+\begin{proposition}[Reduction~1; p.~141, (12.12)]\label{R-RED1}
+  \uses{P-10.1}
+  \lean{Boltzmann.HardSphere.Proposition97Qualified.c12_reduction_one_complementary}\leanok
+  After Proposition~12.5, the support may be restricted so that every family
+  of disjoint strongly degenerate primitive pairs has size below
+  \((C^*_{12})^{-1}\rho\): the complementary part, where such a family is
+  large, satisfies Proposition~9.7.
+\end{proposition}
+\begin{proof}\leanok
+  Leaf by leaf, with the provisional count (12.13): on each final leaf of the
+  operation sequence, either there are enough good molecules, or the leaf
+  carries many strongly degenerate primitive pairs and is cut again, on the
+  same prefix, by the choices of Proposition~12.5.
+\end{proof}
+
+\begin{proposition}[Many recollisions; Prop.~12.11, p.~146]\label{P-12.11}
+  \uses{P-10.1, R-RED1}
+  \lean{Boltzmann.HardSphere.Proposition97Qualified.c12_recLarge_caseB_producer}\leanok
+  Proposition~9.7 holds if the total recollision number \(R\) of
+  Definition~7.1 satisfies \(R \ge (C^*_{10})^{-1}\rho\).
+  The cited declaration is Case~B of the proof, the case of many cyclic bottom
+  components, proved for every threshold; the other cases enter through the
+  export of Proposition~9.7 (node~\ref{P-9.7}).
+\end{proposition}
+\begin{proof}\leanok
+  A layer \(\ell_1\) with many recollisions is chosen by (12.18). Including
+  the layers above it until its cyclic clusters are almost connected, after
+  refining these layers into forests, gives a union \(M_U \cup M_D\) to
+  which Proposition~12.10 applies.
+\end{proof}
+
+\begin{proposition}[The algorithm 2CONNUP; Prop.~13.2, (13.1), p.~159]\label{P-13.2}
+  \uses{P-10.1, R-RED1}
+  \lean{Boltzmann.Molecule.RawIncidence.p132_original_exists_complete_gain}\leanok
+  For the algorithm 2CONNUP, \(\#_{\{33B\}} = \#_{\{44\}} = 0\) and
+  \[(\upsilon/2)\cdot\#_{\{33A\}} - d\cdot\#_{\{4\}} \ge C^{-1}(|M^{\mathrm{conn}}_{12}| + |M^{\mathrm{conn}}_{22}|) - C\cdot\#_{\mathrm{fucp}(M_U)}.\]
+\end{proposition}
+\begin{proof}\leanok
+  Stages~1--6 of Section~13.
+\end{proof}

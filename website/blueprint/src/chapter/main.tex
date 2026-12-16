@@ -1,0 +1,82 @@
+\chapter{Propositions 6.1--6.3 and Theorem 1}\label{ch:main}
+
+Section~6 of the paper and the proof of Theorem~1 (p.~65): the three
+propositions and the assembly at common constants.
+
+\begin{proposition}[Approximation of the solution; Prop.~6.1, (6.1)--(6.2), p.~65]\label{P-6.1}
+  \uses{P-3.26, S-14, R-1.29}
+  \lean{Boltzmann.Main.namedActualCoveredThroughProducerRestrictedGamma_holds}\leanok
+  With \(f^A\) as in Proposition~3.26(1), for every layer \(\ell\),
+  \(f^A(\ell\tau) = f(\ell\tau) + (f^A)^{\mathrm{rem}}(\ell\tau)\) with
+  \(\lVert(f^A)^{\mathrm{rem}}(\ell\tau)\rVert_{\Bol^{\beta_\ell}} \le \eps^{\theta_\ell}\).
+  \par\textbf{Formal form.} The norm (1.15) is a supremum, while
+  \(f^A(\ell\tau)\) is determined only up to null sets; (6.1)--(6.2) refer to
+  one representative, defined at every point by the recursion (5.43) from the
+  representative at the previous layer. Proved for every \(d \ge 2\) and
+  \(\Gamma \ge 1\).
+\end{proposition}
+\begin{proof}\leanok
+  Section~14: induction on the layers. The leading trees are compared with
+  the Boltzmann solution, and the other pieces of \(f^{A,\mathrm{sub}}\) are
+  bounded by (14.28).
+\end{proof}
+
+\begin{proposition}[Cumulants and the first error term; Prop.~6.2, (6.3)--(6.4), p.~65]\label{P-6.2}
+  \uses{P-3.26, R-9.53, P-6.1}
+  \lean{Boltzmann.Main.blueprintActualCoveredProposition62_holds}\leanok
+  Assume (6.1)--(6.2) at the layers before \(\ell\). Then
+  \(\lVert E_H(\ell\tau, z_H)\rVert_{L^1} \le \eps^{3^{-d-2} + (C^*_{14})^{-1}|H|}\)
+  for \(1 \le |H| \le A_\ell\), and
+  \(\lVert\mathrm{Err}_1(\ell\tau, z_s)\rVert_{L^1} \le \tau^{\Lambda_\ell/10}\)
+  for \(1 \le s \le A_\ell\).
+  Here \(\tau = t_{\mathrm{fin}}/L\) is fixed before \(\eps_0\), and the
+  layers have length \(t/L \le \tau\) (footnote~5), so one threshold serves
+  every final time \(t \le T\).
+\end{proposition}
+\begin{proof}\leanok
+  By (3.17)--(3.18), the norms are bounded by sums of \(\eps^{(d-1)|H|}I_M(Q_M)\)
+  over the classes (Proposition~7.5); the operation sequences of
+  Proposition~9.7 and the estimate (9.53) bound each term, and the sum over
+  the classes gives (6.3)--(6.4).
+\end{proof}
+
+\begin{proposition}[The truncation error; Prop.~6.3, (6.5), p.~65]\label{P-6.3}
+  \uses{E-3.20, S-15, R-9.53, P-6.2}
+  \lean{Boltzmann.Main.Proposition63ProducerSuppliedClassRate.coveredP63ContextualProducerSmallWidth_of_suppliedClassRate}\leanok
+  Assume (6.1)--(6.2) through layer \(L-1\) and (6.4) at all layers. Then
+  \(\lVert f^{\mathrm{err}}_s(t_{\mathrm{fin}}, z_s)\rVert_{L^1} \le \eps^{3^{-d-2}}\)
+  for \(1 \le s \le A_L\).
+  \par\textbf{Formal form.} The cited declaration derives the proposition from
+  the class rate of Section~15 (node~\ref{S-15}), for widths below a fixed
+  cap; Theorem~1 applies it to that rate.
+\end{proposition}
+\begin{proof}\leanok
+  Start from (3.20): the class terms are bounded by the rate of Section~15,
+  and the terms \(\mathrm{Err}((\ell-1)\tau)\) by (3.19) and (6.4).
+\end{proof}
+
+\begin{theorem}[Theorem~1; (1.18), p.~6, at the rate (1.34)]\label{T-1}
+  \uses{P-6.1, P-6.2, P-6.3, P-3.26, E-3.14, P-1.2, D-1.3, D-1.4, R-1.29}
+  \lean{Boltzmann.Main.theoremOneClassicalExplicitRate,
+    Boltzmann.Main.theoremOneClassicalWithGlobalRegularity,
+    Boltzmann.paperTheta}\leanok
+  Let \(d \ge 2\), \(T \ge 0\), \(\beta > 0\), \(A, B_0 \ge 0\). There is
+  \(\eps_0 > 0\) depending only on these numbers such that, for every
+  probability density \(f_0\) with (1.17), every solution \(f\) of (1.13) on
+  \([0, T]\) with (1.16), every \(\eps \le \eps_0\), \(t \in [0, T]\) and
+  \(1 \le s \le \lvert\log\eps\rvert\),
+  \[\bigl\lVert f_s(t) - f(t)^{\otimes s}\mathbf 1_{D_s}\bigr\rVert_{L^1(\R^{2ds})} \le \eps^{\theta}, \qquad \theta = 3^{-(d+8)}/2.\]
+  \par\textbf{Formal form.} The first declaration proves this for every
+  hard-sphere flow input of node~\ref{P-1.2}, with the same \(\eps_0\); the
+  second states that such an input exists and that the conclusion holds for
+  some \(\theta > 0\), as printed. Both use only the axioms \texttt{propext},
+  \texttt{Classical.choice} and \texttt{Quot.sound}.
+\end{theorem}
+\begin{proof}\leanok
+  As on p.~65: at the final time, (3.14)--(3.15) split \(f_s\) into the
+  product term, the cumulants, the error term and the truncation error;
+  Proposition~6.1 compares \(f^A\) with \(f\), Proposition~6.2 bounds the
+  cumulants and the error term, and Proposition~6.3 the truncation error. All
+  time costs are paid at the width \(\Delta = T/L\), which gives one threshold
+  for every \(t \in [0, T]\); \(t = 0\) follows from Proposition~5.18.
+\end{proof}

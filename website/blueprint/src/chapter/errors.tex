@@ -1,0 +1,52 @@
+\chapter{The estimates of Sections~14 and~15}\label{ch:errors}
+
+Section~14 proves Proposition~6.1, the comparison of \(f^A\) with \(f\);
+Section~15 proves Proposition~6.3, the bound of the truncation error. Both
+reuse the operation sequences of Sections~9--13.
+
+\begin{proposition}[Each piece of \(f^{A,\mathrm{sub}}\); (14.28), p.~184]\label{S-14}
+  \uses{P-3.26, P-8.18, P-9.7, R-9.53}
+  \lean{Boltzmann.Estimates.Section14ChoiceTwoClassBolRate.section14PieceBound_of_spine}\leanok
+  For a molecule \(M\) in the sum defining \(f^{A,\mathrm{sub}}\) with
+  \(|M| = n\) and \(\rho(M) = \rho > 0\), there is an operation sequence with at
+  most \(C^n\lvert\log\eps\rvert^{C^*(1+\rho)}\) sub-cases, each satisfying
+  \[\bigl\lVert I_{M'}|Q'|(x - \tau v, v)\bigr\rVert_{\Bol^{\widetilde\beta_\ell}} \le \tau^{n/9}\,\eps^{(\upsilon/3) + (C^*_{14})^{-1}\rho}.\]
+\end{proposition}
+\begin{proof}\leanok
+  The arguments of Sections~9--13 for a molecule with a fixed top end:
+  Proposition~8.18 and the elementary bounds hold pointwise in the fixed end,
+  and molecules violating the no-two-ov-segments property contribute zero.
+\end{proof}
+
+\begin{proposition}[Collisions of a molecule; Prop.~15.2, p.~188]\label{P-15.2}
+  \uses{P-BFK}
+  \lean{Boltzmann.HardSphere.Section15.prescribed_atom_card_le_moleculeCollisionBound}\leanok
+  Let \(M\) be a full molecule of C-atoms that is the C-molecule topological
+  reduction of a trajectory under E-dynamics, and let \(A \subseteq M\) be an
+  atom set that contains every atom between two of its atoms on a particle
+  line. If \(q\) is the number of bottom edges at atoms of \(A\) that are not
+  bonds between two atoms of \(A\), then
+  \(|A| \le G(q) := (2q+1)\cdot(32q^{3/2})^{q^2}\).
+\end{proposition}
+\begin{proof}\leanok
+  The particle lines that meet \(A\) number at most \(q\), and the
+  collisions of \(A\) are counted with the bound of Burago, Ferleger and
+  Kononenko for these particles.
+\end{proof}
+
+\begin{proposition}[The rate of a truncation class; Prop.~15.1 and (15.2)--(15.5), pp.~186--188]\label{S-15}
+  \uses{P-15.2, P-9.7, R-9.53}
+  \lean{Boltzmann.Estimates.Section15SuppliedClassRateProof.section15SuppliedClassRate_holds}\leanok
+  For \(\Gamma\) above a threshold depending on \(d\), and every
+  truncation-error molecule \(M\) whose top layer is the reduction of the
+  E-dynamics on that layer, there is an operation sequence with at most
+  \(C^{|M|}\lvert\log\eps\rvert^{C^*(1+\rho+\kappa)}\) sub-cases, each consisting
+  of good, normal and bad elementary molecules with
+  \[(\upsilon/2)\cdot\#_{\mathrm{good}} + (d-1)(s - \#_{\mathrm{bad}}) \ge 2\upsilon/5 + \frac{\upsilon}{20d}\bigl((C^*_{13})^{-1}\rho + \kappa\bigr).\]
+  This gives the bound of each class in (3.20).
+\end{proposition}
+\begin{proof}\leanok
+  Proposition~15.1 on the top layer and Proposition~9.7 on the layers below;
+  when they are connected, the better of the two cuttings (15.4) and (15.5)
+  is chosen for each molecule.
+\end{proof}

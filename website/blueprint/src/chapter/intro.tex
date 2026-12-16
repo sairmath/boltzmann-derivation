@@ -1,0 +1,52 @@
+\chapter{Introduction}\label{ch:intro}
+
+This blueprint organizes the Lean~4 formalization of Theorem~1 of Yu Deng,
+Zaher Hani and Xiao Ma, \emph{Long time derivation of the Boltzmann equation
+from hard sphere dynamics},
+\href{https://arxiv.org/abs/2408.07818v4}{arXiv:2408.07818v4}. Page, section
+and equation references are to that version. The comments in the Lean sources
+cite arXiv:2408.07818v3, the version current when they were written; the
+results named below have the same numbers there, apart from Proposition 3.26,
+which is Proposition 3.25 in v3.
+
+Each node states a result of the paper in short, names the Lean declarations
+that formalize it, and lists the nodes it uses. Every node is formalized and
+proved, and every node reaches Theorem~1. A remark headed \emph{Formal form}
+records where the Lean statement reads the printed one differently. The
+complete list of these readings, item by item against v3, is in
+\href{https://github.com/sairmath/boltzmann-derivation/blob/main/docs/PAPER_REVISIONS.md}{\texttt{docs/PAPER\_REVISIONS.md}},
+and the full status table with one Lean endpoint per paper result is
+\href{https://github.com/sairmath/boltzmann-derivation/blob/main/docs/BLUEPRINT_STATUS.md}{\texttt{docs/BLUEPRINT\_STATUS.md}}.
+The graph is a reader's map of the proof at the level of propositions; it is
+not the Lean import graph, which has about 7,500 modules.
+
+\section{The target}
+
+Hard spheres of diameter \(\eps\) move freely in \(\R^d\), \(d \ge 2\), and
+collide elastically. The system starts from the grand canonical ensemble with
+one-particle density \(f_0\), in the Boltzmann--Grad scaling. Let \(f\) solve
+the Boltzmann equation on \([0, T]\) with
+\(\lVert e^{2\beta|v|^2} f(t)\rVert_{L^\infty} \le A\), and let \(B_0\) bound
+\(\lVert f_0\rVert_{\Bol^{2\beta}} + \lVert\nabla_x f_0\rVert_{\Bol^{2\beta}}\).
+Theorem~1 states that, for \(\theta = 3^{-(d+8)}/2\), there is \(\eps_0 > 0\)
+depending only on \((d, T, \beta, A, B_0)\) such that for \(\eps \le \eps_0\),
+every \(t \in [0, T]\) and every \(1 \le s \le \lvert\log\eps\rvert\),
+\[
+  \bigl\lVert f_s(t) - f(t)^{\otimes s}\mathbf{1}_{D_s}\bigr\rVert_{L^1(\R^{2ds})}
+  \le \eps^{\theta},
+\]
+where \(f_s\) is the rescaled \(s\)-particle correlation function and \(D_s\)
+the non-overlap set (node~\ref{T-1}).
+
+\section{The route}
+
+The proof follows Section~6 of the paper. The cumulant expansion of
+Proposition~3.26 writes \(f_s\) through the approximate solution \(f^A\), the
+cumulants \(E_H\), an error term and a truncation error. Proposition~6.1
+compares \(f^A\) with \(f\), layer by layer (Section~14); Proposition~6.2
+bounds the cumulants and the error term (Sections~7--13, through
+Proposition~9.7 and the cutting algorithm); Proposition~6.3 bounds the
+truncation error (Section~15). The hard-sphere flow itself, Proposition~1.2, is
+also constructed: by the collision-by-collision argument of Alexander and the
+collision bound of Burago, Ferleger and Kononenko, following two notes by
+Yu Deng.

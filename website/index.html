@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d2b4e">
+    <meta name="description" content="A Lean 4 formalization of Theorem 1 of Deng, Hani and Ma: the long-time derivation of the Boltzmann equation from hard-sphere dynamics in every dimension d ≥ 2.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="boltzmann-derivation — Lean 4 formalization">
+    <meta property="og:description" content="The Boltzmann equation from hard spheres, from the paper to the blueprint and the Lean-checked source.">
+    <meta property="og:url" content="https://sairmath.github.io/boltzmann-derivation/">
+    <meta property="og:image" content="https://sairmath.github.io/boltzmann-derivation/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Boltzmann from Hard Spheres in Lean</title>
+    <link rel="stylesheet" href="styles.css?v=1">
+    <script>
+      MathJax = { tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] } };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#proof-map">Skip to the proof map</a>
+
+    <header class="masthead">
+      <div class="topline">
+        <a class="wordmark" href="./" aria-label="boltzmann-derivation home">
+          <span class="mark" aria-hidden="true"><i></i></span>
+          <span>boltzmann-derivation</span>
+        </a>
+      </div>
+
+      <div class="hero">
+        <p class="eyebrow">Lean 4 + mathlib</p>
+        <h1>The Boltzmann equation from hard spheres</h1>
+        <p class="lede">
+          A complete formalization of Theorem&nbsp;1 of Deng&ndash;Hani&ndash;Ma: the long-time
+          derivation of the Boltzmann equation from hard-sphere dynamics in \(\mathbb{R}^d\),
+          \(d \ge 2\), linked from the mathematics to the checked Lean source.
+        </p>
+        <nav class="resource-tabs" aria-label="Project resources">
+          <a href="blueprint/"><span>Mathematical</span> Blueprint</a>
+          <a href="blueprint/dep_graph_document.html"><span>Interactive</span> Dependency graph</a>
+          <a href="https://arxiv.org/abs/2408.07818v4" target="_blank" rel="noopener"><span>The paper</span> arXiv:2408.07818v4</a>
+          <a href="https://github.com/sairmath/boltzmann-derivation" target="_blank" rel="noopener"><span>Auditable</span> GitHub</a>
+        </nav>
+        <div class="status-line" aria-label="Formalization status">
+          <strong><span aria-hidden="true"></span> Theorem 1 proved</strong>
+          <span>25 blueprint nodes</span>
+          <span>34 cited declarations</span>
+          <span>7,474 modules</span>
+          <span>0 sorry &middot; standard axioms only</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="proof-section" id="proof-map" aria-labelledby="proof-title">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Start here</p>
+            <h2 id="proof-title">The proof at a glance</h2>
+          </div>
+          <p>Read left to right. Each stage opens its blueprint chapter; the full graph shows all 25 nodes and their dependencies.</p>
+        </div>
+
+        <div class="proof-rail" aria-label="Path to Theorem 1">
+          <a class="proof-node" href="blueprint/ch-setting.html#P-1.2"><span class="node-id">D-1.1 / P-1.2 / P-BFK</span><strong>Construct the flow</strong><small>Alexander&rsquo;s argument and the collision bound of Burago&ndash;Ferleger&ndash;Kononenko</small></a>
+          <span class="proof-arrow" aria-hidden="true">&rarr;</span>
+          <a class="proof-node" href="blueprint/ch-cumulants.html#P-3.26"><span class="node-id">P-3.26</span><strong>Expand in cumulants</strong><small>Truncated dynamics, Penrose expansion, initial gains</small></a>
+          <span class="proof-arrow" aria-hidden="true">&rarr;</span>
+          <a class="proof-node" href="blueprint/ch-molecules.html#R-9.53"><span class="node-id">P-7.5 / P-8.18 / (9.53)</span><strong>Integrate molecules</strong><small>Cutting operations and the estimate of Section 9.2</small></a>
+          <span class="proof-arrow" aria-hidden="true">&rarr;</span>
+          <a class="proof-node" href="blueprint/ch-algorithm.html"><span class="node-id">P-12.3 / P-12.11 / P-13.2</span><strong>Cut and count</strong><small>The algorithm of Sections 11&ndash;13 behind Proposition 9.7</small></a>
+          <span class="proof-arrow" aria-hidden="true">&rarr;</span>
+          <a class="proof-node final-node" href="blueprint/ch-main.html#T-1"><span class="node-id">P-6.1 &ndash; P-6.3 / T-1</span><strong>Assemble Theorem 1</strong><small>One threshold for every time \(t \le T\)</small></a>
+        </div>
+
+        <div class="wide-actions">
+          <a class="button primary" href="blueprint/dep_graph_document.html">Open the dependency graph</a>
+          <a class="button secondary" href="blueprint/">Read the mathematical blueprint</a>
+        </div>
+      </section>
+
+      <section class="theorem-section" id="main-theorem" aria-labelledby="theorem-title">
+        <div class="theorem-heading">
+          <div><p class="eyebrow">Theorem 1 &middot; every dimension d &ge; 2</p><h2 id="theorem-title">The main theorem</h2></div>
+          <code>Boltzmann.Main.theoremOneClassicalExplicitRate</code>
+        </div>
+        <div class="theorem-copy">
+          <p>
+            Let \(f\) solve the Boltzmann equation on \([0,T]\) with \(\lVert e^{2\beta|v|^2} f(t)\rVert_{L^\infty} \le A\),
+            and start the hard-sphere system of diameter \(\varepsilon\) in \(\mathbb{R}^d\) from the grand canonical
+            ensemble of \(f(0)\) in the Boltzmann&ndash;Grad scaling. There is \(\varepsilon_0 &gt; 0\), depending only on
+            \((d, T, \beta, A, B_0)\), such that for \(\varepsilon \le \varepsilon_0\), \(t \in [0,T]\) and
+            \(1 \le s \le |\log \varepsilon|\),
+          </p>
+          <p class="display">\[ \bigl\lVert f_s(t) - f(t)^{\otimes s}\,\mathbf{1}_{D_s} \bigr\rVert_{L^1(\mathbb{R}^{2ds})} \le \varepsilon^{\theta}, \qquad \theta = 3^{-(d+8)}/2. \]</p>
+          <p>
+            Lean proves it for the hard-sphere flow, which it also constructs, with no hypotheses
+            beyond the statement and only the axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>.
+          </p>
+        </div>
+        <div class="theorem-links" aria-label="Theorem 1 links">
+          <a href="blueprint/ch-main.html#T-1"><span>Blueprint node</span><strong>T-1</strong></a>
+          <a href="docs/find/#doc/Boltzmann.Main.theoremOneClassicalExplicitRate"><span>Lean declaration</span><strong>theoremOneClassicalExplicitRate</strong></a>
+          <a href="https://github.com/sairmath/boltzmann-derivation/blob/main/Boltzmann/Main/TheoremOneClassicalHolds.lean#L47" target="_blank" rel="noopener"><span>Proof</span><strong>TheoremOneClassicalHolds.lean</strong></a>
+          <a href="https://github.com/sairmath/boltzmann-derivation/blob/main/Verify.lean" target="_blank" rel="noopener"><span>Unfolded check</span><strong>Verify.lean</strong></a>
+        </div>
+      </section>
+
+      <section class="results-section" aria-labelledby="results-title">
+        <div class="section-intro">
+          <div><p class="eyebrow">Paper &harr; Lean</p><h2 id="results-title">Load-bearing results</h2></div>
+          <p>Each row links a result of the paper to its blueprint node and its checked Lean declaration.</p>
+        </div>
+
+        <div class="results-list">
+          <article class="result-row result-main"><div><span class="result-label">Theorem 1</span><h3>The main theorem</h3></div><p>The L¹ bound (1.18) at the explicit rate of (1.34), in every dimension d ≥ 2.</p><div class="result-links"><a href="blueprint/ch-main.html#T-1">Blueprint</a><a href="docs/find/#doc/Boltzmann.Main.theoremOneClassicalExplicitRate">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Proposition 6.1</span><h3>Approximation of the solution</h3></div><p>The approximate solution f<sup>A</sup> stays close to f in the Bol norms, layer by layer.</p><div class="result-links"><a href="blueprint/ch-main.html#P-6.1">Blueprint</a><a href="docs/find/#doc/Boltzmann.Main.namedActualCoveredThroughProducerRestrictedGamma_holds">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Proposition 6.2</span><h3>Cumulants and the error term</h3></div><p>The bounds (6.3)–(6.4) at every layer.</p><div class="result-links"><a href="blueprint/ch-main.html#P-6.2">Blueprint</a><a href="docs/find/#doc/Boltzmann.Main.blueprintActualCoveredProposition62_holds">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Proposition 6.3</span><h3>Truncation error</h3></div><p>The estimate (6.5), from the class rate of Section 15.</p><div class="result-links"><a href="blueprint/ch-main.html#P-6.3">Blueprint</a><a href="docs/find/#doc/Boltzmann.Main.Proposition63ProducerSuppliedClassRate.coveredP63ContextualProducerSmallWidth_of_suppliedClassRate">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Proposition 3.26</span><h3>Cumulant expansion</h3></div><p>The formulas (3.15)–(3.19) for the truncated dynamics.</p><div class="result-links"><a href="blueprint/ch-cumulants.html#P-3.26">Blueprint</a><a href="docs/find/#doc/Boltzmann.HardSphere.Section5ActualAE.Topological.Section5InitialGainActualFamily.exists_pos_actualChapter5Family_fixedScales">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Section 9.2</span><h3>The molecule estimate</h3></div><p>The bound (9.53) for every sub-case of every molecule.</p><div class="result-links"><a href="blueprint/ch-molecules.html#R-9.53">Blueprint</a><a href="docs/find/#doc/Boltzmann.Estimates.Section92ActualNinePointTwoClosure.uniformActualImageCandidateRateProducerScaledPositive_holds">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Proposition 9.7</span><h3>The combinatorial estimate</h3></div><p>Enough good molecules, through the algorithm of Sections 10–13.</p><div class="result-links"><a href="blueprint/ch-molecules.html#P-9.7">Blueprint</a><a href="docs/find/#doc/Boltzmann.HardSphere.Proposition97Qualified.c12_prop97_export">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Section 15</span><h3>The rate of a truncation class</h3></div><p>Proposition 15.1 and the bound (15.2) for the classes of (3.20).</p><div class="result-links"><a href="blueprint/ch-errors.html#S-15">Blueprint</a><a href="docs/find/#doc/Boltzmann.Estimates.Section15SuppliedClassRateProof.section15SuppliedClassRate_holds">Lean</a></div></article>
+          <article class="result-row"><div><span class="result-label">Proposition 1.2</span><h3>The hard-sphere flow</h3></div><p>Constructed, with a closed null exceptional set and a uniform collision bound.</p><div class="result-links"><a href="blueprint/ch-setting.html#P-1.2">Blueprint</a><a href="docs/find/#doc/Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput">Lean</a></div></article>
+        </div>
+
+        <a class="index-link" href="https://github.com/sairmath/boltzmann-derivation/blob/main/docs/BLUEPRINT_STATUS.md" target="_blank" rel="noopener">Open the complete status table <span aria-hidden="true">&rarr;</span></a>
+      </section>
+
+      <section class="provenance" aria-label="Sources, citation, and license">
+        <div><p class="eyebrow">Provenance</p><h2>Built to be inspected.</h2></div>
+        <div>
+          <p>Based on Yu Deng, Zaher Hani and Xiao Ma, &ldquo;Long time derivation of the Boltzmann equation from hard sphere dynamics&rdquo;, <a href="https://arxiv.org/abs/2408.07818v4" target="_blank" rel="noopener">arXiv:2408.07818v4</a>. The proofs of the hard-sphere flow and of the collision bound follow two notes by Yu Deng, in the <a href="https://github.com/sairmath/boltzmann-derivation/tree/main/latex" target="_blank" rel="noopener"><code>latex/</code></a> directory.</p>
+          <p>See the <a href="https://github.com/sairmath/boltzmann-derivation/blob/main/CITATION.cff" target="_blank" rel="noopener">citation metadata</a> and the <a href="https://github.com/sairmath/boltzmann-derivation/blob/main/LICENSE" target="_blank" rel="noopener">Apache License 2.0</a>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Lean source &middot; mathematical blueprint &middot; status table</p>
+      <a href="https://github.com/sairmath/boltzmann-derivation" target="_blank" rel="noopener">Repository</a>
+    </footer>
+  </body>
+</html>

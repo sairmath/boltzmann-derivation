@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Declaration Finder</title>
+    <link rel="stylesheet" href="../../styles.css?v=1">
+    <style>
+      body { background: var(--paper); }
+      .finder { width: min(920px, calc(100% - 32px)); margin: 48px auto; }
+      .finder h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+      .finder p { color: var(--muted); }
+      .finder input {
+        width: 100%; padding: 12px 14px; margin: 12px 0 18px;
+        color: var(--ink); background: var(--surface);
+        border: 1px solid var(--line); border-radius: 10px; font: inherit;
+      }
+      .finder ul { list-style: none; padding: 0; margin: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+      .finder li { padding: 10px 14px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+      .finder li:first-child { border-top: 0; }
+      .finder li a { color: var(--accent-dark); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; text-decoration: none; }
+      .finder li small { display: block; color: var(--muted); font-size: 0.75rem; }
+    </style>
+  </head>
+  <body>
+    <main class="finder">
+      <p class="eyebrow"><a href="../../">boltzmann-derivation</a></p>
+      <h1>Declaration finder</h1>
+      <p id="status">Each blueprint declaration opens at its source line on GitHub.</p>
+      <label for="query" class="eyebrow">Filter</label>
+      <input id="query" type="search" placeholder="e.g. theoremOneClassical" autocomplete="off">
+      <ul id="list"></ul>
+    </main>
+    <script>
+      const REPO = "https://github.com/sairmath/boltzmann-derivation/blob/main/";
+      const status = document.getElementById("status");
+      const list = document.getElementById("list");
+      const query = document.getElementById("query");
+      let decls = {};
+      function render() {
+        const q = query.value.trim().toLowerCase();
+        list.replaceChildren();
+        for (const [name, where] of Object.entries(decls)) {
+          if (q && !name.toLowerCase().includes(q)) continue;
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          a.href = REPO + where;
+          a.textContent = name;
+          const small = document.createElement("small");
+          small.textContent = where;
+          li.append(a, small);
+          list.append(li);
+        }
+      }
+      function route() {
+        const match = location.hash.match(/^#doc\/(.+)$/);
+        if (!match) return false;
+        const name = decodeURIComponent(match[1]);
+        if (decls[name]) { location.replace(REPO + decls[name]); return true; }
+        status.textContent = "No blueprint declaration is named " + name + ".";
+        query.value = name.split(".").pop();
+        return false;
+      }
+      fetch("decls.json")
+        .then((response) => response.json())
+        .then((data) => { decls = data; if (!route()) render(); })
+        .catch(() => { status.textContent = "The declaration index could not be loaded."; });
+      query.addEventListener("input", render);
+      window.addEventListener("hashchange", () => { if (!route()) render(); });
+    </script>
+  </body>
+</html>
